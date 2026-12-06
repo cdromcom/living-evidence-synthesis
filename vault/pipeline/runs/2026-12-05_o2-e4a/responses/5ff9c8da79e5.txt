@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "SCitance was based on claim-evidence relationships validated",
+      "quote_end": "not truly devoid of any manual curation.",
+      "locator": "Discussion & Conclusion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "Second, we verify successful negation by feeding the",
+      "quote_end": "whether they are proper negations of one another.",
+      "locator": "Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "high-risk",
+      "page": 5,
+      "quote_start": "Finally, the demonstrated effectiveness of LLMs is limited to",
+      "quote_end": "manual curation since it is based on SciFact.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 3,
+      "quote_start": "We randomly select an example corresponding to each label",
+      "quote_end": "abstract-level classification for SCitance and SciFact.",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "The model we used to generate negations in SCitance,",
+      "quote_end": "in SCitance, text-davinci-003, has since been deprecated.",
+      "locator": "Dataset, Footnote 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We compare prompting methods against pretrained language models on",
+      "quote_end": "predict the claim veracity label and extract evidence sentences.",
+      "locator": "Experiments",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "None",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "The final 251 SUPPORT, 225 REFUTE, and 180 NEI",
+      "quote_end": "sets. Label distributions are provided in Table 1.",
+      "locator": "Dataset, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "We conduct citance-only experiments to assess biases introduced by",
+      "quote_end": "for the veracity of each citance.",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "None",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "None",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "None",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "For few-shot experiments, we use similar instructions as in",
+      "quote_end": "of SCitance or SciFact depending on the experiment.",
+      "locator": "Experiments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 2,
+      "quote_start": "We keep all citance-evidence pairs from the train and",
+      "quote_end": "labels, yielding 251 supporting and 180 NEI entries.",
+      "locator": "Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "None",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We conduct an independent two-tailed T-test and find that",
+      "quote_end": "not statistically significant (t = 0.727; p = 0.468).",
+      "locator": "Appendix C, Figure 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "This study explores zero-shot scientific claim verification using LLMs",
+      "quote_end": "models that rely on manually curated claim-evidence pairs.",
+      "locator": "Discussion & Conclusion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "Here, we investigate two questions: (i) whether expert-written claims",
+      "quote_end": "no need for supervision labels or model finetuning.",
+      "locator": "Introduction",
+      "confidence": "high"
+    }
+  ]
+}
+```

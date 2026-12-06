@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The Table 3 column header and printed page number are not visible.",
+      "reason": "The prose states that the top 3 documents were retrieved per claim, Table 3 shows 35.0 for zero-shot GPT-3.5 on SciFact, and the highlighted sentence matches the quoted comparison."
+    }
+  ]
+}

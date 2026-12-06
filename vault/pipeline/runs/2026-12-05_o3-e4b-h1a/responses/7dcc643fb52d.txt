@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 7, "quote_start": "To do this, we used the COMPare Trials", "quote_end": "a reference standard we expect has errors; see 13)", "locator": "Introduction", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 11, "quote_start": "An astute reader will notice an issue with this:", "quote_end": "upwardly bias estimates of a tool’s accuracy", "locator": "Methods, Statistical Analysis, footnote 1", "confidence": "medium"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 22, "quote_start": "sample was restricted to a specific corpus of trials", "quote_end": "fully represent the broader clinical trial literature.", "locator": "Discussion, Strengths and Limitations", "confidence": "medium"},
+{"signal": "statistical-rigor", "rating": "low-risk", "page": 11, "quote_start": "Unless otherwise specified, all estimates are reported with 95% confidence intervals", "quote_end": "obtained from cluster bootstrapping at the paper-level.", "locator": "Methods, Statistical Analysis", "confidence": "medium"},
+{"signal": "reproducibility", "rating": "low-risk", "page": 24, "quote_start": "The study registration, data, processing and analysis code,", "quote_end": "openly available via the Open Science Framework (https://osf.io/mxacq).", "locator": "Declarations, Data availability", "confidence": "high"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 7, "quote_start": "We conducted a validation study comparing outputs from RegCheck with", "quote_end": "assessments from the COMPare Trials project.", "locator": "Methods, Study Design", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "partial", "page": 16, "quote_start": "first, the lead author (JC) reviewed all discrepancies", "quote_end": "these cases were discussed until mutual agreement was found.", "locator": "Results, RQ3", "confidence": "medium"},
+{"signal": "train-dev-test", "rating": "addressed", "page": 12, "quote_start": "The validation sample comprised the 62 trial reports", "quote_end": "were not used in our piloting and development.", "locator": "Results, Sample Characteristics", "confidence": "high"},
+{"signal": "ablation-experiments", "rating": "partial", "page": 15, "quote_start": "We noted that most of the observed", "quote_end": "examined accuracies separately for the two types of document.", "locator": "Results, RQ2", "confidence": "medium"},
+{"signal": "confidence-intervals", "rating": "addressed", "page": 13, "quote_start": "Relative to the COMPare reference standard, RegCheck achieved 91.2%", "quote_end": "identifying outcomes, 95% CI [86.8, 94.9].", "locator": "Results, RQ1", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Results, Tables 1-4", "confidence": "medium"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods, Statistical Analysis", "confidence": "medium"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods, RegCheck Workflow", "confidence": "medium"},
+{"signal": "statistical-power", "rating": "not-justified", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Methods, Sample", "confidence": "medium"},
+{"signal": "effect-size", "rating": "addressed", "page": 16, "quote_start": "For the detection of outcome misreporting, RegCheck achieved 85.6%", "quote_end": "relative to the COMPare reference standard, 95% CI [81.6, 89.2].", "locator": "Results, RQ3", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": 0, "quote_start": "none", "quote_end": "", "locator": "Results", "confidence": "medium"},
+{"signal": "spin", "rating": "partial", "page": 3, "quote_start": "Adjudication of discrepant judgements suggested that RegCheck frequently", "quote_end": "issues not captured in the reference standard.", "locator": "Abstract, Conclusions", "confidence": "medium"},
+{"signal": "study-type", "rating": "confirmatory", "page": 7, "quote_start": "The study followed a registered analysis", "quote_end": "plan, with COMPare treated as an alloyed gold standard.", "locator": "Methods, Study Design", "confidence": "medium"}
+]}
+```

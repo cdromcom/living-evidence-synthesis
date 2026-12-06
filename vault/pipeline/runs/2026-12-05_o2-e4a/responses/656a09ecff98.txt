@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Table 2 column headers; GPT-5's flip rate and weighted F1 change; GPT-4o mini's weighted F1 change; Claude Opus 4.6's flip rate, FPR change, and largest weighted F1 gain.",
+      "reason": "The highlighted prose and Qwen row match the quoted evidence, but the cropped table prevents verification of the remaining numbers and the largest weighted F1 gain."
+    }
+  ]
+}

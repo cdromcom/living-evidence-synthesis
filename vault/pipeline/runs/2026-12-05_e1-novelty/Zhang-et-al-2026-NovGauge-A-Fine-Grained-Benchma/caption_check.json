@@ -1,0 +1,340 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "One label, three dimensions. An ICLR 2026 submission compared against flagged prior work. NOV- GAUGE evaluates each dimension independently, re- vealing that this pair shares its method while targeting a distinct task.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/figure1.png",
+   "page": 1,
+   "body": "Abstract Large language models (LLMs) are increas- ingly used in peer review at major AI confer- ences, yet novelty remains a persistent weak point. Existing benchmarks assess novelty as a single holistic score, making it difficult to diagnose which dimension a model misjudges or whether its evidence is faithful. We present NOVGAUGE, a human-anchored benchmark for fine-grained novelty assessment diagnosis. The benchmark contains 619 paper pairs and 50 multi-paper sets, drawn from two expert sources: ICLR reviewer overlap claims and sur- vey co-citations. Instances are independently labeled along three dimensions: task, problem, and method, capturing application goals, tech- nical challenges, and solution approaches. We propose a cascading diagnostic pipeline that verifies per-dimension correctness, evidence grounding, and logical support. Evaluation of 18 LLMs shows hallucination rates rang- ing from 0% to 39% across dimensions, and among non-hallucinated correct-positive judg- ments, over 70% cite evidence fails to logically support the stated reason. The best-performing model, GPT-5.5, achieves 43–72% Verified F1 across dimensions, while most models retain less than half of their raw F1 after faithfulness verification. These results suggest that current LLMs remain far from reliable scientific nov- elty assessment, particularly when correctness is conditioned on faithful evidence grounding. 1 Introduction Large language models already shape peer review at scale through two ",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Overview of the NOVGAUGE framework. Two human-anchored construction pipelines produce pairs and multi-paper sets with task, problem, and method labels. Model outputs pass through a cascading evaluation funnel that checks correctness, evidence hallucination, and reasoning mismatch, yielding a per-dimension diagnosis.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/figure2.png",
+   "page": 2,
+   "body": "II Benchmark Schema Fine-grained novelty assessment × Multi-paper Grouping III Evaluation Cascading verification for right answer and right reason Multi-paper Grouping … A B C D N Multi-paper Grouping what domain the paper addresses what specific question or bottleneck how to solve problem TASK PROBLEM METHOD decide whether papers overlap on the given dimension A B = partition a set of papers into similarity groups on the dimension Pairwise Judgment Multi-paper Grouping 1. Correctness does the judgment match the ground truth? 2. Verbatim Evidence is the evidence span verbatim from the source? Supported Judgement 3. Evidence-Reason Match does reason correctly support the evidence? Model prediction on each cell (dimension × mode) 3 Metrics Correctness Hallucination Rate Mismatch Rate 3 novelty dimensions 2 evaluation modes I Benchmark Construction Human-anchored data Peer Review review- grounded samples LLM extracts overlap claims 1 LLM verifies + Tier-1/2 filtering 2 Human verifies + confirms Tier-1 3 NOVGAUGE BENCHMARK 6 independent novelty judgment tasks (3 dimensions × 2 modes) Right answer for the right reason Survey Extract co-citation sentences 1 LLM screens sentences + tags dim 2 Human verifies + confirms dim. 3 survey- grounded samples = Figure 2: Overview of the NOVGAUGE framework. Two human-anchored construction pipelines produce pairs and multi-paper sets with task, problem, and method labels. Model outputs pass through a cascading evaluation funnel that checks corr",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Comparison with existing novelty and similarity benchmarks. #Dim. denotes the number of orthogonal dimensions along which novelty overlap is independently judged. These dimensions include task, problem, and method, rather than general evaluation rubrics such as relevance or clarity. “var.” denotes dimensions that vary across instances.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table1.png",
+   "page": 4,
+   "body": "Ours (pairwise) Classification ✓ — ✓ 3 619 pairs Ours (grouping) Grouping — ✓ ✓ 3 50 sets Table 1: Comparison with existing novelty and similarity benchmarks. #Dim. denotes the number of orthogonal dimensions along which novelty overlap is independently judged. These dimensions include task, problem, and method, rather than general evaluation rubrics such as relevance or clarity. “var.” denotes dimensions that vary across instances.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Final benchmark composition. “Main Dim.” denotes the dominant dimension in each subset.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table2.png",
+   "page": 4,
+   "body": "Ours (pairwise) Classification ✓ — ✓ 3 619 pairs Ours (grouping) Grouping — ✓ ✓ 3 50 sets Table 1: Comparison with existing novelty and similarity benchmarks. #Dim. denotes the number of orthogon dimensions along which novelty overlap is independently judged. These dimensions include task, problem, an method, rather than general evaluation rubrics such as relevance or clarity. “var.” denotes dimensions that var across instances. Source Size Main Dim. Pairwise ICLR review positives 236 method and problem Survey co-citation positives 227 task Survey cross-group negatives 156 method and task Multi-paper grouping Survey co-citation sets 50 task, problem, method Table 2: Final benchmark composition. “Main Dim.” denotes the dominant dimension in each subset. ing instances derived from 50 multi-paper se (Section 3.3). Detailed pipeline is in Appendix E Final composition and quality control. T ble 2 summarizes the four subsets that make u the benchmark. At the paper-pair level, the pai wise subset contains 619 records, of which 46 are labeled positive and 156 are labeled negativ Because each available dimension is evaluated i dependently, these records yield 875 dimensio ifi l i i f hi h 649",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Pairwise novelty judgment results (full-paper content granularity). Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. Definitions appear in §3.4. All metrics reported as percentages. Bold marks the best value per column when fewer than half the models tie. ‡GPT-family judged by Gemini-3.1-Pro. Standard deviations appear in Appendix H.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table3.png",
+   "page": 7,
+   "body": "Table 3: Pairwise novelty judgment results (full-paper content granularity). Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. Definitions appear in §3.4. All metrics reported as percentages. Bold marks the best value per column when fewer than half the models tie. ‡GPT-family judged by Gemini-3.1-Pro. Standard deviations appear in Appendix H. TP FP 0 10 20 30 40 Rate (%) 6.4 24.9 3.9× Hallucination TP FP 0 20 40 60 80 100 72.5 85.1 1.2× Mismatch TP FP 0 20 40 60 80 100 73.9 88.7 1.2× Cascade Fail. Figure 4: Faithfulness on correct versus incorrect posi- ti di ti P l 18 d l Task Problem Method Dimension 0 20 40 60 80 100 Accuracy (%) 59 51 47 92 97 90 −33pp −46pp −43pp Positive Accuracy Negative Accuracy",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Multi-paper similarity grouping results (full content granularity, 85 instances). Metrics follow the same cascade as Table 3. All metrics reported as percentages. ‡GPT-family judged by Gemini-3.1-Pro. Bold marks the best value per column when fewer than half the models tie.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table4.png",
+   "page": 8,
+   "body": "GPT-5.5‡ 77.1 0.0 42.4 41.7 62.6 0.0 60.0 25.2 64.6 0.0 70.5 16.7 GPT-5.4-mini‡ 60.4 0.0 49.1 28.9 44.7 0.0 71.7 14.6 50.4 1.9 83.0 7.5 Claude Opus 4.7 77.1 0.0 89.0 7.8 54.8 0.0 100.0 0.0 63.3 0.0 100.0 0.0 Claude Sonnet 4.6 78.8 0.0 85.2 11.5 56.0 1.3 93.4 4.3 61.3 17.7 89.2 5.0 Gemini 3.1 Pro 75.5 0.0 73.9 18.8 56.5 0.0 85.7 8.9 58.7 0.0 82.4 9.0 Gemini 3.1 Flash-Lite 75.4 0.0 79.1 16.8 80.2 10.9 87.8 9.0 70.7 0.0 83.3 10.1 Kimi-K2.6 68.6 0.0 90.2 6.6 56.3 0.0 84.1 9.9 63.4 2.4 92.5 4.3 GLM-5.1 65.8 0.0 84.6 10.1 52.2 0.0 90.0 6.3 53.2 13.1 94.3 2.6 Qwen3.6-Plus 75.5 0.0 80.9 14.4 49.2 9.1 90.0 5.4 53.4 0.0 81.2 9.6 DeepSeek-V4-Pro 57.9 0.0 68.8 17.4 43.0 10.7 86.0 7.0 55.3 7.8 83.1 8.4 DeepSeek-V4-Flash 53.7 0.0 73.7 14.8 43.3 0.0 93.8 3.7 48.1 12.3 84.0 7.1 MiniMax-M2.7 62.0 0.0 77.1 15.7 49.0 4.4 96.9 1.8 49.4 11.7 92.5 3.1 Table 4: Multi-paper similarity grouping results (full content granularity, 85 instances). Metrics follow the same cascade as Table 3. All metrics reported as percentages. ‡GPT-family judged by Gemini-3.1-Pro. Bold marks the best value per column when fewer than half the models tie.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "caption": "Verified F1 across three content granularities for five representative models.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/figure6.png",
+   "page": 8,
+   "body": "Abstract Abstract +Intro Full Content Granularity 10 20 30 40 50 60 Verified F1 (%) 58.5 12.6 26.0 14.2 12.7 GPT-5.5 Claude Opus 4.7 Gemini 3.1 Pro Qwen3.6-Plus DeepSeek-V4-Pro Figure 6: Verified F1 across three content granularities for five representative models.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 9",
+   "kind": "table",
+   "num": "9",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 10",
+   "kind": "table",
+   "num": "10",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 11",
+   "kind": "table",
+   "num": "11",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 12",
+   "kind": "table",
+   "num": "12",
+   "caption": "Content granularity ablation. Metrics averaged over the task, problem, and method dimensions. F1 measures binary prediction accuracy. Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. All metrics are percentages. The columns are abs for abstract only, a+i for abstract and intro, and full for the full paper. ‡GPT-family models are judged by Gemini-3.1-Pro. Bold indicates the best value for each content granularity and metric.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table12.png",
+   "page": 19,
+   "body": "SPECIALISED CycleReviewer-8B 29.4 35.3 17.7 4.8 7.2 29.7 72.2 78.8 86.4 8.4 7.7 1.9 DeepReviewer-14B 59.1 63.1 58.6 2.2 2.1 16.1 62.8 63.6 71.8 21.0 22.6 13.8 Table 12: Content granularity ablation. Metrics averaged over the task, problem, and method dimensions. F1 measures binary prediction accuracy. Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. All metrics are percentages. The columns are abs for abstract only, a+i for abstract and intro, and full for the full paper. ‡GPT-family models are judged by Gemini-3.1-Pro. Bold indicates the best value for each content granularity and metric.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 13",
+   "kind": "table",
+   "num": "13",
+   "caption": "Contribution-type distribution over 679 papers deduplicated by title. The # column gives the count. The other columns are percentages overall and within each source.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table13.png",
+   "page": 19,
+   "body": "SPECIALISED CycleReviewer-8B 29.4 35.3 17.7 4.8 7.2 29.7 72.2 78.8 86.4 8.4 7.7 1.9 DeepReviewer-14B 59.1 63.1 58.6 2.2 2.1 16.1 62.8 63.6 71.8 21.0 22.6 13.8 Table 12: Content granularity ablation. Metrics averaged over the task, problem, and method d measures binary prediction accuracy. Hal denotes Hallucination Rate, Mis denotes Mismatch R denotes Verified F1. All metrics are percentages. The columns are abs for abstract only, a+i for abs and full for the full paper. ‡GPT-family models are judged by Gemini-3.1-Pro. Bold indicates the each content granularity and metric. Type # All ICLR Survey Method 496 73.0 74.3 70.5 Analysis 77 11.3 11.2 11.6 Benchmark 45 6.6 7.3 5.4 Theory 38 5.6 6.8 3.1 Survey 23 3.4 0.4 9.4 Table 13: Contribution-type distribution over 679 papers deduplicated by title. The # column gives the count. The other columns are percentages overall and within each source. Domain # All ICL Computer Science 588 86.6 96 Medical & Life Sci. 38 5.6 2 Elec. Eng. & Sys. 26 3.8 0 Mathematics 14 2.1 0 Earth & Env. 9 1.3 0 Social Sciences 4 0.6 0 Table 14: Domain distribution over 679 p cated by title. The # column gives the co columns are percentages overall and with",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 5,
+    "DNA-VL-STEER-2B": 3,
+    "harrier-oss-v1-0.6b": 4
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 14",
+   "kind": "table",
+   "num": "14",
+   "caption": "Domain distribution over 679 papers dedupli- cated by title. The # column gives the count. The other columns are percentages overall and within each source.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/table14.png",
+   "page": 19,
+   "body": "SPECIALISED CycleReviewer-8B 29.4 35.3 17.7 4.8 7.2 29.7 72.2 78.8 86.4 8.4 7.7 1.9 DeepReviewer-14B 59.1 63.1 58.6 2.2 2.1 16.1 62.8 63.6 71.8 21.0 22.6 13.8 ntent granularity ablation. Metrics averaged over the task, problem, and method dimensions. F1 ary prediction accuracy. Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1i ed F1. All metrics are percentages. The columns are abs for abstract only, a+i for abstract and intro, e full paper. ‡GPT-family models are judged by Gemini-3.1-Pro. Bold indicates the best value for ranularity and metric. # All ICLR Survey 496 73.0 74.3 70.5 s 77 11.3 11.2 11.6 mark 45 6.6 7.3 5.4 38 5.6 6.8 3.1 23 3.4 0.4 9.4 ribution-type distribution over 679 papers y title. The # column gives the count. The are percentages overall and within each Domain # All ICLR Survey Computer Science 588 86.6 96.5 66.5 Medical & Life Sci. 38 5.6 2.2 12.5 Elec. Eng. & Sys. 26 3.8 0.2 11.2 Mathematics 14 2.1 0.7 4.9 Earth & Env. 9 1.3 0.4 3.1 Social Sciences 4 0.6 0.0 1.8 Table 14: Domain distribution over 679 papers dedupli- cated by title. The # column gives the count. The other columns are percentages overall and within each source.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 4
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 15",
+   "kind": "table",
+   "num": "15",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 16",
+   "kind": "table",
+   "num": "16",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 17",
+   "kind": "table",
+   "num": "17",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 18",
+   "kind": "table",
+   "num": "18",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "Rank drift between pairwise and grouping tasks for the 12 Frontier models. Top-4 is stable, shown with teal lines, but the mid-pack reorders substantially, shown with grey lines. GLM-5.1 drops 6 ranks and DeepSeek-V4-Pro jumps 4 ranks. Red lines highlight major drifts with |∆| ≥4.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/caption_crops/figure7.png",
+   "page": 21,
+   "body": "Pairwise Rank Grouping Rank GPT-5.5 1 GPT-5.4-mini 2 Gemini 3.1 Pro 3 Gemini 3.1 Flash-Lite 4 GLM-5.1 11 Kimi-K2.6 9 Qwen3.6-Plus 6 Claude Sonnet 4.6 9 DeepSeek-V4-Pro 5 Claude Opus 4.7 12 DeepSeek-V4-Flash 7 MiniMax-M2.7 9 Stable (Δ=0) Minor drift Major drift (|Δ|≥4) Figure 7: Rank drift between pairwise and grouping tasks for the 12 Frontier models. Top-4 is stable, shown with teal lines, but the mid-pack reorders substantially, shown with grey lines. GLM-5.1 drops 6 ranks and DeepSeek-V4-Pro jumps 4 ranks. Red lines highlight major drifts with |∆| ≥4.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 19",
+   "kind": "table",
+   "num": "19",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 20",
+   "kind": "table",
+   "num": "20",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 21",
+   "kind": "table",
+   "num": "21",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 28,
+  "tested": 11,
+  "matches": 8,
+  "flagged": [
+   "Table 2",
+   "Table 13",
+   "Table 14"
+  ],
+  "no_crop": [
+   "Figure 3",
+   "Figure 4",
+   "Figure 5",
+   "Table 5",
+   "Table 6",
+   "Table 7",
+   "Table 8",
+   "Table 9",
+   "Table 10",
+   "Table 11",
+   "Table 15",
+   "Table 16",
+   "Table 17",
+   "Table 18",
+   "Table 19",
+   "Table 20",
+   "Table 21"
+  ]
+ }
+}

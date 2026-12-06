@@ -1,0 +1,1554 @@
+{
+ "checked_findings": 88,
+ "flagged": [
+  {
+   "paper": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+   "id": "F4",
+   "pages": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    25
+   ],
+   "numbers": [
+    "82.0",
+    "40.0",
+    "130.0",
+    "90.7",
+    "122.2",
+    "2222",
+    "2230",
+    "95.1",
+    "109.1",
+    "2226",
+    "2228",
+    "105.9",
+    "130.6",
+    "579",
+    "2282",
+    "90.2",
+    "98.5",
+    "658",
+    "708",
+    "72.8",
+    "107.4",
+    "710",
+    "720",
+    "64.2",
+    "75.9",
+    "357",
+    "632"
+   ],
+   "not_on_cited_pages": [
+    "82.0",
+    "40.0",
+    "130.0",
+    "90.7",
+    "2222",
+    "2230",
+    "109.1",
+    "2226",
+    "2228",
+    "105.9",
+    "130.6",
+    "579",
+    "2282",
+    "90.2",
+    "72.8",
+    "107.4",
+    "710",
+    "720",
+    "357",
+    "632"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Human annotations have a median claim–evidence distance of 82.0 sentences (IQR 40.0–130.0), whereas LLMs link over longer and more variable distances—especially Claude (mean 90.7–122.2, max 2222–2230)",
+   "tokens": [
+    "82.0",
+    "40.0",
+    "130.0",
+    "90.7",
+    "2222",
+    "2230",
+    "109.1",
+    "2226",
+    "2228",
+    "105.9",
+    "130.6",
+    "579",
+    "2282",
+    "90.2",
+    "72.8",
+    "107.4",
+    "710",
+    "720",
+    "357",
+    "632"
+   ],
+   "found": [
+    0.005883939246661589,
+    0.005275226353484185,
+    0.0077284839339304395,
+    0.0021355722816958364,
+    0.01180479668765554,
+    0.009774952123215802,
+    0.0013469710027150053,
+    0.005684526763991357,
+    0.013007761568036917,
+    0.003333517610916791,
+    0.0038664033580878628,
+    0.006657310686213241,
+    0.013614957738166058,
+    0.0014187913971463561,
+    0.0021217608454868015,
+    0.0027050982973124524,
+    0.006524861762503979,
+    0.009663689266512008,
+    0.004154877688935826,
+    0.0045034822563858375
+   ],
+   "control": [
+    0.005023594434111129,
+    0.0020673992783693806,
+    0.0043631863921553314,
+    0.004202981085902697,
+    0.011472386393025584,
+    0.010469637533171103,
+    0.0029324204420086487,
+    0.005397941417043607,
+    0.015171332704757491,
+    0.0039451008340037775,
+    0.004083746518961949,
+    0.006619194979323144,
+    0.02132606801125956,
+    0.0016056414337810932,
+    0.0012686715830384902,
+    0.0036186642713441795,
+    0.005717291291309635,
+    0.002983557233702272,
+    0.004595090362248112,
+    0.003618663635367285
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F4.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/highlights/F4_merged_p6-25.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+   "id": "F5",
+   "pages": [
+    1,
+    7,
+    11,
+    24,
+    25
+   ],
+   "numbers": [
+    "659",
+    "145",
+    "639",
+    "250",
+    "396",
+    "152",
+    "347",
+    "294",
+    "203",
+    "183",
+    "174",
+    "84",
+    "194",
+    "38",
+    "166",
+    "279"
+   ],
+   "not_on_cited_pages": [
+    "145",
+    "250",
+    "396",
+    "294",
+    "203",
+    "84",
+    "194",
+    "38"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Compared to Single-Pass, One-by-One prompting boosts retrieved claim–evidence pairs across all executed models—reaching 659 vs 145 for LLaMA (over 4x), 639 vs 250 for Claude, 396 vs 152 for GPT, and 3",
+   "tokens": [
+    "145",
+    "250",
+    "396",
+    "294",
+    "203",
+    "84",
+    "194",
+    "38"
+   ],
+   "found": [
+    0.009178339863911733,
+    0.0033965109872376273,
+    0.0038664019993922723,
+    0.003702986979121645,
+    0.009444922266926862,
+    0.007509991124194875,
+    0.03865701370896376,
+    0.06616324206844025
+   ],
+   "control": [
+    0.009337383797645961,
+    0.005850229419602881,
+    0.003406309178631736,
+    0.0038664006406971476,
+    0.007050638467174882,
+    0.004937662911555847,
+    0.006213991568505346,
+    0.012146728626493655
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/crops/F5.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Javaji-et-al-2025-Can-AI-Validate-Science-Benchm/highlights/F5_merged_p1-7.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "F14",
+   "pages": [
+    7,
+    14
+   ],
+   "numbers": [
+    "8",
+    "4",
+    "0.740",
+    "0.665",
+    "0.7",
+    "0.782",
+    "3.5",
+    "0.786",
+    "0.7",
+    "0.592",
+    "0.299",
+    "0.7",
+    "0.686",
+    "30%",
+    "0.512",
+    "0.7",
+    "0.096"
+   ],
+   "not_on_cited_pages": [
+    "8"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "For conclusion extraction under Basic prompting, all 8 LLMs outperform all 4 rule-based heuristics: LLM mean SBERT cosine similarity ranges from 0.740 (GPT-4o mini, 0.665 ≥ 0.7) to 0.782 (Qwen 3.5 397",
+   "tokens": [
+    "8"
+   ],
+   "found": [
+    0.2588537386171893
+   ],
+   "control": [
+    0.8345689514582288
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F14.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/highlights/F14_merged_p7-14.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "F20",
+   "pages": [
+    7,
+    8
+   ],
+   "numbers": [
+    "32",
+    "20",
+    "0.9"
+   ],
+   "not_on_cited_pages": [
+    "20"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Across all 32 model-prompt configurations on 20 disciplines, weighted F1 varies substantially by field: biomedical disciplines (such as Cancer Biology, Developmental Biology, Immunology, Neuroscience,",
+   "tokens": [
+    "20"
+   ],
+   "found": [
+    0.033819284606007055
+   ],
+   "control": [
+    0.033071932334159
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F20.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/highlights/F20_s2_p8.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "F21",
+   "pages": [
+    8,
+    9
+   ],
+   "numbers": [
+    "32",
+    "0.669",
+    "0.588",
+    "3.5",
+    "4.5"
+   ],
+   "not_on_cited_pages": [
+    "3.5"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "3.5",
+    "4.5"
+   ],
+   "statement": "Across all 32 model-prompt configurations, biomedical disciplines achieve a higher mean specificity of 0.669 compared with 0.588 for physical and chemical disciplines, with a smaller sensitivity gap; ",
+   "tokens": [
+    "3.5"
+   ],
+   "found": [
+    0.00933738053441054
+   ],
+   "control": [
+    0.01466180357965904
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F21.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/highlights/F21_s2_p8.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "F23",
+   "pages": [
+    3,
+    12
+   ],
+   "numbers": [
+    "1,000",
+    "50",
+    "20",
+    "74.0%",
+    "740",
+    "26.0%",
+    "260",
+    "50%",
+    "25",
+    "50",
+    "98%",
+    "49",
+    "50",
+    "1"
+   ],
+   "not_on_cited_pages": [
+    "98%",
+    "49"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "1,000"
+   ],
+   "statement": "In the final adjudicated dataset of 1,000 abstracts (50 per discipline across 20 disciplines), 74.0% (n=740) are labeled causal and 26.0% (n=260) non-causal, with per-discipline causal shares ranging ",
+   "tokens": [
+    "98%",
+    "49"
+   ],
+   "found": [
+    0.09801593045964785,
+    0.9822109598634944
+   ],
+   "control": [
+    0.011342031797314682,
+    0.015520664214371248
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F23.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/highlights/F23_merged_p3-12.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F1",
+   "pages": [
+    7,
+    10,
+    11
+   ],
+   "numbers": [
+    "250",
+    "0.87",
+    "95%",
+    "0.83",
+    "0.91",
+    "0.86",
+    "95%",
+    "0.82",
+    "0.90",
+    "0.93",
+    "95%",
+    "0.90",
+    "0.96",
+    "0.89",
+    "95%",
+    "0.86",
+    "0.93",
+    "136",
+    "54.4%",
+    "82",
+    "32.8%",
+    "22",
+    "8.8%",
+    "10",
+    "4.0%"
+   ],
+   "not_on_cited_pages": [
+    "136",
+    "54.4%",
+    "82",
+    "32.8%",
+    "22",
+    "8.8%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using only the abstract conclusion, GPT-3.5 Turbo achieved an accuracy of 0.87 (95% CI 0.83–0.91), precision of 0.86 (95% CI 0.82–0.90), recall of 0.93 (95% CI 0.90–0.96), and F1 ",
+   "tokens": [
+    "136",
+    "54.4%",
+    "82",
+    "32.8%",
+    "22",
+    "8.8%"
+   ],
+   "found": [
+    0.012860179325974844,
+    0.0025134011149977203,
+    0.5115577521074351,
+    0.0009505599177135754,
+    0.022694207627648018,
+    0.0010501145247146266
+   ],
+   "control": [
+    0.010835081912090243,
+    0.0017263553438604852,
+    0.011737566035066406,
+    0.0021933026913646867,
+    0.2655623832013129,
+    0.001200970082426486
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F1.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F1_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F2",
+   "pages": [
+    7,
+    10,
+    11
+   ],
+   "numbers": [
+    "250",
+    "0.87",
+    "95%",
+    "0.83",
+    "0.91",
+    "0.91",
+    "95%",
+    "0.87",
+    "0.94",
+    "0.87",
+    "95%",
+    "0.83",
+    "0.91",
+    "0.89",
+    "95%",
+    "0.85",
+    "0.93",
+    "127",
+    "50.8%",
+    "91",
+    "36.4%",
+    "13",
+    "5.2%",
+    "19",
+    "7.6%"
+   ],
+   "not_on_cited_pages": [
+    "127",
+    "50.8%",
+    "91",
+    "36.4%",
+    "13",
+    "5.2%",
+    "19",
+    "7.6%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using only the abstract conclusion, GPT-4o achieved an accuracy of 0.87 (95% CI 0.83–0.91), precision of 0.91 (95% CI 0.87–0.94), recall of 0.87 (95% CI 0.83–0.91), and F1 score o",
+   "tokens": [
+    "127",
+    "50.8%",
+    "91",
+    "36.4%",
+    "13",
+    "5.2%",
+    "19",
+    "7.6%"
+   ],
+   "found": [
+    0.006600221964651246,
+    0.0023352584153509834,
+    0.41416055708913213,
+    0.0016796823235775455,
+    0.04366981638606017,
+    0.0010099745866613606,
+    0.0273328026842801,
+    0.0010085175552435027
+   ],
+   "control": [
+    0.0074670275716829685,
+    0.0031018896390354335,
+    0.4826673631103431,
+    0.0011667997114552624,
+    0.010174436780695705,
+    0.0009168655015230401,
+    0.008717158195636995,
+    0.0014992942684112773
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F2.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F2_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F3",
+   "pages": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "numbers": [
+    "250",
+    "0.92",
+    "95%",
+    "0.89",
+    "0.95",
+    "0.92",
+    "95%",
+    "0.89",
+    "0.95",
+    "0.95",
+    "95%",
+    "0.92",
+    "0.97",
+    "0.93",
+    "95%",
+    "0.90",
+    "0.96",
+    "138",
+    "55.2%",
+    "92",
+    "36.8%",
+    "12",
+    "4.8%",
+    "8",
+    "3.2%"
+   ],
+   "not_on_cited_pages": [
+    "138",
+    "55.2%",
+    "92",
+    "36.8%",
+    "4.8%",
+    "8",
+    "3.2%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using only the abstract conclusion, o1 achieved the highest performance among the three models with an accuracy of 0.92 (95% CI 0.89–0.95), precision of 0.92 (95% CI 0.89–0.95), r",
+   "tokens": [
+    "138",
+    "55.2%",
+    "92",
+    "36.8%",
+    "4.8%",
+    "8",
+    "3.2%"
+   ],
+   "found": [
+    0.007706358658844884,
+    0.0016848388012661102,
+    0.45962904341445415,
+    0.0016032547316477948,
+    0.002598114420424206,
+    0.3130150373310856,
+    0.005170129426288268
+   ],
+   "control": [
+    0.006562435553411756,
+    0.0015504396797397812,
+    0.4029880471161626,
+    0.0006809805986306695,
+    0.003556678995164557,
+    0.8145188340411823,
+    0.0018621593042458578
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F3.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F3_merged_p9-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "too short to check by image",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F4",
+   "pages": [
+    7,
+    10,
+    11,
+    16
+   ],
+   "numbers": [
+    "250",
+    "0.90",
+    "95%",
+    "0.86",
+    "0.94",
+    "0.90",
+    "95%",
+    "0.86",
+    "0.93",
+    "0.94",
+    "95%",
+    "0.91",
+    "0.97",
+    "0.92",
+    "95%",
+    "0.88",
+    "0.95",
+    "137",
+    "54.8%",
+    "88",
+    "35.2%",
+    "16",
+    "6.4%",
+    "9",
+    "3.6%"
+   ],
+   "not_on_cited_pages": [
+    "137",
+    "54.8%",
+    "88",
+    "35.2%",
+    "6.4%",
+    "3.6%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the methods and conclusion of the abstract, GPT-3.5 Turbo achieved an accuracy of 0.90 (95% CI 0.86–0.94), precision of 0.90 (95% CI 0.86–0.93), recall of 0.94 (95% CI 0.91–",
+   "tokens": [
+    "137",
+    "54.8%",
+    "88",
+    "35.2%",
+    "6.4%",
+    "3.6%"
+   ],
+   "found": [
+    0.00427003507471945,
+    0.0015448578635840562,
+    0.4711328303885484,
+    0.0017768834575140155,
+    0.003490723014029267,
+    0.002697311668162465
+   ],
+   "control": [
+    0.005523495291009851,
+    0.001796209915582423,
+    0.03419904708857203,
+    0.01108569184653802,
+    0.021447042787691634,
+    0.002370874777795327
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F4.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F4_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F5",
+   "pages": [
+    7,
+    8,
+    10,
+    11
+   ],
+   "numbers": [
+    "250",
+    "0.90",
+    "95%",
+    "0.86",
+    "0.94",
+    "0.94",
+    "95%",
+    "0.91",
+    "0.97",
+    "0.88",
+    "95%",
+    "0.84",
+    "0.92",
+    "0.91",
+    "95%",
+    "0.88",
+    "0.95",
+    "129",
+    "51.6%",
+    "96",
+    "38.4%",
+    "8",
+    "3.2%",
+    "17",
+    "6.8%"
+   ],
+   "not_on_cited_pages": [
+    "129",
+    "51.6%",
+    "96",
+    "38.4%",
+    "8",
+    "3.2%",
+    "6.8%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the methods and conclusion of the abstract, GPT-4o achieved an accuracy of 0.90 (95% CI 0.86–0.94), precision of 0.94 (95% CI 0.91–0.97), recall of 0.88 (95% CI 0.84–0.92), ",
+   "tokens": [
+    "129",
+    "51.6%",
+    "96",
+    "38.4%",
+    "8",
+    "3.2%",
+    "6.8%"
+   ],
+   "found": [
+    0.00871716124402391,
+    0.001849446184563575,
+    0.02672481729635747,
+    0.0025720348305078404,
+    0.170274693407492,
+    0.0011600826148790123,
+    0.0007732467903723949
+   ],
+   "control": [
+    0.0062497864571831,
+    0.0018170564521030699,
+    0.020382072911247127,
+    0.0012193076926121141,
+    0.5802189452871936,
+    0.0013021764071601642,
+    0.0014823552309833378
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F5.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F5_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "too short to check by image",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F6",
+   "pages": [
+    7,
+    9,
+    10,
+    11
+   ],
+   "numbers": [
+    "250",
+    "0.95",
+    "95%",
+    "0.93",
+    "0.98",
+    "0.95",
+    "95%",
+    "0.93",
+    "0.98",
+    "0.97",
+    "95%",
+    "0.94",
+    "0.99",
+    "0.96",
+    "95%",
+    "0.93",
+    "0.98",
+    "141",
+    "56.4%",
+    "97",
+    "38.8%",
+    "7",
+    "2.8%",
+    "5",
+    "2.0%"
+   ],
+   "not_on_cited_pages": [
+    "141",
+    "56.4%",
+    "97",
+    "38.8%",
+    "5",
+    "2.0%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the methods and conclusion of the abstract, o1 achieved the highest performance among the three models with an accuracy of 0.95 (95% CI 0.93–0.98), precision of 0.95 (95% CI",
+   "tokens": [
+    "141",
+    "56.4%",
+    "97",
+    "38.8%",
+    "5",
+    "2.0%"
+   ],
+   "found": [
+    0.012216273918095572,
+    0.002151024741329325,
+    0.30072256564535776,
+    0.0011784344821311552,
+    0.4141606426834341,
+    0.0009574458180017289
+   ],
+   "control": [
+    0.008717158195636995,
+    0.0026973116681624624,
+    0.021813977951308024,
+    0.0023051540612903775,
+    0.21311524743086083,
+    0.0017717642612542156
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F6.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F6_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "too short to check by image",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F7",
+   "pages": [
+    7,
+    10,
+    11,
+    16
+   ],
+   "numbers": [
+    "250",
+    "0.90",
+    "95%",
+    "0.86",
+    "0.93",
+    "0.91",
+    "95%",
+    "0.88",
+    "0.95",
+    "0.91",
+    "95%",
+    "0.88",
+    "0.95",
+    "0.91",
+    "95%",
+    "0.88",
+    "0.95",
+    "133",
+    "53.2%",
+    "91",
+    "36.4%",
+    "13",
+    "5.2%",
+    "13",
+    "5.2%"
+   ],
+   "not_on_cited_pages": [
+    "133",
+    "53.2%",
+    "91",
+    "36.4%",
+    "5.2%",
+    "5.2%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the methods, results, and conclusion of the abstract, GPT-3.5 Turbo achieved an accuracy of 0.90 (95% CI 0.86–0.93), precision of 0.91 (95% CI 0.88–0.95), recall of 0.91 (95",
+   "tokens": [
+    "133",
+    "53.2%",
+    "91",
+    "36.4%",
+    "5.2%"
+   ],
+   "found": [
+    0.008137797682952929,
+    0.002748318249952642,
+    0.5115576639608707,
+    0.0011287023938439972,
+    0.004742805785287782
+   ],
+   "control": [
+    0.010350557337090642,
+    0.0024192071976123644,
+    0.048226952626788853,
+    0.002242870012299611,
+    0.00377837086481346
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F7.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F7_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F8",
+   "pages": [
+    7,
+    10,
+    11,
+    16
+   ],
+   "numbers": [
+    "250",
+    "0.94",
+    "95%",
+    "0.91",
+    "0.97",
+    "0.99",
+    "95%",
+    "0.97",
+    "1.00",
+    "0.90",
+    "95%",
+    "0.87",
+    "0.94",
+    "0.94",
+    "95%",
+    "0.91",
+    "0.97",
+    "132",
+    "52.8%",
+    "102",
+    "40.8%",
+    "2",
+    "0.8%",
+    "14",
+    "5.6%"
+   ],
+   "not_on_cited_pages": [
+    "132",
+    "52.8%",
+    "102",
+    "40.8%",
+    "0.8%",
+    "5.6%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the methods, results, and conclusion of the abstract, GPT-4o achieved an accuracy of 0.94 (95% CI 0.91–0.97), precision of 0.99 (95% CI 0.97–1.00), recall of 0.90 (95% CI 0.",
+   "tokens": [
+    "132",
+    "52.8%",
+    "102",
+    "40.8%",
+    "0.8%",
+    "5.6%"
+   ],
+   "found": [
+    0.006303863316000357,
+    0.00217597907865447,
+    0.007030435068477612,
+    0.0009115864086983247,
+    0.004923484160885608,
+    0.0006849251444676274
+   ],
+   "control": [
+    0.006285784029943142,
+    0.0018262521252432082,
+    0.01005867651394491,
+    0.0012149165508570613,
+    0.0032575784887583456,
+    0.0017457629232076465
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F8.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F8_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F9",
+   "pages": [
+    7,
+    10,
+    11,
+    16
+   ],
+   "numbers": [
+    "250",
+    "0.98",
+    "95%",
+    "0.96",
+    "0.99",
+    "0.97",
+    "95%",
+    "0.95",
+    "0.99",
+    "0.98",
+    "95%",
+    "0.96",
+    "1.00",
+    "0.97",
+    "95%",
+    "0.95",
+    "0.99",
+    "142",
+    "56.8%",
+    "101",
+    "40.4%",
+    "3",
+    "1.2%",
+    "4",
+    "1.6%"
+   ],
+   "not_on_cited_pages": [
+    "142",
+    "56.8%",
+    "101",
+    "40.4%",
+    "1.2%",
+    "1.6%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the methods, results, and conclusion of the abstract, o1 achieved the highest F1 score across all models and input rounds at 0.98 (95% CI 0.96–0.99), with accuracy of 0.97 (",
+   "tokens": [
+    "142",
+    "56.8%",
+    "101",
+    "40.4%",
+    "1.2%",
+    "1.6%"
+   ],
+   "found": [
+    0.007618460301485514,
+    0.001643430032185164,
+    0.13323248940704166,
+    0.0008780034720299873,
+    0.0027721843086108843,
+    0.0012741762817183849
+   ],
+   "control": [
+    0.008767248108410683,
+    0.0035669369555956427,
+    0.10760622606177743,
+    0.0019361030985470171,
+    0.003990789463837156,
+    0.0019001421910727644
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F9.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F9_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F10",
+   "pages": [
+    7,
+    10,
+    11,
+    16
+   ],
+   "numbers": [
+    "250",
+    "0.90",
+    "95%",
+    "0.86",
+    "0.93",
+    "0.90",
+    "95%",
+    "0.86",
+    "0.94",
+    "0.92",
+    "95%",
+    "0.89",
+    "0.96",
+    "0.91",
+    "95%",
+    "0.88",
+    "0.95",
+    "135",
+    "54.0%",
+    "89",
+    "35.6%",
+    "15",
+    "6.0%",
+    "11",
+    "4.4%"
+   ],
+   "not_on_cited_pages": [
+    "135",
+    "54.0%",
+    "89",
+    "35.6%",
+    "15",
+    "6.0%",
+    "4.4%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the title and full abstract, GPT-3.5 Turbo achieved an accuracy of 0.90 (95% CI 0.86–0.93), precision of 0.90 (95% CI 0.86–0.94), recall of 0.92 (95% CI 0.89–0.96), and F1 s",
+   "tokens": [
+    "135",
+    "54.0%",
+    "89",
+    "35.6%",
+    "15",
+    "6.0%",
+    "4.4%"
+   ],
+   "found": [
+    0.0503942739062439,
+    0.0013065291901417286,
+    0.511557663960871,
+    0.0015639192700289937,
+    0.03952540388877996,
+    0.002412242789262529,
+    0.000497062396454607
+   ],
+   "control": [
+    0.006676451384449509,
+    0.0013567248626335368,
+    0.02334408971167686,
+    0.0017622068901102551,
+    0.04415513705551901,
+    0.0015298865201921333,
+    0.0003474129176871432
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F10.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F10_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "seen on screenshot",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F11",
+   "pages": [
+    7,
+    10,
+    11,
+    16
+   ],
+   "numbers": [
+    "250",
+    "0.93",
+    "95%",
+    "0.90",
+    "0.96",
+    "0.96",
+    "95%",
+    "0.94",
+    "0.99",
+    "0.91",
+    "95%",
+    "0.88",
+    "0.95",
+    "0.94",
+    "95%",
+    "0.91",
+    "0.97",
+    "133",
+    "53.2%",
+    "99",
+    "39.6%",
+    "5",
+    "2.0%",
+    "13",
+    "5.2%"
+   ],
+   "not_on_cited_pages": [
+    "133",
+    "53.2%",
+    "99",
+    "39.6%",
+    "2.0%",
+    "5.2%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the title and full abstract, GPT-4o achieved an accuracy of 0.93 (95% CI 0.90–0.96), precision of 0.96 (95% CI 0.94–0.99), recall of 0.91 (95% CI 0.88–0.95), and F1 score of",
+   "tokens": [
+    "133",
+    "53.2%",
+    "99",
+    "39.6%",
+    "2.0%",
+    "5.2%"
+   ],
+   "found": [
+    0.008231635339033289,
+    0.002456100758943,
+    0.37551516959814046,
+    0.0021332648497349137,
+    0.003197151308664767,
+    0.000517574626157462
+   ],
+   "control": [
+    0.007152523386940939,
+    0.00327639949122433,
+    0.011472394394503536,
+    0.00199707218780524,
+    0.0033335176109167883,
+    0.0022436777681113193
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F11.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F11_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "F12",
+   "pages": [
+    7,
+    10,
+    11
+   ],
+   "numbers": [
+    "250",
+    "0.97",
+    "95%",
+    "0.95",
+    "0.99",
+    "0.98",
+    "95%",
+    "0.96",
+    "1.00",
+    "0.97",
+    "95%",
+    "0.94",
+    "0.99",
+    "0.97",
+    "95%",
+    "0.95",
+    "0.99",
+    "141",
+    "56.4%",
+    "101",
+    "40.4%",
+    "3",
+    "1.2%",
+    "5",
+    "2.0%"
+   ],
+   "not_on_cited_pages": [
+    "141",
+    "56.4%",
+    "101",
+    "40.4%",
+    "1.2%",
+    "5",
+    "2.0%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On 250 oncology RCTs using the title and full abstract, o1 achieved the highest performance among the three models with an accuracy of 0.97 (95% CI 0.95–0.99), precision of 0.98 (95% CI 0.96–1.00), re",
+   "tokens": [
+    "141",
+    "56.4%",
+    "101",
+    "40.4%",
+    "1.2%",
+    "5",
+    "2.0%"
+   ],
+   "found": [
+    0.010959674692908187,
+    0.001770487543543588,
+    0.13058518456026008,
+    0.00150797117109626,
+    0.003035583055535775,
+    0.6406039704595592,
+    0.0011600830236521795
+   ],
+   "control": [
+    0.010959678516832012,
+    0.002560938850179846,
+    0.02206201669683295,
+    0.00198415434612394,
+    0.003000801399033898,
+    0.46537633283081287,
+    0.0010855619417993395
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/crops/F12.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Koechli-et-al-2026-Large-Language-Models-for-Sup/highlights/F12_merged_p10-11.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "too short to check by image",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+   "id": "F3",
+   "pages": [
+    6
+   ],
+   "numbers": [
+    "0.70",
+    "0.93",
+    "0.37",
+    "0.62",
+    "9",
+    "10",
+    "0.43",
+    "0.00",
+    "0.64",
+    "0.61",
+    "0.82",
+    "0.57",
+    "0.88"
+   ],
+   "not_on_cited_pages": [
+    "10"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "VLMs exhibit strong bias toward SUPPORT, attaining high SUPPORT recall (0.70 to 0.93) and low precision (0.37 to 0.62) in D for 9 of 10 models (DeepSeek recall 0.43), alongside low CONTRADICT recall a",
+   "tokens": [
+    "10"
+   ],
+   "found": [
+    0.1769072181394255
+   ],
+   "control": [
+    0.8329667957416589
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F3.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/highlights/F3_s1_p6.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/highlights/F3_s2_p6.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+   "id": "F10",
+   "pages": [
+    8
+   ],
+   "numbers": [
+    "78.65%",
+    "68.41%",
+    "54.90%",
+    "42.27%"
+   ],
+   "not_on_cited_pages": [
+    "78.65%",
+    "68.41%",
+    "54.90%",
+    "42.27%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On the Basic Visual Understanding diagnostic over Biology figures, Sonnet achieves the highest Exact Match QA accuracy at 78.65%, followed by InternVL3 at 68.41%, GPT-4o at 54.90%, and 4o-mini at 42.2",
+   "tokens": [
+    "78.65%",
+    "68.41%",
+    "54.90%",
+    "42.27%"
+   ],
+   "found": [
+    0.9822109598634944,
+    0.9926603881315109,
+    0.9710878826478594,
+    0.9916255955310802
+   ],
+   "control": [
+    0.22296854991969367,
+    0.002262354388972611,
+    0.010590076749166498,
+    0.01035055733709065
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F10.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/highlights/F10_s1_p8.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/highlights/F10_s2_p8.png"
+   ],
+   "result": [
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  }
+ ]
+}

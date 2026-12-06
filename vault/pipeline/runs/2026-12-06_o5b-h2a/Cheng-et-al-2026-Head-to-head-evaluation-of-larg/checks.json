@@ -1,0 +1,1251 @@
+[
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "In preliminary binary classification across 56 RCTs, DeepSeek-R1 achieved an overall accuracy of 0.836 (95% CI 0.788–0.875), sensitivity of 0.707, specificity of 0.869, PPV of 0.586, NPV of 0.919, F1 score of 0.641, and MCC of 0.539.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9813439554849378,
+    "fidelity": 0.9503464388386333,
+    "numbers_in_source": 0.9881192074098137,
+    "table_cell_matches": 0.9719871307321024,
+    "_tokens": 1256
+   },
+   "liquid": {
+    "relevancy": 0.9352509608089142,
+    "fidelity": 0.9609111111588471,
+    "numbers_in_source": 0.9889143042860625,
+    "table_cell_matches": 0.8745754115542442,
+    "_tokens": 1107
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1426
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.962,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.926
+   },
+   "score": 0.926,
+   "spread": 0.097
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 56 RCTs, the identification of LLM-1 as DeepSeek-R1, and the binary classification setup.",
+   "reason": "Both quoted spans are fully visible, and the preliminary accuracy, confidence interval, and remaining metrics match the reported Overall row."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "In preliminary binary classification across 56 RCTs, ChatGPT-5 achieved an overall accuracy of 0.857 (95% CI 0.811–0.893), sensitivity of 0.776, specificity of 0.878, PPV of 0.625, NPV of 0.938, F1 score of 0.692, and MCC of 0.607.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9806551131886041,
+    "fidelity": 0.9043973616041441,
+    "numbers_in_source": 0.9851337323509564,
+    "table_cell_matches": 0.9735313011290525,
+    "_tokens": 1259
+   },
+   "liquid": {
+    "relevancy": 0.9490496722888966,
+    "fidelity": 0.9638396373080724,
+    "numbers_in_source": 0.9879224340140752,
+    "table_cell_matches": 0.9501560467526153,
+    "_tokens": 1107
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1420
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.916,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.916,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 56 RCTs, the binary classification setup, the identification of LLM-2 as ChatGPT-5, and the table column headers.",
+   "reason": "Both quoted spans are fully visible, and the preliminary LLM-2 accuracy and confidence interval agree with the Overall row, which contains all the reported metric values in order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "After post-hoc chain-of-thought prompt optimization across 56 RCTs, DeepSeek-R1 achieved binary accuracy of 0.868 (95% CI 0.823–0.903), sensitivity of 0.707, specificity of 0.910, PPV of 0.672, NPV of 0.922, F1 score of 0.689, and MCC of 0.606.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9887244680455395,
+    "fidelity": 0.9743863234454739,
+    "numbers_in_source": 0.9903309160104513,
+    "table_cell_matches": 0.9427429987434307,
+    "_tokens": 1296
+   },
+   "liquid": {
+    "relevancy": 0.9278885748103414,
+    "fidelity": 0.9419087262401264,
+    "numbers_in_source": 0.9873580939685698,
+    "table_cell_matches": 0.8890181042028081,
+    "_tokens": 1149
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1472
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.921,
+   "spread": 0.062
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 56 RCTs, the use of chain-of-thought prompt optimization, and the identification of LLM-1 as DeepSeek-R1.",
+   "reason": "The highlighted text reports an increase in LLM-1 accuracy to 86.8% (95% CI 82.3%–90.3%), and the highlighted Overall row matches all reported metric values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "After post-hoc chain-of-thought prompt optimization across 56 RCTs, ChatGPT-5 achieved binary accuracy of 0.893 (95% CI 0.851–0.924), sensitivity of 0.724, specificity of 0.937, PPV of 0.750, NPV of 0.929, F1 score of 0.737, and MCC of 0.670, outperforming DeepSeek-R1 overall.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9747749334057901,
+    "fidelity": 0.5276954124585992,
+    "numbers_in_source": 0.9405522655404935,
+    "table_cell_matches": 0.9057062820124505,
+    "_tokens": 1308
+   },
+   "liquid": {
+    "relevancy": 0.9180379301353274,
+    "fidelity": 0.7253221095236229,
+    "numbers_in_source": 0.9595874911224447,
+    "table_cell_matches": 0.9009572970700096,
+    "_tokens": 1158
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.7310585786300049,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1475
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.661,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.904
+   },
+   "score": 0.661,
+   "spread": 0.203
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 56-RCT sample size, the chain-of-thought prompt optimization, the mapping of LLM-1 and LLM-2 to DeepSeek-R1 and ChatGPT-5, and the table column headers.",
+   "reason": "Both quoted spans are visible, all seven metrics and the accuracy confidence interval match the Overall row, and the text reports higher post-hoc accuracy for LLM-2 than for LLM-1 (89.3% vs. 86.8%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "In preliminary ternary RoB-2 classification across 56 RCTs, DeepSeek-R1 achieved an overall accuracy of 0.829, MCC of 0.535, Cohen's kappa of 0.531, and ICC of 0.556 (95% CI 0.470–0.632) against human ratings.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9814978318664238,
+    "fidelity": 0.9738583213609486,
+    "numbers_in_source": 0.9934677664402528,
+    "table_cell_matches": 0.9593598038090582,
+    "_tokens": 1019
+   },
+   "liquid": {
+    "relevancy": 0.944991690854386,
+    "fidelity": 0.9528232399335145,
+    "numbers_in_source": 0.9883957703309436,
+    "table_cell_matches": 0.9231077211580132,
+    "_tokens": 900
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1194
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.97,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.943
+   },
+   "score": 0.943,
+   "spread": 0.039
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 56 RCTs, the preliminary ternary RoB-2 analysis label, the identification of LLM-1 as DeepSeek-R1, the human-rating comparator, and the table headers.",
+   "reason": "The full highlighted LLM-1 row matches the quote and shows all six reported metric and confidence-interval values, with no directional claim contradicted by the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "In preliminary ternary RoB-2 classification across 56 RCTs, ChatGPT-5 achieved an overall accuracy of 0.839, MCC of 0.570, Cohen's kappa of 0.563, and ICC of 0.632 (95% CI 0.556–0.697) against human ratings.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9806255923964919,
+    "fidelity": 0.9470140164207179,
+    "numbers_in_source": 0.9897841592014457,
+    "table_cell_matches": 0.9539141799422766,
+    "_tokens": 1022
+   },
+   "liquid": {
+    "relevancy": 0.9512396636202057,
+    "fidelity": 0.9512396636202057,
+    "numbers_in_source": 0.9828068698468994,
+    "table_cell_matches": 0.9255334083483534,
+    "_tokens": 900
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1188
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.971,
+    "fidelity": 0.952,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.937,
+   "spread": 0.029
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 56-RCT sample size, the preliminary ternary RoB-2 analysis label, the identification of LLM-2 as ChatGPT-5, and the human-rating comparator.",
+   "reason": "The highlighted LLM-2 row matches the full quote and shows all four reported metrics and both confidence-interval bounds in the expected order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "After post-hoc chain-of-thought prompt optimization across 56 RCTs, DeepSeek-R1 improved in ternary classification to an accuracy of 0.857, MCC of 0.586, Cohen's kappa of 0.585, and ICC of 0.622 (95% CI 0.545–0.689) against human ratings.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9843709049709151,
+    "fidelity": 0.9664810676135058,
+    "numbers_in_source": 0.9888060725119059,
+    "table_cell_matches": 0.9648533749220154,
+    "_tokens": 1105
+   },
+   "liquid": {
+    "relevancy": 0.9461812043890735,
+    "fidelity": 0.9449916725163064,
+    "numbers_in_source": 0.9867677375915495,
+    "table_cell_matches": 0.9419087648454394,
+    "_tokens": 986
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1285
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.959,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.05
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 56 RCTs, the chain-of-thought prompt optimization, the identification of LLM-1 as DeepSeek-R1, and the use of human ratings as the comparator.",
+   "reason": "The highlighted text reports that LLM-1’s ternary accuracy rose from 82.9% to 85.7%, and the LLM-1 row matches the reported post-hoc accuracy, MCC, kappa, ICC, and confidence interval."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "After post-hoc chain-of-thought prompt optimization across 56 RCTs, ChatGPT-5 improved in ternary classification to an accuracy of 0.875, MCC of 0.625, Cohen's kappa of 0.624, and ICC of 0.689 (95% CI 0.622–0.746) against human ratings, outperforming DeepSeek-R1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9761223198428483,
+    "fidelity": 0.482280049238843,
+    "numbers_in_source": 0.9739704736840201,
+    "table_cell_matches": 0.9611752140872408,
+    "_tokens": 1114
+   },
+   "liquid": {
+    "relevancy": 0.9286581894219048,
+    "fidelity": 0.49422039587922384,
+    "numbers_in_source": 0.9144907569919662,
+    "table_cell_matches": 0.9263261869667495,
+    "_tokens": 985
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.7310585786300049,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1283
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.569,
+    "numbers_in_source": 0.938,
+    "table_cell_matches": 0.945
+   },
+   "score": 0.569,
+   "spread": 0.249
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 56 RCTs, the chain-of-thought prompt optimization, the mapping of LLM-1 and LLM-2 to the named models, and the exact preliminary and comparator scores.",
+   "reason": "Both quoted spans and all table values cited from the crop match, and the text reports improved post-hoc ternary agreement and better overall predictive accuracy for LLM-2 than for LLM-1."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the table's column headers, so it cannot confirm that 0.875 is accuracy and 0.625 is MCC; they are inferred from position and the footnote. It also does not show that LLM-2 is ChatGPT-5 and LLM-1 is DeepSeek-R1, that the sample is 56 RCTs, or that the optimization was chain-of-thought prompting.",
+   "reason": "Both highlighted spans match the quotes, and Kappa=0.624 and ICC=0.689 (95% CI 0.622–0.746) appear exactly in the text and in the LLM-2 row. The text says both kappa and ICC improved post-hoc and that LLM-2 consistently outperformed LLM-1, which supports the direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Pooled inter-model binary agreement between DeepSeek-R1 and ChatGPT-5 improved from Cohen's kappa 0.547 (p=0.000, moderate agreement; TN 185, FP 25, FN 23, TP 47) in preliminary analysis to 0.601 (p=0.000, substantial agreement; TN 203, FP 16, FN 21, TP 40) after post-hoc chain-of-thought optimization.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9706105125460476,
+    "fidelity": 0.957060500761588,
+    "numbers_in_source": 0.9716934679404807,
+    "table_cell_matches": 0.9167628923964961,
+    "_tokens": 1192
+   },
+   "liquid": {
+    "relevancy": 0.8707216665862464,
+    "fidelity": 0.9586813465078765,
+    "numbers_in_source": 0.9848286672952424,
+    "table_cell_matches": 0.8934987962820832,
+    "_tokens": 1052
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1368
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.952,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.901
+   },
+   "score": 0.901,
+   "spread": 0.113
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model names and the use of chain-of-thought optimization are not shown.",
+   "reason": "The highlighted sentence and both Overall rows match the quoted spans and reported values, showing pooled kappa rising from 0.547 (moderate) to 0.601 (substantial)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Across 56 RCTs, most LLM RoB-2 assessments completed within 60 seconds, saving an average of 954.4 seconds per RCT for DeepSeek-R1 and 956.1 seconds per RCT for ChatGPT-5 (approximately 16 minutes) compared with two medically trained human evaluators.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9733665863076258,
+    "fidelity": 0.9113411171086919,
+    "numbers_in_source": 0.986203156374681,
+    "table_cell_matches": 0.9581207835948465,
+    "_tokens": 925
+   },
+   "liquid": {
+    "relevancy": 0.9431609156332196,
+    "fidelity": 0.9009573285492414,
+    "numbers_in_source": 0.9744519142161884,
+    "table_cell_matches": 0.9050075313090733,
+    "_tokens": 847
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1097
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.917,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.894
+   },
+   "score": 0.894,
+   "spread": 0.141
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": false,
+   "quote_matches": false,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Figure 4B’s quoted average savings (954.4 and 956.1 seconds), the model names and their mapping to LLM_1 and LLM_2, the sample of 56 RCTs, and the number and training of the human evaluators.",
+   "reason": "The highlighted text matches the first quoted span and supports the 60-second threshold and approximately 16-minute savings over manual assessment, but the second quoted span from Figure 4B is not visible."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Excluding six RCTs persistently classified as high risk of bias across three original systematic reviews (Studies 1, 2, and 4) in post-hoc meta-reanalysis neither reversed nor substantially altered the original pooled findings.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9935110756565959,
+    "fidelity": 0.8620645496473918,
+    "numbers_in_source": 0.9025486379780434,
+    "_tokens": 594
+   },
+   "liquid": {
+    "relevancy": 0.9528232399335145,
+    "fidelity": 0.9323938998214539,
+    "numbers_in_source": 0.9425380333637216,
+    "_tokens": 530
+   },
+   "baseten": {
+    "relevancy": 0.995929862284104,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9149009549929797,
+    "_tokens": 751
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.981,
+    "fidelity": 0.923,
+    "numbers_in_source": 0.92
+   },
+   "score": 0.92,
+   "spread": 0.112
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The review identifiers (Studies 1, 2, and 4) and whether the high-risk classifications were persistent.",
+   "reason": "Both quoted spans are fully visible and match, confirming that six high-risk RCTs from three reviews were excluded and that the exclusion neither reversed nor substantially altered the original findings."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "In Study 1 post-hoc meta-reanalysis after excluding LLM-1 high-risk RCTs (Ansund 2021, Hojan 2020, Ma 2018), random-effects pooled mean difference was 0.81 (95% CI -0.53 to 2.15; I² 56.2%, p=0.0195; N 315 vs 300) for LVEF and 0.46 (95% CI -1.15 to 2.07; I² 83.4%, p<0.0001; N 229 vs 218) for GLS.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.27272803216278785,
+    "fidelity": 0.9040129158031724,
+    "numbers_in_source": 0.970191761551398,
+    "table_cell_matches": 0.7874027728858831,
+    "_tokens": 1307
+   },
+   "liquid": {
+    "relevancy": 0.43676198558162,
+    "fidelity": 0.8329668448243026,
+    "numbers_in_source": 0.9135825304317968,
+    "table_cell_matches": 0.7455569054728153,
+    "_tokens": 1151
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1468
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.393,
+    "fidelity": 0.881,
+    "numbers_in_source": 0.9,
+    "table_cell_matches": 0.755
+   },
+   "score": 0.393,
+   "spread": 0.196
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "Figure S12A and S12B results: pooled mean differences, confidence intervals, heterogeneity statistics, and group sizes; the post-hoc exclusion of the three high-risk RCTs.",
+   "reason": "The highlighted caption matches the full quote, but neither figure panel is visible, so the numerical results and effect directions cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "After exclusion, all four random-effects confidence intervals crossed the null.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3571789834646123,
+    "fidelity": 0.721675975553572,
+    "numbers_in_source": 0.8159349105340542,
+    "table_cell_matches": 0.6408180663463983,
+    "_tokens": 805
+   },
+   "liquid": {
+    "relevancy": 0.27467782019308734,
+    "fidelity": 0.8988750965428836,
+    "numbers_in_source": 0.6919349466462974,
+    "table_cell_matches": 0.7230130779686815,
+    "_tokens": 728
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.7772998611746911,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1003
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.367,
+    "fidelity": 0.858,
+    "numbers_in_source": 0.762,
+    "table_cell_matches": 0.706
+   },
+   "score": 0.367,
+   "spread": 0.231
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "In Study 4 post-hoc meta-reanalysis after excluding Oldroyd 2006, random-effects risk ratio was 0.93 (95% CI 0.83 to 1.04; I² 18.9%, p=0.2695; overall p=0.2012) for all-cause mortality and 0.98 (95% CI 0.66 to 1.45; I² 52.3%, p=0.0985; overall p=0.8888) for cardiovascular mortality.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.15293303663932029,
+    "fidelity": 0.8748026532758335,
+    "numbers_in_source": 0.9657104111576671,
+    "table_cell_matches": 0.6000167125607009,
+    "_tokens": 1220
+   },
+   "liquid": {
+    "relevancy": 0.37551533505200274,
+    "fidelity": 0.8945938446106848,
+    "numbers_in_source": 0.9774336319307262,
+    "table_cell_matches": 0.7982845465228723,
+    "_tokens": 1088
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1400
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.292,
+    "fidelity": 0.913,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.768
+   },
+   "score": 0.292,
+   "spread": 0.305
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "Exclusion of Oldroyd 2006 and the results for both mortality outcomes: pooled risk ratios, confidence intervals, heterogeneity statistics, and overall-effect p-values.",
+   "reason": "The full highlighted caption matches the quote, but the crop does not show panels S14A and S14B, so the numerical results, direction, and statistical significance cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Post-hoc chain-of-thought prompting drove all binary accuracy gains exclusively in Domain 2, raising DeepSeek-R1 accuracy from 0.696 to 0.857 (specificity 0.694 to 0.944, NPV 0.806 to 0.850, MCC 0.380 to 0.684) and ChatGPT-5 accuracy from 0.643 to 0.821 (specificity 0.528 to 0.889, MCC 0.371 to 0.604, while sensitivity fell 0.850 to 0.700 and NPV fell 0.864 to 0.842).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.934724055230326,
+    "fidelity": 0.937028939888868,
+    "numbers_in_source": 0.9806624209358418,
+    "table_cell_matches": 0.9581320707615031,
+    "_tokens": 1944
+   },
+   "liquid": {
+    "relevancy": 0.8423953622701124,
+    "fidelity": 0.8640749698282354,
+    "numbers_in_source": 0.971729967271456,
+    "table_cell_matches": 0.8557212776186147,
+    "_tokens": 1727
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 2100
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.89,
+    "fidelity": 0.898,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.89,
+   "spread": 0.102
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the models by name, establish the prompting method or its causal role, or show all domains for both models to confirm that accuracy gains were exclusive to Domain 2.",
+   "reason": "All four highlighted Domain 2 rows are fully visible and match the quoted values, and the reported increases and decreases agree with the before-and-after comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "Across individual RoB-2 domains post-hoc, DeepSeek-R1 ranged from lowest accuracy in Domain 3 (accuracy 0.750, MCC 0.358) to highest in Domain 5 (accuracy 0.929, MCC 0.793) and Domain 4 (accuracy 0.929, MCC 0.639), whereas ChatGPT-5 ranged from Domain 2 (accuracy 0.821, MCC 0.604) to Domain 4 (accuracy 0.946, MCC 0.734).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9245262812805102,
+    "fidelity": 0.31262324801786273,
+    "numbers_in_source": 0.43133878446297047,
+    "table_cell_matches": 0.5246710538494196,
+    "_tokens": 1556
+   },
+   "liquid": {
+    "relevancy": 0.9345474112763977,
+    "fidelity": 0.9050075313090733,
+    "numbers_in_source": 0.9425380524700305,
+    "table_cell_matches": 0.837736313367815,
+    "_tokens": 1376
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1733
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.941,
+    "fidelity": 0.717,
+    "numbers_in_source": 0.775,
+    "table_cell_matches": 0.77
+   },
+   "score": 0.717,
+   "spread": 0.62
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "fail",
+   "unseen": "The model-name mapping, the post-hoc analysis label, and the group heading for the bottom highlighted Domain 2 row.",
+   "reason": "The Domain 2 row under the visible LLM-2 heading reports accuracy 0.643 and MCC 0.371, not 0.821 and 0.604, so the stated ChatGPT-5 range is not supported."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "Across individual systematic reviews, post-hoc binary accuracy peaked in Study 3 (DeepSeek-R1 0.933, MCC 0.760; ChatGPT-5 0.967, MCC 0.894) but declined in Study 5 compared with preliminary analysis for both DeepSeek-R1 (accuracy 0.900 to 0.860, sensitivity 0.625 to 0.375, MCC 0.610 to 0.400) and ChatGPT-5 (accuracy 0.880 to 0.840, sensitivity 0.500 to 0.250, MCC 0.510 to 0.273).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9507947100713969,
+    "fidelity": 0.9598029553642143,
+    "numbers_in_source": 0.9827490110114048,
+    "table_cell_matches": 0.9601558615574564,
+    "_tokens": 1984
+   },
+   "liquid": {
+    "relevancy": 0.9189035406638009,
+    "fidelity": 0.953340150825719,
+    "numbers_in_source": 0.978431333649634,
+    "table_cell_matches": 0.8999209937750798,
+    "_tokens": 1745
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 2150
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.943,
+    "fidelity": 0.949,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.925,
+   "spread": 0.06
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model-name mappings, analysis-phase headings, and post-hoc Study 1 and Study 2 rows for DeepSeek-R1 are not shown.",
+   "reason": "All six highlighted rows match the quoted values, and the visible comparisons support Study 3’s higher post-hoc accuracy and the Study 5 declines in accuracy, sensitivity, and MCC for both models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "In post-hoc ternary classification, both models accurately identified Low-risk domains (DeepSeek-R1 precision 0.922, recall 0.910, F1 0.916; ChatGPT-5 precision 0.929, recall 0.937, F1 0.933) but showed weaker performance for Some concern (F1 0.648 and 0.667) and low recall for High risk (DeepSeek-R1 precision 0.800, recall 0.444, F1 0.571; ChatGPT-5 precision 1.000, recall 0.333, F1 0.500).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9793277605143459,
+    "fidelity": 0.9823247641575394,
+    "numbers_in_source": 0.9934518261278258,
+    "table_cell_matches": 0.9918042797857631,
+    "_tokens": 1719
+   },
+   "liquid": {
+    "relevancy": 0.9197607823689589,
+    "fidelity": 0.9626113366499682,
+    "numbers_in_source": 0.9876434407423442,
+    "table_cell_matches": 0.933118962856365,
+    "_tokens": 1529
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1892
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.95
+   },
+   "score": 0.95,
+   "spread": 0.068
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": false,
+   "quote_matches": false,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The LLM-2 High risk row and the mapping of the LLM labels to DeepSeek-R1 and ChatGPT-5.",
+   "reason": "The crop ends after the LLM-2 Some concern row, so the separate High risk values at the top cannot be attributed to LLM-2, although the visible rows support the reported performance pattern."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "Inter-model binary Cohen's kappa improved in Domain 2 from 0.267 (p=0.035) to 0.578 (p=0.000) while remaining unchanged in Domains 1 (0.517), 3 (0.367), 4 (0.638), and 5 (0.894); across individual studies post-hoc, kappa ranged from 0.390 (p=0.005, down from 0.735 preliminary) in Study 5 to 0.889 (p=0.000) in Study 3.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9104523723199281,
+    "fidelity": 0.5659524721282432,
+    "numbers_in_source": 0.8356067183455599,
+    "table_cell_matches": 0.5922744605531608,
+    "_tokens": 1510
+   },
+   "liquid": {
+    "relevancy": 0.852843267318609,
+    "fidelity": 0.8329668448243025,
+    "numbers_in_source": 0.9595874774420711,
+    "table_cell_matches": 0.8843732243620888,
+    "_tokens": 1365
+   },
+   "baseten": {
+    "relevancy": 0.9399133498259924,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1693
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.901,
+    "fidelity": 0.75,
+    "numbers_in_source": 0.903,
+    "table_cell_matches": 0.751
+   },
+   "score": 0.75,
+   "spread": 0.292
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Domain 1 kappa (0.517), the preliminary values needed to verify that Domains 1, 3, 4, and 5 were unchanged, and Study 5's preliminary kappa (0.735).",
+   "reason": "All quoted spans are visible and match, and the displayed rows support the Domain 2 increase from 0.267 to 0.578 and the post-hoc study range from 0.390 in Study 5 to 0.889 in Study 3, with the cited p-values as printed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "Confusion matrices showed post-hoc prompting reduced Low-risk domains misclassified as Some concern from 27 to 19 for DeepSeek-R1 (correct Low-risk rising from 193 to 202) and from 27 to 14 for ChatGPT-5 (correct Low-risk rising from 195 to 208), while High-risk true positives were 5 vs 4 for DeepSeek-R1 and 3 vs 3 for ChatGPT-5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.93890397625805,
+    "fidelity": 0.8709925575716505,
+    "numbers_in_source": 0.9912708378362382,
+    "table_cell_matches": 0.7299412816610551,
+    "_tokens": 1094
+   },
+   "liquid": {
+    "relevancy": 0.8408545022433531,
+    "fidelity": 0.9278885748103414,
+    "numbers_in_source": 0.9755781495049691,
+    "table_cell_matches": 0.8807794482542798,
+    "_tokens": 1015
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1271
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.901,
+    "fidelity": 0.901,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.803
+   },
+   "score": 0.803,
+   "spread": 0.151
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "The confusion-matrix counts for both models, including Low-risk misclassifications, correct Low-risk predictions, and High-risk true positives.",
+   "reason": "The crop shows the full quoted text and supports a general reduction in higher-risk ratings, but it does not show the Figure 2 matrices needed to verify the counts or model-specific comparisons."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F21",
+  "tier": "secondary",
+  "statement": "Across the 56 individual RCTs, manual RoB-2 evaluation times ranged from 5 min (Foulkes 2023) to 30 min (Zotcheva 2022), while LLM processing times ranged from 14.8 s (Ma 2018) to 112.9 s (ThailandDPP 2019) for DeepSeek-R1 and from 8.6 s (Agrawal 2024) to 99.3 s (DaQingDPOS 2021) for ChatGPT-5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9231286103930442,
+    "fidelity": 0.8876323944182088,
+    "numbers_in_source": 0.8955749526267633,
+    "table_cell_matches": 0.8386326613525342,
+    "_tokens": 1237
+   },
+   "liquid": {
+    "relevancy": 0.7668576238243066,
+    "fidelity": 0.9373195613309968,
+    "numbers_in_source": 0.9683752014864333,
+    "table_cell_matches": 0.7299040527472771,
+    "_tokens": 1082
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 1403
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.887,
+    "fidelity": 0.913,
+    "numbers_in_source": 0.929,
+    "table_cell_matches": 0.72
+   },
+   "score": 0.72,
+   "spread": 0.246
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The complete set of 56 RCTs and the column headers identifying the timing methods are not shown, so the extrema cannot be independently checked across all 56 rows.",
+   "reason": "All six highlighted rows are fully visible and match the quoted values and the lower and upper endpoints for their respective timing columns among the rows shown."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "id": "F22",
+  "tier": "tertiary",
+  "statement": "The evaluation corpus comprised 56 RCTs drawn from five systematic reviews published in Q1 journals (2022–2025): Study 1 (13 RCTs), Study 2 (16 RCTs), Study 3 (6 RCTs; original human inter-rater Cohen's kappa 0.91), Study 4 (11 RCTs), and Study 5 (10 RCTs).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6108146745991069,
+    "fidelity": 0.6321511071409344,
+    "numbers_in_source": 0.9112067176110482,
+    "table_cell_matches": 0.40690294253667775,
+    "_tokens": 918
+   },
+   "liquid": {
+    "relevancy": 0.5173326368896569,
+    "fidelity": 0.29108946384592277,
+    "numbers_in_source": 0.6667635159354565,
+    "table_cell_matches": 0.6244847476749321,
+    "_tokens": 844
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.7772998611746911,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 1088
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.602,
+    "fidelity": 0.592,
+    "numbers_in_source": 0.785,
+    "table_cell_matches": 0.541
+   },
+   "score": 0.541,
+   "spread": 0.561
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The journals’ Q1 status, the 2022–2025 publication range, the per-review RCT counts (13, 16, 6, 11, and 10), and the explicit identification of 0.91 as Study 3’s original human inter-rater Cohen’s kappa.",
+   "reason": "Both highlighted spans match the supplied quotes and show five reviews, 56 RCTs, and an agreement value of 0.91 described as high."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The per-study RCT counts (13, 16, 6, 11, 10), the Q1 journal status and the 2022–2025 dates are not in the crop. The table row's study label is also cut off (only 'and Meta-Analysis' with superscript 3 is visible), so the crop does not confirm that the 0.91 kappa belongs to Study 3.",
+   "reason": "Both highlighted spans match the quotes, and the crop shows five reviews, 56 RCTs and a 0.91 agreement described as high; the remaining details sit in Table S4 or elsewhere in the paper."
+  },
+  "final": "pass"
+ }
+]

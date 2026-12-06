@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 119-question count, the CoT setting, the column headers (including the 95% confidence level and per-article units), and the hand-crafted prompt comparator.",
+      "reason": "The highlighted row contains the complete quote and all reported row values; the comparison with the hand-crafted prompt is outside the crop."
+    }
+  ]
+}

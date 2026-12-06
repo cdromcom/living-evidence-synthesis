@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Figure 5's individual task, problem, and method accuracy values are not shown.",
+      "reason": "All three quoted spans are visible and match, and the crop confirms higher accuracy on negatives than on positives and that all 61 pairs missed by all 18 LLMs were false negatives."
+    }
+  ]
+}

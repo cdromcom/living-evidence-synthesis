@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "high-risk", "page": 7, "quote_start": "Third, the use of a single expert reviewer", "quote_end": "standard introduces an element of subjectivity.", "locator": "Discussion, Limitations of the study", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "high-risk", "page": 3, "quote_start": "Prompt flag to deactivate all DeepThink modules", "quote_end": "Prompt flag to deactivate all DeepThink modules", "locator": "Materials and methods, Table 1", "confidence": "medium"},
+{"signal": "external-validity", "rating": "high-risk", "page": 7, "quote_start": "First, the relatively small, field-specific sample of 13 RCTs", "quote_end": "heterogeneity of reporting practices across medical disciplines.", "locator": "Discussion, Limitations of the study", "confidence": "high"},
+{"signal": "statistical-rigor", "rating": "high-risk", "page": 3, "quote_start": "Analyses were descriptive. For each JBI domain across", "quote_end": "percentage agreement relative to the expert reviewer (R1).", "locator": "Materials and methods, Statistical analyses", "confidence": "high"},
+{"signal": "reproducibility", "rating": "some-concerns", "page": 3, "quote_start": "The specific prompt issued to each model was:", "quote_end": "for RoB in randomized controlled trials.”", "locator": "Materials and methods, AI-based risk assessments", "confidence": "medium"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 4, "quote_start": "Table 3 presents the deviations of CGPT, DS, and R2", "quote_end": "which was treated as the reference standard.", "locator": "Results, Deviation from expert reviewer", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "addressed", "page": 2, "quote_start": "Two independent human reviewers conducted the assessments: 1 experienced", "quote_end": "(R2) with fewer than 20 completed peer reviews.", "locator": "Materials and methods, Reviewers", "confidence": "medium"},
+{"signal": "train-dev-test", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Not reported", "confidence": "medium"},
+{"signal": "ablation-experiments", "rating": "not-addressed", "page": 7, "quote_start": "In addition, only a single standardized prompt was used", "quote_end": "to instruct the AI models.", "locator": "Discussion, Limitations of the study", "confidence": "medium"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Not reported", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "not-addressed", "page": 3, "quote_start": "Both Pearson’s correlation coefficients (r) and Kendall’s tau", "quote_end": "quantify the strength of association between raters.", "locator": "Materials and methods, Statistical analyses", "confidence": "high"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Not reported", "confidence": "medium"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Not reported", "confidence": "medium"},
+{"signal": "statistical-power", "rating": "not-justified", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Not reported", "confidence": "high"},
+{"signal": "effect-size", "rating": "partial", "page": 4, "quote_start": "Overall, the mean deviation between CGPT and R1", "quote_end": "between CGPT and R1 was 17.8%.", "locator": "Results, Deviation from expert reviewer, Table 3", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": 1, "quote_start": "none", "quote_end": "", "locator": "Not reported", "confidence": "high"},
+{"signal": "spin", "rating": "not-addressed", "page": 1, "quote_start": "AI can reliably support the automation of objective components", "quote_end": "limited in handling interpretive, context-dependent judgements.", "locator": "Abstract, Conclusions", "confidence": "low"},
+{"signal": "study-type", "rating": "exploratory", "page": 5, "quote_start": "However, as the present study did not pre-specify a primary outcome,", "quote_end": "across the included trials – was adopted.", "locator": "Discussion", "confidence": "high"}
+]}
+```

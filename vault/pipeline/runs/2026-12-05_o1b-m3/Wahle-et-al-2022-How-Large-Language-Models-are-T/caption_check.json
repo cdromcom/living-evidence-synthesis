@@ -1,0 +1,117 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Example of generating paraphrased plagiarism with few-shot learning. As input the model receives a",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/caption_crops/table2.png",
+   "page": 4,
+   "body": "Table 2: Example of generating paraphrased plagiarism with few-shot learning. As input the model receives a prompt and human paraphrase example pairs . After inserting the to-be-paraphrased sentence , the model then generates a paraphrased version as the output.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "decision": "not tested (only one table)"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Paraphrasing similarity scores for a sample of the dataset with different model sizes of GPT-3 and T5.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/caption_crops/figure1.png",
+   "page": 5,
+   "body": "Figure 1: Paraphrasing similarity scores for a sample of the dataset with different model sizes of GPT-3 and T5.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Distribution of age by gender of participants.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/caption_crops/figure2.png",
+   "page": 11,
+   "body": "0 10 20 30 Female Male Figure 2: Distribution of age by gender of participants.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Distribution of first languages of participants.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/caption_crops/figure3.png",
+   "page": 12,
+   "body": "English Chinese Spanish Arabic Russian Vietnamese 0 20 40 60 Figure 3: Distribution of first languages of participants.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [
+  "table"
+ ],
+ "summary": {
+  "items": 9,
+  "tested": 3,
+  "matches": 3,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Table 3",
+   "Table 4",
+   "Table 5",
+   "Table 6"
+  ]
+ }
+}

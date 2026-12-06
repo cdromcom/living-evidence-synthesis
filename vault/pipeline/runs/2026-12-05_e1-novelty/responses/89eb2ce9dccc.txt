@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Figure 9 itself is not shown; its results are reported in the highlighted text.",
+      "reason": "All three quoted spans are visible and match, and the highlighted text confirms the annotation counts, inter-rater agreement, and GPT-5’s best reported accuracy (0.89) and macro F1 (0.84) with the context prompt."
+    }
+  ]
+}

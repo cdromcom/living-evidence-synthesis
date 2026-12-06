@@ -1,0 +1,17 @@
+```json
+{"adjudications": [
+{"id": "F12", "verdict": "A", "fields": [
+{"field": "numbers/metrics sentence-level alpha (001-005, 006-019, 020-030)", "a": "0.566 / 0.619 / 0.662", "b": "0.566 / 0.619 / 0.662", "correct": "0.566 / 0.619 / 0.662", "pdf_page": 9, "table_or_figure": "Table 2", "row": "Sentence-level (Krippendorff's α, MASI distance)", "column": "001-005 / 006-019 / 020-030", "span": "Sentence-level Krippendorff’s α (MASI distance) 0.566 0.619 0.662"},
+{"field": "numbers: trials/publications in IAA", "a": "30 trials, 60 publications", "b": "30 trials, 60 publications", "correct": "30 trials, 60 publications", "pdf_page": 9, "table_or_figure": "Table 2 caption", "row": "Caption", "column": "", "span": "30 trials (60 publications) are included in IAA calculation."}],
+"reason": "Both readers give the same sentence-level values and the same page, 9. B's additional stage sizes of 5, 14 and 11 trials are also in the text on that page, so there is no substantive conflict. A's '4 experts' detail is not in this excerpt."},
+{"id": "F17", "verdict": "B", "fields": [
+{"field": "numbers[6,000 citations].pdf_page", "a": "3", "b": "4", "correct": "4 (Figure 1 'N = 6,000'); the text on page 3 also says 'yielding 6000 citations'", "pdf_page": 4, "table_or_figure": "Figure 1", "row": "Randomly selected 500 articles from each year", "column": "", "span": "Randomly selected 500 articles from each year N = 6,000"},
+{"field": "numbers[500 per year].pdf_page", "a": "3", "b": "4", "correct": "4 for the Figure 1 box; the sentence in the text is on page 3", "pdf_page": 4, "table_or_figure": "Figure 1", "row": "Randomly selected 500 articles from each year", "column": "", "span": "Randomly selected 500 articles from each year"},
+{"field": "numbers[108,713 and 80,896]", "a": "page 4", "b": "page 4", "correct": "108,713 and 80,896, both on page 4", "pdf_page": 4, "table_or_figure": "Figure 1", "row": "Top box / right box", "column": "", "span": "N = 108,713 ... Articles excluded without a ClinicalTrials.gov identifier N = 80,896"}],
+"reason": "The values agree. B's locators match the labelled source, since Figure 1 is on page 4. A cites Figure 1 but gives page 3 for the 500 and 6,000 figures, which is the text page, not the figure page. The 100 pairs and the dates are on page 3, as both readers say."},
+{"id": "F19", "verdict": "A", "fields": [
+{"field": "thresholds for most and least reported items", "a": ">97% / <4%", "b": ">97% / <4%", "correct": ">97% / <4%", "pdf_page": 8, "table_or_figure": "Text, Article-level dataset", "row": "", "column": "", "span": "all reported in more than 97% of the articles. ... reported in fewer than 4% of relevant articles."},
+{"field": "mean item presence", "a": "not given", "b": "61.8% SPIRIT / 75.6% CONSORT", "correct": "61.8% SPIRIT items in protocols; 75.6% CONSORT items in results", "pdf_page": 8, "table_or_figure": "Text, Article-level dataset", "row": "", "column": "", "span": "On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers."}],
+"reason": "Both readers agree on the thresholds and on page 8. The seven most-reported and three least-reported items are listed correctly in A, and B's extra percentages are also correct on page 8."}
+]}
+```

@@ -1,0 +1,1126 @@
+[
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F1",
+  "tier": "secondary",
+  "statement": "The two blinded LLM judges (Fable 5 and Opus 5) achieved 94.4% agreement (Cohen's kappa 0.93) on the original trial manuscripts and 95.3 to 97.9% agreement (Cohen's kappa 0.94 to 0.97) on the 2026 trials across 1,796 total reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9521685777259509,
+    "fidelity": 0.9323594848987729,
+    "numbers_in_source": 0.984866173283557,
+    "_tokens": 913
+   },
+   "liquid": {
+    "relevancy": 0.8855500117862375,
+    "fidelity": 0.9449917091924597,
+    "numbers_in_source": 0.9802989580472213,
+    "_tokens": 816
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 1062
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.934,
+    "numbers_in_source": 0.968
+   },
+   "score": 0.93,
+   "spread": 0.067
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both highlighted spans are fully visible and match the supplied quotes, and the crop confirms the total review count and the agreement percentages and Cohen’s κ values for each trial group."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F2",
+  "tier": "secondary",
+  "statement": "Independent judges from two other developers (Kimi K3 and GPT-6.1 Sol) scoring 405 reviews produced nearly identical model rankings to the original judges (Spearman rho = 0.992 to 0.996).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8614360177904813,
+    "fidelity": 0.9855745636075306,
+    "numbers_in_source": 0.9939398877470136,
+    "_tokens": 698
+   },
+   "liquid": {
+    "relevancy": 0.879560243269102,
+    "fidelity": 0.9868429942839229,
+    "numbers_in_source": 0.9912828448527489,
+    "_tokens": 611
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 841
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.9,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.97
+   },
+   "score": 0.9,
+   "spread": 0.096
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The complete highlighted quote confirms that Kimi K3 and GPT-6.1 Sol, from two other developers, rescored 405 reviews and produced nearly identical model rankings to those of the original judges (Spearman ρ = 0.992 to 0.996)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F3",
+  "tier": "secondary",
+  "statement": "Rewording the scoring instructions changed few Kimi K3 judge scores, yielding 93.5% identical item scores.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9479383185084722,
+    "fidelity": 0.9840303234389517,
+    "numbers_in_source": 0.9956587743989621,
+    "_tokens": 500
+   },
+   "liquid": {
+    "relevancy": 0.7730002221416356,
+    "fidelity": 0.9726672066944895,
+    "numbers_in_source": 0.986917833193194,
+    "_tokens": 441
+   },
+   "baseten": {
+    "relevancy": 0.8175744761936437,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9669140216112958,
+    "_tokens": 652
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.846,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.983
+   },
+   "score": 0.846,
+   "spread": 0.175
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and states that rewording the scoring instructions changed few Kimi K3 scores, with 93.5% of item scores remaining identical."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On the three original inserted-error trial manuscripts, mean major-error scores across 15 LLMs ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (95% CI 8.15 to 9.00; Opus 5.5) out of 9 points (53% to 96%), with 10 of 15 models scoring between 6 and 8, compared to 2.40 (27%) for 491 human reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.995434833242177,
+    "fidelity": 0.8199592337368574,
+    "numbers_in_source": 0.9292311619977468,
+    "_tokens": 1175
+   },
+   "liquid": {
+    "relevancy": 0.9331189188244435,
+    "fidelity": 0.9568103964470076,
+    "numbers_in_source": 0.9735742005671558,
+    "_tokens": 1062
+   },
+   "baseten": {
+    "relevancy": 0.9995121428772178,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1337
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.913,
+    "numbers_in_source": 0.942
+   },
+   "score": 0.913,
+   "spread": 0.143
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not establish that there were three trial manuscripts or that the errors were inserted.",
+   "reason": "The highlighted text contains all quoted spans and confirms the model scores, confidence intervals, and higher scores relative to human reviewers; the human score of 27% is 2.40 out of 9 rounded to the nearest percent."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On the three original manuscripts, LLM minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points versus 0.89 for humans, and all 180 model reviews scored above the human mean of 3.29 out of 14 points (lowest review: 3.5 by Haiku).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909160787292679,
+    "fidelity": 0.9740967921874095,
+    "numbers_in_source": 0.9681690767204362,
+    "_tokens": 902
+   },
+   "liquid": {
+    "relevancy": 0.8770895363978456,
+    "fidelity": 0.9638396496032552,
+    "numbers_in_source": 0.9858308592177344,
+    "_tokens": 817
+   },
+   "baseten": {
+    "relevancy": 0.998498817743263,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 1068
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.969
+   },
+   "score": 0.956,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the results are for the three original manuscripts.",
+   "reason": "Both highlighted spans are complete and match the supplied quotes, and the numbers support both comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On the original manuscripts, more advanced models within developers found significantly more of the 14 errors (Sonnet +4.29 vs Haiku, P < 0.0001; Opus 5 +2.19 and Fable +1.96 vs Sonnet, both P = 0.0001; GPT-5.5 +1.19 vs GPT-5.4, P = 0.0025; GPT-6.1 Sol +1.35 vs GPT-5.5, P = 0.0001), while GPT-6.1 Sol found 0.77 fewer errors than Opus 5.5 (P = 0.0003) and Opus 5.5, Opus 5, and Fable did not differ significantly (differences 0.19 to 0.42, P = 0.13 to 0.42).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9880737170503269,
+    "fidelity": 0.8585442489565988,
+    "numbers_in_source": 0.9277422949963272,
+    "_tokens": 1686
+   },
+   "liquid": {
+    "relevancy": 0.7926424897150136,
+    "fidelity": 0.8640749283950411,
+    "numbers_in_source": 0.9239242012232511,
+    "_tokens": 1547
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 1795
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.92,
+    "fidelity": 0.89,
+    "numbers_in_source": 0.931
+   },
+   "score": 0.89,
+   "spread": 0.195
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the manuscripts as the original manuscripts.",
+   "reason": "The crop shows the full quoted spans and confirms all reported differences, P-values, comparison directions, and significance conclusions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On the three original manuscripts, open-weight model scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) out of 14 errors, with Kimi K3 scoring comparably to GPT-5.5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9931342456813214,
+    "fidelity": 0.919767679192444,
+    "numbers_in_source": 0.9514771897796948,
+    "_tokens": 692
+   },
+   "liquid": {
+    "relevancy": 0.8978194776494809,
+    "fidelity": 0.8484375970874274,
+    "numbers_in_source": 0.9694201512966039,
+    "_tokens": 606
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 845
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.915,
+    "numbers_in_source": 0.938
+   },
+   "score": 0.915,
+   "spread": 0.129
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The scores were based on the three original manuscripts.",
+   "reason": "The highlighted text gives the full score range of 8.65 to 10.56 out of 14 and explicitly states that Kimi K3 scored comparably to GPT-5.5."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "In isolated memory probes of five models (Haiku 4.5, Sonnet 5, Opus 5, Fable 5, Opus 5.5), none could name the three original test papers, locate inserted errors, or recall an answer key, though without a paper Fable 5 and Opus 5 listed 7 and Opus 5.5 listed 11 of the 14 error types, and four models recognized the published trials behind papers 1 and 3 when shown them.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6074582957495531,
+    "fidelity": 0.908644737077242,
+    "numbers_in_source": 0.8871306091274862,
+    "_tokens": 796
+   },
+   "liquid": {
+    "relevancy": 0.5774008203521941,
+    "fidelity": 0.9393264018497585,
+    "numbers_in_source": 0.8423953622701124,
+    "_tokens": 732
+   },
+   "baseten": {
+    "relevancy": 0.4378234991142019,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8519528019683106,
+    "_tokens": 938
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.541,
+    "fidelity": 0.918,
+    "numbers_in_source": 0.86
+   },
+   "score": 0.541,
+   "spread": 0.17
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full five-model roster, including Haiku 4.5, and the total of five models are not shown.",
+   "reason": "All three quoted spans are fully visible and support the failed recall, the 7-of-14 versus 11-of-14 comparison, and recognition of the trials behind papers 1 and 3 by four named models."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the probed set was exactly five models including Haiku 4.5 (the crop names only Sonnet 5, Fable 5, Opus 5 and Opus 5.5 and does not show Haiku 4.5), and the 'isolated memory probes' setup, which is only partly visible as 'isolated sessions'.",
+   "reason": "All three highlighted spans are fully visible and match the quotes; 7 and 11 of 14 error types and papers 1 and 3 are as stated, and the four named models recognized the trials."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "On the three 2026 randomized trials (published Feb–Jul 2026), no review named a trial, site, or sponsor, and in memory probes no model named the journal and year or recalled result values, although Fable 5, Opus 5, and Opus 5.5 recognized 2 or 3 of the trials from prior registration or description.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.857938472785278,
+    "fidelity": 0.8880326084234693,
+    "numbers_in_source": 0.859371030284136,
+    "_tokens": 718
+   },
+   "liquid": {
+    "relevancy": 0.4826673631103431,
+    "fidelity": 0.9523008890745357,
+    "numbers_in_source": 0.9222832153518835,
+    "_tokens": 651
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.8807970779778823,
+    "_tokens": 857
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.545,
+    "fidelity": 0.933,
+    "numbers_in_source": 0.887
+   },
+   "score": 0.545,
+   "spread": 0.564
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The initial subset size of three, the randomized design, and the February–July 2026 publication window.",
+   "reason": "The full highlighted quote matches and supports both the lack of identification or result recall and the recognition of two or three trials by the named models."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That there were three trials, that they were randomized, and that they were published Feb–Jul 2026 are not shown in the crop.",
+   "reason": "The highlighted text matches the quoted span in full, and 'two or three' trials recognized by Fable 5, Opus 5 and Opus 5.5 and the absence of any named trial, journal, year or result values match the statement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Across the 58 randomized trials published in 2026, mean major-error scores ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (95% CI 8.38 to 8.61; GPT-6.1 Sol) out of 9 points, and Opus 5, Fable 5, and Opus 5.5 scored 8.69 to 8.92 on the subset of 3 trials (overall 58% to 99%, and 66% to 89% for open-weight models), compared to 2.40 for human reviewers on the original manuscripts.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9896404069007121,
+    "fidelity": 0.8152774477309955,
+    "numbers_in_source": 0.9551759073355995,
+    "_tokens": 1456
+   },
+   "liquid": {
+    "relevancy": 0.9331189408404075,
+    "fidelity": 0.9412729760463283,
+    "numbers_in_source": 0.9766559022453597,
+    "_tokens": 1320
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 1609
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.955
+   },
+   "score": 0.896,
+   "spread": 0.126
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop calls them the 2026 trials but does not establish that they were randomized or published in 2026.",
+   "reason": "Both quoted spans are fully visible and all reported values match; the model scores exceed the 2.40 human-reviewer score, which came from different manuscripts with the same error types."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On the 2026 trials, overall sensitivity across all 14 inserted errors ranged from 45.8% (95% CI 41.5 to 50.0; Haiku 4.5) to 90.2% (95% CI 87.8 to 92.4; GPT-6.1 Sol) and 92.9% (Opus 5.5), with open-weight models reaching 55.2% (gpt-oss-120b) to 81.0% (Kimi K3), compared to about 27% for human reviewers; 838 of 840 model reviews scored above the human mean of 3.29 (the two exceptions were Haiku reviews scoring 2.75 and 3.0 of 14), and 11 of 12 Opus 5.5, 8 of 12 Fable, and 6 of 12 Opus 5 reviews of the 3-trial subset scored at least 13 of 14 points.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9894111829646869,
+    "fidelity": 0.9136686252021288,
+    "numbers_in_source": 0.9280861264246945,
+    "_tokens": 1732
+   },
+   "liquid": {
+    "relevancy": 0.9009573285492414,
+    "fidelity": 0.9425380524700306,
+    "numbers_in_source": 0.9572855789291845,
+    "_tokens": 1567
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 1857
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.942,
+    "numbers_in_source": 0.939
+   },
+   "score": 0.939,
+   "spread": 0.088
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the trials as the 2026 trials or label the parenthetical ranges as 95% confidence intervals.",
+   "reason": "The full highlighted quote matches, and the reported values support the higher model sensitivity and review scores, including 838 of 840 reviews above the human mean (840 minus two exceptions)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On the subset of three 2026 trials, Opus 5.5, Opus 5, and Fable did not differ significantly (all P >= 0.09), while GPT-6.1 Sol found 0.81 fewer errors than Opus 5.5 (P = 0.0002); across all 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001) and Kimi K3 found 1.40 fewer than GPT-6.1 Sol (P < 0.0001).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9628914066946815,
+    "fidelity": 0.9768363411492376,
+    "numbers_in_source": 0.9893218593034102,
+    "_tokens": 1161
+   },
+   "liquid": {
+    "relevancy": 0.8145188340411823,
+    "fidelity": 0.9650290634387079,
+    "numbers_in_source": 0.980957682481314,
+    "_tokens": 1048
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 1281
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.918,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.974
+   },
+   "score": 0.918,
+   "spread": 0.163
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the trials as being from 2026.",
+   "reason": "The full highlighted passage matches the supplied quotes and supports all reported trial counts, error differences, comparison directions, and P-values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "For 12 of the 15 models, error detection on the 2026 trials was within about 1 error per review of the original manuscripts (Gemini 3.8 Flash, Qwen3.8-27B, and gpt-oss-120b found 1.1 to 1.4 fewer of the 14 errors), and detection varied by less than 1.7 of 14 items across the subset of three 2026 trials for 13 of 15 models (Qwen3.8-27B and gpt-oss-120b varied by 2.3 and 3.1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9580089794450832,
+    "fidelity": 0.9098683001218353,
+    "numbers_in_source": 0.9104014317202554,
+    "_tokens": 1158
+   },
+   "liquid": {
+    "relevancy": 0.8056276388970715,
+    "fidelity": 0.9710878628386992,
+    "numbers_in_source": 0.9741625466804935,
+    "_tokens": 1039
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1312
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.909,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.936
+   },
+   "score": 0.909,
+   "spread": 0.157
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible as supplied, and the crop confirms the reported counts, the 1.1–1.4 fewer errors detected on the 2026 trials, and the variation across the three trials."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol detected all four cross-checking errors in 100% of reviews (other models: 2 to 100%, with text-table discrepancies lowest at 2 to 90%), while single-passage errors were detected at 95 to 100% (restricted analysis), 53 to 100% (loss to follow-up), and 100% (unsupported conclusions), compared with 22%, 41%, and 41% for human reviewers on the original manuscripts.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9950952227077282,
+    "fidelity": 0.8987143584172745,
+    "numbers_in_source": 0.9239595031430115,
+    "_tokens": 1167
+   },
+   "liquid": {
+    "relevancy": 0.9286581894219048,
+    "fidelity": 0.9309218813820258,
+    "numbers_in_source": 0.9255334083483534,
+    "_tokens": 1049
+   },
+   "baseten": {
+    "relevancy": 0.9993736658418905,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8807970779778823,
+    "_tokens": 1326
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.921,
+    "numbers_in_source": 0.91
+   },
+   "score": 0.91,
+   "spread": 0.071
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop identifies the human comparator as the original inserted-error study but does not explicitly describe its materials as the original manuscripts.",
+   "reason": "The complete highlighted quote matches the supplied text, and all reported detection rates and comparisons are supported."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On the 2026 trials, detection of missing information varied widely: missing sample-size calculation was detected in all or nearly all reviews by Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol versus 29 to 91% for the other 11 models; missing ethics approval was 80 to 100% for those four plus GPT-6 Luna and Sonnet 5 versus 9 to 52% for the other nine (down from 92 to 100% on original manuscripts for 8 models); missing reasons for non-enrolment ranged from 24% (Gemini 3.8 Flash) to 100% (Opus 5.5); removed study justification reached 69% (Opus 5), 81% (Fable 5), and 92% (Opus 5.5) versus 46 to 52% (GPT-5.5, GPT-6.1 Sol, Sonnet 5) and <=26% for others; and unreported Hawthorne effect was 3 to 18% across models.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9929225898290648,
+    "fidelity": 0.94922527458017,
+    "numbers_in_source": 0.9737231616675126,
+    "_tokens": 1630
+   },
+   "liquid": {
+    "relevancy": 0.9366369869058946,
+    "fidelity": 0.9676594574531513,
+    "numbers_in_source": 0.9793858340148294,
+    "_tokens": 1504
+   },
+   "baseten": {
+    "relevancy": 0.9995694429186754,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.7310585786300049,
+    "_tokens": 1769
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.956,
+    "numbers_in_source": 0.895
+   },
+   "score": 0.895,
+   "spread": 0.248
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": false,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "",
+   "reason": "All supplied quote spans are visible and support the reported numbers and comparisons, but the highlight also includes a sentence absent from the supplied quote: “Two error types remained difficult for most models.”"
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Fig. 1c and Fig. 2b are cited but not shown; the finding does not depend on them. The finding does not mention that Opus 5, Fable 5 and Opus 5.5 detected missing ethics approval in every review of both manuscript sets.",
+   "reason": "Every quoted span is fully visible and every number and comparison matches the crop. The extra highlighted sentence 'Two error types remained difficult for most models.' sits between two separately quoted spans and does not change any number or direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "On 704 reviews of unmodified 2026 control manuscripts, overall specificity across models was 82.4% (1,737 of 9,856 items flagged; 14% to 29% flagged per model), ranging across the 58 trials from 74.8% (95% CI 70.9 to 78.3; GPT-6.1 Sol) to 86.2% (95% CI 83.2 to 89.0; Sonnet 5), and from 71.4 to 78.6% for Opus 5.5, Fable 5, and Opus 5 on the subset of three trials.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9793107731447214,
+    "fidelity": 0.80842563912368,
+    "numbers_in_source": 0.8594383250848847,
+    "_tokens": 1286
+   },
+   "liquid": {
+    "relevancy": 0.8934987962820832,
+    "fidelity": 0.9683752014864333,
+    "numbers_in_source": 0.9811724184627721,
+    "_tokens": 1139
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 1417
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.906,
+    "numbers_in_source": 0.915
+   },
+   "score": 0.906,
+   "spread": 0.16
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 704 reviews and the year 2026 are not shown.",
+   "reason": "All three quoted spans are fully visible and support the reported counts, specificity estimates, confidence intervals, and model comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "Sensitivity and specificity were inversely correlated across the 15 models (Spearman rho = -0.76, P = 0.001), and less clearly among the 12 models tested on all 58 trials (Spearman rho = -0.55, P = 0.067).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9320053437931167,
+    "fidelity": 0.9651941921563524,
+    "numbers_in_source": 0.9726923702759973,
+    "_tokens": 811
+   },
+   "liquid": {
+    "relevancy": 0.7499178209473625,
+    "fidelity": 0.9239242508150916,
+    "numbers_in_source": 0.9680192546766068,
+    "_tokens": 700
+   },
+   "baseten": {
+    "relevancy": 0.7981867777396212,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9626731126558706,
+    "_tokens": 957
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.827,
+    "fidelity": 0.954,
+    "numbers_in_source": 0.968
+   },
+   "score": 0.827,
+   "spread": 0.182
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop says “all trials” but does not specify that there were 58.",
+   "reason": "The full highlighted quote and both sets of correlation statistics match, supporting an inverse association across 15 models and weaker evidence for that association among the 12 models tested on all trials."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Five error types accounted for 1,557 of 1,737 flagged items on unmodified control manuscripts: unsupported conclusions (576 of 704 reviews), missing reasons for non-enrolment (447), Hawthorne effect (189), poor response rates (175), and exclusions from intention-to-treat analyses (170), whereas abstract-results discrepancies, text-table discrepancies, and reversed comparisons were each flagged in 3 or fewer control reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8659322437816015,
+    "fidelity": 0.9691073770394327,
+    "numbers_in_source": 0.9887053144941275,
+    "_tokens": 904
+   },
+   "liquid": {
+    "relevancy": 0.7709654909046909,
+    "fidelity": 0.9833831610930173,
+    "numbers_in_source": 0.9843017130494789,
+    "_tokens": 810
+   },
+   "baseten": {
+    "relevancy": 0.6513548646660542,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.8519528019683106,
+    "_tokens": 1058
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.763,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.942
+   },
+   "score": 0.763,
+   "spread": 0.215
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not state that the control manuscripts were unmodified.",
+   "reason": "The full highlighted quote matches the supplied text and confirms the counts for the five most frequently flagged error types and the limit of three control reviews for each of the three rarely flagged types."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "Mean LLM review time ranged from 1.4 minutes (Gemini 3.8 Flash) to 16.3 minutes (Opus 5.5) across the 12 timed models, compared with 5 to 8.5 hours reported for human reviewers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9719013910677023,
+    "fidelity": 0.8711791138033512,
+    "numbers_in_source": 0.988737038694914,
+    "_tokens": 755
+   },
+   "liquid": {
+    "relevancy": 0.9153904042941989,
+    "fidelity": 0.8967541050973658,
+    "numbers_in_source": 0.9851702495066673,
+    "_tokens": 695
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 903
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.897,
+    "numbers_in_source": 0.966
+   },
+   "score": 0.897,
+   "spread": 0.065
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not specify whether the model review times are means.",
+   "reason": "The full highlighted quote matches and shows that review times across the 12 timed models ranged from 1.4 minutes for Gemini 3.8 Flash to 16.3 minutes for Opus 5.5, below the 5 to 8.5 hours reported by human reviewers."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "Among 12 models with recorded token counts (reading ~10,000 input tokens and generating 6,000 to 110,000 output tokens), estimated review cost ranged from $0.005 (gpt-oss-120b) to $2.24 (Opus 5.5), and cost per score point ranged from less than $0.001 (GPT-6 Luna) to $0.17 (Opus 5.5); on the subset of 3 trials, GPT-6 Luna and DeepSeek V4 Pro found 11.2 and 10.0 of 14 errors for <$0.03, GPT-6.1 Sol found 12.1 for $0.10, and Opus 5, Fable 5, and Opus 5.5 found 12.6 to 13.0 for $0.79 to $2.24.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9668409044885695,
+    "fidelity": 0.8594080227127372,
+    "numbers_in_source": 0.9407566444296301,
+    "_tokens": 1655
+   },
+   "liquid": {
+    "relevancy": 0.870721626875994,
+    "fidelity": 0.8945938113455386,
+    "numbers_in_source": 0.9126654660316916,
+    "_tokens": 1490
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 1781
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.94,
+    "fidelity": 0.906,
+    "numbers_in_source": 0.931
+   },
+   "score": 0.906,
+   "spread": 0.111
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list,number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible and match, and the crop supports the token counts, cost ranges, and three-trial comparisons, including the cost-per-point values expressed in dollars."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Brian-et-al-2026-Large-language-models-detect-me",
+  "id": "F21",
+  "tier": "secondary",
+  "statement": "Review length on the subset of three 2026 trials ranged from 843 (GPT-5.4 mini) to 5,952 (Opus 5.5) words; mean length correlated moderately with detection across the 15 models on the 2026 trials (Spearman rho = 0.49, P = 0.066) and more strongly on the original manuscripts (rho = 0.60, P = 0.018), but within-model correlations were non-significant in 14 of 15 models on both sets (all P >= 0.12 on 2026 trials except Gemini 3.8 Flash rho = 0.69, P = 0.014).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8184140187068747,
+    "fidelity": 0.890093335924128,
+    "numbers_in_source": 0.9405226107695868,
+    "_tokens": 1283
+   },
+   "liquid": {
+    "relevancy": 0.6537999019534962,
+    "fidelity": 0.9171639131195839,
+    "numbers_in_source": 0.978431333649634,
+    "_tokens": 1129
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1438
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.717,
+    "fidelity": 0.922,
+    "numbers_in_source": 0.948
+   },
+   "score": 0.717,
+   "spread": 0.165
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are visible and match, and the reported values support the review-length range, the stronger across-model correlation on the original manuscripts, and the lack of statistically significant within-model correlations in 14 of 15 models on both sets."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

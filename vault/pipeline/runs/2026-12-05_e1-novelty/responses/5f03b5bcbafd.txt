@@ -1,0 +1,40 @@
+```json
+{
+  "id": "E-F16",
+  "numbers": [
+    {
+      "number": "255",
+      "found_in": "numbers_list",
+      "where": "MIDL 2026 evaluation set size in text on page 10"
+    },
+    {
+      "number": "2026",
+      "found_in": "numbers_list",
+      "where": "Conference year in MIDL 2026 row label"
+    },
+    {
+      "number": "0.0482",
+      "found_in": "span",
+      "where": "Table 2 MIDL 2026 / SciLlama F1 Score (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.10",
+      "found_in": "span",
+      "where": "Table 2 MIDL 2026 / SciLlama Accuracy (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparator and direction: 'less closely than Novelty Reviewer' is not in the provided material"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "SciLlama rated novelty in 255 MIDL 2026 medical imaging research reports against reviewer consensus (F1 score = 0.0482; accuracy = 0.10).",
+  "changes": [
+    {
+      "old": ", matching reviewer consensus less closely than Novelty Reviewer",
+      "new": " against reviewer consensus",
+      "reason": "Remove unsupported comparison to Novelty Reviewer"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer, which does not appear in the finding, span, or screenshot."
+}
+```

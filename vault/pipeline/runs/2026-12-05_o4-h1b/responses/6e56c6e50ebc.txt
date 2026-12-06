@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "GPT-5 zero-shot evaluated reporting completeness in 40 randomized trial research reports from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.822; accuracy 0.852; Gwet's AC1 0.796; 2.35 minutes and 1.45 USD per report).",
+      "quote": "GPT-5 (gpt-5-chat-latest) 0.822 (0.794–0.847) 0.852 (0.826–0.876) 0.796 (0.76–0.829) 2.35 1.45",
+      "page": "15"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Qwen-2.5 zero-shot checked reporting in 20 randomized trial protocol-results pairs from SPIRIT-CONSORT-TM against expert ratings (F1 score 0.803; accuracy 0.835; Gwet's AC1 0.773; 5.33 minutes per report; negligible direct API cost).",
+      "quote": "Qwen-2.5 (qwen2.5-72b-instruct) 0.803 (0.773–0.830) 0.835 (0.807–0.861) 0.773 (0.731–0.811) 5.33 Negligible†",
+      "page": "16"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "GPT-5 zero-shot checked trial reporting in SPIRIT-CONSORT-TM using expert snippets for 119 questions and scored higher than with default retrieval (F1 score 0.893; accuracy 0.912; Gwet's AC1 0.877; 1.89 minutes and 1.09 USD per report).",
+      "quote": "Expert-annotated snippets 0.893 (0.872–0.913) 0.912 (0.893–0.930) 0.877 (0.849–0.902) 1.89 1.09",
+      "page": "17"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "In 200 randomized trial research reports from SPIRIT-CONSORT-ELM, human annotators answered slightly more questions than lacked relevant text or did not apply (9,892 of 19,500, 51%, vs. 9,608, 49%).",
+      "quote": "Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential questions (51%) (Table 2).",
+      "page": "14"
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "E-F1",
+      "link": "Q-Q2",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F1",
+      "link": "Q-Q4",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F2",
+      "link": "Q-Q2",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F2",
+      "link": "Q-Q4",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F4",
+      "link": "Q-Q2",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F4",
+      "link": "Q-Q4",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F5",
+      "link": "Q-Q1",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    },
+    {
+      "node": "E-F5",
+      "link": "Q-Q3",
+      "reason": "The extraction supplied neither the referenced question nor a claim to link it to this evidence."
+    }
+  ]
+}

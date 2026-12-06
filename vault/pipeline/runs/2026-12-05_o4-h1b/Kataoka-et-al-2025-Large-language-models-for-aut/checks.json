@@ -1,0 +1,1035 @@
+[
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 10 LLMs on 10 emergency medicine systematic reviews, structured checklist formats achieved 78.7% to 79.7% mean accuracy (Markdown 79.2%, 95% CI 77.0–81.3%), 86.4% to 88.0% sensitivity, and 66.8% to 68.2% specificity, versus 45.2% accuracy, 55.3% sensitivity, and 31.3% specificity for manuscript-only control.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9931792632432183,
+    "fidelity": 0.9686998535523639,
+    "numbers_in_source": 0.9854631775128938,
+    "table_cell_matches": 0.6765318340387719,
+    "_tokens": 1340
+   },
+   "liquid": {
+    "relevancy": 0.9523008890745357,
+    "fidelity": 0.9634345689264606,
+    "numbers_in_source": 0.9732751735277575,
+    "table_cell_matches": 0.33067292219559197,
+    "_tokens": 1221
+   },
+   "baseten": {
+    "relevancy": 0.995929862284104,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.5,
+    "_tokens": 1521
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.502
+   },
+   "score": 0.502,
+   "spread": 0.346
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 10 LLMs, the 10 emergency medicine systematic reviews, the checklist designation, and the manuscript-only nature of the control.",
+   "reason": "The full highlighted quote matches, all reported metric values and the Markdown confidence interval agree, and structured formats outperform the control on all three metrics."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The number of LLMs (10), the number of emergency medicine systematic reviews (10), the description of the formats as checklists, and the definition of the control as manuscript-only are not shown in the crop.",
+   "reason": "Both highlighted spans are fully visible and match the quote. Every number (78.7–79.7%, 79.2%, CI 77.0–81.3, 45.2%, 86.4–88.0%, 55.3%, 66.8–68.2%, 31.3%) matches the crop, and structured formats score higher than the control on all three metrics."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "One-way ANOVA across the 5 input formats showed significant variation in accuracy, sensitivity, and specificity (p<0.0001), with each structured format significantly outperforming control (p<0.01) and no significant differences among structured formats (p>0.9).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9856161229801647,
+    "fidelity": 0.936733485177716,
+    "numbers_in_source": 0.9898656188212853,
+    "_tokens": 635
+   },
+   "liquid": {
+    "relevancy": 0.8627115642412305,
+    "fidelity": 0.9117396950757221,
+    "numbers_in_source": 0.9694201512966039,
+    "_tokens": 559
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 793
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.966
+   },
+   "score": 0.944,
+   "spread": 0.123
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 5 input formats.",
+   "reason": "The full highlighted quote matches the supplied text and confirms all three p-value thresholds, including that each structured format outperformed the control and that differences among structured formats were not statistically significant."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On 10 emergency medicine systematic reviews with Markdown checklists, accuracy across 10 LLMs ranged from 70.6% (GPT-4o) to 82.8% (Grok-4-fast), sensitivity from 77.2% (GPT-5) to 97.3% (GPT-4o), and specificity from 33.9% (GPT-4o) to 85.7% (GPT-5), with high-sensitivity models (Qwen3-235B 94.9%, Qwen3-Max 94.6%, Grok-4-fast 90.3%) showing specificity <71% while GPT-5 and Grok-4 exceeded 75% on both.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9805885861887029,
+    "fidelity": 0.9207464004894216,
+    "numbers_in_source": 0.9744568475988673,
+    "table_cell_matches": 0.6466472020519024,
+    "_tokens": 1431
+   },
+   "liquid": {
+    "relevancy": 0.9366370078424174,
+    "fidelity": 0.9126654660316916,
+    "numbers_in_source": 0.9726672066944895,
+    "table_cell_matches": 0.2839853756967159,
+    "_tokens": 1307
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.37754066879814546,
+    "_tokens": 1594
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.924,
+    "numbers_in_source": 0.933,
+    "table_cell_matches": 0.436
+   },
+   "score": 0.436,
+   "spread": 0.363
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 10 emergency medicine systematic reviews, the use of Markdown checklists, and the total of 10 LLMs.",
+   "reason": "The full quoted spans are visible and match the reported ranges and model comparisons, with the caveat that the source describes specificity below 71% as a general pattern among high-sensitivity models."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 10 emergency medicine systematic reviews, the Markdown checklists and the count of 10 LLMs are not shown in the crop. The 'Figure 3' reference also points to a figure outside the crop.",
+   "reason": "All three quoted spans are fully visible and match, and every figure (70.6/82.8, 77.2/97.3, 33.9/85.7, 94.9/94.6/90.3, <71%, >75%) appears with the same model attribution. The source says high-sensitivity models 'generally' had specificity <71%, and the finding drops that hedge, so it should be restored."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "One-way ANOVA across the 10 LLMs showed significant between-model differences in accuracy (p=0.0147), sensitivity (p<0.0001), and specificity (p<0.0001); post-hoc testing showed GPT-4o had lower accuracy (adjusted p=0.018), higher sensitivity (adjusted p<0.05), and lower specificity (adjusted p≤0.001) than GPT-5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8890950452143399,
+    "fidelity": 0.9487336122486737,
+    "numbers_in_source": 0.9812906195138109,
+    "_tokens": 848
+   },
+   "liquid": {
+    "relevancy": 0.7389223715519618,
+    "fidelity": 0.9162814258085274,
+    "numbers_in_source": 0.9638396496032552,
+    "_tokens": 750
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 996
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.858,
+    "fidelity": 0.947,
+    "numbers_in_source": 0.95
+   },
+   "score": 0.858,
+   "spread": 0.208
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 10 LLMs and the one-way specification of the ANOVA are not shown.",
+   "reason": "The full highlighted quote matches, and all six p-values and the directions of the GPT-4o versus GPT-5 comparisons agree with the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "In validation on 10 rehabilitation systematic reviews across 12 LLMs, accuracy ranged from 68.5% (95% CI 64.4–72.3%) for GPT-4o to 83.0% (95% CI 79.6–86.0%) for Grok-4 Fast, with 5 models exceeding 80% (Grok-4 Fast 83.0%, Gemini 3 Pro 81.3%, Grok-4 81.1%, GPT-OSS-120B 80.9%, GPT-5.1 80.2%), while GPT-4o (97.0% sensitivity, 32.2% specificity) and Qwen3-Max (96.0% sensitivity, 55.0% specificity) retained high-sensitivity/low-specificity profiles.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9891341456854389,
+    "fidelity": 0.9611573090271225,
+    "numbers_in_source": 0.9796662028967209,
+    "table_cell_matches": 0.7224319847937556,
+    "_tokens": 2187
+   },
+   "liquid": {
+    "relevancy": 0.937995290042857,
+    "fidelity": 0.9507006862735488,
+    "numbers_in_source": 0.9732751735277575,
+    "table_cell_matches": 0.37551525232506794,
+    "_tokens": 1986
+   },
+   "baseten": {
+    "relevancy": 0.995929862284104,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.5312093733737563,
+    "_tokens": 2345
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.962,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.543
+   },
+   "score": 0.543,
+   "spread": 0.347
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The validation setting of 10 rehabilitation systematic reviews and the total of 12 LLMs evaluated.",
+   "reason": "All quoted spans are fully visible and support the reported accuracy range, the five models exceeding 80% accuracy, and the high-sensitivity, low-specificity profiles of GPT-4o and Qwen3-Max."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The validation set (10 rehabilitation systematic reviews) and the total of 12 LLMs are not shown in the crop. The finding calls the models 'GPT-4o' and 'Qwen3-Max' high-sensitivity/low-specificity; the crop supports this through the quote's wording.",
+   "reason": "All three highlighted spans are fully visible and match the quote. The accuracy range (68.5% to 83.0%), the five models above 80%, and the sensitivity and specificity values for GPT-4o (97.0%, 32.2%) and Qwen3-Max (96.0%, 55.0%) all match the crop, and the direction is right."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On the complete Tsuge rehabilitation dataset (n=120 systematic reviews), Qwen3-Max with Markdown checklists achieved 78.2% overall accuracy, 95.1% sensitivity, and 49.3% specificity, with 80.1% accuracy on main-body items and 71.8% on abstract items.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9805996109565678,
+    "fidelity": 0.9660617567513818,
+    "numbers_in_source": 0.9907601583637162,
+    "_tokens": 789
+   },
+   "liquid": {
+    "relevancy": 0.8988750965428836,
+    "fidelity": 0.9538516878205946,
+    "numbers_in_source": 0.9851702546606453,
+    "_tokens": 708
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 951
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.969
+   },
+   "score": 0.954,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Tsuge rehabilitation dataset name, sample size of 120 systematic reviews, and use of Qwen3-Max with Markdown checklists.",
+   "reason": "The full highlighted quote matches the supplied text, and all five performance percentages match, including the higher accuracy for main-body items than for abstract items."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "In Qwen3-Max's item-level error analysis across 120 rehabilitation systematic reviews (Table 4a), the 5 highest false-negative proportions occurred on main 24c (Registration and protocol – amendments; 86.2%, 50/58), main 27 (Availability of data; 60.4%, 55/91), main 7 (Search strategy; 53.2%, 33/62), abstract item 11 (Funding; 42.9%, 3/7), and main 24b (Registration and protocol – access; 20.0%, 3/15), down to 0.8% (1/118) for main 18.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9866220688552114,
+    "fidelity": 0.9125824969014112,
+    "numbers_in_source": 0.9696582876784592,
+    "table_cell_matches": 0.9408017009950876,
+    "_tokens": 1662
+   },
+   "liquid": {
+    "relevancy": 0.9301748506920167,
+    "fidelity": 0.9231076961181082,
+    "numbers_in_source": 0.9769180149526571,
+    "table_cell_matches": 0.9419087455427859,
+    "_tokens": 1510
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1853
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.923,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.923,
+   "spread": 0.064
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model name (Qwen3-Max), the sample of 120 rehabilitation systematic reviews, the Table 4a label and column headers, and any rows outside the crop.",
+   "reason": "All six quoted rows are visible, the counts and percentages match, and the proportions descend in the stated order from 86.2% to 0.8%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "In Qwen3-Max's item-level error analysis across 120 rehabilitation systematic reviews (Table 4b), 14 items showed 100.0% false-positive proportions—most frequently on main 13c (92/92), main 10b (75/75), and main 10a (68/68)—with false-positive proportions across items with at least one false positive ranging down to 0.9% (1/113) for abstract item 11.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9820359187185086,
+    "fidelity": 0.8517324225482827,
+    "numbers_in_source": 0.9507762354189023,
+    "table_cell_matches": 0.7598059797623296,
+    "_tokens": 1182
+   },
+   "liquid": {
+    "relevancy": 0.9309219040676728,
+    "fidelity": 0.6641902083891026,
+    "numbers_in_source": 0.9040091218929921,
+    "table_cell_matches": 0.8179863558632685,
+    "_tokens": 1033
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8354835371034369,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1365
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.784,
+    "numbers_in_source": 0.902,
+    "table_cell_matches": 0.77
+   },
+   "score": 0.77,
+   "spread": 0.188
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model name, the sample of 120 rehabilitation systematic reviews, the Table 4b label, and the other rows needed to confirm the table-wide ranking and minimum.",
+   "reason": "The crop shows all five quoted spans, confirms that 14 items had 100% false-positive proportions, and shows the three cited 100% rows in descending false-positive count, with abstract item 11 at 0.9% (1/113)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "On 5 emergency medicine systematic reviews with Claude Opus 4.1, checklist-first versus manuscript-first prompt ordering produced similar overall accuracy (80.4% vs 79.6%), sensitivity (91.7% vs 88.1%), and specificity (50.0% vs 56.9%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.944103979819957,
+    "fidelity": 0.9659724684702117,
+    "numbers_in_source": 0.9866246553420782,
+    "_tokens": 874
+   },
+   "liquid": {
+    "relevancy": 0.7810112489423162,
+    "fidelity": 0.9108050410931221,
+    "numbers_in_source": 0.9811724249796157,
+    "_tokens": 782
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 1038
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.88,
+    "fidelity": 0.949,
+    "numbers_in_source": 0.954
+   },
+   "score": 0.88,
+   "spread": 0.163
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of five emergency medicine systematic reviews and the use of Claude Opus 4.1.",
+   "reason": "The full highlighted quote matches, and all six percentages appear in the stated order and support the finding's description of similar results."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Across 4 Claude Opus 4.1 thinking-token budgets on 5 emergency medicine systematic reviews, accuracy/specificity/sensitivity were 79.0%/81.4%/95.0% at 24 000 tokens, 82.9%/87.1%/91.9% at 28 000 tokens, 76.1%/82.9%/87.6% at 30 000 tokens, and 80.5%/83.4%/93.8% at 31 000 tokens.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9822006797267385,
+    "fidelity": 0.9813756971915548,
+    "numbers_in_source": 0.994623797023107,
+    "_tokens": 1553
+   },
+   "liquid": {
+    "relevancy": 0.9144907845780351,
+    "fidelity": 0.9735742096431584,
+    "numbers_in_source": 0.9912327580230831,
+    "_tokens": 1329
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1707
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.974,
+    "numbers_in_source": 0.97
+   },
+   "score": 0.952,
+   "spread": 0.07
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Claude Opus 4.1 model, the designation of the budgets as thinking-token budgets, and the sample of five emergency medicine systematic reviews.",
+   "reason": "All four quoted sentences are fully visible and match, and each budget is paired with the stated accuracy, specificity, and sensitivity."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "On 5 emergency medicine systematic reviews, GPT-5 at minimal and medium reasoning effort levels failed to return complete structured outputs, whereas high reasoning succeeded and was standardized for all subsequent GPT-5 evaluations.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7311673169054607,
+    "fidelity": 0.46722801826902194,
+    "numbers_in_source": 0.9194009588184896,
+    "_tokens": 533
+   },
+   "liquid": {
+    "relevancy": 0.5970120377574472,
+    "fidelity": 0.48266736311034325,
+    "numbers_in_source": 0.862711480675699,
+    "_tokens": 473
+   },
+   "baseten": {
+    "relevancy": 0.5312093733737563,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.8670357598021706,
+    "_tokens": 682
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.62,
+    "fidelity": 0.625,
+    "numbers_in_source": 0.883
+   },
+   "score": 0.62,
+   "spread": 0.457
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of five emergency medicine systematic reviews is not shown, and the sentence about standardizing on high reasoning effort is cut off after “high reason-”.",
+   "reason": "Both quoted sentences are fully visible and match, and the crop confirms that minimal and medium effort failed to produce complete structured outputs while the visible follow-up supports the choice of high effort."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 5 emergency medicine systematic reviews is not in the crop. The sentence about standardizing on high reasoning is cut off at 'reason-', and the crop does not explicitly state that high reasoning succeeded. This is implied by the choice of high.",
+   "reason": "Both highlighted sentences are fully visible and match the quote, and the crop shows that minimal and medium settings failed to return complete structured outputs, so the direction is right."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "In the development cohort (n=10 emergency medicine systematic reviews, Markdown input; Table 2), mean processing time per systematic review ranged from 31.7 s for GPT-4o to 282.4 s for GPT-5 across all 10 LLMs (Grok-4-fast 36.2 s, GPT-OSS-120B 45.0 s, Qwen3-235B 46.7 s, Qwen3-Max 47.8 s, Gemini 2.5 Pro 82.0 s, Claude Opus 4.1 101.3 s, Grok-4 103.0 s, Claude Sonnet 4.5 183.6 s).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.958012086834984,
+    "fidelity": 0.7345044846596354,
+    "numbers_in_source": 0.9161095402968595,
+    "table_cell_matches": 0.7098907671220208,
+    "_tokens": 1458
+   },
+   "liquid": {
+    "relevancy": 0.790736043108081,
+    "fidelity": 0.8585522510574407,
+    "numbers_in_source": 0.9665564182445922,
+    "table_cell_matches": 0.9197608084040443,
+    "_tokens": 1325
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1628
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.902,
+    "fidelity": 0.842,
+    "numbers_in_source": 0.933,
+    "table_cell_matches": 0.816
+   },
+   "score": 0.816,
+   "spread": 0.21
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The eight intermediate model timings, the total of 10 models, and the development cohort details (10 emergency medicine systematic reviews with Markdown input).",
+   "reason": "The highlighted text and visible rows confirm GPT-4o as fastest at 31.7 s (31.71 s in the prose) and GPT-5 as slowest at 282.4 s, but the eight other timing rows are outside the crop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "In the development cohort (n=10 emergency medicine systematic reviews, Markdown input; Table 2), mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.598 (Claude Opus 4.1), with all other models below $0.20 (Qwen3-235B $0.004, Grok-4-fast $0.005, Qwen3-Max $0.030, GPT-4o $0.047, Gemini 2.5 Pro $0.048, Grok-4 $0.106, Claude Sonnet 4.5 $0.178, GPT-5 $0.179).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9739006546809378,
+    "fidelity": 0.6542476140809508,
+    "numbers_in_source": 0.9593107691022484,
+    "table_cell_matches": 0.818651433847843,
+    "_tokens": 1485
+   },
+   "liquid": {
+    "relevancy": 0.8855499760320922,
+    "fidelity": 0.7520794748882969,
+    "numbers_in_source": 0.9553544005013258,
+    "table_cell_matches": 0.9153904316168862,
+    "_tokens": 1333
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1656
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.77,
+    "numbers_in_source": 0.936,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.77,
+   "spread": 0.25
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Development-cohort details (10 emergency medicine systematic reviews with Markdown input) and the costs for Qwen3-235B, Grok-4-fast, Qwen3-Max, GPT-4o, Gemini 2.5 Pro, Grok-4, and GPT-5. The crop says most models were below $0.20; confirming that all models other than Claude Opus 4.1 were below that threshold requires the remaining rows.",
+   "reason": "The complete quote is visible, and the displayed rows confirm the $0.002 minimum, the $0.598 maximum (rounded to $0.60 in the prose), and Claude Sonnet 4.5's $0.178 cost."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "In the validation cohort (n=10 rehabilitation systematic reviews, Markdown input; Table 3), mean processing time per systematic review ranged from 27.0 s (Grok-4 Fast) to 207.8 s (Claude Sonnet 4.5) across all 12 LLMs (GPT-4o 31.8 s, GPT-OSS-120B 42.8 s, Qwen3-235B 53.7 s, Qwen3-Max 56.1 s, Gemini 2.5 Pro 76.4 s, Gemini 3 Pro 113.0 s, Grok-4 117.8 s, Claude Opus 4.1 122.4 s, GPT-5.1 140.4 s, GPT-5 185.4 s).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9713291966837987,
+    "fidelity": 0.9288645384588062,
+    "numbers_in_source": 0.9777595470990826,
+    "table_cell_matches": 0.7865720774535372,
+    "_tokens": 1656
+   },
+   "liquid": {
+    "relevancy": 0.8162590127392816,
+    "fidelity": 0.9467668254597437,
+    "numbers_in_source": 0.9750212202142489,
+    "table_cell_matches": 0.9040091218929922,
+    "_tokens": 1517
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1821
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.915,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.874
+   },
+   "score": 0.874,
+   "spread": 0.155
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full count of 12 LLMs, the rehabilitation focus of the reviews, and the processing times for GPT-4o, Gemini 2.5 Pro, Gemini 3 Pro, Claude Opus 4.1, and GPT-5.1 are not shown in this crop.",
+   "reason": "All quoted spans are fully visible, the processing times match the visible Table 3 rows, and the text explicitly identifies Grok-4 Fast as the fastest and Claude Sonnet 4.5 as the slowest."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "In the validation cohort (n=10 rehabilitation systematic reviews, Markdown input; Table 3), mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.562 (Claude Opus 4.1) across all 12 LLMs (Qwen3-235B $0.003, Grok-4 Fast $0.005, Qwen3-Max $0.027, GPT-4o $0.043, Gemini 2.5 Pro $0.045, Gemini 3 Pro $0.054, Grok-4 $0.111, GPT-5.1 $0.159, Claude Sonnet 4.5 $0.163, GPT-5 $0.181).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9782244158857976,
+    "fidelity": 0.90650272615692,
+    "numbers_in_source": 0.9690077202731212,
+    "table_cell_matches": 0.729928497812904,
+    "_tokens": 1645
+   },
+   "liquid": {
+    "relevancy": 0.8978194452860394,
+    "fidelity": 0.966928067665841,
+    "numbers_in_source": 0.9858308641454242,
+    "table_cell_matches": 0.9366369659693654,
+    "_tokens": 1486
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1806
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.942,
+    "numbers_in_source": 0.953,
+    "table_cell_matches": 0.871
+   },
+   "score": 0.871,
+   "spread": 0.217
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The validation cohort size (10), rehabilitation review scope, Markdown input, total model count (12), and costs for the nine models not shown in the crop.",
+   "reason": "The highlighted sentence and endpoint rows confirm that GPT-OSS-120B had the lowest mean API cost per review ($0.002) and Claude Opus 4.1 had the highest ($0.562), and the visible Claude Sonnet 4.5 row matches the reported $0.163."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "On the complete Tsuge rehabilitation dataset, Qwen3-Max performed comparably on Creative Commons-licensed articles (n=68; accuracy 78.1%, sensitivity 95.1%, specificity 49.0%) and non-licensed articles (n=52; accuracy 78.5%, sensitivity 95.1%, specificity 50.0%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9677643473686112,
+    "fidelity": 0.9861241167890913,
+    "numbers_in_source": 0.9982868506393167,
+    "_tokens": 916
+   },
+   "liquid": {
+    "relevancy": 0.840854549451033,
+    "fidelity": 0.9613429731809897,
+    "numbers_in_source": 0.9880595860449021,
+    "_tokens": 848
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.991422514586288,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 1072
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.901,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.987
+   },
+   "score": 0.901,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model name (Qwen3-Max), the dataset name (Tsuge rehabilitation), and whether the analysis used the complete dataset.",
+   "reason": "The full highlighted quote matches, both sample sizes and all six performance values agree, and the text explicitly describes performance as comparable."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F17",
+  "tier": "tertiary",
+  "statement": "Across two source datasets—Suda et al. (137 emergency medicine records) and Tsuge et al. (120 rehabilitation PRISMA records)—40 articles (29.2%) and 68 articles (56.7%), respectively, carried Creative Commons licenses eligible for public release, totaling 108 systematic reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.19647335758876264,
+    "fidelity": 0.9523067676599001,
+    "numbers_in_source": 0.9879827573390741,
+    "_tokens": 746
+   },
+   "liquid": {
+    "relevancy": 0.1961888603070428,
+    "fidelity": 0.9766559102883231,
+    "numbers_in_source": 0.9830011202050623,
+    "_tokens": 667
+   },
+   "baseten": {
+    "relevancy": 0.10669059394565118,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 900
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.166,
+    "fidelity": 0.97,
+    "numbers_in_source": 0.973
+   },
+   "score": 0.166,
+   "spread": 0.09
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop identifies the Tsuge et al. records as rehabilitation records but does not label them PRISMA records.",
+   "reason": "The full highlighted quote matches and confirms 40 of 137 (29.2%) for Suda et al. and 68 of 120 (56.7%) for Tsuge et al., totaling 108 systematic reviews eligible for public release."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The statement's description of the Tsuge et al. records as 'PRISMA' records is not shown in the crop. Neither is the expansion of 'SRs' to 'systematic reviews', although that is the standard meaning.",
+   "reason": "The highlighted quote is complete and matches. Its numbers (137, 120, 40, 68, 29.2%, 56.7%, 108) agree with the statement, and they are internally consistent: 40/137 = 29.2%, 68/120 = 56.7%, and 40 + 68 = 108."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "id": "F18",
+  "tier": "tertiary",
+  "statement": "Across the 108 Creative Commons-licensed systematic reviews, abstracts had a median of 264 words (IQR 238–295; Suda 282, Tsuge 253) and main bodies 4,674 words (IQR 3,920–5,801; Suda 4,239, Tsuge 5,100), with median human PRISMA 2020 adherence of 5/12 abstract items (IQR 4–6; Suda 6, Tsuge 5) and 28/41 main-body items (IQR 25–32; Suda 28, Tsuge 28).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4589650606087159,
+    "fidelity": 0.9556348845326359,
+    "numbers_in_source": 0.9575879222498669,
+    "_tokens": 1295
+   },
+   "liquid": {
+    "relevancy": 0.5288671696114519,
+    "fidelity": 0.9419087262401264,
+    "numbers_in_source": 0.9650290396278363,
+    "_tokens": 1145
+   },
+   "baseten": {
+    "relevancy": 0.4378234991142019,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9149009549929797,
+    "_tokens": 1432
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.475,
+    "fidelity": 0.955,
+    "numbers_in_source": 0.946
+   },
+   "score": 0.475,
+   "spread": 0.091
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The corpus size of 108 systematic reviews, their Creative Commons licensing, and the identification of the checklist scores as human assessments using PRISMA 2020.",
+   "reason": "The complete highlighted quote matches the supplied text and supports all reported word counts and adherence statistics, including the Suda and Tsuge medians."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 108 Creative Commons-licensed systematic reviews, the fact that adherence was scored against PRISMA 2020, and that the scoring was by humans are not shown in the crop.",
+   "reason": "Every median, IQR and Suda/Tsuge value in the statement matches the highlighted text exactly, and both quoted spans are fully visible with nothing cut off."
+  },
+  "final": "pass"
+ }
+]

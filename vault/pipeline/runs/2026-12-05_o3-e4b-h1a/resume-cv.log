@@ -1,0 +1,40 @@
+review stop content_verification approved by JP
+run 2026-12-05_o3-e4b-h1a: 5 paper(s), mode batch, cap $16.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Wadden-et-al-2020-Fact-or-Fict: 18 supports, 1 refutes; unlinked EVDs proposed: {'E-F1': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Scientific-only training beat general-only for sentence selection.'}, 'E-F2': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Adding SciFact to FEVER beat FEVER alone for verdict prediction.'}, 'E-F3': {'clm': None, 'stance': '', 'why': 'Compares encoders; no claim covers pretrained model choice.'}, 'E-F4': {'clm': None, 'stance': '', 'why': 'Compares encoder models; no claim covers that.'}, 'E-F10': {'clm': None, 'stance': '', 'why': 'Annotator agreement on dataset quality; no claim covers it.'}, 'E-F12': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Shows why FEVER plus SciFact beats SciFact-only on verdict prediction.'}, 'E-F13': {'clm': None, 'stance': '', 'why': 'FEVER selector reproduction check; no claim covers it.'}, 'E-F14': {'clm': None, 'stance': '', 'why': 'Longformer baseline comparison; no claim covers it.'}, 'E-F16': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Errors remain in selection and labeling even after correct retrieval.'}, 'E-F17': {'clm': None, 'stance': '', 'why': 'Threshold tuning detail; no claim covers it.'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'Training time cost; no claim covers it.'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'Dataset evidence rate statistics; no claim covers it.'}}
+Wadden-et-al-2022-SciFact-Open: 20 supports, 6 refutes; unlinked EVDs proposed: {'E-F6': {'clm': 'C-C2', 'stance': 'refutes', 'why': 'Low agreement on new abstracts shows small pool misses evidence'}, 'E-F7': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Pooling greatly expanded the reference set of evidence'}, 'E-F8': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Shared picks are richer in evidence, so pooling is productive'}, 'E-F9': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Pool recovers most known evidence, so a small pool is useful'}, 'E-F14': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Evidence sits near the top ranks, so shallow pools suffice'}, 'E-F15': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Missed and overcalled evidence explain the open-domain decline'}, 'E-F16': {'clm': None, 'stance': '', 'why': 'Evidence concentration is a dataset property no claim covers'}, 'E-F17': {'clm': None, 'stance': '', 'why': 'Claim traits and evidence counts are not covered by any claim'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'Scope mismatch between claim and evidence is not covered'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'Claim specificity versus study level is not covered by a claim'}, 'E-F20': {'clm': None, 'stance': '', 'why': 'Mixed support and refutation per claim has no matching claim'}, 'E-F21': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Shows the benchmark separates models on well-studied claims'}, 'E-F22': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Shows the benchmark separates models on less-studied claims'}}
+Chen-et-al-2025-AutoReporter-D: 23 supports, 1 refutes; unlinked EVDs proposed: {'E-F11': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Zero-shot tool detected revisions that fixed PRISMA reporting gaps, showing automated checks work.'}, 'E-F2': {'clm': None, 'stance': '', 'why': 'It is about retrieval cost and runtime tradeoffs, which no claim covers.'}, 'E-F10': {'clm': None, 'stance': '', 'why': 'It reports time and cost variation across reviews, which no claim covers.'}}
+Cummins-et-al-2026-Automating-: 36 supports, 1 refutes; unlinked EVDs proposed: {'E-F6': {'clm': 'C-C2b', 'stance': 'refutes', 'why': 'Many secondary outcomes were mislabeled, showing a classification weakness.'}, 'E-F8': {'clm': 'C-C2b', 'stance': 'refutes', 'why': 'Accuracy collapsed on some protocols, qualifying the claim that classification works.'}, 'E-F13': {'clm': None, 'stance': '', 'why': 'It describes sample exclusions, which no claim addresses.'}}
+Goldberg-et-al-2024-Usefulness: 9 supports, 5 refutes; unlinked EVDs proposed: {'E-F9': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Consistent scores across runs make the assistant a more dependable checking aid'}, 'E-F11': {'clm': None, 'stance': '', 'why': 'A survey data robustness check; no claim covers it'}, 'E-F12': {'clm': None, 'stance': '', 'why': 'A survey bias check on ratings; no claim covers it'}, 'E-F13': {'clm': None, 'stance': '', 'why': 'A selection-bias check on survey respondents; no claim covers it'}, 'E-F14': {'clm': None, 'stance': '', 'why': 'Validates the survey extraction method; no claim covers it'}, 'E-F15': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Ratings rose more after authors edited checklists, so feedback prompts improved reporting'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'Describes participation and response numbers; no claim covers it'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 10:47:57, ended 10:47:57, 0 s; {'Wadden-e': (8, 5), 'Chen-et-': (1, 2), 'Cummins-': (2, 1), 'Goldberg': (2, 5)}
+78 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/link_review.tsv
+86 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/content_verification.html
+stage qs: 20 request(s), batch; worst case $6.30; spent so far $6.38 of $16.00
+Traceback (most recent call last):
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/lives_run.py", line 649, in <module>
+    if __name__ == '__main__': _guarded_main()
+                               ~~~~~~~~~~~~~^^
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/lives_run.py", line 641, in _guarded_main
+    try: main()
+         ~~~~^^
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/lives_run.py", line 610, in main
+    if 'qs' not in a.skip: S.stage_qs(M, mode)
+                           ~~~~~~~~~~^^^^^^^^^
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/lives_stages.py", line 610, in stage_qs
+    res = dispatch(M, 'qs', reqs, mode); allowed = {k: [x.strip() for x in v[1].split('|')] for k, v in SIGNALS.items()}; out = {}; raws = {}; disputes = {}
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/lives_stages.py", line 129, in dispatch
+    t0 = time.time(); res = _dispatch(M, key, reqs, mode, cap_frac); res = cutoff_ladder(M, key, reqs, res, mode)   # a cut-off request is retried (medium effort, then standard mode) before anyone sees it
+                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/lives_stages.py", line 150, in _dispatch
+    for model in sorted({r.model for r in reqs}): jobs[model] = L.submit_batch([r for r in reqs if r.model == model])
+                                                                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ppatel/living-synthesis/pipeline/scripts/llm_batch.py", line 251, in submit_batch
+    if len(json.dumps(body)) > 19_000_000: raise ValueError('Gemini inline batch over 19 MB: use fewer or smaller PDFs (the File API route is not built)')
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Gemini inline batch over 19 MB: use fewer or smaller PDFs (the File API route is not built)

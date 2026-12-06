@@ -1,0 +1,75 @@
+run 2026-12-05_o6-h2b: 5 paper(s), mode batch, cap $24.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Nyrhi-et-al-2026-Large-languag: 64 supports, 21 refutes; unlinked EVDs proposed: {'E-F9': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Only moderate self-agreement across sessions undercuts reliability'}, 'E-F10': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Low self-consistency across sessions undercuts reliability'}, 'E-F11': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Only moderate self-consistency undercuts reliability'}, 'E-F12': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Even the best self-consistency is short of full reliability'}, 'E-F13': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Moderate self-agreement on RoB 2 undercuts reliability'}, 'E-F14': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Even top self-agreement on RoB 2 is only moderate'}, 'E-F15': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Low self-agreement across sessions undercuts reliability'}, 'E-F16': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Even top self-agreement on RoB 2 is only moderate'}, 'E-F25': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Robustness check confirms the limited agreement holds'}, 'E-F30': {'clm': None, 'stance': '', 'why': 'Describes RoB 1 benchmark sample; no claim covers it'}, 'E-F31': {'clm': None, 'stance': '', 'why': 'Describes RoB 2 benchmark sample; no claim covers it'}, 'E-F32': {'clm': None, 'stance': '', 'why': 'Rating distribution finding; no claim covers it'}}
+Okeke-et-al-2026-Comparative-p: 16 supports, 11 refutes; unlinked EVDs proposed: {'E-F6': {'clm': 'C-C4b', 'stance': 'supports', 'why': 'Larger Gemini pro beat small flash-lite on both measures'}, 'E-F8': {'clm': 'C-C3', 'stance': 'supports', 'why': 'A model with higher F1 but lower accuracy fits the claim'}, 'E-F9': {'clm': 'C-C4b', 'stance': 'refutes', 'why': 'The reasoning model did not beat the chat model'}, 'E-F12': {'clm': None, 'stance': '', 'why': 'It describes reference rating reliability, which no claim covers'}, 'E-F13': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Closed and open models differ in accuracy'}, 'E-F14': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Models scored well in each bias domain, per the stated quote'}, 'E-F15': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Accuracy varied widely across reports and models'}, 'E-F16': {'clm': None, 'stance': '', 'why': 'It describes how reports were selected, not any claim'}}
+Pitre-et-al-2023-ChatGPT-for-a: 51 supports, 14 refutes; unlinked EVDs proposed: {'E-F23': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Agreement stays slight to fair when categories are merged'}, 'E-F25': {'clm': None, 'stance': '', 'why': 'Time saving is not covered by any claim; a new claim is needed'}, 'E-F26': {'clm': None, 'stance': '', 'why': 'Describes the reference ratings, not tied to any claim'}, 'E-F27': {'clm': None, 'stance': '', 'why': 'Sample selection detail, no claim covers it'}, 'E-F28': {'clm': None, 'stance': '', 'why': 'Describes the sample, does not bear on any claim'}, 'E-F29': {'clm': None, 'stance': '', 'why': 'Describes outcome mix, does not bear on any claim'}}
+Shereefdeen-et-al-2025-A-Pilot: 42 supports, 9 refutes; unlinked EVDs proposed: {'E-F4': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Methodology suitability needs judgment and agreement was limited'}, 'E-F6': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Even the best CASP kappa was only moderate, not reliable'}, 'E-F7': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Limited chance-corrected agreement shows unreliability'}, 'E-F10': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Analysis rigor needs interpretation and agreement was poor'}, 'E-F11': {'clm': 'C-C1', 'stance': 'refutes', 'why': 'Simple findings item showed no agreement beyond chance'}, 'E-F14': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Aims-methods fit needs judgment; no agreement beyond chance'}, 'E-F17': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Method-interpretation fit is interpretive; agreement was limited'}, 'E-F18': {'clm': 'C-C2a', 'stance': 'refutes', 'why': 'Interpretive item still matched humans more often than not'}, 'E-F23': {'clm': None, 'stance': '', 'why': 'Pretest on access to full text; no claim covers setup steps'}, 'E-F25': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Methodology ratings differed from human ratings'}, 'E-F27': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Recruitment ratings leaned unclear versus human yes ratings'}, 'E-F28': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Data collection ratings were close to human counts'}, 'E-F31': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Analysis rigor ratings were more positive than humans'}, 'E-F32': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Findings statement ratings were close to human ratings'}, 'E-F35': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Objective-method fit ratings were close to human ratings'}, 'E-F36': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Design-data collection ratings nearly equalled human ones'}, 'E-F38': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Interpretation fit ratings were more positive than humans'}, 'E-F39': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Researcher orientation ratings used unclear far more than humans'}, 'E-F45': {'clm': None, 'stance': '', 'why': 'Describes study sample traits; no claim covers them'}, 'E-F46': {'clm': None, 'stance': '', 'why': 'Describes study countries; no claim covers them'}, 'E-F47': {'clm': None, 'stance': '', 'why': 'Describes study methods used; no claim covers them'}}
+Zhang-et-al-2025-Large-Languag: 22 supports, 10 refutes; unlinked EVDs proposed: {'E-F6': {'clm': 'C-C2', 'stance': 'supports', 'why': 'LLMs trailed the best human reviewer on covariate checks.'}, 'E-F10': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Even with detailed prompts, LLMs trailed the best human.'}, 'E-F15': {'clm': None, 'stance': '', 'why': 'Prompt-detail effects are not covered by any claim here.'}, 'E-F16': {'clm': None, 'stance': '', 'why': 'Report length effects on accuracy are not covered by any claim.'}, 'E-F17': {'clm': None, 'stance': '', 'why': 'Methods section and year effects are not covered by any claim.'}, 'E-F19': {'clm': 'C-C5', 'stance': 'supports', 'why': 'Describes the benchmark design that could serve as a template.'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 12:55:49, ended 12:55:49, 0 s; {'Nyrhi-et': (9, 3), 'Okeke-et': (6, 2), 'Pitre-et': (1, 5), 'Shereefd': (17, 4), 'Zhang-et': (3, 3)}
+240 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/link_review.tsv
+162 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/content_verification.html
+stage verify_sonnet: 374 request(s), batch; worst case $8.24; spent so far $13.09 of $24.00
+350 of 374 requests finished; the rest get 5 more minutes
+stage verify_sonnet: done, actual $1.016 (worst case $8.24); total spent $14.11 of $24.00
+verify: 1766 items; {'CLM fail': 21, 'CLM pass': 30, 'CLM split': 6, 'CVT fail': 21, 'CVT pass': 57, 'CVT split': 4, 'PIRDOT fail': 243, 'PIRDOT pass': 562, 'PIRDOT split': 53, 'QUALITY fail': 90, 'QUALITY pass': 370, 'QUALITY split': 38, 'QUE fail': 4, 'QUE pass': 21, 'QUE split': 4, 'QUOTE fail': 14, 'QUOTE pass': 228}
+verify_images: 845 of 856 screenshots scored by Liquid d1.2-ultra
+Nyrhi-et-al-2026-Large-l: 60 checks in 18 s; 25 network requests (56 from cache); paper found by doi; DOI 10.1016/j.ebiom.2026.106238
+Okeke-et-al-2026-Compara: 89 checks in 12 s; 27 network requests (71 from cache); paper found by doi; DOI 10.18553/jmcp.2026.32.9.1062
+Pitre-et-al-2023-ChatGPT: 24 checks in 19 s; 15 network requests (19 from cache); paper found by doi; DOI 10.1101/2023.11.19.23298727
+Shereefdeen-et-al-2025-A: 72 checks in 50 s; 36 network requests (64 from cache); paper found by doi; DOI 10.1177/00469580251399374
+Zhang-et-al-2025-Large-L: 69 checks in 13 s; 37 network requests (63 from cache); paper found by doi; DOI 10.1093/jamia/ocag108
+Nyrhi-et-al-2026-Large-l: 62 signals exported for nyrhiLargeLanguageModels2026
+Okeke-et-al-2026-Compara: 62 signals exported for okekeComparativePerformanceLarge2026
+Pitre-et-al-2023-ChatGPT: 62 signals exported for pitreChatGPTAssessingRisk2023
+Shereefdeen-et-al-2025-A: 62 signals exported for shereefdeenPilotStudyGenerative2025
+Zhang-et-al-2025-Large-L: 62 signals exported for zhangLargeLanguageModels2026
+quality signals workbook: saved /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/qs_gsheet/LIVES - Appraisals - 2026-12-05 - Batch 09 - Quality appraisal, TRIPOD-LLM and Quality signals (Pangram included) (o6 h2b).xlsx. Next (Claude): create the Drive folders, upload the screenshot shards (drive_upload_plan.py, run id 2026-12-05_o6-h2b-qs), rebuild with --link-map, upload the sheet to 03 - AI-assisted Appraisals/date/batch.
+run finished: status awaiting_spot_check_a; spent $14.11 of $24.00
+# Timing report for 2026-12-05_o6-h2b
+
+5 paper(s). Minutes unless stated.
+
+## Extract and rate (pipeline stages, whole batch)
+
+| Stage | Mode | Minutes | Papers in the stage | Share per paper |
+| --- | --- | --- | --- | --- |
+| picost | batch | 15.3 | 5 | 3.1 |
+| quote_check | standard | 1.8 | 5 | 0.4 |
+| recheck | batch | 7.0 | 5 | 1.4 |
+| adjudicate | batch | 2.2 | 4 | 0.6 |
+| checks_vision | standard | 1.1 | 5 | 0.2 |
+| checks_opus | standard | 0.5 | 5 | 0.1 |
+| draft_r0 | batch | 11.7 | 5 | 2.3 |
+| draft_check | batch | 25.0 | 5 | 5.0 |
+| draft_rework | standard | 1.2 | 5 | 0.2 |
+| question_tier | batch | 0.0 | 5 | 0.0 |
+| link_reasons | batch | 1.7 | 5 | 0.3 |
+| qs | two raters and an adjudicator | 12.1 | 5 | 2.4 |
+| qs_adjudicate | batch | 3.7 | 5 | 0.7 |
+| verify_sonnet | batch | 6.4 | 5 | 1.3 |
+| **Total of stage times** |  | **89.7** |  | **18.1** |
+
+A batch stage covers all its papers at once, so the share per paper is the stage time divided by the papers in that stage. A stage log that was merged from a resumed run lists stages of several sessions.
+
+## Publish (SRC page, review sheet, screenshots)
+
+### Per paper
+
+| Paper | Step | Started (UTC) | Minutes |
+| --- | --- | --- | --- |
+| (none recorded) |  |  |  |
+
+### Per batch (the whole run)
+
+| Step | Minutes |
+| --- | --- |
+| (none recorded) |  |
+
+Publish total (SRC batch, sheet and screenshot steps, whole run): 0.0 minutes. Per-paper rows for src_write and src_judge show the same shared wait for every paper in the batch, so they are not added up.
+

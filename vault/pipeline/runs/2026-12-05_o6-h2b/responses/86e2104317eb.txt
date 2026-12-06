@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F41",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers identifying human and ChatGPT (GPT-5) ratings and the explicit total of 21 studies are not shown; each set of counts sums to 21.",
+      "reason": "The full quoted row is visible and matches all reported counts and percentages in order: equal Yes ratings, fewer No ratings, and more Unclear ratings in the second set."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "Also, tables and figures as well as supplementary files",
+      "quote_end": "may have led to a potential underestimation of performance.",
+      "locator": "Discussion",
+      "reason": "Double-reviewer TRIPOD scores are a relevant reference, but the models could not assess evidence in tables, figures, or supplements, limiting what the comparison measures."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": 6,
+      "quote_start": "The mean represents the average across all",
+      "quote_end": "average across all the checklist subitems.",
+      "locator": "Results, Table 1 footnote",
+      "reason": "The reported ranges and IQRs describe variation across checklist subitems, not uncertainty in the performance estimates or differences between models."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 6,
+      "quote_start": "Additionally, these studies could have been part",
+      "quote_end": "were not publicly available and were thus completely new to the LLMs.",
+      "locator": "Discussion, limitations",
+      "reason": "The reference scores were not public, but the authors could not rule out exposure to the evaluation papers during model training."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Those 3 LLMs performed better than the baseline,",
+      "quote_end": "correct in assigning “reported” and “not reported.”",
+      "locator": "Results, Section 3.1; see also Table 1",
+      "reason": "The paper reports model-specific and baseline F1 scores, making the magnitude of the differences explicit: 0.74 and 0.73 for the two leading models versus 0.58 for the baseline."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Using large language models for automated assessment",
+      "quote_end": "quality and completeness of prediction model studies",
+      "locator": "Title",
+      "reason": "The title names the model type, task, and domain, but describes using LLMs rather than explicitly identifying the study as a model evaluation."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "However, for the proprietary LLMs, to avoid violating publisher’s terms",
+      "quote_end": "to evaluate quote correctness (see Section 2.5.3).",
+      "locator": "Methods, Section 2.5.1, Reference standard",
+      "reason": "The paper explains the restriction to 70 publicly available papers, identifies the seven with reference quotes, and accounts for variation in reporting prevalence through a subitem-specific baseline."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The task of each LLM consisted of a combined",
+      "quote_end": "the respective subitem was reported (evidence retrieval task).",
+      "locator": "Methods, Section 2.3, LLM task; see also Sections 2.5.2–2.5.3",
+      "reason": "The paper defines the binary label and supporting quote and explains how each output is compared with the manual reference."
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Each LLM prompt also included a general instruction",
+      "quote_end": "We did not follow specific processes to optimize this prompt.",
+      "locator": "Methods, Section 2.4, LLM prompts",
+      "reason": "The authors describe the worked abstract example and state that they did not formally optimize the prompt, but do not establish that the example came from outside the evaluation set."
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Finally, our study was not registered upfront",
+      "quote_end": "thresholds for acceptable performance of the LLM upfront.",
+      "locator": "Discussion, limitations",
+      "reason": "The authors disclose that an internal protocol existed, but do not make it available or explain how readers can access it."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "No involvement statement found",
+      "reason": "The paper does not report involvement by patients, the public, or intended end users, nor does it explicitly state that none were involved."
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "However, for the proprietary LLMs, to avoid violating publisher’s terms",
+      "quote_end": "89 assessments that were conducted per LLM.",
+      "locator": "Methods, Section 2.5.1, Reference standard",
+      "reason": "The section traces the flow from 154 candidate papers to 70 included papers and 89 study-type assessments per model, and identifies the seven-paper quote subset."
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "The sensitivity, precision, and F1-score of the 5 LLMs",
+      "quote_end": "89 assessments of 70 scientific papers are presented.",
+      "locator": "Results, Table 1 footnote; see also Table 2",
+      "reason": "The paper gives the overall scoring sample and model-specific quote-analysis counts, but does not show the applicable denominator for each subitem-level classification analysis in the main results."
+    }
+  ]
+}

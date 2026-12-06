@@ -1,0 +1,3597 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs comparing novelty in full computing research reports from ICLR and arXiv surveys scored lower after evidence checks (26% of raw F1 score retained on average; 5 of 54 model-dimension results retained at least half).",
+     "quote": "The average model retains only 26% of its raw F1 after faithfulness filtering.",
+     "page": 6
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5.5 led GPT-5.4-mini in judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method: 71.5%, 61.0%, and 43.1% vs. 52.1%, 37.3%, and 29.2%).",
+     "quote": "GPT-5.5‡ 84.8 0.0 15.7 71.5 69.4 0.0 12.1 61.0 78.7 0.0 45.3 43.1",
+     "page": 7
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepReviewer-14B beat CycleReviewer-8B at judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method: 15.9%, 15.7%, and 9.7% vs. 2.4%, 2.9%, and 0.5%).",
+     "quote": "Notably, CycleReviewer-8B and DeepReviewer-14B reach at most 15.9% Verified F1, suggesting that review-oriented fine-tuning does not necessarily transfer to fine-grained, evidence-grounded novelty judgment.",
+     "page": 6
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5.5 and GLM-5.1 showed weaker grounding for method than task overlap in full computing research reports from ICLR and arXiv surveys (GPT-5.5 retained 55% vs. 84% of raw F1 score; GLM-5.1 hallucination rate: 27.2% vs. 0.0%).",
+     "quote": "Even GPT-5.5, the strongest model overall, retains 84% of its raw F1 on task but only 55% on method, confirming that method-level novelty is the most fragile setting for LLM-based review support.",
+     "page": 6
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys were better at ruling out overlap than detecting it (accuracy, task: 92% vs. 59%; problem: 97% vs. 51%; method: 90% vs. 47%).",
+     "quote": "Models achieve 90–97% negative accuracy but only 47–59% positive accuracy, as shown in Figure 5.",
+     "page": 6
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys supported false overlap calls less often than correct ones (hallucination: 24.9% vs. 6.4%; mismatch: 85.1% vs. 72.5%; passed both checks: 11% vs. 26%).",
+     "quote": "Hallucination Rate rises from 6.4% on true positives to 24.9% on false positives. Mismatch Rate also increases, from 72.5% to 85.1%. Only 11% of false-positive predictions survive the full cascade, compared with 26% of true positives.",
+     "page": 6
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys did better before evidence checks with full text than with abstracts, but worse after (mean F1 score change: raw up 3.9 points; verified down 5.0 points).",
+     "quote": "Raw F1 increases for 13 of 18 models, with a mean gain of 3.9 points. But verified F1 decreases for 16 of 18 models, with a mean loss of 5.0 points.",
+     "page": 7
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys showed more reasoning mismatches with full text than with abstracts (mismatch rate: 72.6% vs. 63.6%; hallucination rate: 6.3% vs. 0.5%).",
+     "quote": "Mismatch Rate rises from 63.6% on abstracts to 72.6% on full papers, while Hallucination Rate remains low at 0.5% on abstracts and 6.3% on full papers.",
+     "page": 8
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "12 frontier LLMs scored lower when grouping computing research reports by similarity in 85 cases from arXiv surveys than when judging pairs (mean verified F1 score: 17% task, 8% problem, and 7% method; 38-62% of pairwise scores).",
+     "quote": "Panel-mean Verified F1 drops to 17%, 8%, and 7% for task, problem, and method. These scores retain only 38–62% of the corresponding pairwise values.",
+     "page": 8
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLMs grouping computing research reports from arXiv surveys by similarity showed more reasoning mismatches than quote hallucinations (task: 75% vs. 0.0%; problem: 87% vs. 3.0%; method: 86% vs. 5.6%).",
+     "quote": "The main failure is still mismatch, with panel means of 75%, 87%, and 86%.",
+     "page": 8
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 215,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 225,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 227,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-62"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 199,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q3",
+     "reason": "The extraction references Q3 but does not provide its wording."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q1",
+     "reason": "The extraction references Q1 but does not provide its wording."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q2",
+     "reason": "The extraction references Q2 but does not provide its wording."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs comparing novelty in full computing research reports from ICLR and arXiv surveys scored lower after evidence checks (26% of raw F1 score retained on average; 5 of 54 model-dimension results retained at least half).",
+     "quote": "The average model retains only 26% of its raw F1 after faithfulness filtering.",
+     "page": 6
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5.5 led GPT-5.4-mini in judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method: 71.5%, 61.0%, and 43.1% vs. 52.1%, 37.3%, and 29.2%).",
+     "quote": "GPT-5.5‡ 84.8 0.0 15.7 71.5 69.4 0.0 12.1 61.0 78.7 0.0 45.3 43.1",
+     "page": 7
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepReviewer-14B beat CycleReviewer-8B at judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method: 15.9%, 15.7%, and 9.7% vs. 2.4%, 2.9%, and 0.5%).",
+     "quote": "Notably, CycleReviewer-8B and DeepReviewer-14B reach at most 15.9% Verified F1, suggesting that review-oriented fine-tuning does not necessarily transfer to fine-grained, evidence-grounded novelty judgment.",
+     "page": 6
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5.5 and GLM-5.1 showed weaker grounding for method than task overlap in full computing research reports from ICLR and arXiv surveys (GPT-5.5 retained 55% vs. 84% of raw F1 score; GLM-5.1 hallucination rate: 27.2% vs. 0.0%).",
+     "quote": "Even GPT-5.5, the strongest model overall, retains 84% of its raw F1 on task but only 55% on method, confirming that method-level novelty is the most fragile setting for LLM-based review support.",
+     "page": 6
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys were better at ruling out overlap than detecting it (accuracy, task: 92% vs. 59%; problem: 97% vs. 51%; method: 90% vs. 47%).",
+     "quote": "Models achieve 90–97% negative accuracy but only 47–59% positive accuracy, as shown in Figure 5.",
+     "page": 6
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys supported false overlap calls less often than correct ones (hallucination: 24.9% vs. 6.4%; mismatch: 85.1% vs. 72.5%; passed both checks: 11% vs. 26%).",
+     "quote": "Hallucination Rate rises from 6.4% on true positives to 24.9% on false positives. Mismatch Rate also increases, from 72.5% to 85.1%. Only 11% of false-positive predictions survive the full cascade, compared with 26% of true positives.",
+     "page": 6
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "18 LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys did better before evidence checks with full text than with abstracts, but worse after (mean F1 score change: raw up 3.9 points; verified down 5.0 points).",
+     "quote": "Raw F1 increases for 13 of 18 models, with a mean gain of 3.9 points. But verified F1 decreases for 16 of 18 models, with a mean loss of 5.0 points.",
+     "page": 7
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys showed more reasoning mismatches with full text than with abstracts (mismatch rate: 72.6% vs. 63.6%; hallucination rate: 6.3% vs. 0.5%).",
+     "quote": "Mismatch Rate rises from 63.6% on abstracts to 72.6% on full papers, while Hallucination Rate remains low at 0.5% on abstracts and 6.3% on full papers.",
+     "page": 8
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "12 frontier LLMs scored lower when grouping computing research reports by similarity in 85 cases from arXiv surveys than when judging pairs (mean verified F1 score: 17% task, 8% problem, and 7% method; 38-62% of pairwise scores).",
+     "quote": "Panel-mean Verified F1 drops to 17%, 8%, and 7% for task, problem, and method. These scores retain only 38–62% of the corresponding pairwise values.",
+     "page": 8
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "LLMs grouping computing research reports from arXiv surveys by similarity showed more reasoning mismatches than quote hallucinations (task: 75% vs. 0.0%; problem: 87% vs. 3.0%; method: 86% vs. 5.6%).",
+     "quote": "The main failure is still mismatch, with panel means of 75%, 87%, and 86%.",
+     "page": 8
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 215,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 225,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 227,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 203,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-62"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 199,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "links_to_question": false,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "statement": "GPT-5.2 or Gemini-3.1-Pro checked whether quotes supported novelty judgments in 100 positive outputs with real quotes and agreed with human raters (87.0% agreement; Cohen's kappa 0.74; F1 score for unsupported reasoning 86.3%).",
+    "quote": "Table 17 shows that the LLM judge agrees with human labels in 87.0% of cases (95% Wilson CI: 79.0–92.2), with Cohen’s κ = 0.74. For identifying unsupported reasoning, the judge achieves 78.8% precision, 95.3% recall, and 86.3% F1. Only 2 of 48 judge-supported cases were marked unsupported by humans",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F1": "Human agreement helps interpret the evidence checks behind the pairwise scores.",
+     "E-F2": "The audit checks whether the judge applies the evidence requirement as human raters do.",
+     "E-F3": "The audit tests a judge used in scoring the models' novelty assessments.",
+     "E-F4": "The audit checks the judge that decides whether quotations support a novelty judgment.",
+     "E-F6": "Human labels provide a check on how the judge flags unsupported reasoning.",
+     "E-F7": "The audit checks the evidence judge used when comparing different amounts of paper text.",
+     "E-F8": "Human raters check whether cited passages actually support the models' explanations.",
+     "E-F9": "The audit includes grouping outputs and checks how the judge evaluates their evidence.",
+     "E-F10": "The audit checks the reasoning judgments that count toward verified grouping performance."
+    }
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "GPT-5.2 judged method overlap on 619 full research report pairs more leniently than Gemini-3.1-Pro did for both GPT models (Verified F1 score for GPT-5.5: 63.7% vs. 43.1%; for GPT-5.4-mini: 36.5% vs. 29.2%).",
+    "quote": "GPT-5.5 method 63.7 43.1 −20.6",
+    "page": 21,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F2": "The same pairwise outputs earned higher method scores under the same-family judge.",
+     "E-F4": "The larger score differences for methods show where judge choice matters most.",
+     "E-F9": "Judge sensitivity in pairwise scores qualifies their use as a baseline for grouping."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-5.2, Gemini-3.1-Pro and DeepSeek-V4-Pro varied in accuracy against human labels when checking evidence in 60 disputed Claude Sonnet 4.6 outputs (80%, 43% and 32%, respectively, vs. 55% for majority vote).",
+    "quote": "On the 60 contested records, GPT-5.2 reaches 80% accuracy, compared with 55% for majority vote, 43% for Gemini-3.1-Pro, and 32% for DeepSeek-V4-Pro as shown in Table 21.",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Disagreement on hard cases shows how judge choice can affect verified novelty scores.",
+     "E-F2": "The judges' differing accuracy on disputed cases qualifies the verified pairwise scores.",
+     "E-F11": "The disputed cases show how judges compare with humans when the judges disagree."
+    }
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "Three PhD-level raters checked the reference labels for 30 NovGauge items and largely agreed with the original human labels (93.3% overall; 96.7% for task; 90.0% for problem; 93.3% for method).",
+    "quote": "Three annotators independently reviewed each item, giving 90 reviews in total. Table 5 reports 93.3% overall agreement.",
+    "page": 14,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Independent raters largely reproduced the human labels used to score model judgments.",
+     "E-F2": "The audit tests the stability of the dimension labels used in pairwise scoring.",
+     "E-F5": "The audit checks the reference labels used to identify missed and spurious overlap."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "DeepReviewer-7B and LLaMA-OpenReviewer-8B were left out of the novelty score tables after failing the output format or missing labeled overlap (0 parseable DeepReviewer-7B outputs; 647 of 649 positives missed by LLaMA-OpenReviewer-8B).",
+    "quote": "In its completed positive-pair run, covering 649 dimension-specific instances, it predicted is_similar=false for 647 of 649 instances and copied the prompt’s JSON schema verbatim into the evidence fields",
+    "page": 22,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F3": "These failures explain why two specialized peer-review models are absent from the score tables."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "The 18 models' scores for judging overlap in full research report pairs varied little across 3 runs at temperature 0.6 (typical standard deviation: 0.5-3.0 percentage points for raw and Verified F1 scores).",
+    "quote": "Each standard deviation is computed across three independent inference runs at temperature 0.6 on the same test set, reflecting output variability due to sampling randomness.",
+    "page": 19,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Repeated runs show how much the raw and verified scores vary due to sampling.",
+     "E-F2": "The run-to-run variation helps interpret differences in full-text pairwise scores.",
+     "E-F3": "Repeated runs show how stable the reported model scores are under resampling."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "The 18 models assessing overlap in 236 positive ICLR research report pairs kept similar rankings after the 189 pairs from 2026 were removed (Spearman correlation 0.87-0.98 between full and pre-2026 rankings).",
+    "quote": "Table 8 shows Spearman correlations of 0.87–0.98 across input settings and metrics. These values indicate stable rankings after removing 2026.",
+    "page": 15,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "Removing the dominant year tests whether the pairwise rankings depend on that year's examples.",
+     "E-F2": "The rankings stayed similar across input settings after removing the dominant year."
+    }
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Among 12 models, the top 4 kept their ranks from 619 full research report pairs to 85 grouping instances, but GLM-5.1 fell and Claude Opus 4.7 came last (5th to 11th for GLM-5.1; 2.6% Verified F1 score for Claude Opus 4.7).",
+    "quote": "The top of the leaderboard is stable: GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro and Flash-Lite hold the top four positions on both evaluations. The middle of the leaderboard is not: GLM-5.1 drops from 5th to 11th (−6 ranks), Claude Opus 4.7 collapses to last place (VF1 = 2.6%), while two DeepSeek-V4 variants jump four ranks in the opposite direction.",
+    "page": 20,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F9": "The ranking comparison shows which pairwise results carry over to grouping and which do not."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "NovGauge drew 679 research reports from ICLR and computer science surveys, with more positive than negative overlap examples and fewer grouping instances (463 vs. 156 among 619 pairs; 85 grouping instances from 50 sets).",
+    "quote": "At the paper-pair level, the pairwise subset contains 619 records, of which 463 are labeled positive and 156 are labeled negative. Because each available dimension is evaluated independently, these records yield 875 dimension-specific evaluation instances, of which 649 carry positive labels and 226 carry negative labels.",
+    "page": 4,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs support their judgments about research reports' novelty with evidence from the reports?",
+    "original_wording": "We present NOVGAUGE, a human-anchored benchmark for fine-grained novelty assessment diagnosis."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs identify what overlaps between a submission and a flagged prior report?",
+    "original_wording": "This leaves the operational review question unanswered: given a submission and a flagged prior work, which novelty dimension overlaps, and is the cited evidence faithful?"
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs judge what's new about a research report's task, problem, or method?",
+    "original_wording": "We introduce NOVGAUGE, a benchmark designed to enable fine-grained diagnosis of novelty judgment."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Scoring novelty judgments without checking their evidence overstates how well LLMs judge novelty.",
+    "quote": "Our evaluation of 18 LLMs reveals that accuracy is a misleading metric. Only 5 of 54 model-dimension pairs retain more than half of their raw F1 after faithfulness filtering.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q1": "A correct label does not show that the evidence backs the novelty judgment.",
+     "Q-Q2": "An apparently correct overlap decision can still lack supporting text.",
+     "E-F1": "The scores fall when a correct label also has to be supported by evidence.",
+     "E-F2": "Pairwise judgments score worse when their evidence is checked.",
+     "E-F3": "The model comparison shows why judging correct labels alone can be misleading."
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs have more trouble backing up novelty judgments when grouping reports than when comparing pairs.",
+    "quote": "Multi-paper grouping amplifies this faithfulness cliff, where even GPT-5.5 degrades substantially.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Grouping reports makes it harder to back novelty judgments with evidence.",
+     "Q-Q3": "The conclusion qualifies novelty judgments when models assess several reports at once.",
+     "E-F9": "The pairwise and grouping comparison shows a larger drop in verified performance for grouping.",
+     "E-F10": "The grouping results show that evidence checking substantially reduces even the leading model's performance."
+    }
+   },
+   "C-C3a": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs have the hardest time backing up judgments about whether a research method is new.",
+    "quote": "This bottleneck is most severe for method-level novelty",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "This identifies the novelty dimension in which supporting evidence is hardest to provide.",
+     "Q-Q2": "Method overlap is the hardest kind of overlap for models to back up.",
+     "Q-Q3": "The claim distinguishes method judgments from judgments about tasks and problems.",
+     "E-F1": "The score comparison across dimensions shows the sharpest evidence penalty for methods.",
+     "E-F4": "The comparison across dimensions identifies method judgments as especially hard to substantiate."
+    }
+   },
+   "C-C3b": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs have more trouble backing up novelty judgments when they receive more of each report.",
+    "quote": "worsens with longer paper context",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The amount of text affects whether models back their novelty judgments with evidence.",
+     "Q-Q2": "Providing more text does not necessarily make an overlap judgment easier to substantiate.",
+     "Q-Q3": "The amount of text affects how well models substantiate their judgments across novelty dimensions.",
+     "E-F7": "The comparison across input lengths shows that longer inputs can worsen evidence grounding."
+    }
+   },
+   "C-C3c": {
+    "id": "C-C3c",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs often cite implementation details that do not support their claims about a report's contribution.",
+    "quote": "often arises from a gap between contribution-level reasoning and implementation-level evidence.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "A real quotation about implementation can still fail to support a novelty judgment.",
+     "Q-Q2": "A passage describing how a method works may not establish the claimed overlap.",
+     "E-F8": "The analysis identifies a mismatch between the scope of the claim and the scope of the quoted evidence."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs miss genuine overlap between research reports more often than they flag overlap that is not there.",
+    "quote": "Across settings, LLMs also exhibit a conservative similarity bias, tending to reject genuine overlap more often than they invent spurious similarity.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Models often miss real overlap before the evidence for a positive judgment can even be checked.",
+     "Q-Q3": "The claim identifies the more common error in judging whether contributions overlap.",
+     "E-F5": "The error analysis shows more missed overlaps than false alarms."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "LLMs remain unreliable at judging scientific novelty when their judgments must be backed by evidence.",
+    "quote": "These results suggest that current LLMs remain far from reliable scientific novelty assessment, particularly when correctness is conditioned on faithful evidence grounding.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim answers whether models reliably support their novelty judgments with evidence.",
+     "Q-Q2": "Models do not reliably substantiate overlap with a flagged prior report.",
+     "Q-Q3": "Weak evidence grounding limits confidence in model judgments across novelty dimensions.",
+     "E-F1": "The gap between raw and verified scores shows weak performance under the evidence requirement.",
+     "E-F2": "The verified pairwise scores show weak evidence-backed overlap judgments.",
+     "E-F3": "The model comparison shows that evidence grounding remains a problem across systems.",
+     "E-F9": "The grouping results extend the reliability concern beyond pairwise comparisons."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "NovGauge draws only on ICLR and computer science arXiv surveys, leaving performance in other disciplines untested.",
+    "quote": "Domain scope. All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F7",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "The gap between raw and verified scores has not been tested in other disciplines.",
+     "E-F2": "The pairwise scores may not carry over to reports in other fields.",
+     "E-F3": "The comparison does not establish how the models rank outside this corpus.",
+     "E-F4": "The relative difficulty of the novelty dimensions may differ in other fields.",
+     "E-F5": "The study does not establish whether other fields show the same tendency to miss overlap.",
+     "E-F7": "The effects of using more of each report have not been tested across disciplines.",
+     "E-F9": "The grouping results do not establish performance on literature from other fields."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Verified novelty scores depend on GPT-5.2 and Gemini-3.1-Pro, so scores from a substitute judge may not be comparable.",
+    "quote": "LLM judge dependency. The cascading metric relies on LLM judges (GPT-5.2 and Gemini-3.1-Pro). Researchers without access can substitute another capable model at some cost in comparability.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F1": "A different judge could change the gap between raw and verified scores.",
+     "E-F2": "The reported verified pairwise scores depend on which judge accepts the evidence.",
+     "E-F3": "Comparisons based on verified model scores may shift with a substitute judge.",
+     "E-F4": "A different judge may assess evidence for individual novelty dimensions differently.",
+     "E-F6": "Another judge may flag a different set of explanations as unsupported.",
+     "E-F7": "The effect of input length on verified scores may depend on the judge used.",
+     "E-F8": "Which explanations count as unsupported depends partly on how the judge reads the quoted passages.",
+     "E-F9": "A different evidence judge could alter the comparison between grouping and pairwise scores.",
+     "E-F10": "The verified grouping scores depend on which explanations the judges accept."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Uneven counts of negative cases make F1 estimates less stable for the problem dimension, which has only 33 negatives.",
+    "quote": "Per-dimension negative imbalance. Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "The small negative sample makes the problem-dimension scores less precise.",
+     "E-F2": "Problem-level pairwise scores have fewer negative examples to constrain them.",
+     "E-F3": "Model comparisons on problem-level novelty are less precise because negatives are scarce.",
+     "E-F5": "Few negative cases limit how precisely false alarms can be estimated for the problem dimension."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Some ICLR 2025-2026 reviews used to identify overlap may have been drafted with LLM assistance.",
+    "quote": "Reviewer LLM contamination. A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human expertise.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F1": "Some overlap examples may have been sourced from reviews whose wording was model-assisted.",
+     "E-F2": "Some positive pairwise examples were sourced from reviews that may have had LLM drafting help.",
+     "E-F17": "Possible LLM drafting assistance qualifies the review sources used in the year-based comparison."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "NovGauge tests novelty judgments once candidate reports are supplied, not whether models can find relevant prior work.",
+    "quote": "Retrieval scope. NOVGAUGE evaluates judgment after candidate papers are retrieved. It can serve as the judgment stage of a retrieval pipeline. Evaluation of the full retrieval process is left to future work.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "The scores measure judgment after candidate prior reports have already been identified.",
+     "E-F2": "Pairwise scores say nothing about whether a model could find the comparison report.",
+     "E-F9": "Grouping scores apply to supplied sets, not to candidate sets a model finds itself."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The ten most-used surveys supply more than half of the verified survey sentences.",
+    "quote": "The top-10 contributing surveys account for 54% of all sentences.",
+    "applies_to": [
+     "E-F5",
+     "E-F9",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F5": "The mix of missed and spurious overlap may reflect examples from a small group of surveys.",
+     "E-F9": "The survey sentences used to build grouping examples are concentrated in a few sources.",
+     "E-F19": "The corpus totals obscure how heavily the survey sentences draw on a few sources."
+    }
+   }
+  },
+  "dropped_links": [],
+  "writing_rules": {
+   "E-F11": {
+    "chars": 227,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F12": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 193,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F16": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-3.0"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.98"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F18": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 105,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 86,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3a": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3b": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3c": {
+    "chars": 102,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 101,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 114,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 118,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 117,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 95,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 118,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 81,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "18 LLMs comparing novelty in full computing research reports from ICLR and arXiv surveys scored lower after evidence checks (26% of raw F1 score retained on average; 5 of 54 model-dimension results retained at least half).",
+    "quote": "The average model retains only 26% of its raw F1 after faithfulness filtering.",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 222,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.875,
+     "numbers_in_source": 0.925
+    },
+    "score": 0.875,
+    "spread": 0.151
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "18 LLMs comparing novelty in full computing research reports from ICLR and arXiv surveys",
+      "verdict": "supported",
+      "words": "Evaluated LLMs: 18; 619 CS/AI paper pairs (875 dimension-specific instances) from ICLR 2023–2026 reviews and 2023–2024 CS arXiv surveys; Full-paper content granularity"
+     },
+     {
+      "detail": "scored lower after evidence checks (26% of raw F1 score retained on average)",
+      "verdict": "supported",
+      "words": "The average model retains only 26% of its raw F1 after faithfulness filtering."
+     },
+     {
+      "detail": "5 of 54 model-dimension results retained at least half",
+      "verdict": "supported",
+      "words": "Only 5 of 54 model-dimension cells retain at least half of their raw F1 after faithfulness filtering, as shown in Figure 3b."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-5.5 led GPT-5.4-mini in judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method: 71.5%, 61.0%, and 43.1% vs. 52.1%, 37.3%, and 29.2%).",
+    "quote": "GPT-5.5‡ 84.8 0.0 15.7 71.5 69.4 0.0 12.1 61.0 78.7 0.0 45.3 43.1",
+    "page": 7,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.937,
+     "numbers_in_source": 0.973
+    },
+    "score": 0.937,
+    "spread": 0.063
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "GPT-5.5 led GPT-5.4-mini in judging novelty overlap in full computing research reports from ICLR and arXiv surveys",
+      "verdict": "supported",
+      "words": "GPT-5.5 leads all 18 models in Verified F1 across all three dimensions... ahead of runner-up GPT-5.4-mini; Full-paper content granularity; 619 CS/AI paper pairs ... from ICLR 2023–2026 reviews and 2023–2024 CS arXiv surveys"
+     },
+     {
+      "detail": "GPT-5.5 verified F1 score (task, problem, method): 71.5%, 61.0%, and 43.1%",
+      "verdict": "supported",
+      "words": "GPT-5.5‡ 84.8 0.0 15.7 71.5 69.4 0.0 12.1 61.0 78.7 0.0 45.3 43.1"
+     },
+     {
+      "detail": "GPT-5.4-mini verified F1 score (task, problem, method): 52.1%, 37.3%, and 29.2%",
+      "verdict": "supported",
+      "words": "GPT-5.4-mini‡ 68.1 0.0 23.4 52.1 56.7 1.0 33.5 37.3 60.8 0.3 51.7 29.2"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "DeepReviewer-14B beat CycleReviewer-8B at judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method: 15.9%, 15.7%, and 9.7% vs. 2.4%, 2.9%, and 0.5%).",
+    "quote": "Notably, CycleReviewer-8B and DeepReviewer-14B reach at most 15.9% Verified F1, suggesting that review-oriented fine-tuning does not necessarily transfer to fine-grained, evidence-grounded novelty judgment.",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.889,
+     "numbers_in_source": 0.947
+    },
+    "score": 0.889,
+    "spread": 0.084
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "DeepReviewer-14B beat CycleReviewer-8B at judging novelty overlap in full computing research reports from ICLR and arXiv surveys",
+      "verdict": "supported",
+      "words": "DeepReviewer-14B achieves 15.9% (task), 15.7% (problem), and 9.7% (method) Verified F1, while CycleReviewer-8B achieves 2.4%, 2.9%, and 0.5% Verified F1; Full-paper content granularity"
+     },
+     {
+      "detail": "DeepReviewer-14B verified F1 score (task, problem, method): 15.9%, 15.7%, and 9.7%",
+      "verdict": "supported",
+      "words": "DeepReviewer-14B 60.7 8.7 71.3 15.9 73.1 28.6 70.0 15.7 41.9 11.1 74.0 9.7"
+     },
+     {
+      "detail": "CycleReviewer-8B verified F1 score (task, problem, method): 2.4%, 2.9%, and 0.5%",
+      "verdict": "supported",
+      "words": "CycleReviewer-8B 20.6 26.0 84.2 2.4 22.5 24.2 83.0 2.9 10.0 39.0 92.0 0.5"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "GPT-5.5 and GLM-5.1 showed weaker grounding for method than task overlap in full computing research reports from ICLR and arXiv surveys (GPT-5.5 retained 55% vs. 84% of raw F1 score; GLM-5.1 hallucination rate: 27.2% vs. 0.0%).",
+    "quote": "Even GPT-5.5, the strongest model overall, retains 84% of its raw F1 on task but only 55% on method, confirming that method-level novelty is the most fragile setting for LLM-based review support.",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 227,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.932,
+     "numbers_in_source": 0.974
+    },
+    "score": 0.932,
+    "spread": 0.055
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "GPT-5.5 and GLM-5.1 showed weaker grounding for method than task overlap in full computing research reports from ICLR and arXiv surveys",
+      "verdict": "supported",
+      "words": "Method-level novelty is the least faithful dimension for nearly all models; Full-paper content granularity"
+     },
+     {
+      "detail": "GPT-5.5 retained 55% (method) vs. 84% (task) of raw F1 score",
+      "verdict": "supported",
+      "words": "Even GPT-5.5, the strongest model overall, retains 84% of its raw F1 on task but only 55% on method"
+     },
+     {
+      "detail": "GLM-5.1 hallucination rate: 27.2% (method) vs. 0.0% (task)",
+      "verdict": "supported",
+      "words": "For GLM-5.1, the method hallucination rate is 27.2%, compared with 0.0% on task."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys were better at ruling out overlap than detecting it (accuracy, task: 92% vs. 59%; problem: 97% vs. 51%; method: 90% vs. 47%).",
+    "quote": "Models achieve 90–97% negative accuracy but only 47–59% positive accuracy, as shown in Figure 5.",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 203,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.89,
+     "numbers_in_source": 0.944
+    },
+    "score": 0.89,
+    "spread": 0.145
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys were better at ruling out overlap than detecting it",
+      "verdict": "supported",
+      "words": "Models achieve 90–97% negative accuracy but only 47–59% positive accuracy, as shown in Figure 5."
+     },
+     {
+      "detail": "accuracy, task: 92% vs. 59%; problem: 97% vs. 51%; method: 90% vs. 47%",
+      "verdict": "supported",
+      "words": "90–97% negative accuracy (92% task, 97% problem, 90% method) versus only 47–59% positive accuracy (59% task, 51% problem, 47% method)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports_EVD": [],
+    "statement": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys supported false overlap calls less often than correct ones (hallucination: 24.9% vs. 6.4%; mismatch: 85.1% vs. 72.5%; passed both checks: 11% vs. 26%).",
+    "quote": "Hallucination Rate rises from 6.4% on true positives to 24.9% on false positives. Mismatch Rate also increases, from 72.5% to 85.1%. Only 11% of false-positive predictions survive the full cascade, compared with 26% of true positives.",
+    "page": 6,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.906,
+     "numbers_in_source": 0.953
+    },
+    "score": 0.906,
+    "spread": 0.074
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "18 LLMs comparing full computing research reports from ICLR and arXiv surveys supported false overlap calls less often than correct ones",
+      "verdict": "supported",
+      "words": "Only 11% of false-positive predictions survive the full cascade, compared with 26% of true positives."
+     },
+     {
+      "detail": "hallucination: 24.9% vs. 6.4%",
+      "verdict": "supported",
+      "words": "Hallucination Rate rises from 6.4% on true positives to 24.9% on false positives."
+     },
+     {
+      "detail": "mismatch: 85.1% vs. 72.5%",
+      "verdict": "supported",
+      "words": "Mismatch Rate also increases, from 72.5% to 85.1%."
+     },
+     {
+      "detail": "passed both checks: 11% vs. 26%",
+      "verdict": "supported",
+      "words": "Only 11% of false-positive predictions survive the full cascade, compared with 26% of true positives."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "18 LLMs judging novelty overlap in computing research reports did better with full text than abstracts before evidence checks, but worse after (mean F1 score change: raw up 3.9 points for 13 models; verified down 5.0 points for 16).",
+    "quote": "Raw F1 increases for 13 of 18 models, with a mean gain of 3.9 points. But verified F1 decreases for 16 of 18 models, with a mean loss of 5.0 points.",
+    "page": 7,
+    "jp_review": {
+     "decision": "revised",
+     "revision": "18 LLMs judging novelty overlap in ICLR and arXiv survey computing research reports did better with full text than abstracts before evidence checks (13 models), but worse after (16 models; mean F1 score change: raw up 3.9 points; verified down 5.0 points).",
+     "note": "applied from JP decisions in LIVES - Monitor (2026-12-05)"
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 244,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.841,
+     "numbers_in_source": 0.888
+    },
+    "score": 0.841,
+    "spread": 0.226
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "18 LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys did better before evidence checks with full text than with abstracts, but worse after",
+      "verdict": "partly",
+      "words": "Raw F1 increases for 13 of 18 models, with a mean gain of 3.9 points. But verified F1 decreases for 16 of 18 models, with a mean loss of 5.0 points."
+     },
+     {
+      "detail": "mean F1 score change: raw up 3.9 points; verified down 5.0 points",
+      "verdict": "supported",
+      "words": "with a mean gain of 3.9 points. But verified F1 decreases for 16 of 18 models, with a mean loss of 5.0 points."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that the direction held on average (for 13 of 18 models on raw F1 and 16 of 18 models on verified F1) rather than for all 18 models."
+   },
+   "status": "edited by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports_EVD": [],
+    "statement": "LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys showed more reasoning mismatches with full text than with abstracts (mismatch rate: 72.6% vs. 63.6%; hallucination rate: 6.3% vs. 0.5%).",
+    "quote": "Mismatch Rate rises from 63.6% on abstracts to 72.6% on full papers, while Hallucination Rate remains low at 0.5% on abstracts and 6.3% on full papers.",
+    "page": 8,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.902,
+     "numbers_in_source": 0.962
+    },
+    "score": 0.902,
+    "spread": 0.14
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "LLMs judging novelty overlap in computing research reports from ICLR and arXiv surveys showed more reasoning mismatches with full text than with abstracts",
+      "verdict": "supported",
+      "words": "Mismatch Rate rises from 63.6% on abstracts to 72.6% on full papers"
+     },
+     {
+      "detail": "mismatch rate: 72.6% vs. 63.6%",
+      "verdict": "supported",
+      "words": "Mismatch Rate rises from 63.6% on abstracts to 72.6% on full papers"
+     },
+     {
+      "detail": "hallucination rate: 6.3% vs. 0.5%",
+      "verdict": "supported",
+      "words": "while Hallucination Rate remains low at 0.5% on abstracts and 6.3% on full papers."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q3": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "statement": "12 frontier LLMs scored lower when grouping computing research reports by similarity in 85 cases from arXiv surveys than when judging pairs (mean verified F1 score: 17% task, 8% problem, 7% method; 38 to 62% of the pairwise scores).",
+    "quote": "Panel-mean Verified F1 drops to 17%, 8%, and 7% for task, problem, and method. These scores retain only 38–62% of the corresponding pairwise values.",
+    "page": 8,
+    "jp_review": {
+     "decision": "revised",
+     "revision": "12 frontier LLMs scored lower when grouping computing research reports by similarity in 85 cases from arXiv surveys than when judging pairs (mean verified F1 score: 17% task, 8% problem, 7% method; 38 to 62% of the pairwise scores).",
+     "note": "applied from JP decisions in LIVES - Monitor (2026-12-05)"
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-62"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.824,
+     "numbers_in_source": 0.842
+    },
+    "score": 0.824,
+    "spread": 0.206
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "12 frontier LLMs scored lower when grouping computing research reports by similarity in 85 cases from arXiv surveys than when judging pairs",
+      "verdict": "supported",
+      "words": "On 85 multi-paper similarity grouping instances across 12 frontier models; 50 multi-paper sets (85 grouping instances...) from 2023–2024 CS arXiv surveys; Panel-mean Verified F1 drops to 17%, 8%, and 7%"
+     },
+     {
+      "detail": "mean verified F1 score: 17% task, 8% problem, and 7% method",
+      "verdict": "supported",
+      "words": "Panel-mean Verified F1 drops to 17%, 8%, and 7% for task, problem, and method."
+     },
+     {
+      "detail": "38-62% of pairwise scores",
+      "verdict": "supported",
+      "words": "These scores retain only 38–62% of the corresponding pairwise values."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "edited by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {
+     "Q-Q1": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording",
+     "Q-Q2": "restored from the extraction (answers_QUE in picost.json); the drafter had dropped it because it was not given the question wording"
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports_EVD": [],
+    "statement": "LLMs grouping computing research reports from arXiv surveys by similarity showed more reasoning mismatches than quote hallucinations (task: 75% vs. 0.0%; problem: 87% vs. 3.0%; method: 86% vs. 5.6%).",
+    "quote": "The main failure is still mismatch, with panel means of 75%, 87%, and 86%.",
+    "page": 8,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 199,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "links_to_question": false,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.929,
+     "numbers_in_source": 0.939
+    },
+    "score": 0.929,
+    "spread": 0.101
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "LLMs grouping computing research reports from arXiv surveys by similarity showed more reasoning mismatches than quote hallucinations",
+      "verdict": "supported",
+      "words": "Hallucination rates are lower in grouping than in pairwise evaluation, with panel means of 0.0%, 3.0%, and 5.6%... The main failure is still mismatch, with panel means of 75%, 87%, and 86%."
+     },
+     {
+      "detail": "task: 75% vs. 0.0%; problem: 87% vs. 3.0%; method: 86% vs. 5.6%",
+      "verdict": "supported",
+      "words": "panel means of 0.0%, 3.0%, and 5.6%... panel means of 75%, 87%, and 86%."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "statement": "GPT-5.2 or Gemini-3.1-Pro checked whether quotes supported novelty judgments in 100 positive outputs with real quotes and agreed with human raters (87.0% agreement; Cohen's kappa 0.74; F1 score for unsupported reasoning 86.3%).",
+    "quote": "Table 17 shows that the LLM judge agrees with human labels in 87.0% of cases (95% Wilson CI: 79.0–92.2), with Cohen’s κ = 0.74. For identifying unsupported reasoning, the judge achieves 78.8% precision, 95.3% recall, and 86.3% F1. Only 2 of 48 judge-supported cases were marked unsupported by humans",
+    "page": 21,
+    "answers_QUE": [
+     "Q-Q1"
+    ],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F1": "Human agreement helps interpret the evidence checks behind the pairwise scores.",
+     "E-F2": "The audit checks whether the judge applies the evidence requirement as human raters do.",
+     "E-F3": "The audit tests a judge used in scoring the models' novelty assessments.",
+     "E-F4": "The audit checks the judge that decides whether quotations support a novelty judgment.",
+     "E-F6": "Human labels provide a check on how the judge flags unsupported reasoning.",
+     "E-F7": "The audit checks the evidence judge used when comparing different amounts of paper text.",
+     "E-F8": "Human raters check whether cited passages actually support the models' explanations.",
+     "E-F9": "The audit includes grouping outputs and checks how the judge evaluates their evidence.",
+     "E-F10": "The audit checks the reasoning judgments that count toward verified grouping performance.",
+     "Q-Q1": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F9": "The human audit covers 100 positive outputs and nothing says it included grouping outputs, so the stated reason is unsupported.",
+     "E-F10": "No link to the grouping mismatch and hallucination rates is established by the audit; the match is loose."
+    },
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 227,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.83,
+     "numbers_in_source": 0.831
+    },
+    "score": 0.83,
+    "spread": 0.414
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-5.2 or Gemini-3.1-Pro checked whether quotes supported novelty judgments in 100 positive outputs with real quotes and agreed with human raters",
+      "verdict": "supported",
+      "words": "100 stratified non-hallucinated positive LLM outputs; External LLM mismatch judge (GPT-5.2 or Gemini-3.1-Pro); Table 17 shows that the LLM judge agrees with human labels in 87.0% of cases"
+     },
+     {
+      "detail": "87.0% agreement; Cohen's kappa 0.74",
+      "verdict": "supported",
+      "words": "Table 17 shows that the LLM judge agrees with human labels in 87.0% of cases (95% Wilson CI: 79.0–92.2), with Cohen’s κ = 0.74."
+     },
+     {
+      "detail": "F1 score for unsupported reasoning 86.3%",
+      "verdict": "supported",
+      "words": "For identifying unsupported reasoning, the judge achieves 78.8% precision, 95.3% recall, and 86.3% F1."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "GPT-5.2 judged method overlap on 619 full research report pairs more leniently than Gemini-3.1-Pro did for both GPT models (Verified F1 score for GPT-5.5: 63.7% vs. 43.1%; for GPT-5.4-mini: 36.5% vs. 29.2%).",
+    "quote": "GPT-5.5 method 63.7 43.1 −20.6",
+    "page": 21,
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F2": "The same pairwise outputs earned higher method scores under the same-family judge.",
+     "E-F4": "The larger score differences for methods show where judge choice matters most.",
+     "E-F9": "Judge sensitivity in pairwise scores qualifies their use as a baseline for grouping.",
+     "Q-Q2": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F4": "This item only covers method overlap, so it cannot show that judge choice matters most for methods versus tasks.",
+     "E-F9": "Judge sensitivity in pairwise method scores is only loosely tied to the grouping scores; the link is weak."
+    },
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.747,
+     "numbers_in_source": 0.882
+    },
+    "score": 0.747,
+    "spread": 0.223
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "GPT-5.2 judged method overlap on 619 full research report pairs more leniently than Gemini-3.1-Pro did for both GPT models",
+      "verdict": "supported",
+      "words": "Full-paper pairwise outputs of GPT-5.5 and GPT-5.4-mini on 619 paper pairs; GPT-5.2 self-judge... inflates method-dimension Verified F1 by 20.6 percentage points for GPT-5.5... and 7.3 percentage points for GPT-5.4-mini"
+     },
+     {
+      "detail": "Verified F1 score for GPT-5.5: 63.7% vs. 43.1%",
+      "verdict": "supported",
+      "words": "GPT-5.5 method 63.7 43.1 −20.6"
+     },
+     {
+      "detail": "Verified F1 score for GPT-5.4-mini: 36.5% vs. 29.2%",
+      "verdict": "supported",
+      "words": "GPT-5.4-mini method 36.5 29.2 −7.3"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "GPT-5.2, Gemini-3.1-Pro and DeepSeek-V4-Pro varied in accuracy against human labels when checking evidence in 60 disputed Claude Sonnet 4.6 outputs (80%, 43% and 32%, respectively, vs. 55% for majority vote).",
+    "quote": "On the 60 contested records, GPT-5.2 reaches 80% accuracy, compared with 55% for majority vote, 43% for Gemini-3.1-Pro, and 32% for DeepSeek-V4-Pro as shown in Table 21.",
+    "page": 22,
+    "answers_QUE": [
+     "Q-Q1"
+    ],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Disagreement on hard cases shows how judge choice can affect verified novelty scores.",
+     "E-F2": "The judges' differing accuracy on disputed cases qualifies the verified pairwise scores.",
+     "E-F11": "The disputed cases show how judges compare with humans when the judges disagree.",
+     "Q-Q1": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F1": "The 60 disputed Claude Sonnet 4.6 records are a narrow sample; the link to the 18-model average retained F1 is loose.",
+     "E-F2": "Judge accuracy on disputed Claude outputs is only loosely related to the GPT-5.5 versus GPT-5.4-mini score gap."
+    },
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.857,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.857,
+    "spread": 0.233
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-5.2, Gemini-3.1-Pro and DeepSeek-V4-Pro varied in accuracy against human labels when checking evidence in 60 disputed Claude Sonnet 4.6 outputs",
+      "verdict": "supported",
+      "words": "Claude Sonnet 4.6 outputs ... and 60 contested records; On the 60 contested records, GPT-5.2 reaches 80% accuracy"
+     },
+     {
+      "detail": "80%, 43% and 32%, respectively, vs. 55% for majority vote",
+      "verdict": "supported",
+      "words": "On the 60 contested records, GPT-5.2 reaches 80% accuracy, compared with 55% for majority vote, 43% for Gemini-3.1-Pro, and 32% for DeepSeek-V4-Pro as shown in Table 21."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "Three PhD-level raters checked the reference labels for 30 NovGauge items and largely agreed with the original human labels (93.3% overall; 96.7% for task; 90.0% for problem; 93.3% for method).",
+    "quote": "Three annotators independently reviewed each item, giving 90 reviews in total. Table 5 reports 93.3% overall agreement.",
+    "page": 14,
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Independent raters largely reproduced the human labels used to score model judgments.",
+     "E-F2": "The audit tests the stability of the dimension labels used in pairwise scoring.",
+     "E-F5": "The audit checks the reference labels used to identify missed and spurious overlap.",
+     "Q-Q3": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 193,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.782,
+     "numbers_in_source": 0.902
+    },
+    "score": 0.782,
+    "spread": 0.258
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "Three PhD-level raters checked the reference labels for 30 NovGauge items and largely agreed with the original human labels",
+      "verdict": "supported",
+      "words": "30 stratified benchmark items independently re-examined by 3 PhD-level annotators; Three annotators independently reviewed each item, giving 90 reviews in total."
+     },
+     {
+      "detail": "93.3% overall; 96.7% for task; 90.0% for problem; 93.3% for method",
+      "verdict": "supported",
+      "words": "Table 5 reports 93.3% overall agreement.; Task 30 1 96.7%; Problem 30 3 90.0%; Method 30 2 93.3%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "DeepReviewer-7B and LLaMA-OpenReviewer-8B were left out of the novelty score tables after failing the output format or missing labeled overlap (0 parseable DeepReviewer-7B outputs; 647 of 649 positives missed by LLaMA-OpenReviewer-8B).",
+    "quote": "In its completed positive-pair run, covering 649 dimension-specific instances, it predicted is_similar=false for 647 of 649 instances and copied the prompt’s JSON schema verbatim into the evidence fields",
+    "page": 22,
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports_EVD": [
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F3": "These failures explain why two specialized peer-review models are absent from the score tables.",
+     "Q-Q3": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F3": "The excluded models explain missing rows but do not directly bear on the DeepReviewer-14B versus CycleReviewer-8B comparison; the link is loose."
+    },
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.7,
+     "numbers_in_source": 0.798
+    },
+    "score": 0.7,
+    "spread": 0.419
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "DeepReviewer-7B and LLaMA-OpenReviewer-8B were left out of the novelty score tables after failing the output format or missing labeled overlap",
+      "verdict": "supported",
+      "words": "Two additional specialised peer-review models were excluded from quantitative tables due to output failure"
+     },
+     {
+      "detail": "0 parseable DeepReviewer-7B outputs",
+      "verdict": "supported",
+      "words": "DeepReviewer-7B parseable JSON outputs: 0; None of its outputs could be parsed as the required JSON structure"
+     },
+     {
+      "detail": "647 of 649 positives missed by LLaMA-OpenReviewer-8B",
+      "verdict": "supported",
+      "words": "In its completed positive-pair run, covering 649 dimension-specific instances, it predicted is_similar=false for 647 of 649 instances"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "The 18 models' scores for judging overlap in full research report pairs varied little across 3 runs at temperature 0.6 (typical standard deviation: 0.5-3.0 percentage points for raw and Verified F1 scores).",
+    "quote": "Each standard deviation is computed across three independent inference runs at temperature 0.6 on the same test set, reflecting output variability due to sampling randomness.",
+    "page": 19,
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Repeated runs show how much the raw and verified scores vary due to sampling.",
+     "E-F2": "The run-to-run variation helps interpret differences in full-text pairwise scores.",
+     "E-F3": "Repeated runs show how stable the reported model scores are under resampling.",
+     "Q-Q3": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-3.0"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.854,
+     "numbers_in_source": 0.926
+    },
+    "score": 0.854,
+    "spread": 0.085
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "The 18 models' scores for judging overlap in full research report pairs varied little across 3 runs at temperature 0.6",
+      "verdict": "supported",
+      "words": "Each standard deviation is computed across three independent inference runs at temperature 0.6 on the same test set; Evaluated LLMs: 18"
+     },
+     {
+      "detail": "typical standard deviation: 0.5-3.0 percentage points for raw and Verified F1 scores",
+      "verdict": "supported",
+      "words": "The reported standard deviations are typically small, at 0.5–3.0 percentage points; Cross-sample standard deviation of F1 and Verified F1: 0.5–3.0 percentage points"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "The 18 models assessing overlap in 236 positive ICLR research report pairs kept similar rankings after the 189 pairs from 2026 were removed (Spearman correlation between full and pre-2026 rankings: 0.87 to 0.98).",
+    "quote": "Table 8 shows Spearman correlations of 0.87–0.98 across input settings and metrics. These values indicate stable rankings after removing 2026.",
+    "page": 15,
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "Removing the dominant year tests whether the pairwise rankings depend on that year's examples.",
+     "E-F2": "The rankings stayed similar across input settings after removing the dominant year.",
+     "Q-Q2": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "revised",
+     "revision": "The 18 models assessing overlap in 236 positive ICLR research report pairs kept similar rankings after the 189 pairs from 2026 were removed (Spearman correlation between full and pre-2026 rankings: 0.87 to 0.98).",
+     "note": "applied from JP decisions in LIVES - Monitor (2026-12-05)"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.98"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.756,
+     "numbers_in_source": 0.832
+    },
+    "score": 0.756,
+    "spread": 0.293
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "The 18 models assessing overlap in 236 positive ICLR research report pairs kept similar rankings after the 189 pairs from 2026 were removed",
+      "verdict": "supported",
+      "words": "236 ICLR 2023–2026 positive paper pairs; 18 LLMs; The pairs concentrate in ICLR 2026. It contributes 189 of 236 pairs, or 80%. ... These values indicate stable rankings after removing 2026."
+     },
+     {
+      "detail": "Spearman correlation 0.87-0.98 between full and pre-2026 rankings",
+      "verdict": "supported",
+      "words": "Table 8 shows Spearman correlations of 0.87–0.98 across input settings and metrics."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "edited by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Among 12 models, GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro and Flash-Lite kept the top four ranks from 619 full report pairs to 85 grouping instances, while GLM-5.1 fell from 5th to 11th and Claude Opus 4.7 fell to last (2.6% verified F1 score).",
+    "quote": "The top of the leaderboard is stable: GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro and Flash-Lite hold the top four positions on both evaluations. The middle of the leaderboard is not: GLM-5.1 drops from 5th to 11th (−6 ranks), Claude Opus 4.7 collapses to last place (VF1 = 2.6%), while two DeepSeek-V4 variants jump four ranks in the opposite direction.",
+    "page": 20,
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F9": "The ranking comparison shows which pairwise results carry over to grouping and which do not.",
+     "Q-Q3": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_checked": true,
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "revised",
+     "revision": "Among 12 models, GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro and Flash-Lite kept the top four ranks from 619 full report pairs to 85 grouping instances, while GLM-5.1 fell from 5th to 11th and Claude Opus 4.7 fell to last (2.6% verified F1 score).",
+     "note": "applied from JP decisions in LIVES - Monitor (2026-12-05)"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.788,
+     "numbers_in_source": 0.858
+    },
+    "score": 0.788,
+    "spread": 0.214
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "Among 12 models, the top 4 kept their ranks from 619 full research report pairs to 85 grouping instances",
+      "verdict": "supported",
+      "words": "12 frontier LLMs; Pairwise (619 pairs) versus multi-paper grouping (85 instances); The top of the leaderboard is stable: GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro and Flash-Lite hold the top four positions on both evaluations."
+     },
+     {
+      "detail": "GLM-5.1 fell (5th to 11th)",
+      "verdict": "supported",
+      "words": "GLM-5.1 drops from 5th to 11th (−6 ranks)"
+     },
+     {
+      "detail": "Claude Opus 4.7 came last (2.6% Verified F1 score)",
+      "verdict": "supported",
+      "words": "Claude Opus 4.7 collapses to last place (VF1 = 2.6%)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "edited by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "NovGauge drew 679 research reports from ICLR and computer science surveys, with more positive than negative overlap examples and fewer grouping instances (463 vs. 156 among 619 pairs; 85 grouping instances from 50 sets).",
+    "quote": "At the paper-pair level, the pairwise subset contains 619 records, of which 463 are labeled positive and 156 are labeled negative. Because each available dimension is evaluated independently, these records yield 875 dimension-specific evaluation instances, of which 649 carry positive labels and 226 carry negative labels.",
+    "page": 4,
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports_EVD": [],
+    "link_reasons": {
+     "Q-Q3": "TENTATIVE: chosen by use (Claude, 2026-12-05) because the extraction gave no answered question; JP to confirm"
+    },
+    "link_tentative": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.766,
+     "numbers_in_source": 0.892
+    },
+    "score": 0.766,
+    "spread": 0.304
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "NovGauge drew 679 research reports from ICLR and computer science surveys",
+      "verdict": "supported",
+      "words": "679 deduplicated papers forming 619 paper pairs and 50 multi-paper sets from ICLR 2023–2026 and 459 CS arXiv surveys (2023–2024)"
+     },
+     {
+      "detail": "more positive than negative overlap examples (463 vs. 156 among 619 pairs)",
+      "verdict": "supported",
+      "words": "At the paper-pair level, the pairwise subset contains 619 records, of which 463 are labeled positive and 156 are labeled negative."
+     },
+     {
+      "detail": "fewer grouping instances (85 grouping instances from 50 sets)",
+      "verdict": "supported",
+      "words": "yielding 85 grouping instances across the 50 input sets"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can LLMs support their judgments about research reports' novelty with evidence from the reports?",
+    "original_wording": "We present NOVGAUGE, a human-anchored benchmark for fine-grained novelty assessment diagnosis.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs identify what overlaps between a submission and a flagged prior report?",
+    "original_wording": "This leaves the operational review question unanswered: given a submission and a flagged prior work, which novelty dimension overlaps, and is the cited evidence faithful?",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How well can LLMs judge what's new about a research report's task, problem, or method?",
+    "original_wording": "We introduce NOVGAUGE, a benchmark designed to enable fine-grained diagnosis of novelty judgment.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Scoring novelty judgments without checking their evidence overstates how well LLMs judge novelty.",
+    "quote": "Our evaluation of 18 LLMs reveals that accuracy is a misleading metric. Only 5 of 54 model-dimension pairs retain more than half of their raw F1 after faithfulness filtering.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q1": "A correct label does not show that the evidence backs the novelty judgment.",
+     "Q-Q2": "An apparently correct overlap decision can still lack supporting text.",
+     "E-F1": "The scores fall when a correct label also has to be supported by evidence.",
+     "E-F2": "Pairwise judgments score worse when their evidence is checked.",
+     "E-F3": "The model comparison shows why judging correct labels alone can be misleading."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F3": "E-F3 compares review-tuned models with a general one and says nothing about raw versus evidence-checked scoring, so it does not back the claim."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "Scoring novelty judgments without checking their evidence overstates how well LLMs judge novelty",
+      "verdict": "supported",
+      "words": "Our evaluation of 18 LLMs reveals that accuracy is a misleading metric. Only 5 of 54 model-dimension pairs retain more than half of their raw F1 after faithfulness filtering."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs have more trouble backing up novelty judgments when grouping reports than when comparing pairs.",
+    "quote": "Multi-paper grouping amplifies this faithfulness cliff, where even GPT-5.5 degrades substantially.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Grouping reports makes it harder to back novelty judgments with evidence.",
+     "Q-Q3": "The conclusion qualifies novelty judgments when models assess several reports at once.",
+     "E-F9": "The pairwise and grouping comparison shows a larger drop in verified performance for grouping.",
+     "E-F10": "The grouping results show that evidence checking substantially reduces even the leading model's performance."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim is about evidence support in grouping versus pairs, not about what is new in task, problem or method; the match is loose.",
+     "E-F10": "E-F10 reports mismatch versus hallucination rates in grouping and says nothing about the leading model's drop or the pairwise comparison."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "LLMs have more trouble backing up novelty judgments when grouping reports than when comparing pairs",
+      "verdict": "supported",
+      "words": "Multi-paper grouping amplifies this faithfulness cliff, where even GPT-5.5 degrades substantially."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3a": {
+   "node": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs have the hardest time backing up judgments about whether a research method is new.",
+    "quote": "This bottleneck is most severe for method-level novelty",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "This identifies the novelty dimension in which supporting evidence is hardest to provide.",
+     "Q-Q2": "Method overlap is the hardest kind of overlap for models to back up.",
+     "Q-Q3": "The claim distinguishes method judgments from judgments about tasks and problems.",
+     "E-F1": "The score comparison across dimensions shows the sharpest evidence penalty for methods.",
+     "E-F4": "The comparison across dimensions identifies method judgments as especially hard to substantiate."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F1": "E-F1 gives an average across dimensions and does not compare methods with tasks or problems, so it does not show a method-specific penalty."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3a",
+    "details": [
+     {
+      "detail": "LLMs have the hardest time backing up judgments about whether a research method is new",
+      "verdict": "supported",
+      "words": "This bottleneck is most severe for method-level novelty"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3b": {
+   "node": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs have more trouble backing up novelty judgments when they receive more of each report.",
+    "quote": "worsens with longer paper context",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The amount of text affects whether models back their novelty judgments with evidence.",
+     "Q-Q2": "Providing more text does not necessarily make an overlap judgment easier to substantiate.",
+     "Q-Q3": "The amount of text affects how well models substantiate their judgments across novelty dimensions.",
+     "E-F7": "The comparison across input lengths shows that longer inputs can worsen evidence grounding."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q2": "The claim concerns how input length affects evidence support, not identifying overlap with a flagged prior report; the link is weak.",
+     "Q-Q3": "The claim concerns input length rather than judging novelty of task, problem or method; the link is weak."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3b",
+    "details": [
+     {
+      "detail": "LLMs have more trouble backing up novelty judgments when they receive more of each report",
+      "verdict": "supported",
+      "words": "worsens with longer paper context"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3c": {
+   "node": {
+    "id": "C-C3c",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs often cite implementation details that do not support their claims about a report's contribution.",
+    "quote": "often arises from a gap between contribution-level reasoning and implementation-level evidence.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "A real quotation about implementation can still fail to support a novelty judgment.",
+     "Q-Q2": "A passage describing how a method works may not establish the claimed overlap.",
+     "E-F8": "The analysis identifies a mismatch between the scope of the claim and the scope of the quoted evidence."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F8": "E-F8 shows mismatch rising with full text, not that models cite implementation details, so it does not directly support the claim.",
+     "Q-Q2": "The claim is about citing implementation details to support contribution claims; its link to identifying overlap is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3c",
+    "details": [
+     {
+      "detail": "LLMs often cite implementation details that do not support their claims about a report's contribution",
+      "verdict": "supported",
+      "words": "often arises from a gap between contribution-level reasoning and implementation-level evidence."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLMs miss genuine overlap between research reports more often than they flag overlap that is not there.",
+    "quote": "Across settings, LLMs also exhibit a conservative similarity bias, tending to reject genuine overlap more often than they invent spurious similarity.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F5"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Models often miss real overlap before the evidence for a positive judgment can even be checked.",
+     "Q-Q3": "The claim identifies the more common error in judging whether contributions overlap.",
+     "E-F5": "The error analysis shows more missed overlaps than false alarms."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Missing overlap is an accuracy bias, not a question of whether judgments are backed by evidence; the match is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "LLMs miss genuine overlap between research reports more often than they flag overlap that is not there",
+      "verdict": "supported",
+      "words": "Across settings, LLMs also exhibit a conservative similarity bias, tending to reject genuine overlap more often than they invent spurious similarity."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "LLMs remain unreliable at judging scientific novelty when their judgments must be backed by evidence.",
+    "quote": "These results suggest that current LLMs remain far from reliable scientific novelty assessment, particularly when correctness is conditioned on faithful evidence grounding.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim answers whether models reliably support their novelty judgments with evidence.",
+     "Q-Q2": "Models do not reliably substantiate overlap with a flagged prior report.",
+     "Q-Q3": "Weak evidence grounding limits confidence in model judgments across novelty dimensions.",
+     "E-F1": "The gap between raw and verified scores shows weak performance under the evidence requirement.",
+     "E-F2": "The verified pairwise scores show weak evidence-backed overlap judgments.",
+     "E-F3": "The model comparison shows that evidence grounding remains a problem across systems.",
+     "E-F9": "The grouping results extend the reliability concern beyond pairwise comparisons."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim is a general reliability verdict and only loosely answers what LLMs can judge about task, problem or method novelty.",
+     "E-F3": "E-F3 compares review-tuned models with others and does not directly show an evidence grounding failure across systems."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 101,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "LLMs remain unreliable at judging scientific novelty when their judgments must be backed by evidence",
+      "verdict": "supported",
+      "words": "These results suggest that current LLMs remain far from reliable scientific novelty assessment, particularly when correctness is conditioned on faithful evidence grounding."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "NovGauge draws only on ICLR and computer science arXiv surveys, leaving performance in other disciplines untested.",
+    "quote": "Domain scope. All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F7",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "The gap between raw and verified scores has not been tested in other disciplines.",
+     "E-F2": "The pairwise scores may not carry over to reports in other fields.",
+     "E-F3": "The comparison does not establish how the models rank outside this corpus.",
+     "E-F4": "The relative difficulty of the novelty dimensions may differ in other fields.",
+     "E-F5": "The study does not establish whether other fields show the same tendency to miss overlap.",
+     "E-F7": "The effects of using more of each report have not been tested across disciplines.",
+     "E-F9": "The grouping results do not establish performance on literature from other fields."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "NovGauge draws only on ICLR and computer science arXiv surveys, leaving performance in other disciplines untested",
+      "verdict": "supported",
+      "words": "Domain scope. All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Verified novelty scores depend on GPT-5.2 and Gemini-3.1-Pro, so scores from a substitute judge may not be comparable.",
+    "quote": "LLM judge dependency. The cascading metric relies on LLM judges (GPT-5.2 and Gemini-3.1-Pro). Researchers without access can substitute another capable model at some cost in comparability.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F1": "A different judge could change the gap between raw and verified scores.",
+     "E-F2": "The reported verified pairwise scores depend on which judge accepts the evidence.",
+     "E-F3": "Comparisons based on verified model scores may shift with a substitute judge.",
+     "E-F4": "A different judge may assess evidence for individual novelty dimensions differently.",
+     "E-F6": "Another judge may flag a different set of explanations as unsupported.",
+     "E-F7": "The effect of input length on verified scores may depend on the judge used.",
+     "E-F8": "Which explanations count as unsupported depends partly on how the judge reads the quoted passages.",
+     "E-F9": "A different evidence judge could alter the comparison between grouping and pairwise scores.",
+     "E-F10": "The verified grouping scores depend on which explanations the judges accept."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 118,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Verified novelty scores depend on GPT-5.2 and Gemini-3.1-Pro, so scores from a substitute judge may not be comparable",
+      "verdict": "supported",
+      "words": "LLM judge dependency. The cascading metric relies on LLM judges (GPT-5.2 and Gemini-3.1-Pro). Researchers without access can substitute another capable model at some cost in comparability."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Uneven counts of negative cases make F1 estimates less stable for the problem dimension, which has only 33 negatives.",
+    "quote": "Per-dimension negative imbalance. Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "The small negative sample makes the problem-dimension scores less precise.",
+     "E-F2": "Problem-level pairwise scores have fewer negative examples to constrain them.",
+     "E-F3": "Model comparisons on problem-level novelty are less precise because negatives are scarce.",
+     "E-F5": "Few negative cases limit how precisely false alarms can be estimated for the problem dimension."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F1": "E-F1 is an average over all dimensions, so a problem-dimension negative shortage applies only loosely.",
+     "E-F2": "E-F2 reports method-heavy and overall comparisons that are not mainly about the problem dimension; the link is loose.",
+     "E-F3": "E-F3 reports task, problem and method scores for two models; the problem-specific imbalance is only partly relevant."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Uneven counts of negative cases make F1 estimates less stable for the problem dimension, which has only 33 negatives",
+      "verdict": "supported",
+      "words": "Per-dimension negative imbalance. Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Some ICLR 2025-2026 reviews used to identify overlap may have been drafted with LLM assistance.",
+    "quote": "Reviewer LLM contamination. A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human expertise.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F1": "Some overlap examples may have been sourced from reviews whose wording was model-assisted.",
+     "E-F2": "Some positive pairwise examples were sourced from reviews that may have had LLM drafting help.",
+     "E-F17": "Possible LLM drafting assistance qualifies the review sources used in the year-based comparison."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Some ICLR 2025-2026 reviews used to identify overlap may have been drafted with LLM assistance",
+      "verdict": "supported",
+      "words": "Reviewer LLM contamination. A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human expertise."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "NovGauge tests novelty judgments once candidate reports are supplied, not whether models can find relevant prior work.",
+    "quote": "Retrieval scope. NOVGAUGE evaluates judgment after candidate papers are retrieved. It can serve as the judgment stage of a retrieval pipeline. Evaluation of the full retrieval process is left to future work.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "The scores measure judgment after candidate prior reports have already been identified.",
+     "E-F2": "Pairwise scores say nothing about whether a model could find the comparison report.",
+     "E-F9": "Grouping scores apply to supplied sets, not to candidate sets a model finds itself."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 118,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "NovGauge tests novelty judgments once candidate reports are supplied, not whether models can find relevant prior work",
+      "verdict": "supported",
+      "words": "Retrieval scope. NOVGAUGE evaluates judgment after candidate papers are retrieved. It can serve as the judgment stage of a retrieval pipeline. Evaluation of the full retrieval process is left to future work."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The ten most-used surveys supply more than half of the verified survey sentences.",
+    "quote": "The top-10 contributing surveys account for 54% of all sentences.",
+    "applies_to": [
+     "E-F5",
+     "E-F9",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F5": "The mix of missed and spurious overlap may reflect examples from a small group of surveys.",
+     "E-F9": "The survey sentences used to build grouping examples are concentrated in a few sources.",
+     "E-F19": "The corpus totals obscure how heavily the survey sentences draw on a few sources."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F5": "The survey sentence concentration mainly affects survey-based grouping data, and the link to pairwise accuracy asymmetry is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 81,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "The ten most-used surveys supply more than half of the verified survey sentences",
+      "verdict": "supported",
+      "words": "The top-10 contributing surveys account for 54% of all sentences.; The top-10 contributing surveys account for 54% of the 118 verified survey sentences"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

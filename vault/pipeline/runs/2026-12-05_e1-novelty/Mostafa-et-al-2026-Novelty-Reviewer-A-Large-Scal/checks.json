@@ -1,0 +1,1811 @@
+[
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On the 500-paper held-out Novelty Benchmark, Novelty Reviewer (full framework) achieved 0.62 Accuracy, 0.3777 Precision, 0.3187 Recall, 0.3231 F1 Score, 0.7603 (E−C) NLI, 7.824 LLM Judge, 0.78 BERTScore, and 0.84 AlignScore, outperforming all baselines and the w/o retrieval variant across all metrics.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9887082268408036,
+    "fidelity": 0.38636678421626053,
+    "numbers_in_source": 0.9863895518492322,
+    "table_cell_matches": 0.9685301656892978,
+    "_tokens": 1191
+   },
+   "liquid": {
+    "relevancy": 0.8934988298516644,
+    "fidelity": 0.5970121226310507,
+    "numbers_in_source": 0.9507006862735488,
+    "table_cell_matches": 0.9379953105602777,
+    "_tokens": 1092
+   },
+   "baseten": {
+    "relevancy": 0.9980732653366725,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1377
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.629,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.933
+   },
+   "score": 0.629,
+   "spread": 0.518
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers, baseline rows, and w/o retrieval row are not shown, so the claim of better performance across all metrics is not independently verified by this crop.",
+   "reason": "The crop shows both quoted spans, the 500-paper held-out evaluation set, and all eight reported values in the full-framework row, with no visible evidence contradicting the finding."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The metric column headers (Accuracy, Precision, Recall, F1, NLI, LLM Judge, BERTScore, AlignScore) are not in the crop, so the mapping of each value to its metric is not visible. The baseline and w/o-retrieval rows are also not shown, so 'outperforming all baselines and the w/o retrieval variant across all metrics' cannot be checked here. Nothing in the crop contradicts either point.",
+   "reason": "The crop shows the full evaluation sentence (25,951 training papers, 500-paper held-out set) and the Novelty Reviewer (full framework) row with all eight values exactly as stated: 0.62, 0.3777, 0.3187, 0.3231, 0.7603, 7.824, 0.78, 0.84."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On the 500-paper held-out Novelty Benchmark, Novelty Reviewer (w/o retrieval) achieved 0.60 Accuracy, 0.3125 Precision, 0.3066 Recall, 0.3012 F1 Score, 0.7421 (E−C) NLI, 7.523 LLM Judge, 0.77 BERTScore, and 0.81 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9925105877732061,
+    "fidelity": 0.9814436596514726,
+    "numbers_in_source": 0.9978760466964167,
+    "table_cell_matches": 0.9748501443098446,
+    "_tokens": 1187
+   },
+   "liquid": {
+    "relevancy": 0.7499177547875975,
+    "fidelity": 0.9714106646234706,
+    "numbers_in_source": 0.9888507691945515,
+    "table_cell_matches": 0.9419087262401264,
+    "_tokens": 1086
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1384
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.912,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.923
+   },
+   "score": 0.912,
+   "spread": 0.243
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Novelty Benchmark section label and metric column headers are not visible.",
+   "reason": "Both quoted spans are visible, and the crop shows the 500-paper evaluation set and all eight reported values in the stated order on the Novelty Reviewer (w/o retrieval) row."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, GPT-OSS-20B achieved 0.53 Accuracy, 0.2053 Precision, 0.2950 Recall, 0.2268 F1 Score, 0.6659 (E−C) NLI, 7.033 LLM Judge, 0.72 BERTScore, and 0.79 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909716097905967,
+    "fidelity": 0.9667947367276302,
+    "numbers_in_source": 0.9957964250324575,
+    "table_cell_matches": 0.9625206257044642,
+    "_tokens": 1115
+   },
+   "liquid": {
+    "relevancy": 0.8988750965428836,
+    "fidelity": 0.9830011202050623,
+    "numbers_in_source": 0.9931880436555486,
+    "table_cell_matches": 0.9656095323123732,
+    "_tokens": 1010
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1290
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.932
+   },
+   "score": 0.932,
+   "spread": 0.099
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper evaluation set size, the Novelty Benchmark section label, and the metric column headers.",
+   "reason": "The highlighted GPT-OSS-20B row shows the full quoted span and all eight reported values in order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, Llama-3.1-8B-Instruct achieved 0.15 Accuracy, 0.1621 Precision, 0.2797 Recall, 0.0894 F1 Score, 0.4832 (E−C) NLI, 5.492 LLM Judge, 0.67 BERTScore, and 0.65 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9883804255494013,
+    "fidelity": 0.9878806524097019,
+    "numbers_in_source": 0.9957242445162166,
+    "table_cell_matches": 0.9728556363357885,
+    "_tokens": 1153
+   },
+   "liquid": {
+    "relevancy": 0.8528433115924097,
+    "fidelity": 0.9700981326920957,
+    "numbers_in_source": 0.9906090043608252,
+    "table_cell_matches": 0.9231077461979108,
+    "_tokens": 1060
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.991422514586288,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1340
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.943,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.93
+   },
+   "score": 0.93,
+   "spread": 0.136
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper evaluation set size, the full Novelty Benchmark label, and the metric column headers.",
+   "reason": "The full highlighted row matches the quoted model name and all eight scores in order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, Mistral-7B-Instruct-v0.1 achieved 0.07 Accuracy, 0.1537 Precision, 0.2574 Recall, 0.0389 F1 Score, 0.5529 (E−C) NLI, 3.566 LLM Judge, 0.55 BERTScore, and 0.58 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909576016178813,
+    "fidelity": 0.9898542182402382,
+    "numbers_in_source": 0.9975557285610694,
+    "table_cell_matches": 0.9678284295491164,
+    "_tokens": 1141
+   },
+   "liquid": {
+    "relevancy": 0.8499180515240111,
+    "fidelity": 0.9726671973157198,
+    "numbers_in_source": 0.9915774628105497,
+    "table_cell_matches": 0.9301748277794349,
+    "_tokens": 1049
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1339
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.142
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper evaluation set size, the Novelty Benchmark section label, and the metric column headers.",
+   "reason": "The highlighted model row contains the full quote and all eight reported values in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, Qwen2.5-14B-Instruct-1M achieved 0.05 Accuracy, 0.2620 Precision, 0.2516 Recall, 0.0261 F1 Score, 0.4498 (E−C) NLI, 6.992 LLM Judge, 0.48 BERTScore, and 0.52 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9886619944240845,
+    "fidelity": 0.9841980506693789,
+    "numbers_in_source": 0.9964389210837576,
+    "table_cell_matches": 0.9630147016804347,
+    "_tokens": 1179
+   },
+   "liquid": {
+    "relevancy": 0.803811084060799,
+    "fidelity": 0.966180715393993,
+    "numbers_in_source": 0.9903914692792052,
+    "table_cell_matches": 0.9619822414543534,
+    "_tokens": 1074
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1366
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.929,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.939
+   },
+   "score": 0.929,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper evaluation set size and the metric column headings.",
+   "reason": "The highlighted row shows the full model name and all eight reported values in the quoted order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, SciLlama achieved 0.06 Accuracy, 0.2121 Precision, 0.2531 Recall, 0.0294 F1 Score, 0.5436 (E−C) NLI, 5.614 LLM Judge, 0.63 BERTScore, and 0.60 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9897382480673328,
+    "fidelity": 0.9827125142621322,
+    "numbers_in_source": 0.9928210248031093,
+    "table_cell_matches": 0.9636949562249436,
+    "_tokens": 1068
+   },
+   "liquid": {
+    "relevancy": 0.839301546563893,
+    "fidelity": 0.9735742096431584,
+    "numbers_in_source": 0.9921823569374525,
+    "table_cell_matches": 0.9695910399845147,
+    "_tokens": 976
+   },
+   "baseten": {
+    "relevancy": 0.995929862284104,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1253
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.942,
+   "spread": 0.157
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper sample size, the full Novelty Benchmark label, and the metric column headers.",
+   "reason": "The highlighted SciLlama row contains the full quoted span and all eight scores in the stated order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, Paper Reviewer achieved 0.33 Accuracy, 0.1720 Precision, 0.2893 Recall, 0.1613 F1 Score, 0.6816 (E−C) NLI, 5.871 LLM Judge, 0.71 BERTScore, and 0.77 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9855534985619568,
+    "fidelity": 0.9780959224515533,
+    "numbers_in_source": 0.9943238786540713,
+    "table_cell_matches": 0.950470183140326,
+    "_tokens": 1055
+   },
+   "liquid": {
+    "relevancy": 0.7563650008727509,
+    "fidelity": 0.9609110979082908,
+    "numbers_in_source": 0.9912327564902099,
+    "table_cell_matches": 0.9611276176441356,
+    "_tokens": 962
+   },
+   "baseten": {
+    "relevancy": 0.995929862284104,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1240
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.913,
+    "fidelity": 0.974,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.916
+   },
+   "score": 0.913,
+   "spread": 0.24
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper evaluation set size, the full Novelty Benchmark label, and the metric column headings.",
+   "reason": "The highlighted Paper Reviewer row shows all eight scores in the stated order, and the finding makes no directional or comparative claim."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On the 500-paper Novelty Benchmark, OpenReviewer achieved 0.08 Accuracy, 0.1991 Precision, 0.2026 Recall, 0.0850 F1 Score, 0.5139 (E−C) NLI, 6.186 LLM Judge, 0.62 BERTScore, and 0.67 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9895603881052939,
+    "fidelity": 0.9846611121845321,
+    "numbers_in_source": 0.9969818511379102,
+    "table_cell_matches": 0.9585091776648681,
+    "_tokens": 1034
+   },
+   "liquid": {
+    "relevancy": 0.8056275836554507,
+    "fidelity": 0.9658009412594621,
+    "numbers_in_source": 0.9902808369553666,
+    "table_cell_matches": 0.9674780890785277,
+    "_tokens": 954
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.9902915235185259,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1232
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.944
+   },
+   "score": 0.93,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 500-paper evaluation set size, the full Novelty Benchmark label, and the metric column headers.",
+   "reason": "The highlighted OpenReviewer row shows the complete quote and all eight reported values in order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On 255 publicly available MIDL 2026 medical-imaging submissions, Novelty Reviewer (full framework) achieved 0.76 Accuracy, 0.3033 Precision, 0.2721 Recall, 0.2902 F1 Score, 0.7512 (E−C) NLI, 7.664 LLM Judge, 0.79 BERTScore, and 0.81 AlignScore, outperforming all baselines and the w/o retrieval variant.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9903640271548181,
+    "fidelity": 0.47826992226045845,
+    "numbers_in_source": 0.990280679961867,
+    "table_cell_matches": 0.9706321730036112,
+    "_tokens": 1224
+   },
+   "liquid": {
+    "relevancy": 0.8423953622701124,
+    "fidelity": 0.6025616202973891,
+    "numbers_in_source": 0.9507006697393845,
+    "table_cell_matches": 0.9659913571602416,
+    "_tokens": 1085
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1405
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.943,
+    "fidelity": 0.658,
+    "numbers_in_source": 0.955,
+    "table_cell_matches": 0.881
+   },
+   "score": 0.658,
+   "spread": 0.415
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table headers, baseline rows, and the w/o retrieval row are not shown, so the claimed outperformance cannot be independently checked from this crop.",
+   "reason": "Both quoted spans are fully visible and match, including the submission count of 255 and all eight values in the full-framework row in the stated order."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, so the mapping of the eight values to Accuracy, Precision, Recall, F1, (E−C) NLI, LLM Judge, BERTScore and AlignScore is not visible. The baseline and w/o retrieval rows are also not visible, so the claim of outperforming them cannot be checked here. The 'medical-imaging' description is likewise not in the crop.",
+   "reason": "The highlighted sentence (255 submissions from MIDL 2026) and the full-framework row (0.76, 0.3033, 0.2721, 0.2902, 0.7512, 7.664, 0.79, 0.81) are fully visible and match the finding, and nothing in the crop contradicts it."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, Novelty Reviewer (w/o retrieval) achieved 0.73 Accuracy, 0.2921 Precision, 0.2552 Recall, 0.2801 F1 Score, 0.7422 (E−C) NLI, 7.613 LLM Judge, 0.78 BERTScore, and 0.80 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9901649956230707,
+    "fidelity": 0.9918304593354168,
+    "numbers_in_source": 0.9979475274755822,
+    "table_cell_matches": 0.9742692342887268,
+    "_tokens": 1181
+   },
+   "liquid": {
+    "relevancy": 0.8758379544246482,
+    "fidelity": 0.9855866068568205,
+    "numbers_in_source": 0.9939271620430083,
+    "table_cell_matches": 0.9665564068411081,
+    "_tokens": 1045
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1373
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.985,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.919,
+   "spread": 0.157
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The MIDL 2026 dataset label, the sample size of 255 submissions, and the metric column headers.",
+   "reason": "The highlighted row contains the full quote and all eight reported values in order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, GPT-OSS-20B achieved 0.61 Accuracy, 0.2384 Precision, 0.2417 Recall, 0.2479 F1 Score, 0.6913 (E−C) NLI, 7.184 LLM Judge, 0.73 BERTScore, and 0.79 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9903158777412238,
+    "fidelity": 0.9896559706046313,
+    "numbers_in_source": 0.9970258301117011,
+    "table_cell_matches": 0.9439319148947586,
+    "_tokens": 1140
+   },
+   "liquid": {
+    "relevancy": 0.8361588106327521,
+    "fidelity": 0.9864624409108014,
+    "numbers_in_source": 0.9960092112372785,
+    "table_cell_matches": 0.9586813325339646,
+    "_tokens": 993
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1313
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.94,
+    "fidelity": 0.987,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.878
+   },
+   "score": 0.878,
+   "spread": 0.228
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The MIDL 2026 dataset label and the evaluation set size of 255 submissions.",
+   "reason": "The highlighted GPT-OSS-20B row shows the complete quoted span and all eight metric values in the stated order, with no directional or comparative claim."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, Llama-3.1-8B-Instruct achieved 0.22 Accuracy, 0.1815 Precision, 0.2268 Recall, 0.1176 F1 Score, 0.5214 (E−C) NLI, 5.883 LLM Judge, 0.69 BERTScore, and 0.68 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.990294324198012,
+    "fidelity": 0.9929970237751758,
+    "numbers_in_source": 0.997823291484956,
+    "table_cell_matches": 0.9521446400481152,
+    "_tokens": 1176
+   },
+   "liquid": {
+    "relevancy": 0.8557212776186147,
+    "fidelity": 0.9841220903349176,
+    "numbers_in_source": 0.9924468092577253,
+    "table_cell_matches": 0.9687273038947559,
+    "_tokens": 1041
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1361
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.988,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.919,
+   "spread": 0.137
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The MIDL 2026 dataset label, the sample size of 255 submissions, and the metric column headers.",
+   "reason": "The highlighted row shows the full quoted model name and all eight values in the stated order, and the finding makes no directional or comparative claim."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, Mistral-7B-Instruct-v0.1 achieved 0.11 Accuracy, 0.1692 Precision, 0.2143 Recall, 0.0621 F1 Score, 0.5741 (E−C) NLI, 4.021 LLM Judge, 0.57 BERTScore, and 0.55 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9895679025445823,
+    "fidelity": 0.9923949294694108,
+    "numbers_in_source": 0.9978724367044914,
+    "table_cell_matches": 0.9583759254992518,
+    "_tokens": 1177
+   },
+   "liquid": {
+    "relevancy": 0.8074313485414738,
+    "fidelity": 0.9796179341324797,
+    "numbers_in_source": 0.9927441314391565,
+    "table_cell_matches": 0.9753012063270121,
+    "_tokens": 1043
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1373
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.929,
+    "fidelity": 0.985,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.896
+   },
+   "score": 0.896,
+   "spread": 0.22
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The evaluation set size of 255 submissions, the full MIDL 2026 label, and the metric column headers.",
+   "reason": "The highlighted row shows the complete quote and all eight metric values in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, Qwen2.5-14B-Instruct-1M achieved 0.09 Accuracy, 0.2718 Precision, 0.2331 Recall, 0.0413 F1 Score, 0.4687 (E−C) NLI, 7.102 LLM Judge, 0.49 BERTScore, and 0.46 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9896276935494471,
+    "fidelity": 0.9898919132504477,
+    "numbers_in_source": 0.997138521895061,
+    "table_cell_matches": 0.9689028391430168,
+    "_tokens": 1215
+   },
+   "liquid": {
+    "relevancy": 0.8843732243620888,
+    "fidelity": 0.9793858411370759,
+    "numbers_in_source": 0.9920921829630232,
+    "table_cell_matches": 0.9659913571602416,
+    "_tokens": 1068
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1400
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.985,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.923
+   },
+   "score": 0.923,
+   "spread": 0.133
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 255-submission evaluation set size and the full table headers, including the MIDL 2026 section label.",
+   "reason": "The highlighted row shows the full quoted model name and all eight values in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, SciLlama achieved 0.10 Accuracy, 0.2264 Precision, 0.2299 Recall, 0.0482 F1 Score, 0.5568 (E−C) NLI, 5.947 LLM Judge, 0.64 BERTScore, and 0.61 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9918036092114465,
+    "fidelity": 0.988194987052758,
+    "numbers_in_source": 0.9964029980808999,
+    "table_cell_matches": 0.9494439375964882,
+    "_tokens": 1104
+   },
+   "liquid": {
+    "relevancy": 0.8819880039523896,
+    "fidelity": 0.9841220958473049,
+    "numbers_in_source": 0.9943965641485584,
+    "table_cell_matches": 0.9595874911224447,
+    "_tokens": 970
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1287
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.987,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.92,
+   "spread": 0.111
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the full MIDL 2026 label, the 255-submission count, or the metric headers.",
+   "reason": "The highlighted SciLlama row shows the full quote and all eight scores in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, Paper Reviewer achieved 0.41 Accuracy, 0.2017 Precision, 0.2476 Recall, 0.1891 F1 Score, 0.7034 (E−C) NLI, 6.214 LLM Judge, 0.72 BERTScore, and 0.76 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9795898639065233,
+    "fidelity": 0.9833866417916565,
+    "numbers_in_source": 0.9961140028190615,
+    "table_cell_matches": 0.9460037916316545,
+    "_tokens": 1091
+   },
+   "liquid": {
+    "relevancy": 0.7849398511984764,
+    "fidelity": 0.9870662350418592,
+    "numbers_in_source": 0.9931880436555486,
+    "table_cell_matches": 0.9685517294648232,
+    "_tokens": 956
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1274
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.919,
+    "fidelity": 0.982,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.911
+   },
+   "score": 0.911,
+   "spread": 0.208
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The MIDL 2026 dataset label, the sample size of 255 submissions, and the metric column headers.",
+   "reason": "The highlighted Paper Reviewer row shows the complete quote and all eight scores in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "On 255 MIDL 2026 submissions, OpenReviewer achieved 0.14 Accuracy, 0.2146 Precision, 0.1984 Recall, 0.0938 F1 Score, 0.5362 (E−C) NLI, 6.447 LLM Judge, 0.63 BERTScore, and 0.68 AlignScore.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9908062061966748,
+    "fidelity": 0.988808537037395,
+    "numbers_in_source": 0.9967309740198982,
+    "table_cell_matches": 0.944639944699287,
+    "_tokens": 1070
+   },
+   "liquid": {
+    "relevancy": 0.8247696725245804,
+    "fidelity": 0.9833831610930173,
+    "numbers_in_source": 0.994099129362513,
+    "table_cell_matches": 0.9615572094352204,
+    "_tokens": 948
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1266
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.936,
+    "fidelity": 0.985,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.924
+   },
+   "score": 0.924,
+   "spread": 0.167
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The MIDL 2026 dataset label, the sample size of 255 submissions, and the metric column headers.",
+   "reason": "The highlighted OpenReviewer row shows the full quote and all eight metric values in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, Novelty Reviewer identified the overlapping source paper in 9 cases and assigned a negative novelty score in all 9 detected cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9922699791808931,
+    "fidelity": 0.9883837655965099,
+    "numbers_in_source": 0.9967138762267239,
+    "_tokens": 578
+   },
+   "liquid": {
+    "relevancy": 0.9568104110251615,
+    "fidelity": 0.9720457872095132,
+    "numbers_in_source": 0.9858308542900431,
+    "_tokens": 515
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 724
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.982,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.959
+   },
+   "score": 0.959,
+   "spread": 0.103
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible and match the highlights, and the crop confirms that Novelty Reviewer identified the source in 9 of 10 paraphrased cases from 2023 and assigned a negative novelty score in all 9 detected cases."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F20",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, GPT-OSS-20B recognized 4 source papers and penalized 3.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.979494921774219,
+    "fidelity": 0.7787998383798466,
+    "numbers_in_source": 0.8840118070078966,
+    "_tokens": 551
+   },
+   "liquid": {
+    "relevancy": 0.9461811864249572,
+    "fidelity": 0.9690756112744667,
+    "numbers_in_source": 0.982210966027382,
+    "_tokens": 485
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.6513548646660542,
+    "_tokens": 694
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.904,
+    "numbers_in_source": 0.839
+   },
+   "score": 0.839,
+   "spread": 0.331
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the publication year (2023) or explicitly identify the 10 cases as paraphrased papers.",
+   "reason": "The crop shows a total of 10 cases, and the complete highlighted quote attributes 4 source recognitions and 3 penalties to GPT-OSS-20B."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F21",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, Qwen2.5-14B-Instruct-1M recognized 4 source papers and penalized 2.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.973816942526769,
+    "fidelity": 0.7483434972147337,
+    "numbers_in_source": 0.8493986988223191,
+    "_tokens": 570
+   },
+   "liquid": {
+    "relevancy": 0.940630726456701,
+    "fidelity": 0.9769180149526568,
+    "numbers_in_source": 0.9813847788666586,
+    "_tokens": 504
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 715
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.908
+   },
+   "score": 0.896,
+   "spread": 0.229
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The papers' publication year (2023) is not shown.",
+   "reason": "The full highlighted quote matches the supplied text and confirms that Qwen2.5-14B-Instruct-1M recognized 4 sources and penalized 2 cases, while the preceding text shows a total of 10 cases."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F22",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, OpenReviewer detected and penalized 2 cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9871153639209463,
+    "fidelity": 0.9350161913523561,
+    "numbers_in_source": 0.968039358556958,
+    "_tokens": 486
+   },
+   "liquid": {
+    "relevancy": 0.931661596911407,
+    "fidelity": 0.9412730150477953,
+    "numbers_in_source": 0.9855042592420177,
+    "_tokens": 431
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 638
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.955,
+    "numbers_in_source": 0.949
+   },
+   "score": 0.949,
+   "spread": 0.092
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the test involved 10 paraphrased papers published in 2023.",
+   "reason": "The full highlighted quote matches and confirms that OpenReviewer detected and penalized the same two cases."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F23",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, Llama-3.1-8B-Instruct detected 1 case.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9747117533942057,
+    "fidelity": 0.8532420544077562,
+    "numbers_in_source": 0.791745602887079,
+    "_tokens": 489
+   },
+   "liquid": {
+    "relevancy": 0.9523008730501258,
+    "fidelity": 0.9393264018497585,
+    "numbers_in_source": 0.980957682481314,
+    "_tokens": 430
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.7310585786300049,
+    "_tokens": 641
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.918,
+    "numbers_in_source": 0.835
+   },
+   "score": 0.835,
+   "spread": 0.25
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 10 paraphrased papers and their publication year (2023).",
+   "reason": "The highlighted quote is complete and explicitly reports that Llama-3.1-8B-Instruct detected 1 case."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F24",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, Paper Reviewer detected 1 case.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9743220883732387,
+    "fidelity": 0.9016420147756836,
+    "numbers_in_source": 0.8235388777933732,
+    "_tokens": 476
+   },
+   "liquid": {
+    "relevancy": 0.8956788822858928,
+    "fidelity": 0.9089089111584988,
+    "numbers_in_source": 0.9665564068411081,
+    "_tokens": 417
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.5926665999540697,
+    "_tokens": 626
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.908,
+    "numbers_in_source": 0.794
+   },
+   "score": 0.794,
+   "spread": 0.374
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The test set consisted of 10 paraphrased papers published in 2023.",
+   "reason": "The full highlighted quote matches the supplied text and confirms that Paper Reviewer detected one case."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that there were 10 paraphrased papers or that they were published in 2023. Those details come from elsewhere in the paper.",
+   "reason": "The highlighted text is the full quoted sentence and says Paper Reviewer detects 1 case, which matches the finding's number."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F25",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, SciLlama detected 1 case and penalized 0 cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9846664695221048,
+    "fidelity": 0.9349834441180948,
+    "numbers_in_source": 0.9466592598155711,
+    "_tokens": 543
+   },
+   "liquid": {
+    "relevancy": 0.9366369659693654,
+    "fidelity": 0.9568104256033106,
+    "numbers_in_source": 0.9793858411370759,
+    "_tokens": 484
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8670357598021706,
+    "_tokens": 690
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.954,
+    "numbers_in_source": 0.931
+   },
+   "score": 0.931,
+   "spread": 0.112
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample consisted of 10 paraphrased papers published in 2023.",
+   "reason": "The highlighted text says SciLlama detected one case and did not penalize it, confirming one detection and zero penalties."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F26",
+  "tier": "primary",
+  "statement": "On 10 paraphrased papers published in 2023, Mistral-7B-Instruct-v0.1 detected 0 cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9887849358053561,
+    "fidelity": 0.9579978524189802,
+    "numbers_in_source": 0.9369524789403216,
+    "_tokens": 465
+   },
+   "liquid": {
+    "relevancy": 0.9473464287950506,
+    "fidelity": 0.9690756112744667,
+    "numbers_in_source": 0.9859914262356433,
+    "_tokens": 407
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.5926665999540697,
+    "_tokens": 620
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.839
+   },
+   "score": 0.839,
+   "spread": 0.393
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the test used 10 paraphrased papers published in 2023.",
+   "reason": "The full highlighted quote matches and says the model detects none, supporting the reported count of zero."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 10 paraphrased papers, their 2023 publication date and the 'cases' framing are not in the crop.",
+   "reason": "The highlighted text reads 'Mistral-7B-Instruct-v0.1 detects none.' in full, which matches the quote and supports a count of 0."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F27",
+  "tier": "secondary",
+  "statement": "All baseline LLMs exhibited a strong bias toward assigning moderate or high novelty scores, whereas Novelty Reviewer showed greater sensitivity to not-novel and limited-novelty cases and closely tracked the empirical ECNA class distribution.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9189006178480958,
+    "fidelity": 0.8887680332374265,
+    "numbers_in_source": 0.6351459788015221,
+    "_tokens": 659
+   },
+   "liquid": {
+    "relevancy": 0.7477435744635554,
+    "fidelity": 0.875837916061859,
+    "numbers_in_source": 0.8345690001635813,
+    "_tokens": 615
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.7981867777396212,
+    "_tokens": 810
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.871,
+    "fidelity": 0.906,
+    "numbers_in_source": 0.756
+   },
+   "score": 0.756,
+   "spread": 0.199
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly name the peer-review annotation distribution as ECNA.",
+   "reason": "The complete highlighted quote matches and supports both the baselines’ bias toward higher novelty scores and Novelty Reviewer’s greater sensitivity to low-novelty cases and closer alignment with empirical class proportions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F28",
+  "tier": "secondary",
+  "statement": "On 500 sampled papers from the dataset, LLM-aggregated novelty summary sentences matched to their most similar source review sentence achieved a mean cosine similarity of 0.78 and an NLI entailment–contradiction (E–C) score of 0.79.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7484399307921119,
+    "fidelity": 0.9152038520746495,
+    "numbers_in_source": 0.991619079046604,
+    "_tokens": 775
+   },
+   "liquid": {
+    "relevancy": 0.6406038080205108,
+    "fidelity": 0.887872390697696,
+    "numbers_in_source": 0.9617703056126032,
+    "_tokens": 725
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 931
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.698,
+    "fidelity": 0.912,
+    "numbers_in_source": 0.967
+   },
+   "score": 0.698,
+   "spread": 0.108
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the dataset or specify that the summaries focus on novelty and were aggregated by an LLM.",
+   "reason": "The crop shows both quoted spans and confirms that validation on 500 sampled papers matched each summary sentence to its most similar review sentence, yielding a mean cosine similarity of 0.78 and an NLI E–C score of 0.79."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F29",
+  "tier": "secondary",
+  "statement": "On a separate sample of 500 papers, a human expert reading the official reviews assigned the same four-point novelty score as the LLM aggregation pipeline in 83% of cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9551792962250246,
+    "fidelity": 0.9347699508900896,
+    "numbers_in_source": 0.8814378153247392,
+    "_tokens": 648
+   },
+   "liquid": {
+    "relevancy": 0.7389223715519618,
+    "fidelity": 0.9352509821717508,
+    "numbers_in_source": 0.9604745693263321,
+    "_tokens": 596
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 810
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.873,
+    "fidelity": 0.941,
+    "numbers_in_source": 0.931
+   },
+   "score": 0.873,
+   "spread": 0.216
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not specify that the reviews were official, that the novelty scale had four points, or how the LLM aggregated the reviews.",
+   "reason": "Both highlighted spans are fully visible and match the supplied quotes, confirming a separate sample of 500 papers and exact agreement between the expert and the LLM in 83% of cases."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F30",
+  "tier": "secondary",
+  "statement": "Across the dataset, human reviewers reached consensus on novelty for 18,727 papers, majority agreement for 12,477 papers, and an evenly split tie for 6,695 papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5634687437059851,
+    "fidelity": 0.9885422639881646,
+    "numbers_in_source": 0.9970253959892486,
+    "_tokens": 660
+   },
+   "liquid": {
+    "relevancy": 0.36206181512461655,
+    "fidelity": 0.9781860295762437,
+    "numbers_in_source": 0.9891027997013792,
+    "_tokens": 600
+   },
+   "baseten": {
+    "relevancy": 0.5312093733737563,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 817
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.486,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.98
+   },
+   "score": 0.486,
+   "spread": 0.201
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F30.png",
+  "sol": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not independently establish that these categories cover the entire dataset.",
+   "reason": "All three quoted spans are fully visible, and the crop assigns 18,727 papers to consensus, 12,477 to majority agreement, and 6,695 to an evenly split tie."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That these counts cover the whole dataset (\"across the dataset\") and the total number of papers are not shown in the crop. The text after the Tie quote (\"The model weighs...\") is cut off, but it is outside the quoted span.",
+   "reason": "All three highlighted spans are fully visible and match the quotes, and the crop pairs 18,727 with consensus, 12,477 with majority agreement and 6,695 with an evenly split tie, as the statement says."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F31",
+  "tier": "tertiary",
+  "statement": "The Novelty Reviewer Dataset contains 37,899 submissions and 102,021 official reviews from ICLR (22,969 papers; 56,908 reviews) and NeurIPS (14,930 papers; 45,113 reviews) across 2022–2025, averaging 2.7 reviews per submission and growing from 4,963 submissions in 2022 to 15,934 in 2025.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.10565433542334463,
+    "fidelity": 0.8436249260732906,
+    "numbers_in_source": 0.9440359491635996,
+    "table_cell_matches": 0.6733758619244029,
+    "_tokens": 1049
+   },
+   "liquid": {
+    "relevancy": 0.2522564255364445,
+    "fidelity": 0.8855500117862376,
+    "numbers_in_source": 0.9738699895419206,
+    "table_cell_matches": 0.7709654286125295,
+    "_tokens": 925
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1240
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.217,
+    "fidelity": 0.901,
+    "numbers_in_source": 0.96,
+    "table_cell_matches": 0.789
+   },
+   "score": 0.217,
+   "spread": 0.251
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F31.png",
+  "sol": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The formal name “Novelty Reviewer Dataset” is not shown.",
+   "reason": "The highlighted quotes are fully visible and match, and the text and Table 1 confirm the venue breakdown, overall totals, average reviews per submission, and increase from 4,963 submissions in 2022 to 15,934 in 2025."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "All three quoted spans are fully visible and match; the text and Table 1 give the same totals, venue breakdown, 2.7 average and growth from 4,963 to 15,934, and the table rows sum correctly (22,969 + 14,930 = 37,899; 56,908 + 45,113 = 102,021)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "id": "F32",
+  "tier": "tertiary",
+  "statement": "Across the dataset, 6,778 papers received one review, 10,294 received two, 9,986 received three, 9,563 received four, 1,229 received five, 43 received six, and 6 received seven reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.14674528761472616,
+    "fidelity": 0.9522352044030292,
+    "numbers_in_source": 0.985027955954121,
+    "table_cell_matches": 0.8680863706037439,
+    "_tokens": 796
+   },
+   "liquid": {
+    "relevancy": 0.06067359815024145,
+    "fidelity": 0.932393922058789,
+    "numbers_in_source": 0.9543578545371754,
+    "table_cell_matches": 0.6459092097445989,
+    "_tokens": 729
+   },
+   "baseten": {
+    "relevancy": 0.18242552380635632,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 987
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.13,
+    "fidelity": 0.956,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.731
+   },
+   "score": 0.13,
+   "spread": 0.222
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal/crops/F32.png",
+  "sol": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "The seven paper counts for one through seven reviews.",
+   "reason": "The crop shows the full matching caption but not the figure itself, so the counts and their assignment to review categories cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ }
+]

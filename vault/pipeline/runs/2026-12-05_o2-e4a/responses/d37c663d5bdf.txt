@@ -1,0 +1,94 @@
+{
+  "ratings": [
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Two authors (C.K. and P.W.) then manually classified 250",
+      "quote_end": "and discrepancies were discussed after all trials had been annotated.",
+      "locator": "Methods, human annotation; agreement in Results, PDF p. 9",
+      "reason": "The study identifies two human raters, describes how they established the reference labels, and reports seven initial disagreements, but does not describe the raters’ specific expertise for the annotation task."
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Three commercial LLMs (GPT-3.5 Turbo, GPT-4o, and o1)",
+      "quote_end": "results, and conclusion, or 4) title and full abstract.",
+      "locator": "Abstract, Exposure(s); Methods and Table 1",
+      "reason": "The study tests sensitivity to input content by withholding or adding abstract sections and reports performance for each model under all four conditions."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "o1 exhibited the best performance in each round with",
+      "quote_end": "results, and conclusion), and 0.97 (title and abstract).",
+      "locator": "Results; confidence intervals in Table 1, PDF p. 11",
+      "reason": "The paper reports absolute performance estimates with confidence intervals, but does not directly estimate differences between input conditions or models with uncertainty for those differences."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Large Language Models for Supporting Clear Writing",
+      "quote_end": "Detecting Spin in Randomized Controlled Trials in Oncology",
+      "locator": "Title",
+      "reason": "The title names large language models, the task, and the oncology domain, but does not explicitly identify the work as a model evaluation."
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "Randomized controlled oncology trials from seven major medical journals",
+      "quote_end": "published between 2005 and 2023 were randomly sampled.",
+      "locator": "Methods, trial sampling",
+      "reason": "The paper names all seven source journals, gives the publication years, and specifies random sampling."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "To avoid edge cases for this feasibility study,",
+      "quote_end": "trial designs with exactly two arms and one primary endpoint.",
+      "locator": "Methods, trial selection and annotation; class counts in Results, PDF p. 9",
+      "reason": "The paper describes design-based exclusions and how annotators handled abstracts with unclear endpoint information, but does not quantify exclusions or explain whether the reported class imbalance was handled in the analysis."
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "The LLMs were called via the application programming interface",
+      "quote_end": "with the temperature parameter set to 1.",
+      "locator": "Methods, API settings and evaluation rounds; prompts on PDF p. 8",
+      "reason": "The paper provides the model snapshots, temperature, prompts, and four input conditions, but does not explicitly state how many calls were made per trial within each condition."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Your response should be either the word POSITIVE",
+      "quote_end": "(in all caps) or NEGATIVE (in all caps).”",
+      "locator": "Methods, system prompt and performance evaluation",
+      "reason": "The paper specifies the two allowed output labels and explains that the predictions were compared with the human reference labels using confusion matrices and classification metrics."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "No patient, public, or end-user involvement statement",
+      "reason": "The paper does not say whether patients, members of the public, or intended end users contributed to the study; retrospective use of published reports does not establish that there was no such involvement."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "The respective model snapshots were gpt-3.5-turbo-0125, gpt-4o-2024-11-20, and",
+      "quote_end": "with the temperature parameter set to 1.",
+      "locator": "Methods, model snapshots and API settings",
+      "reason": "The paper identifies a dated snapshot for each model, but does not explicitly report whether model behavior changed during the study or whether drift was checked."
+    }
+  ]
+}

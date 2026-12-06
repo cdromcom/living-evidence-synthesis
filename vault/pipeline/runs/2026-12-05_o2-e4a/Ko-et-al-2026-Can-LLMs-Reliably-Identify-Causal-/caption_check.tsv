@@ -1,0 +1,6 @@
+label	page	decision	models whose best caption is its own (of 3)	rank of its own caption, EmbeddingGemma 2	rank of its own caption, DNA-VL-STEER-2B	rank of its own caption, harrier-oss-v1-0.6b	caption
+Table 1	4	matches	3	1	1	1	Weighted F1 by model and prompting strat- egy for the end-to-end pipeline. The best result for each model is underlined. (*) denotes open-weight mod- els.
+Table 2	6	matches	3	1	1	1	Class-level asymmetry and prompting effects on false-positive causal predictions in the end-to-end pipeline. F1C and F1NC denote per-class F1 under the Basic pr
+Table 3	6	matches	3	1	1	1	Classification-only performance: LLMs un- der the Basic prompt vs. non-LLM baselines. Meth- ods are ranked by weighted F1(F1,w). F1NC denotes non-causal F1, and
+Table 4	6	matches	3	1	1	1	Error decomposition under the Basic strat- egy. All values are percentages. Full = correct extraction and classification; Cls. = correct extraction but incorrec
+Figure 1		no crop: no image or drawing found next to the caption					

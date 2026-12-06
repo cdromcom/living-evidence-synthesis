@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 3, "quote_start": "Second, we verify successful negation by feeding", "quote_end": "whether they are proper negations of one another.", "locator": "Dataset, Generating citance negations", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 3, "quote_start": "We randomly select an example corresponding to each", "quote_end": "to include before providing the test sample.", "locator": "Experiments, Prompt settings", "confidence": "medium"},
+{"signal": "external-validity", "rating": "high-risk", "page": 5, "quote_start": "the demonstrated effectiveness of LLMs is limited to", "quote_end": "limited to one dataset in a single scientific subdomain", "locator": "Limitations", "confidence": "medium"},
+{"signal": "statistical-rigor", "rating": "high-risk", "page": 4, "quote_start": "By contrast, we observe significantly worse performance from", "quote_end": "with micro-F1 scores of 44.2. and 43.7.", "locator": "Results, Performance on SCitance", "confidence": "medium"},
+{"signal": "reproducibility", "rating": "low-risk", "page": 3, "quote_start": "All prompting experiments are conducted with two models", "quote_end": "no limit was placed on maximum tokens.", "locator": "Experiments, Models", "confidence": "medium"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 3, "quote_start": "We compare prompting methods against pretrained language models", "quote_end": "against pretrained language models on this task.", "locator": "Experiments, Models", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Experiments", "confidence": "high"},
+{"signal": "train-dev-test", "rating": "addressed", "page": 3, "quote_start": "225 REFUTE, and 180 NEI instances in SCitance are split", "quote_end": "are split into train, dev, and test sets.", "locator": "Dataset, Table 1", "confidence": "medium"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 4, "quote_start": "We conduct citance-only experiments to assess biases introduced", "quote_end": "prompt GPT-4 for the veracity of each citance.", "locator": "Results, Ablations, Table 2", "confidence": "high"},
+{"signal": "confidence-intervals", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results, Tables 2 and 3", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 3, "quote_start": "Includes NEI Input Model setting Micro-F1 Macro-F1", "quote_end": "Includes NEI Input Model setting Micro-F1 Macro-F1", "locator": "Table 2", "confidence": "medium"},
+{"signal": "multiple-comparisons", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results", "confidence": "medium"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Experiments", "confidence": "medium"},
+{"signal": "statistical-power", "rating": "not-justified", "page": null, "quote_start": "none", "quote_end": "", "locator": "Dataset", "confidence": "medium"},
+{"signal": "effect-size", "rating": "partial", "page": 4, "quote_start": "zero-shot prompting with GPT-4 performed less well—by", "quote_end": "performed less well—by a difference of 3 points.", "locator": "Results, Performance on SciFact, Table 3", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "partial", "page": 6, "quote_start": "We conduct an independent two-tailed T-test and find that", "quote_end": "not statistically significant (t = 0.727; p = 0.468).", "locator": "Appendix C", "confidence": "medium"},
+{"signal": "spin", "rating": "partial", "page": 4, "quote_start": "GPT-4, when prompted with ICL examples from SCitance,", "quote_end": "of finetuned models that rely on manually curated claim-evidence pairs.", "locator": "Discussion & Conclusion", "confidence": "low"},
+{"signal": "study-type", "rating": "exploratory", "page": 1, "quote_start": "In this work, we investigate whether zero-shot scientific", "quote_end": "distant supervision examples taken directly from citation texts.", "locator": "Abstract", "confidence": "high"}
+]}
+```

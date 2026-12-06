@@ -1,0 +1,62 @@
+> [!success] **Summary**
+> How well can large language models judge bias in randomized trial reports? The study asks how closely they match human reviewers and how quickly they finish.
+>
+> The authors compared model ratings with published review ratings, revised the prompts, and tested whether removing flagged trials changed pooled results.
+>
+> The revised prompts improved overall agreement with human ratings, and the models produced assessments faster than manual reviewers. Removing flagged trials did not substantially change pooled findings.
+>
+> The models were better at recognizing low risk than high risk. The authors revised and retested prompts on the same reports, so the gains need independent testing.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can models assess the risk of bias in randomized trial reports?
+- [[Q-Q3]] How quickly can models assess risk of bias compared with manual reviewers?
+- [[Q-Q5]] How closely do model ratings match the judgments of human reviewers?
+
+### 🔬 Methods
+- **Design.** This head-to-head study compared standard and revised prompts on the same trial reports, using published human ratings as the reference.
+- **Tools.** DeepSeek-R1, an open-source large language model (Section 2, p. 2).
+- **Tools.** ChatGPT-5, a commercial large language model (Section 2, p. 2).
+- **Tools.** Cochrane Risk of Bias 2 (RoB-2), a framework for judging how trial methods may distort an estimated effect (Section 1, p. 2).
+- **Sample.** The authors randomly selected five reviews from the PubMed results and obtained full texts for all 56 randomized controlled trials (Section 2.2, p. 3; Section 3.1, p. 5). The paper does not give the number of reviews screened out.
+- **Procedure.**
+  1. Give each model the full trial report and the standard appraisal prompt.
+  2. Run each assessment three times in fresh conversations in each phase, with temperature set to 0 (Section 2.5, p. 3).
+  3. Revise the prompt after reviewing initial errors, adding stepwise instructions and questions about deviations from intended interventions.
+  4. Compare domain ratings with published human judgments, both with all risk categories separate and with the elevated categories combined.
+  5. Compare model response time after prompt submission with manual assessment time from initial reading to completion.
+  6. Recalculate pooled effects after excluding trials the models persistently rated at high risk.
+
+**Table S4, p. 13.** Trial count and registration for the first source review (selected rows and columns).
+
+| Publication year and author(s) | Included studies | Registration number |
+| --- | --- | --- |
+| 2025; Zhang D, et al. | 13 | CRD42024501160 |
+
+### 📊 Findings
+- [[E-F3]] **DeepSeek-R1 matched more binary domain ratings.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.836 to 0.868 (Table 1, p. 7; Table 2, p. 8). Sensitivity, the share of human at-risk ratings detected, stayed at 0.707 (Table 1, p. 7; Table 2, p. 8).
+- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.857 to 0.893 (Table 1, p. 7; Table 2, p. 8). Sensitivity for human at-risk ratings fell from 0.776 to 0.724 (Table 1, p. 7; Table 2, p. 8).
+- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.829 to 0.857 (Table 1, p. 7; Table 2, p. 8). Cohen’s kappa, which accounts for chance agreement, rose from 0.531 to 0.585 on that task (Table 1, p. 7; Table 2, p. 8).
+- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.839 to 0.875 (Table 1, p. 7; Table 2, p. 8). Cohen’s kappa against human ratings rose from 0.563 to 0.624 on that task (Table 1, p. 7; Table 2, p. 8).
+- **The models agreed more after prompt revision.** Primary finding. On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601 (Table S8, p. 2; Table S8, p. 40).
+- [[E-F10]] **Model responses took less time than manual appraisal.** Primary finding. Most model RoB-2 assessments finished within 60 seconds, about 16 minutes faster per trial on average than manual appraisal (Section 3.6, p. 9). The timing comparison did not measure the full workflow with human verification.
+- **Removing flagged trials did not reverse results.** Primary finding. The authors excluded six trials flagged as persistently high risk across three reviews (Section 3.7, p. 9). They reported no reversal or substantial change compared with the original pooled findings (Section 3.7, p. 10).
+- [[E-F18]] **Models matched human low-risk ratings most often.** Secondary finding. Against human RoB-2 domain ratings, F1, which balances precision and recall, was higher for low risk than for some concerns or high risk (Table 2, p. 8). High-risk recall, the share of human high-risk ratings detected, was 0.444 for DeepSeek-R1 and 0.333 for ChatGPT-5 (Table 2, p. 8).
+- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGPT-5 (Table S10, p. 38; Table S10, p. 25). The fastest manual RoB-2 assessment took 5 minutes (Table S10, p. 59).
+
+### 💡 Claim supported
+- [[C-C1a]] With revised prompts, both models often matched human judgments when separating low-risk domains from domains with any bias concern.
+- [[C-C1b]] Both models also matched human judgments often when all risk categories remained separate. Overall accuracy was stronger than performance on high-risk judgments.
+- [[C-C2b]] Agreement beyond chance was moderate to high against the published human ratings, but that comparison does not establish equivalence to independent human review.
+- [[C-C3]] Models produced formatted assessments substantially faster than manual reviewers completed theirs. The study did not establish how much time a human-supervised workflow would save.
+- [[C-C5]] The results support using models to draft or triage assessments, not to make final judgments. In practice, reviewers should check model ratings even when the model does not flag high risk.
+
+### 🚧 Caveats
+- [[V-V1]] **Overall scores mask missed high-risk judgments.** Combining the elevated categories does not test whether models can tell them apart. "both models showed limited ability to reliably distinguish “Some concerns” from “High risk” judgments" (p. 1).
+- [[V-V2]] **Other appraisal tools remain untested.** These findings do not establish performance on other frameworks. "the scope of evaluated tools is narrow, encompassing solely the widely-used ROB-2" (p. 11).
+- [[V-V3]] **Model updates may change the results.** Later versions may not reproduce the reported ratings. "the rapid iterative development cycle inherent to LLMs introduces inherent version-specific variability" (p. 11).
+- [[V-V4]] **Published human ratings are an imperfect reference.** Agreement measures how closely models match those reviewers, not whether either judgment is correct. "the reported LLM accuracy may be contingent upon imperfect reference standards" (p. 11).
+- [[V-V5]] **Complex layouts can hide relevant information.** A model may miss evidence needed to make a rating. "LLMs may incompletely parse complex scholarly format, potentially generating erroneous assessments in some instances" (p. 11).
+- [[V-V6]] **Prior exposure may inflate agreement.** The models may have encountered the research reports or their published ratings during training. "there exists a risk that evaluation outcomes have been assimilated during training" (p. 11).
+- [[V-V7]] **Clinical judgment remains necessary.** Models can misjudge whether a protocol deviation or a weak control matters for the outcome. "LLMs currently lack the tacit clinical knowledge necessary to judge the adequacy of control interventions" (p. 11).
+- **Prompt gains were not independently tested.** The authors revised the prompts after seeing errors on the same reports and changed both the instructions and the signaling questions. The study cannot isolate which change helped or establish that the gains carry over to new reports.
+- **Stable pooled findings do not validate the flags.** The supplement lists different sets of persistently high-risk trials for the two models, despite the discussion’s claim of full agreement (Table S11, pp. 64–65; Section 4.2, p. 10). Similar results after exclusions show stability under that analysis, not that the remaining evidence is less biased.

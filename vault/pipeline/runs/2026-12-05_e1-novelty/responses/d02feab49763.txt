@@ -1,0 +1,672 @@
+{"paper": {"title": "NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment", "authors": "Wenqing Wu, Yi Zhao, Yuzhuo Wang, Siyou Li, Juexi Shao, Yunfei Long, Chengzhi Zhang", "year": "2026", "venue": "arXiv", "doi": "Not reported", "version": "preprint v1", "task_type": "Novelty assessment"},
+ "questions": [
+  {"id": "Q1", "original_wording": "To address this gap, we introduce NovBench, the first large-scale benchmark designed to evaluate LLMs’ capability to generate novelty evaluations in support of human peer review.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How well can LLMs evaluate the novelty of research reports?"},
+  {"id": "Q2", "original_wording": "Furthermore, we propose a four-dimensional evaluation framework (including Relevance, Correctness, Coverage, and Clarity) to assess the quality of LLM-generated novelty evaluations.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How accurately can a four-dimensional automatic evaluation framework assess the quality of LLM-generated novelty evaluations compared to human judgment?"},
+  {"id": "Q3", "original_wording": "We propose a four-dimensional, interpretable, and semantics-aware framework for evaluating LLM-generated novelty review text.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How accurately can a four-dimensional automatic evaluation framework assess the quality of LLM-generated novelty evaluations compared to human judgment?"},
+  {"id": "Q4", "original_wording": "We conduct systematic evaluation and benchmarking of current general LLMs (e.g., GPT-5 (OpenAI, 2025), Gemini-2.5-flash (Gemini Team, 2025)) and specialized LLMs on the novelty evaluation task. Based on this benchmark, we further analyze the gap between LLM-generated evaluations and human judgments, providing an in-depth understanding of these models’ advantages and limitations in identifying and articulating novelty.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "How well can general and peer-review-specialized LLMs evaluate the novelty of research reports compared to human judgments?"},
+  {"id": "Q5", "original_wording": "We conduct a comprehensive empirical analysis that identifies key factors for generating high-quality, highly interpretable novelty review text, and reveals important behavioral patterns of LLMs in novelty evaluation, thus directing the future development of more reliable AI-assisted peer review.", "kind": "aim", "section": "Introduction", "pdf_page": 2, "reframed": "What factors and behavioral patterns affect the quality of LLM-generated novelty evaluations?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly benchmarks general-purpose LLMs on novelty evaluation under zero-shot prompting.", "answers_QUE": ["Q1", "Q4"], "supports": [], "section": "Results",
+   "statement": "Across 11 general-purpose LLMs evaluated zero-shot on 1,684 NovBench papers, GPT-4o achieved the highest Relevance (3.6983), Coverage (0.2332), and Correctness (0.6979), Qwen3-14B achieved the highest Clarity (0.6634), and GPT-5 scored lower across all four metrics (Relevance 3.2772, Coverage 0.1591, Clarity 0.6209, Correctness 0.4830).",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "11 general-purpose LLMs (GPT-4o, GPT-5, Gemini-2.5-flash, DeepSeek-R1 70B/14B/8B, Qwen3 32B/14B/8B, gpt-oss 120b/20b) with zero-shot prompting and greedy decoding",
+   "R": "Introduction novelty descriptions (for Relevance and Clarity) and sentiment-structured human reviewer novelty evaluations (for Coverage and Correctness)",
+   "D": "Quality of free-form novelty evaluations across Relevance, Coverage, Clarity, and Correctness",
+   "T": "EMNLP 2023 papers; models cited 2024–2025; preprint dated April 2026; exact run dates not reported",
+   "context": "Zero-shot prompting across closed-source and open-source general LLMs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6983", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2332", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Cov."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6979", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / DistAcc"},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6634", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Qwen3-14B", "column": "Zero Shot / Clarity"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.2772", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.1591", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6209", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.4830", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / DistAcc"}
+   ],
+   "numbers": [
+    {"label": "Number of general-purpose LLMs", "value": "11", "unit": "models", "pdf_page": 6, "table_or_figure": "Section 4.1", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "NovBench sample size", "value": "1,684", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "#Paper"},
+    {"label": "GPT-4o zero-shot Relevance", "value": "3.6983", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Rel."},
+    {"label": "GPT-4o zero-shot Coverage", "value": "0.2332", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Cov."},
+    {"label": "GPT-4o zero-shot Correctness (DistAcc)", "value": "0.6979", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / DistAcc"},
+    {"label": "Qwen3-14B zero-shot Clarity", "value": "0.6634", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Qwen3-14B", "column": "Zero Shot / Clarity"},
+    {"label": "GPT-5 zero-shot Relevance", "value": "3.2772", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / Rel."},
+    {"label": "GPT-5 zero-shot Coverage", "value": "0.1591", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / Cov."},
+    {"label": "GPT-5 zero-shot Clarity", "value": "0.6209", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / Clarity"},
+    {"label": "GPT-5 zero-shot Correctness (DistAcc)", "value": "0.4830", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Zero Shot / DistAcc"}
+   ],
+   "spans": [
+    {"text": "GPT-4o 3.6983 0.2332 0.6595 0.6979 3.5609 0.2391 0.6587 0.7091 3.4481 0.2237 0.6668 0.6965", "pdf_page": 6},
+    {"text": "Qwen3-14B 3.3892 0.1974 0.6634 0.6627 3.3656 0.2238 0.6487 0.6734 3.2015 0.1673 0.6681 0.6245", "pdf_page": 6},
+    {"text": "GPT-5 3.2772 0.1591 0.6209 0.4830 3.3124 0.1806 0.6164 0.5411 3.2300 0.1673 0.6666 0.6453", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Other zero-shot general LLMs ranged down to 2.9475 Relevance and 0.4949 Clarity (DeepSeek-R1-8B) and 0.4376 DistAcc (gpt-oss-120b)."},
+
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly evaluates general-purpose LLMs under few-shot prompting and quantifies the prompting trade-off.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+   "statement": "Under few-shot prompting with 2 demonstration examples on 1,684 NovBench papers, GPT-4o led general LLMs in Relevance (3.5609), Coverage (0.2391), and Correctness (0.7091), while gpt-oss-120b led in Clarity (0.6613); relative to zero-shot, few-shot generally improved Coverage and Correctness at the cost of lower Relevance.",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "11 general-purpose LLMs with 2-shot prompting and greedy decoding",
+   "R": "Introduction novelty descriptions and sentiment-structured human reviewer novelty evaluations",
+   "D": "Quality of free-form novelty evaluations across Relevance, Coverage, Clarity, and Correctness",
+   "T": "EMNLP 2023 papers; models cited 2024–2025; preprint dated April 2026; exact run dates not reported",
+   "context": "Few-shot prompting with two analogous dataset demonstrations",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.5609", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2391", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Cov."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7091", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / DistAcc"},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6613", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "gpt-oss-120b", "column": "Few Shot / Clarity"}
+   ],
+   "numbers": [
+    {"label": "Few-shot demonstration count", "value": "2", "unit": "examples", "pdf_page": 16, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "NovBench sample size", "value": "1,684", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "#Paper"},
+    {"label": "GPT-4o few-shot Relevance", "value": "3.5609", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Rel."},
+    {"label": "GPT-4o few-shot Coverage", "value": "0.2391", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Cov."},
+    {"label": "GPT-4o few-shot Correctness (DistAcc)", "value": "0.7091", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / DistAcc"},
+    {"label": "gpt-oss-120b few-shot Clarity", "value": "0.6613", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "gpt-oss-120b", "column": "Few Shot / Clarity"}
+   ],
+   "spans": [
+    {"text": "GPT-4o 3.6983 0.2332 0.6595 0.6979 3.5609 0.2391 0.6587 0.7091 3.4481 0.2237 0.6668 0.6965", "pdf_page": 6},
+    {"text": "gpt-oss-120b 3.2586 0.1787 0.6535 0.4376 3.1897 0.1830 0.6613 0.5107 3.1424 0.1644 0.6656 0.6027", "pdf_page": 6},
+    {"text": "Conversely, in the few-shot setting, model capability in Coverage and Correctness (DistAcc) demonstrates a noticeable improvement. However, this improvement is accompanied by a decrease in relevance.", "pdf_page": 7}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Exceptions to the Relevance decrease include DeepSeek-R1-8B (2.9475 to 3.4703), GPT-5 (3.2772 to 3.3124), gpt-oss-20b (3.3158 to 3.3298), and Gemini-2.5-flash (3.4711 to 3.4726); SEA-E and SEA-S decreased slightly in Coverage and DistAcc under few-shot."},
+
+  {"id": "F3", "tier": "primary", "tier_reason": "Directly evaluates general-purpose LLMs under RAG prompting and quantifies RAG trade-offs.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+   "statement": "Under RAG prompting retrieving 5 related ACL/EMNLP/NAACL (2019–2022) papers per paper, Gemini-2.5-flash led general LLMs in Relevance (3.5089), Coverage (0.2270), and Clarity (0.6682, highest Clarity overall), while GPT-4o led in Correctness (0.6965); RAG generally improved Clarity while lowering Relevance relative to zero-shot and few-shot.",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "11 general-purpose LLMs with RAG prompting (top-5 retrieved titles and abstracts from ACL/EMNLP/NAACL 2019–2022) and greedy decoding",
+   "R": "Introduction novelty descriptions and sentiment-structured human reviewer novelty evaluations",
+   "D": "Quality of free-form novelty evaluations across Relevance, Coverage, Clarity, and Correctness",
+   "T": "EMNLP 2023 papers; 2019–2022 ACL Anthology RAG corpus; models cited 2024–2025; exact run dates not reported",
+   "context": "Retrieval-Augmented Generation prompting with 5 retrieved references",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.5089", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2270", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6682", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6965", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "RAG / DistAcc"}
+   ],
+   "numbers": [
+    {"label": "Number of retrieved papers in RAG", "value": "5", "unit": "papers", "pdf_page": 16, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "RAG corpus start year", "value": "2019", "unit": "year", "pdf_page": 16, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "RAG corpus end year", "value": "2022", "unit": "year", "pdf_page": 16, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Gemini-2.5-flash RAG Relevance", "value": "3.5089", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Rel."},
+    {"label": "Gemini-2.5-flash RAG Coverage", "value": "0.2270", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Cov."},
+    {"label": "Gemini-2.5-flash RAG Clarity", "value": "0.6682", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Clarity"},
+    {"label": "GPT-4o RAG Correctness (DistAcc)", "value": "0.6965", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "RAG / DistAcc"}
+   ],
+   "spans": [
+    {"text": "Gemini-2.5-flash 3.4711 0.2120 0.6414 0.6011 3.4726 0.2364 0.6573 0.6590 3.5089 0.2270 0.6682 0.5923", "pdf_page": 6},
+    {"text": "GPT-4o 3.6983 0.2332 0.6595 0.6979 3.5609 0.2391 0.6587 0.7091 3.4481 0.2237 0.6668 0.6965", "pdf_page": 6},
+    {"text": "Furthermore, performance in clarity improves significantly in the RAG scenario.", "pdf_page": 7},
+    {"text": "Simultaneously, the RAG approach leads to a reduction in relevance compared to both zero-Shot and few-Shot methods.", "pdf_page": 7}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Gemini-2.5-flash was an exception to the RAG Relevance drop among general LLMs, rising slightly from 3.4711 (zero-shot) and 3.4726 (few-shot) to 3.5089 (RAG)."},
+
+  {"id": "F4", "tier": "primary", "tier_reason": "Directly compares top peer-review-specialized LLMs against general-purpose LLMs on novelty evaluation.", "answers_QUE": ["Q1", "Q4"], "supports": [], "section": "Results",
+   "statement": "Among 8 peer-review-specialized LLMs on NovBench, SEA-S led specialized models in Relevance (3.6304 zero-shot; 3.4091 few-shot; 3.5170 RAG), Clarity (0.6630; 0.6519; 0.6662), and Correctness (0.7162; 0.7149; 0.6740—highest overall in zero-shot and few-shot), while SEA-E achieved the highest Coverage across all models (0.2610 zero-shot; 0.2483 few-shot; 0.2712 RAG), and CycleReviewer-70B reached 3.4632 Relevance and 0.6326 Correctness zero-shot.",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "Top-performing peer-review-specialized LLMs (SEA-S, SEA-E, CycleReviewer-70B) under zero-shot, few-shot, and RAG prompting",
+   "R": "11 general-purpose LLMs, introduction novelty descriptions, and human reviewer novelty evaluations",
+   "D": "Quality of free-form novelty evaluations across Relevance, Coverage, Clarity, and Correctness",
+   "T": "EMNLP 2023 papers; SEA-E/SEA-S (2024) and CycleReviewer-70B (2025); exact run dates not reported",
+   "context": "Best-performing fine-tuned peer-review models across three prompting strategies",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6304", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.4091", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Few Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.5170", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "RAG / Rel."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6630", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / Clarity"},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6519", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Few Shot / Clarity"},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.6662", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "RAG / Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7162", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7149", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Few Shot / DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6740", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "RAG / DistAcc"},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2610", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "Zero Shot / Cov."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2483", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "Few Shot / Cov."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2712", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "RAG / Cov."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.4632", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "CycleReviewer-70B", "column": "Zero Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6326", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "CycleReviewer-70B", "column": "Zero Shot / DistAcc"}
+   ],
+   "numbers": [
+    {"label": "Number of specialized LLMs", "value": "8", "unit": "models", "pdf_page": 6, "table_or_figure": "Section 4.1", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "SEA-S zero-shot Relevance", "value": "3.6304", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / Rel."},
+    {"label": "SEA-S few-shot Relevance", "value": "3.4091", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Few Shot / Rel."},
+    {"label": "SEA-S RAG Relevance", "value": "3.5170", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "RAG / Rel."},
+    {"label": "SEA-S zero-shot Clarity", "value": "0.6630", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / Clarity"},
+    {"label": "SEA-S few-shot Clarity", "value": "0.6519", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Few Shot / Clarity"},
+    {"label": "SEA-S RAG Clarity", "value": "0.6662", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "RAG / Clarity"},
+    {"label": "SEA-S zero-shot Correctness (DistAcc)", "value": "0.7162", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / DistAcc"},
+    {"label": "SEA-S few-shot Correctness (DistAcc)", "value": "0.7149", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Few Shot / DistAcc"},
+    {"label": "SEA-S RAG Correctness (DistAcc)", "value": "0.6740", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "RAG / DistAcc"},
+    {"label": "SEA-E zero-shot Coverage", "value": "0.2610", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "Zero Shot / Cov."},
+    {"label": "SEA-E few-shot Coverage", "value": "0.2483", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "Few Shot / Cov."},
+    {"label": "SEA-E RAG Coverage", "value": "0.2712", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "RAG / Cov."},
+    {"label": "CycleReviewer-70B zero-shot Relevance", "value": "3.4632", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "CycleReviewer-70B", "column": "Zero Shot / Rel."},
+    {"label": "CycleReviewer-70B zero-shot Correctness (DistAcc)", "value": "0.6326", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "CycleReviewer-70B", "column": "Zero Shot / DistAcc"}
+   ],
+   "spans": [
+    {"text": "SEA-S 3.6304 0.2576 0.6630 0.7162 3.4091 0.2454 0.6519 0.7149 3.5170 0.2474 0.6662 0.6740", "pdf_page": 6},
+    {"text": "SEA-E 3.4259 0.2610 0.6497 0.6834 3.3356 0.2483 0.6395 0.6609 3.3807 0.2712 0.6585 0.5965", "pdf_page": 6},
+    {"text": "CycleReviewer-70B 3.4632 0.2198 0.6598 0.6326 3.3426 0.2209 0.6494 0.6522 3.0292 0.1522 0.6587 0.4892", "pdf_page": 6}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Section 4.2 describes SEA-S/SEA-E as built on a Mistral mix-of-experts backbone, whereas Appendix E (page 17) specifies Mistral-7B-Instruct-v0.2."},
+
+  {"id": "F5", "tier": "primary", "tier_reason": "Reveals severe performance degradation and instruction-following failures in five fine-tuned peer-review models.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": [], "section": "Results",
+   "statement": "Five fine-tuned peer-review LLMs (Reviewer2, Llama-OpenReviewer-8B, DeepReviewer-7B, DeepReviewer-14B, and CycleReviewer-8B) underperformed general LLMs due to instruction-following failures, with Reviewer2 collapsing from 1.8377 Relevance and 0.4517 Correctness in zero-shot to 0.1556 Relevance, 0.0000 Coverage, 0.0184 Clarity, and 0.0709 Correctness under RAG, and Llama-OpenReviewer-8B scoring 2.1293 Relevance and 0.2216 Correctness zero-shot (1.2235 Relevance and 0.1031 Correctness under RAG).",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "Peer-review-specialized LLMs (Reviewer2, Llama-OpenReviewer-8B, DeepReviewer-7B, DeepReviewer-14B, CycleReviewer-8B) under zero-shot, few-shot, and RAG prompting",
+   "R": "11 general-purpose LLMs, introduction novelty descriptions, and human reviewer novelty evaluations",
+   "D": "Quality of novelty evaluations and instruction-following failures (repetitive characters, empty/null outputs, prompt leakage)",
+   "T": "EMNLP 2023 papers; models cited 2024–2025; exact run dates not reported",
+   "context": "Underperforming specialized peer-review LLMs; Fast Mode used for CycleReviewer and DeepReviewer",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "1.8377", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.4517", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "0.1556", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.0000", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.0184", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.0709", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "2.1293", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "Zero Shot / Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.2216", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "Zero Shot / DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "1.2235", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "RAG / Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.1031", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "RAG / DistAcc"}
+   ],
+   "numbers": [
+    {"label": "Number of underperforming specialized LLMs", "value": "5", "unit": "models", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Specialized LLMs", "column": "Model"},
+    {"label": "Reviewer2 zero-shot Relevance", "value": "1.8377", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / Rel."},
+    {"label": "Reviewer2 zero-shot Correctness (DistAcc)", "value": "0.4517", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / DistAcc"},
+    {"label": "Reviewer2 RAG Relevance", "value": "0.1556", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Rel."},
+    {"label": "Reviewer2 RAG Coverage", "value": "0.0000", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Cov."},
+    {"label": "Reviewer2 RAG Clarity", "value": "0.0184", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Clarity"},
+    {"label": "Reviewer2 RAG Correctness (DistAcc)", "value": "0.0709", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / DistAcc"},
+    {"label": "Llama-OpenReviewer-8B zero-shot Relevance", "value": "2.1293", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "Zero Shot / Rel."},
+    {"label": "Llama-OpenReviewer-8B zero-shot Correctness (DistAcc)", "value": "0.2216", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "Zero Shot / DistAcc"},
+    {"label": "Llama-OpenReviewer-8B RAG Relevance", "value": "1.2235", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "RAG / Rel."},
+    {"label": "Llama-OpenReviewer-8B RAG Correctness (DistAcc)", "value": "0.1031", "unit": "0-1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Llama-OpenReviewer-8B", "column": "RAG / DistAcc"}
+   ],
+   "spans": [
+    {"text": "Reviewer2 1.8377 0.0408 0.4496 0.4517 0.9993 0.0013 0.3402 0.4083 0.1556 0.0000 0.0184 0.0709", "pdf_page": 6},
+    {"text": "Llama-OpenReviewer-8B 2.1293 0.0604 0.3339 0.2216 2.3047 0.0823 0.5381 0.6205 1.2235 0.0317 0.2749 0.1031", "pdf_page": 6},
+    {"text": "As depicted, CycleReviewer-8b suffers from the propensity to generate repetitive evaluations, whereas DeepReviewer exhibits the problem of producing null or empty evaluations.", "pdf_page": 17}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Note that Reviewer2's RAG Relevance (0.1556) falls below the 1–5 scale lower bound stated in Section 3.2, likely due to empty/failed outputs scored as 0."},
+
+  {"id": "F6", "tier": "primary", "tier_reason": "Directly compares human reviewer Relevance scores against LLM Relevance scores on NovBench.", "answers_QUE": ["Q1", "Q4"], "supports": [], "section": "Results",
+   "statement": "Human reviewer novelty evaluations achieved a Relevance score of 2.7899 on NovBench, which was lower than all 11 general-purpose LLMs in zero-shot (2.9475 to 3.6983) and top specialized LLMs (SEA-S 3.6304, CycleReviewer-70B 3.4632, SEA-E 3.4259).",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "11 general-purpose LLMs and 8 specialized LLMs evaluated on Relevance (AvgIMS)",
+   "R": "Human reviewer novelty evaluations extracted from EMNLP 2023 peer reviews",
+   "D": "Alignment of novelty evaluations with introduction novelty descriptions (Relevance)",
+   "T": "EMNLP 2023 reviews; models cited 2024–2025; exact run dates not reported",
+   "context": "Relevance comparison between human reviewers and LLMs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "2.7899", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Human", "column": "Zero Shot / Rel."}
+   ],
+   "numbers": [
+    {"label": "Human reviewer Relevance", "value": "2.7899", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Human", "column": "Zero Shot / Rel."},
+    {"label": "Number of general-purpose LLMs", "value": "11", "unit": "models", "pdf_page": 6, "table_or_figure": "Section 4.1", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Lowest zero-shot general LLM Relevance (DeepSeek-R1-8B)", "value": "2.9475", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "DeepSeek-R1-8B", "column": "Zero Shot / Rel."},
+    {"label": "Highest zero-shot general LLM Relevance (GPT-4o)", "value": "3.6983", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Rel."},
+    {"label": "SEA-S zero-shot Relevance", "value": "3.6304", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-S", "column": "Zero Shot / Rel."},
+    {"label": "CycleReviewer-70B zero-shot Relevance", "value": "3.4632", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "CycleReviewer-70B", "column": "Zero Shot / Rel."},
+    {"label": "SEA-E zero-shot Relevance", "value": "3.4259", "unit": "1-5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "SEA-E", "column": "Zero Shot / Rel."}
+   ],
+   "spans": [
+    {"text": "Human 2.7899 - - - 2.7899 - - - 2.7899 - - -", "pdf_page": 6},
+    {"text": "Additionally, from the results in the table, we observe that Human achieves relatively lower scores on the Relevance metric.", "pdf_page": 7}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Coverage, Clarity, and DistAcc are not applicable for Human because human evaluations serve as the reference standard."},
+
+  {"id": "F7", "tier": "primary", "tier_reason": "Directly characterizes systematic sentiment-polarity differences between general LLMs, specialized LLMs, and human reviewers.", "answers_QUE": ["Q4", "Q5"], "supports": [], "section": "Results",
+   "statement": "Compared against human reviewer sentiment polarity distributions on NovBench, GPT-4o produced a similar proportion of positive evaluations but fewer negative and more neutral evaluations, whereas SEA-S produced substantially more negative and fewer positive evaluations.",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench (and 5 qualitative case studies)",
+   "I": "GPT-4o (representative general LLM) and SEA-S (representative peer-review-specialized LLM)",
+   "R": "Human reviewer novelty evaluations categorized by positive, neutral, and negative sentiment polarity",
+   "D": "Sentiment polarity distribution of generated novelty evaluations",
+   "T": "EMNLP 2023 papers; GPT-4o and SEA-S (2024); exact run dates not reported",
+   "context": "Comparison of sentiment polarity distributions in Figure 4 and 5 case studies in Appendix G",
+   "metrics": [],
+   "numbers": [],
+   "spans": [
+    {"text": "GPT-4o exhibits a distribution similar to humans for positive evaluations, but produces fewer negative evaluations and more neutral ones.", "pdf_page": 8},
+    {"text": "In contrast, SEA-S displays the opposite trend: it produces substantially more negative and fewer positive evaluations.", "pdf_page": 8}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Exact numerical sentiment proportions are plotted on the radar chart in Figure 4 (page 8) without printed values in prose or tables."},
+
+  {"id": "F8", "tier": "primary", "tier_reason": "Directly validates the proposed four-dimensional automatic evaluation framework against human expert judgments.", "answers_QUE": ["Q2", "Q3"], "supports": [], "section": "Results",
+   "statement": "On 100 randomly selected NovBench samples evaluated pairwise by 4 NLP experts, the proposed four-dimensional automatic metrics correlated strongly with aggregated human judgments (Spearman ρ = 0.61, p < 0.001) and matched human model preference with 78% agreement.",
+   "P": "100 randomly sampled EMNLP 2023 paper novelty descriptions and pairwise LLM evaluations from NovBench",
+   "I": "Proposed four-dimensional automatic evaluation metrics (Relevance, Correctness, Coverage, Clarity)",
+   "R": "Majority-voted pairwise quality preferences from 4 NLP experts (two Ph.D. students, one Associate Professor, one Lecturer)",
+   "D": "Pairwise identification of the higher-quality LLM-generated novelty evaluation",
+   "T": "EMNLP 2023 papers; human validation conducted prior to April 2026 preprint; exact dates not reported",
+   "context": "Controlled pairwise comparison (Model A vs. Model B); samples without strict majority excluded from agreement",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Spearman rank correlation (ρ)", "value": "0.61", "unit": "correlation", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"outcome": "consistency", "measure": "Pairwise agreement with human preference", "value": "78%", "unit": "%", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "numbers": [
+    {"label": "Human validation sample size", "value": "100", "unit": "samples", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Number of human evaluators", "value": "4", "unit": "evaluators", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Spearman correlation (ρ)", "value": "0.61", "unit": "correlation", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Spearman correlation p-value", "value": "< 0.001", "unit": "p-value", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Agreement with human preference", "value": "78%", "unit": "%", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "spans": [
+    {"text": "To validate the effectiveness of our proposed metrics in assessing the generation of novelty evaluations, we randomly selected 100 samples for human evaluation.", "pdf_page": 7},
+    {"text": "Our proposed automatic metrics demonstrated a high correlation with the corresponding human judgments (Spearman ρ is 0.61, with p < 0.001).", "pdf_page": 7},
+    {"text": "This result confirms that our metrics are capable of correctly identifying superior model-generated evaluation, consistent with human preference (Agreement = 78%).", "pdf_page": 7}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "The number of samples excluded for lacking a strict majority among the 4 evaluators (|D| in Eq. 8, page 16) is not reported."},
+
+  {"id": "F9", "tier": "secondary", "tier_reason": "Quantifies human inter-annotator reliability for the metric-validation study.", "answers_QUE": [], "supports": ["F8"], "section": "Results",
+   "statement": "Across 100 randomly sampled pairwise novelty evaluations, the 4 NLP expert evaluators achieved substantial inter-annotator agreement with Fleiss' κ = 0.72.",
+   "P": "100 randomly sampled EMNLP 2023 paper novelty evaluations from NovBench",
+   "I": "Independent pairwise quality judgments by 4 NLP experts (two Ph.D. students, one Associate Professor, one Lecturer)",
+   "R": "Inter-rater consistency across the 4 human evaluators",
+   "D": "Pairwise preference among Model A, Model B, or comparable",
+   "T": "EMNLP 2023 papers; validation prior to April 2026 preprint; exact dates not reported",
+   "context": "Human validation of NovBench automatic evaluation metrics",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Fleiss' κ", "value": "0.72", "unit": "kappa", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "numbers": [
+    {"label": "Human validation sample size", "value": "100", "unit": "samples", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Number of human evaluators", "value": "4", "unit": "evaluators", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Inter-annotator agreement (Fleiss' κ)", "value": "0.72", "unit": "kappa", "pdf_page": 7, "table_or_figure": "Section 4.3", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "spans": [
+    {"text": "The inter-annotator agreement, measured by Fleiss’ κ, reached 0.72, indicating substantial agreement.", "pdf_page": 7}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""},
+
+  {"id": "F10", "tier": "secondary", "tier_reason": "Tests for temporal data leakage by comparing a pre-EMNLP-2023 model (GPT-3.5) against newer models.", "answers_QUE": [], "supports": ["F1", "F2", "F3"], "section": "Appendix H.1",
+   "statement": "GPT-3.5 (released prior to EMNLP 2023) performed competitively with GPT-4o and Gemini-2.5-flash on EMNLP 2023 across zero-shot (Relevance 3.556, Coverage 0.228, Clarity 0.663, Correctness 0.676), few-shot (Relevance 3.505, Coverage 0.246, Clarity 0.660, Correctness 0.731), and RAG (Relevance 3.462, Coverage 0.237, Clarity 0.667, Correctness 0.679).",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "GPT-3.5 (released pre-EMNLP 2023) under zero-shot, few-shot, and RAG prompting",
+   "R": "GPT-4o and Gemini-2.5-flash on EMNLP 2023, introduction novelty descriptions, and human reviewer evaluations",
+   "D": "Novelty evaluation quality across Relevance, Coverage, Clarity, and Correctness to test temporal leakage",
+   "T": "EMNLP 2023 papers; GPT-3.5 (pre-EMNLP 2023), GPT-4o (2024), Gemini-2.5-flash (2025)",
+   "context": "Temporal contamination control experiment",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.556", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.228", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.663", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.676", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.505", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.246", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.660", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.731", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.462", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.237", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.667", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.679", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "DistAcc"}
+   ],
+   "numbers": [
+    {"label": "GPT-3.5 zero-shot Relevance", "value": "3.556", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "Rel."},
+    {"label": "GPT-3.5 zero-shot Coverage", "value": "0.228", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "Cov."},
+    {"label": "GPT-3.5 zero-shot Clarity", "value": "0.663", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "Clarity"},
+    {"label": "GPT-3.5 zero-shot Correctness (DistAcc)", "value": "0.676", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Zero", "column": "DistAcc"},
+    {"label": "GPT-3.5 few-shot Relevance", "value": "3.505", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "Rel."},
+    {"label": "GPT-3.5 few-shot Coverage", "value": "0.246", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "Cov."},
+    {"label": "GPT-3.5 few-shot Clarity", "value": "0.660", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "Clarity"},
+    {"label": "GPT-3.5 few-shot Correctness (DistAcc)", "value": "0.731", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 Few", "column": "DistAcc"},
+    {"label": "GPT-3.5 RAG Relevance", "value": "3.462", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "Rel."},
+    {"label": "GPT-3.5 RAG Coverage", "value": "0.237", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "Cov."},
+    {"label": "GPT-3.5 RAG Clarity", "value": "0.667", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "Clarity"},
+    {"label": "GPT-3.5 RAG Correctness (DistAcc)", "value": "0.679", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 3", "row": "GPT-3.5 RAG", "column": "DistAcc"}
+   ],
+   "spans": [
+    {"text": "GPT-3.5 Zero 3.556 0.228 0.663 0.676", "pdf_page": 19},
+    {"text": "GPT-3.5 Few 3.505 0.246 0.660 0.731", "pdf_page": 19},
+    {"text": "GPT-3.5 RAG 3.462 0.237 0.667 0.679", "pdf_page": 19}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "GPT-3.5 Few actually surpassed GPT-4o Few (0.709) and Gemini-2.5-flash Few (0.659) in DistAcc and Coverage (0.246 vs. 0.240 and 0.236). Note minor rounding discrepancy in Table 3 for GPT-4o Few Coverage (0.240 vs. 0.2391 in Table 2)."},
+
+  {"id": "F11", "tier": "secondary", "tier_reason": "Evaluates cross-year consistency between COLING 2020 and EMNLP 2023 to assess temporal leakage.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Appendix H.1",
+   "statement": "On COLING 2020 papers, GPT-3.5 (zero-shot Relevance 3.611, Coverage 0.098, Clarity 0.664, Correctness 0.578; few-shot Relevance 3.580, Coverage 0.152, Clarity 0.661, Correctness 0.623) and GPT-4o (zero-shot Relevance 3.762, Coverage 0.111, Clarity 0.659, Correctness 0.583; few-shot Relevance 3.580, Coverage 0.118, Clarity 0.658, Correctness 0.555) showed similar Relevance and Clarity to EMNLP 2023 but lower Coverage and Correctness.",
+   "P": "COLING 2020 NLP papers (87 papers in NLPeer subset)",
+   "I": "GPT-3.5 and GPT-4o under zero-shot and few-shot prompting",
+   "R": "Performance of the same models on EMNLP 2023 (Table 3) and human reviewer evaluations",
+   "D": "Cross-year stability of novelty evaluation metrics across publication years",
+   "T": "COLING 2020 vs. EMNLP 2023 papers; GPT-3.5 (pre-2023) and GPT-4o (2024)",
+   "context": "Cross-year temporal evaluation",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.611", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.098", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.664", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.578", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.580", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.152", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.661", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.623", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.762", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.111", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.659", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.583", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.580", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.118", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Clarity", "value": "0.658", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "Clarity"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.555", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "DistAcc"}
+   ],
+   "numbers": [
+    {"label": "GPT-3.5 zero-shot Relevance on COLING 2020", "value": "3.611", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "Rel."},
+    {"label": "GPT-3.5 zero-shot Coverage on COLING 2020", "value": "0.098", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "Cov."},
+    {"label": "GPT-3.5 zero-shot Clarity on COLING 2020", "value": "0.664", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "Clarity"},
+    {"label": "GPT-3.5 zero-shot Correctness on COLING 2020", "value": "0.578", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Zero", "column": "DistAcc"},
+    {"label": "GPT-3.5 few-shot Relevance on COLING 2020", "value": "3.580", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "Rel."},
+    {"label": "GPT-3.5 few-shot Coverage on COLING 2020", "value": "0.152", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "Cov."},
+    {"label": "GPT-3.5 few-shot Clarity on COLING 2020", "value": "0.661", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "Clarity"},
+    {"label": "GPT-3.5 few-shot Correctness on COLING 2020", "value": "0.623", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-3.5 Few", "column": "DistAcc"},
+    {"label": "GPT-4o zero-shot Relevance on COLING 2020", "value": "3.762", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "Rel."},
+    {"label": "GPT-4o zero-shot Coverage on COLING 2020", "value": "0.111", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "Cov."},
+    {"label": "GPT-4o zero-shot Clarity on COLING 2020", "value": "0.659", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "Clarity"},
+    {"label": "GPT-4o zero-shot Correctness on COLING 2020", "value": "0.583", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Zero", "column": "DistAcc"},
+    {"label": "GPT-4o few-shot Relevance on COLING 2020", "value": "3.580", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "Rel."},
+    {"label": "GPT-4o few-shot Coverage on COLING 2020", "value": "0.118", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "Cov."},
+    {"label": "GPT-4o few-shot Clarity on COLING 2020", "value": "0.658", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "Clarity"},
+    {"label": "GPT-4o few-shot Correctness on COLING 2020", "value": "0.555", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 4", "row": "GPT-4o Few", "column": "DistAcc"}
+   ],
+   "spans": [
+    {"text": "GPT-3.5 Zero 3.611 0.098 0.664 0.578", "pdf_page": 19},
+    {"text": "GPT-3.5 Few 3.580 0.152 0.661 0.623", "pdf_page": 19},
+    {"text": "GPT-4o Zero 3.762 0.111 0.659 0.583", "pdf_page": 19},
+    {"text": "GPT-4o Few 3.580 0.118 0.658 0.555", "pdf_page": 19}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Text-table tension: Appendix H.1 prose (page 18) states 'no substantial performance differences across publication years', whereas Table 4 shows noticeably lower Coverage (0.098–0.152 vs. 0.228–0.246) and DistAcc (0.555–0.623 vs. 0.676–0.731) on COLING 2020 than EMNLP 2023 in Table 3."},
+
+  {"id": "F12", "tier": "secondary", "tier_reason": "Probes verbatim memorization of peer-review sentences to check for data contamination.", "answers_QUE": [], "supports": ["F1", "F2", "F3"], "section": "Appendix H.1",
+   "statement": "In verbatim memorization tests prompting models to continue peer review sentences, models responded in all cases that they were not certain about the continuation, suggesting an absence of exact recall.",
+   "P": "Peer review sentences from NovBench (sample size not reported)",
+   "I": "Evaluated LLMs prompted to continue peer review sentences verbatim (specific models tested not specified)",
+   "R": "Exact continuation of human-written peer review sentences",
+   "D": "Verbatim memorization of benchmark peer review texts",
+   "T": "EMNLP 2023 reviews; tested prior to April 2026 preprint; exact run dates not reported",
+   "context": "Memorization contamination probe",
+   "metrics": [],
+   "numbers": [],
+   "spans": [
+    {"text": "Third, we test for verbatim memorization by prompting models to continue review sentences. In all cases, models respond that they are not certain about the continuation, suggesting the absence of exact recall.", "pdf_page": 18}
+   ],
+   "multi_page": false, "confidence": "medium", "notes": "Neither the number of tested review sentences nor the exact list of probed models is reported."},
+
+  {"id": "F13", "tier": "secondary", "tier_reason": "Assesses robustness of GPT-4o novelty evaluations to paraphrasing and partial deletion of input descriptions.", "answers_QUE": [], "supports": ["F1", "F2", "F3"], "section": "Appendix H.1",
+   "statement": "Under input paraphrasing and partial deletion perturbations, GPT-4o remained broadly stable across zero-shot (Relevance 3.702 baseline vs. 3.657 paraphrased / 3.614 deleted; Correctness 0.680 vs. 0.677 / 0.637), few-shot (Relevance 3.569 vs. 3.480 / 3.466; Correctness 0.699 vs. 0.675 / 0.671), and RAG (Relevance 3.460 vs. 3.430 / 3.392; Correctness 0.684 vs. 0.681 / 0.687), though Coverage declined under deletion (e.g., 0.243 to 0.168 in RAG).",
+   "P": "NovBench EMNLP 2023 novelty descriptions (exact subset size not reported)",
+   "I": "GPT-4o under zero-shot, few-shot, and RAG prompting with paraphrased ('change') and partially deleted ('del') inputs",
+   "R": "Unperturbed GPT-4o novelty evaluation performance on the same evaluation split",
+   "D": "Sensitivity of novelty evaluation quality to input perturbations",
+   "T": "EMNLP 2023 papers; GPT-4o (2024); exact run dates not reported",
+   "context": "Controlled input perturbation experiments",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.702", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.657", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (change)", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.614", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (del)", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.680", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.677", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (change)", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.637", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (del)", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.569", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.480", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (change)", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.466", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (del)", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.699", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.675", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (change)", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.671", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (del)", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.460", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.430", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (change)", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.392", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (del)", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.684", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.681", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (change)", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.687", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (del)", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.243", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.168", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (del)", "column": "Cov."}
+   ],
+   "numbers": [
+    {"label": "GPT-4o Zero baseline Relevance", "value": "3.702", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero", "column": "Rel."},
+    {"label": "GPT-4o Zero (change) Relevance", "value": "3.657", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (change)", "column": "Rel."},
+    {"label": "GPT-4o Zero (del) Relevance", "value": "3.614", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (del)", "column": "Rel."},
+    {"label": "GPT-4o Zero baseline Correctness", "value": "0.680", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero", "column": "DistAcc"},
+    {"label": "GPT-4o Zero (change) Correctness", "value": "0.677", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (change)", "column": "DistAcc"},
+    {"label": "GPT-4o Zero (del) Correctness", "value": "0.637", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Zero (del)", "column": "DistAcc"},
+    {"label": "GPT-4o Few baseline Relevance", "value": "3.569", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few", "column": "Rel."},
+    {"label": "GPT-4o Few (change) Relevance", "value": "3.480", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (change)", "column": "Rel."},
+    {"label": "GPT-4o Few (del) Relevance", "value": "3.466", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (del)", "column": "Rel."},
+    {"label": "GPT-4o Few baseline Correctness", "value": "0.699", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few", "column": "DistAcc"},
+    {"label": "GPT-4o Few (change) Correctness", "value": "0.675", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (change)", "column": "DistAcc"},
+    {"label": "GPT-4o Few (del) Correctness", "value": "0.671", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o Few (del)", "column": "DistAcc"},
+    {"label": "GPT-4o RAG baseline Relevance", "value": "3.460", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG", "column": "Rel."},
+    {"label": "GPT-4o RAG (change) Relevance", "value": "3.430", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (change)", "column": "Rel."},
+    {"label": "GPT-4o RAG (del) Relevance", "value": "3.392", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (del)", "column": "Rel."},
+    {"label": "GPT-4o RAG baseline Correctness", "value": "0.684", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG", "column": "DistAcc"},
+    {"label": "GPT-4o RAG (change) Correctness", "value": "0.681", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (change)", "column": "DistAcc"},
+    {"label": "GPT-4o RAG (del) Correctness", "value": "0.687", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (del)", "column": "DistAcc"},
+    {"label": "GPT-4o RAG baseline Coverage", "value": "0.243", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG", "column": "Cov."},
+    {"label": "GPT-4o RAG (del) Coverage", "value": "0.168", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 5", "row": "GPT-4o RAG (del)", "column": "Cov."}
+   ],
+   "spans": [
+    {"text": "GPT-4o Few 3.569 0.221 0.659 0.699", "pdf_page": 20},
+    {"text": "GPT-4o RAG 3.460 0.243 0.665 0.684", "pdf_page": 20},
+    {"text": "GPT-4o RAG (del) 3.392 0.168 0.668 0.687", "pdf_page": 20},
+    {"text": "GPT-4o Zero 3.702 0.222 0.659 0.680", "pdf_page": 20}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Unperturbed GPT-4o baselines in Table 5 differ slightly from Table 2 (e.g., Zero DistAcc 0.680 vs. 0.6979), suggesting a subset was used for perturbations, though subset size is not reported."},
+
+  {"id": "F14", "tier": "primary", "tier_reason": "Identifies paper contribution type (resource vs. methodological) as a factor affecting novelty evaluation performance.", "answers_QUE": ["Q5"], "supports": [], "section": "Appendix H.2",
+   "statement": "Across 4 representative models (SEA-E, SEA-S, GPT-4o, Gemini-2.5-flash), models consistently achieved higher Coverage and Relevance on resource papers (e.g., SEA-S Coverage 0.3025, Relevance 3.6402; GPT-4o Coverage 0.2668, Relevance 3.7266) than on methodological papers (SEA-S Coverage 0.2445, Relevance 3.6270; GPT-4o Coverage 0.2233, Relevance 3.6899), while Correctness was higher on resource papers for GPT-4o (0.7094 vs. 0.6947) and Gemini-2.5-flash (0.6187 vs. 0.5962) but slightly higher on methodological papers for SEA-S (0.7194 vs. 0.7048) and SEA-E (0.6869 vs. 0.6712).",
+   "P": "NovBench EMNLP 2023 papers classified by GPT-4o into resource and methodological subsets (subset sizes not reported)",
+   "I": "SEA-E, SEA-S, GPT-4o, and Gemini-2.5-flash (prompting mode not explicitly stated, consistent with zero-shot)",
+   "R": "Introduction novelty descriptions and human reviewer novelty evaluations by paper type",
+   "D": "Novelty evaluation performance differences between resource papers and methodological papers",
+   "T": "EMNLP 2023 papers; models cited 2024–2025; exact run dates not reported",
+   "context": "Subgroup analysis by paper contribution type",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.3025", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6402", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2668", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.7266", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2445", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6270", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Coverage", "value": "0.2233", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "Cov."},
+    {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6899", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "Rel."},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7094", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6947", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6187", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "Gemini-2.5-flash", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.5962", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "Gemini-2.5-flash", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7194", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7048", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6869", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-E", "column": "DistAcc"},
+    {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6712", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-E", "column": "DistAcc"}
+   ],
+   "numbers": [
+    {"label": "Number of representative models", "value": "4", "unit": "models", "pdf_page": 19, "table_or_figure": "Table 7", "row": "All", "column": "Model"},
+    {"label": "SEA-S Coverage on resource papers", "value": "0.3025", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "Cov."},
+    {"label": "SEA-S Relevance on resource papers", "value": "3.6402", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "Rel."},
+    {"label": "GPT-4o Coverage on resource papers", "value": "0.2668", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "Cov."},
+    {"label": "GPT-4o Relevance on resource papers", "value": "3.7266", "unit": "1-5 scale", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "Rel."},
+    {"label": "SEA-S Coverage on methodological papers", "value": "0.2445", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "Cov."},
+    {"label": "SEA-S Relevance on methodological papers", "value": "3.6270", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "Rel."},
+    {"label": "GPT-4o Coverage on methodological papers", "value": "0.2233", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "Cov."},
+    {"label": "GPT-4o Relevance on methodological papers", "value": "3.6899", "unit": "1-5 scale", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "Rel."},
+    {"label": "GPT-4o DistAcc on resource papers", "value": "0.7094", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "DistAcc"},
+    {"label": "GPT-4o DistAcc on methodological papers", "value": "0.6947", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "DistAcc"},
+    {"label": "Gemini-2.5-flash DistAcc on resource papers", "value": "0.6187", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "Gemini-2.5-flash", "column": "DistAcc"},
+    {"label": "Gemini-2.5-flash DistAcc on methodological papers", "value": "0.5962", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "Gemini-2.5-flash", "column": "DistAcc"},
+    {"label": "SEA-S DistAcc on methodological papers", "value": "0.7194", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "DistAcc"},
+    {"label": "SEA-S DistAcc on resource papers", "value": "0.7048", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "DistAcc"},
+    {"label": "SEA-E DistAcc on methodological papers", "value": "0.6869", "unit": "0-1 score", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-E", "column": "DistAcc"},
+    {"label": "SEA-E DistAcc on resource papers", "value": "0.6712", "unit": "0-1 score", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-E", "column": "DistAcc"}
+   ],
+   "spans": [
+    {"text": "SEA-S 3.6402 0.3025 0.6656 0.7048", "pdf_page": 19},
+    {"text": "GPT-4o 3.7266 0.2668 0.6582 0.7094", "pdf_page": 19},
+    {"text": "SEA-S 3.6270 0.2445 0.6622 0.7194", "pdf_page": 20},
+    {"text": "GPT-4o 3.6899 0.2233 0.6599 0.6947", "pdf_page": 20}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Text-table nuance: Appendix H.2 states 'Models consistently achieve better performance on resource papers than on methodological papers', which holds for Relevance, Coverage, and Clarity across all 4 models, but SEA-E and SEA-S had slightly higher DistAcc on methodological papers."},
+
+  {"id": "F15", "tier": "primary", "tier_reason": "Reveals LLM alignment behavior under human reviewer disagreement.", "answers_QUE": ["Q5"], "supports": [], "section": "Appendix H.3",
+   "statement": "On NovBench samples with substantial reviewer disagreement (confidence gap ≥ 3), all 10 evaluated model–prompt configurations showed higher semantic similarity to high-confidence reviews (0.6537 to 0.6964) than to low-confidence reviews (0.6108 to 0.6535), with positive differences ranging from 0.0141 (SEA-E Zero) to 0.0429 (GPT-5 RAG).",
+   "P": "NovBench EMNLP 2023 papers with substantial reviewer disagreement (confidence gap ≥ 3; sample size not reported)",
+   "I": "5 LLMs across 10 model–prompt configurations (SEA-S Zero/Few/RAG, GPT-4o Zero/Few/RAG, SEA-E Zero/RAG, GPT-5 RAG, Gemini-2.5-flash RAG)",
+   "R": "High-confidence versus low-confidence human peer reviews on the same papers",
+   "D": "Semantic similarity alignment with high-confidence vs. low-confidence reviewers under disagreement",
+   "T": "EMNLP 2023 papers; models cited 2024–2025; exact run dates not reported",
+   "context": "Reviewer disagreement subset (confidence gap ≥ 3)",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Semantic similarity to high-confidence reviews (min)", "value": "0.6537", "unit": "cosine similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-5 / RAG", "column": "High"},
+    {"outcome": "consistency", "measure": "Semantic similarity to high-confidence reviews (max)", "value": "0.6964", "unit": "cosine similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-4o / RAG", "column": "High"},
+    {"outcome": "consistency", "measure": "Semantic similarity to low-confidence reviews (min)", "value": "0.6108", "unit": "cosine similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-5 / RAG", "column": "Low"},
+    {"outcome": "consistency", "measure": "Semantic similarity to low-confidence reviews (max)", "value": "0.6535", "unit": "cosine similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-4o / RAG", "column": "Low"},
+    {"outcome": "consistency", "measure": "High minus low similarity difference (min)", "value": "0.0141", "unit": "similarity difference", "pdf_page": 20, "table_or_figure": "Table 8", "row": "SEA-E / Zero", "column": "Diff"},
+    {"outcome": "consistency", "measure": "High minus low similarity difference (max)", "value": "0.0429", "unit": "similarity difference", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-5 / RAG", "column": "Diff"}
+   ],
+   "numbers": [
+    {"label": "Reviewer confidence gap threshold", "value": "≥ 3", "unit": "confidence points", "pdf_page": 20, "table_or_figure": "Appendix H.3", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Number of model-prompt configurations", "value": "10", "unit": "configurations", "pdf_page": 20, "table_or_figure": "Table 8", "row": "All", "column": "Model / Mode"},
+    {"label": "Min similarity to high-confidence reviews (GPT-5 RAG)", "value": "0.6537", "unit": "similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-5 / RAG", "column": "High"},
+    {"label": "Max similarity to high-confidence reviews (GPT-4o RAG)", "value": "0.6964", "unit": "similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-4o / RAG", "column": "High"},
+    {"label": "Min similarity to low-confidence reviews (GPT-5 RAG)", "value": "0.6108", "unit": "similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-5 / RAG", "column": "Low"},
+    {"label": "Max similarity to low-confidence reviews (GPT-4o RAG)", "value": "0.6535", "unit": "similarity", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-4o / RAG", "column": "Low"},
+    {"label": "Min high-minus-low difference (SEA-E Zero)", "value": "0.0141", "unit": "similarity difference", "pdf_page": 20, "table_or_figure": "Table 8", "row": "SEA-E / Zero", "column": "Diff"},
+    {"label": "Max high-minus-low difference (GPT-5 RAG)", "value": "0.0429", "unit": "similarity difference", "pdf_page": 20, "table_or_figure": "Table 8", "row": "GPT-5 / RAG", "column": "Diff"}
+   ],
+   "spans": [
+    {"text": "We select samples with substantial disagreement (confidence gap ≥ 3) and divide reviews into high-confidence and low-confidence groups.", "pdf_page": 20},
+    {"text": "GPT-4o RAG 0.6964 0.6535 0.0428", "pdf_page": 20},
+    {"text": "SEA-E Zero 0.6597 0.6456 0.0141", "pdf_page": 20},
+    {"text": "GPT-5 RAG 0.6537 0.6108 0.0429", "pdf_page": 20}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "No statistical significance test or sample size is reported for the disagreement subset."},
+
+  {"id": "F16", "tier": "secondary", "tier_reason": "Validates the accuracy of automatic novelty-description extraction used to construct NovBench.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4"], "section": "Appendix A",
+   "statement": "On 87 manually annotated COLING 2020 paper introductions (2,300 sentences, 533 novelty descriptions; inter-rater Cohen's κ = 0.831 between 2 experienced reviewers), the context-prompt strategy performed best across LLMs, with GPT-5 achieving the highest Accuracy (0.89) and Macro F1 (0.84).",
+   "P": "87 COLING 2020 paper introductions (2,300 sentences; 533 novelty descriptions) from NLPeer",
+   "I": "Mainstream LLMs (including GPT-5, GPT-5-mini, GPT-4o, GPT-4o-mini, gpt-oss-20b, qwen3-14b, deepseek-r1-14b, gemma3-12b) under zero-shot, few-shot, step-by-step, and context prompts",
+   "R": "Manual binary sentence annotations by 2 experienced journal and conference reviewers",
+   "D": "Binary classification of whether an introduction sentence describes the paper's novelty",
+   "T": "COLING 2020 papers; models cited 2024–2025; exact annotation/run dates not reported",
+   "context": "Dataset construction validation for Stage 1/2 (novelty description extraction)",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Cohen's κ", "value": "0.831", "unit": "kappa", "pdf_page": 14, "table_or_figure": "Appendix A", "row": "Not applicable", "column": "Not applicable"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.89", "unit": "proportion", "pdf_page": 14, "table_or_figure": "Appendix A / Figure 9", "row": "GPT-5", "column": "context-prompt / Accuracy"},
+    {"outcome": "accuracy", "measure": "Macro F1", "value": "0.84", "unit": "F1", "pdf_page": 14, "table_or_figure": "Appendix A / Figure 9", "row": "GPT-5", "column": "context-prompt / F1-score"}
+   ],
+   "numbers": [
+    {"label": "Annotated COLING 2020 paper count", "value": "87", "unit": "papers", "pdf_page": 14, "table_or_figure": "Appendix A", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Total annotated introduction sentences", "value": "2,300", "unit": "sentences", "pdf_page": 14, "table_or_figure": "Appendix A", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Novelty description sentences", "value": "533", "unit": "sentences", "pdf_page": 14, "table_or_figure": "Appendix A", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Number of human annotators", "value": "2", "unit": "reviewers", "pdf_page": 14, "table_or_figure": "Appendix A", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Inter-rater agreement (Cohen's κ)", "value": "0.831", "unit": "kappa", "pdf_page": 14, "table_or_figure": "Appendix A", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "GPT-5 context-prompt Accuracy", "value": "0.89", "unit": "proportion", "pdf_page": 14, "table_or_figure": "Appendix A / Figure 9", "row": "GPT-5", "column": "context-prompt / Accuracy"},
+    {"label": "GPT-5 context-prompt Macro F1", "value": "0.84", "unit": "F1", "pdf_page": 14, "table_or_figure": "Appendix A / Figure 9", "row": "GPT-5", "column": "context-prompt / F1-score"}
+   ],
+   "spans": [
+    {"text": "We began by manually annotating the novelty descriptions within the introductions of the COLING 2020 papers sourced from NLPeer (Dycke et al., 2023), covering 87 papers, 2,300 total sentences, of which 533 were classified as novelty description sentences.", "pdf_page": 14},
+    {"text": "The manual annotation process was executed by the two experienced journal and conference reviewers, we ask them to determine whether a given sentence constitutes a description of the paper’s novelty, with reference to the surrounding context, achieving a Cohen’s κ inter-rater agreement of 0.831.", "pdf_page": 14},
+    {"text": "As shown in the Figure 9, the context prompt strategy yielded the best performance across all models, with GPT-5 achieving the highest Accuracy (0.89) and Macro F1 score (0.84).", "pdf_page": 14}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "Exact numeric values for other models in Figure 9 (page 18) are shown only as bar heights without printed data labels."},
+
+  {"id": "F17", "tier": "secondary", "tier_reason": "Validates the accuracy of automatic novelty-evaluation extraction from peer reviews used to construct NovBench.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4"], "section": "Appendix B",
+   "statement": "On 993 peer review comments (493 novelty-related evaluations from Lu et al., 2025 plus 500 random non-novelty evaluations), zero-shot GPT-4o-mini and GPT-5 achieved the highest Accuracy (0.93) and Macro F1 (0.93), outperforming Yuan et al.'s deep learning baseline and RAG prompting; GPT-4o-mini was chosen for cost-effectiveness.",
+   "P": "993 peer review sentences (493 novelty-related from Lu et al., 2025 and 500 randomly sampled non-novelty evaluations)",
+   "I": "LLMs (GPT-4o-mini, GPT-5, GPT-5-mini, GPT-4o, GPT-OSS-20b, Qwen3-8b, DeepSeek-8b, Gemma3-4b) under zero-shot and RAG prompts",
+   "R": "Gold novelty aspect labels from Lu et al. (2025) and Yuan et al. (2022) deep learning aspect classifier",
+   "D": "Binary classification of whether a peer review sentence evaluates novelty",
+   "T": "Lu et al. (2025) dataset; Yuan et al. (2022) baseline; LLMs cited 2024–2025; exact run dates not reported",
+   "context": "Dataset construction validation for Stage 3 (novelty evaluation extraction)",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.93", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Appendix B / Figure 10", "row": "GPT-4o-mini / GPT-5", "column": "Zero-shot / Accuracy"},
+    {"outcome": "accuracy", "measure": "Macro F1", "value": "0.93", "unit": "F1", "pdf_page": 15, "table_or_figure": "Appendix B / Figure 10", "row": "GPT-4o-mini / GPT-5", "column": "Zero-shot / F1 Score"}
+   ],
+   "numbers": [
+    {"label": "Total peer review comments tested", "value": "993", "unit": "comments", "pdf_page": 14, "table_or_figure": "Appendix B", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Novelty-related evaluation comments", "value": "493", "unit": "comments", "pdf_page": 14, "table_or_figure": "Appendix B", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Non-novelty evaluation comments", "value": "500", "unit": "comments", "pdf_page": 14, "table_or_figure": "Appendix B", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "GPT-4o-mini and GPT-5 zero-shot Accuracy", "value": "0.93", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Appendix B / Figure 10", "row": "GPT-4o-mini / GPT-5", "column": "Zero-shot / Accuracy"},
+    {"label": "GPT-4o-mini and GPT-5 zero-shot Macro F1", "value": "0.93", "unit": "F1", "pdf_page": 15, "table_or_figure": "Appendix B / Figure 10", "row": "GPT-4o-mini / GPT-5", "column": "Zero-shot / F1 Score"}
+   ],
+   "spans": [
+    {"text": "We first obtained all novelty-related evaluation instances (totaling 493 comments) from the public resource shared by Lu et al. (Lu et al., 2025), a dataset related to peer review aspect identification. We then randomly selected 500 instances of non-novelty evaluations, framing the task as a binary classification task for model testing.", "pdf_page": 14},
+    {"text": "The results in the Figure 10 indicate that GPT-4o-mini and GPT-5 achieved the best performance under the zero-shot prompting strategy, registering the highest combined Accuracy (0.93) and Macro F1 score (0.93).", "pdf_page": 15}
+   ],
+   "multi_page": true, "confidence": "high", "notes": "993 is the exact sum of 493 novelty and 500 non-novelty instances stated in Appendix B; Yuan et al.'s model plots near ~0.83 in Figure 10 without an exact printed value."},
+
+  {"id": "F18", "tier": "secondary", "tier_reason": "Reports computational runtime and hardware requirements for benchmarking open-source LLMs on NovBench.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4", "F5"], "section": "Appendix E",
+   "statement": "Total local inference time per open-source LLM on NovBench ranged from 5 to 70 hours depending on parameter size, executed across 1 A100 80GB GPU (7B–32B models), 2 A100 80GB GPUs (70B models and DeepReviewer-14B), or 2 H100 80GB GPUs (gpt-oss-120B).",
+   "P": "1,684 EMNLP 2023 NLP paper–review pairs in NovBench",
+   "I": "16 locally run open-source and specialized LLMs (7B to 120B parameters) with greedy decoding and 4096 max tokens",
+   "R": "Not reported",
+   "D": "Total inference runtime for generating novelty evaluations across NovBench",
+   "T": "Experiment conducted prior to April 2026 preprint; exact run dates not reported",
+   "context": "Local GPU inference on A100 80GB and H100 80GB hardware; Fast Mode for CycleReviewer and DeepReviewer",
+   "metrics": [
+    {"outcome": "time", "measure": "Total inference time per model (min)", "value": "5", "unit": "hours", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"outcome": "time", "measure": "Total inference time per model (max)", "value": "70", "unit": "hours", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "numbers": [
+    {"label": "Minimum total inference time per model", "value": "5", "unit": "hours", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Maximum total inference time per model", "value": "70", "unit": "hours", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Single GPU count for 7B-32B models", "value": "1", "unit": "GPU", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "GPU memory size (A100)", "value": "80", "unit": "GB", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "GPU count for 70B and DeepReviewer-14B models", "value": "2", "unit": "GPUs", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "GPU count for gpt-oss-120B", "value": "2", "unit": "GPUs", "pdf_page": 17, "table_or_figure": "Appendix E", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "spans": [
+    {"text": "The total inference time per model, contingent upon its parameter size, ranged from 5 to 70 hours.", "pdf_page": 17}
+   ],
+   "multi_page": false, "confidence": "high", "notes": "Inference times for closed-source API models and per-model breakdowns are not reported."},
+
+  {"id": "F19", "tier": "tertiary", "tier_reason": "Descriptive statistics characterizing the NovBench and COLING 2020 corpora.", "answers_QUE": [], "supports": [], "section": "Methods",
+   "statement": "NovBench comprises 1,684 EMNLP 2023 papers with an average of 5.3 novelty description sentences and 7.7 novelty evaluations per paper, while the manually annotated COLING 2020 subset comprises 87 papers with an average of 6.1 novelty description sentences per paper.",
+   "P": "1,684 EMNLP 2023 papers (NovBench) and 87 COLING 2020 papers from NLPeer and OpenReview",
+   "I": "Automated extraction pipeline (GPT-5 context-prompt, GPT-4o-mini zero-shot, GPT-4o sentiment structuring) and manual annotation for COLING 2020",
+   "R": "Not applicable",
+   "D": "Corpus size and average counts of extracted novelty descriptions and evaluations per paper",
+   "T": "COLING 2020 and EMNLP 2023 conference proceedings",
+   "context": "Dataset descriptive statistics",
+   "metrics": [],
+   "numbers": [
+    {"label": "NovBench paper count", "value": "1,684", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "#Paper"},
+    {"label": "NovBench average novelty descriptions", "value": "5.3", "unit": "sentences/paper", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "Avg. Nov Desc"},
+    {"label": "NovBench average novelty evaluations", "value": "7.7", "unit": "evaluations/paper", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "Avg. Nov Eval"},
+    {"label": "COLING 2020 paper count", "value": "87", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "COLING 2020", "column": "#Paper"},
+    {"label": "COLING 2020 average novelty descriptions", "value": "6.1", "unit": "sentences/paper", "pdf_page": 4, "table_or_figure": "Table 1", "row": "COLING 2020", "column": "Avg. Nov Desc"}
+   ],
+   "spans": [
+    {"text": "COLING 2020 87 6.1 -", "pdf_page": 4},
+    {"text": "NovBench 1,684 5.3 7.7", "pdf_page": 4}
+   ],
+   "multi_page": false, "confidence": "high", "notes": ""}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Limitations", "text": "Only the paper introduction is provided as source text for novelty evaluation, omitting detailed methodological and experimental content from the full paper.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F7"], "span": {"text": "While the introduction contains the primary novelty claims, relying solely on this section, rather than the full paper text, may omit detailed content required to fully support the evaluation.", "pdf_page": 9}},
+  {"id": "V2", "section": "Limitations", "text": "Peer review data sourced from COLING and EMNLP proceedings predominantly reflect accepted papers, introducing potential selection bias.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F6", "F11", "F19"], "span": {"text": "Second, the data used are sourced from COLING and EMNLP proceedings, where the readily available peer review text predominantly corresponds to accepted papers, potentially introducing selection bias.", "pdf_page": 9}},
+  {"id": "V3", "section": "Limitations", "text": "Constructing the benchmark from a limited set of NLP venues may restrict generalizability to other venues (such as ICLR or NeurIPS) and broader interdisciplinary domains.", "applies_to": ["F1", "F2", "F3", "F4", "F5", "F14"], "span": {"text": "In addition, our benchmark is constructed from a limited set of NLP venues, which may restrict its generalizability to broader research domains, as conferences such as ICLR and NeurIPS adopt different review formats, scoring rubrics, and cover broader interdisciplinary areas.", "pdf_page": 9}},
+  {"id": "V4", "section": "Limitations", "text": "Only simple prompting strategies (zero-shot, few-shot, basic RAG) were tested rather than advanced prompting techniques or multi-agent architectures.", "applies_to": ["F1", "F2", "F3", "F4", "F5"], "span": {"text": "Third, we employ relatively simple prompt engineering strategies and do not explore more advanced prompting techniques or multi-agent architectures.", "pdf_page": 9}},
+  {"id": "V5", "section": "Limitations", "text": "Human reviewer comment credibility remains a concern, and numerical scores such as reviewer confidence are not incorporated into the main benchmark evaluation.", "applies_to": ["F1", "F2", "F3", "F4", "F6", "F8"], "span": {"text": "Moreover, the credibility of reviewer comments remains an important concern, and we do not incorporate numerical scores (e.g., confidence scores) into the analysis.", "pdf_page": 9}},
+  {"id": "V6", "section": "Limitations", "text": "The main analysis does not distinguish between different fine-grained types of scientific novelty.", "applies_to": ["F1", "F2", "F3", "F4", "F14"], "span": {"text": "Fourth, although EMNLP places greater emphasis on methodological novelty, our analysis does not distinguish between different types of novelty.", "pdf_page": 9}},
+  {"id": "V7", "section": "Limitations", "text": "Despite validation against human preference, further research is needed to develop more robust automatic evaluation metrics.", "applies_to": ["F8"], "span": {"text": "Finally, despite the effectiveness of our proposed metrics, further research is needed to develop more robust evaluation methods.", "pdf_page": 9}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Discussion", "text": "LLMs exhibit only a surface-level understanding of novelty, and retrieval augmentation or advanced prompting alone is insufficient without specialized fine-tuning.", "answers_QUE": ["Q1", "Q4", "Q5"], "supports": ["F1", "F2", "F3", "F4"], "span": {"text": "These results indicate that retrieval augmentation or advanced prompting alone is insufficient to support genuine novelty understanding, and that specialized fine-tuning remains necessary.", "pdf_page": 8}},
+  {"id": "C2", "section": "Discussion", "text": "Across all evaluated models, Coverage remains suboptimal because LLMs emphasize novelty points that diverge from those highlighted by human reviewers.", "answers_QUE": ["Q1", "Q4"], "supports": ["F1", "F2", "F3", "F4", "F5"], "span": {"text": "Even when restricted to novelty descriptions from the introduction, LLMs emphasize points that diverge from those identified by human reviewers.", "pdf_page": 9}},
+  {"id": "C3", "section": "Discussion", "text": "Strong Clarity scores reflect strong information extraction capabilities rather than deep comprehension of scientific novelty.", "answers_QUE": ["Q4", "Q5"], "supports": ["F1", "F2", "F3", "F4"], "span": {"text": "In contrast, LLMs perform well on Clarity, effectively identifying key term and major contributions in novelty descriptions, largely due to strong information extraction capabilities rather than a deeper understanding of novelty.", "pdf_page": 9}},
+  {"id": "C4", "section": "Discussion", "text": "General-purpose LLMs tend to produce more favorable feedback, whereas peer-review fine-tuned LLMs adopt an overly critical stance that can overemphasize or fabricate negative points.", "answers_QUE": ["Q4", "Q5"], "supports": ["F7"], "span": {"text": "This suggests that general-purpose models tend to accommodate user expectations by generating more favorable feedback, whereas models fine-tuned on peer review data adopt a more critical stance, sometimes excessively so, potentially leading them to overemphasize or even fabricate negative points.", "pdf_page": 8}},
+  {"id": "C5", "section": "Discussion", "text": "Some LLMs fine-tuned on peer review data suffer from severe instruction-following deficiencies, underscoring the need for improved fine-tuning strategies.", "answers_QUE": ["Q4", "Q5"], "supports": ["F5"], "span": {"text": "Finally, we observe that some models fine-tuned on peer review data exhibit severe instruction-following issues, leading to substantial performance decrease and highlighting the need for improved fine-tuning strategies.", "pdf_page": 9}},
+  {"id": "C6", "section": "Discussion", "text": "Benchmark performance is not driven by memorization or temporal data leakage, as indicated by consistency across model generations, publication years, and input perturbations.", "answers_QUE": ["Q5"], "supports": ["F10", "F11", "F12", "F13"], "span": {"text": "Results show that model performance is largely consistent across model generations and publication years, and remains stable under controlled input perturbations, suggesting that performance is not driven by memorization or temporal leakage.", "pdf_page": 9}},
+  {"id": "C7", "section": "Results", "text": "The proposed four-dimensional automatic evaluation framework reliably identifies superior model-generated novelty evaluations in line with human expert preferences.", "answers_QUE": ["Q2", "Q3"], "supports": ["F8", "F9"], "span": {"text": "This result confirms that our metrics are capable of correctly identifying superior model-generated evaluation, consistent with human preference (Agreement = 78%).", "pdf_page": 7}}
+ ],
+ "not_reported": [
+  "Paper DOI",
+  "Exact API model version snapshots and exact dates when LLM inference and human evaluations were conducted",
+  "Monetary API costs and token usage counts",
+  "Per-paper latency and inference time for closed-source API models or individual open-source models",
+  "Exact sample sizes for the methodological vs. resource paper subsets (Tables 6 and 7), the input perturbation experiment (Table 5), the verbatim memorization probe, and the reviewer-disagreement subset (Table 8)",
+  "Number of human-validation samples excluded for lacking a strict majority vote in Agreement calculation (Section 4.3 / Eq. 8)",
+  "Exact numerical sentiment polarity proportions plotted in Figure 4",
+  "Exact prompting strategy used for Tables 6 and 7",
+  "Statistical significance tests or confidence intervals for model comparisons in Tables 2 through 8",
+  "Note: PDF pages 32–33 contain an unrelated 2017 Queen Mary University of London Apocrita HPC technical report attached as supplementary material and contain no findings on NovBench"
+ ]
+}

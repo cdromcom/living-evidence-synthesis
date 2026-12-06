@@ -1,0 +1,80 @@
+> [!success] **Summary**
+> Can language models tell whether randomized trial publications cover reporting checklist items? How well can they find those items in whole articles, individual sentences, and specific phrases?
+>
+> The authors labeled paired trial protocols and results publications and tested models against expert annotations at each level of detail.
+>
+> The models detected checklist items more reliably across whole articles than in individual sentences. Extracting exact phrases was harder, especially when the relevant text was long.
+>
+> The benchmark measured whether relevant text was present, not whether it satisfied the guidelines. The authors tested only on their own collection of parallel-group trials, so performance elsewhere remains unknown.
+
+### ❓ Questions
+- [[Q-Q2]] How accurately can language models tell whether trial protocols and results reports cover the items their reporting guidelines call for?
+- [[Q-Q4]] How accurately can language models detect checklist items across whole articles, locate relevant sentences, and extract specific words or phrases?
+
+### 🔬 Methods
+- **Design.** The authors built an expert-labeled benchmark of paired parallel-group randomized trial protocols and results reports.
+- **Tools.**
+  - **SPIRIT:** Reporting guidelines for trial protocols.
+  - **CONSORT:** Reporting guidelines for trial results.
+  - **brat:** A tool for marking passages of text.
+  - **PubMedBERT:** A biomedical language model used to assign checklist labels to sentences and encode text for term extraction.
+  - **PURE:** A model that identifies and labels candidate words or phrases. The enhanced version adds section headings and relative sentence positions.
+  - **Structured abstract rule:** A rule that detects whether an article has a structured abstract.
+- **Sample.** The authors randomly sampled 6000 PubMed Central citations after excluding records without a ClinicalTrials.gov identifier (Trial selection, p. 3). They excluded pilot and feasibility studies and screened until they found 100 eligible protocol and main results pairs (Trial selection, p. 3).
+- **Procedure.**
+  1. Match each eligible protocol to the earliest main results publication.
+  2. Have experts independently label the first 30 pairs, then reconcile disagreements (Data annotation and curation, p. 6).
+  3. Assign each of the remaining 70 pairs to a single expert (Data annotation and curation, p. 6).
+  4. Convert the marked passages into article presence labels, sentence labels, and exact word or phrase annotations.
+  5. Randomly assign 70 pairs to training, 10 to validation, and 20 to testing (Data Records, p. 7).
+  6. Train PubMedBERT to label target sentences using their neighboring sentences and section headings.
+  7. Use sentence predictions to flag items at the article level, with a separate rule for structured abstracts.
+  8. Train PURE to extract checklist terms and compare it with the version that adds document structure.
+  9. Score predictions against expert labels. Precision measures how many predictions were correct, recall measures how many expert labels were recovered, and F1 balances the two. Micro averages pool decisions across labels, while macro averages give each label equal weight.
+
+**Table 1, p. 7.** Corpus size and annotation counts, selected rows.
+
+|  | Total No. |
+| --- | --- |
+| Article-level |  |
+| Articles (protocols/results) | 200 (100/100) |
+| Checklist items included | 8,285 |
+| Sentence-level |  |
+| Sentences | 52,294 |
+| Annotated sentences | 26,613 |
+| Annotations | 30,960 |
+| Term-level |  |
+| Annotations | 4,231 |
+
+### 📊 Findings
+- [[E-F1]] **Sentence classifier performed better on pooled labels.** Primary evidence. Against expert sentence labels across both report types, PubMedBERT reached micro precision of 0.756, recall of 0.729, and F1 of 0.742 (Table 3, p. 10). Macro F1 was lower at 0.645 (Table 3, p. 10).
+- [[E-F2]] **Protocol sentences showed uneven checklist detection.** Primary evidence. Against expert SPIRIT sentence labels, PubMedBERT reached micro F1 of 0.748 (Table 3, p. 10). Giving each item equal weight yielded macro F1 of 0.668 (Table 3, p. 10).
+- [[E-F3]] **Results sentences scored above the prior benchmark.** Primary evidence. Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macro F1 of 0.701 (Table 3, p. 10). The authors reported higher scores than prior work, which reported micro F1 of 0.71 and macro F1 of 0.67 (NLP models and evaluation, p. 10).
+- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reached micro precision of 0.887 and recall of 0.845 (Table 3, p. 10). Article-level micro F1 was 0.865, compared with 0.742 at sentence level (Table 3, p. 10). Article-level macro F1 was 0.761, compared with 0.645 at sentence level (Table 3, p. 10).
+- [[E-F5]] **Whole protocols showed stronger checklist item detection.** Primary evidence. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0.748 for sentences (Table 3, p. 10). Article-level macro F1 was 0.810, compared with 0.668 for sentences (Table 3, p. 10).
+- [[E-F6]] **Whole results reports scored above prior work.** Primary evidence. Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of 0.858 (Table 3, p. 10). Prior work reported micro F1 of 0.90 and macro F1 of 0.84 (NLP models and evaluation, p. 10).
+- [[E-F7]] **Baseline term extraction scored higher with overlap.** Primary evidence. Against expert term annotations across all test sentences, baseline PURE reached F1 of 0.462 when the text boundaries and label had to match exactly (Table 4, p. 12). F1 rose to 0.553 when overlapping text counted, provided the label still matched (Table 4, p. 12).
+- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 of 0.545 and overlap F1 of 0.663, both above baseline (Table 4, p. 12). Exact-match recall rose from 0.390 to 0.537, while precision fell from 0.572 to 0.554 (Table 4, p. 12).
+- [[E-F9]] **Known positive sentences improved baseline extraction scores.** Primary evidence. On sentences with expert-marked terms, baseline PURE reached exact-match F1 of 0.505 and overlap F1 of 0.604 (Table 4, p. 13). Both scores were higher than when the baseline processed all test sentences (Table 4, pp. 12–13).
+- [[E-F10]] **Enhanced extraction improved on known positive sentences.** Primary evidence. On sentences with expert-marked terms, enhanced PURE reached exact-match F1 of 0.613 and overlap F1 of 0.746, both above baseline (Table 4, p. 13). Experts identified the positive sentences, so this comparison did not test an automated screening step.
+- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krippendorff’s alpha, a chance-adjusted measure (Table 2, p. 9). Agreement on sentence label sets rose from 0.566 to 0.662 using the same measure with a distance that accounts for label overlap (Table 2, p. 9). In the final stage, expert term agreement was 0.599 F1 for exact spans and 0.760 F1 when overlap counted (Table 2, p. 9).
+- [[E-F15]] **Standard terms were easier to extract.** Secondary evidence. Compared with expert annotations, PURE handled standardized mentions such as registry numbers better than some long phrases or easily confused labels. Overlap scoring helped more for some longer phrases because the models struggled to match their exact boundaries.
+- **Protocols covered fewer of the items considered.** Tertiary evidence. Experts found 61.8% of the SPIRIT items considered in protocols, compared with 75.6% of the CONSORT items considered in results reports (Article-level dataset, p. 8). These percentages describe different checklists and measure presence, not reporting adequacy.
+
+### 💡 Claim supported
+- [[C-C2]] The benchmark models detected many checklist items but missed some rare items and confused similar labels.
+- [[C-C3a]] Whole-article detection may be useful for initial screening. A flagged item gives a reviewer somewhere to look, but does not show that the report meets the recommendation.
+- [[C-C3b]] Finding the sentences that report checklist items still needs improvement, even when the model can detect those items somewhere in the article.
+- [[C-C4a]] Term extraction models struggled to match the exact boundaries of relevant text. Overlap scores were higher than exact-match scores, especially for some long phrases.
+- [[C-C4b]] Adding section headings and sentence positions together improved term extraction compared with baseline PURE. The reported comparison does not isolate the contribution of either feature.
+- [[C-C4c]] Screening sentences before extracting terms may improve precision. The authors tested this idea using expert-marked positive sentences, not predictions from a screening model.
+
+### 🚧 Caveats
+- [[V-V1]] **Source coverage.** PubMed Central articles may not represent the wider trial literature. "All included publications were available in PubMed Central, which may not be representative of all RCT publications" (p. 13).
+- [[V-V2]] **Rare checklist items.** Overall scores can hide weak performance on items with few examples. "Some checklist items are reported infrequently and thus not well-represented in the corpus" (p. 13).
+- [[V-V3]] **Presence, not adherence.** The labels show where a report discusses an item, not whether the reporting meets the guideline. "we did not annotate whether each item was reported as recommended in the guidelines." (p. 13)
+- [[V-V4]] **Trial design.** The results do not establish performance on trial designs that need guideline extensions. "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly" (p. 13).
+- [[V-V5]] **No external validation.** The authors evaluated the models only on their curated test set. "further external validation is needed to assess their generalizability." (p. 13)
+- [[V-V6]] **Discontinuous terms.** Extraction scores do not show whether the model can find terms split across separate spans. "We excluded term mentions with disjoint spans from training and evaluation" (p. 11).
+- [[V-V7]] **Single annotation after reconciliation.** Later pairs did not receive an independent second annotation. "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator." (p. 6)
+- [[V-V8]] **Selected checklist items.** The benchmark omitted some broad, subjective, or rarely reported items. The authors said the SPIRIT background and rationale items "are broad and subjective, so we did not believe they could be assessed reliably." (p. 4)

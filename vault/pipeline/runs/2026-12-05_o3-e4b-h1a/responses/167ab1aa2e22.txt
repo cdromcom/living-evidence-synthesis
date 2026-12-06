@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not name SCIFACT or explicitly call the labels veracity labels.",
+      "reason": "The full highlighted quote matches and reports 232 independently re-annotated pairs, Cohen’s κ of 0.75 for label agreement, and Cohen’s κ of 0.71 for sentence-level rationale agreement."
+    }
+  ]
+}

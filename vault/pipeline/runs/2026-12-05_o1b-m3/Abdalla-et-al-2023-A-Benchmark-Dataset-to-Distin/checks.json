@@ -1,0 +1,2492 @@
+[
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Logistic Regression on TF-IDF unigrams trained on TRAIN achieved 95.3% accuracy on TEST, 4.0% on OOD-GPT3, 94.6% on OOD-REAL, 96.1% on TECG, and 7.8% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9871028646351556,
+    "fidelity": 0.9891533985871886,
+    "numbers_in_source": 0.9975385037952245,
+    "table_cell_matches": 0.9842756773738585,
+    "_tokens": 937
+   },
+   "liquid": {
+    "relevancy": 0.8967540724352944,
+    "fidelity": 0.982806875807919,
+    "numbers_in_source": 0.9910807751017435,
+    "table_cell_matches": 0.9301748506920167,
+    "_tokens": 900
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1139
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.986,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.949
+   },
+   "score": 0.949,
+   "spread": 0.09
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, the accuracy metric label, and the table and page identifiers are not visible.",
+   "reason": "The crop shows the complete quoted TRAIN row, and all five percentages match in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Logistic Regression on TF-IDF unigrams trained on TRAIN + GPT3 achieved 94.6% accuracy on TEST, 86.5% on OOD-GPT3, 86.2% on OOD-REAL, 97.8% on TECG, and 13.7% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9910692861774257,
+    "fidelity": 0.991332696051951,
+    "numbers_in_source": 0.9949191314683742,
+    "table_cell_matches": 0.987105917749068,
+    "_tokens": 981
+   },
+   "liquid": {
+    "relevancy": 0.9059966961082704,
+    "fidelity": 0.9818024673912916,
+    "numbers_in_source": 0.9901125271459196,
+    "table_cell_matches": 0.9069765896220852,
+    "_tokens": 936
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1174
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.986,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.925,
+   "spread": 0.106
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and the label identifying the percentages as accuracy are not visible.",
+   "reason": "The full quoted row is visible, and all five percentages match in the supplied column order; the finding makes no additional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Logistic Regression on TF-IDF unigrams trained on TRAIN-CG achieved 86.6% accuracy on TEST, 0.8% on OOD-GPT3, 97.8% on OOD-REAL, 32.6% on TECG, and 1.2% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9882080576119953,
+    "fidelity": 0.9888019866562794,
+    "numbers_in_source": 0.9977807971669803,
+    "table_cell_matches": 0.977742203169989,
+    "_tokens": 961
+   },
+   "liquid": {
+    "relevancy": 0.8819879672337663,
+    "fidelity": 0.9831932075970707,
+    "numbers_in_source": 0.9908216585320041,
+    "table_cell_matches": 0.9263262110422054,
+    "_tokens": 924
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1161
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.936
+   },
+   "score": 0.936,
+   "spread": 0.106
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table number, and PDF page number.",
+   "reason": "The crop shows the complete quoted row, with all five percentages matching the reported values in order and no additional comparison claimed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Random Forest on TF-IDF unigrams trained on TRAIN achieved 94.8% accuracy on TEST, 24.7% on OOD-GPT3, 87.3% on OOD-REAL, 100.0% on TECG, and 8.1% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9890347928718584,
+    "fidelity": 0.9907119911362113,
+    "numbers_in_source": 0.9972939200816127,
+    "table_cell_matches": 0.9829364575772394,
+    "_tokens": 945
+   },
+   "liquid": {
+    "relevancy": 0.9059966961082704,
+    "fidelity": 0.9729728567152941,
+    "numbers_in_source": 0.9853381964203409,
+    "table_cell_matches": 0.9180379301353274,
+    "_tokens": 898
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1147
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.935
+   },
+   "score": 0.935,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The evaluation column headers and the accuracy metric label are not visible.",
+   "reason": "The complete RF-1gram (tf-idf) TRAIN row matches the quote and shows all five percentages in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Random Forest on TF-IDF unigrams trained on TRAIN + GPT3 achieved 91.7% accuracy on TEST, 95.0% on OOD-GPT3, 69.3% on OOD-REAL, 100.0% on TECG, and 15.1% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9891250707878922,
+    "fidelity": 0.9901323674960334,
+    "numbers_in_source": 0.997586846961817,
+    "table_cell_matches": 0.9895499693444931,
+    "_tokens": 985
+   },
+   "liquid": {
+    "relevancy": 0.9345474112763977,
+    "fidelity": 0.9849147888339083,
+    "numbers_in_source": 0.9892266899913325,
+    "table_cell_matches": 0.9089089111584988,
+    "_tokens": 934
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1178
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.984,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.934
+   },
+   "score": 0.934,
+   "spread": 0.085
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and table caption are outside the crop.",
+   "reason": "The highlighted row shows the full quote, and all five percentages match in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Random Forest on TF-IDF unigrams trained on TRAIN-CG achieved 97.6% accuracy on TEST, 7.0% on OOD-GPT3, 95.0% on OOD-REAL, 57.0% on TECG, and 1.7% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.990828934633932,
+    "fidelity": 0.990867806443911,
+    "numbers_in_source": 0.9983704530329433,
+    "table_cell_matches": 0.9846701048374862,
+    "_tokens": 961
+   },
+   "liquid": {
+    "relevancy": 0.9079472770352759,
+    "fidelity": 0.9848286620243764,
+    "numbers_in_source": 0.9908216553238348,
+    "table_cell_matches": 0.9222831900660841,
+    "_tokens": 922
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1161
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.987,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.937,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table number, and page number.",
+   "reason": "The highlighted TRAIN-CG row matches the quote and shows all five reported percentages in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Fine-tuned Galactica-mini trained on TRAIN achieved 98.4% accuracy on TEST, 25.9% on OOD-GPT3, 95.5% on OOD-REAL, 84.0% on TECG, and 6.8% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9858122893920187,
+    "fidelity": 0.9913000142434668,
+    "numbers_in_source": 0.9985088370952141,
+    "table_cell_matches": 0.9851230928771798,
+    "_tokens": 921
+   },
+   "liquid": {
+    "relevancy": 0.9069765896220852,
+    "fidelity": 0.9771772376394373,
+    "numbers_in_source": 0.9864624361997428,
+    "table_cell_matches": 0.9098614678986585,
+    "_tokens": 869
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1116
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.982,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.933
+   },
+   "score": 0.933,
+   "spread": 0.081
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the column headers, the accuracy metric label, or whether the model was the fine-tuned mini variant.",
+   "reason": "The complete Galactica (our) row is visible, with TRAIN and all five percentages in the quoted order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Fine-tuned Galactica-mini trained on TRAIN + GPT3 achieved 98.5% accuracy on TEST, 71.2% on OOD-GPT3, 95.1% on OOD-REAL, 84.0% on TECG, and 12.0% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9882813003941492,
+    "fidelity": 0.9914368897050972,
+    "numbers_in_source": 0.9985465206762756,
+    "table_cell_matches": 0.9932871799904132,
+    "_tokens": 961
+   },
+   "liquid": {
+    "relevancy": 0.9263261869667495,
+    "fidelity": 0.9831932017677053,
+    "numbers_in_source": 0.9924900115052435,
+    "table_cell_matches": 0.9501560801671002,
+    "_tokens": 905
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1147
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.956
+   },
+   "score": 0.956,
+   "spread": 0.069
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, table and page identifiers, and the details identifying the model as fine-tuned Galactica-mini are not visible.",
+   "reason": "The full quoted row is visible, and all five percentages match in order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Fine-tuned Galactica-mini trained on TRAIN-CG achieved 96.4% accuracy on TEST, 12.4% on OOD-GPT3, 97.6% on OOD-REAL, 61.3% on TECG, and 2.4% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9862866479281158,
+    "fidelity": 0.9889661912878074,
+    "numbers_in_source": 0.99785219663036,
+    "table_cell_matches": 0.9830499879421911,
+    "_tokens": 945
+   },
+   "liquid": {
+    "relevancy": 0.8867163920893504,
+    "fidelity": 0.9781860145211378,
+    "numbers_in_source": 0.9880595902068817,
+    "table_cell_matches": 0.9255333840346487,
+    "_tokens": 893
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9840936082881853,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1138
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.934
+   },
+   "score": 0.934,
+   "spread": 0.1
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the fine-tuning detail, and the specific Galactica-mini variant are not shown.",
+   "reason": "The complete quoted row is visible, and all five percentages match in the reported order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Fine-tuned RoBERTa base (three per-section classifiers with majority vote) trained on TRAIN achieved 72.3% accuracy on TEST, 55.5% on OOD-GPT3, 50.0% on OOD-REAL, 100.0% on TECG, and 63.5% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9900362426596387,
+    "fidelity": 0.985224632851388,
+    "numbers_in_source": 0.9955765049372516,
+    "table_cell_matches": 0.9889577015141758,
+    "_tokens": 932
+   },
+   "liquid": {
+    "relevancy": 0.8956789482111658,
+    "fidelity": 0.9714106646234706,
+    "numbers_in_source": 0.9833831668576095,
+    "table_cell_matches": 0.9019841007287431,
+    "_tokens": 874
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1138
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.924
+   },
+   "score": 0.924,
+   "spread": 0.108
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Dataset column headers, the use of RoBERTa base and fine-tuning, and the three per-section classifiers with majority voting.",
+   "reason": "The complete highlighted RoBERTa (our) | TRAIN row matches the quote and shows all five percentages in the stated order, with no conflicting comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Fine-tuned RoBERTa base trained on TRAIN + GPT3 achieved 65.7% accuracy on TEST, 100.0% on OOD-GPT3, 29.1% on OOD-REAL, 100.0% on TECG, and 75.0% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.989174803325416,
+    "fidelity": 0.9876729130520289,
+    "numbers_in_source": 0.9925192809250423,
+    "table_cell_matches": 0.9860776363527506,
+    "_tokens": 963
+   },
+   "liquid": {
+    "relevancy": 0.8745753728572262,
+    "fidelity": 0.9694201617545114,
+    "numbers_in_source": 0.9863071977132348,
+    "table_cell_matches": 0.9040091218929922,
+    "_tokens": 900
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1159
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.932
+   },
+   "score": 0.932,
+   "spread": 0.116
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table and page identifiers, and the fine-tuned base-model specification.",
+   "reason": "The crop shows the full quoted row, with all five percentages matching in order and no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "Fine-tuned RoBERTa base trained on TRAIN-CG achieved 86.0% accuracy on TEST, 2.0% on OOD-GPT3, 92.5% on OOD-REAL, 76.5% on TECG, and 9.2% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9875584224007156,
+    "fidelity": 0.9878916884911095,
+    "numbers_in_source": 0.9984252310615824,
+    "table_cell_matches": 0.9842826942520383,
+    "_tokens": 935
+   },
+   "liquid": {
+    "relevancy": 0.8667675513319436,
+    "fidelity": 0.9726671973157198,
+    "numbers_in_source": 0.9869178240838246,
+    "table_cell_matches": 0.9263262110422054,
+    "_tokens": 888
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1138
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.947,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.935
+   },
+   "score": 0.935,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, accuracy metric label, and fine-tuned base model specification are not visible.",
+   "reason": "The full quoted row is visible and shows all five percentages in the stated order, with no directional claim to contradict."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "Fine-tuned GPT-3 Ada trained on TRAIN-SUB achieved 100.0% accuracy on TEST, 25.9% on OOD-GPT3, 99.0% on OOD-REAL, and 100.0% on TECG, and was not evaluated on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9876043242722571,
+    "fidelity": 0.9831866290079895,
+    "numbers_in_source": 0.9174893306538515,
+    "table_cell_matches": 0.9859082122121438,
+    "_tokens": 880
+   },
+   "liquid": {
+    "relevancy": 0.8795602806399455,
+    "fidelity": 0.9604745961112201,
+    "numbers_in_source": 0.9876434493527789,
+    "table_cell_matches": 0.9069765896220852,
+    "_tokens": 817
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1075
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.936
+   },
+   "score": 0.936,
+   "spread": 0.112
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Ada variant, fine-tuning details, and column headers are not shown.",
+   "reason": "The complete GPT-3 (our) TRAIN-SUB row matches the quote and shows all four accuracy values and the final N/A in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "Zero-shot DetectGPT achieved 61.5% accuracy on TEST, 0.0% on OOD-GPT3, 99.9% on OOD-REAL, and 68.7% on TECG, and was not evaluated on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9837457038068477,
+    "fidelity": 0.8144066563154988,
+    "numbers_in_source": 0.9252377417337281,
+    "table_cell_matches": 0.9400625298125599,
+    "_tokens": 847
+   },
+   "liquid": {
+    "relevancy": 0.9050075616367264,
+    "fidelity": 0.9563301836139397,
+    "numbers_in_source": 0.9769180149526568,
+    "table_cell_matches": 0.877089574428187,
+    "_tokens": 807
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1034
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.91,
+    "numbers_in_source": 0.96,
+    "table_cell_matches": 0.89
+   },
+   "score": 0.89,
+   "spread": 0.144
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and the explanation that the dash denotes a zero-shot setting.",
+   "reason": "The DetectGPT row shows all four reported percentages and N/A in the quoted order, and the prose confirms near-perfect OOD-REAL accuracy and zero OOD-GPT3 accuracy."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "Zero-shot ChatGPT with Input-Output prompting evaluated on 100 randomly sampled papers per test set achieved 69.0% accuracy on TEST, 49.0% on OOD-GPT3, 89.0% on OOD-REAL, 0.0% on TECG, and 3.0% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9856065069357978,
+    "fidelity": 0.958449097660154,
+    "numbers_in_source": 0.9974746871315308,
+    "table_cell_matches": 0.9873269206290408,
+    "_tokens": 986
+   },
+   "liquid": {
+    "relevancy": 0.8831858967925882,
+    "fidelity": 0.9609110979082908,
+    "numbers_in_source": 0.9875015778844733,
+    "table_cell_matches": 0.9634345937818329,
+    "_tokens": 927
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1162
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.949,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.958
+   },
+   "score": 0.949,
+   "spread": 0.102
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly define IO as Input-Output or state that the prompting was zero-shot.",
+   "reason": "The highlighted row reports all five accuracies in the stated columns, and the highlighted note confirms that 100 scientific papers were randomly sampled per test set."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "LLMFE trained on 600 papers from TRAIN + GPT3 and evaluated on 100 randomly sampled papers per test set achieved 80.0% accuracy on TEST, 62.0% on OOD-GPT3, 70.0% on OOD-REAL, 90.0% on TECG, and 33.0% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9873935114640416,
+    "fidelity": 0.9501919895755125,
+    "numbers_in_source": 0.9952412964484738,
+    "table_cell_matches": 0.9840354106107936,
+    "_tokens": 1120
+   },
+   "liquid": {
+    "relevancy": 0.8783302924599061,
+    "fidelity": 0.887872390697696,
+    "numbers_in_source": 0.9455895111151161,
+    "table_cell_matches": 0.9359474662106485,
+    "_tokens": 1044
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9626731126558706,
+    "_tokens": 1314
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.928,
+    "numbers_in_source": 0.952,
+    "table_cell_matches": 0.961
+   },
+   "score": 0.928,
+   "spread": 0.109
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "The training sample size for the TRAIN + GPT3 run.",
+   "reason": "All five accuracies and the 100-paper evaluation sample size match, but the text attributes the 600 training papers to TRAIN, not to the TRAIN + GPT3 run reported in Table 3."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "How many papers LLMFE was actually trained on in the TRAIN + GPT3 run is not shown in the crop.",
+   "reason": "The five LLMFE accuracies (80.0, 62.0, 70.0, 90.0, 33.0) and the 100-paper subsets match the table, but the highlighted '600 papers from the TRAIN dataset' sentence describes the Random Forest classifier trained on TRAIN, so it does not support '600 papers from TRAIN + GPT3' for LLMFE."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "Logistic Regression coefficients and Random Forest feature importances show that real papers use more diverse words and refer more often to sections (\"section\"), citations (\"et\", \"al\"), and recent trends (\"recently\"), whereas fake papers rely more on generic terms such as \"method\", \"approach\", and \"implications\".",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9668305382064322,
+    "fidelity": 0.9659302188453046,
+    "numbers_in_source": 0.9186754680215026,
+    "_tokens": 558
+   },
+   "liquid": {
+    "relevancy": 0.9231077461979108,
+    "fidelity": 0.9449917091924597,
+    "numbers_in_source": 0.8843731882883168,
+    "_tokens": 511
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8670357598021706,
+    "_tokens": 715
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.961,
+    "numbers_in_source": 0.89
+   },
+   "score": 0.89,
+   "spread": 0.063
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and supports the finding that real papers use more varied vocabulary and make more specific references, while fake papers rely more on generic terms."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "LIME and SHAP explanations show that RoBERTa and Galactica tend to classify papers with infrequent words, adverb-initial sentences, and uniformly low Shapley values as real, while marking papers with formulaic openings (\"In this paper, ...\", \"In this work, ...\", \"In this study, ...\"), repeated words, spelling mistakes, word fragments, incoherence, or unnaturally short sections as fake.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9731159904499591,
+    "fidelity": 0.577637765790775,
+    "numbers_in_source": 0.9251076140763438,
+    "_tokens": 604
+   },
+   "liquid": {
+    "relevancy": 0.9089089111584988,
+    "fidelity": 0.5231029835728721,
+    "numbers_in_source": 0.8807794852980975,
+    "_tokens": 556
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.5312093733737563,
+    "numbers_in_source": 0.7981867777396212,
+    "_tokens": 752
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.544,
+    "numbers_in_source": 0.868
+   },
+   "score": 0.544,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "LIME explanations, incoherence, and unnaturally short sections.",
+   "reason": "Both quoted spans are fully visible and match, and they support the stated real-versus-fake classification tendencies for the features shown."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop mentions only SHAP, so the LIME part of the statement is not shown. 'Incoherence' and 'unnaturally short sections' as signals of fake papers also do not appear in the crop.",
+   "reason": "Both highlighted spans are fully visible and match the quote. They support the stated directions: infrequent words, adverb-initial sentences and uniformly low Shapley values lead to 'real', while formulaic openings, repeated words, spelling mistakes and word fragments lead to 'fake'."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "LLMFE identifies high-level distinguishing features—with the top eight by Random Forest importance being grammar and syntax, mathematical formalism, use of domain-specific terminology, abstract clarity, conclusion length, use of passive voice, emotive language, and cohesion—where real papers exhibit narrower score distributions than fake papers while sharing the same mode on many features.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.957486095763246,
+    "fidelity": 0.20309762555028962,
+    "numbers_in_source": 0.41519544330454533,
+    "_tokens": 574
+   },
+   "liquid": {
+    "relevancy": 0.913582502580406,
+    "fidelity": 0.3383929645456758,
+    "numbers_in_source": 0.602561704780277,
+    "_tokens": 517
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.7772998611746911,
+    "_tokens": 730
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.478,
+    "numbers_in_source": 0.598
+   },
+   "score": 0.478,
+   "spread": 0.69
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Random Forest importance ranking and full list of the top eight features.",
+   "reason": "The complete highlighted quote matches and states that real papers tend to have narrower score distributions than fake papers, while the two groups share the same mode on many features."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 'top eight by Random Forest importance' ranking and five of the eight named features (mathematical formalism, abstract clarity, conclusion length, use of passive voice, emotive language) are not in this crop. It shows only grammar and syntax, domain-specific terminology, and cohesion.",
+   "reason": "Both highlighted spans are fully visible and match the quote. The text says real papers have narrower score distributions than fake papers and that the two share the same mode for many features, which is the direction the statement gives."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "Zero-shot ChatGPT with Chain-of-Thought prompting evaluated on 100 randomly sampled papers per test set achieved 63% accuracy on TEST, 2% on OOD-GPT3, 70% on OOD-REAL, 3% on TECG, and 1% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8784088020654186,
+    "fidelity": 0.9694956064851034,
+    "numbers_in_source": 0.9966340370054962,
+    "table_cell_matches": 0.9443418006987029,
+    "_tokens": 886
+   },
+   "liquid": {
+    "relevancy": 0.6053265624250741,
+    "fidelity": 0.8499180515240111,
+    "numbers_in_source": 0.9750212116224746,
+    "table_cell_matches": 0.918037903591038,
+    "_tokens": 826
+   },
+   "baseten": {
+    "relevancy": 0.7772998611746911,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1067
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.754,
+    "fidelity": 0.929,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.754,
+   "spread": 0.273
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the explicit zero-shot setting, and the caption stating that 100 papers were randomly sampled per test set.",
+   "reason": "The complete highlighted ChatGPT-CoT row matches the quote and shows all five reported percentages in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F21",
+  "tier": "secondary",
+  "statement": "Under Chain-of-Thought prompting, ChatGPT refused to return a definite real or fake class label in a large number of instances—outputting \"unknown\" instead—which was scored as incorrect and did not occur with IO, IP, or FS prompting.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9151740210343333,
+    "fidelity": 0.9011546342471921,
+    "numbers_in_source": 0.9189697420617462,
+    "_tokens": 596
+   },
+   "liquid": {
+    "relevancy": 0.7276190740545055,
+    "fidelity": 0.8423953622701122,
+    "numbers_in_source": 0.8599502146459558,
+    "_tokens": 546
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.7981867777396212,
+    "_tokens": 744
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.714,
+    "fidelity": 0.906,
+    "numbers_in_source": 0.859
+   },
+   "score": 0.714,
+   "spread": 0.415
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop refers to the other prompting styles collectively and does not name IO, IP, or FS.",
+   "reason": "The full quote confirms that ChatGPT often returned 'unknown' under CoT prompting, that those responses were scored as incorrect, and that this behavior was not observed with the other prompting styles."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop says 'the other prompting styles' and does not name IO, IP and FS, so that mapping must come from elsewhere in the paper.",
+   "reason": "The highlighted text shows ChatGPT returning 'unknown' under CoT prompting, those answers scored as incorrect, and no such behavior with the other prompting styles, which supports the finding."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F22",
+  "tier": "secondary",
+  "statement": "Zero-shot ChatGPT with Indicator Prompting evaluated on 100 randomly sampled papers per test set achieved 57% accuracy on TEST, 18% on OOD-GPT3, 92% on OOD-REAL, 7% on TECG, and 5% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8990357097092626,
+    "fidelity": 0.9648503348001901,
+    "numbers_in_source": 0.9955320844878005,
+    "table_cell_matches": 0.9612531492819125,
+    "_tokens": 890
+   },
+   "liquid": {
+    "relevancy": 0.635263965952488,
+    "fidelity": 0.8988751286096305,
+    "numbers_in_source": 0.9789138604550931,
+    "table_cell_matches": 0.9323938775841122,
+    "_tokens": 826
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1061
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.738,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.738,
+   "spread": 0.264
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the caption stating that 100 papers were randomly sampled per test set, and the explanation of the zero-shot Indicator Prompting setup are outside the crop.",
+   "reason": "The highlighted ChatGPT-IP row matches the quote and shows all five percentages in the stated order, with no comparative claim contradicted by the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F23",
+  "tier": "secondary",
+  "statement": "Few-shot ChatGPT (with 6 annotated examples from TRAIN + GPT3) evaluated on 100 randomly sampled papers per test set achieved 59% accuracy on TEST, 2% on OOD-GPT3, 100% on OOD-REAL, 0% on TECG, and 0% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8914060697873337,
+    "fidelity": 0.9755960579603056,
+    "numbers_in_source": 0.9950384399568004,
+    "table_cell_matches": 0.9779642217906266,
+    "_tokens": 983
+   },
+   "liquid": {
+    "relevancy": 0.6163180049105187,
+    "fidelity": 0.9507006697393845,
+    "numbers_in_source": 0.9811724184627721,
+    "table_cell_matches": 0.9019841007287431,
+    "_tokens": 925
+   },
+   "baseten": {
+    "relevancy": 0.8807970779778823,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1157
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.796,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.94
+   },
+   "score": 0.796,
+   "spread": 0.275
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The six annotated examples, the random sampling of 100 papers per test set, and the test-set column headers.",
+   "reason": "The highlighted ChatGPT-FS row matches the quote and shows all five accuracy values in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F24",
+  "tier": "secondary",
+  "statement": "Logistic Regression on TF-IDF bigrams trained on TRAIN achieved 89.1% accuracy on TEST, 0.5% on OOD-GPT3, 96.5% on OOD-REAL, 91.3% on TECG, and 6.4% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7500810870690792,
+    "fidelity": 0.9891911710516023,
+    "numbers_in_source": 0.9981270968093955,
+    "table_cell_matches": 0.9624795435196084,
+    "_tokens": 939
+   },
+   "liquid": {
+    "relevancy": 0.33067292219559197,
+    "fidelity": 0.93166155199028,
+    "numbers_in_source": 0.9771772455069776,
+    "table_cell_matches": 0.8843731882883168,
+    "_tokens": 893
+   },
+   "baseten": {
+    "relevancy": 0.22270013882530884,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1134
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.434,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.909
+   },
+   "score": 0.434,
+   "spread": 0.527
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, accuracy metric label, table number, and page identifiers are not visible.",
+   "reason": "The highlighted LR-2gram (tf-idf) TRAIN row contains all five percentages in the stated order, and the finding makes no additional directional claim."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F24",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC), the metric being reported (accuracy), and the table caption.",
+   "reason": "The row values 89.1%, 0.5%, 96.5%, 91.3% and 6.4% and the label 'LR-2gram (tf-idf) TRAIN' are visible (the label is slightly clipped at the top), but the crop has no column headers, so the finding's assignment of each number to a test set and to accuracy cannot be checked."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F25",
+  "tier": "secondary",
+  "statement": "Logistic Regression on TF-IDF bigrams trained on TRAIN + GPT3 achieved 90.0% accuracy on TEST, 89.7% on OOD-GPT3, 86.1% on OOD-REAL, 97.3% on TECG, and 15.7% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7753275007758579,
+    "fidelity": 0.992050646223625,
+    "numbers_in_source": 0.9981795604576711,
+    "table_cell_matches": 0.9747131402631368,
+    "_tokens": 974
+   },
+   "liquid": {
+    "relevancy": 0.3919150517228356,
+    "fidelity": 0.935250939446071,
+    "numbers_in_source": 0.9800744622161789,
+    "table_cell_matches": 0.8967540724352944,
+    "_tokens": 920
+   },
+   "baseten": {
+    "relevancy": 0.1645164628965632,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1161
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.444,
+    "fidelity": 0.967,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.444,
+   "spread": 0.611
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table identifier, and page labels.",
+   "reason": "The full quoted row is readable and shows all five percentages in the reported order, with no directional comparison asserted."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) are not in the crop, so the mapping of each value to its named test set is not visible. The crop also does not show that the model is logistic regression on TF-IDF bigrams, beyond the row label 'LR-2gram (tf-idf)'.",
+   "reason": "The row label, the training set 'TRAIN + GPT3' and all five values (90.0%, 89.7%, 86.1%, 97.3%, 15.7%) appear in the stated order, and the finding makes no directional comparison."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F26",
+  "tier": "secondary",
+  "statement": "Logistic Regression on TF-IDF bigrams trained on TRAIN-CG achieved 73.3% accuracy on TEST, 0.0% on OOD-GPT3, 99.6% on OOD-REAL, 1.4% on TECG, and 0.6% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7437747813159629,
+    "fidelity": 0.986964905357157,
+    "numbers_in_source": 0.99732171082096,
+    "table_cell_matches": 0.9619667218846559,
+    "_tokens": 954
+   },
+   "liquid": {
+    "relevancy": 0.34098572758191464,
+    "fidelity": 0.9591368372936168,
+    "numbers_in_source": 0.9824118285034548,
+    "table_cell_matches": 0.9050075616367264,
+    "_tokens": 909
+   },
+   "baseten": {
+    "relevancy": 0.08509904500702024,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1146
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.39,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.924
+   },
+   "score": 0.39,
+   "spread": 0.659
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, table identifier, and page numbers are not shown.",
+   "reason": "The highlighted LR-2gram (tf-idf) row for TRAIN-CG contains all five reported percentages in the stated order, and the finding makes no additional comparison."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the metric being reported (accuracy) are not in the crop. The top edge of the row label 'LR-2gram' is also tight against the crop boundary.",
+   "reason": "The row values 73.3%, 0.0%, 99.6%, 1.4% and 0.6% are present, but with no header row visible, the crop cannot confirm which number belongs to which test set, and that mapping is the whole claim."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F27",
+  "tier": "secondary",
+  "statement": "Logistic Regression on TF-IDF unigrams and bigrams trained on TRAIN achieved 94.8% accuracy on TEST, 0.2% on OOD-GPT3, 97.8% on OOD-REAL, 94.6% on TECG, and 2.7% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7469645367641832,
+    "fidelity": 0.989896893159554,
+    "numbers_in_source": 0.9972972137490392,
+    "table_cell_matches": 0.9690143928180709,
+    "_tokens": 962
+   },
+   "liquid": {
+    "relevancy": 0.4057721919094347,
+    "fidelity": 0.9467668076801037,
+    "numbers_in_source": 0.9776872039250055,
+    "table_cell_matches": 0.8819879672337663,
+    "_tokens": 916
+   },
+   "baseten": {
+    "relevancy": 0.22270013882530884,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1157
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.458,
+    "fidelity": 0.97,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.915
+   },
+   "score": 0.458,
+   "spread": 0.524
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, table label, and page number are outside the crop.",
+   "reason": "The highlighted TRAIN row shows the quoted model label and all five percentages in the stated order, and the finding makes no additional directional claim."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) are not in the crop, so the mapping of each value to its dataset rests on the order of the columns. The blue shading on the OOD-GPT3, OOD-REAL and TEST-CC positions is consistent with that mapping. The crop also does not show the model's full caption or settings.",
+   "reason": "The row shows LR-(1,2)gram (tf-idf), TRAIN, and 94.8%, 0.2%, 97.8%, 94.6% and 2.7% in the stated order, and the finding makes no directional claim beyond these values."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F28",
+  "tier": "secondary",
+  "statement": "Logistic Regression on TF-IDF unigrams and bigrams trained on TRAIN + GPT3 achieved 95.1% accuracy on TEST, 83.3% on OOD-GPT3, 92.6% on OOD-REAL, 97.8% on TECG, and 5.9% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7121882031278842,
+    "fidelity": 0.9913709525088202,
+    "numbers_in_source": 0.9974084192161786,
+    "table_cell_matches": 0.9756455295898733,
+    "_tokens": 993
+   },
+   "liquid": {
+    "relevancy": 0.3358097129274652,
+    "fidelity": 0.9617702796708202,
+    "numbers_in_source": 0.9858308542900431,
+    "table_cell_matches": 0.9197608084040443,
+    "_tokens": 943
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1180
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.417,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.988,
+    "table_cell_matches": 0.933
+   },
+   "score": 0.417,
+   "spread": 0.51
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table identifier, and page numbers.",
+   "reason": "The full highlighted row matches the quoted model and training data labels and shows all five percentages in the stated order, with no additional comparative claim."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the metric (accuracy) are not in the crop.",
+   "reason": "The row label, training set and five values (95.1%, 83.3%, 92.6%, 97.8%, 5.9%) match the quote in the stated order. However, the crop has no header row, so it cannot confirm that each value belongs to the test set the finding assigns it, including the outlying 5.9% as TEST-CC; a crop that includes the table header is needed."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F29",
+  "tier": "secondary",
+  "statement": "Logistic Regression on TF-IDF unigrams and bigrams trained on TRAIN-CG achieved 83.3% accuracy on TEST, 0.2% on OOD-GPT3, 99.3% on OOD-REAL, 1.7% on TECG, and 0.3% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7302167936618705,
+    "fidelity": 0.9876889029098537,
+    "numbers_in_source": 0.9970444012066335,
+    "table_cell_matches": 0.9661531891887498,
+    "_tokens": 982
+   },
+   "liquid": {
+    "relevancy": 0.35409079025540113,
+    "fidelity": 0.9563301983467861,
+    "numbers_in_source": 0.9798474677826143,
+    "table_cell_matches": 0.9117396950757221,
+    "_tokens": 940
+   },
+   "baseten": {
+    "relevancy": 0.11920292202211755,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1175
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.401,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.915
+   },
+   "score": 0.401,
+   "spread": 0.611
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, the accuracy metric label, and the table and page identifiers are not visible.",
+   "reason": "The highlighted TRAIN-CG row matches the quote and shows all five percentages in the stated order, and the finding makes no additional directional claim."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the metric (accuracy); the model and training-set labels are visible.",
+   "reason": "The row shows 83.3%, 0.2%, 99.3%, 1.7% and 0.3% in that order for LR-(1,2)gram (tf-idf) on TRAIN-CG, but the crop has no header row, so it cannot confirm which test set each number belongs to or that the metric is accuracy."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F30",
+  "tier": "secondary",
+  "statement": "Random Forest on TF-IDF bigrams trained on TRAIN achieved 90.8% accuracy on TEST, 12.4% on OOD-GPT3, 76.8% on OOD-REAL, 99.3% on TECG, and 29.9% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7553045494910205,
+    "fidelity": 0.990717070753815,
+    "numbers_in_source": 0.9986920123437134,
+    "table_cell_matches": 0.9778388574817474,
+    "_tokens": 947
+   },
+   "liquid": {
+    "relevancy": 0.3056066035246619,
+    "fidelity": 0.9595874911224447,
+    "numbers_in_source": 0.983570997872853,
+    "table_cell_matches": 0.8819879672337663,
+    "_tokens": 891
+   },
+   "baseten": {
+    "relevancy": 0.24508501313237172,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9840936082881853,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1142
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.435,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.435,
+   "spread": 0.51
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F30.png",
+  "sol": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, table identifier, and page numbers are outside the crop.",
+   "reason": "The full RF-2gram (tf-idf) TRAIN row is visible and shows all five reported percentages in the quoted order, with no directional comparison claimed."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Sample size and model settings are not shown, and they are not needed for this judgment.",
+   "reason": "The row shows RF-2gram (tf-idf), TRAIN, 90.8%, 12.4%, 76.8%, 99.3% and 29.9%, but the column headers are cropped out. The crop therefore cannot confirm that the values belong to TEST, OOD-GPT3, OOD-REAL, TECG and TEST-CC in that order, which is what the finding claims."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F31",
+  "tier": "secondary",
+  "statement": "Random Forest on TF-IDF bigrams trained on TRAIN + GPT3 achieved 87.7% accuracy on TEST, 96.8% on OOD-GPT3, 54.6% on OOD-REAL, 99.9% on TECG, and 44.0% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.777513408823596,
+    "fidelity": 0.9753063532238312,
+    "numbers_in_source": 0.9964789481056895,
+    "table_cell_matches": 0.9811590706066242,
+    "_tokens": 991
+   },
+   "liquid": {
+    "relevancy": 0.3488210610003692,
+    "fidelity": 0.9654170786496598,
+    "numbers_in_source": 0.9848286672952424,
+    "table_cell_matches": 0.9239242260191751,
+    "_tokens": 929
+   },
+   "baseten": {
+    "relevancy": 0.11920292202211755,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1176
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.415,
+    "fidelity": 0.97,
+    "numbers_in_source": 0.988,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.415,
+   "spread": 0.658
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F31.png",
+  "sol": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table caption, and page labels.",
+   "reason": "The crop shows the complete quoted row, with all five percentages matching in order and no comparative claim beyond the reported accuracies."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) are not in the crop; the TEST-CC label and the evaluation set behind each number cannot be seen.",
+   "reason": "The row label, training set and five values (87.7, 96.8, 54.6, 99.9, 44.0) match in order, but the crop is cut off above the header row, so the finding's assignment of each number to a test set cannot be confirmed."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F32",
+  "tier": "secondary",
+  "statement": "Random Forest on TF-IDF bigrams trained on TRAIN-CG achieved 85.8% accuracy on TEST, 3.4% on OOD-GPT3, 88.8% on OOD-REAL, 44.1% on TECG, and 8.5% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7407522268400052,
+    "fidelity": 0.9892456888324227,
+    "numbers_in_source": 0.9983166736513314,
+    "table_cell_matches": 0.9726479926097523,
+    "_tokens": 963
+   },
+   "liquid": {
+    "relevancy": 0.37551533505200274,
+    "fidelity": 0.9744519142161884,
+    "numbers_in_source": 0.9895900728606801,
+    "table_cell_matches": 0.9135825025804057,
+    "_tokens": 915
+   },
+   "baseten": {
+    "relevancy": 0.2689414213699951,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1156
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.462,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.944
+   },
+   "score": 0.462,
+   "spread": 0.472
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F32.png",
+  "sol": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, accuracy metric label, table number, and page numbers are not visible.",
+   "reason": "The full quoted row is visible, and all five percentages match in the stated order."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) are not in the crop, so the mapping of each number to its dataset rests on the table's column order, which this crop does not show. The statement's description of the model as Random Forest on TF-IDF bigrams is also not visible, though the row label 'RF-2gram (tf-idf)' fits it.",
+   "reason": "The full row 'RF-2gram (tf-idf) TRAIN-CG 85.8% 3.4% 88.8% 44.1% 8.5%' is visible and matches the quote, and the five values appear in the stated order. The finding draws no comparison, so direction is not at issue."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F33",
+  "tier": "secondary",
+  "statement": "Random Forest on TF-IDF unigrams and bigrams trained on TRAIN achieved 95.4% accuracy on TEST, 22.4% on OOD-GPT3, 87.8% on OOD-REAL, 93.8% on TECG, and 9.1% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.77084218987022,
+    "fidelity": 0.9914258430855494,
+    "numbers_in_source": 0.9982251146116123,
+    "table_cell_matches": 0.9793944476960335,
+    "_tokens": 966
+   },
+   "liquid": {
+    "relevancy": 0.36741862886606375,
+    "fidelity": 0.9591368096407488,
+    "numbers_in_source": 0.9859914311082849,
+    "table_cell_matches": 0.9126654941503799,
+    "_tokens": 914
+   },
+   "baseten": {
+    "relevancy": 0.24508501313237172,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1161
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.461,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.924
+   },
+   "score": 0.461,
+   "spread": 0.526
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F33.png",
+  "sol": {
+   "id": "F33",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers and table caption are outside the crop.",
+   "reason": "The highlighted model and TRAIN labels match the quote, and all five percentages match in the stated order."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F33",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the 'accuracy' metric label are not in the crop, so the mapping of the five values to those datasets rests on the paper's table header. The top edge of the first text line is slightly clipped but still legible.",
+   "reason": "The row label RF-(1,2)gram (tf-idf), the TRAIN entry and the five percentages (95.4, 22.4, 87.8, 93.8, 9.1) all appear in the crop in the stated order, and the statement draws no comparison that the crop contradicts."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F34",
+  "tier": "secondary",
+  "statement": "Random Forest on TF-IDF unigrams and bigrams trained on TRAIN + GPT3 achieved 93.8% accuracy on TEST, 96.0% on OOD-GPT3, 66.6% on OOD-REAL, 100.0% on TECG, and 19.7% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7340968164906465,
+    "fidelity": 0.9902202253985818,
+    "numbers_in_source": 0.9977696544149502,
+    "table_cell_matches": 0.9712815119813025,
+    "_tokens": 1001
+   },
+   "liquid": {
+    "relevancy": 0.37822992461302524,
+    "fidelity": 0.9009573600284644,
+    "numbers_in_source": 0.9638396373080724,
+    "table_cell_matches": 0.8361587623035739,
+    "_tokens": 941
+   },
+   "baseten": {
+    "relevancy": 0.13296424019782924,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1188
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.415,
+    "fidelity": 0.958,
+    "numbers_in_source": 0.98,
+    "table_cell_matches": 0.891
+   },
+   "score": 0.415,
+   "spread": 0.601
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F34.png",
+  "sol": {
+   "id": "F34",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers and the table caption are outside the crop.",
+   "reason": "The highlighted row shows the stated model and training set and all five percentages in the quoted order, with no directional claim to contradict."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F34",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the metric name 'accuracy' are not in the crop; the expansion of 'RF' to Random Forest is also unseen.",
+   "reason": "The row text and all five values (93.8, 96.0, 66.6, 100.0, 19.7) match the quote in order, but the crop has no header row, so the assignment of each value to its dataset and to accuracy cannot be confirmed; the crop would need to include the table header."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F35",
+  "tier": "secondary",
+  "statement": "Random Forest on TF-IDF unigrams and bigrams trained on TRAIN-CG achieved 87.8% accuracy on TEST, 1.9% on OOD-GPT3, 96.8% on OOD-REAL, 43.8% on TECG, and 1.1% on TEST-CC.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7163093147993574,
+    "fidelity": 0.9881611295819551,
+    "numbers_in_source": 0.997681084186669,
+    "table_cell_matches": 0.9728600432229173,
+    "_tokens": 986
+   },
+   "liquid": {
+    "relevancy": 0.3974382952197232,
+    "fidelity": 0.9345473896976751,
+    "numbers_in_source": 0.9766559183312838,
+    "table_cell_matches": 0.8934987962820831,
+    "_tokens": 938
+   },
+   "baseten": {
+    "relevancy": 0.24508501313237172,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1179
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.453,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.453,
+   "spread": 0.471
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F35.png",
+  "sol": {
+   "id": "F35",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, table identifier, and page numbers.",
+   "reason": "The complete highlighted TRAIN-CG row matches the quote and shows all five percentages in the reported order, with no conflicting comparison."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F35",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (TEST, OOD-GPT3, OOD-REAL, TECG, TEST-CC) and the metric (accuracy) are not in the crop, so the mapping of each value to its dataset rests on the paper's table layout. The row label is slightly tight at the top edge but fully legible.",
+   "reason": "The highlighted row reads RF-(1,2)gram (tf-idf), TRAIN-CG, 87.8%, 1.9%, 96.8%, 43.8%, 1.1%, which matches the quote and the five values in the stated order, and the finding makes no comparison that the crop contradicts."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F36",
+  "tier": "secondary",
+  "statement": "LLMFE feature engineering across 100 real-fake paper pairs generated 884 candidate features, which agglomerative clustering at cosine distance threshold 0.05 consolidated into 83 final features.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5082830956720977,
+    "fidelity": 0.9060628176857757,
+    "numbers_in_source": 0.9911516078639587,
+    "_tokens": 697
+   },
+   "liquid": {
+    "relevancy": 0.3281194543862174,
+    "fidelity": 0.9189035406638009,
+    "numbers_in_source": 0.9826104510661325,
+    "_tokens": 619
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9579122720843811,
+    "_tokens": 847
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.386,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.977
+   },
+   "score": 0.386,
+   "spread": 0.187
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F36.png",
+  "sol": {
+   "id": "F36",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the pairs as real–fake papers, name the feature engineering method as LLMFE, or explicitly specify agglomerative clustering and cosine distance.",
+   "reason": "Both quoted spans are fully visible and confirm that 100 pairs yielded 884 candidate features and that a threshold of 0.05 reduced the set to 83 final features."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F36",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the clustering is agglomerative, that the distance is cosine, or that the 100 pairs are real-fake paper pairs. The visible text mentions only 'the average distance between clusters', and the sentence before it is cut off.",
+   "reason": "Both highlighted spans are fully visible and match the quotes; the crop shows 100 pairs giving 884 features and d_thres=0.05 giving a final set of 83 features, as the statement says."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F37",
+  "tier": "secondary",
+  "statement": "RoBERTa trained on TRAIN + GPT3 exhibits a high-recall bias toward predicting fake, achieving 75.0% accuracy on TEST-CC and 100.0% on fake-only sets (OOD-GPT3, TECG) while dropping to 65.7% on TEST and 29.1% on OOD-REAL.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9401340108275004,
+    "fidelity": 0.81704589823818,
+    "numbers_in_source": 0.969923263687455,
+    "table_cell_matches": 0.9063884519520411,
+    "_tokens": 975
+   },
+   "liquid": {
+    "relevancy": 0.4481681172252614,
+    "fidelity": 0.8571425648699541,
+    "numbers_in_source": 0.9687273145819647,
+    "table_cell_matches": 0.8056276941386802,
+    "_tokens": 914
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1171
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.741,
+    "fidelity": 0.866,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.86
+   },
+   "score": 0.741,
+   "spread": 0.492
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F37.png",
+  "sol": {
+   "id": "F37",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the TRAIN + GPT3 training configuration, explicitly label the 75% result as TEST-CC, or show the Table 3 values for OOD-GPT3 (100.0%), TECG (100.0%), TEST (65.7%), and OOD-REAL (29.1%).",
+   "reason": "The full highlighted quote matches, reports 75% accuracy, and attributes the higher accuracy on fake-only datasets to a high-recall bias."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F37",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the 75% is on TEST-CC, because the dataset name is cut off above the quote. It also does not show the training set (TRAIN + GPT3) or the figures of 100.0% (OOD-GPT3, TECG), 65.7% (TEST) and 29.1% (OOD-REAL), which presumably come from a results table. The text only says 'comparatively high' for the fake-only sets, not 100%.",
+   "reason": "The highlighted quote is complete and matches, the 75% figure is shown, and the text supports the direction: a high-recall bias gives higher accuracy on fake-only datasets and lower accuracy on datasets that also contain real papers."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F38",
+  "tier": "tertiary",
+  "statement": "The benchmark dataset contains 33k scientific papers totaling 28.5M tokens, comprising 16k real arXiv papers (16.6M tokens), 13k fake papers from SCIgen, GPT-2, Galactica, ChatGPT, and GPT-3 (8.4M tokens), and 4k co-created ChatGPT-paraphrased papers (3.5M tokens).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4549900152960942,
+    "fidelity": 0.9751034019110153,
+    "numbers_in_source": 0.9932177269122792,
+    "table_cell_matches": 0.9861859523942802,
+    "_tokens": 965
+   },
+   "liquid": {
+    "relevancy": 0.43108313535014564,
+    "fidelity": 0.9455894929648566,
+    "numbers_in_source": 0.9800744691053433,
+    "table_cell_matches": 0.9606934214760604,
+    "_tokens": 889
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1127
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.462,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.954
+   },
+   "score": 0.462,
+   "spread": 0.071
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F38.png",
+  "sol": {
+   "id": "F38",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify arXiv as the source of the real papers, name the five generators, or identify ChatGPT as the paraphrasing tool.",
+   "reason": "All four quoted rows are visible, and the paper and token counts match the stated breakdown and totals."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F38",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers are not in the crop, so it does not show that the second column is paper count and the third is tokens. The crop also does not show that the real papers are from arXiv, or which generators (SCIgen, GPT-2, Galactica, ChatGPT, GPT-3) produced the fake papers. The row labels only say 'extraction', 'generators' and 'paraphrased', and the ChatGPT attribution for the co-created papers is not shown either.",
+   "reason": "All four rows are fully visible and match the quote. The values 16k/16.6M, 13k/8.4M, 4k/3.5M and 33k/28.5M agree with the statement and sum correctly (16+13+4=33; 16.6+8.4+3.5=28.5)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F39",
+  "tier": "tertiary",
+  "statement": "Flesch–Kincaid Grade Level and Gunning Fog readability distributions show that machine-generated papers are representative of real papers, with a slight increase in writing sophistication from SCIgen and GPT-2 to ChatGPT and GPT-3 and Galactica as the median.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6646244966837379,
+    "fidelity": 0.9322685510781549,
+    "numbers_in_source": 0.8910654137743501,
+    "_tokens": 550
+   },
+   "liquid": {
+    "relevancy": 0.29588324921805725,
+    "fidelity": 0.8707216268759937,
+    "numbers_in_source": 0.8439240727150361,
+    "_tokens": 508
+   },
+   "baseten": {
+    "relevancy": 0.1645164628965632,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.679178699175393,
+    "_tokens": 691
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.375,
+    "fidelity": 0.917,
+    "numbers_in_source": 0.805
+   },
+   "score": 0.375,
+   "spread": 0.5
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F39.png",
+  "sol": {
+   "id": "F39",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The names of the readability metrics (Flesch–Kincaid Grade Level and Gunning Fog) and their distributions.",
+   "reason": "The full highlighted quote matches and supports the comparison with real papers, the slight increase in writing sophistication across the named generators, and Galactica’s median position."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F39",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The names of the specific readability metrics (Flesch–Kincaid Grade Level and Gunning Fog) and the underlying distributions or figure are not in the crop; only the preceding fragment 'sures the readability of the papers' appears.",
+   "reason": "The highlighted sentence is fully shown and matches the quote, and it supports the claims that machine-generated papers are representative of real papers, that writing sophistication rises slightly from SCIgen and GPT-2 to ChatGPT and GPT-3, and that Galactica is the median."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F40",
+  "tier": "tertiary",
+  "statement": "Machine-generated abstract, introduction, and conclusion sections are on average shorter and less varied in token length than real paper sections across generators, except GPT-2 abstracts and conclusions which are slightly longer than real ones on average.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5228279565320318,
+    "fidelity": 0.9617858845599736,
+    "numbers_in_source": 0.942457866468379,
+    "_tokens": 543
+   },
+   "liquid": {
+    "relevancy": 0.19801821895727212,
+    "fidelity": 0.7344377544083374,
+    "numbers_in_source": 0.8145189406340985,
+    "_tokens": 494
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.8354835371034369,
+    "_tokens": 687
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.308,
+    "fidelity": 0.854,
+    "numbers_in_source": 0.864
+   },
+   "score": 0.308,
+   "spread": 0.325
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F40.png",
+  "sol": {
+   "id": "F40",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": false,
+   "overall": "fail",
+   "unseen": "The crop does not specify tokens as the unit of length or explicitly name introductions.",
+   "reason": "The quote supports the average-length comparison and the GPT-2 exceptions, but reports less length variation for most generators, not across all generators as the finding implies."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "id": "F41",
+  "tier": "tertiary",
+  "statement": "When paraphrasing real paper sections to create co-created papers, ChatGPT produced abstracts of roughly the same length as originals but often significantly shorter introductions and conclusions despite prompts requesting similar length or exact word count.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.45570737183950305,
+    "fidelity": 0.9338585066100336,
+    "numbers_in_source": 0.8313612329369943,
+    "_tokens": 565
+   },
+   "liquid": {
+    "relevancy": 0.20171539667111008,
+    "fidelity": 0.851386622595885,
+    "numbers_in_source": 0.8439240262488692,
+    "_tokens": 515
+   },
+   "baseten": {
+    "relevancy": 0.18242552380635632,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.7310585786300049,
+    "_tokens": 699
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.28,
+    "fidelity": 0.919,
+    "numbers_in_source": 0.802
+   },
+   "score": 0.28,
+   "spread": 0.273
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/crops/F41.png",
+  "sol": {
+   "id": "F41",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The use of real paper sections to create co-created papers and the specific prompts requesting similar length or an exact word count.",
+   "reason": "The full highlighted quote matches and reports that paraphrased abstracts were roughly as long as the originals, while paraphrased introductions and conclusions were often significantly shorter."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F41",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the paraphrased sections were used to create co-created papers, and the exact prompt wording (similar length or exact word count), are not shown in the crop.",
+   "reason": "The highlighted text is the complete quote and says paraphrased abstracts were about as long as the originals while introductions and conclusions were often significantly shorter, which matches the finding's direction."
+  },
+  "final": "pass"
+ }
+]

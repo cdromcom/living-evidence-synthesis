@@ -1,0 +1,32 @@
+[
+ {
+  "label": "Table 10",
+  "page": 32,
+  "caption": "LLM vs manual (ground truth) error identification.",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table10.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Table 10",
+  "reason": "The image starts with the caption 'Table 10: LLM vs manual (ground truth) error identification' and a precision/recall/F1/support table for Not Identified/Identified, which fits the caption. The rest of the crop is neighbouring content."
+ },
+ {
+  "label": "Table 11",
+  "page": 32,
+  "caption": "LLM OR Levenshtein vs manual (ground truth) error identification.",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table11.png",
+  "embedding_votes": 1,
+  "verdict": "does not match",
+  "best_label": "Table 10",
+  "reason": "The crop begins with the Table 11 caption, but no Table 11 data is visible below it. The text that follows is the Inter-Annotator Agreement section, Table 12 and an error distribution table. The precision/recall table is not here, so the image only shows the caption line and does not show the table."
+ },
+ {
+  "label": "Table 18",
+  "page": 35,
+  "caption": "Section combination distribution of Gemini 2.5 Pro-generated errors after each benchmark con- struction step. The percentages indicate how many errors remain at each step, expressed as a proportion of the errors from the previous stage in the pipeline.",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/caption_crops/table18.png",
+  "embedding_votes": 1,
+  "verdict": "does not match",
+  "best_label": "Table 19",
+  "reason": "The caption says Gemini 2.5 Pro-generated errors, but the table header reads 'GPT 5'. The data is sections (Methods, Exp/Results, etc.), so it is a section-combination table for GPT 5, which fits Table 19."
+ }
+]

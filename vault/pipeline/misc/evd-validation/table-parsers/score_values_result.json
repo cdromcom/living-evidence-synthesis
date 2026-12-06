@@ -1,0 +1,1641 @@
+{
+ "n": 463,
+ "found": 232,
+ "by_paper": {
+  "Sarol": {
+   "found": 1,
+   "n": 96
+  },
+  "Bougie": {
+   "found": 107,
+   "n": 205
+  },
+  "Tyser": {
+   "found": 6,
+   "n": 44
+  },
+  "Woelfle": {
+   "found": 118,
+   "n": 118
+  }
+ },
+ "missing": [
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 2",
+   "row": "Fine-tuned BERT model",
+   "value": "0.97"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 2",
+   "row": "Fine-tuned BERT model",
+   "value": "0.90"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 2",
+   "row": "Fine-tuned BERT model",
+   "value": "0.93"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 2",
+   "row": "Baseline (citance)",
+   "value": "0.90"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 2",
+   "row": "Baseline (citance)",
+   "value": "0.94"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 2",
+   "row": "Baseline (citance)",
+   "value": "0.94"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@1",
+   "value": "0.09"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@5",
+   "value": "0.28"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@10",
+   "value": "0.40"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@20",
+   "value": "0.53"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "MRR",
+   "value": "0.32"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Title+abstract",
+   "value": "0.56"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Title+abstract",
+   "value": "0.43"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Title+abstract / ACC",
+   "value": "0.69"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Title+abstract / N_ACC",
+   "value": "0.38"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Title+abstract / IRR",
+   "value": "0.20"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 5 sentences",
+   "value": "5"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 5 sentences",
+   "value": "0.58"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 5 sentences",
+   "value": "0.50"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 5 sentences / ACC",
+   "value": "0.69"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 5 sentences / N_ACC",
+   "value": "0.43"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 5 sentences / IRR",
+   "value": "0.37"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 10 sentences",
+   "value": "10"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 10 sentences",
+   "value": "0.56"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 10 sentences",
+   "value": "0.48"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 10 sentences / ACC",
+   "value": "0.67"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 10 sentences / N_ACC",
+   "value": "0.41"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 10 sentences / IRR",
+   "value": "0.36"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences",
+   "value": "20"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences",
+   "value": "0.59"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences",
+   "value": "0.52"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences / ACC",
+   "value": "0.69"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences / N_ACC",
+   "value": "0.43"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences / IRR",
+   "value": "0.42"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences + annotated evidence",
+   "value": "20"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences + annotated evidence",
+   "value": "0.58"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences + annotated evidence",
+   "value": "0.50"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences + annotated evidence / ACC",
+   "value": "0.69"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences + annotated evidence / N_ACC",
+   "value": "0.43"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Top 20 sentences + annotated evidence / IRR",
+   "value": "0.38"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Footnote",
+   "value": "5"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-3.5-turbo",
+   "value": "0.57"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-3.5-turbo",
+   "value": "0.38"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-3.5-turbo / ACC",
+   "value": "0.73"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-3.5-turbo / N_ACC",
+   "value": "0.05"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-3.5-turbo / IRR",
+   "value": "0.34"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Footnote",
+   "value": "5"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-4",
+   "value": "0.65"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-4",
+   "value": "0.45"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-4 / ACC",
+   "value": "0.80"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-4 / N_ACC",
+   "value": "0.09"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "GPT-4 / IRR",
+   "value": "0.48"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@1",
+   "value": "0.09"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@5",
+   "value": "0.29"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@10",
+   "value": "0.41"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@20",
+   "value": "0.54"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "MRR",
+   "value": "0.31"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@1",
+   "value": "0.10"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@5",
+   "value": "0.31"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@10",
+   "value": "0.44"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "Recall@20",
+   "value": "0.55"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 3",
+   "row": "MRR",
+   "value": "0.33"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold evidence)",
+   "value": "0.73"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold evidence)",
+   "value": "0.75"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold evidence) / ACC",
+   "value": "0.79"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold evidence) / N_ACC",
+   "value": "0.52"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold evidence) / IRR",
+   "value": "0.93"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold citation + gold evidence)",
+   "value": "0.75"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold citation + gold evidence)",
+   "value": "0.78"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold citation + gold evidence) / ACC",
+   "value": "0.80"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold citation + gold evidence) / N_ACC",
+   "value": "0.57"
+  },
+  {
+   "paper": "Sarol",
+   "page": 6,
+   "table": "Table 4",
+   "row": "Oracle (gold citation + gold evidence) / IRR",
+   "value": "0.96"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "Total",
+   "value": "3063"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "ACCURATE",
+   "value": "1863"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "ACCURATE",
+   "value": "60.82"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "Total errors",
+   "value": "1200"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "Total errors",
+   "value": "39.18"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "MAJOR",
+   "value": "552"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "MAJOR",
+   "value": "18.02"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "CONTRADICT",
+   "value": "92"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "CONTRADICT",
+   "value": "3.00"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "NOT_SUBSTANTIATE",
+   "value": "243"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "NOT_SUBSTANTIATE",
+   "value": "7.93"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "IRRELEVANT",
+   "value": "217"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "IRRELEVANT",
+   "value": "7.08"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "MINOR",
+   "value": "648"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "MINOR",
+   "value": "21.16"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "MISQUOTE",
+   "value": "38"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "MISQUOTE",
+   "value": "1.24"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "OVERSIMPLIFY",
+   "value": "111"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "OVERSIMPLIFY",
+   "value": "3.62"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "INDIRECT",
+   "value": "82"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "INDIRECT",
+   "value": "2.68"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "ETIQUETTE",
+   "value": "417"
+  },
+  {
+   "paper": "Sarol",
+   "page": 5,
+   "table": "Table 1",
+   "row": "ETIQUETTE",
+   "value": "13.61"
+  },
+  {
+   "paper": "Bougie",
+   "page": 10,
+   "table": "Table 1",
+   "row": "1 GAR",
+   "value": "0.684"
+  },
+  {
+   "paper": "Bougie",
+   "page": 10,
+   "table": "Table 1",
+   "row": "2 Human",
+   "value": "0.523"
+  },
+  {
+   "paper": "Bougie",
+   "page": 10,
+   "table": "Table 1",
+   "row": "3 AI-Scientist",
+   "value": "0.242"
+  },
+  {
+   "paper": "Bougie",
+   "page": 10,
+   "table": "Table 1",
+   "row": "4 ReviewerGPT",
+   "value": "0.000"
+  },
+  {
+   "paper": "Bougie",
+   "page": 10,
+   "table": "Table 1",
+   "row": "5 AI-Review",
+   "value": "-0.365"
+  },
+  {
+   "paper": "Bougie",
+   "page": 10,
+   "table": "Table 1",
+   "row": "6 OpenReviewer",
+   "value": "-0.632"
+  },
+  {
+   "paper": "Bougie",
+   "page": 11,
+   "table": "Table 2",
+   "row": "2 Human",
+   "value": "0.112"
+  },
+  {
+   "paper": "Bougie",
+   "page": 11,
+   "table": "Table 2",
+   "row": "3 AI-Scientist",
+   "value": "0.000"
+  },
+  {
+   "paper": "Bougie",
+   "page": 11,
+   "table": "Table 2",
+   "row": "4 AI-Review",
+   "value": "-0.245"
+  },
+  {
+   "paper": "Bougie",
+   "page": 11,
+   "table": "Table 2",
+   "row": "5 ReviewerGPT",
+   "value": "-0.764"
+  },
+  {
+   "paper": "Bougie",
+   "page": 11,
+   "table": "Table 2",
+   "row": "6 OpenReviewer",
+   "value": "-1.461"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Human*",
+   "value": "0.49"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Review",
+   "value": "0.59\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Review",
+   "value": "0.49\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Scientist",
+   "value": "0.58\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Scientist",
+   "value": "0.51\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "ReviewerGPT",
+   "value": "0.41\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "ReviewerGPT",
+   "value": "0.40\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "OpenReviewer",
+   "value": "0.39\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "OpenReviewer",
+   "value": "0.39\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Random Decision",
+   "value": "0.50"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Random Decision",
+   "value": "0.33"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Always Reject",
+   "value": "0.50"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Human*",
+   "value": "0.49"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Scientist",
+   "value": "0.65\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Scientist",
+   "value": "0.57\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Review",
+   "value": "0.55\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "ReviewerGPT",
+   "value": "0.54\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "ReviewerGPT",
+   "value": "0.52\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "OpenReviewer",
+   "value": "0.49\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "OpenReviewer",
+   "value": "0.47\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Random Decision",
+   "value": "0.50"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Random Decision",
+   "value": "0.38"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Always Reject",
+   "value": "0.50"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Human*",
+   "value": "0.49"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Scientist",
+   "value": "0.63\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Scientist",
+   "value": "0.55\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "AI-Review",
+   "value": "0.53\u00b10.07"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "ReviewerGPT",
+   "value": "0.55\u00b10.07"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "ReviewerGPT",
+   "value": "0.51\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "OpenReviewer",
+   "value": "0.50\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "OpenReviewer",
+   "value": "0.45\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Random Decision",
+   "value": "0.50"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Random Decision",
+   "value": "0.40"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 3",
+   "row": "Always Reject",
+   "value": "0.50"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (NN selected)",
+   "value": "0.63\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (NN selected)",
+   "value": "0.74\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (NN selected)",
+   "value": "0.74\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (random persona)",
+   "value": "0.59\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (random persona)",
+   "value": "0.63\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (random persona)",
+   "value": "0.65\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (w/o memory)",
+   "value": "0.59\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (w/o memory)",
+   "value": "0.54\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (w/o memory)",
+   "value": "0.65\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (w/o memory)",
+   "value": "0.58\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR> (w/o memory)",
+   "value": "0.54\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR (w/o memory)",
+   "value": "0.54\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR (w/o memory)",
+   "value": "0.54\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR (w/o memory)",
+   "value": "0.53\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 12,
+   "table": "Table 4",
+   "row": "GAR (w/o memory)",
+   "value": "0.52\u00b10.06"
+  },
+  {
+   "paper": "Bougie",
+   "page": 14,
+   "table": "Table 6",
+   "row": "Expert Reviewers>",
+   "value": "0.63\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 14,
+   "table": "Table 6",
+   "row": "Intermediate Reviewers>",
+   "value": "0.59\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 14,
+   "table": "Table 6",
+   "row": "Novice Reviewers>",
+   "value": "0.59\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 14,
+   "table": "Table 6",
+   "row": "Novice Reviewers>",
+   "value": "0.56\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 14,
+   "table": "Table 6",
+   "row": "Novice Reviewers>",
+   "value": "0.63\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 14,
+   "table": "Table 6",
+   "row": "Novice Reviewers>",
+   "value": "0.58\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "AI-Review",
+   "value": "3.30\u00b10.09"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "AI-Review",
+   "value": "3.42\u00b10.11"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "AI-Review",
+   "value": "3.38\u00b10.08"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "AI-Scientist",
+   "value": "3.34\u00b10.09"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "AI-Scientist",
+   "value": "3.39\u00b10.11"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "AI-Scientist",
+   "value": "3.38\u00b10.08"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "ReviewerGPT",
+   "value": "3.26\u00b10.13"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "ReviewerGPT",
+   "value": "3.25\u00b10.14"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "ReviewerGPT",
+   "value": "3.29\u00b10.15"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "OpenReviewer",
+   "value": "2.45\u00b10.10"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "OpenReviewer",
+   "value": "2.43\u00b10.09"
+  },
+  {
+   "paper": "Bougie",
+   "page": 15,
+   "table": "Table 7",
+   "row": "OpenReviewer",
+   "value": "2.43\u00b10.09"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "GPT-4o",
+   "value": "3.91\u00b10.10"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "GPT-4o",
+   "value": "4.08\u00b10.10"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "GPT-4o",
+   "value": "4.11\u00b10.10"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Llama-3.1 (70b)",
+   "value": "3.66\u00b10.09"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Llama-3.1 (70b)",
+   "value": "3.63\u00b10.10"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Llama-3.1 (70b)",
+   "value": "3.73\u00b10.07"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Mistral-7b Instruct",
+   "value": "3.59\u00b10.08"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Mistral-7b Instruct",
+   "value": "3.67\u00b10.10"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Mistral-7b Instruct",
+   "value": "3.68\u00b10.11"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Llama-3.1 (8b)",
+   "value": "3.33\u00b10.08"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Llama-3.1 (8b)",
+   "value": "3.64\u00b10.11"
+  },
+  {
+   "paper": "Bougie",
+   "page": 16,
+   "table": "Table 8",
+   "row": "Llama-3.1 (8b)",
+   "value": "3.64\u00b10.12"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "GPT-4o",
+   "value": "0.73\u00b10.03"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "GPT-4o",
+   "value": "0.75\u00b10.03"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "GPT-4o",
+   "value": "0.72\u00b10.03"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "GPT-4o",
+   "value": "0.74\u00b10.03"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "GPT-4o",
+   "value": "0.73\u00b10.03"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "Llama-3.1 (70b)>",
+   "value": "0.65\u00b10.04"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "Llama-3.1 (8b)>",
+   "value": "0.59\u00b10.05"
+  },
+  {
+   "paper": "Bougie",
+   "page": 17,
+   "table": "Table 9",
+   "row": "Llama-3.1 (8b)>",
+   "value": "0.63\u00b10.05"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 1",
+   "row": "1 GPT-4 Turbo (April 9, 2024)",
+   "value": "0.558"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 1",
+   "row": "2 Human",
+   "value": "0.501"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 1",
+   "row": "3 Command R+",
+   "value": "0.277"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 1",
+   "row": "4 Claude 3 Opus",
+   "value": "0.000"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 1",
+   "row": "5 Gemini Pro (Bard)",
+   "value": "-0.522"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 2",
+   "row": "1 GPT-4 Turbo (April 9, 2024)",
+   "value": "0.179"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 2",
+   "row": "2 Human",
+   "value": "0.119"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 2",
+   "row": "3 Claude 3 Opus",
+   "value": "0.000"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 2",
+   "row": "4 Gemini Pro (Bard)",
+   "value": "-0.819"
+  },
+  {
+   "paper": "Tyser",
+   "page": 5,
+   "table": "Table 2",
+   "row": "5 Command R+",
+   "value": "-1.267"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "4.80"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "0.39"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "4.76"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "0.51"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "4.27"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "0.65"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "4.65"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review explain the score?",
+   "value": "0.52"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "4.79"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "0.71"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "4.66"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "0.51"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "4.27"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "0.45"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "4.14"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "How well does the review guide the authors to improve the paper?",
+   "value": "0.50"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "4.68"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "0.82"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "4.53"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "0.79"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "4.97"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "0.16"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "4.95"
+  },
+  {
+   "paper": "Tyser",
+   "page": 14,
+   "table": "Table 5",
+   "row": "Does the review contain content specific to the paper?",
+   "value": "0.22"
+  },
+  {
+   "paper": "Tyser",
+   "page": 10,
+   "table": "Table 3",
+   "row": "ICLR 2024",
+   "value": "7404"
+  },
+  {
+   "paper": "Tyser",
+   "page": 10,
+   "table": "Table 3",
+   "row": "ICLR 2023",
+   "value": "4955"
+  },
+  {
+   "paper": "Tyser",
+   "page": 10,
+   "table": "Table 3",
+   "row": "NeurIPS 2023",
+   "value": "12345"
+  },
+  {
+   "paper": "Tyser",
+   "page": 10,
+   "table": "Table 3",
+   "row": "NeurIPS 2022",
+   "value": "10411"
+  }
+ ]
+}

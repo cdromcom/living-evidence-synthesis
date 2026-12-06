@@ -1,0 +1,22 @@
+[
+ {
+  "label": "Figure 2",
+  "page": 3,
+  "caption": "Statistics of PaperAudit-Dataset. (a) Distribution of research areas covered in PaperAudit-Dataset. (b) Distribution of input token lengths per paper, estimated under the GPT-5 default configuration. (c) Distribution of injected error density, measured as errors per 10K tokens, computed from GPT-5-generated corrupted papers.",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure2.png",
+  "embedding_votes": 1,
+  "verdict": "matches",
+  "best_label": "Figure 2",
+  "reason": "The lower half of the image shows three panels (a) Research Area Distribution, (b) Input Token Length per Paper, (c) Error Density per 10K Tokens. These match the caption's three parts. The crop also includes Figure 1 above, but Figure 2 is fully present."
+ },
+ {
+  "label": "Table 13",
+  "page": 22,
+  "caption": "Reward-weight sensitivity for Qwen3-1.7B SFT+RL (%). Best performance in each evaluation column is bolded.",
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/table13.png",
+  "embedding_votes": 1,
+  "verdict": "does not match",
+  "best_label": "Table 14",
+  "reason": "The table shown is a training instance on Reference Fabrication Detection with an input excerpt, output JSON and matching score. It is not a reward-weight sensitivity table with bolded best columns. That content fits Table 14's caption, which sits directly beneath it. The Table 13 caption sits above it but no reward-weight table appears."
+ }
+]

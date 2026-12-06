@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Figure 1. Study overview and methodological pipeline",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/caption_crops/figure1.png",
+   "page": 3,
+   "body": "Figure 1: Figure 1. Study overview and methodological pipeline",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Figure 2. Format-level macro metrics with 95% CI (Suda et al. dataset, n=10 SRs). Dot plots display mean accuracy, sensitivity, and specificity with 95% confidence intervals for five checklist input formats evaluated on ten sys- tematic reviews from the Suda et al. dataset. Each data point represents the mean performance metric across all ten large language models for a given for- mat.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/caption_crops/figure2.png",
+   "page": 6,
+   "body": "Figure 2: Figure 2. Format-level macro metrics with 95% CI (Suda et al. dataset, n=10 SRs). Dot plots display mean accuracy, sensitivity, and specificity with 95% confidence intervals for five checklist input formats evaluated on ten sys- tematic reviews from the Suda et al. dataset. Each data point represents the mean performance metric across all ten large language models for a given for- mat.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Figure 3. Model-level macro metrics (Markdown input; values shown)",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/caption_crops/figure3.png",
+   "page": 7,
+   "body": "Figure 3: Figure 3. Model-level macro metrics (Markdown input; values shown)",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Figure 4. Validation-phase model-level metrics with 95% CI (Mark- down input, Tsuge et al. dataset, n=10). Dot plots show mean accuracy, sen- sitivity, and specificity with 95% confidence intervals (horizontal error bars) for twelve large language models evaluated on ten systematic reviews from the Tsuge et al. dataset using Markdown checklist format. Performance patterns observed in format and model comparison phase were confirmed in this inde- pendent validation cohort.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/caption_crops/figure4.png",
+   "page": 10,
+   "body": "Figure 4: Figure 4. Validation-phase model-level metrics with 95% CI (Mark- down input, Tsuge et al. dataset, n=10). Dot plots show mean accuracy, sen- sitivity, and specificity with 95% confidence intervals (horizontal error bars) for twelve large language models evaluated on ten systematic reviews from the Tsuge et al. dataset using Markdown checklist format. Performance patterns observed in format and model comparison phase were confirmed in this inde- pendent validation cohort.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 4,
+  "tested": 4,
+  "matches": 3,
+  "flagged": [
+   "Figure 1"
+  ],
+  "no_crop": []
+ }
+}

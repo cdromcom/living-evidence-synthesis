@@ -1,0 +1,1650 @@
+[
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for overall risk of bias, with a weighted kappa of 0.17 (95% CI: 0.02 to 0.32).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9851176689615527,
+    "fidelity": 0.9122287641569249,
+    "numbers_in_source": 0.9815535670900821,
+    "table_cell_matches": 0.8982393909114472,
+    "_tokens": 818
+   },
+   "liquid": {
+    "relevancy": 0.9479200511294898,
+    "fidelity": 0.8264341210812126,
+    "numbers_in_source": 0.9755781495049691,
+    "table_cell_matches": 0.9604745961112201,
+    "_tokens": 717
+   },
+   "baseten": {
+    "relevancy": 0.9982992775885648,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 985
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.904,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.892
+   },
+   "score": 0.892,
+   "spread": 0.148
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the model as ChatGPT-4, the reviewers as Cochrane reviewers, or the agreement statistic as weighted kappa.",
+   "reason": "The highlighted text assigns 0.17 (95% CI: 0.02 to 0.32) to the optimized prompt, supporting the finding of slight agreement for overall risk of bias."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for overall risk of bias, with a weighted kappa of 0.11 (95% CI: -0.04 to 0.27).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9927187402368534,
+    "fidelity": 0.9607023827435456,
+    "numbers_in_source": 0.9952966325140858,
+    "table_cell_matches": 0.9370023741725693,
+    "_tokens": 815
+   },
+   "liquid": {
+    "relevancy": 0.933118962856365,
+    "fidelity": 0.8056275836554507,
+    "numbers_in_source": 0.9738699895419206,
+    "table_cell_matches": 0.9239242260191751,
+    "_tokens": 716
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 985
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.913,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.904
+   },
+   "score": 0.904,
+   "spread": 0.168
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The ChatGPT-4 model name, the reviewers’ Cochrane affiliation, and the weighted-kappa label are not visible.",
+   "reason": "The highlighted text explicitly assigns 0.11 (95% CI: −0.04 to 0.27) to the minimal prompt for overall risk of bias, and the point estimate supports the description of slight agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for overall risk of bias, with a weighted kappa of 0.16 (95% CI: 0.01 to 0.3).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9923368380944458,
+    "fidelity": 0.9490763289956209,
+    "numbers_in_source": 0.994633009208665,
+    "table_cell_matches": 0.9481813891609439,
+    "_tokens": 802
+   },
+   "liquid": {
+    "relevancy": 0.9665563954376202,
+    "fidelity": 0.8361588106327521,
+    "numbers_in_source": 0.9763909012544021,
+    "table_cell_matches": 0.9098614968309737,
+    "_tokens": 708
+   },
+   "baseten": {
+    "relevancy": 0.9990889488055994,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 964
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.986,
+    "fidelity": 0.916,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.908
+   },
+   "score": 0.908,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the model as GPT-4, the reviewers as Cochrane reviewers, or the agreement statistic as weighted kappa.",
+   "reason": "The highlighted results explicitly attribute an overall risk-of-bias agreement estimate of 0.16 (95% CI: 0.01 to 0.30) to the maximal prompt, consistent with slight agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the optimized prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to randomization, with a weighted kappa of 0.24 (95% CI: 0.02 to 0.47).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9908086079173356,
+    "fidelity": 0.9069140602140816,
+    "numbers_in_source": 0.9884550047375211,
+    "table_cell_matches": 0.978971597860641,
+    "_tokens": 755
+   },
+   "liquid": {
+    "relevancy": 0.9239242012232511,
+    "fidelity": 0.7344376856035179,
+    "numbers_in_source": 0.968375190682821,
+    "table_cell_matches": 0.9263262110422054,
+    "_tokens": 663
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 915
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.849,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.849,
+   "spread": 0.172
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (including the optimized-prompt label), model and comparator identities, and the confidence level.",
+   "reason": "The full quoted row is visible and matches, and its first estimate of 0.24 with bounds of 0.02 to 0.47 supports the description of fair agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to randomization, with a weighted kappa of 0.09 (95% CI: -0.16 to 0.33).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9941656925040477,
+    "fidelity": 0.9522250967155103,
+    "numbers_in_source": 0.9816437190683267,
+    "table_cell_matches": 0.9761690868502658,
+    "_tokens": 752
+   },
+   "liquid": {
+    "relevancy": 0.9197608084040443,
+    "fidelity": 0.8247696215399232,
+    "numbers_in_source": 0.9714106646234706,
+    "table_cell_matches": 0.9126654941503798,
+    "_tokens": 662
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 915
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.918,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.927
+   },
+   "score": 0.918,
+   "spread": 0.152
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the minimal prompt, the ChatGPT-4 and Cochrane reviewer labels, and the headers identifying weighted kappa and the 95% confidence interval.",
+   "reason": "The complete highlighted row matches the quote and shows 0.09 (−0.16, 0.33) in the middle column, consistent with a slight positive point estimate and a confidence interval that includes zero."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to randomization, with a weighted kappa of 0.09 (95% CI: -0.15 to 0.34).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9910830470370738,
+    "fidelity": 0.9437010612506465,
+    "numbers_in_source": 0.9216380563574055,
+    "table_cell_matches": 0.9340836396766908,
+    "_tokens": 755
+   },
+   "liquid": {
+    "relevancy": 0.9393263817443065,
+    "fidelity": 0.8313523580233497,
+    "numbers_in_source": 0.9714106744207243,
+    "table_cell_matches": 0.9222832153518835,
+    "_tokens": 662
+   },
+   "baseten": {
+    "relevancy": 0.9986749775827868,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 915
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.909,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.903
+   },
+   "score": 0.903,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the maximal prompt, the ChatGPT-4 model, the Cochrane reviewer comparator, and the labels identifying the statistic as weighted kappa and the interval as a 95% confidence interval.",
+   "reason": "The full quoted row is visible and matches, and its rightmost entry is 0.09 (-0.15, 0.34), consistent with slight agreement based on the point estimate."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to deviations from the intended intervention, with a weighted kappa of 0.11 (95% CI: -0.11 to 0.33), the lowest among domains for that prompt.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9943248339581772,
+    "fidelity": 0.9785108423056108,
+    "numbers_in_source": 0.9512420171283793,
+    "table_cell_matches": 0.9625784838090697,
+    "_tokens": 875
+   },
+   "liquid": {
+    "relevancy": 0.9412729760463283,
+    "fidelity": 0.8795602432691022,
+    "numbers_in_source": 0.9700981429252943,
+    "table_cell_matches": 0.8843731882883168,
+    "_tokens": 773
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1042
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.939,
+    "numbers_in_source": 0.951,
+    "table_cell_matches": 0.9
+   },
+   "score": 0.9,
+   "spread": 0.111
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify ChatGPT-4 or the Cochrane systematic reviewers, label the statistic as weighted kappa, or show the table column headers.",
+   "reason": "The highlighted prose and table row agree on the estimate of 0.11 (95% CI: −0.11 to 0.33), and the prose explicitly identifies deviations from the intended intervention as the lowest-agreement domain for the optimized prompt."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to deviations from the intended intervention, with a weighted kappa of 0.12 (95% CI: -0.12 to 0.37).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9910076177374872,
+    "fidelity": 0.9434139483105431,
+    "numbers_in_source": 0.9307769790217852,
+    "table_cell_matches": 0.9494068915579493,
+    "_tokens": 772
+   },
+   "liquid": {
+    "relevancy": 0.9366369869058946,
+    "fidelity": 0.8197010993033061,
+    "numbers_in_source": 0.968019276518985,
+    "table_cell_matches": 0.9206097969372273,
+    "_tokens": 683
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 941
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.911,
+    "numbers_in_source": 0.946,
+    "table_cell_matches": 0.902
+   },
+   "score": 0.902,
+   "spread": 0.151
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the minimal prompt, the ChatGPT-4 and Cochrane reviewer labels, and the header identifying the statistic as weighted kappa with a 95% confidence interval.",
+   "reason": "The full quoted row is visible and its middle entry reads 0.12 (-0.12, 0.37), a point estimate consistent with slight agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to deviations from the intended intervention, with a weighted kappa of 0.12 (95% CI: -0.13 to 0.36).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9940423718408438,
+    "fidelity": 0.9398374162902179,
+    "numbers_in_source": 0.9528678231894506,
+    "table_cell_matches": 0.8972548706044481,
+    "_tokens": 775
+   },
+   "liquid": {
+    "relevancy": 0.9473464111982295,
+    "fidelity": 0.8571425216729663,
+    "numbers_in_source": 0.9710878826478594,
+    "table_cell_matches": 0.9278885512056965,
+    "_tokens": 683
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 941
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.979,
+    "fidelity": 0.921,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.867
+   },
+   "score": 0.867,
+   "spread": 0.151
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The maximal-prompt column header, the ChatGPT-4 and Cochrane reviewer labels, and the labels identifying the statistic as weighted kappa and the interval as a 95% confidence interval are not visible.",
+   "reason": "The full highlighted row matches the quote, and its rightmost entry is 0.12 (-0.13, 0.36), a point estimate consistent with slight agreement even though the interval includes zero."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the optimized prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to missing outcome data, with a weighted kappa of 0.29 (95% CI: 0.14 to 0.44), the highest among domains for that prompt.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9899886602886395,
+    "fidelity": 0.9431837990324783,
+    "numbers_in_source": 0.9360422166045922,
+    "table_cell_matches": 0.9667232979056746,
+    "_tokens": 862
+   },
+   "liquid": {
+    "relevancy": 0.944387707037752,
+    "fidelity": 0.6769569152141143,
+    "numbers_in_source": 0.9548587626357637,
+    "table_cell_matches": 0.9009572970700096,
+    "_tokens": 759
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1029
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.834,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.928
+   },
+   "score": 0.834,
+   "spread": 0.266
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The model and reviewer identities, the weighted-kappa label, and the threshold used to classify agreement as fair.",
+   "reason": "The highlighted row shows 0.29 (95% CI: 0.14 to 0.44) for missing outcome data, and the highlighted prose confirms that this was the highest agreement across domains for the optimized prompt."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the minimal prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to missing outcome data, with a weighted kappa of 0.23 (95% CI: 0.02 to 0.45).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9910163756550557,
+    "fidelity": 0.9407557939969636,
+    "numbers_in_source": 0.9789708125447617,
+    "table_cell_matches": 0.9862195421520469,
+    "_tokens": 759
+   },
+   "liquid": {
+    "relevancy": 0.9255334083483534,
+    "fidelity": 0.6744238867295138,
+    "numbers_in_source": 0.9553543854546441,
+    "table_cell_matches": 0.9098614968309737,
+    "_tokens": 669
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 928
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.971,
+    "fidelity": 0.846,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.94
+   },
+   "score": 0.846,
+   "spread": 0.266
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers identifying the minimal prompt, the model and reviewer comparator, and the labels for weighted kappa and the 95% confidence interval.",
+   "reason": "The full highlighted quote matches, and the missing-outcome-data row shows 0.23 (0.02, 0.45), with a point estimate consistent with fair agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to missing outcome data, with a weighted kappa of 0.16 (95% CI: -0.05 to 0.36).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9941812956359797,
+    "fidelity": 0.9557364215959065,
+    "numbers_in_source": 0.9832663548377236,
+    "table_cell_matches": 0.9710493322775864,
+    "_tokens": 762
+   },
+   "liquid": {
+    "relevancy": 0.9431608967215258,
+    "fidelity": 0.8092224473775081,
+    "numbers_in_source": 0.9707615460328056,
+    "table_cell_matches": 0.9117396950757221,
+    "_tokens": 669
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 928
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.906,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.894
+   },
+   "score": 0.894,
+   "spread": 0.173
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the maximal prompt, the ChatGPT-4 model and Cochrane comparator, and the table labels identifying weighted kappa and 95% confidence intervals.",
+   "reason": "The highlighted row matches the quote and shows 0.16 (−0.05, 0.36) in the rightmost column, consistent with slight agreement as a point estimate and a confidence interval that includes zero."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to measurement of the outcome, with a weighted kappa of 0.14 (95% CI: -0.13 to 0.41).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9928216909033304,
+    "fidelity": 0.9642033359097556,
+    "numbers_in_source": 0.989642748309005,
+    "table_cell_matches": 0.9805797801139372,
+    "_tokens": 768
+   },
+   "liquid": {
+    "relevancy": 0.9338367579315597,
+    "fidelity": 0.8092224473775081,
+    "numbers_in_source": 0.9723581887958076,
+    "table_cell_matches": 0.9286582127939896,
+    "_tokens": 677
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 934
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.915,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.915,
+   "spread": 0.161
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the optimized prompt, the model and comparator, and the labeling of the statistic as weighted kappa with a 95% confidence interval.",
+   "reason": "The highlighted row matches the quote and shows 0.14 (−0.13, 0.41) in the first numeric column, consistent with slight agreement as a point estimate, although the interval includes zero."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to measurement of the outcome, with a weighted kappa of 0.04 (95% CI: -0.18 to 0.25).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9913375128808324,
+    "fidelity": 0.9514136597103245,
+    "numbers_in_source": 0.9833897264521428,
+    "table_cell_matches": 0.9692190169445799,
+    "_tokens": 765
+   },
+   "liquid": {
+    "relevancy": 0.9323938775841122,
+    "fidelity": 0.7945359658731412,
+    "numbers_in_source": 0.968375190682821,
+    "table_cell_matches": 0.9255333840346487,
+    "_tokens": 676
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 934
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.901,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.901,
+   "spread": 0.163
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (including Minimal prompt), model and reviewer identities, and the confidence level.",
+   "reason": "The highlighted row matches the quote and shows 0.04 (−0.18, 0.25) in the middle numeric column; the point estimate is consistent with slight agreement, and the interval includes zero."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to measurement of the outcome, with a weighted kappa of 0.05 (95% CI: -0.18 to 0.28).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9924781500331421,
+    "fidelity": 0.9527731209313497,
+    "numbers_in_source": 0.9881433548484969,
+    "table_cell_matches": 0.9579183849982179,
+    "_tokens": 768
+   },
+   "liquid": {
+    "relevancy": 0.9437774486750002,
+    "fidelity": 0.7065193655222187,
+    "numbers_in_source": 0.9661807269210967,
+    "table_cell_matches": 0.9338367579315597,
+    "_tokens": 676
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 934
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.874,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.92
+   },
+   "score": 0.874,
+   "spread": 0.256
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "ChatGPT-4, the maximal-prompt column header, the Cochrane reviewer comparator, and the labels identifying the statistic as weighted kappa and the interval as a 95% confidence interval.",
+   "reason": "The complete highlighted row matches the quote and shows 0.05 (-0.18, 0.28) in the rightmost column, with the point estimate consistent with slight agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to selective reporting, with a weighted kappa of 0.17 (95% CI: -0.03 to 0.37).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9936219224522786,
+    "fidelity": 0.9467542403928458,
+    "numbers_in_source": 0.9820371384268756,
+    "table_cell_matches": 0.9794391856791248,
+    "_tokens": 756
+   },
+   "liquid": {
+    "relevancy": 0.9278885512056967,
+    "fidelity": 0.8654268653938394,
+    "numbers_in_source": 0.9687272932075437,
+    "table_cell_matches": 0.8720172857079226,
+    "_tokens": 664
+   },
+   "baseten": {
+    "relevancy": 0.9978172835546547,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 921
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.925,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.915
+   },
+   "score": 0.915,
+   "spread": 0.107
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the optimized prompt, the model and comparator identities, and the table and page labels.",
+   "reason": "The full quoted row is visible, and its first estimate of 0.17 (−0.03, 0.37) matches the reported values and supports the description of the point estimate as slight agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the minimal prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to selective reporting, with a weighted kappa of 0.29 (95% CI: 0.08 to 0.49).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9898725047097653,
+    "fidelity": 0.925244074451933,
+    "numbers_in_source": 0.9866299023176768,
+    "table_cell_matches": 0.9815690064196696,
+    "_tokens": 753
+   },
+   "liquid": {
+    "relevancy": 0.9286582361660671,
+    "fidelity": 0.6718804678420865,
+    "numbers_in_source": 0.9484878157763937,
+    "table_cell_matches": 0.8640748869618362,
+    "_tokens": 663
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 921
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.837,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.913
+   },
+   "score": 0.837,
+   "spread": 0.253
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the minimal prompt, the ChatGPT-4 model and Cochrane reviewer comparator, and the labels specifying weighted kappa and a 95% confidence interval.",
+   "reason": "The full quoted row is visible and its middle entry is 0.29 (0.08, 0.49), matching the reported estimate and bounds and supporting the fair-agreement interpretation of the point estimate."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "ChatGPT-4 with the maximal prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to selective reporting, with a weighted kappa of 0.21 (95% CI: 0.04 to 0.37).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9899643821568002,
+    "fidelity": 0.9117325469503665,
+    "numbers_in_source": 0.9751438860113805,
+    "table_cell_matches": 0.9542139784163597,
+    "_tokens": 756
+   },
+   "liquid": {
+    "relevancy": 0.930174804866846,
+    "fidelity": 0.6163180049105187,
+    "numbers_in_source": 0.9467668076801037,
+    "table_cell_matches": 0.9197608344391219,
+    "_tokens": 663
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 921
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.807,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.926
+   },
+   "score": 0.807,
+   "spread": 0.295
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column header identifying the maximal prompt, the ChatGPT-4 and Cochrane reviewer labels, and the header defining the statistic as weighted kappa with a 95% confidence interval.",
+   "reason": "The full quoted row is visible and matches, and its rightmost entry of 0.21 (0.04, 0.37) supports the reported fair agreement based on the point estimate."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "On overall risk of bias, the optimized ChatGPT-4 prompt matched Cochrane reviewers on 4 (2.55%) low-risk, 71 (45.22%) some-concerns, and 4 (2.55%) high-risk trials. It rated 41 (26.11%) Cochrane low-risk and 33 (21.02%) high-risk trials as some concerns, 2 (1.27%) some-concerns trials as low risk, 2 (1.27%) some-concerns trials as high risk, and 0 (0%) in both extreme-disagreement cells.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.892465453974205,
+    "fidelity": 0.8332610046558662,
+    "numbers_in_source": 0.9220033489343602,
+    "table_cell_matches": 0.9468365333730596,
+    "_tokens": 1603
+   },
+   "liquid": {
+    "relevancy": 0.9171639131195839,
+    "fidelity": 0.9345474328551134,
+    "numbers_in_source": 0.9591368096407488,
+    "table_cell_matches": 0.8934988298516644,
+    "_tokens": 1437
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1663
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.914,
+    "fidelity": 0.912,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.918
+   },
+   "score": 0.912,
+   "spread": 0.134
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The overall risk-of-bias heading, the Cochrane reviewer column headers, and the ChatGPT-4 model version are not visible.",
+   "reason": "All nine cells match the quoted counts and percentages and support the stated pattern of agreement and disagreement, including zero extreme disagreements."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "On overall risk of bias, the minimal ChatGPT-4 prompt matched Cochrane reviewers on 3 (1.91%) low-risk, 66 (42.04%) some-concerns, and 4 (2.55%) high-risk trials. It rated 42 (26.75%) Cochrane low-risk and 32 (20.38%) high-risk trials as some concerns, 5 (3.18%) some-concerns and 1 (0.64%) high-risk trial as low risk, and 0 (0%) low-risk and 3 (1.91%) some-concerns trials as high risk.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9425562598842411,
+    "fidelity": 0.9386048732737975,
+    "numbers_in_source": 0.9721164143643278,
+    "table_cell_matches": 0.9399333287553466,
+    "_tokens": 1566
+   },
+   "liquid": {
+    "relevancy": 0.8867164275257219,
+    "fidelity": 0.9271112617814989,
+    "numbers_in_source": 0.9676594464131933,
+    "table_cell_matches": 0.9352509608089142,
+    "_tokens": 1433
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1664
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.932,
+    "fidelity": 0.943,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.904
+   },
+   "score": 0.904,
+   "spread": 0.104
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Cochrane comparator and its column headers, the GPT-4 version, and the overall risk-of-bias heading are not visible.",
+   "reason": "All three quoted rows are fully visible, and all nine counts and percentages match the reported agreement and disagreement pattern in the displayed column order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F21",
+  "tier": "secondary",
+  "statement": "On overall risk of bias, the maximal ChatGPT-4 prompt matched Cochrane reviewers on 1 (0.64%) low-risk, 72 (45.86%) some-concerns, and 6 (3.82%) high-risk trials. It rated 44 (28.03%) Cochrane low-risk and 31 (19.75%) high-risk trials as some concerns, 2 (1.27%) some-concerns trials as low risk, 1 (0.64%) some-concerns trial as high risk, and 0 (0%) in both extreme-disagreement cells.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9153079270200366,
+    "fidelity": 0.8521481604543527,
+    "numbers_in_source": 0.9290146179799791,
+    "table_cell_matches": 0.9009073290336543,
+    "_tokens": 1590
+   },
+   "liquid": {
+    "relevancy": 0.9059966961082704,
+    "fidelity": 0.9496057598575991,
+    "numbers_in_source": 0.9811724249796157,
+    "table_cell_matches": 0.9467668254597437,
+    "_tokens": 1424
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1650
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.923,
+    "fidelity": 0.914,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.882
+   },
+   "score": 0.882,
+   "spread": 0.149
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers identifying the Cochrane reviewer ratings, the overall risk-of-bias heading, and the GPT-4 model version are not visible.",
+   "reason": "All nine quoted cells are visible and match the reported agreements and disagreements, including zero in both extreme-disagreement cells."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F22",
+  "tier": "secondary",
+  "statement": "Stratified secondary analyses by pharmacologic interventions, assignment-to-intervention assessment, objective outcomes, and dichotomous outcomes showed no importantly different reliability, with ChatGPT-4 remaining at slight to fair agreement across subgroups.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9217210113070236,
+    "fidelity": 0.8923217669717992,
+    "numbers_in_source": 0.5791477625809885,
+    "_tokens": 595
+   },
+   "liquid": {
+    "relevancy": 0.8439240262488693,
+    "fidelity": 0.8074314033929911,
+    "numbers_in_source": 0.6869849626689144,
+    "_tokens": 521
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.6224593312018546,
+    "_tokens": 728
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.897,
+    "fidelity": 0.882,
+    "numbers_in_source": 0.63
+   },
+   "score": 0.63,
+   "spread": 0.139
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The four stratification factors and the specific model version (ChatGPT-4).",
+   "reason": "The highlighted text reports no evidence of importantly different reliability in the stratified analyses and describes subgroup agreement as slight to fair."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F23",
+  "tier": "secondary",
+  "statement": "Collapsing ratings of some concerns and high risk of bias into a single category still resulted in only slight to fair agreement between ChatGPT-4 and Cochrane reviewers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9419114682582695,
+    "fidelity": 0.953045335691473,
+    "numbers_in_source": 0.7901044038694687,
+    "_tokens": 581
+   },
+   "liquid": {
+    "relevancy": 0.9153904042941989,
+    "fidelity": 0.8934988634212365,
+    "numbers_in_source": 0.7790277980940957,
+    "_tokens": 509
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.7549149868676283,
+    "_tokens": 720
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.938,
+    "fidelity": 0.943,
+    "numbers_in_source": 0.775
+   },
+   "score": 0.775,
+   "spread": 0.089
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify ChatGPT-4 and Cochrane reviewers as the parties being compared.",
+   "reason": "The full highlighted quote confirms that agreement remained slight to fair after the two risk-of-bias categories were combined."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F24",
+  "tier": "secondary",
+  "statement": "Qualitative review of discrepant justifications from the optimized ChatGPT-4 prompt identified four major error types: inability to distinguish low- versus high-risk methodological traits, inability to make reasonable assumptions, unfamiliarity with RoB 2.0 domain rules (including inconsistent randomization ratings across outcomes within the same trial), and random errors.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9003275705032671,
+    "fidelity": 0.6898045641463072,
+    "numbers_in_source": 0.9178590826383775,
+    "_tokens": 699
+   },
+   "liquid": {
+    "relevancy": 0.8499180515240111,
+    "fidelity": 0.6919349466462974,
+    "numbers_in_source": 0.8956789152485339,
+    "_tokens": 628
+   },
+   "baseten": {
+    "relevancy": 0.8519528019683106,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8519528019683106,
+    "_tokens": 821
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.867,
+    "fidelity": 0.762,
+    "numbers_in_source": 0.888
+   },
+   "score": 0.762,
+   "spread": 0.215
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the model as ChatGPT-4, specify RoB 2.0 by name, or show the example of inconsistent randomization ratings across outcomes within the same trial.",
+   "reason": "The highlighted text contains all five quoted spans, states that there were four major problem types, and lists the four categories summarized in the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F25",
+  "tier": "secondary",
+  "statement": "Although exact duration was not formally recorded, the authors estimated that assessing each trial using ChatGPT-4 took no longer than 15 minutes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9394547723354995,
+    "fidelity": 0.9739961137570601,
+    "numbers_in_source": 0.9934844553365006,
+    "_tokens": 569
+   },
+   "liquid": {
+    "relevancy": 0.8439240262488692,
+    "fidelity": 0.9294202613263113,
+    "numbers_in_source": 0.9824118224079196,
+    "_tokens": 506
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 712
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.905,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.969
+   },
+   "score": 0.905,
+   "spread": 0.096
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop names ChatGPT but does not specify version 4.",
+   "reason": "The full quote is visible and confirms that the authors did not record the exact duration but estimated that each trial took no longer than 15 minutes."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F26",
+  "tier": "secondary",
+  "statement": "Among the 157 primary-analysis trials, Cochrane reviewers rated 45 (28.7%) overall at low risk of bias, 75 (47.8%) at some concerns, and 37 (24.6%) at high risk of bias. Across domains, trials rated at high risk of bias or some concerns numbered 52 (33.1%) for randomization, 37 (23.6%) for deviations from intended intervention, 23 (14.7%) for missing outcome data, 29 (18.5%) for outcome measurement, and 72 (45.9%) for selective reporting.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7448292949930593,
+    "fidelity": 0.9679102252852168,
+    "numbers_in_source": 0.9815140091280491,
+    "_tokens": 1229
+   },
+   "liquid": {
+    "relevancy": 0.2170180241964065,
+    "fidelity": 0.9379953105602777,
+    "numbers_in_source": 0.9726671879369473,
+    "_tokens": 1102
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 1365
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.477,
+    "fidelity": 0.963,
+    "numbers_in_source": 0.976
+   },
+   "score": 0.477,
+   "spread": 0.528
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full quoted passage is visible and supports all reported counts, percentages, and risk-of-bias categories as printed."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not state that the first set of ratings is the overall judgment, but this is implied. Also, 37/157 is 23.6%, not the 24.6% printed in the source, so the source itself looks inconsistent. The finding repeats the printed 24.6%.",
+   "reason": "Every count and percentage in the finding appears in lines 283-288 with the same value, and the 'high risk or some concerns' domain framing matches the text."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F27",
+  "tier": "tertiary",
+  "statement": "Screening of 372 Cochrane Database of Systematic Reviews records (0 duplicates, 0 inaccessible) excluded 336 records (301 did not use RoB 2.0, 25 had no eligible studies, 4 observational only, 4 qualitative evidence synthesis, 2 diagnostic/prognostic, 1 overview) and yielded 36 eligible reviews, of which 2 were not extracted after reaching the target sample size, leaving 34 reviews containing 157 unique trials.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.10787723703445651,
+    "fidelity": 0.8600534421914493,
+    "numbers_in_source": 0.9539863634674338,
+    "table_cell_matches": 0.8337094339341332,
+    "_tokens": 1029
+   },
+   "liquid": {
+    "relevancy": 0.12416208393814109,
+    "fidelity": 0.9419087648454394,
+    "numbers_in_source": 0.9822109598634944,
+    "table_cell_matches": 0.8783302547602075,
+    "_tokens": 934
+   },
+   "baseten": {
+    "relevancy": 0.07585818002124356,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1200
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.103,
+    "fidelity": 0.906,
+    "numbers_in_source": 0.934,
+    "table_cell_matches": 0.837
+   },
+   "score": 0.103,
+   "spread": 0.115
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 2 and its quoted labels, including the database source, screening counts, duplicate and accessibility counts, exclusion totals and reasons, and the two eligible reviews not extracted after the target sample size was reached; the crop also does not establish trial uniqueness.",
+   "reason": "The highlighted sentence is fully visible and confirms that 157 trials were included from 34 systematic reviews."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The screening counts (372 assessed, 336 excluded with the breakdown by reason, 36 eligible, 2 not extracted, 34 extracted) and the quoted flow-diagram spans 'Records assessed for eligibility (n= 372 )', 'Records excluded: (n= 336)' and 'Records extracted (n= 34)' are not in this crop. They come from Figure 2 and need their own crop.",
+   "reason": "The highlighted sentence 'We included 157 trials from 34 systematic reviews.' is fully visible and matches the quote, and the 157 trials and 34 reviews in the finding agree with it."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F28",
+  "tier": "tertiary",
+  "statement": "Of the 34 included Cochrane reviews (median 3 trials per review, IQR 2 to 7), 22 (64.7%) were published in 2023 and 12 (35.9%) in 2022, 18 (52.9%) evaluated pharmacologic interventions, and infectious diseases (9; 26.5%), ophthalmologic (7; 20.6%), and respiratory (4; 11.8%) were the most common conditions; 24 reviews assessed risk of bias for assignment to intervention, 0 (0%) for adherence, and 10 did not report the assessment type.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.09289402049700617,
+    "fidelity": 0.7852995765918105,
+    "numbers_in_source": 0.9587170864512246,
+    "table_cell_matches": 0.7123996667156477,
+    "_tokens": 1298
+   },
+   "liquid": {
+    "relevancy": 0.09801596164804766,
+    "fidelity": 0.901984069540352,
+    "numbers_in_source": 0.9800744691053433,
+    "table_cell_matches": 0.9153904042941989,
+    "_tokens": 1164
+   },
+   "baseten": {
+    "relevancy": 0.11920292202211755,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.8354835371034369,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1455
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.103,
+    "fidelity": 0.86,
+    "numbers_in_source": 0.925,
+    "table_cell_matches": 0.815
+   },
+   "score": 0.103,
+   "spread": 0.203
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly state the total of 34 included reviews or identify them as Cochrane reviews.",
+   "reason": "The highlighted quote is complete, and the table supports the reported values and rankings as printed, including the 2022 entry of 12 (35.9%)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 34 reviews is not shown in the crop. The table header and column labels are also not visible. Note that the printed 12 (35.9%) does not match 12/34 = 35.3%, so the source table seems to contain a typo that the finding repeats as printed.",
+   "reason": "Every quoted row and every other figure in the statement (conditions, adherence 0 (0%), not reported 10, median 3 [2 to 7]) appears in the crop with the same values, and 2023 > 2022, pharmacologic as the largest intervention type, and the top three conditions are all correct as printed."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "id": "F29",
+  "tier": "tertiary",
+  "statement": "Across all collected outcomes from the included reviews, 179 (65.3%) were dichotomous and 95 (34.7%) were continuous, with 108 (39.4%) classified as definitely objective, 54 (19.7%) probably objective, 64 (23.4%) probably subjective, and 48 (17.5%) definitely subjective.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.08983705255662812,
+    "fidelity": 0.9819215880284279,
+    "numbers_in_source": 0.9896711163577392,
+    "table_cell_matches": 0.9285181290882839,
+    "_tokens": 983
+   },
+   "liquid": {
+    "relevancy": 0.13728843575876945,
+    "fidelity": 0.9345474112763977,
+    "numbers_in_source": 0.9661807038668853,
+    "table_cell_matches": 0.8019816689965008,
+    "_tokens": 874
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1157
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.143,
+    "fidelity": 0.958,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.821
+   },
+   "score": 0.143,
+   "spread": 0.197
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not establish that the table covers all collected outcomes from the included reviews.",
+   "reason": "All six quoted rows are fully visible, and their counts and percentages match the finding."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table heading for the dichotomous/continuous rows, the total denominator (274), the scope 'across all collected outcomes from the included reviews', and the footnote for the asterisk on 'Subjectivity of outcomes' are not in the crop.",
+   "reason": "All six highlighted rows are fully visible, and their counts and percentages match the finding: 179 (65.3%), 95 (34.7%), 108 (39.4%), 54 (19.7%), 64 (23.4%) and 48 (17.5%). Each set sums to 274."
+  },
+  "final": "pass"
+ }
+]

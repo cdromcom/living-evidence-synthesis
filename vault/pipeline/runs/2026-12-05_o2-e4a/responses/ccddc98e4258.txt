@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Can LLMs Reliably Identify Causal Conclusions in",
+      "quote_end": "in Scientific Literature? A Multidisciplinary Evaluation",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Large Language Models (LLMs) offer a scalable alternative",
+      "quote_end": "real scholarly prose across disciplines and model families.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "In this work, we present an extensive evaluation",
+      "quote_end": "and for AI researchers developing causal reasoning systems.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "To understand where errors arise, we further decompose",
+      "quote_end": "a discipline-level analysis to examine cross-field heterogeneity.",
+      "locator": "1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We construct a benchmark from abstracts spanning 20",
+      "quote_end": "venues across the natural and biomedical sciences.",
+      "locator": "3 Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "In the final dataset, 74.0% of abstracts (n=740)",
+      "quote_end": "A full per-discipline breakdown is provided in Appendix A.",
+      "locator": "3 Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "We ranked all disciplines represented in the corpus",
+      "quote_end": "distributional familiarity rather than genuine causal reasoning.",
+      "locator": "Appendix A Dataset Details",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "We also observed API-level safety refusals for Claude",
+      "quote_end": "Other models exhibited refusal rates below 0.5%.",
+      "locator": "8 Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "Table B.4 lists exact model identifiers, API providers,",
+      "quote_end": "and inference configurations for all evaluated LLMs.",
+      "locator": "Appendix B.3 Reproducibility Details, Table B.4",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "All models were accessed via APIs with default",
+      "quote_end": "decoding parameters, and no fine-tuning was performed.",
+      "locator": "4 Causal Conclusion Identification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "For OpenAI, Anthropic, and Google models, we",
+      "quote_end": "the vendor-recommended configuration for non-thinking inference.",
+      "locator": "Appendix B.3 Reproducibility Details",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "1) Write one-sentence conclusion from TITLE+ABSTRACT. 2)",
+      "quote_end": "\"causal\": \"Yes|No\", \"relation_type\": <label or null>}",
+      "locator": "Appendix D.1 Basic Prompt",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Across all models, using a threshold of 0.7",
+      "quote_end": "while 59–74% occur despite high-similarity extractions.",
+      "locator": "4.4 Pipeline Decomposition and Non-LLM Baselines",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "We further report the false-positive rate, defined as",
+      "quote_end": "truly causal conclusions incorrectly classified as non-causal.",
+      "locator": "4.2 Class-level Performance",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "The optimal model-prompt configuration therefore depends on the",
+      "quote_end": "Claude Sonnet (FS) or Qwen (SR) may be more suitable.",
+      "locator": "5 Discipline-Specific Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "During annotation, each annotator determines whether the abstract",
+      "quote_end": "and provides a summary of the main conclusion.",
+      "locator": "3 Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Disagreements are resolved through discussion: annotators reach consensus",
+      "quote_end": "differences are resolved by selecting the clearer formulation.",
+      "locator": "3 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "We further contextualize each pipeline stage using non-LLM",
+      "quote_end": "all eight LLMs by 2.2 to 9.3 percentage points.",
+      "locator": "4.4 Pipeline Decomposition and Non-LLM Baselines, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "During annotation, each annotator determines whether the abstract",
+      "quote_end": "Both explicit and implicit causal expressions are included.",
+      "locator": "3 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Pre-adjudication Cohen’s κ for the causal/non-causal classification",
+      "quote_end": "is 0.638, indicating substantial inter-annotator agreement.",
+      "locator": "3 Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Each abstract is annotated by two authors.",
+      "quote_end": "Each abstract is annotated by two authors.",
+      "locator": "3 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "This appendix presents the four prompt templates used",
+      "quote_end": "a binary verification of the first-pass prediction.",
+      "locator": "Appendix D LLM Prompts for Causal Claim Classification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "The Few-Shot examples were constructed as illustrative cases",
+      "quote_end": "in our evaluation dataset, eliminating data leakage.",
+      "locator": "Appendix D LLM Prompts for Causal Claim Classification",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Extraction quality is measured using SBERT cosine similarity",
+      "quote_end": "between the model-extracted conclusion and the human-annotated conclusion.",
+      "locator": "4.4 Pipeline Decomposition and Non-LLM Baselines",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "All models were accessed via APIs with default",
+      "quote_end": "decoding parameters, and no fine-tuning was performed.",
+      "locator": "4 Causal Conclusion Identification",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not reported",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The annotated data, prompt templates, raw predictions, and",
+      "quote_end": "analysis scripts are available at: https://github.com/kosue153/Identify_Causal_Conclusion",
+      "locator": "1 Introduction, Footnote 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The annotated data, prompt templates, raw predictions, and",
+      "quote_end": "analysis scripts are available at: https://github.com/kosue153/Identify_Causal_Conclusion",
+      "locator": "1 Introduction, Footnote 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 1,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Not applicable",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We randomly sample 50 abstracts per discipline, yielding",
+      "quote_end": "per discipline, yielding 1,000 abstracts in total.",
+      "locator": "3 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "Table A.1: Per-discipline distribution of causal and non-causal",
+      "quote_end": "labels. Fifty abstracts were sampled per discipline.",
+      "locator": "Appendix A, Table A.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "All models were accessed via APIs with default",
+      "quote_end": "decoding parameters, and no fine-tuning was performed.",
+      "locator": "4 Causal Conclusion Identification",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "In the final dataset, 74.0% of abstracts (n=740)",
+      "quote_end": "causal, and 26.0% (n=260) are labeled non-causal.",
+      "locator": "3 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Because model versioning and internal updates are beyond",
+      "quote_end": "results may vary over time or across API versions.",
+      "locator": "8 Limitations",
+      "confidence": "high"
+    }
+  ]
+}
+```

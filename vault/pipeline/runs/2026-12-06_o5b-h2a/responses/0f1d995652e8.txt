@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "",
+      "reason": "Both quoted spans are fully visible and match the supplied text, which reports that some chatbots underestimated overall risk of bias or gave nearly fixed answers and explicitly labels 90% of QWEN’s ROBIS answers as moderate."
+    }
+  ]
+}

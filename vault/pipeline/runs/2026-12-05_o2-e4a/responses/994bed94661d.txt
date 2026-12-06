@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "Results show that reasoning leads to improvements",
+      "quote_end": "and Llava-Next, but the gains are rather small.",
+      "locator": "Section 5, Results, Table 1 discussion",
+      "reason": "Per-class and macro-averaged precision, recall, and F1 are appropriate for describing benchmark performance, but the paper does not quantify uncertainty around the small differences between prompting conditions."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "We evaluate models on this task using",
+      "quote_end": "standard metrics of precision, recall and F1 score.",
+      "locator": "Section 4.1, Evaluation Tasks",
+      "reason": "The paper reports no chance-corrected metric; balancing the three classes makes the omission less consequential but does not constitute chance correction."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "There is a notable drop in performance for",
+      "quote_end": "CoT abilities of open-source models for claim verification.",
+      "locator": "Section 5, Results, continuation",
+      "reason": "The paper quantifies gains and losses as absolute F1 differences, but does not provide uncertainty intervals for those differences."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "After completing your analysis, output exactly one JSON",
+      "quote_end": "object with exactly one key: “decision”.",
+      "locator": "Appendix G, Figure 8",
+      "reason": "The paper specifies output formats for Sonnet and InternVL3 and explains how decisions are scored, but does not document output extraction or the handling of malformed responses across models."
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "We present the exact prompts used for different",
+      "quote_end": "InternVL3 in Figure 11, Figure 12 and Figure 13.",
+      "locator": "Appendix G, Prompts Used",
+      "reason": "Exact prompts are given for three settings for two models, but the paper does not document the prompts or their design for all evaluated models and diagnostic tasks."
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Out of this, 918 data points are from",
+      "quote_end": "309 from chemistry and 288 from physics.",
+      "locator": "Section 3.4, Dataset Statistics",
+      "reason": "The paper reports the dataset size, class balance, domain counts, how each class was constructed, and the available diagnostic annotations."
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 9,
+      "quote_start": "Due to the difficulty of creating data that",
+      "quote_end": "we are unable to train models for this task.",
+      "locator": "Limitations; see also Appendix E.2, Few-Shot Experiments",
+      "reason": "The study evaluates pretrained models without a reported development split, and the separate examples are used as in-context demonstrations rather than to fit or tune the models."
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "These experiments are performed over a randomly sampled",
+      "quote_end": "sampled subset (n=101) of class-balanced data points.",
+      "locator": "Section 6, Diagnostics Results, Better localization can improve performance",
+      "reason": "The paper reports counts for the full benchmark, scientific domains, and selected analyses, but does not give denominators for every comparison, such as the perturbation categories in Table 5 and the panel groups in Table 12."
+    }
+  ]
+}

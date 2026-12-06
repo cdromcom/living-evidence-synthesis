@@ -1,0 +1,99 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Statistical parameters used to evaluate large language models.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/caption_crops/table1.png",
+   "page": 4,
+   "body": "CI methods Precision estimation Large-sample normal (κ, AC2); Wilson (diagnostic) Statistical tests & correction Marginal homogeneity & multiple testing 3 × 3 Stuart–Maxwell; Benjamini–Hochberg FDR Abbreviations: AC2, Gwet second-order agreement coefficient; CI, confidence interval; κ, Cohen kappa; LLM, large-language model; NPV, negative predictive value; PPV, positive predictive value; RoB, risk of bias; FDR, false-discovery rate. Table 1: Statistical parameters used to evaluate large language models.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Inter-observer Agreement and Diagnostic Accuracy of the Four Large Language Models vs the Gold Standard.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/caption_crops/table2.png",
+   "page": 4,
+   "body": "DeepSeek v3 0.39 (0.20–0.59) 0.12 (−0.01 to 0.25) Grok 3 0.28 (0.10–0.46) 0.09 (−0.05 to 0.22) Abbreviations: CI, confidence interval; κ, Cohen kappa; RoB, risk of bias. Table 2: Inter-observer Agreement and Diagnostic Accuracy of the Four Large Language Models vs the Gold Standard.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Performance of large language models on risk of bias 2 assessment metrics.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/caption_crops/table4.png",
+   "page": 6,
+   "body": "DeepSeek v3 0.34 (0.14–0.54) 0.5 0.98 0.8 0.38 0.51 0.23 (0.09–0.37) 0.43 Grok 3 0.52 (0.35–0.69) 0.2 0.94 0.89 0.31 0.52 0.3 (0.17–0.43) 0.24 Abbreviations: AC2, Gwet second-order agreement coefficient; CI, confidence interval; Intra-κ, intraobserver Cohen kappa; κ, Cohen kappa; NPV, negative predictive value; PPV, positive predictive value. Table 4: Performance of large language models on risk of bias 2 assessment metrics.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Performance of large language models on risk of bias 1 assessment metrics.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/caption_crops/table3.png",
+   "page": 6,
+   "body": "DeepSeek v3 0.55 (0.34–0.75) 0.92 0.96 0.54 0.93 0.97 0.55 (0.35–0.74) 0.92 Grok 3 0.71 (0.60–0.83) 0.72 0.99 0.69 0.94 0.96 0.51 (0.32–0.69) 0.92 Abbreviations: AC2, Gwet second-order agreement coefficient; CI, confidence interval; Intra-κ, intraobserver Cohen kappa; κ, Cohen kappa; NPV, negative predictive value; PPV, positive predictive value. Table 3: Performance of large language models on risk of bias 1 assessment metrics.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 6,
+  "tested": 4,
+  "matches": 3,
+  "flagged": [
+   "Table 3"
+  ],
+  "no_crop": [
+   "Figure 1",
+   "Figure 2"
+  ]
+ }
+}

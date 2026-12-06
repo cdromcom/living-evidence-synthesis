@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 22,
+      "quote_start": "Another limitation was that the sample was restricted",
+      "quote_end": "may not fully represent the broader clinical trial literature.",
+      "locator": "Discussion, Strengths and Limitations",
+      "reason": "The validation used a historical corpus from five high-impact journals and one model configuration, so transfer to other settings remains uncertain."
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 12,
+      "quote_start": "An astute reader will notice an issue with this:",
+      "quote_end": "when only disagreeing cases are inspected.",
+      "locator": "Methods, Statistical Analysis, footnote 1 (continued)",
+      "reason": "The prespecified analysis accounts for clustering by paper, but the prominently reported post hoc accuracy estimate is prone to upward bias because only disagreements were adjudicated."
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "These five pilot trials were excluded from validation",
+      "quote_end": "five pilot trials were excluded from validation analyses.",
+      "locator": "Methods, Development and Piloting",
+      "reason": "The study separated workflow development from validation, but it did not assess whether the public validation materials appeared in the model's training data."
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 7,
+      "quote_start": "The original COMPare Trials project examined 67 clinical trials.",
+      "quote_end": "of 62 trials for the main analysis.",
+      "locator": "Methods, Sample",
+      "reason": "The sample size was determined by the available COMPare corpus after reserving five trials for development and applying the documented exclusions."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "Fifth, each extracted prespecified outcome was classified as",
+      "quote_end": "once again using distinct calls to the LLM.",
+      "locator": "Methods, RegCheck Workflow",
+      "reason": "The paper describes the output categories and how they are used downstream, but does not specify the model response format or how raw responses are parsed."
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "For these cases, we prespecified the following amalgamation rule:",
+      "quote_end": "the concatenated outcome would be coded as incorrectly reported.",
+      "locator": "Methods, Outcome Harmonisation",
+      "reason": "The paper explicitly states the decision rule applied to conflicting model labels when multiple sub-outcomes are combined into one comparison unit."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 12,
+      "quote_start": "Patients and members of the public were not involved",
+      "quote_end": "dissemination plans of this methodological validation study.",
+      "locator": "Methods, Patient and Public Involvement",
+      "reason": "The paper explicitly reports no patient or public involvement, and no end-user involvement is described."
+    }
+  ]
+}

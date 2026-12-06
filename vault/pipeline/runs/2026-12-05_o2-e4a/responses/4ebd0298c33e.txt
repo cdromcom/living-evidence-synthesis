@@ -1,0 +1,78 @@
+> [!success] **Summary**
+> Can large language models (LLMs) find scientific claims, trace them to evidence scattered across a research report, and judge whether that evidence supports the claims?
+>
+> The authors built Claim-Bench from 100 artificial intelligence and machine learning reports and compared model outputs with human annotations under different prompting strategies.
+>
+> Models matched human annotations better for claims than for evidence. Searching one claim at a time often improved coverage but took longer, and more retrieved passages did not guarantee better support.
+>
+> The benchmark focused on short reports without heavy mathematics. Human annotators agreed less on evidence than on claims, and the paper did not report how often models correctly judged whether conclusions were justified.
+
+### ❓ Questions
+- [[Q-Q1]] How well can LLMs trace claims to their supporting evidence in research reports?
+- [[Q-Q2]] How well can LLMs follow an argument rather than just match words and phrases?
+- [[Q-Q3]] How accurately can LLMs judge whether the evidence in a report supports a claim?
+- [[Q-Q4]] How well can LLMs find evidence when it is scattered across a report?
+
+### 🔬 Methods
+- **Design.** The authors compared model outputs with human annotations from the same reports, using a single prompt, separate stages, or a separate search for each claim.
+- **Tools.** Claim-Bench, the annotated benchmark for matching claims to evidence.
+- **Tools.** Custom annotation tool, an interface for marking and linking passages in the source reports.
+- **Tools.** GPT-4-Turbo, a proprietary model accessed through its provider (Section 4, p. 2359).
+- **Tools.** Claude 3.5 Sonnet, a proprietary model that also categorized the extracted passages (Section C.1, p. 2376).
+- **Tools.** Gemini-Exp_1114, a proprietary model as named in the main results table (Table 2, p. 2361).
+- **Tools.** LLaMA-70B, an open-source model tuned to follow instructions (Section 4, pp. 2358–2359).
+- **Tools.** Ministral-8B, an open-source model tuned to follow instructions (Section 4, pp. 2358–2359).
+- **Tools.** Phi-3.5-MoE, an open-source model tuned to follow instructions (Section 4, pp. 2358–2359).
+- **Tools.** Gemini 2.5, the model used to automate calculations of agreement between human annotators (Appendix B.3, p. 2372).
+- **Sample.** The paper gives no initial pool size or exclusion count. The final sample contained 100 reports, with selection favoring 2024 publications under 20 pages without heavy mathematics (Table 1 and Section 3.1, p. 2357).
+- **Procedure.**
+  1. Have annotators independently mark specific, testable claims in each report.
+  2. Link each claim to passages that support or contradict it.
+  3. Have another annotator independently mark claims and evidence in a subset of reports.
+  4. In Single-Pass, ask the model to extract claims and evidence and judge conclusions in one prompt.
+  5. In Three-Pass, ask for claims, evidence, and conclusion judgments in separate stages.
+  6. In One-by-One, retrieve evidence and judge the conclusion separately for each extracted claim.
+  7. Match model and human passages by intersection over union, the share of their combined span that overlaps.
+  8. Score precision, the share of model selections that match, and recall, the share of human selections recovered. Summarize their balance with F1, where higher is better.
+  9. Measure sentence gaps, the distance between claims and linked evidence, and record execution time.
+
+**Table 1, p. 2357.** Benchmark composition, selected rows.
+
+| Statistic | Value |
+| --- | --- |
+| Total Annotations | 346 |
+| Unique Papers | 100 |
+| Unique Claims | 331 |
+| Unique Evidence Passages | 335 |
+| Duplicate Claims | 15 |
+
+### 📊 Findings
+- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0.48 in the best-performance table (Table 2, p. 2361). In that table, GPT-4-Turbo had the highest claim precision at 0.66, while Phi-3.5-MoE had the highest claim recall at 0.72 (Table 2, p. 2361).
+- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Against human annotations, GPT-4-Turbo scored 0.47 for evidence versus 0.56 for claims, while Phi-3.5-MoE scored 0.35 versus 0.50 (Table 2, p. 2361). LLaMA-70B had higher evidence precision than GPT-4-Turbo, at 0.42 versus 0.34 (Table 2, p. 2361).
+- [[E-F3]] **Higher recall often came with lower precision.** Primary result. The authors described proprietary models as generally balancing precision and recall better than open-source models. Most plotted claim and evidence extraction results against human annotations were below an F1 of 0.7 (Figure 3, p. 2360).
+- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 2228 sentences, respectively (Figure 8, p. 2379). The median gap for human annotations was 82.0 sentences (Figure 4, p. 2360). The model maxima and human median describe different parts of the distribution, and distance alone does not establish valid support.
+- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p. 2379). Three-Pass produced fewer pairs than Single-Pass for Claude, at 174 versus 250 (Figure 8, p. 2379). These counts do not show how often the evidence justified the claim.
+- [[E-F6]] **One-by-One kept recall steadier across lengths.** Primary result. Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports to about 0.40 on large reports (Figure 6, p. 2375). With One-by-One, its recall was about 0.76 on small reports and 0.78 on large reports (Figure 6, p. 2375).
+- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections (Table 3, p. 2362). Methodological claims made up 19.7% of Claude’s selections in that run versus 42.1% of human selections (Table 3, p. 2362).
+- [[E-F8]] **Models selected less of the authors’ interpretation.** Primary result. Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2% to 12.2% of model selections versus 13.9% of human selections (Table 5, p. 2377). Most model settings selected a greater share of comparative evidence than human annotators did.
+- **Annotators agreed more on claims than evidence.** Secondary result. On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences and 0.30 for evidence sentences, using Cohen’s kappa (Appendix B.3, p. 2372). Cohen’s kappa measures agreement after accounting for chance.
+- [[E-F11]] **Single-Pass usually took less time.** Secondary result. Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 versus 303 for Three-Pass (Figure 7, p. 2378). The highest One-by-One times are not yet confirmed by a human.
+
+### 💡 Claim supported
+- [[C-C1a]] The authors report that models with high recall sometimes proposed plausible links that did not support the claim. The extraction scores do not isolate this error from other mismatches.
+- [[C-C1b]] Smaller models and Single-Pass prompts can miss evidence far from the claim. The authors describe cases where models missed a result in a later section that supported an introductory claim.
+- [[C-C2a]] Models identified claims more precisely than supporting evidence. Every tested model showed that pattern in the best-performance table.
+- [[C-C2b]] The authors argue that broader searches can pick up more irrelevant evidence. The reported results do not separate the effect of evidence distance from the effect of selecting more passages.
+- [[C-C3a]] Searching one claim at a time can improve coverage or preserve recall on longer reports, but it generally takes longer. More pairs do not by themselves show better judgments.
+- [[C-C3b]] The authors describe proprietary models as generally more consistent. That pattern was not uniform: both proprietary Claude and open-source LLaMA produced sharply different pair counts across prompting strategies.
+- [[C-C4a]] Models can extract some stated findings from reports. That shows they can locate passages, not that they can follow the full argument.
+- [[C-C4b]] The authors interpret the smaller share of expert evidence as a sign that models struggle to connect data to conclusions. The study does not report a direct score for that judgment.
+
+### 🚧 Caveats
+- [[V-V1]] **Narrow selection of reports.** Results may not carry over to longer reports, math-heavy work, or other fields. "The selection criteria for papers were designed to focus the benchmark on text-based reasoning" (p. 2357).
+- [[V-V2]] **No specialized reasoning architectures.** The comparison does not establish how models built for long scientific arguments would perform. "Second, the evaluation relies on existing LLM architectures." (p. 2363).
+- [[V-V3]] **Human evidence labels varied.** A model can find relevant evidence without matching the passage a human annotator selected. "Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement." (p. 2372).
+- [[V-V4]] **A tested model also categorized outputs.** Claude assigned claim and evidence categories while also contributing outputs to the comparison (Section C.1, p. 2376). "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency." (p. 2376).
+- [[V-V5]] **Timing includes service delays.** Gemini’s measured time reflects rate limiting as well as model processing. "fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting." (p. 2378).
+- [[V-V6]] **Incomplete sentence-distance comparison.** The distance analysis omits One-by-One results for Gemini and Ministral, although both have One-by-One entries in the timing plot (Figures 7 and 8, pp. 2378–2379). "“N/A” indicates the model-strategy combination was not executed." (p. 2379).
+- **No separate score for support judgments.** The prompts asked whether the evidence justified each conclusion, but the paper did not report how often those judgments were correct.

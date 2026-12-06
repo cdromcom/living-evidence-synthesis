@@ -1,0 +1,74 @@
+> [!success] **Summary**
+> The paper asks whether large language models (LLMs) can find serious errors in research reports and rank the passages that help reviewers locate them.
+>
+> The authors inserted synthetic errors into peer-reviewed reports, then checked whether each model’s ranked excerpts matched passages tied to the inserted error.
+>
+> Even the strongest model missed most inserted errors. Checking more passages helped some models more than others. Which model did best depended on how many passages reviewers checked.
+>
+> The benchmark mainly covers machine learning, and some inserted errors were not valid. These results do not establish how well the models find naturally occurring errors in peer review.
+
+### ❓ Questions
+- [[Q-Q1]] How well can LLMs find errors that undermine key claims in research reports?
+- [[Q-Q2]] How often do LLMs rank passages tied to a major error near the top of their lists?
+
+### 🔬 Methods
+- **Design.** The authors tested whether models could locate deliberately inserted errors in research reports, rather than asking them to write full peer reviews.
+- **Tools.** FLAWS, short for Fault Localization Across Writing in Science, is the benchmark for detecting and locating inserted errors.
+- **Tools.** GPT 5 generated and filtered errors, then also competed as a detector (Table 3, p. 7; Table 5, p. 14).
+- **Tools.** Gemini 2.5 Pro generated and filtered errors, then also competed as a detector (Table 3, p. 7; Table 5, p. 14).
+- **Tools.** DeepSeek Reasoner v3.1 read the modified reports and ranked suspect passages (Table 5, p. 14).
+- **Tools.** Grok 4 read the modified reports and ranked suspect passages (Table 5, p. 14).
+- **Tools.** Claude Sonnet 4.5 read the modified reports and ranked suspect passages (Table 5, p. 14).
+- **Tools.** Word-level Levenshtein similarity scores how closely passages match by counting the word edits needed to turn one into the other.
+- **Tools.** An LLM judge checked whether flagged passages matched reference excerpts, even when their formatting differed.
+- **Sample.** The authors obtained LaTeX source files for 623 reports from the International Conference on Machine Learning (ICML) in 2025 (Section 3.1, p. 6). They removed invalid or easy edits and versions that did not compile, leaving 713 report-error pairs after sampling (Section 3.2, pp. 7–9).
+- **Procedure.**
+  1. Extract distinct, testable claims central to each report.
+  2. Generate LaTeX edits that undermine each selected claim.
+  3. Screen out edits that announce the error, restate an existing limitation, or look too easy to spot.
+  4. Insert surviving edits where the original passages match the source closely enough.
+  5. Mark both edited passages and other passages made wrong by the edit.
+  6. Discard examples when the model that generated the error can also locate it in the altered source.
+  7. Compile the surviving versions as portable document format (PDF) files.
+  8. Sample one modified version per report within each insertion-model group.
+  9. Ask each detector to return up to 10 ranked excerpts, with the most serious errors first (Section 4.1, p. 10).
+  10. Score a hit when either the word-edit metric or the LLM judge matches a flagged passage to a reference excerpt.
+
+**Table 2, p. 6.** Stated knowledge cutoff dates for the evaluated models.
+
+| Model | Knowledge Cutoff Date |
+| --- | --- |
+| DeepSeek Reasoner v3.1 | July 2024 |
+| GPT 5 | September 30, 2024 |
+| Grok 4 | November 2024 |
+| Gemini 2.5 Pro | January 2025 |
+| Claude Sonnet 4.5 | March 2025 |
+
+### 📊 Findings
+- [[E-F1]] **The best detector still missed most errors.** Primary finding. Top-*k* accuracy is the share of report-error pairs with a match among the first *k* flagged passages. At *k* = 10, GPT 5 led at 0.391, followed by DeepSeek Reasoner v3.1 at 0.352 and Grok 4 at 0.234 (Table 5, p. 14). Claude Sonnet 4.5 scored 0.215 and Gemini 2.5 Pro scored 0.198 at the same cutoff (Table 5, p. 14). First-passage accuracy ranged from 0.052 for Claude Sonnet 4.5 to 0.090 for GPT 5 (Table 5, p. 14). The full finding is not yet confirmed by a human.
+- [[E-F2]] **The adjusted ranking kept the same leader.** Primary finding. The authors excluded tests where the same model inserted and detected the error, then adjusted for the insertion model. Higher adjusted log-odds scores indicate better detection across list lengths. GPT 5 scored 2.10, compared with 1.90 for DeepSeek Reasoner v3.1 and 1.68 for Grok 4 (Table 7, p. 15). Claude Sonnet 4.5 scored 1.47 and Gemini 2.5 Pro scored 1.41 (Table 7, p. 15).
+- **Detection was lower on GPT 5 insertions (Table 5, p. 14).** Primary finding. On Gemini 2.5 Pro insertions, GPT 5 led DeepSeek Reasoner v3.1 at the ten-passage cutoff, 0.440 versus 0.393 (Table 5, p. 14). On GPT 5 insertions, GPT 5 scored 0.309, while DeepSeek Reasoner v3.1 led the other detectors at 0.283 (Table 5, p. 14).
+- [[E-F4]] **The leading models changed with list length.** Primary finding. For the first passage, adjusted scores were 0.83 for GPT 5, 0.82 for Grok 4, and 0.38 for DeepSeek Reasoner v3.1 (Table 6, p. 15). At the ten-passage cutoff, GPT 5 scored 2.76, DeepSeek Reasoner v3.1 scored 2.56, and Grok 4 scored 1.98 (Table 6, p. 15).
+- [[E-F11]] **Outside machine learning, the short-list leader changed.** Primary finding. Across 115 report-error pairs, GPT 5 led DeepSeek Reasoner v3.1 at the ten-passage cutoff, 46.3% versus 27.8% (Table 21 and Appendix G, p. 36). At the three-passage cutoff, DeepSeek Reasoner v3.1 scored 23.5% and Grok 4 scored 19.1%, both ahead of GPT 5 at 17.9% (Table 21, p. 36).
+- **The insertion model mattered after adjustment.** Secondary finding. At the ten-passage cutoff, GPT 5 insertions had an adjusted log-odds coefficient of −0.49 versus the Gemini 2.5 Pro baseline of 0.0 (Table 6, p. 15). Lower coefficients indicate harder-to-locate errors.
+- [[E-F6]] **Some detectors returned much longer candidate lists.** Secondary finding. GPT 5 and DeepSeek Reasoner v3.1 each returned a median of 9 passages, compared with 5 for Claude Sonnet 4.5 (Table 8, p. 17). Grok 4 returned a median of 4 or 5, depending on the insertion group, and Gemini 2.5 Pro returned 4 (Table 8, p. 17).
+- **Human reviewers validated most sampled insertions.** Secondary finding. Reviewers judged 57 of 59 GPT 5 edits valid scientific errors, compared with 53 of 59 Gemini 2.5 Pro edits (Section 5.1, p. 12).
+- **Annotators agreed more on validity than detection.** Secondary finding. Human annotators agreed on error validity in 100% of the detailed audit cases, but disagreed on 32 of 285 detection judgments (Section 5.1, p. 12). On whether a detector located the inserted error, human-to-human Krippendorff’s alpha was 0.73; this metric adjusts agreement for chance (Section 5.1, p. 12).
+- **Automated scoring closely matched consensus human judgments.** Secondary finding. Across 253 consensus cases, automated scoring versus human labels gave Krippendorff’s alpha of 0.93 for whether the detector located the inserted error (Section 5.1, p. 13). For a hit, the scorer’s precision, the share of its positive judgments humans confirmed, was 0.91 (Table 4, p. 13). Its recall, the share of human-confirmed hits it captured, was 0.98 (Table 4, p. 13).
+- **Combining passage checks improved pilot hit scoring.** Secondary finding. Against manual inspection, the combined check scored 0.78 on F1, which balances precision and recall, versus 0.73 for word-edit matching alone (Tables 9 and 11, pp. 31–32). The LLM judge alone scored 0.63 on F1 for the same task (Table 10, p. 32). The full finding is not yet confirmed by a human.
+- **The extension retained different shares of edits.** Secondary finding. Through PDF compilation outside machine learning, 32% of Gemini 2.5 Pro edits survived, compared with 7% of GPT 5 edits (Table 20, p. 36). Two expert annotators agreed on insertion quality in 96% of 24 reviewed errors, with one disagreement (Appendix G, p. 36).
+- **The overall leader topped each reported category.** Tertiary finding. For assumption errors, GPT 5 scored 1.68 on adjusted log-odds, just above DeepSeek Reasoner v3.1 at 1.67 (Table 15, p. 34). For algorithm or proof errors, GPT 5 scored 2.17, above Grok 4 at 1.51 and DeepSeek Reasoner v3.1 at 1.42 (Table 16, p. 34). For incorrect or incomplete analysis, GPT 5 scored 6.59 against DeepSeek Reasoner v3.1 at 5.58 (Table 17, p. 35).
+- **The main pipeline retained few generated edits.** Tertiary finding. Through PDF compilation, Gemini 2.5 Pro retained 1287 of 4025 generated edits, compared with 468 of 9154 for GPT 5 (Table 3, p. 7).
+
+### 💡 Claim supported
+- [[C-C1]] The tested models missed most inserted errors that undermined a report’s claims, even when they could flag several passages.
+- [[C-C2]] Detection varied by model. The model that led on raw detection also led after adjustment for the insertion model.
+- [[C-C3a]] Checking longer lists surfaced more inserted errors for some models. The models that gained most at longer cutoffs also tended to return more passages.
+- [[C-C3b]] A model that places more errors somewhere in a long list can still be worse at putting the error first. Reviewers choosing a tool should consider how many passages they can check.
+- [[C-C5]] Detection also remained low in the preliminary test on computer science reports outside machine learning.
+
+### 🚧 Caveats
+- [[V-V1]] **Not every inserted error was verifiable.** A missed target can reflect an invalid edit rather than an oversight by the detector. The authors describe an edit that "could not be directly identified from the contents of the paper alone" (p. 17).
+- [[V-V2]] **Prior exposure can affect future scores.** Newer models might encounter the reports or the benchmark during training, making it harder to separate detection from recall. "the risk of data contamination increases when models are trained on more recent data" (p. 17).
+- [[V-V4]] **Evidence beyond machine learning is preliminary.** The main benchmark draws from one conference, and the extension stays within computer science. "Currently, the main FLAWS dataset consists only of papers from ICML 2025, which are primarily focused on AI and machine learning." (p. 17)
+- [[V-V6]] **Scores do not explain missed errors.** The study shows where detection rates differ, but it does not trace which reasoning mistakes caused those differences. "Such studies could uncover specific failure modes that are not explicitly addressed in our current work." (p. 18)

@@ -1,0 +1,622 @@
+[
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F1",
+  "tier": "secondary",
+  "statement": "On the CONSORT Validate split (n=20) across 8 prompt and RAG combinations, no retrieval outperformed BM25S and hybrid retrieval and matched contextual retrieval for gpt-o3-mini, while gpt-4o-mini showed no accuracy differences across RAG methods, and zero-shot was non-inferior to few-shot for both models.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8918654139479495,
+    "fidelity": 0.7899104378512987,
+    "numbers_in_source": 0.9622456024853935,
+    "_tokens": 735
+   },
+   "liquid": {
+    "relevancy": 0.5774008203521941,
+    "fidelity": 0.9443876885101722,
+    "numbers_in_source": 0.9710878826478594,
+    "_tokens": 690
+   },
+   "baseten": {
+    "relevancy": 0.8175744761936437,
+    "fidelity": 0.8175744761936437,
+    "numbers_in_source": 0.8807970779778823,
+    "_tokens": 891
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.762,
+    "fidelity": 0.851,
+    "numbers_in_source": 0.938
+   },
+   "score": 0.762,
+   "spread": 0.314
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches the supplied text, confirms n=20 and eight combinations, and supports all stated retrieval and prompting comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F2",
+  "tier": "secondary",
+  "statement": "On the CONSORT Validate split (n=20), no retrieval had the highest cost but the lowest run-time for gpt-o3-mini, whereas contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S for gpt-4o-mini.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9015785650312673,
+    "fidelity": 0.8463663976345239,
+    "numbers_in_source": 0.9859434457738377,
+    "_tokens": 551
+   },
+   "liquid": {
+    "relevancy": 0.6108364497658596,
+    "fidelity": 0.7389224396078857,
+    "numbers_in_source": 0.8855500117862375,
+    "_tokens": 507
+   },
+   "baseten": {
+    "relevancy": 0.8519528019683106,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.8175744761936437,
+    "_tokens": 712
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.788,
+    "fidelity": 0.836,
+    "numbers_in_source": 0.896
+   },
+   "score": 0.788,
+   "spread": 0.291
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "CONSORT Validate split, sample size (n=20), and the specific model names gpt-o3-mini and gpt-4o-mini.",
+   "reason": "The full highlighted quote matches and supports both comparisons: no retrieval had the highest cost and lowest runtime for the reasoning LLM, while contextual and hybrid retrieval were more resource-intensive than no retrieval or BM25S for the generalist LLM."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F3",
+  "tier": "secondary",
+  "statement": "Evaluation on CONSORT Validate (n=20) and CONSORT Test (n=20) showed no differences in accuracy, precision, or recall between splits, and zero-shot remained non-inferior to few-shot on both CONSORT Test (n=20) and SPIRIT Test (n=20).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9247556072850183,
+    "fidelity": 0.6383039425868317,
+    "numbers_in_source": 0.8542814018234445,
+    "_tokens": 716
+   },
+   "liquid": {
+    "relevancy": 0.6718806233854692,
+    "fidelity": 0.6352638842132827,
+    "numbers_in_source": 0.861336635412339,
+    "_tokens": 672
+   },
+   "baseten": {
+    "relevancy": 0.8670357598021706,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.8519528019683106,
+    "_tokens": 867
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.821,
+    "fidelity": 0.729,
+    "numbers_in_source": 0.856
+   },
+   "score": 0.729,
+   "spread": 0.28
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "fail",
+   "unseen": "The zero-shot versus few-shot non-inferiority result on CONSORT Test and SPIRIT Test, and the SPIRIT Test sample size (n=20).",
+   "reason": "The visible highlighted quote matches the first quoted span and both CONSORT sample sizes, but it reports no differences between generalist and reasoning LLMs, not between the Validate and Test splits."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "fail",
+   "unseen": "The second quoted span (zero-shot non-inferior to few-shot on CONSORT and SPIRIT Test) is not in the crop; only the start of 'Zero-shot' is visible, unhighlighted and cut off. The SPIRIT Test n=20 is also not shown.",
+   "reason": "The highlighted first span matches and both CONSORT n=20 values appear, but it reports no differences between the generalist and reasoning LLMs, not between the Validate and Test splits as the finding states, so the comparison is misstated."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On CONSORT Test (n=20) with zero-shot, no-retrieval prompting, o3-mini achieved 90.090% accuracy, 91.211% macro precision, 86.156% macro recall, and 87.342% macro F1, comparable to o1 (91.650% accuracy, 92.742% macro precision, 88.119% macro recall, 89.305% macro F1), exceeding GPT-4o (84.630% accuracy, 79.237% macro F1) and GPT-4o-mini (80.535% accuracy, 74.430% macro F1), and exceeding PubMedBERT on macro metrics (87.5% macro precision, 85.9% macro recall, 85.8% macro F1) though lower on micro F1 (90.090% vs 92.1%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9933961289806208,
+    "fidelity": 0.7382892933464608,
+    "numbers_in_source": 0.8707816287748448,
+    "table_cell_matches": 0.7841452456831058,
+    "_tokens": 1975
+   },
+   "liquid": {
+    "relevancy": 0.9654170904277284,
+    "fidelity": 0.8264340704789265,
+    "numbers_in_source": 0.9533401508257192,
+    "table_cell_matches": 0.8770895363978456,
+    "_tokens": 1769
+   },
+   "baseten": {
+    "relevancy": 0.9995694429186754,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9669140216112958,
+    "_tokens": 2170
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.986,
+    "fidelity": 0.835,
+    "numbers_in_source": 0.924,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.835,
+   "spread": 0.202
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Test-set size (20 articles), zero-shot/no-retrieval settings, model column headers, and the Micro F1 row.",
+   "reason": "The full quote is visible and matches, and the visible accuracy and macro metrics support the stated comparisons, but the crop ends before the Micro F1 row, so the 90.090% versus 92.1% comparison cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "On CONSORT Test (n=20) with zero-shot, no-retrieval prompting, o3-mini averaged 617.259 seconds and 0.676 USD per article, compared with 868.741 seconds and 5.721 USD for o1, 405.529 seconds and 1.217 USD for GPT-4o, and 349.822 seconds and 0.308 USD for GPT-4o-mini.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9638747040317942,
+    "fidelity": 0.916327182249468,
+    "numbers_in_source": 0.9303543288888144,
+    "table_cell_matches": 0.9040810832221856,
+    "_tokens": 1284
+   },
+   "liquid": {
+    "relevancy": 0.8843731882883168,
+    "fidelity": 0.965800952911428,
+    "numbers_in_source": 0.9906626194655895,
+    "table_cell_matches": 0.9621930742288876,
+    "_tokens": 1105
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1476
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.934,
+    "fidelity": 0.95,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.934,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "CONSORT Test label, sample size (n=20), zero-shot/no-retrieval prompting, model column headers, and per-article averaging.",
+   "reason": "The crop shows both quoted rows in full, and all eight time and cost values match in the stated column order and support the comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On SPIRIT Test (n=20) with zero-shot, no-retrieval prompting, o3-mini achieved 92.071% accuracy, 92.853% macro precision, 90.839% macro recall, and 91.077% macro F1, outperforming o1 (90.336% accuracy, 89.155% macro F1), GPT-4o (86.978% accuracy, 85.124% macro F1), GPT-4o-mini (83.451% accuracy, 81.117% macro F1), and SOTA PubMedBERT (84.6% macro precision, 79.3% macro recall, 81.0% macro F1, 89.4% micro F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9952989110325938,
+    "fidelity": 0.8950738163580493,
+    "numbers_in_source": 0.9684189089406497,
+    "table_cell_matches": 0.8868036162732922,
+    "_tokens": 1696
+   },
+   "liquid": {
+    "relevancy": 0.946181222353184,
+    "fidelity": 0.8878724258181847,
+    "numbers_in_source": 0.982806875807919,
+    "table_cell_matches": 0.8978195100129135,
+    "_tokens": 1505
+   },
+   "baseten": {
+    "relevancy": 0.9978172835546547,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1854
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.917,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.906
+   },
+   "score": 0.906,
+   "spread": 0.089
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 20-article sample size, zero-shot/no-retrieval settings, model column headers, o3-mini macro precision and recall, and PubMedBERT macro precision, macro recall, and micro F1.",
+   "reason": "Both quoted rows are fully visible and match the quoted values, with o3-mini having the highest reported accuracy and macro F1 point estimates."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "On SPIRIT Test (n=20) with zero-shot, no-retrieval prompting, o3-mini averaged 544.512 seconds and 0.653 USD per article, compared with 884.151 seconds and 5.710 USD for o1, 391.346 seconds and 1.164 USD for GPT-4o, and 335.157 seconds and 0.306 USD for GPT-4o-mini.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9536858630470785,
+    "fidelity": 0.9175381218006992,
+    "numbers_in_source": 0.9329672755711012,
+    "table_cell_matches": 0.8745536432698798,
+    "_tokens": 1304
+   },
+   "liquid": {
+    "relevancy": 0.8393014989835829,
+    "fidelity": 0.9626113493465946,
+    "numbers_in_source": 0.9851702598146215,
+    "table_cell_matches": 0.9674780779787376,
+    "_tokens": 1105
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1475
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.913,
+    "fidelity": 0.942,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.913,
+   "spread": 0.114
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "SPIRIT Test label, sample size (n=20), zero-shot and no-retrieval settings, per-article basis, and model column headers.",
+   "reason": "Both quoted rows are fully visible, and all reported time and cost values match in the supplied column order and support the stated comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On the BenchReport benchmark (10 systematic reviews, 506 articles, 10,710 human ratings across 10 reporting guidelines), AutoReporter achieved an overall weighted mean accuracy of 91.8%, macro precision of 90.0%, and macro recall of 91.9%, with >90% accuracy in 8 of 10 reviews and substantial agreement (Cohen's kappa >0.6) in 9 of 10 reviews.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9962338885468502,
+    "fidelity": 0.9725260350707398,
+    "numbers_in_source": 0.9840572171672957,
+    "table_cell_matches": 0.7261289020208125,
+    "_tokens": 941
+   },
+   "liquid": {
+    "relevancy": 0.9479200685451397,
+    "fidelity": 0.9563301836139397,
+    "numbers_in_source": 0.9784313262048653,
+    "table_cell_matches": 0.3919150517228358,
+    "_tokens": 867
+   },
+   "baseten": {
+    "relevancy": 0.9982992775885648,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.5621765008857981,
+    "_tokens": 1131
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.981,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.56
+   },
+   "score": 0.56,
+   "spread": 0.334
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The BenchReport name and benchmark composition: 506 articles and 10,710 human ratings across 10 reporting guidelines, and the identification of the 10 reviews as systematic reviews.",
+   "reason": "The highlighted quote is complete and confirms all reported performance values, thresholds, and review counts."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The benchmark details (10 systematic reviews, 506 articles, 10,710 human ratings, 10 reporting guidelines) and the name BenchReport are not in the crop. The crop shows '8 of 10' and '9 of 10' reviews, which fits the 10-review benchmark.",
+   "reason": "The highlighted text is complete and matches the quote. It gives 91.8% weighted mean accuracy, 90.0% macro precision, 91.9% macro recall, >90% accuracy in 8 of 10 reviews and kappa >0.6 in 9 of 10 reviews, all as stated in the finding."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Across the 10 individual systematic reviews in BenchReport, AutoReporter's accuracy ranged from 0.821 (McCord 2021) to 0.979 (Sucha 2020), macro F1 ranged from 0.791 (McCord 2021) to 0.978 (Sucha 2020), and Cohen's kappa ranged from 0.590 (McCord 2021) to 0.957 (Sucha 2020), with only McCord 2021 and Kim 2022 (accuracy 0.878) below 0.90 accuracy.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.985880181745798,
+    "fidelity": 0.7567664612888968,
+    "numbers_in_source": 0.8174015944703231,
+    "table_cell_matches": 0.7055447567862985,
+    "_tokens": 1500
+   },
+   "liquid": {
+    "relevancy": 0.9386642107304028,
+    "fidelity": 0.9393263817443065,
+    "numbers_in_source": 0.9572855933541063,
+    "table_cell_matches": 0.896754137759428,
+    "_tokens": 1227
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1687
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.889,
+    "numbers_in_source": 0.864,
+    "table_cell_matches": 0.836
+   },
+   "score": 0.836,
+   "spread": 0.214
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption and column headers are not visible, so the crop does not independently confirm the BenchReport and AutoReporter labels or the review names assigned to the columns.",
+   "reason": "Both quoted rows match, and the ten visible data columns confirm the stated ranges for accuracy, macro F1, and Cohen's kappa, with only 0.821 and 0.878 below 0.90 accuracy."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Across the 10 BenchReport systematic reviews, AutoReporter's mean run-time per article ranged from 62.785 seconds (Martin 2021) to 596.373 seconds (Chen 2025a), and mean cost per article ranged from 0.020 USD (Martin 2021) to 0.505 USD (Chen 2025b).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9429435867374013,
+    "fidelity": 0.8898182801592526,
+    "numbers_in_source": 0.950275377433777,
+    "table_cell_matches": 0.8451435757973943,
+    "_tokens": 1296
+   },
+   "liquid": {
+    "relevancy": 0.843923979782691,
+    "fidelity": 0.8264340198766288,
+    "numbers_in_source": 0.9294202613263113,
+    "table_cell_matches": 0.8770895363978456,
+    "_tokens": 996
+   },
+   "baseten": {
+    "relevancy": 0.8670357598021706,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1486
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.885,
+    "fidelity": 0.891,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.872
+   },
+   "score": 0.872,
+   "spread": 0.131
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The review names and the caption identifying the 10 columns as BenchReport systematic reviews are not visible.",
+   "reason": "Both quoted rows are fully visible and match, and the stated runtime and cost endpoints are the minimum and maximum values in their respective rows."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "In a pilot case study of 10 systematic reviews (H.C.Y.W. n=5, M.S.F.L n=5), AutoReporter assessed initial mean PRISMA adherence at 73.10% (95% CI 62.72–83.47%) and assessed all 10 manuscripts as having 100% PRISMA adherence after author-consulted revisions addressing flagged deficiencies.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.854584345647112,
+    "fidelity": 0.6943741186286273,
+    "numbers_in_source": 0.8622123576008813,
+    "_tokens": 814
+   },
+   "liquid": {
+    "relevancy": 0.7709654909046909,
+    "fidelity": 0.8720173250786872,
+    "numbers_in_source": 0.9729728567152941,
+    "_tokens": 737
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 993
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.847,
+    "fidelity": 0.83,
+    "numbers_in_source": 0.927
+   },
+   "score": 0.83,
+   "spread": 0.23
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Page number and section heading.",
+   "reason": "Both quoted spans are fully visible and match, and the crop confirms the 10-review sample, both five-review author counts, and the increase from 73.10% mean adherence (95% CI 62.72–83.47%) to 100% for every manuscript after author-consulted revisions."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

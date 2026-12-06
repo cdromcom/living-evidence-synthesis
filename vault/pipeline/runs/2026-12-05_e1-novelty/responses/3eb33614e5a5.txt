@@ -1,0 +1,17 @@
+```json
+{"adjudications": [
+{"id": "F16", "verdict": "A", "fields": [
+{"field": "metrics[0].pdf_page", "a": "19", "b": "20", "correct": "19", "pdf_page": 19, "table_or_figure": "Appendix H, prose", "row": "", "column": "", "span": "The reported standard deviations are typically small, at 0.5–3.0"},
+{"field": "numbers[0].value", "a": "3 runs", "b": "3 runs", "correct": "3", "pdf_page": 18, "table_or_figure": "Table 11 caption", "row": "", "column": "", "span": "Values are mean ± std across the n=3 inference samples"}
+], "reason": "Both readers give 0.5–3.0 as the typical range. The numeral appears at the bottom of page 19, and only the words 'percentage points' spill onto page 20, so 19 is the right locator. B's extremes (0.0 for CycleReviewer-8B Task VF1, 5.1 for Qwen3-8B Problem F1) are correct per Table 11 and do not contradict A, because the text says 'typically'."},
+{"id": "F18", "verdict": "A", "fields": [
+{"field": "metrics[0].value", "a": "2.6", "b": "2.6", "correct": "2.6", "pdf_page": 20, "table_or_figure": "Appendix J, prose", "row": "Claude Opus 4.7", "column": "Grouping VF1", "span": "Claude Opus 4.7 collapses to last place (VF1 = 2.6%)"},
+{"field": "numbers.grouping_rank", "a": "12", "b": "12", "correct": "12", "pdf_page": 21, "table_or_figure": "Figure 7", "row": "Claude Opus 4.7", "column": "Grouping Rank", "span": "Claude Opus 4.7 ... 12"}
+], "reason": "Both readers agree on 2.6% and rank 12. Figure 7 also confirms the other claims in A: DeepSeek-V4-Pro moves 9→5, DeepSeek-V4-Flash 11→7, and GLM-5.1 5→11. B's per-dimension Table 4 values (7.8, 0.0, 0.0, cited to page 8) are not in the provided excerpt, so they cannot be checked here. They are not needed for this finding."},
+{"id": "F19", "verdict": "A", "fields": [
+{"field": "numbers[5].pdf_page (875 instances)", "a": "4 (Text / Table 15)", "b": "4 (prose)", "correct": "4", "pdf_page": 4, "table_or_figure": "§3.2 prose", "row": "", "column": "", "span": "these records yield 875 dimension-specific evaluation instances, of which 649 carry positive labels and 226 carry negative labels."},
+{"field": "numbers.679_papers", "a": "679 (page 18)", "b": "679 (page 18)", "correct": "679", "pdf_page": 18, "table_or_figure": "Appendix G.4", "row": "", "column": "", "span": "We classify 679 papers (deduplicated by title) by contribution type and scientific domain"},
+{"field": "numbers.CS_share", "a": "86.6", "b": "86.6", "correct": "86.6", "pdf_page": 19, "table_or_figure": "Table 14", "row": "Computer Science", "column": "All", "span": "Computer Science 588 86.6 96.5 66.5"}
+], "reason": "The readers' numbers all match the PDF: 619/463/156 pairs, 875/649/226 instances, 50 sets/85 instances (44/13/28), 679 papers, 73.0% Method and 86.6% CS. The only discrepancy is cosmetic: A cites Table 15 for the 875 total with page 4, but the text is on page 4 and Table 15 is on page 20."}
+]}
+```

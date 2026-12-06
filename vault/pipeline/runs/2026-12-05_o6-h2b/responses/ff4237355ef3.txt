@@ -1,0 +1,30 @@
+```json
+{"nodes":{
+"C-C1":{"link_reasons":{},"doubts":{
+"Q-Q1":"Loose match: the claim is about independent use, not about how well LLMs screen trials.",
+"Q-Q3":"Loose match: the reason itself says the claim is not about repeatability across runs.",
+"E-F24":"Reason does not hold well: sensitivity 0.94 and specificity 0.89 are not clearly a failure to separate risk levels; only the F1 is low."}},
+"C-C2":{"link_reasons":{},"doubts":{
+"Q-Q1":"Loose match: fair agreement with experts says little about how well LLMs work as a screen."}},
+"C-C3":{"link_reasons":{},"doubts":{
+"Q-Q1":"Loose match: the reason is vague, and the claim compares agreement with trained reviewers rather than addressing screening."}},
+"C-C4":{"link_reasons":{},"doubts":{
+"Q-Q4":"Loose match: the claim is about why ratings disagree, not whether LLMs are feasible in systematic reviews."}},
+"C-C5":{"link_reasons":{},"doubts":{
+"E-F21":"Weak support: the reasoning model has the higher F1 here (0.45 vs 0.43 for DeepSeek), so it does not clearly back the claim.",
+"E-F23":"Weak support: DeepSeek's F1 of 0.43 is slightly below ChatGPT's 0.45 on the same tool, so the match is loose."}},
+"C-C6":{"link_reasons":{},"doubts":{
+"Q-Q4":"Loose match: the claim contrasts simple and contextual checks and does not directly address feasibility in systematic reviews."}},
+"C-C7":{"link_reasons":{},"doubts":{
+"E-F1":"Loose match: fair agreement shows limits, not that LLMs help as a triage or second assessor.",
+"E-F2":"Loose match: fair agreement shows limits, not that LLMs help as a triage or second assessor.",
+"E-F3":"Loose match: fair agreement shows limits, not that LLMs help as a triage or second assessor.",
+"E-F4":"Loose match: fair agreement shows limits, not that LLMs help as a triage or second assessor.",
+"E-F5":"Loose match: very low agreement argues against use rather than for an assistive role.",
+"E-F6":"Loose match: very low agreement argues against use rather than for an assistive role.",
+"E-F7":"Loose match: very low agreement argues against use rather than for an assistive role.",
+"E-F8":"Loose match: very low agreement argues against use rather than for an assistive role.",
+"E-F26":"Loose match: a systematic shift toward higher risk ratings is a limitation, not support for an assistive role.",
+"E-F28":"Loose match: unchanged low overall agreement does not show that supervised triage is useful."}}
+}}
+```

@@ -1,0 +1,22 @@
+```json
+{"ratings": [
+{"signal": "construct-validity", "rating": "some-concerns", "page": 3, "quote_start": "The output of the LLM included the binary rating", "quote_end": "(0: not wholly reported; 1: wholly reported)", "locator": "Methods, LLM and Prompt Method Design", "confidence": "medium"},
+{"signal": "internal-validity", "rating": "some-concerns", "page": 5, "quote_start": "AutoReporter assessed all revised manuscripts to have 100%", "quote_end": "detect the edits made to address item-specific reporting deficiencies.", "locator": "Results", "confidence": "medium"},
+{"signal": "external-validity", "rating": "some-concerns", "page": 5, "quote_start": "To confirm generalizability beyond SPIRIT-CONSORT-TM, we created the public", "quote_end": "human ratings of reporting item adherence (Supplementary Table 4).", "locator": "Results", "confidence": "medium"},
+{"signal": "statistical-rigor", "rating": "some-concerns", "page": 4, "quote_start": "Notably, zero-shot prompting was non-inferior to few-shot", "quote_end": "or reasoning (Figure 1E) LLMs.", "locator": "Results, Figure 1", "confidence": "medium"},
+{"signal": "reproducibility", "rating": "low-risk", "page": 7, "quote_start": "Code generated and used in this study", "quote_end": "this study is available at https://github.com/patrickli53/autoreporter.", "locator": "Code Availability", "confidence": "medium"},
+{"signal": "baseline-adequacy", "rating": "partial", "page": 5, "quote_start": "The o3-mini LLM with zero-shot, no-retrieval prompts consistently matched or surpassed", "quote_end": "macro F1) Test evaluations (Table 1).", "locator": "Results, Table 1", "confidence": "medium"},
+{"signal": "human-baseline", "rating": "partial", "page": 3, "quote_start": "BenchReport is a novel benchmark dataset that aggregates 10,710", "quote_end": "spanning 10 reporting guidelines, 7 clinical domains, and 6 article types", "locator": "Methods, Datasets", "confidence": "medium"},
+{"signal": "train-dev-test", "rating": "addressed", "page": 4, "quote_start": "Evaluation of AutoReporter on the CONSORT Validate (n=20)", "quote_end": "confirming generalizability on hold-out data (Supplementary Figure 3).", "locator": "Results", "confidence": "medium"},
+{"signal": "ablation-experiments", "rating": "addressed", "page": 4, "quote_start": "On the CONSORT Validate set (n=20), we evaluated eight combinations", "quote_end": "reasoning (gpt-o3-mini) LLMs (Supplementary Table 2).", "locator": "Results, Figure 1", "confidence": "high"},
+{"signal": "confidence-intervals", "rating": "addressed", "page": 5, "quote_start": "To pilot this real-world use case, we sampled", "quote_end": "(95% CI 62.72–83.47%) assessed by AutoReporter.", "locator": "Results, Table 1, Table 2", "confidence": "high"},
+{"signal": "chance-corrected-metrics", "rating": "partial", "page": 5, "quote_start": "AutoReporter achieved over 90% accuracy in 8 of 10 reviews", "quote_end": "macro precision of 90.0%, and macro recall of 91.9% (Figure 3).", "locator": "Results, Table 2", "confidence": "medium"},
+{"signal": "multiple-comparisons", "rating": "addressed", "page": 4, "quote_start": "Differences between prompt methods and LLMs were compared using", "quote_end": "Wilcoxon tests with Benjamini–Hochberg correction.", "locator": "Methods, Statistics", "confidence": "high"},
+{"signal": "data-leakage", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods", "confidence": "medium"},
+{"signal": "statistical-power", "rating": "not-justified", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods", "confidence": "high"},
+{"signal": "effect-size", "rating": "partial", "page": 5, "quote_start": "The o3-mini LLM also performed comparably to the o1", "quote_end": "at substantially lower cost (US$0.68 vs. US$5.72).", "locator": "Results, Table 1", "confidence": "medium"},
+{"signal": "exact-p-values", "rating": "not-addressed", "page": null, "quote_start": "none", "quote_end": "", "locator": "Results, Figure 1, Figure 2", "confidence": "high"},
+{"signal": "spin", "rating": "not-addressed", "page": 5, "quote_start": "we observed that 1) zero-shot with no RAG retrieval achieves", "quote_end": "superior performance compared to few-shot and RAG retrieval techniques,", "locator": "Discussion", "confidence": "medium"},
+{"signal": "study-type", "rating": "exploratory", "page": null, "quote_start": "none", "quote_end": "", "locator": "Methods", "confidence": "medium"}
+]}
+```

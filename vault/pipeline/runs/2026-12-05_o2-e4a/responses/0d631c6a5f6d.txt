@@ -1,0 +1,448 @@
+{
+  "nodes": [
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "E-F1": "The accuracy range shows how closely the best and worst setups matched the human labels.",
+        "E-F2": "The endpoints show how much end-to-end accuracy varied across model and prompt combinations."
+      },
+      "statement": "Gemini 3.1 Pro with Basic prompting matched human causal labels on scientific abstracts most accurately across 32 setups, and GPT-4o mini with SR prompting matched them least accurately (accuracy: 0.853 vs. 0.698).",
+      "quote": "Basic 0.853 0.901 0.715 0.808 0.853",
+      "page": 13
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F7"],
+      "link_reasons": {
+        "E-F1": "Overlapping intervals show uncertainty in the ranking of models by overall F1 score.",
+        "E-F7": "The nonoverlapping intervals show a clearer difference in false-positive rates than in top models' overall scores."
+      },
+      "statement": "With Basic prompting on scientific abstracts, Gemini 3.1 Pro's F1 score interval overlapped Claude Opus 4.6's, but its false-positive interval fell below GPT-5's (95% intervals: F1 score 0.831-0.874 vs. 0.810-0.860; rate 23.7-34.6% vs. 45.8-57.5%).",
+      "quote": "Gemini 3.1 Pro 0.853 [0.831, 0.874] 29.2 [23.7, 34.6]",
+      "page": 13
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F11", "E-F13"],
+      "link_reasons": {
+        "E-F11": "A correct final label did not always mean the model had extracted the conclusion accurately.",
+        "E-F13": "The recovery rates show how often low extraction similarity and a correct final label occurred together."
+      },
+      "statement": "Claude Opus 4.6 and GPT-4o mini with Basic prompting sometimes matched human causal labels on scientific abstracts despite low similarity to human-extracted conclusions (SBERT cosine below 0.7; recovery: 15.3% vs. 25.3%).",
+      "quote": "We also observe a complementary “lucky recovery” pattern: in 15–25% of cases, models produce imperfect extractions but still assign the correct end-to-end label.",
+      "page": 6
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F11", "E-F12", "E-F14"],
+      "link_reasons": {
+        "E-F11": "Human ratings show what the similarity measure captures when separating extraction from classification errors.",
+        "E-F12": "Human ratings show that low similarity did not necessarily mean the extraction lost causal meaning.",
+        "E-F14": "Comparing SBERT similarity with human ratings tests the measure used to score extraction."
+      },
+      "statement": "GPT-4o with Basic prompting preserved causal meaning in 100 sampled scientific abstract extractions by human ratings, which rose with SBERT similarity (mean score: 4.44 of 5; Spearman correlation: 0.397; Pearson correlation: 0.412).",
+      "quote": "Mean human scores increase monotonically with SBERT cosine (Table B.5), with a statistically significant Spearman correlation of ρ = 0.397 (p < 0.0001) and Pearson r = 0.412 (p < 0.0001).",
+      "page": 14
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F8", "E-F11"],
+      "link_reasons": {
+        "E-F7": "The case study shows that false causal labels can persist across prompts.",
+        "E-F8": "The comparison shows which persistent false positives few-shot prompting was more likely to correct.",
+        "E-F11": "Providing human-extracted conclusions distinguished extraction errors from errors that persisted at classification."
+      },
+      "statement": "GPT-5 with few-shot prompting corrected 34 of 117 persistent false causal labels on scientific abstracts, recovering more often from extraction errors than from errors that remained with human-extracted conclusions (43.1% vs. 18.2%).",
+      "quote": "Few-Shot prompting resolves 34 of the 117 persistent false positives (29.1%), recovering 22 extraction-induced cases (43.1%) versus 12 classification-inherent cases (18.2%).",
+      "page": 15
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F11"],
+      "link_reasons": {
+        "E-F7": "False-positive rates differed even more across models when they classified abstracts directly.",
+        "E-F11": "Removing extraction did not remove differences in false-positive rates across models."
+      },
+      "statement": "Four models directly classified 200 scientific abstracts against human causal labels, with wider false-positive gaps than after extraction and GPT-5 still most prone to false positives and Qwen 3.5 397B best calibrated.",
+      "quote": "False-positive rates diverge more sharply than in the end-to-end pipeline, with GPT-5 remaining the most biased and Qwen the most calibrated.",
+      "page": 7
+    },
+    {
+      "id": "E-F22",
+      "type": "EVD",
+      "source_id": "F22",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F6", "E-F7", "E-F15"],
+      "link_reasons": {
+        "E-F1": "Independent agreement shows how reliable the human labels were before the annotators resolved disagreements.",
+        "E-F2": "The annotators' agreement qualifies the shared reference standard used to compare setups.",
+        "E-F6": "Human agreement qualifies the reference used to count mistakes on each causal label.",
+        "E-F7": "The raters did not always agree on which conclusions belonged in the non-causal reference class.",
+        "E-F15": "The classifier comparison used consensus labels that the human raters did not always assign independently."
+      },
+      "statement": "The two human raters who set the reference labels for 1,000 AI4Science abstracts across 20 disciplines agreed with each other imperfectly on whether conclusions were causal before resolving disagreements (Cohen's kappa: 0.638).",
+      "quote": "Pre-adjudication Cohen’s κ for the causal/non-causal classification is 0.638, indicating substantial inter-annotator agreement.",
+      "page": 3
+    },
+    {
+      "id": "E-F23",
+      "type": "EVD",
+      "source_id": "F23",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {},
+      "statement": "Human raters labeled more of the 1,000 AI4Science abstracts across 20 disciplines causal than non-causal, with the causal share lowest in Materials Science and highest in Organic Chemistry (740 vs. 260 overall; 50% vs. 98%).",
+      "quote": "In the final dataset, 74.0% of abstracts (n=740) are labeled causal, and 26.0% (n=260) are labeled non-causal.",
+      "page": 3
+    },
+    {
+      "id": "E-F24",
+      "type": "EVD",
+      "source_id": "F24",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F6", "E-F7", "E-F20"],
+      "link_reasons": {
+        "E-F1": "The reported scores exclude Claude Opus refusals rather than counting them as wrong judgments.",
+        "E-F2": "Unequal refusal rates mean that model comparisons need not cover the same abstracts.",
+        "E-F6": "Error rates for Claude Opus omit abstracts that its API declined to process.",
+        "E-F7": "Refusals reduce the set of abstracts included in the false-positive analysis.",
+        "E-F20": "Biomedical refusals reduced the coverage of the discipline-level evaluation."
+      },
+      "statement": "Claude Opus 4.6 refused biomedical abstracts that the study then excluded from scoring, while the other tested models had lower reported refusal rates (about 2.6% on biomedical abstracts vs. below 0.5% for other models).",
+      "quote": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation. Other models exhibited refusal rates below 0.5%.",
+      "page": 9
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs tell whether the main conclusion of a scientific abstract is causal?",
+      "original_wording": "Using 1,000 manually annotated abstracts spanning 20 disciplines, we evaluate eight frontier LLMs under four prompting strategies on a causal conclusion identification task."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How reliably can LLMs identify causal conclusions in research reports?",
+      "original_wording": "In this work, we present an extensive evaluation of state-of-the-art LLMs for identifying causal conclusions in scientific literature, providing practical insights for scientists seeking to use LLMs for scientific discovery and for AI researchers developing causal reasoning systems."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How do proprietary and open-weight LLMs compare at identifying causal conclusions in scientific abstracts?",
+      "original_wording": "We then use this dataset to evaluate eight LLMs, including six proprietary and two open-weight models, under four prompting strategies for causal conclusion identification."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "When LLMs mislabel causality in scientific abstracts, do they pick the wrong conclusion or misjudge the right one?",
+      "original_wording": "To understand where errors arise, we further decompose the end-to-end task into two complementary settings: conclusion extraction and classification given human-annotated conclusions."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How well do LLMs identify causal conclusions in scientific abstracts compared with simpler methods?",
+      "original_wording": "In each setting, we compare LLM performance with non-LLM baselines."
+    },
+    {
+      "id": "Q-Q6",
+      "type": "QUE",
+      "source_id": "Q6",
+      "title": "How does LLM accuracy at identifying causal conclusions vary across scientific fields?",
+      "original_wording": "Finally, we conduct a discipline-level analysis to examine cross-field heterogeneity."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "statement": "LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions.",
+      "quote": "All eight models systematically produce false-positive causal predictions, misclassifying non-causal conclusions more frequently than missing true causal ones.",
+      "supports": ["E-F6", "E-F7"],
+      "link_reasons": {
+        "Q-Q1": "The claim explains which kind of error is more common when models label abstract conclusions.",
+        "Q-Q2": "The tendency to overcall causality limits how reliably models can identify causal conclusions.",
+        "Q-Q3": "The same direction of error occurs across the tested proprietary and open-weight models.",
+        "E-F6": "Comparing errors on causal and non-causal conclusions shows which kind of mistake is more common.",
+        "E-F7": "False-positive rates across models show that overcalling causality is not confined to one model."
+      }
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "answers_QUE": ["Q-Q3", "Q-Q5"],
+      "statement": "Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal.",
+      "quote": "Thus, supervised fine-tuning improves aggregate accuracy",
+      "supports": ["E-F15"],
+      "link_reasons": {
+        "Q-Q3": "The claim gives a point of comparison for proprietary and open-weight LLMs on causal labeling.",
+        "Q-Q5": "The claim identifies an advantage of a supervised baseline on classifying causal conclusions.",
+        "E-F15": "The supervised classifier's aggregate performance supports the conclusion on classification."
+      }
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "answers_QUE": ["Q-Q3", "Q-Q5"],
+      "statement": "Supervised fine-tuning alone does not reliably prevent false causal labels.",
+      "quote": "but does not automatically resolve calibration.",
+      "supports": ["E-F16"],
+      "link_reasons": {
+        "Q-Q3": "The claim shows why comparing models on overall scores alone can miss differences in false causal labels.",
+        "Q-Q5": "The claim identifies a weakness that can persist in a supervised baseline.",
+        "E-F16": "The classification-only comparison shows that supervised training does not guarantee fewer false positives."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "answers_QUE": ["Q-Q2"],
+      "statement": "A binary causal label misses distinctions between clear causal claims and language that merely suggests causation.",
+      "quote": "The systematic false-positive pattern suggests causal meaning in abstracts lies on a continuum, often describing mechanisms or associations that invite causal interpretation without being purely causal.",
+      "supports": ["E-F6", "E-F7", "E-F18", "E-F22"],
+      "link_reasons": {
+        "Q-Q2": "The claim explains why identifying causal conclusions is harder than assigning a binary label suggests.",
+        "E-F6": "Uneven errors across the labels show that models have more trouble recognizing non-causal conclusions.",
+        "E-F7": "Repeated false causal labels show that the boundary is difficult for different models.",
+        "E-F18": "Some non-causal conclusions still received causal labels after the extraction step was removed.",
+        "E-F22": "Human disagreement before adjudication also shows that the binary boundary is not always clear."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "answers_QUE": ["Q-Q1", "Q-Q5"],
+      "statement": "Better overall performance at detecting causal claims can come with more false causal labels.",
+      "quote": "Results show that all LLMs systematically produce false-positive causal predictions on non-causal abstracts, while also indicating a trade-off between aggregate accuracy and calibration: higher aggregate F1 is often associated with higher false-positive rate.",
+      "supports": ["E-F7", "E-F15", "E-F16"],
+      "link_reasons": {
+        "Q-Q1": "The claim explains why a better overall score does not necessarily mean fewer false causal labels.",
+        "Q-Q5": "The claim shows why comparisons with supervised baselines should consider false positives as well as overall scores.",
+        "E-F7": "False-positive rates provide the error measure that can diverge from overall model performance.",
+        "E-F15": "The supervised classifier's overall score supplies one side of the comparison with LLMs.",
+        "E-F16": "The classification-only false-positive rates supply the other side of the comparison with overall scores."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "answers_QUE": ["Q-Q2"],
+      "statement": "LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings.",
+      "quote": "LLM-based causal extraction should therefore be treated as a screening tool requiring human verification, rather than as a replacement for expert judgment, particularly in high-stakes settings such as systematic reviews and policy analysis.",
+      "supports": ["E-F7", "E-F10", "E-F18", "E-F19"],
+      "link_reasons": {
+        "Q-Q2": "The claim distinguishes first-pass screening from reliable standalone judgment.",
+        "E-F7": "False causal labels across models explain why screening results need verification.",
+        "E-F10": "The trade-off between missed and false causal labels limits what a screening setup can establish.",
+        "E-F18": "Persistent false positives show that changing the prompt does not eliminate the need for verification.",
+        "E-F19": "Direct classification still produced false positives, so removing extraction did not remove the need for verification."
+      }
+    },
+    {
+      "id": "C-C6",
+      "type": "CLM",
+      "source_id": "C6",
+      "answers_QUE": ["Q-Q3"],
+      "statement": "Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions.",
+      "quote": "These results suggest that frontier open-weight models are comparable to proprietary models in identifying causal conclusions from scientific text.",
+      "supports": ["E-F1", "E-F3"],
+      "link_reasons": {
+        "Q-Q3": "The claim directly compares open-weight and proprietary models on the same task.",
+        "E-F1": "Benchmark scores provide a shared basis for comparing the model families.",
+        "E-F3": "The comparison between open-weight and proprietary models supports the conclusion that their performance is similar."
+      }
+    },
+    {
+      "id": "C-C7",
+      "type": "CLM",
+      "source_id": "C7",
+      "answers_QUE": ["Q-Q3"],
+      "statement": "The best LLM setup depends on whether false alarms or missed causal claims matter more.",
+      "quote": "The optimal model-prompt configuration therefore depends on the downstream application’s tolerance for false positives versus false negatives.",
+      "supports": ["E-F8", "E-F10", "E-F21"],
+      "link_reasons": {
+        "Q-Q3": "The claim explains why model comparisons can favor different setups depending on which error matters most.",
+        "E-F8": "Prompt changes affect the balance between false alarms and missed causal claims.",
+        "E-F10": "Setups that catch more causal claims need not be the ones that produce the fewest false alarms.",
+        "E-F21": "Variation in error patterns across fields helps explain why a setup may not suit every application."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Testing only abstracts left causal reasoning elsewhere in full research reports unevaluated.",
+      "quote": "Our evaluation is based on 1,000 English-language abstracts spanning 20 disciplines. Although this provides broad cross-disciplinary coverage, abstracts may not capture causal reasoning distributed across full paper sections (Teufel, 1999).",
+      "applies_to": ["E-F1", "E-F2", "E-F6", "E-F7", "E-F20", "E-F21"],
+      "link_reasons": {
+        "E-F1": "End-to-end scores do not establish how well models identify causal conclusions in full reports.",
+        "E-F2": "Comparisons of prompting strategies do not cover longer texts with reasoning spread across sections.",
+        "E-F6": "The observed error pattern may change when models see causal reasoning elsewhere in a report.",
+        "E-F7": "Abstract-only false-positive rates may not carry over to judgments informed by full reports.",
+        "E-F20": "Field comparisons use only the causal information presented in abstracts.",
+        "E-F21": "Differences across fields may change when models have access to the full reports."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Binary reference labels forced graded scientific claims into causal or non-causal categories.",
+      "quote": "Our binary causal/non-causal scheme, which aims to support consistent evaluation across disciplines, does not capture the graded nature of scientific causal claims (Yu et al., 2019), representing an important direction for future work.",
+      "applies_to": ["E-F1", "E-F6", "E-F7", "E-F15", "E-F22"],
+      "link_reasons": {
+        "E-F1": "Overall scores measure agreement with binary labels, not judgment of how strongly a conclusion implies causation.",
+        "E-F6": "A counted error can reflect a borderline claim that the labels force into one class.",
+        "E-F7": "A false positive can be a claim that suggests causation but does not meet the binary standard.",
+        "E-F15": "The classifier comparison does not test whether systems can distinguish degrees of causal meaning.",
+        "E-F22": "Human agreement reflects choices between binary labels, not agreement on degrees of causal meaning."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Uncontrolled updates to hosted models limited reproducibility across API versions.",
+      "quote": "Because model versioning and internal updates are beyond our control, results may vary over time or across API versions.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10"],
+      "link_reasons": {
+        "E-F1": "The reported end-to-end scores may change after a hosted model update.",
+        "E-F2": "The measured differences between prompt setups may change across model versions.",
+        "E-F3": "The comparison between model families reflects the hosted versions tested.",
+        "E-F6": "The balance between kinds of classification errors may change after updates.",
+        "E-F7": "False-positive rates may not reproduce on later API versions.",
+        "E-F8": "The effect of changing prompts may depend on the hosted model version.",
+        "E-F9": "Results for the tested prompts may change if providers update the models.",
+        "E-F10": "The best setup for avoiding a particular error may change with a new model version."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "Excluding biomedical abstracts that Claude Opus 4.6 refused made its scores conditional on API coverage.",
+      "quote": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation.",
+      "applies_to": ["E-F1", "E-F2", "E-F6", "E-F7", "E-F20", "E-F24"],
+      "link_reasons": {
+        "E-F1": "The aggregate scores do not count omitted refusals as failed judgments.",
+        "E-F2": "Model and prompt comparisons may not use the same set of abstracts.",
+        "E-F6": "The error breakdown does not include biomedical abstracts that the API refused.",
+        "E-F7": "The false-positive rate describes scored abstracts only, not every abstract submitted.",
+        "E-F20": "The omissions reduce scoring coverage in biomedical fields.",
+        "E-F24": "The excluded cases are coverage failures rather than scored classification errors."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "Few non-causal abstracts per field made discipline-level performance estimates imprecise.",
+      "quote": "Per-discipline CIs are naturally wider due to smaller within-discipline sample sizes (50 abstracts per field, with 1–25 non-causal cases).",
+      "applies_to": ["E-F20", "E-F21", "E-F23"],
+      "link_reasons": {
+        "E-F20": "Sparse non-causal cases make field-level false-positive estimates sensitive to individual abstracts.",
+        "E-F21": "Small within-field samples make differences between disciplines less precise.",
+        "E-F23": "The class counts show which fields have the least data for estimating errors on non-causal conclusions."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "SBERT similarity can fall when wording changes even if the extraction preserves the causal meaning.",
+      "quote": "The metric is nevertheless sensitive to phrasing variation rather than a direct measure of causal semantics, which we note as a caveat when interpreting extraction-only results.",
+      "applies_to": ["E-F11", "E-F12", "E-F14", "E-F17"],
+      "link_reasons": {
+        "E-F11": "Low similarity can make a sound extraction look like an extraction error.",
+        "E-F12": "Some apparent recoveries may be correct labels following an adequate paraphrase.",
+        "E-F14": "An extraction score can reflect wording differences as well as loss of causal content.",
+        "E-F17": "Association with human ratings does not make similarity a direct measure of causal meaning."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "The study did not test a supervised pipeline that both extracted conclusions and classified them.",
+      "quote": "The higher aggregate F1 achieved by the fine-tuned SciBERT model for conclusion extraction suggests the potential of an end-to-end pipeline that combines a supervised conclusion extractor with a supervised classifier, providing a natural direction for future work.",
+      "applies_to": ["E-F15", "E-F16"],
+      "link_reasons": {
+        "E-F15": "A supervised result on one stage does not establish performance for a fully supervised pipeline.",
+        "E-F16": "Classification-only false-positive rates do not show what would happen after supervised extraction."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C1",
+      "link": "E-F16",
+      "reason": "The quoted conclusion concerns the direction of errors across LLMs, not whether that direction depends on model size."
+    },
+    {
+      "node": "C-C2b",
+      "link": "E-F8",
+      "reason": "The prompting comparison does not test whether supervised fine-tuning alone prevents false causal labels."
+    },
+    {
+      "node": "C-C3",
+      "link": "Q-Q6",
+      "reason": "The quoted conclusion explains ambiguity in binary labels but does not compare fields."
+    },
+    {
+      "node": "C-C4",
+      "link": "Q-Q6",
+      "reason": "The quoted trade-off does not say how performance varies by field."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F20",
+      "reason": "Cross-field performance differences do not by themselves establish the quoted trade-off."
+    },
+    {
+      "node": "C-C4",
+      "link": "E-F21",
+      "reason": "The discipline-level analysis does not directly establish the quoted trade-off."
+    },
+    {
+      "node": "C-C7",
+      "link": "Q-Q6",
+      "reason": "The claim concerns which errors an application can tolerate, not how accuracy varies across fields."
+    }
+  ]
+}

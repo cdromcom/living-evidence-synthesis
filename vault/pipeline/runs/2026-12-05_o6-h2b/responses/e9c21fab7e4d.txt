@@ -1,0 +1,393 @@
+{
+  "nodes": [
+    {
+      "id": "E-F24", "type": "EVD", "source_id": "F24", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised the statement of aims with CASP in 21 qualitative reports on AI in healthcare from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 21 vs. 20 yes; 0 vs. 1 no; 0 vs. 0 unclear).",
+      "quote": "Q1: Statement of aims 20 (95.2) 1 (4.8) 0 (0) 21 (100) 0 (0) 0 (0)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F3"],
+      "link_reasons": {"E-F1": "The counts show how each rater used the CASP categories for study aims.", "E-F3": "The model said yes to every study, while reviewers gave one no rating."}
+    },
+    {
+      "id": "E-F25", "type": "EVD", "source_id": "F25", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised methodology with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 19 vs. 16 yes; 0 vs. 2 no; 2 vs. 3 unclear).",
+      "quote": "Q2: Appropriate methodology 16 (76.2) 2 (9.5) 3 (14.3) 19 (90.5) 0 (0) 2 (9.5)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F4"],
+      "link_reasons": {"E-F1": "The methodology counts show one source of rating differences on CASP.", "E-F4": "The model rated methodology as appropriate more often and never used no."}
+    },
+    {
+      "id": "E-F26", "type": "EVD", "source_id": "F26", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised research design with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 17 vs. 1 yes; 0 vs. 1 no; 4 vs. 19 unclear).",
+      "quote": "Q3: Appropriate research design 1 (4.8) 1 (4.8) 19 (90.5) 17 (81.0) 0 (0) 4 (19.0)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F5"],
+      "link_reasons": {"E-F1": "The design ratings show a large difference in category use on CASP.", "E-F5": "The model usually rated design yes, while reviewers usually rated it unclear."}
+    },
+    {
+      "id": "E-F27", "type": "EVD", "source_id": "F27", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised recruitment with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer yes ratings than human reviewers (model vs. human: 13 vs. 18 yes; 0 vs. 0 no; 8 vs. 3 unclear).",
+      "quote": "Q4: Appropriate recruitment strategy 18 (85.7) 0 (0) 3 (14.3) 13 (61.9) 0 (0) 8 (38.1)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F6"],
+      "link_reasons": {"E-F1": "The recruitment counts show a CASP item where the model gave fewer positive ratings.", "E-F6": "The model used unclear more often than reviewers when judging recruitment."}
+    },
+    {
+      "id": "E-F28", "type": "EVD", "source_id": "F28", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised data collection with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 19 vs. 17 yes; 0 vs. 1 no; 2 vs. 3 unclear).",
+      "quote": "Q5: Appropriate data collection 17 (81.0) 1 (4.8) 3 (14.3) 19 (90.5) 0 (0) 2 (9.5)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F7"],
+      "link_reasons": {"E-F1": "The data collection counts show how ratings differed on this CASP item.", "E-F7": "The model more often rated data collection appropriate and did not use no."}
+    },
+    {
+      "id": "E-F29", "type": "EVD", "source_id": "F29", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised researcher-participant ties with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer no ratings than human reviewers (model vs. human: 1 vs. 2 yes; 5 vs. 18 no; 15 vs. 1 unclear).",
+      "quote": "Q6: Researcher-participant relationship 2 (9.5) 18 (85.7) 1 (4.8) 1 (4.8) 5 (23.8) 15 (71.4)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F8"],
+      "link_reasons": {"E-F1": "The relationship ratings show a marked CASP difference in the use of no and unclear.", "E-F8": "The model mostly used unclear for researcher-participant ties, while reviewers mostly used no."}
+    },
+    {
+      "id": "E-F30", "type": "EVD", "source_id": "F30", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised ethics with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave as many yes ratings as human reviewers but no no ratings (model vs. human: 17 vs. 17 yes; 0 vs. 3 no; 4 vs. 1 unclear).",
+      "quote": "Q7: Ethics 17 (81.0) 3 (14.3) 1 (4.8) 17 (81.0) 0 (0) 4 (19.0)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F9"],
+      "link_reasons": {"E-F1": "The ethics counts show that equal yes totals can hide differences in category use.", "E-F9": "The yes totals matched for ethics, but the model gave more unclear ratings."}
+    },
+    {
+      "id": "E-F31", "type": "EVD", "source_id": "F31", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised analysis rigor with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 14 vs. 9 yes; 0 vs. 5 no; 7 vs. 7 unclear).",
+      "quote": "Q8: Rigorous data analysis 9 (42.9) 5 (23.8) 7 (33.3) 14 (66.7) 0 (0) 7 (33.3)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F10"],
+      "link_reasons": {"E-F1": "The counts show more positive model ratings on a CASP item about rigor.", "E-F10": "The unclear totals matched for analysis rigor, but only reviewers used no."}
+    },
+    {
+      "id": "E-F32", "type": "EVD", "source_id": "F32", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised statements of findings with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer yes ratings than human reviewers (model vs. human: 18 vs. 20 yes; 0 vs. 1 no; 3 vs. 0 unclear).",
+      "quote": "Q9: Statement of findings 20 (95.2) 1 (4.8) 0 (0) 18 (85.7) 0 (0) 3 (14.3)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F11"],
+      "link_reasons": {"E-F1": "The counts show that the model did not give more yes ratings on every CASP item.", "E-F11": "Only the model used unclear when appraising the statement of findings."}
+    },
+    {
+      "id": "E-F33", "type": "EVD", "source_id": "F33", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised research value with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and matched human reviewers on every report (both: 21 yes; 0 no; 0 unclear).",
+      "quote": "Q10: Value of research 21 (100) 0 (0) 0 (0) 21 (100) 0 (0) 0 (0)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F12"],
+      "link_reasons": {"E-F1": "The counts identify a CASP item with complete agreement.", "E-F12": "The model and reviewers rated research value yes for every report."}
+    },
+    {
+      "id": "E-F34", "type": "EVD", "source_id": "F34", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised worldview-method fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer no ratings than human reviewers (model vs. human: 9 vs. 0 yes; 1 vs. 21 no; 11 vs. 0 unclear).",
+      "quote": "Q1: Worldview-methodology congruity 0 (0) 21 (100) 0 (0) 9 (42.9) 1 (4.8) 11 (52.4)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F13"],
+      "link_reasons": {"E-F2": "Worldview-method fit shows a sharp difference in category use on JBI.", "E-F13": "Reviewers always rated worldview-method fit no, while the model usually used other categories."}
+    },
+    {
+      "id": "E-F35", "type": "EVD", "source_id": "F35", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised objective-method fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 20 vs. 17 yes; 0 vs. 3 no; 1 vs. 1 unclear).",
+      "quote": "Q2: Objective and method congruity 17 (81.0) 3 (14.3) 1 (4.8) 20 (95.2) 0 (0) 1 (4.8)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F14"],
+      "link_reasons": {"E-F2": "Objective-method fit shows a JBI item where the model rated studies more favorably.", "E-F14": "The model rated objective-method fit yes more often and never used no."}
+    },
+    {
+      "id": "E-F36", "type": "EVD", "source_id": "F36", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised design-data collection fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer yes ratings than human reviewers (model vs. human: 17 vs. 18 yes; 0 vs. 0 no; 4 vs. 3 unclear).",
+      "quote": "Q3: Design and data collection method congruity 18 (85.7) 0 (0) 3 (14.3) 17 (81.0) 0 (0) 4 (19.0)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F15"],
+      "link_reasons": {"E-F2": "The counts show a JBI item with similar category totals for the model and reviewers.", "E-F15": "Neither side used no for design-data collection fit, and the model used unclear slightly more often."}
+    },
+    {
+      "id": "E-F37", "type": "EVD", "source_id": "F37", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised design-analysis fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 19 vs. 11 yes; 0 vs. 5 no; 2 vs. 5 unclear).",
+      "quote": "Q4: Design and analysis congruity 11 (52.4) 5 (23.8) 5 (23.8) 19 (90.5) 0 (0) 2 (9.5)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F16"],
+      "link_reasons": {"E-F2": "The design-analysis counts show a marked gap in positive ratings on JBI.", "E-F16": "The model usually rated design-analysis fit yes and never rated it no."}
+    },
+    {
+      "id": "E-F38", "type": "EVD", "source_id": "F38", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised method-interpretation fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 20 vs. 14 yes; 0 vs. 2 no; 1 vs. 5 unclear).",
+      "quote": "Q5: Method and interpretation of results congruity 14 (66.7) 2 (9.5) 5 (23.8) 20 (95.2) 0 (0) 1 (4.8)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F17"],
+      "link_reasons": {"E-F2": "The counts show more favorable model ratings on a JBI item about methodological fit.", "E-F17": "The model more often rated the method and interpretation as fitting together."}
+    },
+    {
+      "id": "E-F39", "type": "EVD", "source_id": "F39", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised researcher orientation with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and used unclear more than human reviewers (model vs. human: 3 vs. 5 yes; 10 vs. 16 no; 8 vs. 0 unclear).",
+      "quote": "Q6: Researcher orientation 5 (23.8) 16 (76.2) 0 (0) 3 (14.3) 10 (47.6) 8 (38.1)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F18"],
+      "link_reasons": {"E-F2": "Researcher orientation shows a JBI item where only the model used unclear.", "E-F18": "The model gave fewer no ratings than reviewers on researcher orientation."}
+    },
+    {
+      "id": "E-F40", "type": "EVD", "source_id": "F40", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised researcher influence with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer no ratings than human reviewers (model vs. human: 6 vs. 3 yes; 4 vs. 18 no; 11 vs. 0 unclear).",
+      "quote": "Q7: Influence of researcher on research 3 (14.3) 18 (85.7) 0 (0) 6 (28.6) 4 (19.0) 11 (52.4)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F19"],
+      "link_reasons": {"E-F2": "The influence ratings show a marked difference in the use of no and unclear on JBI.", "E-F19": "Reviewers usually rated researcher influence no, while the model most often used unclear."}
+    },
+    {
+      "id": "E-F41", "type": "EVD", "source_id": "F41", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised participant voices with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave as many yes ratings as human reviewers (model vs. human: 18 vs. 18 yes; 2 vs. 3 no; 1 vs. 0 unclear).",
+      "quote": "Q8: Participant voices represented 18 (85.7) 3 (14.3) 0 (0) 18 (85.7) 2 (9.5) 1 (4.8)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F20"],
+      "link_reasons": {"E-F2": "The participant voices counts show similar category totals on a JBI item.", "E-F20": "The yes totals matched for participant voices, although only the model used unclear."}
+    },
+    {
+      "id": "E-F42", "type": "EVD", "source_id": "F42", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised ethics approval with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human: 20 vs. 18 yes; 1 vs. 2 no; 0 vs. 1 unclear).",
+      "quote": "Q9: Ethical approval 18 (85.7) 2 (9.5) 1 (4.8) 20 (95.2) 1 (4.8) 0 (0)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F21"],
+      "link_reasons": {"E-F2": "Ethical approval shows a JBI item where both sides mostly used yes.", "E-F21": "The model gave more yes ratings for ethical approval and did not use unclear."}
+    },
+    {
+      "id": "E-F43", "type": "EVD", "source_id": "F43", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised conclusion-analysis fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer yes ratings than human reviewers (model vs. human: 20 vs. 21 yes; 0 vs. 0 no; 1 vs. 0 unclear).",
+      "quote": "Q10: Relationship of conclusion to analysis 21 (100) 0 (0) 0 (0) 20 (95.2) 0 (0) 1 (4.8)",
+      "page": 5, "answers_QUE": [], "supports_EVD": ["E-F2", "E-F22"],
+      "link_reasons": {"E-F2": "The ratings for conclusion-analysis fit show near agreement on a JBI item.", "E-F22": "Reviewers always rated conclusion-analysis fit yes, while the model gave one unclear rating."}
+    },
+    {
+      "id": "E-F44", "type": "EVD", "source_id": "F44", "tier": "secondary",
+      "statement": "ChatGPT (GPT-5) appraised qualitative AI-in-healthcare reports from Fazakarley et al. with full CASP and JBI notes, still rated items inconsistently with human reviewers, and changed few ratings from the baseline prompt.",
+      "quote": "Even when provided with the full explanatory notes from the CASP and JBI checklists, ChatGPT (GPT-5) remained inconsistent, with only minor changes observed in item-level outputs.",
+      "page": 6, "answers_QUE": [], "supports_EVD": ["E-F1", "E-F2"],
+      "link_reasons": {"E-F1": "Adding full CASP notes changed the ratings little and did not resolve disagreement.", "E-F2": "Adding full JBI notes did not resolve disagreement with reviewers."}
+    },
+    {
+      "id": "E-F45", "type": "EVD", "source_id": "F45", "tier": "tertiary",
+      "statement": "The 21 qualitative AI-in-healthcare reports from Fazakarley et al. were mostly open access and peaked in 2021 (19 open vs. 2 restricted; 4 in 2020, 13 in 2021, 4 in 2022; median 28 participants, range 12-475).",
+      "quote": "The qualitative synthesis identified 19 open-access articles, and 2 articles with restricted access.",
+      "page": 2, "answers_QUE": [], "supports_EVD": [], "link_reasons": {}
+    },
+    {
+      "id": "E-F46", "type": "EVD", "source_id": "F46", "tier": "tertiary",
+      "statement": "Among 21 qualitative AI-in-healthcare reports from Fazakarley et al., more studies took place in the United Kingdom than in any other separately listed country (6 vs. 2 each in Australia, India, Canada, and Germany; 7 in other locations).",
+      "quote": "United Kingdom 6 28.6",
+      "page": 4, "answers_QUE": [], "supports_EVD": [], "link_reasons": {}
+    },
+    {
+      "id": "E-F47", "type": "EVD", "source_id": "F47", "tier": "tertiary",
+      "statement": "In 21 qualitative AI-in-healthcare reports from Fazakarley et al., thematic analysis and semi-structured interviews were most common (9 vs. 4 content, 3 grounded theory, 2 nominal group, 3 other; 11 vs. 6 focus groups and 5 open-ended surveys).",
+      "quote": "Thematic analysis 9 42.9",
+      "page": 4, "answers_QUE": [], "supports_EVD": [], "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1", "type": "QUE", "source_id": "Q1",
+      "title": "How accurately can LLMs appraise the quality of qualitative research reports?",
+      "original_wording": "This pilot study aims to evaluate the degree to which ChatGPT appraises qualitative research using popular appraisal tools compared to human assessments."
+    },
+    {
+      "id": "Q-Q2", "type": "QUE", "source_id": "Q2",
+      "title": "Which aspects of qualitative research quality can LLMs appraise reliably?",
+      "original_wording": "Therefore, this pilot study aims to evaluate ChatGPT’s appraisals of qualitative research by assessing areas of alignment and divergence with human reviewers and evaluating the potential applications and limitations of genAI in qualitative quality appraisal."
+    },
+    {
+      "id": "Q-Q3", "type": "QUE", "source_id": "Q3",
+      "title": "How can researchers set up a repeatable process for LLMs to appraise qualitative research?",
+      "original_wording": "1. Develop a systematic process for using ChatGPT to conduct quality appraisal using the CASP and JBI qualitative checklists; and"
+    },
+    {
+      "id": "Q-Q4", "type": "QUE", "source_id": "Q4",
+      "title": "How closely do LLM and human assessments of qualitative research quality agree?",
+      "original_wording": "2. Assess the level of agreement between AI and human-conducted quality appraisals."
+    },
+    {
+      "id": "C-C1", "type": "CLM", "source_id": "C1",
+      "statement": "LLMs can align closely with human reviewers on simpler reporting items in qualitative appraisal.",
+      "quote": "Our findings demonstrate that ChatGPT (GPT-5) makes sound decisions when identifying simpler, descriptive components.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F9", "E-F12", "E-F20", "E-F21", "E-F22", "E-F24", "E-F30", "E-F33", "E-F41", "E-F42", "E-F43"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies simpler reporting judgments as a relative strength.",
+        "Q-Q2": "The claim identifies the kind of appraisal item where alignment is more plausible.",
+        "Q-Q4": "The claim describes close agreement on simpler reporting items.",
+        "E-F1": "The CASP results give context for the relative strength on descriptive items.",
+        "E-F2": "The JBI results give context for the relative strength on descriptive items.",
+        "E-F3": "The study aims result tests a simple reporting judgment.",
+        "E-F9": "The ethics result tests alignment on a reporting-related item.",
+        "E-F12": "The research value result shows alignment on a descriptive item.",
+        "E-F20": "The participant voices result tests whether the model and reviewers recognized the same reporting feature.",
+        "E-F21": "The ethical approval result tests a concrete reporting feature.",
+        "E-F22": "The conclusion result shows how closely the model tracked reviewers on a descriptive item.",
+        "E-F24": "The model and human reviewers nearly always marked study aims yes.",
+        "E-F30": "Both sides used yes equally often for ethics, though their other ratings differed.",
+        "E-F33": "Both sides rated research value yes for every report.",
+        "E-F41": "Both sides marked participant voices yes equally often, though the other category totals differed.",
+        "E-F42": "Both sides mostly rated ethical approval yes.",
+        "E-F43": "The model differed from the unanimous human ratings on only one conclusion item."
+      }
+    },
+    {
+      "id": "C-C2a", "type": "CLM", "source_id": "C2",
+      "statement": "LLMs can diverge sharply from human reviewers on qualitative appraisal items that require interpretation.",
+      "quote": "reflect challenges with applying nuanced, interpretive judgment.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F5", "E-F8", "E-F13", "E-F16", "E-F19", "E-F26", "E-F29", "E-F34", "E-F37", "E-F40"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies interpretive appraisal as a weak point against the human reference.",
+        "Q-Q2": "The claim identifies judgments requiring interpretation as less dependable.",
+        "Q-Q4": "The claim identifies where model and human appraisals can diverge sharply.",
+        "E-F1": "The CASP results put the weakest interpretive items in the context of the full checklist.",
+        "E-F2": "The JBI results put the weakest interpretive items in the context of the full checklist.",
+        "E-F5": "The research design result tests agreement on an interpretive judgment.",
+        "E-F8": "The researcher-participant result tests agreement on a context-dependent judgment.",
+        "E-F13": "The worldview-methodology result tests agreement on a nuanced question of fit.",
+        "E-F16": "The design-analysis result tests how well the model and reviewers aligned on methodological fit.",
+        "E-F19": "The researcher influence result tests agreement on a judgment about the research context.",
+        "E-F26": "The model mostly used yes for research design, while reviewers mostly used unclear.",
+        "E-F29": "The model and reviewers favored different categories for researcher-participant ties.",
+        "E-F34": "The model rarely used no for worldview-method fit, although reviewers always did.",
+        "E-F37": "The model rated design-analysis fit yes much more often than reviewers.",
+        "E-F40": "The model and reviewers favored different categories when judging researcher influence."
+      }
+    },
+    {
+      "id": "C-C2b", "type": "CLM", "source_id": "C2",
+      "statement": "A more detailed checklist prompt does not necessarily resolve LLM appraisal disagreements with humans.",
+      "quote": "limitations are not solely prompt-dependent",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F44"],
+      "link_reasons": {
+        "Q-Q2": "The claim qualifies reliability even when the model receives fuller appraisal guidance.",
+        "Q-Q4": "The claim notes that disagreements can persist with a more detailed prompt.",
+        "E-F44": "Adding the full checklist notes changed item outputs only slightly and did not resolve inconsistency."
+      }
+    },
+    {
+      "id": "C-C3", "type": "CLM", "source_id": "C3",
+      "statement": "What a qualitative appraisal checklist emphasizes may shape how closely LLMs agree with human reviewers.",
+      "quote": "These distinctions may help explain why agreement ranged from none to moderate for CASP, but from none to substantial for JBI.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F15", "E-F20"],
+      "link_reasons": {
+        "Q-Q1": "The claim qualifies appraisal accuracy against reviewers as dependent on what the checklist asks.",
+        "Q-Q2": "The claim links reliability to the kinds of judgments a checklist emphasizes.",
+        "Q-Q4": "The claim offers a possible explanation for different agreement ranges across checklists.",
+        "E-F1": "The CASP results provide one side of the comparison between checklists.",
+        "E-F2": "The JBI results provide the other side of the comparison between checklists.",
+        "E-F15": "Design and data collection fit illustrates an item about methodological congruity.",
+        "E-F20": "Representation of participant voices illustrates a different kind of checklist judgment."
+      }
+    },
+    {
+      "id": "C-C4", "type": "CLM", "source_id": "C4",
+      "statement": "LLMs are not yet reliable enough to replace human reviewers in qualitative quality appraisal.",
+      "quote": "This pilot study reveals that genAI may not be an appropriate standalone replacement for quality appraisal of qualitative research using existing qualitative checklists.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F44"],
+      "link_reasons": {
+        "Q-Q1": "The claim sets a limit on using appraisals that do not consistently match human judgments.",
+        "Q-Q2": "The claim distinguishes reliability on some items from readiness to conduct appraisal alone.",
+        "E-F1": "Variable agreement on CASP cautions against replacing human reviewers.",
+        "E-F2": "Variable agreement on JBI also cautions against standalone use.",
+        "E-F44": "More detailed checklist guidance did not resolve the inconsistency."
+      }
+    },
+    {
+      "id": "C-C5", "type": "CLM", "source_id": "C5",
+      "statement": "Rapid reviews are a starting point for developing and validating LLM-compatible appraisal tools.",
+      "quote": "Therefore, we recommend exploring the development of validated quality appraisal tools for rapid reviews as a first step that prioritizes AI compatibility.",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F1", "E-F2", "E-F44"],
+      "link_reasons": {
+        "Q-Q3": "The claim proposes where to start developing and validating an appraisal process.",
+        "E-F1": "Variation on CASP motivates validation of tools intended for model use.",
+        "E-F2": "Variation on JBI also motivates validation rather than assuming existing tools transfer.",
+        "E-F44": "The limited effect of fuller instructions motivates exploring changes to the tools themselves."
+      }
+    },
+    {
+      "id": "V-V1", "type": "CVT", "source_id": "V1",
+      "limitation": "Crude percent agreement does not distinguish observed agreement from agreement expected by chance.",
+      "quote": "This crude measure reflects the proportion of results that agree between the human reviewer and ChatGPT (GPT-5) but does not account for agreement due to chance.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F12", "E-F13", "E-F22"],
+      "link_reasons": {
+        "E-F1": "Crude CASP agreement does not adjust for chance matches.",
+        "E-F2": "Crude JBI agreement does not adjust for chance matches.",
+        "E-F3": "Crude agreement on study aims does not adjust for chance matches.",
+        "E-F12": "Crude agreement on research value does not adjust for chance matches.",
+        "E-F13": "Crude agreement on worldview-methodology fit does not adjust for chance matches.",
+        "E-F22": "Crude agreement on conclusion-analysis fit does not adjust for chance matches."
+      }
+    },
+    {
+      "id": "V-V2", "type": "CVT", "source_id": "V2",
+      "limitation": "The main benchmark evaluated only ChatGPT (GPT-5), so its agreement results may not generalize to other LLMs.",
+      "quote": "Future research should compare ChatGPT with other large language models to assess performance patterns.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19", "E-F20", "E-F21", "E-F22"],
+      "link_reasons": {
+        "E-F1": "The overall CASP agreement was not tested with other models.",
+        "E-F2": "The overall JBI agreement was not tested with other models.",
+        "E-F3": "The result on study aims was not tested with other models.",
+        "E-F4": "The result on methodology was not tested with other models.",
+        "E-F5": "The result on research design was not tested with other models.",
+        "E-F6": "The result on recruitment was not tested with other models.",
+        "E-F7": "The result on data collection was not tested with other models.",
+        "E-F8": "The result on researcher-participant ties was not tested with other models.",
+        "E-F9": "The CASP ethics result was not tested with other models.",
+        "E-F10": "The result on analysis rigor was not tested with other models.",
+        "E-F11": "The result on statements of findings was not tested with other models.",
+        "E-F12": "The result on research value was not tested with other models.",
+        "E-F13": "The result on worldview-methodology fit was not tested with other models.",
+        "E-F14": "The result on objective-method fit was not tested with other models.",
+        "E-F15": "The result on design and data collection fit was not tested with other models.",
+        "E-F16": "The result on design-analysis fit was not tested with other models.",
+        "E-F17": "The result on method-interpretation fit was not tested with other models.",
+        "E-F18": "The result on researcher orientation was not tested with other models.",
+        "E-F19": "The result on researcher influence was not tested with other models.",
+        "E-F20": "The result on participant voices was not tested with other models.",
+        "E-F21": "The result on ethical approval was not tested with other models.",
+        "E-F22": "The result on conclusion-analysis fit was not tested with other models."
+      }
+    },
+    {
+      "id": "V-V3", "type": "CVT", "source_id": "V3",
+      "limitation": "The authors did not evaluate the quality of the model’s written reasons for its ratings.",
+      "quote": "While our analysis focused on agreement across checklist items, we did not conduct a qualitative coding of the 1-sentence justifications generated by ChatGPT (GPT-5).",
+      "applies_to": ["E-F1", "E-F2", "E-F44"],
+      "link_reasons": {
+        "E-F1": "Agreement on CASP ratings does not establish the quality of the model’s reasons.",
+        "E-F2": "Agreement on JBI ratings does not establish the quality of the model’s reasons.",
+        "E-F44": "The prompt comparison does not show whether the quality of the written reasons changed."
+      }
+    },
+    {
+      "id": "V-V4", "type": "CVT", "source_id": "V4",
+      "limitation": "The pilot drew its small sample from one review of AI in healthcare, limiting generalization to other topics.",
+      "quote": "Additional testing and evaluation are needed to examine how such tools perform across a wider variety of review topics and contexts.",
+      "applies_to": ["E-F1", "E-F2", "E-F45", "E-F46", "E-F47"],
+      "link_reasons": {
+        "E-F1": "The CASP agreement results may not generalize beyond the topic reviewed.",
+        "E-F2": "The JBI agreement results may not generalize beyond the topic reviewed.",
+        "E-F45": "The corpus profile describes papers from a single review topic.",
+        "E-F46": "Geographic spread does not broaden the range of research topics tested.",
+        "E-F47": "The range of methods in the sample does not establish coverage of other review topics."
+      }
+    },
+    {
+      "id": "V-V5", "type": "CVT", "source_id": "V5",
+      "limitation": "The fixed response options on qualitative appraisal checklists may limit how models express context-dependent judgments.",
+      "quote": "Current quality appraisal frameworks were not designed to accommodate the application of genAI.",
+      "applies_to": ["E-F1", "E-F2", "E-F5", "E-F8", "E-F13", "E-F16", "E-F19", "E-F44"],
+      "link_reasons": {
+        "E-F1": "CASP agreement reflects judgments fitted to fixed categories.",
+        "E-F2": "JBI agreement reflects judgments fitted to fixed categories.",
+        "E-F5": "Fixed categories may not capture nuance in judging whether a research design is appropriate.",
+        "E-F8": "Fixed categories may not capture nuance in appraising researcher-participant relationships.",
+        "E-F13": "Fixed categories may not capture nuance in judging worldview-methodology fit.",
+        "E-F16": "Fixed categories may not capture nuance in judging design-analysis fit.",
+        "E-F19": "Fixed categories may not capture nuance in assessing researcher influence.",
+        "E-F44": "Adding fuller guidance still leaves the model with the same fixed categories."
+      }
+    },
+    {
+      "id": "V-V6", "type": "CVT", "source_id": "V6",
+      "limitation": "Uploading restricted or unpublished full texts to public AI tools can create privacy and ethics risks.",
+      "quote": "Caution is warranted when adopting genAI tools in qualitative research, as uploading non-open-access or unpublished full-text studies may compromise privacy and pose ethical risks.",
+      "applies_to": ["E-F23", "E-F45"],
+      "link_reasons": {
+        "E-F23": "The appraisal workflow must account for whether full texts can safely be uploaded.",
+        "E-F45": "The corpus included restricted reports, so the warning applies to materials in the pilot."
+      }
+    }
+  ],
+  "dropped_links": [
+    {"node": "C-C2b", "link": "Q-Q1", "reason": "The qualitative prompt comparison did not quantify appraisal accuracy."},
+    {"node": "C-C5", "link": "Q-Q2", "reason": "The recommendation does not establish which appraisal items models handle reliably."},
+    {"node": "C-C5", "link": "E-F23", "reason": "The supplied extraction does not establish that this finding bears on validating tools for rapid reviews."}
+  ]
+}

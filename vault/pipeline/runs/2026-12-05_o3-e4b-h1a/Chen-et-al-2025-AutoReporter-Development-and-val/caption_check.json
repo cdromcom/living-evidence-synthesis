@@ -1,0 +1,71 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Classification and operative metrics of the zero-shot, no RAG retrieval prompt method applied to reasoning (o1, o3-mini) and general-purpose (gpt-4o, gpt-4o-mini) LLMs compared to the state-of-the-art PubMedBERT model using the CONSORT Test and SPIRIT Test dataset splits.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/caption_crops/table1.png",
+   "page": 12,
+   "body": "Table 1. Classification and operative metrics of the zero-shot, no RAG retrieval prompt method applied to reasoning (o1, o3-mini) and general-purpose (gpt-4o, gpt-4o-mini) LLMs compared to the state-of-the-art PubMedBERT model using the CONSORT Test and SPIRIT Test dataset splits. Test Set Metric GPT-4o GPT-4o-mini o1 o3-mini SOTA PubMedBERT CONSORT Accuracy 84.630 (81.392 - 87.868) 80.535 (77.678 - 83.392) 91.650 (88.369 - 94.931) 90.090 (87.204 - 92.976) N.R. Macro Precision 87.625 (84.491 - 90.759) 81.615 (78.854 - 84.375) 92.742 (89.419 - 96.066) 91.211 (88.633 - 93.790) 87.5 Micro Precision 84.630 (81.392 - 87.868) 80.535 (77.678 - 83.392) 91.650 (88.369 - 94.931) 90.090 (87.204 - 92.976) 92.4 Macro Recall 78.265 (74.411 - 82.118) 74.223 (71.409 - 77.038) 88.119 (83.887 - 92.351) 86.156 (83.156 - 89.156) 85.9 Micro Recall 84.630 (81.392 - 87.868) 80.535 (77.678 - 83.392) 91.650 (88.369 - 94.931) 90.090 (87.204 - 92.976) 91.8 Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8 Micro F1 84.630 (81.392 - 87.868) 80.535 (77.678 - 83.392) 91.650 (88.369 - 94.931) 90.090 (87.204 - 92.976) 92.1 Time (seconds) 405.529 (318.383 - 492.675) 349.822 (267.194 - 432.450) 868.741 (725.497 - 1011.985) 617.259 (499.517 - 735.000) N.R. Cost (USD) 1.217 (1.057 - 1.376) 0.308 (0.249 - 0.368) 5.721 (4.766 - 6.676) 0.676 (0.576 - 0.775) N.R. SPIRIT Accuracy 86.978 (85.023 - 88.933) 83.451 (81.325 - 85.578) 90.336 (87.913 - 92.759) ",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Classification and operative metrics of AutoReporter, the zero-shot, no RAG retrieval prompt method applied to the reasoning o3-mini LLM, across 10 systematic reviews in the BenchReport benchmark dataset.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Chen-et-al-2025-AutoReporter-Development-and-val/caption_crops/table2.png",
+   "page": 14,
+   "body": "Table 2. Classification and operative metrics of AutoReporter, the zero-shot, no RAG retrieval prompt method applied to the reasoning o3-mini LLM, across 10 systematic reviews in the BenchReport benchmark dataset. Metric Besag 2021 Chen 2025a Chen 2025b Kim 2021 Kim 2022 Martin 2021 Mazhar 2022 McCord 2021 Sucha 2020 Yuan 2021 Accuracy 0.949 (0.926 - 0.972) 0.952 (0.937 - 0.968) 0.919 (0.911 - 0.927) 0.924 (0.898 - 0.950) 0.878 (0.857 - 0.899) 0.935 (0.926 - 0.944) 0.947 (0.917 - 0.978) 0.821 (0.800 - 0.842) 0.979 (0.966 - 0.993) 0.915 (0.891 - 0.939) Macro Precision 0.935 (0.899 - 0.972) 0.782 (0.667 - 0.896) 0.839 (0.818 - 0.861) 0.931 (0.903 - 0.959) 0.859 (0.834 - 0.885) 0.930 (0.920 - 0.940) 0.942 (0.907 - 0.977) 0.820 (0.795 - 0.844) 0.977 (0.962 - 0.992) 0.907 (0.875 - 0.939) Micro Precision 0.949 (0.926 - 0.972) 0.952 (0.937 - 0.968) 0.919 (0.911 - 0.927) 0.924 (0.898 - 0.950) 0.878 (0.857 - 0.899) 0.935 (0.926 - 0.944) 0.947 (0.917 - 0.978) 0.821 (0.800 - 0.842) 0.979 (0.966 - 0.993) 0.915 (0.891 - 0.939) Macro Recall 0.955 (0.938 - 0.972) 0.890 (0.765 - 1.014) 0.935 (0.925 - 0.945) 0.900 (0.871 - 0.928) 0.896 (0.875 - 0.916) 0.941 (0.933 - 0.950) 0.946 (0.910 - 0.981) 0.796 (0.773 - 0.819) 0.982 (0.970 - 0.993) 0.874 (0.835 - 0.914) Micro Recall 0.949 (0.926 - 0.972) 0.952 (0.937 - 0.968) 0.919 (0.911 - 0.927) 0.924 (0.898 - 0.950) 0.878 (0.857 - 0.899) 0.935 (0.926 - 0.944) 0.947 (0.917 - 0.978) 0.821 (0.800 - 0.842) 0.979 (0.966 - 0.993) 0.915 (0.891 - 0.939) Macr",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 5,
+  "tested": 2,
+  "matches": 2,
+  "flagged": [],
+  "no_crop": [
+   "Figure 1",
+   "Figure 2",
+   "Figure 3"
+  ]
+ }
+}

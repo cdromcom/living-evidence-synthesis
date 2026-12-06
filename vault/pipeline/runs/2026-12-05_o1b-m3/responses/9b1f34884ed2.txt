@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F28",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers identifying GPT-3 175B and the three domains are not visible.",
+      "reason": "The full highlighted Human Baseline row matches the quote, and its last three values (55.74, 50.60, and 52.82) are lower than the preceding human scores and close to the corresponding Random baseline values."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The caption specifying the >50% text-match threshold and the headers identifying the BERT columns for arXiv, student theses, and Wikipedia.",
+      "reason": "The highlighted PlagScan row matches the full quote and contains all three reported scores, but the crop omits the caption and headers needed to verify the threshold and column assignments."
+    }
+  ]
+}

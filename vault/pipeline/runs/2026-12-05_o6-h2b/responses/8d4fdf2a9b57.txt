@@ -1,0 +1,395 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "LLM-generated APPRAISE responses from the full model panel.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; overall accuracy is the proportion of exact item-level matches, including the descriptive study-design items.",
+      "statement": "Overall accuracy was lowest for GPT-4o mini and highest for Claude-Sonnet-4.6. The median across models was 52.0%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (minimum)","value":"12.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4o mini","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (maximum)","value":"66.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-sonnet-4.6","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (second-highest point estimate)","value":"65.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"o3","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (third-highest point estimate)","value":"65.0","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-3.1-pro-preview","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall median accuracy across models","value":"52.0","unit":"%","pdf_page":9,"table_or_figure":"Figure 4","row":"All models; horizontal dashed line","column":"Accuracy (%)"}
+      ],
+      "numbers": [
+        {"label":"Models evaluated","value":"40","unit":"models","pdf_page":9,"table_or_figure":"Figure 4","row":"All models","column":"Plot annotation"},
+        {"label":"Item-level assessments per model for overall accuracy","value":"280","unit":"assessments","pdf_page":5,"table_or_figure":"Not applicable","row":"Results","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Overall accuracy ranged from 12.9% to 66.1%.","pdf_page":5},
+        {"text":"overall median (accuracy = 52.0%, time = 5.0 min)","pdf_page":9}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "LLM-generated APPRAISE responses from the full model panel.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential sources of bias assessed by the APPRAISE bias items.",
+      "T": "Not reported",
+      "context": "Results; macro F1 was reported for the bias items, excluding the descriptive study-design items.",
+      "statement": "GPT-4o mini had the lowest reported macro F1. o3 had the highest, followed by GROK-4 and Gemini-3.1-pro-preview.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (minimum)","value":"30.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4o mini","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (maximum)","value":"66.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"o3","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (second-highest point estimate)","value":"65.5","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GROK-4","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (third-highest point estimate)","value":"65.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-3.1-pro-preview","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Claude-Sonnet-4.6)","value":"63.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-sonnet-4.6","column":"F1"}
+      ],
+      "numbers": [
+        {"label":"Item-level assessments per model for macro classification metrics","value":"260","unit":"assessments","pdf_page":4,"table_or_figure":"Not applicable","row":"Outcomes and Statistical Analysis","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"F1 scores ranged from 30.9% to 66.9%","pdf_page":5},
+        {"text":"Gemini-3.1-pro-preview (65.4%), and Claude-Sonnet-4.6 (63.3%).","pdf_page":5}
+      ],
+      "notes": "F1 values are transcribed as reported, not recalculated from the displayed precision and recall."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "LLM-generated APPRAISE responses from the full model panel.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential sources of bias assessed by the APPRAISE bias items.",
+      "T": "Not reported",
+      "context": "Results; macro-averaged precision and recall for bias-item classifications.",
+      "statement": "GPT-4o mini had the lowest macro precision and Gemini-3.1-pro-preview had the highest. The overall medians were 52.5% for precision and 43.8% for recall.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Macro-averaged precision (minimum)","value":"25.0","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4o mini","column":"Precision"},
+        {"outcome":"accuracy","measure":"Macro-averaged precision (maximum)","value":"68.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-3.1-pro-preview","column":"Precision"},
+        {"outcome":"accuracy","measure":"Overall median macro-averaged precision","value":"52.5","unit":"%","pdf_page":8,"table_or_figure":"Figure 3","row":"All models; horizontal dashed line","column":"Precision (%)"},
+        {"outcome":"accuracy","measure":"Macro-averaged recall (minimum)","value":"22.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-3.1-8B","column":"Recall"},
+        {"outcome":"accuracy","measure":"Macro-averaged recall (maximum)","value":"61.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GROK-4","column":"Recall"},
+        {"outcome":"accuracy","measure":"Overall median macro-averaged recall","value":"43.8","unit":"%","pdf_page":8,"table_or_figure":"Figure 3","row":"All models; vertical dashed line","column":"Recall (%)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Precision ranged from 25.0% to 68.1% and recall from 22.9% to 61.4% across all models.","pdf_page":5},
+        {"text":"61.3% (42.7-63.8)","pdf_page":6},
+        {"text":"overall median (recall = 43.8%, precision = 52.5%)","pdf_page":8}
+      ],
+      "notes": "The Results prose gives a maximum recall of 61.4% on PDF page 5. The highest recall in Figure 1 is 61.3% for GROK-4 on PDF page 6; the extraction uses the tabulated value."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses generated by Anthropic models.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; within-provider comparison of overall accuracy and macro F1.",
+      "statement": "Claude-haiku-4.5 had the lowest accuracy and macro F1 among the Anthropic models, and Claude-sonnet-4.6 had the highest on both measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (Anthropic minimum)","value":"24.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-haiku-4.5","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Anthropic minimum)","value":"33.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-haiku-4.5","column":"F1"},
+        {"outcome":"accuracy","measure":"Overall accuracy (Anthropic maximum)","value":"66.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-sonnet-4.6","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Anthropic maximum)","value":"63.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-sonnet-4.6","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Claude-haiku-4.5 24.3% (19.6-29.3) 38.9% (21.6-43.0) 29.0% (21.3-36.4) 33.4% (29.3-43.9)","pdf_page":6},
+        {"text":"Claude-sonnet-4.6 66.1% (60.7-71.4) 61.3% (50.3-70.4) 56.6% (38.0-58.9) 63.3% (57.7-77.0)","pdf_page":6}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses generated by OpenAI models.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; within-provider comparison of overall accuracy and macro F1.",
+      "statement": "GPT-4o mini had the lowest accuracy and macro F1 among the OpenAI models, and o3 had the highest on both measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (OpenAI minimum)","value":"12.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4o mini","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (OpenAI minimum)","value":"30.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4o mini","column":"F1"},
+        {"outcome":"accuracy","measure":"Overall accuracy (OpenAI maximum)","value":"65.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"o3","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (OpenAI maximum)","value":"66.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"o3","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"GPT-4o mini 12.9% (8.9-16.8) 25.0% (14.0-31.1) 31.0% (30.3-50.0) 30.9% (25.8-43.4)","pdf_page":6},
+        {"text":"o3 65.4% (60.0-70.4) 63.6% (53.3-72.0) 58.9% (40.1-59.8) 66.9% (58.7-78.5)","pdf_page":6}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses generated by Google models.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; within-provider comparison of overall accuracy and macro F1.",
+      "statement": "Gemini-2.5-flash-lite had the lowest accuracy and macro F1 among the Google models, and Gemini-3.1-pro-preview had the highest on both measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (Google minimum)","value":"39.6","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-2.5-flash-lite","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Google minimum)","value":"42.2","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-2.5-flash-lite","column":"F1"},
+        {"outcome":"accuracy","measure":"Overall accuracy (Google maximum)","value":"65.0","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-3.1-pro-preview","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Google maximum)","value":"65.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Gemini-3.1-pro-preview","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"39.6% (33.9-45.0)","pdf_page":6},
+        {"text":"42.2% (37.1-56.0)","pdf_page":6},
+        {"text":"Gemini-3.1-pro-preview 65.0% (59.6-70.7) 68.1% (50.5-77.3) 55.5% (37.4-54.9) 65.4% (63.2-74.8)","pdf_page":6}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses generated by xAI models.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; within-provider comparison of overall accuracy and macro F1.",
+      "statement": "GROK-4.2 FNR had the lowest accuracy and macro F1 among the xAI models, and GROK-4 had the highest on both measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (xAI minimum)","value":"13.6","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GROK-4.2 FNR","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (xAI minimum)","value":"31.0","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GROK-4.2 FNR","column":"F1"},
+        {"outcome":"accuracy","measure":"Overall accuracy (xAI maximum)","value":"61.8","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GROK-4","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (xAI maximum)","value":"65.5","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GROK-4","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"GROK-4.2 FNR 13.6% (9.3-17.5) 26.5% (18.2-33.7) 31.0% (30.3-50.0) 31.0% (25.9-43.4)","pdf_page":6},
+        {"text":"GROK-4 61.8% (56.1-67.5) 62.8% (42.3-78.2) 61.3% (42.7-63.8) 65.5% (59.0-78.0)","pdf_page":6}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses generated by Meta Llama models.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; within-provider comparison of overall accuracy and macro F1.",
+      "statement": "Llama-4 Scout led the Meta models in overall accuracy, while Llama-3.1-8B led in reported macro F1. Llama-3.3-70B had the lowest values on both measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (Meta maximum)","value":"55.7","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-4 Scout","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Llama-4 Scout)","value":"54.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-4 Scout","column":"F1"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Meta maximum)","value":"55.8","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-3.1-8B","column":"F1"},
+        {"outcome":"accuracy","measure":"Overall accuracy (Llama-3.1-8B)","value":"51.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-3.1-8B","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (Meta minimum)","value":"45.7","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-3.3-70B","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Meta minimum)","value":"43.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-3.3-70B","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Llama-4 Scout 55.7% (50.4-61.4) 42.3% (28.8-50.7) 30.6% (19.5-32.2) 54.9% (44.7-70.4)","pdf_page":6},
+        {"text":"Llama-3.1-8B 51.4% (45.7-56.8) 37.7% (33.5-43.8) 22.9% (15.7-23.0) 55.8% (44.3-61.5)","pdf_page":6},
+        {"text":"Llama-3.3-70B 45.7% (40.0-51.4) 47.7% (43.1-54.4) 31.8% (21.5-31.7) 43.3% (39.2-51.7)","pdf_page":6}
+      ],
+      "notes": "The reported F1 for Llama-3.1-8B exceeds both its displayed macro precision and macro recall. The F1 cell is transcribed as printed."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses generated by Deepseek-chat and Deepseek-reasoner.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; within-provider comparison of overall accuracy and macro classification metrics.",
+      "statement": "Deepseek-chat had higher point estimates than Deepseek-reasoner for overall accuracy, macro precision, macro recall, and macro F1.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (Deepseek-chat)","value":"52.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-chat","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged precision (Deepseek-chat)","value":"52.9","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-chat","column":"Precision"},
+        {"outcome":"accuracy","measure":"Macro-averaged recall (Deepseek-chat)","value":"49.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-chat","column":"Recall"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Deepseek-chat)","value":"51.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-chat","column":"F1"},
+        {"outcome":"accuracy","measure":"Overall accuracy (Deepseek-reasoner)","value":"51.8","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-reasoner","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Macro-averaged precision (Deepseek-reasoner)","value":"47.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-reasoner","column":"Precision"},
+        {"outcome":"accuracy","measure":"Macro-averaged recall (Deepseek-reasoner)","value":"39.7","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-reasoner","column":"Recall"},
+        {"outcome":"accuracy","measure":"Macro-averaged F1 (Deepseek-reasoner)","value":"47.7","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-reasoner","column":"F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Deepseek-chat 52.1% (46.8-57.9) 52.9% (41.6-64.6) 49.4% (32.2-61.1) 51.4% (48.7-70.1)","pdf_page":6},
+        {"text":"Deepseek-reasoner 51.8% (46.1-57.1) 47.4% (33.0-55.4) 39.7% (26.1-42.8) 47.7% (41.8-61.4)","pdf_page":6}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "LLM-based APPRAISE assessment.",
+      "R": "Human reviewer assessment time.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Time to complete one study assessment.",
+      "context": "Results; comparison of model and human assessment times.",
+      "statement": "Human reviewers averaged 61.05 minutes per study. Model means ranged from 0.80 to 17.22 minutes, and the median of the model means was 5.0 minutes.",
+      "metrics": [
+        {"outcome":"time","measure":"Mean assessment time per study (human reviewers)","value":"61.05","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; human reviewers","column":"Not applicable"},
+        {"outcome":"time","measure":"Mean assessment time per study (fastest LLM)","value":"0.80","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; lower endpoint of LLM range","column":"Not applicable"},
+        {"outcome":"time","measure":"Mean assessment time per study (slowest LLM)","value":"17.22","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; upper endpoint of LLM range","column":"Not applicable"},
+        {"outcome":"time","measure":"Median of model mean assessment times","value":"5.0","unit":"minutes","pdf_page":9,"table_or_figure":"Figure 4","row":"All models; vertical dashed line","column":"Average Time (minutes)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Human reviewers required an average of 61.05 minutes to assess each study.","pdf_page":5},
+        {"text":"average time ranging from 0.80 to 17.22 minutes","pdf_page":5},
+        {"text":"overall median (accuracy = 52.0%, time = 5.0 min)","pdf_page":9}
+      ],
+      "notes": "The reported model times measure completion of model assessments, not the time required for a combined human–LLM workflow."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "Selected LLMs completing the APPRAISE assessment.",
+      "R": "Human reviewer assessment time for the broader comparison.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Time to complete one study assessment.",
+      "context": "Results; model-specific timing and ranges of model means.",
+      "statement": "GROK-4 was the slowest evaluated model. The Results name Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, and GPT-4.1 nano among the fastest, with means reported as a group range.",
+      "metrics": [
+        {"outcome":"time","measure":"Mean assessment time per study (GROK-4)","value":"17.22","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; GROK-4","column":"Not applicable"},
+        {"outcome":"time","measure":"Range of mean assessment times (Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-flash-lite, GPT-4.1 nano)","value":"0.80-1.57","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; fastest group named in prose","column":"Not applicable"},
+        {"outcome":"time","measure":"Range of mean assessment times (GPT-5.4-nano, GPT-5.4-mini, GPT-4.1, GPT-4o)","value":"1.57-2.44","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; selected OpenAI models","column":"Not applicable"},
+        {"outcome":"time","measure":"Range of mean assessment times (Claude-Opus-4.5 and Claude-Haiku-4.5)","value":"5.32-5.58","unit":"minutes","pdf_page":5,"table_or_figure":"Not applicable","row":"Assessment Times; selected Anthropic models","column":"Not applicable"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"GROK-4 had the slowest time of any evaluated model at an average of 17.22 minutes","pdf_page":5},
+        {"text":"Llama-4 Scout, Llama-3.1-8B, Gemini-2.5-ﬂash-lite, and GPT-4.1 nano","pdf_page":5},
+        {"text":"averaging between 0.80 and 1.57 minutes per study (Figure 4).","pdf_page":5}
+      ],
+      "notes": "PDF page 10 calls GROK-4 the model with the “least average time,” contradicting the Results on PDF page 5 and its plotted position on PDF page 9. The extraction follows the Results and figure. Group endpoints are not assigned to individual models."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "APPRAISE responses from models grouped into closed and open frontiers.",
+      "R": "Human-adjudicated APPRAISE item responses.",
+      "D": "Potential bias in real-world evidence studies, as classified by APPRAISE.",
+      "T": "Model release-date axis in Figure 2.",
+      "context": "Results; Figure 2 plots accuracy by release date. Exact model accuracy values come from Figure 1.",
+      "statement": "The closed-frontier plot starts with GPT-4 turbo and ends at Claude-Sonnet-4.6. The open-frontier steps are labeled Llama-3.1-8B, Deepseek-chat, and Llama-4 Scout. The closed-frontier plot contains a mislabeled or misplaced Claude-Sonnet-4 point relative to the heatmap.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall accuracy (closed-frontier starting model)","value":"39.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4 turbo","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (closed-frontier step)","value":"58.2","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"GPT-4.1","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (closed-frontier step)","value":"59.3","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"o3-mini","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (o3)","value":"65.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"o3","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (closed-frontier maximum)","value":"66.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-sonnet-4.6","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (Claude-Sonnet-4, as tabulated)","value":"51.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Claude-sonnet-4","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (open-frontier starting model)","value":"51.4","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-3.1-8B","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (open-frontier step)","value":"52.1","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Deepseek-chat","column":"Accuracy"},
+        {"outcome":"accuracy","measure":"Overall accuracy (open-frontier maximum)","value":"55.7","unit":"%","pdf_page":6,"table_or_figure":"Figure 1","row":"Llama-4 Scout","column":"Accuracy"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Each point represents a model plotted at its release date and accuracy score.","pdf_page":7},
+        {"text":"Claude-sonnet-4 51.1% (45.4-56.4)","pdf_page":6},
+        {"text":"o3 65.4% (60.0-70.4)","pdf_page":6}
+      ],
+      "notes": "On PDF page 7, Figure 2 places Claude-Sonnet-4 at approximately the same accuracy as o3. Figure 1 on PDF page 6 reports 51.1% for Claude-Sonnet-4 and 65.4% for o3. The extracted values use Figure 1; the plotted Claude-Sonnet-4 point is not treated as a verified frontier step."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Published pharmacoepidemiologic real-world evidence studies.",
+      "I": "LLM-generated APPRAISE responses, stratified by bias domain.",
+      "R": "Human-adjudicated APPRAISE item responses in each bias domain.",
+      "D": "Design-related bias, misclassification bias, and confounding.",
+      "T": "Not reported",
+      "context": "Results; Supplementary Appendix C, Table C1, including its continuation.",
+      "statement": "The highest accuracy in Table C1 was shared by Claude-opus-4.5 and Claude-Sonnet-4.5 for design-related bias, achieved by Gemini-3.1-pro-preview for misclassification bias, and achieved by GROK-4 for confounding. GPT-4o mini was at or tied for the minimum in each domain.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Study design bias accuracy (minimum)","value":"10.71","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"GPT-4o mini","column":"BIAS RELATED TO STUDY DESIGNS / Accuracy"},
+        {"outcome":"accuracy","measure":"Study design bias accuracy (tied maximum)","value":"69.29","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"Claude-opus-4.5","column":"BIAS RELATED TO STUDY DESIGNS / Accuracy"},
+        {"outcome":"accuracy","measure":"Study design bias accuracy (tied maximum)","value":"69.29","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"Claude-Sonnet-4.5","column":"BIAS RELATED TO STUDY DESIGNS / Accuracy"},
+        {"outcome":"accuracy","measure":"Study design bias macro F1 (minimum)","value":"31.19","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"GPT-5.4-nano","column":"BIAS RELATED TO STUDY DESIGNS / Macro F1"},
+        {"outcome":"accuracy","measure":"Study design bias macro F1 (maximum)","value":"76.08","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"Claude-opus-4.6","column":"BIAS RELATED TO STUDY DESIGNS / Macro F1"},
+        {"outcome":"accuracy","measure":"Misclassification bias accuracy (tied minimum)","value":"1.67","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"GPT-4o mini","column":"MISCLASSIFICATION BIAS / Accuracy"},
+        {"outcome":"accuracy","measure":"Misclassification bias accuracy (tied minimum)","value":"1.67","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"GROK-4.2 FR","column":"MISCLASSIFICATION BIAS / Accuracy"},
+        {"outcome":"accuracy","measure":"Misclassification bias accuracy (tied minimum)","value":"1.67","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"GROK-4.2 FNR","column":"MISCLASSIFICATION BIAS / Accuracy"},
+        {"outcome":"accuracy","measure":"Misclassification bias accuracy (maximum)","value":"73.33","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"Gemini-3.1-pro-preview","column":"MISCLASSIFICATION BIAS / Accuracy"},
+        {"outcome":"accuracy","measure":"Misclassification bias macro F1 (tied minimum)","value":"40.00","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"GPT-4o mini","column":"MISCLASSIFICATION BIAS / Macro F1"},
+        {"outcome":"accuracy","measure":"Misclassification bias macro F1 (tied minimum)","value":"40.00","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"GROK-4.2 FR","column":"MISCLASSIFICATION BIAS / Macro F1"},
+        {"outcome":"accuracy","measure":"Misclassification bias macro F1 (tied minimum)","value":"40.00","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"GROK-4.2 FNR","column":"MISCLASSIFICATION BIAS / Macro F1"},
+        {"outcome":"accuracy","measure":"Misclassification bias macro F1 (maximum)","value":"86.65","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"Gemini-3.1-pro-preview","column":"MISCLASSIFICATION BIAS / Macro F1"},
+        {"outcome":"accuracy","measure":"Confounding bias accuracy (tied minimum)","value":"25.00","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"GPT-4o mini","column":"BIAS DUE TO CONFOUNDING / Accuracy"},
+        {"outcome":"accuracy","measure":"Confounding bias accuracy (tied minimum)","value":"25.00","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"GROK-4.2 FNR","column":"BIAS DUE TO CONFOUNDING / Accuracy"},
+        {"outcome":"accuracy","measure":"Confounding bias accuracy (maximum)","value":"72.50","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"GROK-4","column":"BIAS DUE TO CONFOUNDING / Accuracy"},
+        {"outcome":"accuracy","measure":"Confounding bias macro F1 (minimum)","value":"49.24","unit":"%","pdf_page":30,"table_or_figure":"Table C1","row":"GPT-5.4-mini","column":"BIAS DUE TO CONFOUNDING / Macro F1"},
+        {"outcome":"accuracy","measure":"Confounding bias macro F1 (maximum)","value":"78.23","unit":"%","pdf_page":31,"table_or_figure":"Table C1","row":"Gemini-3-flash-preview","column":"BIAS DUE TO CONFOUNDING / Macro F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Table C1: Performance Metrics by Bias Domains","pdf_page":30},
+        {"text":"GPT-4o mini 10.71% 44.44% 22.75% 52.36% 1.67% 2.78% 3.85% 40.00% 25.00% 47.02% 24.79% 59.59%","pdf_page":30},
+        {"text":"Gemini-3.1-pro-preview 62.14% 76.00% 58.84% 75.09% 73.33% 82.68% 70.90% 86.65% 63.75% 71.90% 61.88% 69.23%","pdf_page":31},
+        {"text":"GROK-4 55.71% 73.77% 58.58% 70.85% 61.67% 79.00% 70.51% 76.60% 72.50% 76.03% 70.21% 76.35%","pdf_page":31}
+      ],
+      "notes": "Extrema are among rows reported in Table C1. DeepSeek-reasoner is not listed in that table."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Individual published pharmacoepidemiologic real-world evidence studies.",
+      "I": "LLM-generated APPRAISE responses stratified by article.",
+      "R": "Human-adjudicated APPRAISE item responses for the same article.",
+      "D": "Potential bias in each article, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Results; Supplementary Appendix C, Tables C2 and C5, including their continuations.",
+      "statement": "The lowest and highest article-level accuracies both occurred on Article 1, for GPT-4o mini and o3 respectively. The lowest numeric article-level macro F1 was for GPT-5.4-nano on Article 1, and the highest was for Claude-opus-4.6 on Article 4.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Article-level accuracy (minimum)","value":"0.00","unit":"%","pdf_page":32,"table_or_figure":"Table C2","row":"GPT-4o mini","column":"Article 1"},
+        {"outcome":"accuracy","measure":"Article-level accuracy (maximum)","value":"92.86","unit":"%","pdf_page":32,"table_or_figure":"Table C2","row":"o3","column":"Article 1"},
+        {"outcome":"accuracy","measure":"Article-level macro F1 (lowest numeric value)","value":"9.09","unit":"%","pdf_page":35,"table_or_figure":"Table C5","row":"GPT-5.4-nano","column":"Article 1"},
+        {"outcome":"accuracy","measure":"Article-level macro F1 (maximum)","value":"90.00","unit":"%","pdf_page":36,"table_or_figure":"Table C5","row":"Claude-opus-4.6","column":"Article 4"},
+        {"outcome":"accuracy","measure":"Article-level macro F1 (o3 on Article 1)","value":"87.22","unit":"%","pdf_page":36,"table_or_figure":"Table C5","row":"o3","column":"Article 1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"GPT-4o mini 0.00% 3.57% 10.71% 7.14%","pdf_page":32},
+        {"text":"o3 92.86% 71.43% 75.00% 64.29%","pdf_page":32},
+        {"text":"GPT-5.4-nano 9.09% 36.71% 23.18% 35.90%","pdf_page":35},
+        {"text":"Claude-opus-4.6 85.08% 62.54% 41.85% 90.00%","pdf_page":36}
+      ],
+      "notes": "NA cells in Table C5 were not treated as zero. The tables show that a model's scores can vary markedly across articles, despite the Results prose describing performance as consistent across studies."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Published real-world evidence studies purposively selected to vary by observational design, data source, sample size, and confounding adjustment approach.",
+      "I": "LLM-generated APPRAISE item-level assessments.",
+      "R": "Independent item-level assessments by reviewers trained in pharmacoepidemiology, with disagreements resolved by a third reviewer.",
+      "D": "Potential bias in observational pharmacoepidemiology studies, as classified by APPRAISE.",
+      "T": "Not reported",
+      "context": "Methods; selection of real-world evidence studies and construction of the human reference standard.",
+      "statement": "Two reviewers independently applied APPRAISE to each study. When they disagreed, a third reviewer examined the study and both initial assessments and made the final determination. The adjudicated responses served as the reference standard for all LLM outputs.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Selected real-world evidence studies","value":"10","unit":"studies","pdf_page":3,"table_or_figure":"Table 1","row":"All assessed studies","column":"Article number"},
+        {"label":"Independent primary human reviewers","value":"2","unit":"reviewers","pdf_page":3,"table_or_figure":"Not applicable","row":"Human Reference Standard","column":"Not applicable"},
+        {"label":"Adjudicating reviewer for disagreements","value":"1","unit":"reviewer","pdf_page":3,"table_or_figure":"Not applicable","row":"Human Reference Standard","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"We selected studies using a purposive sampling approach designed to maximize methodological heterogeneity relevant to bias appraisal.","pdf_page":3},
+        {"text":"appraised each study at the item level using the framework.","pdf_page":3},
+        {"text":"In cases of disagreement, a third reviewer served as adjudicator","pdf_page":3},
+        {"text":"the reference standard against which all LLM outputs were compared.","pdf_page":3}
+      ],
+      "notes": "Performance metrics: Not reported on the cited Methods page."
+    }
+  ]
+}

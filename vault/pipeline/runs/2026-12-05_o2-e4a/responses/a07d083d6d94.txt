@@ -1,0 +1,125 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Full-text AI and machine-learning research papers in CLAIM-BENCH.",
+      "I": "GPT-4-Turbo and Claude 3.5 Sonnet, evaluated across the tested prompting strategies.",
+      "R": "Human-annotated claim spans in CLAIM-BENCH.",
+      "D": "Identification of scientific claims in a full paper.",
+      "T": "Not reported",
+      "context": "Results, Section 5.3, Table 2, PDF page 7. These are the reported best claim-extraction results, not evidence-extraction results.",
+      "statement": "Table 2 reports a claim-extraction F1 of 0.56 for GPT-4-Turbo, with precision 0.66 and recall 0.57. Claude 3.5 has the highest reported claim-extraction F1, 0.59, with precision 0.62 and recall 0.60. All values are from PDF page 7.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Claim extraction F1", "value": "0.56", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "GPT-4-Turbo", "column": "Best C Performances: F1"},
+        {"outcome": "accuracy", "measure": "Claim extraction precision", "value": "0.66", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "GPT-4-Turbo", "column": "Best C Performances: P"},
+        {"outcome": "accuracy", "measure": "Claim extraction recall", "value": "0.57", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "GPT-4-Turbo", "column": "Best C Performances: R"},
+        {"outcome": "accuracy", "measure": "Claim extraction F1", "value": "0.59", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Claude 3.5", "column": "Best C Performances: F1"},
+        {"outcome": "accuracy", "measure": "Claim extraction precision", "value": "0.62", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Claude 3.5", "column": "Best C Performances: P"},
+        {"outcome": "accuracy", "measure": "Claim extraction recall", "value": "0.60", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Claude 3.5", "column": "Best C Performances: R"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "The highest performance (across all strategies) for Claim (C) and Evidence (E) extraction. Metrics reported are F1, Precision (P), and Recall (R).", "pdf_page": 7},
+        {"text": "GPT-4-Turbo       0.56   0.66   0.57", "pdf_page": 7},
+        {"text": "Claude 3.5        0.59   0.62   0.60", "pdf_page": 7}
+      ],
+      "notes": "The Results prose on PDF page 5 gives different best-case precision and recall figures. The values extracted here are the entries in Table 2 on PDF page 7. The table does not identify the prompting strategy for each row."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Full-text AI and machine-learning research papers in CLAIM-BENCH.",
+      "I": "The evaluated language models under Single-Pass, Three-Pass, and One-by-One prompting.",
+      "R": "Human-annotated claim and evidence spans in CLAIM-BENCH.",
+      "D": "The precision–recall trade-off in extracting claims and evidence.",
+      "T": "Not reported",
+      "context": "Results, Section 5.1 on PDF page 5 and Figure 3 on PDF page 6.",
+      "statement": "Across model and prompting settings, higher recall often came with lower precision. The authors describe GPT as tending toward higher precision and moderate recall, and Claude as reaching higher recall at a cost in precision.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text": "As shown in Figure 3, models exhibit a clear precision-recall trade-off: settings that achieve higher recall often incur reduced precision.", "pdf_page": 5},
+        {"text": "Overall, GPT often balances high precision and moderate recall; Claude achieves higher recall rates but exhibits noticeable trade-offs in precision. Gemini remains stable across strategies.", "pdf_page": 5},
+        {"text": "Precision vs. Recall for claim (solid markers) and evidence (transparent markers) identification across models and strategies", "pdf_page": 6}
+      ],
+      "notes": "No specific metric value was named for this finding. Figure 3 plots separate points for model, strategy, and extraction task; the paper does not quantify the overall trade-off with a single statistic."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Full-text AI and machine-learning research papers in CLAIM-BENCH, including claims supported by evidence in different sections.",
+      "I": "Within-document claim–evidence linking by the evaluated language models.",
+      "R": "Human-annotated claim–evidence links, including the human distance distribution in Figure 4.",
+      "D": "Retrieval of distant supporting evidence and the risk of linking claims to evidence that does not support them.",
+      "T": "Not reported",
+      "context": "Results on PDF pages 5–7, error discussion on PDF page 8, and the detailed sentence-distance analysis in Figure 8 on PDF page 25.",
+      "statement": "The authors identify two failure modes: missing relevant evidence far from the claim and generating plausible but incorrect links. Some model runs produced very long links, but sentence distance alone does not establish that the evidence supports the claim. Figure 4 shows that most model–strategy medians are below the human median, even though some model runs have very long maximum distances.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Human median claim–evidence distance", "value": "82.0", "unit": "sentences", "pdf_page": 6, "table_or_figure": "Figure 4", "row": "HUMAN", "column": "Human median"},
+        {"label": "Claude One-by-One maximum sentence gap", "value": "2230", "unit": "sentences", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "CLAUDE", "column": "1-by-1: Max"},
+        {"label": "LLaMA One-by-One maximum sentence gap", "value": "2228", "unit": "sentences", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "LLAMA", "column": "1-by-1: Max"},
+        {"label": "GPT One-by-One maximum sentence gap", "value": "708", "unit": "sentences", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "GPT", "column": "1-by-1: Max"}
+      ],
+      "spans": [
+        {"text": "The first is over-generation of plausible but incorrect links, prevalent in high-recall models like LLaMA and Claude.", "pdf_page": 8},
+        {"text": "The second failure mode is missed context due to long-range dependencies. This is evident when a claim made in the introduction is supported by a specific result in a table within the results section.", "pdf_page": 8},
+        {"text": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low.", "pdf_page": 25}
+      ],
+      "notes": "The distance values are descriptive, not accuracy scores. The paper describes the two error modes qualitatively and does not report a separate error rate for either one."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Full-text AI and machine-learning research papers in CLAIM-BENCH.",
+      "I": "Iterative prompting, particularly One-by-One prompting with separate evidence retrieval for each claim.",
+      "R": "Single-Pass prompting is the baseline for the pair-count and runtime comparisons; human annotations are the reference for extraction accuracy.",
+      "D": "The trade-off between the number of claim–evidence pairs retrieved and execution time.",
+      "T": "Not reported",
+      "context": "Abstract on PDF page 1, Results Section 5.4 on PDF page 7, Figure 7 on PDF page 24, and Figure 8 on PDF page 25.",
+      "statement": "The reported more-than-fourfold increase in pair count is supported by LLaMA's within-model comparison: 659 with One-by-One versus 145 with Single-Pass, about 4.54 times as many pairs (Figure 8, PDF page 25). This increase was not uniform across models. The execution-time plot generally shows longer runs for One-by-One prompting (Figure 7, PDF page 24).",
+      "metrics": [],
+      "numbers": [
+        {"label": "LLaMA Single-Pass pair count", "value": "145", "unit": "pairs", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "LLAMA", "column": "1-pass: Count"},
+        {"label": "LLaMA One-by-One pair count", "value": "659", "unit": "pairs", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "LLAMA", "column": "1-by-1: Count"},
+        {"label": "LLaMA One-by-One to Single-Pass pair-count ratio, calculated from the figure", "value": "4.54", "unit": "ratio", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "LLAMA", "column": "1-by-1: Count divided by 1-pass: Count"},
+        {"label": "Claude Single-Pass pair count", "value": "250", "unit": "pairs", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "CLAUDE", "column": "1-pass: Count"},
+        {"label": "Claude One-by-One pair count", "value": "639", "unit": "pairs", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "CLAUDE", "column": "1-by-1: Count"},
+        {"label": "GPT Single-Pass pair count", "value": "152", "unit": "pairs", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "GPT", "column": "1-pass: Count"},
+        {"label": "GPT One-by-One pair count", "value": "396", "unit": "pairs", "pdf_page": 25, "table_or_figure": "Figure 8", "row": "GPT", "column": "1-by-1: Count"}
+      ],
+      "spans": [
+        {"text": "Consequently, we show that iterative prompting strategies, which decompose the task, can boost the number of retrieved claim-evidence pairs by over 4x compared to the baseline single-pass prompt, substantially improving recall but at a significant computational cost.", "pdf_page": 1},
+        {"text": "Finally, the One-by-One strategy maximizes recall but increases computational demand significantly.", "pdf_page": 7}
+      ],
+      "notes": "The fourfold comparison is a ratio of reported pair counts, not a fourfold improvement in recall or in the number of verified correct links. Figure 7 measures elapsed execution time, not monetary cost or compute usage."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "CLAIM-BENCH paper-analysis runs included in the execution-time comparison.",
+      "I": "GPT-4-Turbo under Three-Pass, Single-Pass, and One-by-One prompting; the overall mean covers the executions summarized in Figure 7.",
+      "R": "Not reported",
+      "D": "Elapsed execution time for the paper-analysis workflow.",
+      "T": "Not reported",
+      "context": "Appendix C.3, Figure 7, PDF page 24.",
+      "statement": "Figure 7 labels the overall mean execution time as 548.5 seconds. The GPT annotations are 163 seconds for Three-Pass, 60 seconds for Single-Pass, and 814 seconds for One-by-One. All four labels are on PDF page 24.",
+      "metrics": [
+        {"outcome": "time", "measure": "Overall mean execution time", "value": "548.5", "unit": "seconds", "pdf_page": 24, "table_or_figure": "Figure 7", "row": "Overall mean reference line", "column": "Execution Time (seconds)"},
+        {"outcome": "time", "measure": "Execution time annotation", "value": "163", "unit": "seconds", "pdf_page": 24, "table_or_figure": "Figure 7", "row": "GPT", "column": "3-pass"},
+        {"outcome": "time", "measure": "Execution time annotation", "value": "60", "unit": "seconds", "pdf_page": 24, "table_or_figure": "Figure 7", "row": "GPT", "column": "1-pass"},
+        {"outcome": "time", "measure": "Execution time annotation", "value": "814", "unit": "seconds", "pdf_page": 24, "table_or_figure": "Figure 7", "row": "GPT", "column": "1-by-1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Overall mean: 548.5s", "pdf_page": 24},
+        {"text": "163s", "pdf_page": 24},
+        {"text": "60s", "pdf_page": 24},
+        {"text": "814s", "pdf_page": 24},
+        {"text": "GPT is highly efficient in the Single-Pass (under 200s) and moderate in one-by-one approaches (∼500s).", "pdf_page": 24}
+      ],
+      "notes": "The GPT values are taken from the figure rather than the approximate prose description. Figure 7 explicitly labels the overall mean but does not define the statistic represented by the individual GPT annotations, so those annotations are not reported as means or medians."
+    }
+  ]
+}

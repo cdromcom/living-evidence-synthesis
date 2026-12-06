@@ -1,0 +1,392 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "SciFact development-set claims and gold abstracts.",
+      "I": "VeriSci rationale selection with a fixed RoBERTa-large encoder and varied training data.",
+      "R": "Human-annotated rationale sentences in the gold abstracts.",
+      "D": "Whether an abstract sentence belongs to a rationale for the claim.",
+      "T": "Not reported",
+      "context": "Component evaluation with gold abstracts, not open retrieval.",
+      "statement": "Training on SciFact alone yielded the highest rationale-selection F1 among the training-data configurations.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision","value":"41.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"57.9","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"48.4","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Precision","value":"42.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / UKP Snopes","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"62.3","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / UKP Snopes","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"50.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / UKP Snopes","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Precision","value":"73.7","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / SciFact","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"70.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / SciFact","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"72.1","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / SciFact","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Precision","value":"72.4","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER + SciFact","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"67.2","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER + SciFact","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"69.7","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER + SciFact","column":"Rationale Selection / F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"41.5 57.9      48.4","pdf_page":6},
+        {"text":"select rationale sentences given gold abstracts","pdf_page":6},
+        {"text":"then fine-tuning on the smaller in-domain","pdf_page":7}
+      ],
+      "notes": "FEVER + SciFact denotes FEVER pretraining followed by SciFact fine-tuning."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "SciFact development-set claim–cited-abstract pairs, including NoInfo pairs.",
+      "I": "VeriSci label prediction with a fixed RoBERTa-large encoder and varied training data.",
+      "R": "Human-annotated Supports, Refutes, and NoInfo labels.",
+      "D": "Whether a cited abstract supports, refutes, or provides no information on the claim.",
+      "T": "Not reported",
+      "context": "Component evaluation using gold rationales when available. For NoInfo abstracts, the classifier receives sentences selected by similarity to the claim.",
+      "statement": "FEVER pretraining followed by SciFact fine-tuning yielded the highest three-way label classification accuracy among the training-data configurations.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"67.6","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"71.3","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / UKP Snopes","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"75.7","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / SciFact","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"81.9","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Training data / FEVER + SciFact","column":"Label Prediction / ACC."}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"3-way label classification accuracy given gold ratio-","pdf_page":6},
+        {"text":"we provide the k most similar sentences from the","pdf_page":6},
+        {"text":"then fine-tuning on the smaller in-domain","pdf_page":7}
+      ],
+      "notes": "These are label-prediction component accuracies, not end-to-end pipeline scores."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "SciFact development-set claims and gold abstracts.",
+      "I": "VeriSci rationale selection using alternative sentence encoders, with SciFact as training data.",
+      "R": "Human-annotated rationale sentences in the gold abstracts.",
+      "D": "Whether an abstract sentence belongs to a rationale for the claim.",
+      "T": "Not reported",
+      "context": "Sentence-encoder comparison for the rationale-selection component.",
+      "statement": "SciBERT yielded the highest recall and F1; RoBERTa-base yielded the highest precision.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Precision","value":"74.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / SciBERT","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"74.3","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / SciBERT","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"74.4","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / SciBERT","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Precision","value":"75.3","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / BioMedRoBERTa","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"69.9","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / BioMedRoBERTa","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"72.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / BioMedRoBERTa","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Precision","value":"76.1","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-base","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"66.1","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-base","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"70.8","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-base","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Precision","value":"73.7","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-large","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Recall","value":"70.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-large","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"F1","value":"72.1","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-large","column":"Rationale Selection / F1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"74.5 74.3      74.4","pdf_page":6},
+        {"text":"BioMedRoBERTa 75.3 69.9 72.5","pdf_page":6},
+        {"text":"slight edge on rationale selection.","pdf_page":7}
+      ],
+      "notes": "The final pipeline used RoBERTa-large for rationale selection because that configuration did better on the full development-set task."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "SciFact development-set claim–cited-abstract pairs, including NoInfo pairs.",
+      "I": "VeriSci label prediction using alternative sentence encoders, with SciFact as training data.",
+      "R": "Human-annotated Supports, Refutes, and NoInfo labels.",
+      "D": "Whether a cited abstract supports, refutes, or provides no information on the claim.",
+      "T": "Not reported",
+      "context": "Sentence-encoder comparison using gold rationales when available and similarity-selected input sentences for NoInfo abstracts.",
+      "statement": "RoBERTa-large yielded the highest three-way label classification accuracy among the encoders tested.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"69.2","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / SciBERT","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"71.7","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / BioMedRoBERTa","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"62.9","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-base","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"3-way label classification accuracy","value":"75.7","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Sentence encoder / RoBERTa-large","column":"Label Prediction / ACC."}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"BioMedRoBERTa (Gururangan","pdf_page":6},
+        {"text":"et al., 2020), RoBERTa-base, and RoBERTa-large.","pdf_page":6},
+        {"text":"mance on label prediction, while","pdf_page":7}
+      ],
+      "notes": "This comparison fixes training data to SciFact. The FEVER + SciFact result belongs to the separate training-data comparison."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "SciFact test-set claims evaluated with gold evidence abstracts supplied.",
+      "I": "Oracle-rationale, FEVER-trained zero-shot, and VeriSci variants under oracle abstract retrieval.",
+      "R": "Gold evidence abstracts, human-annotated Supports or Refutes labels, and gold rationale sets.",
+      "D": "Correct abstract-level evidence labeling, with or without a complete gold rationale in the prediction.",
+      "T": "Not reported",
+      "context": "Abstract-level micro-averaged test metrics in the Oracle abstract setting.",
+      "statement": "The oracle-rationale variant had the highest abstract-level F1. VeriSci outperformed the zero-shot variant on both abstract-level F1 measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Abstract Label-Only Precision","value":"90.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label-Only / P"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Recall","value":"77.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label-Only / R"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only F1","value":"83.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label-Only / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Precision","value":"90.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label+Rationale / P"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Recall","value":"77.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label+Rationale / R"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale F1","value":"83.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Precision","value":"86.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label-Only / P"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Recall","value":"53.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label-Only / R"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only F1","value":"66.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label-Only / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Precision","value":"67.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label+Rationale / P"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Recall","value":"41.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label+Rationale / R"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale F1","value":"51.8","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Precision","value":"87.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label-Only / P"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Recall","value":"65.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label-Only / R"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only F1","value":"74.7","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label-Only / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Precision","value":"84.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label+Rationale / P"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Recall","value":"63.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label+Rationale / R"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale F1","value":"72.7","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label+Rationale / F1"}
+      ],
+      "numbers": [
+        {"label":"Label-Only F1 bootstrap SD","value":"2.4","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label-Only / F1 subscript"},
+        {"label":"Label+Rationale F1 bootstrap SD","value":"2.4","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Abstract-level / Label+Rationale / F1 subscript"},
+        {"label":"Label-Only F1 bootstrap SD","value":"3.1","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label-Only / F1 subscript"},
+        {"label":"Label+Rationale F1 bootstrap SD","value":"3.4","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Abstract-level / Label+Rationale / F1 subscript"},
+        {"label":"Label-Only F1 bootstrap SD","value":"2.8","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label-Only / F1 subscript"},
+        {"label":"Label+Rationale F1 bootstrap SD","value":"2.9","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Abstract-level / Label+Rationale / F1 subscript"}
+      ],
+      "spans": [
+        {"text":"the system is provided with gold evidence abstracts.","pdf_page":7},
+        {"text":"“Oracle rationale” rows indicate that the gold rationales are","pdf_page":7},
+        {"text":"predicted rationale","pdf_page":5}
+      ],
+      "notes": "These are the main test-set estimates from Table 4, not the bootstrap means from Table 6. The prose describes the VeriSci result approximately; the table supplies the exact score."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "SciFact test-set claims evaluated with gold evidence abstracts supplied.",
+      "I": "Oracle-rationale, FEVER-trained zero-shot, and VeriSci variants under oracle abstract retrieval.",
+      "R": "Human-annotated rationale sentence sets and associated gold abstract labels.",
+      "D": "Correct selection of rationale sentences, with or without requiring the correct abstract label.",
+      "T": "Not reported",
+      "context": "Sentence-level micro-averaged test metrics in the Oracle abstract setting. Selection requires all sentences of the relevant gold rationale and a non-NoInfo prediction.",
+      "statement": "The oracle-rationale variant achieved the highest sentence-level F1. VeriSci outperformed the zero-shot variant on both sentence-level F1 measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Precision","value":"100.0","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection-Only / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Recall","value":"80.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection-Only / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only F1","value":"89.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection-Only / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Precision","value":"89.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection+Label / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Recall","value":"72.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection+Label / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label F1","value":"79.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Precision","value":"42.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection-Only / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Recall","value":"45.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection-Only / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only F1","value":"43.8","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection-Only / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Precision","value":"36.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection+Label / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Recall","value":"38.4","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection+Label / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label F1","value":"37.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Precision","value":"76.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection-Only / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Recall","value":"63.8","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection-Only / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only F1","value":"69.4","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection-Only / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Precision","value":"66.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection+Label / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Recall","value":"55.7","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection+Label / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label F1","value":"60.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection+Label / F1"}
+      ],
+      "numbers": [
+        {"label":"Selection-Only F1 bootstrap SD","value":"2.1","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection-Only / F1 subscript"},
+        {"label":"Selection+Label F1 bootstrap SD","value":"3.0","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Oracle rationale","column":"Sentence-level / Selection+Label / F1 subscript"},
+        {"label":"Selection-Only F1 bootstrap SD","value":"2.0","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection-Only / F1 subscript"},
+        {"label":"Selection+Label F1 bootstrap SD","value":"2.3","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / Zero-shot","column":"Sentence-level / Selection+Label / F1 subscript"},
+        {"label":"Selection-Only F1 bootstrap SD","value":"2.6","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection-Only / F1 subscript"},
+        {"label":"Selection+Label F1 bootstrap SD","value":"3.1","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Oracle abstract / VeriSci","column":"Sentence-level / Selection+Label / F1 subscript"}
+      ],
+      "spans": [
+        {"text":"in identifying individual rationale sentences.","pdf_page":5},
+        {"text":"nalizes the prediction of extra rationale sentences.","pdf_page":5},
+        {"text":"the system is provided with gold evidence abstracts.","pdf_page":7}
+      ],
+      "notes": "The precision and recall values are from Table 4; the values in Appendix B are bootstrap means and can differ slightly."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "SciFact test-set claims evaluated against the abstract corpus.",
+      "I": "Open-retrieval oracle-rationale, FEVER-trained zero-shot, and VeriSci variants.",
+      "R": "Gold evidence abstracts, human-annotated Supports or Refutes labels, and gold rationale sets.",
+      "D": "Retrieval and correct labeling of evidence abstracts, with or without a complete gold rationale in the prediction.",
+      "T": "Not reported",
+      "context": "Abstract-level micro-averaged test metrics in the Open setting, where evidence abstracts must be retrieved.",
+      "statement": "VeriSci improved Label+Rationale F1 over zero-shot but had slightly lower Label-Only F1. The oracle-rationale variant had the highest F1 on both measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Abstract Label-Only Precision","value":"88.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label-Only / P"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Recall","value":"54.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label-Only / R"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only F1","value":"67.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label-Only / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Precision","value":"88.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label+Rationale / P"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Recall","value":"54.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label+Rationale / R"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale F1","value":"67.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Precision","value":"56.0","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label-Only / P"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Recall","value":"42.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label-Only / R"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only F1","value":"48.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label-Only / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Precision","value":"42.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label+Rationale / P"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Recall","value":"32.0","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label+Rationale / R"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale F1","value":"36.4","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Precision","value":"47.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label-Only / P"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only Recall","value":"47.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label-Only / R"},
+        {"outcome":"accuracy","measure":"Abstract Label-Only F1","value":"47.4","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label-Only / F1"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Precision","value":"46.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label+Rationale / P"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale Recall","value":"46.4","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label+Rationale / R"},
+        {"outcome":"accuracy","measure":"Abstract Label+Rationale F1","value":"46.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label+Rationale / F1"}
+      ],
+      "numbers": [
+        {"label":"Label-Only F1 bootstrap SD","value":"3.2","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label-Only / F1 subscript"},
+        {"label":"Label+Rationale F1 bootstrap SD","value":"3.2","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Abstract-level / Label+Rationale / F1 subscript"},
+        {"label":"Label-Only F1 bootstrap SD","value":"3.3","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label-Only / F1 subscript"},
+        {"label":"Label+Rationale F1 bootstrap SD","value":"3.3","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Abstract-level / Label+Rationale / F1 subscript"},
+        {"label":"Label-Only F1 bootstrap SD","value":"3.1","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label-Only / F1 subscript"},
+        {"label":"Label+Rationale F1 bootstrap SD","value":"3.1","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Abstract-level / Label+Rationale / F1 subscript"}
+      ],
+      "spans": [
+        {"text":"setting where the evidence abstracts must","pdf_page":5},
+        {"text":"for correctly retrieved documents, and no rationales","pdf_page":7},
+        {"text":"Nearly all correctly-labeled abstracts are sup-","pdf_page":8}
+      ],
+      "notes": "The open oracle supplies gold rationales only for correctly retrieved abstracts. The VeriSci Label+Rationale F1 here is the Table 4 point estimate, not the Table 6 bootstrap mean."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "SciFact test-set claims evaluated against the abstract corpus.",
+      "I": "Open-retrieval oracle-rationale, FEVER-trained zero-shot, and VeriSci variants.",
+      "R": "Human-annotated rationale sentence sets and associated gold abstract labels.",
+      "D": "Selection of evidence sentences after abstract retrieval, with or without requiring the correct abstract label.",
+      "T": "Not reported",
+      "context": "Sentence-level micro-averaged test metrics in the Open setting.",
+      "statement": "VeriSci outperformed the zero-shot variant on both sentence-level F1 measures. Using oracle rationales for retrieved evidence improved both F1 measures further.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Precision","value":"100.0","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection-Only / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Recall","value":"56.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection-Only / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only F1","value":"72.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection-Only / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Precision","value":"87.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection+Label / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Recall","value":"49.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection+Label / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label F1","value":"63.2","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Precision","value":"28.7","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection-Only / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Recall","value":"37.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection-Only / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only F1","value":"32.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection-Only / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Precision","value":"23.7","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection+Label / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Recall","value":"31.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection+Label / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label F1","value":"26.9","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Precision","value":"45.0","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection-Only / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only Recall","value":"47.3","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection-Only / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection-Only F1","value":"46.1","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection-Only / F1"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Precision","value":"38.6","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection+Label / P"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label Recall","value":"40.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection+Label / R"},
+        {"outcome":"accuracy","measure":"Sentence Selection+Label F1","value":"39.5","unit":"%","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection+Label / F1"}
+      ],
+      "numbers": [
+        {"label":"Selection-Only F1 bootstrap SD","value":"3.3","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection-Only / F1 subscript"},
+        {"label":"Selection+Label F1 bootstrap SD","value":"3.7","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Oracle rationale","column":"Sentence-level / Selection+Label / F1 subscript"},
+        {"label":"Selection-Only F1 bootstrap SD","value":"2.3","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection-Only / F1 subscript"},
+        {"label":"Selection+Label F1 bootstrap SD","value":"2.3","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / Zero-shot","column":"Sentence-level / Selection+Label / F1 subscript"},
+        {"label":"Selection-Only F1 bootstrap SD","value":"3.0","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection-Only / F1 subscript"},
+        {"label":"Selection+Label F1 bootstrap SD","value":"3.0","unit":"percentage points","pdf_page":7,"table_or_figure":"Table 4","row":"Open / VeriSci","column":"Sentence-level / Selection+Label / F1 subscript"}
+      ],
+      "spans": [
+        {"text":"for correctly retrieved documents, and no rationales","pdf_page":7},
+        {"text":"the evidence but fails to predict its relationship to","pdf_page":8},
+        {"text":"Some means reported here are slightly different from Table 4 due","pdf_page":13}
+      ],
+      "notes": "For the open oracle's Selection-Only recall, the Table 4 point estimate is used rather than the slightly different bootstrap mean in Table 6. The prose on PDF page 8 gives an approximate oracle gain; the table contains the exact scores."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "SciFact development-set claims and cited abstracts.",
+      "I": "Claim-only and abstract-only RoBERTa-large models trained on SciFact.",
+      "R": "Human-annotated claim–abstract labels and rationale sentences.",
+      "D": "Three-way claim–abstract labeling and, for the abstract-only model, rationale-sentence selection.",
+      "T": "Not reported",
+      "context": "Input ablation: claim-only predicts labels without the abstract; abstract-only selects rationales and predicts labels without the claim.",
+      "statement": "The claim-only and abstract-only models had low label accuracy. The claim-only model cannot select rationale sentences.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Claim-only label classification accuracy","value":"44.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Model inputs / Claim-only","column":"Label Prediction / ACC."},
+        {"outcome":"accuracy","measure":"Abstract-only rationale Precision","value":"60.1","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Model inputs / Abstract-only","column":"Rationale Selection / P"},
+        {"outcome":"accuracy","measure":"Abstract-only rationale Recall","value":"60.9","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Model inputs / Abstract-only","column":"Rationale Selection / R"},
+        {"outcome":"accuracy","measure":"Abstract-only rationale F1","value":"60.5","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Model inputs / Abstract-only","column":"Rationale Selection / F1"},
+        {"outcome":"accuracy","measure":"Abstract-only label classification accuracy","value":"53.3","unit":"%","pdf_page":6,"table_or_figure":"Table 3","row":"Model inputs / Abstract-only","column":"Label Prediction / ACC."}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"The claim-only model cannot select rationales.","pdf_page":6},
+        {"text":"tions based on the claim text alone, without access","pdf_page":7},
+        {"text":"tions without access to the claim.","pdf_page":7}
+      ],
+      "notes": "The dashes in the claim-only rationale-selection columns are not zero scores."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "SciFact test and development claims, resampled at the claim level.",
+      "I": "VeriSci evaluated in the Oracle abstract and Open retrieval settings.",
+      "R": "Gold evidence abstracts, rationale sentences, and Supports or Refutes labels.",
+      "D": "Joint correctness of rationale selection and abstract labeling, at sentence and abstract levels.",
+      "T": "Not reported",
+      "context": "Appendix B bootstrap means and standard deviations. The test procedure samples claims uniformly with replacement.",
+      "statement": "In both folds, VeriSci's bootstrap mean F1 was higher when gold abstracts were supplied than when the model had to retrieve them, for both joint evaluation measures.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Bootstrap mean Test Oracle abstract Sentence Selection+Label F1","value":"60.6","unit":"%","pdf_page":13,"table_or_figure":"Table 6(a)","row":"Oracle abstract / VeriSci","column":"Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Test Oracle abstract Abstract Label+Rationale F1","value":"72.6","unit":"%","pdf_page":13,"table_or_figure":"Table 6(b)","row":"Oracle abstract / VeriSci","column":"Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Test Open Sentence Selection+Label F1","value":"39.5","unit":"%","pdf_page":13,"table_or_figure":"Table 6(a)","row":"Open / VeriSci","column":"Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Test Open Abstract Label+Rationale F1","value":"46.4","unit":"%","pdf_page":13,"table_or_figure":"Table 6(b)","row":"Open / VeriSci","column":"Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Dev Oracle abstract Sentence Selection+Label F1","value":"60.8","unit":"%","pdf_page":13,"table_or_figure":"Table 7(a)","row":"Oracle abstract / VeriSci","column":"Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Dev Oracle abstract Abstract Label+Rationale F1","value":"72.5","unit":"%","pdf_page":13,"table_or_figure":"Table 7(b)","row":"Oracle abstract / VeriSci","column":"Label+Rationale / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Dev Open Sentence Selection+Label F1","value":"42.6","unit":"%","pdf_page":13,"table_or_figure":"Table 7(a)","row":"Open / VeriSci","column":"Selection+Label / F1"},
+        {"outcome":"accuracy","measure":"Bootstrap mean Dev Open Abstract Label+Rationale F1","value":"48.5","unit":"%","pdf_page":13,"table_or_figure":"Table 7(b)","row":"Open / VeriSci","column":"Label+Rationale / F1"}
+      ],
+      "numbers": [
+        {"label":"Bootstrap resamples","value":"10,000","unit":"samples","pdf_page":13,"table_or_figure":"Tables 6 and 7","row":"Not applicable","column":"Caption"},
+        {"label":"Test-set claims per resample","value":"300","unit":"claims","pdf_page":12,"table_or_figure":"Not applicable (Appendix B)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Test Oracle abstract Sentence Selection+Label F1 SD","value":"3.1","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 6(a)","row":"Oracle abstract / VeriSci","column":"Selection+Label / F1 subscript"},
+        {"label":"Test Oracle abstract Abstract Label+Rationale F1 SD","value":"2.9","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 6(b)","row":"Oracle abstract / VeriSci","column":"Label+Rationale / F1 subscript"},
+        {"label":"Test Open Sentence Selection+Label F1 SD","value":"3.0","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 6(a)","row":"Open / VeriSci","column":"Selection+Label / F1 subscript"},
+        {"label":"Test Open Abstract Label+Rationale F1 SD","value":"3.1","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 6(b)","row":"Open / VeriSci","column":"Label+Rationale / F1 subscript"},
+        {"label":"Dev Oracle abstract Sentence Selection+Label F1 SD","value":"3.3","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 7(a)","row":"Oracle abstract / VeriSci","column":"Selection+Label / F1 subscript"},
+        {"label":"Dev Oracle abstract Abstract Label+Rationale F1 SD","value":"3.1","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 7(b)","row":"Oracle abstract / VeriSci","column":"Label+Rationale / F1 subscript"},
+        {"label":"Dev Open Sentence Selection+Label F1 SD","value":"3.2","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 7(a)","row":"Open / VeriSci","column":"Selection+Label / F1 subscript"},
+        {"label":"Dev Open Abstract Label+Rationale F1 SD","value":"3.3","unit":"percentage points","pdf_page":13,"table_or_figure":"Table 7(b)","row":"Open / VeriSci","column":"Label+Rationale / F1 subscript"}
+      ],
+      "spans": [
+        {"text":"by resampling (uniformly, with replacement)","pdf_page":12},
+        {"text":"reporting mean and standard deviation over 10,000 bootstrap samples.","pdf_page":13},
+        {"text":"Some means reported here are slightly different from Table 4 due","pdf_page":13}
+      ],
+      "notes": "Appendix B reports bootstrap means, not the original test-set point estimates. Its captions identify the subscripts as standard deviations, not confidence intervals."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "Scientific claims derived from citation sentences in the research literature and verified against a corpus of predominantly biomedical abstracts.",
+      "I": "Not reported",
+      "R": "Human annotation of cited claim–abstract pairs, including rationale sentences for Supports and Refutes labels.",
+      "D": "Whether each abstract supports, refutes, or provides no information on a claim; the annotation is not a global truth verdict.",
+      "T": "Not reported",
+      "context": "SciFact dataset and corpus construction. Seed articles were sampled from curated journals in S2ORC. The citation graph supplied source citation sentences and co-cited papers. Papers cited elsewhere in the same citing article were added as distractors.",
+      "statement": "Annotators rewrote source citation sentences into atomic claims without seeing the cited abstracts. Separate annotators then labeled the cited abstracts and marked rationales where evidence was present. Distractors were chosen to make retrieval harder without drawing freely from a corpus in which unannotated evidence could be counted as a false positive.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Total claims","value":"1409","unit":"claims","pdf_page":5,"table_or_figure":"Table 2(a)","row":"All","column":"All"},
+        {"label":"Train claims","value":"809","unit":"claims","pdf_page":5,"table_or_figure":"Table 2(a)","row":"Train","column":"All"},
+        {"label":"Development claims","value":"300","unit":"claims","pdf_page":5,"table_or_figure":"Table 2(a)","row":"Dev","column":"All"},
+        {"label":"Test claims","value":"300","unit":"claims","pdf_page":5,"table_or_figure":"Table 2(a)","row":"Test","column":"All"},
+        {"label":"Abstract corpus size stated in the text","value":"5183","unit":"abstracts","pdf_page":3,"table_or_figure":"Not applicable (Section 3)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Seed articles shown in the corpus diagram","value":"601","unit":"articles","pdf_page":3,"table_or_figure":"Figure 2","row":"Seed","column":"N"},
+        {"label":"Co-cited articles shown in the corpus diagram","value":"140","unit":"articles","pdf_page":3,"table_or_figure":"Figure 2","row":"Co-cited","column":"N"},
+        {"label":"Distractor articles shown in the corpus diagram","value":"4259","unit":"articles","pdf_page":3,"table_or_figure":"Figure 2","row":"Distractor","column":"N"},
+        {"label":"Total cited documents by journal","value":"741","unit":"documents","pdf_page":14,"table_or_figure":"Table 8","row":"Total","column":"Count"},
+        {"label":"Minimum citations for seed articles","value":"10","unit":"citations","pdf_page":3,"table_or_figure":"Not applicable (Section 3.1)","row":"Not applicable","column":"Not applicable"},
+        {"label":"Distractor papers selected per source citance","value":"5","unit":"papers","pdf_page":3,"table_or_figure":"Not applicable (Section 3.1)","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"verified against a corpus of 5,183 abstracts.","pdf_page":3},
+        {"text":"in the same paper as each source citance but","pdf_page":3},
+        {"text":"the cited article’s abstract – the cited abstract – at","pdf_page":4},
+        {"text":"not mentioned in the claim’s source citance. This","pdf_page":14}
+      ],
+      "notes": "No performance metric is reported for this corpus-construction finding. The category counts in Figure 2 do not sum to the prose corpus total on the same PDF page; both are retained as reported."
+    }
+  ]
+}

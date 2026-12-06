@@ -1,0 +1,165 @@
+{
+ "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+  "links": {
+   "E-F20|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Baseline catches fewer plagiarism cases than Novelty Reviewer; supports the claim only by contrast"
+   },
+   "E-F21|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Baseline lags Novelty Reviewer at plagiarism detection; indirect, comparative support"
+   },
+   "E-F22|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "OpenReviewer detects fewer cases than Novelty Reviewer; indirect support for detection"
+   },
+   "E-F23|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Llama detects only 1 case vs Novelty Reviewer; comparative, indirect support"
+   },
+   "E-F24|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Paper Reviewer detects fewer cases than Novelty Reviewer; indirect support"
+   },
+   "E-F25|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "SciLlama detects and penalizes fewer cases; indirect support by contrast"
+   },
+   "E-F26|C-C1d": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Mistral detects none while Novelty Reviewer does; indirect support"
+   }
+  },
+  "unlinked": {
+   "E-F28": {
+    "clm": null,
+    "stance": "",
+    "why": "Checks the quality of the summarization pipeline, a tool check rather than a claim"
+   },
+   "E-F29": {
+    "clm": null,
+    "stance": "",
+    "why": "Validates the reference-rating construction against an expert, a measurement check"
+   },
+   "E-F30": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes reviewer agreement in the dataset; no claim covers this"
+   },
+   "E-F31": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset composition description"
+   },
+   "E-F32": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset statistic on reviews per paper"
+   }
+  }
+ },
+ "Wu-et-al-2026-NovBench-Evaluating-Large-Language": {
+  "links": {
+   "E-F6|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "LLMs track the introduction's novelty points more closely than reviewers do, which hints at a different focus."
+   },
+   "E-F16|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Shows strong claim extraction, the restating half of the claim, but says nothing about understanding."
+   }
+  },
+  "unlinked": {
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Compares coverage by report type (resource vs. method); no listed claim addresses this."
+   },
+   "E-F15": {
+    "clm": null,
+    "stance": "",
+    "why": "Alignment with high- vs. low-confidence reviews is not covered by any listed claim."
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Check of the tool that detects novelty judgments in review comments."
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "Runtime cost figure."
+   },
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset description statistics."
+   }
+  }
+ },
+ "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": {
+  "links": {
+   "E-F6|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Only 26% of correct overlap calls pass the evidence checks, so unchecked accuracy overstates ability."
+   },
+   "E-F18|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Rank shifts and Claude's collapse in grouping hint at harder grouping, but no direct pair-vs-group comparison."
+   }
+  },
+  "unlinked": {
+   "E-F11": {
+    "clm": null,
+    "stance": "",
+    "why": "Validates the LLM judge against human raters; a check of the measuring tool."
+   },
+   "E-F12": {
+    "clm": null,
+    "stance": "",
+    "why": "Compares leniency of two judge models; concerns the measuring tool, not a claim."
+   },
+   "E-F13": {
+    "clm": null,
+    "stance": "",
+    "why": "Judge accuracy on contested records; a check of the measuring tool."
+   },
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Re-annotation of reference labels; a dataset quality check."
+   },
+   "E-F15": {
+    "clm": null,
+    "stance": "",
+    "why": "Explains why two models were excluded from the score tables; not a claim."
+   },
+   "E-F16": {
+    "clm": null,
+    "stance": "",
+    "why": "Run-to-run variance robustness check; no claim covers it."
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Contamination robustness of rankings; would need a new claim."
+   },
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset composition description."
+   }
+  }
+ }
+}

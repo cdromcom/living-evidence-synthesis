@@ -1,0 +1,67 @@
+{
+  "ratings": [
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 18,
+      "quote_start": "The results yielded κ = 0.66 (substantial agreement)",
+      "quote_end": "κ = 0.30 (fair agreement) for evidence.",
+      "locator": "Appendix B.3, Inter-Annotator Agreement Methodology",
+      "reason": "The benchmark uses annotations from four PhD students with first-author publication experience, reports agreement on 30 double-annotated papers, and shows a human comparison for sentence distance in Figure 4."
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "For instance, Claude and LLaMA demonstrate high recall",
+      "quote_end": "184.9), suggesting increased noise and inconsistent performance.",
+      "locator": "Section 5.3, Claims vs Evidence Extraction",
+      "reason": "The reported standard deviations describe the spread of linking distances, not uncertainty in estimated performance, and the key precision, recall, and F1 results have no confidence intervals or equivalent uncertainty estimates."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Consequently, we show that iterative prompting strategies, which",
+      "quote_end": "improving recall but at a significant computational cost.",
+      "locator": "Abstract",
+      "reason": "The paper reports a more-than-fourfold difference in retrieved pair counts, but does not report comparable effect sizes for the main precision, recall, or F1 contrasts."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We find that closed-source models like GPT-4 and",
+      "quote_end": "peak F1-score of only 0.59 on claim identification.",
+      "locator": "Abstract",
+      "reason": "The abstract acknowledges modest performance but overstates the consistency of the closed-source advantage, since Table 2 shows LLaMA beating GPT-4-Turbo on claim F1 and Claude on evidence F1."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "This benchmark consists of a new dataset with",
+      "quote_end": "evidence dispersed throughout a document.",
+      "locator": "Section 1, Introduction, paragraph introducing CLAIM-BENCH",
+      "reason": "The introduction explicitly identifies the application setting as tracing and checking claims against dispersed evidence in full-length AI research papers."
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Following specific guidelines (Appendix B.1), annotators selected papers",
+      "quote_end": "model memorization and bottlenecks from symbolic reasoning.",
+      "locator": "Section 3.1, Dataset Curation",
+      "reason": "The paper names CLAIM-BENCH as the evaluation dataset and describes how its source papers were selected and manually annotated."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 24,
+      "quote_start": "Note: Plot capped at 1600 seconds.",
+      "quote_end": "117 extreme outliers were filtered.",
+      "locator": "Appendix C.3, Figure 7 plot note",
+      "reason": "The paper discloses filtered timing outliers and marks unexecuted model–strategy combinations in Figure 8, but does not explain the outlier rule or consistently document how missing runs affected the analyses."
+    }
+  ]
+}

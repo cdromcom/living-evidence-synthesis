@@ -1,0 +1,11 @@
+{
+  "printed": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected all four cross-checking errors in every review. Among the other models, detection scores ranged from 2 to 100%, with text–table discrepancies least frequently detected (2 to 90%). By contrast, detection scores were higher for errors identifiable within a single passage, including analysis restricted to patients who completed treatment (95 to 100%), loss of about a third of participants to follow-up without comment (53 to 100%) and conclusions unsupported by the results (100%), compared with 22%, 41% and 41% for human reviewers in the original inserted-error study.\n\nModels differed most in their detection of missing information. On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected the missing sample-size calculation in all or nearly all reviews, compared with detection scores of 29 to 91% for the other 11 models.",
+  "a_equals_print": false,
+  "a_differences": [
+    "Omits the first paragraph, including cross-checking results, single-passage detection scores, and human-reviewer benchmarks.",
+    "Omits the sentence stating that models differed most in detecting missing information."
+  ],
+  "a_changes_meaning": true,
+  "b_equals_print": true,
+  "b_differences": []
+}

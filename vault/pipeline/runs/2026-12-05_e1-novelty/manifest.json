@@ -1,0 +1,4976 @@
+{
+ "run_id": "2026-12-05_e1-novelty",
+ "created_utc": "2026-12-05T19:08:50+00:00",
+ "status": "awaiting_spot_check_a",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 16.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 9.1461,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "7ca7794298e9e437",
+   "llm_batch.py": "481c1578a1a61607",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "98f28ef9f108376a"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+   "sha256": "a753e856a913741b3fffd99b40458cdcf28c5001df9fe6e70806a9fe7c00edcc",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 32,
+     "tokens_in": 21884,
+     "tokens_out": 57225,
+     "cost_usd": 0.462
+    },
+    "spans": {
+     "status": "done",
+     "spans": 43,
+     "not_found": 0,
+     "flagged": 21
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 21,
+     "disagree": 12,
+     "cost_usd": 0.0854
+    },
+    "adjudicate": {
+     "status": "done",
+     "unsure": 0,
+     "cost_usd": 0.1043
+    }
+   },
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf",
+   "preflight": {
+    "pages": 14,
+    "chars_per_page": 2929,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 0.61
+   },
+   "source_pdf": "Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F1",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F2",
+    "F3",
+    "F30",
+    "F31",
+    "F32",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "span_miss_rate": 0.0,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F1",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Novelty Reviewer (full framework), with retrieval augmentation.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "With retrieval, Novelty Reviewer achieved 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3231 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.62",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.3777",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.3187",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.3231",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "500-paper evaluation set, which covers all novelty categories.",
+        "pdf_page": 9
+       },
+       {
+        "text": "Novelty Reviewer (full framework) 0.62 0.3777 0.3187 0.3231",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F2",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Novelty Reviewer (w/o retrieval), the fine-tuned model without retrieval augmentation.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Without retrieval, Novelty Reviewer achieved 0.60 accuracy, 0.3125 precision, 0.3066 recall, and 0.3012 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.60",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.3125",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.3066",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.3012",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "500-paper evaluation set, which covers all novelty categories.",
+        "pdf_page": 9
+       },
+       {
+        "text": "Novelty Reviewer (w/o retrieval) 0.60 0.3125 0.3066 0.3012",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F3",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "GPT-OSS-20B.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "GPT-OSS-20B achieved 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.53",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2053",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2950",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.2268",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "GPT-OSS-20B 0.53 0.2053 0.2950 0.2268",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F4",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Llama-3.1-8B-Instruct.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Llama-3.1-8B-Instruct achieved 0.15 accuracy, 0.1621 precision, 0.2797 recall, and 0.0894 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.15",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.1621",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2797",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0894",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Llama-3.1-8B-Instruct 0.15 0.1621 0.2797 0.0894",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F5",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Mistral-7B-Instruct-v0.1.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Mistral-7B-Instruct-v0.1 achieved 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.07",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.1537",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2574",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0389",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Mistral-7B-Instruct-v0.1 0.07 0.1537 0.2574 0.0389",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F6",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Qwen2.5-14B-Instruct-1M.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Qwen2.5-14B-Instruct-1M achieved 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.05",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2620",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2516",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0261",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Qwen2.5-14B-Instruct-1M 0.05 0.2620 0.2516 0.0261",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F7",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "SciLlama.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "SciLlama achieved 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.06",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2121",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2531",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0294",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "SciLlama 0.06 0.2121 0.2531 0.0294",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F8",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Paper Reviewer.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Paper Reviewer achieved 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.33",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.1720",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2893",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.1613",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Paper Reviewer 0.33 0.1720 0.2893 0.1613",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F9",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "OpenReviewer.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "OpenReviewer achieved 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.08",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.1991",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2026",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0850",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation set size",
+        "value": "500",
+        "unit": "papers",
+        "pdf_page": 9,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Source dataset years",
+        "value": "2022–2025",
+        "unit": "calendar years",
+        "pdf_page": 4,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "OpenReviewer 0.08 0.1991 0.2026 0.0850",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F10",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Novelty Reviewer (full framework), with retrieval augmentation.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "With retrieval, Novelty Reviewer achieved 0.76 accuracy, 0.3033 precision, 0.2721 recall, and 0.2902 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.76",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.3033",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2721",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.2902",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (full framework)",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "We collect all 255 publicly available submissions\nfrom MIDL 2026 via the OpenReview API and extract all associated official reviews\nfollowing the same procedure.",
+        "pdf_page": 10
+       },
+       {
+        "text": "Novelty Reviewer (full framework) 0.76 0.3033 0.2721 0.2902",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F11",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Novelty Reviewer (w/o retrieval), the fine-tuned model without retrieval augmentation.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Without retrieval, Novelty Reviewer achieved 0.73 accuracy, 0.2921 precision, 0.2552 recall, and 0.2801 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.73",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2921",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2552",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.2801",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Reviewer (w/o retrieval)",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Novelty Reviewer (w/o retrieval) 0.73 0.2921 0.2552 0.2801",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F12",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "GPT-OSS-20B.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "GPT-OSS-20B achieved 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.61",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2384",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2417",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.2479",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "GPT-OSS-20B",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "GPT-OSS-20B 0.61 0.2384 0.2417 0.2479",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F13",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Llama-3.1-8B-Instruct.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Llama-3.1-8B-Instruct achieved 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.22",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.1815",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2268",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.1176",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Llama-3.1-8B-Instruct",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Llama-3.1-8B-Instruct 0.22 0.1815 0.2268 0.1176",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F14",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Mistral-7B-Instruct-v0.1.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Mistral-7B-Instruct-v0.1 achieved 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.11",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.1692",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2143",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0621",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Mistral-7B-Instruct-v0.1",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Mistral-7B-Instruct-v0.1 0.11 0.1692 0.2143 0.0621",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F15",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Qwen2.5-14B-Instruct-1M.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Qwen2.5-14B-Instruct-1M achieved 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.09",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2718",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2331",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0413",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Qwen2.5-14B-Instruct-1M",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Qwen2.5-14B-Instruct-1M 0.09 0.2718 0.2331 0.0413",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F16",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "SciLlama.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "SciLlama achieved 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.10",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2264",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2299",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0482",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "SciLlama",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "SciLlama 0.10 0.2264 0.2299 0.0482",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F17",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Paper Reviewer.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Paper Reviewer achieved 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.41",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2017",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.2476",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.1891",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Paper Reviewer",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Paper Reviewer 0.41 0.2017 0.2476 0.1891",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F18",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "OpenReviewer.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "OpenReviewer achieved 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.14",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision",
+        "value": "0.2146",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Precision"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall",
+        "value": "0.1984",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "Recall"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 Score",
+        "value": "0.0938",
+        "unit": "proportion",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "OpenReviewer",
+        "column": "F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Evaluation cohort size",
+        "value": "255",
+        "unit": "submissions",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "MIDL cohort year",
+        "value": "2026",
+        "unit": "calendar year",
+        "pdf_page": 10,
+        "table_or_figure": "",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "OpenReviewer 0.14 0.2146 0.1984 0.0938",
+        "pdf_page": 11
+       }
+      ],
+      "notes": ""
+     },
+     {
+      "id": "F30",
+      "found": false,
+      "P": "Not reported",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Not reported",
+      "T": "Not reported",
+      "context": "Novelty Reviewer Dataset, PDF page 5.",
+      "statement": "No specific finding can be identified from the supplied description.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [],
+      "notes": "not found: The description gives no metric or claim to distinguish this finding. Checked PDF pages 4–6; PDF page 5 contains the review-count distribution, aggregation rules, and quality validation."
+     },
+     {
+      "id": "F31",
+      "found": false,
+      "P": "Not reported",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Not reported",
+      "T": "Not reported",
+      "context": "Novelty Reviewer Dataset, PDF page 4.",
+      "statement": "No specific finding can be identified from the supplied description.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [],
+      "notes": "not found: The description gives no metric or claim to distinguish this finding. Checked PDF pages 3–5; PDF page 4 covers anonymization, intended uses, dataset counts, and novelty-text extraction."
+     },
+     {
+      "id": "F32",
+      "found": false,
+      "P": "Not reported",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Not reported",
+      "T": "Not reported",
+      "context": "Novelty Reviewer Dataset, PDF page 5.",
+      "statement": "No specific finding can be identified from the supplied description.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [],
+      "notes": "not found: No metric or claim is specified, and the section and PDF page are the same as for F30. Checking PDF pages 4–6 did not establish which passage was intended."
+     }
+    ]
+   },
+   "disagreements": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F30",
+    "F31",
+    "F32"
+   ],
+   "adjudication": {
+    "adjudications": [
+     {
+      "id": "F1",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, Novelty Reviewer full framework, Novelty Benchmark)",
+        "a": "0.62 / 0.3777 / 0.3187 / 0.3231 / 0.7603 / 7.824 / 0.78 / 0.84",
+        "b": "0.62 / 0.3777 / 0.3187 / 0.3231 (E-C NLI, LLM Judge, BERTScore, AlignScore not reported)",
+        "correct": "0.62 / 0.3777 / 0.3187 / 0.3231 / 0.7603 / 7.824 / 0.78 / 0.84",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / Novelty Reviewer (full framework)",
+        "column": "Accuracy ... AlignScore",
+        "span": "Novelty Reviewer (full framework) 0.62 0.3777 0.3187 0.3231 0.7603 7.824 0.78 0.84"
+       }
+      ],
+      "reason": "The shared values agree. Reader B only omitted the four free-text metric columns, and reader A's full row matches the table."
+     },
+     {
+      "id": "F2",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, Novelty Reviewer w/o retrieval, Novelty Benchmark)",
+        "a": "0.60 / 0.3125 / 0.3066 / 0.3012 / 0.7421 / 7.523 / 0.77 / 0.81",
+        "b": "0.60 / 0.3125 / 0.3066 / 0.3012 (remaining columns omitted)",
+        "correct": "0.60 / 0.3125 / 0.3066 / 0.3012 / 0.7421 / 7.523 / 0.77 / 0.81",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / Novelty Reviewer (w/o retrieval)",
+        "column": "Accuracy ... AlignScore",
+        "span": "Novelty Reviewer (w/o retrieval) 0.60 0.3125 0.3066 0.3012 0.7421 7.523 0.77 0.81"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F3",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, GPT-OSS-20B, Novelty Benchmark)",
+        "a": "0.53 / 0.2053 / 0.2950 / 0.2268 / 0.6659 / 7.033 / 0.72 / 0.79",
+        "b": "0.53 / 0.2053 / 0.2950 / 0.2268 (remaining columns omitted)",
+        "correct": "0.53 / 0.2053 / 0.2950 / 0.2268 / 0.6659 / 7.033 / 0.72 / 0.79",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / GPT-OSS-20B",
+        "column": "Accuracy ... AlignScore",
+        "span": "GPT-OSS-20B 0.53 0.2053 0.2950 0.2268 0.6659 7.033 0.72 0.79"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F4",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, Llama-3.1-8B-Instruct, Novelty Benchmark)",
+        "a": "0.15 / 0.1621 / 0.2797 / 0.0894 / 0.4832 / 5.492 / 0.67 / 0.65",
+        "b": "0.15 / 0.1621 / 0.2797 / 0.0894 (remaining columns omitted)",
+        "correct": "0.15 / 0.1621 / 0.2797 / 0.0894 / 0.4832 / 5.492 / 0.67 / 0.65",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / Llama-3.1-8B-Instruct",
+        "column": "Accuracy ... AlignScore",
+        "span": "Llama-3.1-8B-Instruct 0.15 0.1621 0.2797 0.0894 0.4832 5.492 0.67 0.65"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F5",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, Mistral-7B-Instruct-v0.1, Novelty Benchmark)",
+        "a": "0.07 / 0.1537 / 0.2574 / 0.0389 / 0.5529 / 3.566 / 0.55 / 0.58",
+        "b": "0.07 / 0.1537 / 0.2574 / 0.0389 (remaining columns omitted)",
+        "correct": "0.07 / 0.1537 / 0.2574 / 0.0389 / 0.5529 / 3.566 / 0.55 / 0.58",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / Mistral-7B-Instruct-v0.1",
+        "column": "Accuracy ... AlignScore",
+        "span": "Mistral-7B-Instruct-v0.1 0.07 0.1537 0.2574 0.0389 0.5529 3.566 0.55 0.58"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F6",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, Qwen2.5-14B-Instruct-1M, Novelty Benchmark)",
+        "a": "0.05 / 0.2620 / 0.2516 / 0.0261 / 0.4498 / 6.992 / 0.48 / 0.52",
+        "b": "0.05 / 0.2620 / 0.2516 / 0.0261 (remaining columns omitted)",
+        "correct": "0.05 / 0.2620 / 0.2516 / 0.0261 / 0.4498 / 6.992 / 0.48 / 0.52",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / Qwen2.5-14B-Instruct-1M",
+        "column": "Accuracy ... AlignScore",
+        "span": "Qwen2.5-14B-Instruct-1M 0.05 0.2620 0.2516 0.0261 0.4498 6.992 0.48 0.52"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F7",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, SciLlama, Novelty Benchmark)",
+        "a": "0.06 / 0.2121 / 0.2531 / 0.0294 / 0.5436 / 5.614 / 0.63 / 0.60",
+        "b": "0.06 / 0.2121 / 0.2531 / 0.0294 (remaining columns omitted)",
+        "correct": "0.06 / 0.2121 / 0.2531 / 0.0294 / 0.5436 / 5.614 / 0.63 / 0.60",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / SciLlama",
+        "column": "Accuracy ... AlignScore",
+        "span": "SciLlama 0.06 0.2121 0.2531 0.0294 0.5436 5.614 0.63 0.60"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F8",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, Paper Reviewer, Novelty Benchmark)",
+        "a": "0.33 / 0.1720 / 0.2893 / 0.1613 / 0.6816 / 5.871 / 0.71 / 0.77",
+        "b": "0.33 / 0.1720 / 0.2893 / 0.1613 (remaining columns omitted)",
+        "correct": "0.33 / 0.1720 / 0.2893 / 0.1613 / 0.6816 / 5.871 / 0.71 / 0.77",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / Paper Reviewer",
+        "column": "Accuracy ... AlignScore",
+        "span": "Paper Reviewer 0.33 0.1720 0.2893 0.1613 0.6816 5.871 0.71 0.77"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F9",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics (Table 2, OpenReviewer, Novelty Benchmark)",
+        "a": "0.08 / 0.1991 / 0.2026 / 0.0850 / 0.5139 / 6.186 / 0.62 / 0.67",
+        "b": "0.08 / 0.1991 / 0.2026 / 0.0850 (remaining columns omitted)",
+        "correct": "0.08 / 0.1991 / 0.2026 / 0.0850 / 0.5139 / 6.186 / 0.62 / 0.67",
+        "pdf_page": 11,
+        "table_or_figure": "Table 2",
+        "row": "Novelty Benchmark / OpenReviewer",
+        "column": "Accuracy ... AlignScore",
+        "span": "OpenReviewer 0.08 0.1991 0.2026 0.0850 0.5139 6.186 0.62 0.67"
+       }
+      ],
+      "reason": "B's values match A's. B just reports fewer columns, and A's full row matches the PDF."
+     },
+     {
+      "id": "F30",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "numbers (consensus / majority / tie papers)",
+        "a": "18,727 / 12,477 / 6,695",
+        "b": "not found",
+        "correct": "18,727 / 12,477 / 6,695",
+        "pdf_page": 5,
+        "table_or_figure": "text (Aggregation, scenarios 1-3)",
+        "row": "Consensus / Majority agreement / Tie",
+        "column": "papers",
+        "span": "1. Consensus (18,727 papers): all reviewers agree on novelty."
+       }
+      ],
+      "reason": "The three counts are on the Aggregation list and sum to 37,899, the dataset total. B did not locate the passage."
+     },
+     {
+      "id": "F31",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "numbers (dataset size and composition)",
+        "a": "37,899 submissions; 102,021 reviews; ICLR 22,969 / 56,908; NeurIPS 14,930 / 45,113; 4,963 in 2022; 15,934 in 2025; 2.7 reviews per paper",
+        "b": "not found",
+        "correct": "37,899 submissions; 102,021 reviews; ICLR 22,969 / 56,908; NeurIPS 14,930 / 45,113; 4,963 in 2022; 15,934 in 2025; 2.7 reviews per paper",
+        "pdf_page": 4,
+        "table_or_figure": "Table 1",
+        "row": "Total / Papers; Total / Reviews; ICLR; NeurIPS",
+        "column": "2022; 2025; Total",
+        "span": "Total Papers 4,963 6,539 10,463 15,934 37,899"
+       }
+      ],
+      "reason": "Table 1 and the section text give every figure A reports, and the venue totals sum to the overall totals. B did not locate the passage."
+     },
+     {
+      "id": "F32",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "numbers (papers by number of reviews)",
+        "a": "6,778 / 10,294 / 9,986 / 9,563 / 1,229 / 43 / 6 for 1 to 7 reviews",
+        "b": "not found",
+        "correct": "6,778 / 10,294 / 9,986 / 9,563 / 1,229 / 43 / 6 for 1 to 7 reviews",
+        "pdf_page": 5,
+        "table_or_figure": "Fig. 1",
+        "row": "bars for 1-7 reviews per paper",
+        "column": "Number of papers",
+        "span": "Fig. 1. Distribution of the number of reviews per paper in the dataset."
+       }
+      ],
+      "reason": "The bar labels in Figure 1 match A and sum to 37,899. B did not locate the figure."
+     }
+    ]
+   },
+   "unsure": []
+  },
+  "Wu-et-al-2026-NovBench-Evaluating-Large-Language": {
+   "sha256": "1f445827ed4312338a19c4ef8adca1f979d9bc3a02047f9ca3dbfbe3a486417c",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 19,
+     "tokens_in": 54994,
+     "tokens_out": 50873,
+     "cost_usd": 0.464
+    },
+    "spans": {
+     "status": "done",
+     "spans": 52,
+     "not_found": 0,
+     "flagged": 9
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 9,
+     "disagree": 0,
+     "cost_usd": 0.0809
+    }
+   },
+   "supplements": [
+    {
+     "file": "Wu et al. - 2026 - Supplementary - 1.pdf",
+     "pages": 2
+    }
+   ],
+   "main_pages": 31,
+   "supplement_sha256": [
+    "ae8a6116ea51eecf"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/combined.pdf",
+   "preflight": {
+    "pages": 33,
+    "chars_per_page": 4005,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "text"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "text"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "text"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "text"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "text"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "text"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "text"
+     },
+     {
+      "pdf": 26,
+      "printed": "26",
+      "source": "text"
+     },
+     {
+      "pdf": 27,
+      "printed": "27",
+      "source": "text"
+     },
+     {
+      "pdf": 28,
+      "printed": "28",
+      "source": "text"
+     },
+     {
+      "pdf": 29,
+      "printed": "29",
+      "source": "text"
+     },
+     {
+      "pdf": 30,
+      "printed": "30",
+      "source": "text"
+     },
+     {
+      "pdf": 31,
+      "printed": "31",
+      "source": "text"
+     },
+     {
+      "pdf": 32,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 33,
+      "printed": "4",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 2.91
+   },
+   "source_pdf": "Wu et al. - 2026 - NovBench Evaluating Large Language Models on Academic Paper Novelty Assessment.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F1",
+    "F14",
+    "F16",
+    "F17",
+    "F19",
+    "F2",
+    "F3",
+    "F5",
+    "F6"
+   ],
+   "span_miss_rate": 0.0,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F1",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "GPT-4o with zero-shot prompting.",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations.",
+      "T": "EMNLP 2023 corpus; testing dates not reported.",
+      "context": "The model receives only the extracted novelty descriptions from the paper introduction.",
+      "statement": "Zero-shot GPT-4o achieved the highest Relevance in Table 2. Its Clarity score was 0.6595.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "3.6983",
+        "unit": "1–5 scale",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Zero Shot / Rel."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.2332",
+        "unit": "proportion",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Zero Shot / Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Correctness (DistAcc)",
+        "value": "0.6979",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Zero Shot / DistAcc"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Clarity",
+        "value": "0.6595",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Zero Shot / Clarity"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "3.6983   0.2332     0.6595   0.6979",
+        "pdf_page": 6
+       },
+       {
+        "text": "However, the maximum aver-\nage score attained is only 3.6983",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "DistAcc measures agreement with the human sentiment distribution, not the factual correctness of individual comments."
+     },
+     {
+      "id": "F2",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "GPT-4o with few-shot prompting.",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations.",
+      "T": "EMNLP 2023 corpus; testing dates not reported.",
+      "context": "The model receives the extracted novelty descriptions together with analogous demonstrations selected from the dataset.",
+      "statement": "Compared with zero-shot GPT-4o, few-shot GPT-4o had higher Coverage and DistAcc but lower Relevance and Clarity. Its few-shot Clarity score was 0.6587.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "3.5609",
+        "unit": "1–5 scale",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Few Shot / Rel."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.2391",
+        "unit": "proportion",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Few Shot / Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Correctness (DistAcc)",
+        "value": "0.7091",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Few Shot / DistAcc"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Clarity",
+        "value": "0.6587",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "GPT-4o",
+        "column": "Few Shot / Clarity"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Few-shot demonstrations",
+        "value": "2",
+        "unit": "examples per prompt",
+        "pdf_page": 16,
+        "table_or_figure": "Not applicable (Appendix E prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "3.5609 0.2391            0.6587    0.7091",
+        "pdf_page": 6
+       },
+       {
+        "text": "along with two analogous examples selected from\nour dataset as demonstrations.",
+        "pdf_page": 16
+       }
+      ],
+      "notes": "Values are from the main benchmark table, Table 2."
+     },
+     {
+      "id": "F3",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "Gemini-2.5-flash with retrieval-augmented generation (RAG).",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations.",
+      "T": "EMNLP 2023 corpus; retrieval corpus from 2019–2022; testing dates not reported.",
+      "context": "The model receives the extracted novelty descriptions and retrieved titles and abstracts. Retrieval uses the target paper's abstract as the query.",
+      "statement": "Under RAG, Gemini-2.5-flash led the general models in Relevance, Coverage, and Clarity, but not in DistAcc. Its DistAcc was 0.5923.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "3.5089",
+        "unit": "1–5 scale",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Gemini-2.5-flash",
+        "column": "RAG / Rel."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.2270",
+        "unit": "proportion",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Gemini-2.5-flash",
+        "column": "RAG / Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Clarity",
+        "value": "0.6682",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Gemini-2.5-flash",
+        "column": "RAG / Clarity"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Correctness (DistAcc)",
+        "value": "0.5923",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Gemini-2.5-flash",
+        "column": "RAG / DistAcc"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Retrieval corpus publication years",
+        "value": "2019–2022",
+        "unit": "years",
+        "pdf_page": 16,
+        "table_or_figure": "Not applicable (Appendix E prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Retrieved titles and abstracts",
+        "value": "5",
+        "unit": "papers per query",
+        "pdf_page": 16,
+        "table_or_figure": "Not applicable (Appendix E prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "3.5089   0.2270     0.6682   0.5923",
+        "pdf_page": 6
+       },
+       {
+        "text": "ultimately yielding the 5 most relevant titles and\nabstracts per paper to serve as the RAG content.",
+        "pdf_page": 16
+       }
+      ],
+      "notes": "The ranking is among general models, not among all models in Table 2."
+     },
+     {
+      "id": "F5",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "Reviewer2, a peer-review-fine-tuned model, evaluated under zero-shot and RAG prompting.",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations, with instruction following examined as a possible source of poor performance.",
+      "T": "EMNLP 2023 corpus; testing dates not reported.",
+      "context": "Section 5.2 discusses Reviewer2's instruction-following failures. Figure 3 shows an example in which the model degenerates into repeating a character.",
+      "statement": "Reviewer2 scored lower with RAG than with zero-shot prompting on all four Table 2 metrics.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "1.8377",
+        "unit": "nominal 1–5 scale",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "Zero Shot / Rel."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Correctness (DistAcc)",
+        "value": "0.4517",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "Zero Shot / DistAcc"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "0.1556",
+        "unit": "nominal 1–5 scale",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "RAG / Rel."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Correctness (DistAcc)",
+        "value": "0.0709",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "RAG / DistAcc"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.0000",
+        "unit": "proportion",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "RAG / Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Clarity",
+        "value": "0.0184",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "RAG / Clarity"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.0408",
+        "unit": "proportion",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "Zero Shot / Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Clarity",
+        "value": "0.4496",
+        "unit": "0–1 score",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Reviewer2",
+        "column": "Zero Shot / Clarity"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "1.8377   0.0408     0.4496   0.4517",
+        "pdf_page": 6
+       },
+       {
+        "text": "0.1556   0.0000     0.0184   0.0709",
+        "pdf_page": 6
+       },
+       {
+        "text": "issue with instruction following",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "The final requested metric label is truncated to 'C', so all Coverage, Clarity, and Correctness cells are supplied for the two identified modes. The RAG Relevance value is copied from Table 2 even though it is below the nominal scale floor stated in the prose on PDF page 6."
+     },
+     {
+      "id": "F6",
+      "found": true,
+      "P": "Human novelty evaluations for EMNLP 2023 papers in NovBench.",
+      "I": "The Table 2 Human baseline: novelty evaluations derived from actual peer-review reports.",
+      "R": "Author-stated novelty descriptions extracted from paper introductions.",
+      "D": "Relevance: semantic alignment of human novelty evaluations with the paper's stated novelty descriptions.",
+      "T": "EMNLP 2023 corpus; scoring dates not reported.",
+      "context": "The same human baseline is displayed under all prompting modes; it is not a separate human prompting experiment.",
+      "statement": "The human baseline had a Relevance score of 2.7899. The paper notes that human reviewers need not restate the claims in the introduction to make a novelty judgment.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "2.7899",
+        "unit": "1–5 scale",
+        "pdf_page": 6,
+        "table_or_figure": "Table 2",
+        "row": "Human",
+        "column": "Zero Shot / Rel.; Few Shot / Rel.; RAG / Rel."
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "Human refers to the performance of\nhuman reviewers on our evaluation metrics.",
+        "pdf_page": 6
+       },
+       {
+        "text": "rely on their domain knowledge and experience to\nmake high-level judgments",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "Coverage, Clarity, and DistAcc are marked not applicable for the Human row. The Relevance score measures alignment with the introduction, not overall reviewer quality."
+     },
+     {
+      "id": "F14",
+      "found": true,
+      "P": "The resource-paper subset of NovBench; methodological papers are the comparison group.",
+      "I": "SEA-S and GPT-4o novelty evaluations. The prompting mode is not reported in the paper-type tables.",
+      "R": "Extracted author novelty descriptions for Relevance and processed peer-review novelty evaluations for Coverage.",
+      "D": "Relevance and Coverage of generated novelty evaluations by paper type.",
+      "T": "EMNLP 2023 corpus; analysis dates not reported.",
+      "context": "Appendix H.2 uses GPT-4o to classify papers as methodological or resource papers from their titles and abstracts, then reports benchmark scores by type.",
+      "statement": "On resource papers, SEA-S had higher Coverage and GPT-4o had higher Relevance. For both models, both measures were higher on resource papers than on methodological papers.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.3025",
+        "unit": "proportion",
+        "pdf_page": 19,
+        "table_or_figure": "Table 7",
+        "row": "SEA-S",
+        "column": "Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "3.6402",
+        "unit": "1–5 scale",
+        "pdf_page": 19,
+        "table_or_figure": "Table 7",
+        "row": "SEA-S",
+        "column": "Rel."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Coverage",
+        "value": "0.2668",
+        "unit": "proportion",
+        "pdf_page": 19,
+        "table_or_figure": "Table 7",
+        "row": "GPT-4o",
+        "column": "Cov."
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Relevance (AvgIMS)",
+        "value": "3.7266",
+        "unit": "1–5 scale",
+        "pdf_page": 19,
+        "table_or_figure": "Table 7",
+        "row": "GPT-4o",
+        "column": "Rel."
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Methodological-paper Coverage",
+        "value": "0.2445",
+        "unit": "proportion",
+        "pdf_page": 20,
+        "table_or_figure": "Table 6",
+        "row": "SEA-S",
+        "column": "Cov."
+       },
+       {
+        "label": "Methodological-paper Relevance",
+        "value": "3.6270",
+        "unit": "1–5 scale",
+        "pdf_page": 20,
+        "table_or_figure": "Table 6",
+        "row": "SEA-S",
+        "column": "Rel."
+       },
+       {
+        "label": "Methodological-paper Coverage",
+        "value": "0.2233",
+        "unit": "proportion",
+        "pdf_page": 20,
+        "table_or_figure": "Table 6",
+        "row": "GPT-4o",
+        "column": "Cov."
+       },
+       {
+        "label": "Methodological-paper Relevance",
+        "value": "3.6899",
+        "unit": "1–5 scale",
+        "pdf_page": 20,
+        "table_or_figure": "Table 6",
+        "row": "GPT-4o",
+        "column": "Rel."
+       }
+      ],
+      "spans": [
+       {
+        "text": "Table 7: Results on resource papers.",
+        "pdf_page": 19
+       },
+       {
+        "text": "Table 6: Results on methodological papers.",
+        "pdf_page": 20
+       }
+      ],
+      "notes": "The prose describes better performance on resource papers. The tables support that comparison for these two models on Relevance and Coverage, but not for every reported metric."
+     },
+     {
+      "id": "F16",
+      "found": true,
+      "P": "Introduction sentences from COLING 2020 papers sourced from NLPeer.",
+      "I": "GPT-5 using the context prompt for sentence-level binary classification.",
+      "R": "Manual sentence labels from two experienced journal and conference reviewers using surrounding context.",
+      "D": "Whether an introduction sentence describes the current paper's own novelty or original contribution.",
+      "T": "COLING 2020 corpus; annotation and testing dates not reported.",
+      "context": "Appendix A benchmarks novelty-description extraction on the manually annotated COLING subset before applying the selected model to EMNLP.",
+      "statement": "The annotators achieved Cohen's κ of 0.831. Context-prompted GPT-5 achieved Accuracy of 0.89 and Macro F1 of 0.84 and was selected for automatic novelty-description extraction.",
+      "metrics": [
+       {
+        "outcome": "consistency",
+        "measure": "Cohen's κ",
+        "value": "0.831",
+        "unit": "kappa",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix A prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.89",
+        "unit": "proportion",
+        "pdf_page": 14,
+        "table_or_figure": "Appendix A prose; Figure 9 on PDF page 18",
+        "row": "gpt-5",
+        "column": "context-prompt / Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Macro F1",
+        "value": "0.84",
+        "unit": "F1",
+        "pdf_page": 14,
+        "table_or_figure": "Appendix A prose; Figure 9 on PDF page 18",
+        "row": "gpt-5",
+        "column": "context-prompt / F1-score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Annotated COLING papers",
+        "value": "87",
+        "unit": "papers",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix A prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Annotated introduction sentences",
+        "value": "2,300",
+        "unit": "sentences",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix A prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Sentences labeled as novelty descriptions",
+        "value": "533",
+        "unit": "sentences",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix A prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Human annotators",
+        "value": "2",
+        "unit": "reviewers",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix A prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "inter-rater agreement of 0.831.",
+        "pdf_page": 14
+       },
+       {
+        "text": "with GPT-5 achieving the highest Accuracy (0.89)\nand Macro F1 score (0.84).",
+        "pdf_page": 14
+       }
+      ],
+      "notes": "Cohen's κ is agreement between human annotators, not agreement between GPT-5 and the annotators."
+     },
+     {
+      "id": "F17",
+      "found": true,
+      "P": "Novelty-related peer-review comments and randomly sampled non-novelty evaluation instances from the peer-review aspect resource of Lu et al.",
+      "I": "Zero-shot GPT-4o-mini and GPT-5 for binary novelty-evaluation extraction.",
+      "R": "Novelty versus non-novelty labels from the peer-review aspect-identification resource.",
+      "D": "Whether a peer-review sentence evaluates the novelty of a paper.",
+      "T": "Test-sample dates not reported; the selected model was applied to EMNLP 2023 reviews.",
+      "context": "Appendix B compares zero-shot and RAG extraction. GPT-4o-mini was chosen for extraction on cost-effectiveness grounds after tying GPT-5 under zero-shot prompting.",
+      "statement": "Zero-shot GPT-4o-mini and GPT-5 each attained Accuracy of 0.93 and Macro F1 of 0.93.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.93",
+        "unit": "proportion",
+        "pdf_page": 15,
+        "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18",
+        "row": "GPT-4o-mini",
+        "column": "Zero-shot / Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Macro F1",
+        "value": "0.93",
+        "unit": "F1",
+        "pdf_page": 15,
+        "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18",
+        "row": "GPT-4o-mini",
+        "column": "Zero-shot / F1 Score"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Accuracy",
+        "value": "0.93",
+        "unit": "proportion",
+        "pdf_page": 15,
+        "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18",
+        "row": "GPT-5",
+        "column": "Zero-shot / Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Macro F1",
+        "value": "0.93",
+        "unit": "F1",
+        "pdf_page": 15,
+        "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18",
+        "row": "GPT-5",
+        "column": "Zero-shot / F1 Score"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Novelty-related evaluation instances",
+        "value": "493",
+        "unit": "comments",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix B prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       },
+       {
+        "label": "Sampled non-novelty evaluation instances",
+        "value": "500",
+        "unit": "instances",
+        "pdf_page": 14,
+        "table_or_figure": "Not applicable (Appendix B prose)",
+        "row": "Not applicable",
+        "column": "Not applicable"
+       }
+      ],
+      "spans": [
+       {
+        "text": "indicate that GPT-4o-mini and GPT-5 achieved the\nbest performance under the zero-shot prompting\nstrategy",
+        "pdf_page": 15
+       },
+       {
+        "text": "(0.93) and Macro F1 score (0.93).",
+        "pdf_page": 15
+       }
+      ],
+      "notes": "These scores are for extracting novelty evaluations from existing review text, not for generating or assessing the quality of a new review. The paper gives a qualitative cost rationale but reports no numerical cost here."
+     },
+     {
+      "id": "F19",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench, with a separate manually annotated COLING 2020 subset used to select the novelty-description extractor.",
+      "I": "An LLM receives novelty descriptions extracted from the paper introduction and generates a sentiment-structured novelty assessment.",
+      "R": "Human-written novelty comments extracted from peer-review reports, then deduplicated and grouped by sentiment.",
+      "D": "Textual assessment of a paper's research novelty.",
+      "T": "COLING 2020 for extractor selection and EMNLP 2023 for the full benchmark; experimental dates not reported.",
+      "context": "Sections 3.1.3–3.2 describe sentiment structuring, dataset statistics, and the evaluation protocol. The human review comments provide a reference, not part of the task input.",
+      "statement": "NovBench pairs author-stated novelty claims with independent human reviewer assessments. The task is to generate a novelty assessment from the author-stated descriptions, with output organized by sentiment.",
+      "metrics": [],
+      "numbers": [
+       {
+        "label": "Full benchmark size",
+        "value": "1,684",
+        "unit": "papers",
+        "pdf_page": 4,
+        "table_or_figure": "Table 1",
+        "row": "NovBench",
+        "column": "#Paper"
+       },
+       {
+        "label": "Average novelty descriptions",
+        "value": "5.3",
+        "unit": "sentences per paper",
+        "pdf_page": 4,
+        "table_or_figure": "Table 1",
+        "row": "NovBench",
+        "column": "Avg. Nov Desc"
+       },
+       {
+        "label": "Average novelty evaluations",
+        "value": "7.7",
+        "unit": "evaluations per paper",
+        "pdf_page": 4,
+        "table_or_figure": "Table 1",
+        "row": "NovBench",
+        "column": "Avg. Nov Eval"
+       },
+       {
+        "label": "Manually annotated extractor-selection subset size",
+        "value": "87",
+        "unit": "papers",
+        "pdf_page": 4,
+        "table_or_figure": "Table 1",
+        "row": "COLING 2020",
+        "column": "#Paper"
+       },
+       {
+        "label": "Average novelty descriptions in the extractor-selection subset",
+        "value": "6.1",
+        "unit": "sentences per paper",
+        "pdf_page": 4,
+        "table_or_figure": "Table 1",
+        "row": "COLING 2020",
+        "column": "Avg. Nov Desc"
+       }
+      ],
+      "spans": [
+       {
+        "text": "both author-stated nov-\nelty claims and independent human evaluations",
+        "pdf_page": 4
+       },
+       {
+        "text": "The output format mandates a structured\noutput based on sentiment polarity.",
+        "pdf_page": 4
+       }
+      ],
+      "notes": "Performance metrics: Not reported for this methods finding. Table 1 reports dataset statistics rather than model performance. The request does not identify a narrower non-metric claim."
+     }
+    ]
+   },
+   "disagreements": []
+  },
+  "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": {
+   "sha256": "c4f3b6d141062f613d92029ccb536c77f3c0e10945929f86b5f4cb101fdb0a3a",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 19,
+     "tokens_in": 55735,
+     "tokens_out": 35126,
+     "cost_usd": 0.5711
+    },
+    "spans": {
+     "status": "done",
+     "spans": 46,
+     "not_found": 2,
+     "flagged": 11
+    },
+    "recheck": {
+     "status": "done",
+     "rechecked": 11,
+     "disagree": 3,
+     "cost_usd": 0.0791
+    },
+    "adjudicate": {
+     "status": "done",
+     "unsure": 0,
+     "cost_usd": 0.0642
+    }
+   },
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Zhang et al. - 2026 - NovGauge A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment.pdf",
+   "preflight": {
+    "pages": 35,
+    "chars_per_page": 3337,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 2,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 3,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 5,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 6,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 7,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 8,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 9,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 10,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 11,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 12,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 13,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 14,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 15,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 16,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 17,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 18,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 19,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 20,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 21,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 22,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 23,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 24,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 25,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 26,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 27,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 28,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 29,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 30,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 31,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 32,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 33,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 34,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 35,
+      "printed": null,
+      "source": null
+     }
+    ],
+    "printed_page_source": null,
+    "size_mb": 1.12
+   },
+   "source_pdf": "Zhang et al. - 2026 - NovGauge A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F11",
+    "F13",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F3",
+    "F5",
+    "F6",
+    "F7"
+   ],
+   "span_miss_rate": 0.043,
+   "recheck": {
+    "findings": [
+     {
+      "id": "F3",
+      "found": true,
+      "P": "NovGauge paper pairs with expert-verified labels for the evaluated dimensions.",
+      "I": "DeepReviewer-14B, using full-paper inputs.",
+      "R": "Expert overlap labels, followed by source-text verification and an independent evidence–reason check.",
+      "D": "Evidence-grounded overlap in task, problem, or method.",
+      "T": "Not reported",
+      "context": "Results §5.1, full-paper pairwise novelty judgment.",
+      "statement": "DeepReviewer-14B achieved Verified F1 of 15.9% on task, 15.7% on problem, and 9.7% on method.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (Task)",
+        "value": "15.9",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Table 3",
+        "row": "DeepReviewer-14B",
+        "column": "Task — VF1"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (Problem)",
+        "value": "15.7",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Table 3",
+        "row": "DeepReviewer-14B",
+        "column": "Problem — VF1"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (Method)",
+        "value": "9.7",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Table 3",
+        "row": "DeepReviewer-14B",
+        "column": "Method — VF1"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "8B and DeepReviewer-14B reach at most 15.9%\nVerified F1, suggesting that review-oriented fine-",
+        "pdf_page": 6
+       },
+       {
+        "text": "DeepReviewer-14B",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "The prose summarizes the maximum; Table 3 gives all three dimension-specific values."
+     },
+     {
+      "id": "F5",
+      "found": true,
+      "P": "Gold-positive and gold-negative NovGauge pairwise instances, separated by dimension.",
+      "I": "Binary similarity judgments from the evaluated LLM panel.",
+      "R": "Expert-verified dimension-specific overlap labels.",
+      "D": "Correct detection of overlap on positive instances and correct rejection of overlap on negative instances.",
+      "T": "Not reported",
+      "context": "Results §5.1, positive versus negative accuracy averaged across the model panel.",
+      "statement": "Negative accuracy exceeded positive accuracy in every dimension: 92% versus 59% for task, 97% versus 51% for problem, and 90% versus 47% for method.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Negative Accuracy (Task)",
+        "value": "92",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 5",
+        "row": "Task",
+        "column": "Negative Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Negative Accuracy (Problem)",
+        "value": "97",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 5",
+        "row": "Problem",
+        "column": "Negative Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Negative Accuracy (Method)",
+        "value": "90",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 5",
+        "row": "Method",
+        "column": "Negative Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Positive Accuracy (Task)",
+        "value": "59",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 5",
+        "row": "Task",
+        "column": "Positive Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Positive Accuracy (Problem)",
+        "value": "51",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 5",
+        "row": "Problem",
+        "column": "Positive Accuracy"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Positive Accuracy (Method)",
+        "value": "47",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 5",
+        "row": "Method",
+        "column": "Positive Accuracy"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "els achieve 90–97% negative accuracy but only\n47–59% positive accuracy, as shown in Figure 5.",
+        "pdf_page": 6
+       },
+       {
+        "text": "similar pairs) versus negative accuracy (correctly rejecting\nnot-similar pairs) across three dimensions, averaged\nover 18 models.",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "These are the all-panel values displayed in Figure 5, not the survey-only breakdown."
+     },
+     {
+      "id": "F6",
+      "found": true,
+      "P": "Positive pairwise predictions, separated into true positives and false positives.",
+      "I": "LLM-predicted overlap labels, cited evidence spans, and reasons.",
+      "R": "Expert overlap labels distinguish true from false positives; source texts and an LLM evidence judge assess faithfulness.",
+      "D": "Fabricated or unsupported evidence for a positive overlap prediction.",
+      "T": "Not reported",
+      "context": "Results §5.1, panel means for correct versus incorrect positive predictions.",
+      "statement": "Hallucination rose from 6.4% on true positives to 24.9% on false positives. Among outputs that passed the hallucination check, mismatch rose from 72.5% to 85.1%.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Hallucination Rate (True Positives)",
+        "value": "6.4",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 4",
+        "row": "TP",
+        "column": "Hallucination"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Hallucination Rate (False Positives)",
+        "value": "24.9",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 4",
+        "row": "FP",
+        "column": "Hallucination"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Mismatch Rate (True Positives)",
+        "value": "72.5",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 4",
+        "row": "TP",
+        "column": "Mismatch"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Mismatch Rate (False Positives)",
+        "value": "85.1",
+        "unit": "%",
+        "pdf_page": 7,
+        "table_or_figure": "Figure 4",
+        "row": "FP",
+        "column": "Mismatch"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "Rate rises from 6.4% on true positives to 24.9% on\nfalse positives. Mismatch Rate also increases, from\n72.5% to 85.1%.",
+        "pdf_page": 6
+       },
+       {
+        "text": "Figure 4: Faithfulness on correct versus incorrect posi-\ntive predictions. Panel mean over 18 models.",
+        "pdf_page": 7
+       }
+      ],
+      "notes": "The values are stated in the prose on original PDF page 6 and plotted in Figure 4 on original PDF page 7. The metric entries cite the figure."
+     },
+     {
+      "id": "F7",
+      "found": true,
+      "P": "NovGauge pairwise instances evaluated at multiple input granularities.",
+      "I": "The same pairwise judgment task run with abstracts, abstracts plus introductions, and full papers.",
+      "R": "Fixed expert overlap labels; Verified F1 additionally requires source-backed evidence and a supported reason.",
+      "D": "Change in raw and evidence-verified overlap performance with more paper context.",
+      "T": "Not reported",
+      "context": "Results §5.2 and Appendix I, abstract-only versus full-paper comparison.",
+      "statement": "From abstracts to full papers, mean raw F1 increased by 3.9 percentage points, but mean Verified F1 decreased by 5.0 percentage points. GPT-5.5 and GPT-5.4-mini were the only models whose Verified F1 did not decrease.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Mean Raw F1 gain (abstract to full paper)",
+        "value": "3.9",
+        "unit": "percentage points",
+        "pdf_page": 7,
+        "table_or_figure": "§5.2 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Mean Verified F1 loss (abstract to full paper)",
+        "value": "5.0",
+        "unit": "percentage points",
+        "pdf_page": 7,
+        "table_or_figure": "§5.2 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (GPT-5.5, abstract)",
+        "value": "45.2",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 12",
+        "row": "GPT-5.5",
+        "column": "VF1 — abs"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (GPT-5.5, full paper)",
+        "value": "58.5",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 12",
+        "row": "GPT-5.5",
+        "column": "VF1 — full"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (GPT-5.4-mini, abstract)",
+        "value": "34.4",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 12",
+        "row": "GPT-5.4-mini",
+        "column": "VF1 — abs"
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Verified F1 (GPT-5.4-mini, full paper)",
+        "value": "39.5",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 12",
+        "row": "GPT-5.4-mini",
+        "column": "VF1 — full"
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Models whose raw F1 increased",
+        "value": "13/18",
+        "unit": "models",
+        "pdf_page": 7,
+        "table_or_figure": "§5.2 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Models whose Verified F1 decreased",
+        "value": "16/18",
+        "unit": "models",
+        "pdf_page": 7,
+        "table_or_figure": "§5.2 (prose)",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "Raw F1 increases for 13 of 18 models,\nwith a mean gain of 3.9 points. But verified F1\ndecreases for 16 of 18 models, with a mean loss of\n5.0 points.",
+        "pdf_page": 7
+       },
+       {
+        "text": "The columns are abs for abstract only, a+i for abstract and intro,\nand full for the full paper.",
+        "pdf_page": 19
+       }
+      ],
+      "notes": "Table 12 gives rounded per-model scores, not a panel-wide mean-change row. The aggregate changes are reported in §5.2."
+     },
+     {
+      "id": "F11",
+      "found": true,
+      "P": "A stratified sample of non-hallucinated positive outputs from the pairwise and grouping tasks.",
+      "I": "The LLM mismatch judge's supported-versus-unsupported verdict.",
+      "R": "Human annotations of whether the cited evidence logically supports the stated reason.",
+      "D": "Unsupported reasoning in a positive prediction whose evidence spans passed the hallucination check.",
+      "T": "Not reported",
+      "context": "Appendix K.1, human validation of the evidence judge.",
+      "statement": "The judge agreed with human labels in 87.0% of cases (Cohen’s κ = 0.74). For detecting unsupported reasoning, precision was 78.8%, recall was 95.3%, and F1 was 86.3%.",
+      "metrics": [
+       {
+        "outcome": "consistency",
+        "measure": "Raw agreement with human labels",
+        "value": "87.0",
+        "unit": "%",
+        "pdf_page": 21,
+        "table_or_figure": "Appendix K.1 (prose; Table 17 on page 20)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "outcome": "consistency",
+        "measure": "Cohen's kappa",
+        "value": "0.74",
+        "unit": "none",
+        "pdf_page": 21,
+        "table_or_figure": "Appendix K.1 (prose; Table 17 on page 20)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Precision (unsupported reasoning)",
+        "value": "78.8",
+        "unit": "%",
+        "pdf_page": 21,
+        "table_or_figure": "Appendix K.1 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "Recall (unsupported reasoning)",
+        "value": "95.3",
+        "unit": "%",
+        "pdf_page": 21,
+        "table_or_figure": "Appendix K.1 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "outcome": "accuracy",
+        "measure": "F1 (unsupported reasoning)",
+        "value": "86.3",
+        "unit": "%",
+        "pdf_page": 21,
+        "table_or_figure": "Appendix K.1 (prose)",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Human validation sample size",
+        "value": "100",
+        "unit": "outputs",
+        "pdf_page": 20,
+        "table_or_figure": "Table 17 caption",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Wilson confidence interval for raw agreement (95% confidence)",
+        "value": "79.0–92.2",
+        "unit": "%",
+        "pdf_page": 21,
+        "table_or_figure": "Appendix K.1 (prose)",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "judge on 100 stratified non-hallucinated positive\noutputs.",
+        "pdf_page": 20
+       },
+       {
+        "text": "human labels in 87.0% of cases (95% Wilson CI:\n79.0–92.2), with Cohen’s κ = 0.74.",
+        "pdf_page": 21
+       },
+       {
+        "text": "78.8% precision, 95.3% recall, and 86.3% F1.",
+        "pdf_page": 21
+       }
+      ],
+      "notes": "Precision, recall, and F1 treat unsupported reasoning as the positive class."
+     },
+     {
+      "id": "F13",
+      "found": true,
+      "P": "Claude Sonnet 4.6 outputs under the three input-granularity settings.",
+      "I": "Mismatch verdicts from GPT-5.2, Gemini-3.1-Pro, and DeepSeek-V4-Pro.",
+      "R": "The other judges' verdicts; no human reference is used for these agreement metrics.",
+      "D": "Inter-judge consistency on whether cited evidence supports the reason.",
+      "T": "Not reported",
+      "context": "Appendix K.3, pairwise and three-way agreement across judges.",
+      "statement": "The tabulated pairwise raw agreement ranged from 79.2% to 82.5%, with Cohen’s κ of 0.52–0.62. Three-way exact agreement ranged from 66.1% to 75.7%, and method was the lowest-agreement dimension at every input granularity.",
+      "metrics": [
+       {
+        "outcome": "consistency",
+        "measure": "Pairwise raw agreement between judges",
+        "value": "79.2–82.5",
+        "unit": "%",
+        "pdf_page": 22,
+        "table_or_figure": "Table 19",
+        "row": "GPT-5.2 & DeepSeek-V4-Pro (min); Gemini-3.1-Pro & DeepSeek-V4-Pro (max)",
+        "column": "Raw agreement — Abstract (min); Full (max)"
+       },
+       {
+        "outcome": "consistency",
+        "measure": "Pairwise Cohen's kappa between judges",
+        "value": "0.52–0.62",
+        "unit": "none",
+        "pdf_page": 22,
+        "table_or_figure": "Table 19",
+        "row": "GPT-5.2 & Gemini-3.1-Pro (min); Gemini-3.1-Pro & DeepSeek-V4-Pro (max)",
+        "column": "Cohen’s κ — Full (min); Abstract and Abstract and intro (tied max)"
+       },
+       {
+        "outcome": "consistency",
+        "measure": "Three-way exact agreement",
+        "value": "66.1–75.7",
+        "unit": "%",
+        "pdf_page": 22,
+        "table_or_figure": "Table 20",
+        "row": "Method (min); Task (max)",
+        "column": "Abstract and intro (min); Full (max)"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "is 79–83% with κ = 0.52–0.62. Agreement among\nall three judges is 66–76%, with the lowest value\nfor method, as shown in Tables 19 and 20.",
+        "pdf_page": 22
+       },
+       {
+        "text": "Percentage of records with the same verdict\nfrom all three judges, by dimension and input setting.",
+        "pdf_page": 22
+       }
+      ],
+      "notes": "The prose rounds pairwise raw agreement to 79–83% and three-way agreement to 66–76%; the metric entries use the exact displayed table extrema."
+     },
+     {
+      "id": "F15",
+      "found": true,
+      "P": "Gold-positive dimension-specific pairwise instances in the model's completed positive run.",
+      "I": "LLaMA-OpenReviewer-8B binary predictions in the required JSON format.",
+      "R": "Expert-verified positive overlap labels.",
+      "D": "False negatives caused by the model almost always predicting no similarity.",
+      "T": "Not reported",
+      "context": "Appendix L, failed specialised peer-review models.",
+      "statement": "LLaMA-OpenReviewer-8B predicted no similarity on 647 of 649 gold-positive dimension-specific instances.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "False-negative degeneration rate (LLaMA-OpenReviewer-8B on positive instances)",
+        "value": "647/649",
+        "unit": "proportion",
+        "pdf_page": 22,
+        "table_or_figure": "Appendix L (prose)",
+        "row": "LLaMA-OpenReviewer-8B",
+        "column": ""
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "specific instances, it predicted is_similar=false\nfor 647 of 649 instances and copied the prompt’s\nJSON schema verbatim into the evidence fields",
+        "pdf_page": 22
+       }
+      ],
+      "notes": "The denominator counts dimension-specific instances, not unique paper pairs. The negative run was incomplete, so this proportion is not an overall error rate."
+     },
+     {
+      "id": "F16",
+      "found": true,
+      "P": "Repeated full-paper pairwise evaluations on the same NovGauge test set.",
+      "I": "Repeated inference for each evaluated model, with raw F1 and Verified F1 computed separately by dimension.",
+      "R": "The same expert overlap labels and evidence verification protocol in each run.",
+      "D": "Run-to-run variability in raw F1 and Verified F1.",
+      "T": "Not reported",
+      "context": "Appendix H, variability across independent inference samples.",
+      "statement": "The paper describes cross-sample standard deviations as typically 0.5–3.0 percentage points. This is not the full range: the displayed Table 11 values span 0.0–5.1 percentage points.",
+      "metrics": [
+       {
+        "outcome": "consistency",
+        "measure": "Typical cross-sample standard deviation of F1 and Verified F1",
+        "value": "0.5–3.0",
+        "unit": "percentage points",
+        "pdf_page": 20,
+        "table_or_figure": "Appendix H (prose; range starts on page 19)",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Independent inference runs per reported standard deviation",
+        "value": "3",
+        "unit": "runs",
+        "pdf_page": 18,
+        "table_or_figure": "Table 11 caption",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Smallest displayed cross-sample standard deviation",
+        "value": "0.0",
+        "unit": "percentage points",
+        "pdf_page": 18,
+        "table_or_figure": "Table 11",
+        "row": "CycleReviewer-8B",
+        "column": "Task — VF1"
+       },
+       {
+        "label": "Largest displayed cross-sample standard deviation",
+        "value": "5.1",
+        "unit": "percentage points",
+        "pdf_page": 18,
+        "table_or_figure": "Table 11",
+        "row": "Qwen3-8B",
+        "column": "Problem — F1"
+       }
+      ],
+      "spans": [
+       {
+        "text": "Values are mean ± std across the n=3 inference samples",
+        "pdf_page": 18
+       },
+       {
+        "text": "standard deviations are typically small, at 0.5–3.0",
+        "pdf_page": 19
+       },
+       {
+        "text": "percentage points, confirming that the benchmark’s\nconclusions are robust to sample variation.",
+        "pdf_page": 20
+       }
+      ],
+      "notes": "The range starts on original PDF page 19 and its unit appears at the top of the neighboring page 20. Table 11 on page 18 confirms that the prose gives a typical range, not extrema."
+     },
+     {
+      "id": "F17",
+      "found": true,
+      "P": "The positive-only ICLR pairwise subset, with task omitted from the year-stratified analysis because of sparse coverage.",
+      "I": "Model rankings from the full ICLR subset.",
+      "R": "Model rankings recomputed on the pre-2026 ICLR subset.",
+      "D": "Stability of the rankings after removing the dominant test year.",
+      "T": "Pre-2026 ICLR pairs versus the full ICLR subset, which includes 2026.",
+      "context": "Appendix D.8, year distribution and temporal skew.",
+      "statement": "Spearman correlations between the full and pre-2026 ICLR rankings ranged from 0.87 to 0.98 across input settings and metrics.",
+      "metrics": [
+       {
+        "outcome": "consistency",
+        "measure": "Spearman correlation (full vs. pre-2026 ICLR rankings)",
+        "value": "0.87–0.98",
+        "unit": "none",
+        "pdf_page": 15,
+        "table_or_figure": "Table 8",
+        "row": "Verified-Recall (min); Mismatch (max)",
+        "column": "Abstract and intro (min); Full (max)"
+       }
+      ],
+      "numbers": [],
+      "spans": [
+       {
+        "text": "Spearman correlation between the full ICLR\nranking and the pre-2026 ranking.",
+        "pdf_page": 15
+       },
+       {
+        "text": "shows Spearman correlations of 0.87–0.98 across\ninput settings and metrics.",
+        "pdf_page": 15
+       }
+      ],
+      "notes": "Full in the comparison label means the complete ICLR subset; Full as a Table 8 column means full-paper input."
+     },
+     {
+      "id": "F18",
+      "found": true,
+      "P": "NovGauge multi-paper grouping instances with ground-truth dimension-specific partitions.",
+      "I": "Claude Opus 4.7 grouping judgments with full-paper input.",
+      "R": "Human-verified groupings and the benchmark's evidence verification cascade.",
+      "D": "Verified recovery of groups sharing the same task, problem, or method.",
+      "T": "Not reported",
+      "context": "Appendix J, ranking drift from pairwise judgment to multi-paper grouping.",
+      "statement": "Claude Opus 4.7 had mean grouping Verified F1 of 2.6% and ranked last among the evaluated frontier models on grouping.",
+      "metrics": [
+       {
+        "outcome": "accuracy",
+        "measure": "Grouping mean Verified F1 (Claude Opus 4.7)",
+        "value": "2.6",
+        "unit": "%",
+        "pdf_page": 20,
+        "table_or_figure": "Appendix J (prose)",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "numbers": [
+       {
+        "label": "Grouping rank",
+        "value": "12",
+        "unit": "rank",
+        "pdf_page": 21,
+        "table_or_figure": "Figure 7",
+        "row": "Claude Opus 4.7",
+        "column": "Grouping Rank"
+       },
+       {
+        "label": "Grouping Verified F1, task",
+        "value": "7.8",
+        "unit": "%",
+        "pdf_page": 8,
+        "table_or_figure": "Table 4",
+        "row": "Claude Opus 4.7",
+        "column": "Task — VF1"
+       },
+       {
+        "label": "Grouping Verified F1, problem",
+        "value": "0.0",
+        "unit": "%",
+        "pdf_page": 8,
+        "table_or_figure": "Table 4",
+        "row": "Claude Opus 4.7",
+        "column": "Problem — VF1"
+       },
+       {
+        "label": "Grouping Verified F1, method",
+        "value": "0.0",
+        "unit": "%",
+        "pdf_page": 8,
+        "table_or_figure": "Table 4",
+        "row": "Claude Opus 4.7",
+        "column": "Method — VF1"
+       }
+      ],
+      "spans": [
+       {
+        "text": "to last place (VF1 = 2.6%), while two DeepSeek-",
+        "pdf_page": 20
+       },
+       {
+        "text": "Rank drift between pairwise and grouping tasks for the 12 Frontier models.",
+        "pdf_page": 21
+       }
+      ],
+      "notes": "Appendix J reports the overall value; the mean of the three Table 4 dimension scores confirms it."
+     },
+     {
+      "id": "F19",
+      "found": true,
+      "P": "NovGauge papers deduplicated by title, drawn from ICLR review-grounded pairs and survey co-citations.",
+      "I": "Descriptive classification by contribution type and scientific domain using titles, abstracts, and source descriptions.",
+      "R": "Not reported for the contribution-type and domain classifications.",
+      "D": "Benchmark coverage by contribution type and scientific domain, including cross-type and cross-domain pairs.",
+      "T": "ICLR forums from 2023–2026 and arXiv surveys from 2023–2024.",
+      "context": "Methods §§3.2–3.3 and Appendix G.4, benchmark composition and scope.",
+      "statement": "The benchmark is concentrated in computer science and in papers that contribute a method. The survey source has a lower share of computer science papers than the ICLR source. The paper reports descriptive coverage, not a performance metric for that coverage.",
+      "metrics": [],
+      "numbers": [
+       {
+        "label": "Pairwise paper-pair records",
+        "value": "619",
+        "unit": "pairs",
+        "pdf_page": 4,
+        "table_or_figure": "§3.2 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Dimension-specific pairwise evaluation instances",
+        "value": "875",
+        "unit": "instances",
+        "pdf_page": 4,
+        "table_or_figure": "§3.2 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Multi-paper grouping sets",
+        "value": "50",
+        "unit": "sets",
+        "pdf_page": 4,
+        "table_or_figure": "Table 2",
+        "row": "Survey co-citation sets",
+        "column": "Size"
+       },
+       {
+        "label": "Dimension-specific grouping instances",
+        "value": "85",
+        "unit": "instances",
+        "pdf_page": 5,
+        "table_or_figure": "§3.3 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Deduplicated papers in the coverage analysis",
+        "value": "679",
+        "unit": "papers",
+        "pdf_page": 18,
+        "table_or_figure": "Appendix G.4 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Method papers",
+        "value": "496",
+        "unit": "papers",
+        "pdf_page": 19,
+        "table_or_figure": "Table 13",
+        "row": "Method",
+        "column": "#"
+       },
+       {
+        "label": "Method papers, overall share",
+        "value": "73.0",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 13",
+        "row": "Method",
+        "column": "All"
+       },
+       {
+        "label": "Computer science papers",
+        "value": "588",
+        "unit": "papers",
+        "pdf_page": 19,
+        "table_or_figure": "Table 14",
+        "row": "Computer Science",
+        "column": "#"
+       },
+       {
+        "label": "Computer science papers, overall share",
+        "value": "86.6",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 14",
+        "row": "Computer Science",
+        "column": "All"
+       },
+       {
+        "label": "Computer science share within ICLR",
+        "value": "96.5",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 14",
+        "row": "Computer Science",
+        "column": "ICLR"
+       },
+       {
+        "label": "Computer science share within the survey source",
+        "value": "66.5",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Table 14",
+        "row": "Computer Science",
+        "column": "Survey"
+       },
+       {
+        "label": "Pairs spanning different contribution types",
+        "value": "19.5",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Appendix G.4 (prose)",
+        "row": "",
+        "column": ""
+       },
+       {
+        "label": "Pairs spanning different scientific domains",
+        "value": "11.0",
+        "unit": "%",
+        "pdf_page": 19,
+        "table_or_figure": "Appendix G.4 (prose)",
+        "row": "",
+        "column": ""
+       }
+      ],
+      "spans": [
+       {
+        "text": "process 42,682 ICLR 2023–2026 OpenReview fo-",
+        "pdf_page": 4
+       },
+       {
+        "text": "extract similarity groupings from 459 CS arXiv sur-\nveys (2023–2024).",
+        "pdf_page": 4
+       },
+       {
+        "text": "We classify 679 papers (deduplicated by title) by\ncontribution type and scientific domain using ti-",
+        "pdf_page": 18
+       },
+       {
+        "text": "Among 619 pairs, 19.5% span different paper\ntypes and 11.0% span different scientific domains.",
+        "pdf_page": 19
+       }
+      ],
+      "notes": "Not reported: accuracy, consistency, time, or cost for the paper-type and scientific-domain classifications. The figures in Tables 13 and 14 are descriptive corpus statistics."
+     }
+    ]
+   },
+   "disagreements": [
+    "F16",
+    "F18",
+    "F19"
+   ],
+   "adjudication": {
+    "adjudications": [
+     {
+      "id": "F16",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics[0].pdf_page",
+        "a": "19",
+        "b": "20",
+        "correct": "19",
+        "pdf_page": 19,
+        "table_or_figure": "Appendix H, prose",
+        "row": "",
+        "column": "",
+        "span": "The reported standard deviations are typically small, at 0.5–3.0"
+       },
+       {
+        "field": "numbers[0].value",
+        "a": "3 runs",
+        "b": "3 runs",
+        "correct": "3",
+        "pdf_page": 18,
+        "table_or_figure": "Table 11 caption",
+        "row": "",
+        "column": "",
+        "span": "Values are mean ± std across the n=3 inference samples"
+       }
+      ],
+      "reason": "Both readers give 0.5–3.0 as the typical range. The numeral appears at the bottom of page 19, and only the words 'percentage points' spill onto page 20, so 19 is the right locator. B's extremes (0.0 for CycleReviewer-8B Task VF1, 5.1 for Qwen3-8B Problem F1) are correct per Table 11 and do not contradict A, because the text says 'typically'."
+     },
+     {
+      "id": "F18",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "metrics[0].value",
+        "a": "2.6",
+        "b": "2.6",
+        "correct": "2.6",
+        "pdf_page": 20,
+        "table_or_figure": "Appendix J, prose",
+        "row": "Claude Opus 4.7",
+        "column": "Grouping VF1",
+        "span": "Claude Opus 4.7 collapses to last place (VF1 = 2.6%)"
+       },
+       {
+        "field": "numbers.grouping_rank",
+        "a": "12",
+        "b": "12",
+        "correct": "12",
+        "pdf_page": 21,
+        "table_or_figure": "Figure 7",
+        "row": "Claude Opus 4.7",
+        "column": "Grouping Rank",
+        "span": "Claude Opus 4.7 ... 12"
+       }
+      ],
+      "reason": "Both readers agree on 2.6% and rank 12. Figure 7 also confirms the other claims in A: DeepSeek-V4-Pro moves 9→5, DeepSeek-V4-Flash 11→7, and GLM-5.1 5→11. B's per-dimension Table 4 values (7.8, 0.0, 0.0, cited to page 8) are not in the provided excerpt, so they cannot be checked here. They are not needed for this finding."
+     },
+     {
+      "id": "F19",
+      "verdict": "A",
+      "fields": [
+       {
+        "field": "numbers[5].pdf_page (875 instances)",
+        "a": "4 (Text / Table 15)",
+        "b": "4 (prose)",
+        "correct": "4",
+        "pdf_page": 4,
+        "table_or_figure": "§3.2 prose",
+        "row": "",
+        "column": "",
+        "span": "these records yield 875 dimension-specific evaluation instances, of which 649 carry positive labels and 226 carry negative labels."
+       },
+       {
+        "field": "numbers.679_papers",
+        "a": "679 (page 18)",
+        "b": "679 (page 18)",
+        "correct": "679",
+        "pdf_page": 18,
+        "table_or_figure": "Appendix G.4",
+        "row": "",
+        "column": "",
+        "span": "We classify 679 papers (deduplicated by title) by contribution type and scientific domain"
+       },
+       {
+        "field": "numbers.CS_share",
+        "a": "86.6",
+        "b": "86.6",
+        "correct": "86.6",
+        "pdf_page": 19,
+        "table_or_figure": "Table 14",
+        "row": "Computer Science",
+        "column": "All",
+        "span": "Computer Science 588 86.6 96.5 66.5"
+       }
+      ],
+      "reason": "The readers' numbers all match the PDF: 619/463/156 pairs, 875/649/226 instances, 50 sets/85 instances (44/13/28), 679 papers, 73.0% Method and 86.6% CS. The only discrepancy is cosmetic: A cites Table 15 for the 875 total with page 4, but the text is on page 4 and Table 15 is on page 20."
+     }
+    ]
+   },
+   "unsure": []
+  }
+ },
+ "stage_log": {
+  "picost": {
+   "model": "gemini-4-neon",
+   "mode": "batch",
+   "requests": 3,
+   "est_expected_usd": 1.357,
+   "est_worst_usd": 1.65,
+   "started": "2026-12-05T19:08:51+00:00",
+   "job": {
+    "provider": "google",
+    "model": "gemini-4-neon",
+    "ids": {
+     "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__picost": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__picost",
+     "Wu-et-al-2026-NovBench-Evaluating-Large-Language__picost": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__picost",
+     "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__picost": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__picost"
+    },
+    "submitted": 1796497731.0424361,
+    "n": 3,
+    "id": "batches/nfvhg401kuvbh3rpr6804i0y8at18ynb58oc"
+   },
+   "cutoff_retried": 1,
+   "status": "done",
+   "actual_usd": 1.4972,
+   "ended": "2026-12-05T19:25:50+00:00",
+   "failed": 0,
+   "needs_jp": 0
+  },
+  "picost_cut1": {
+   "requests": 1,
+   "est_worst_usd": 0.566,
+   "mode": "batch",
+   "started": "2026-12-05T19:19:57",
+   "jobs": {
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__picost": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__picost"
+     },
+     "submitted": 1796498397.243527,
+     "n": 1,
+     "id": "batches/fuotg47fhosr4tkcfxulbkuknhu7xdoxgjid"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.347,
+   "ended": "2026-12-05T19:25:49",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true
+  },
+  "spans": {
+   "status": "done"
+  },
+  "quote_check": {
+   "prompt": "pipeline/prompts/quote-check-v1.md",
+   "requests": 184,
+   "est_worst_usd": 6.267,
+   "mode": "standard",
+   "started": "2026-12-05T19:27:49",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.4176,
+   "ended": "2026-12-05T19:28:54",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 64.7,
+   "mode_used": "standard",
+   "summary": {
+    "checked": 139,
+    "equals print": 136,
+    "meaning changed": 2
+   },
+   "meaning_changed": [
+    [
+     "Wu",
+     "F6",
+     1,
+     "Extra trailing text: - - 2.7899 - - -"
+    ],
+    [
+     "Wu",
+     "F19",
+     1,
+     "Extra trailing hyphen from the unhighlighted Avg. Nov Eval column"
+    ]
+   ]
+  },
+  "recheck": {
+   "model": "gpt-6.2-sol",
+   "mode": "batch",
+   "requests": 3,
+   "est_expected_usd": 1.119,
+   "est_worst_usd": 1.569,
+   "started": "2026-12-05T19:28:54+00:00",
+   "job": {
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "ids": {
+     "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__recheck": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__recheck",
+     "Wu-et-al-2026-NovBench-Evaluating-Large-Language__recheck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__recheck",
+     "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__recheck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__recheck"
+    },
+    "submitted": 1796498934.5727801,
+    "n": 3,
+    "id": "batch_6b1466083dfc819086f93fdf7b827494",
+    "input_file": "file-F5fpXoqQWa6MaDXkhWNXNy"
+   },
+   "status": "done",
+   "actual_usd": 0.2454,
+   "ended": "2026-12-05T19:33:41+00:00",
+   "failed": 0,
+   "needs_jp": 0
+  },
+  "adjudicate": {
+   "model": "claude-sonnet-5-5",
+   "mode": "batch",
+   "requests": 2,
+   "est_expected_usd": 0.545,
+   "est_worst_usd": 0.737,
+   "started": "2026-12-05T19:33:41+00:00",
+   "job": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-5-5",
+    "ids": {
+     "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__adjudicate": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__adjudicate",
+     "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__adjudicate": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__adjudicate"
+    },
+    "submitted": 1796499221.407393,
+    "n": 2,
+    "id": "msgbatch_01E3FCpR8QGTXFWeoGQNeu1K"
+   },
+   "status": "done",
+   "actual_usd": 0.1685,
+   "ended": "2026-12-05T19:35:49+00:00",
+   "failed": 0,
+   "needs_jp": 0
+  },
+  "checks": {
+   "prompt": "pipeline/prompts/vision-check-v3.md",
+   "status": "done",
+   "summary": {
+    "findings": 70,
+    "vision": 70,
+    "disputes": 14,
+    "fail": 0,
+    "cannot_verify": 7,
+    "needs_jp": 0
+   }
+  },
+  "checks_vision": {
+   "requests": 70,
+   "est_worst_usd": 3.875,
+   "mode": "standard",
+   "started": "2026-12-05T19:36:01",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.3099,
+   "ended": "2026-12-05T19:36:34",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 32.7,
+   "mode_used": "standard"
+  },
+  "checks_opus": {
+   "requests": 14,
+   "est_worst_usd": 0.488,
+   "mode": "standard",
+   "started": "2026-12-05T19:36:34",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.1661,
+   "ended": "2026-12-05T19:36:54",
+   "cache_read_tokens": 6848,
+   "cache_write_tokens": 5136,
+   "prompt_caching": true,
+   "elapsed_s": 19.9,
+   "mode_used": "standard"
+  },
+  "draft": {
+   "prompt": "pipeline/prompts/node-detail-check-v1.md",
+   "status": "done",
+   "summary": {
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+     "nodes": 49,
+     "pass": 21
+    },
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language": {
+     "nodes": 40,
+     "pass": 20
+    },
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": {
+     "nodes": 35,
+     "pass": 23
+    }
+   }
+  },
+  "draft_r0": {
+   "requests": 6,
+   "est_worst_usd": 0.577,
+   "mode": "batch",
+   "started": "2026-12-05T20:08:41",
+   "jobs": {
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "ids": {
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__r0-sol": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__r0-sol",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__r0-sol": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__r0-sol",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__r0-sol": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__r0-sol",
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__single": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__single",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__single": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__single",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__single": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__single"
+     },
+     "submitted": 1796501321.158613,
+     "n": 6,
+     "id": "batch_6b146f4b5d1c81908d78fb85c17f17fe",
+     "input_file": "file-Ra3iVjueUKCEbh3CMRv3VB"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.3443,
+   "ended": "2026-12-05T20:13:31",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 290.2,
+   "mode_used": "batch"
+  },
+  "draft_check": {
+   "requests": 3,
+   "est_worst_usd": 0.649,
+   "mode": "batch",
+   "started": "2026-12-05T20:13:31",
+   "jobs": {
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__check-neon": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__check-neon",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__check-neon": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__check-neon",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__check-neon": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__check-neon"
+     },
+     "submitted": 1796501611.368022,
+     "n": 3,
+     "id": "batches/2v7vpf97p85imzetszbwk6zyh3ivgfa1uhi7"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.6659,
+   "ended": "2026-12-05T20:20:03",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 392.3,
+   "mode_used": "batch"
+  },
+  "draft_rework": {
+   "prompt": "pipeline/prompts/evd-fix-v1.md",
+   "requests": 24,
+   "est_worst_usd": 3.161,
+   "mode": "standard",
+   "started": "2026-12-05T20:20:13",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 1.2499,
+   "ended": "2026-12-05T20:21:54",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 101.0,
+   "mode_used": "standard"
+  },
+  "question_tier": {
+   "status": "done",
+   "mode": "batch",
+   "started": "2026-12-05T20:22:08+00:00",
+   "ended": "2026-12-05T20:24:12+00:00",
+   "job": {
+    "n": 3
+   },
+   "note": "proposed by que_tier.py; a person confirms the tiers at the review stop question_tiers"
+  },
+  "link_reasons": {
+   "status": "done",
+   "mode": "batch",
+   "started": "2026-12-05T22:14:57+00:00",
+   "ended": "2026-12-05T22:14:57+00:00",
+   "job": {
+    "n": 3
+   },
+   "note": "link reasons and doubts by link_reasons.py"
+  },
+  "link_stance": {
+   "model": "claude-sonnet-5-5",
+   "effort": "high",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/link-stance-v1.md",
+   "requests": 3,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma"
+   ],
+   "actual_usd": 0.1623,
+   "elapsed_s": 126.5,
+   "job_file": "link_stance_job.98a39c5f.json",
+   "response_files": "<paper folder>/link_stance_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "link_stance2": {
+   "model": "claude-sonnet-5-5",
+   "effort": "high",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/link-stance-v2.md",
+   "requests": 3,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma"
+   ],
+   "actual_usd": 0.0709,
+   "elapsed_s": 82.6,
+   "job_file": "link_stance2_job.98a39c5f.json",
+   "response_files": "<paper folder>/link_stance2_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "link_check_opus": {
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/link-check-v1.md",
+   "requests": 3,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma"
+   ],
+   "actual_usd": 0.0403,
+   "elapsed_s": 326.8,
+   "job_file": "link_check_opus_job.98a39c5f.json",
+   "response_files": "<paper folder>/link_check_opus_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "link_check_opus_new": {
+   "model": "claude-opus-5-5",
+   "effort": "high",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/link-check-new-v1.md",
+   "requests": 3,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma"
+   ],
+   "actual_usd": 0.0451,
+   "elapsed_s": 123.0,
+   "job_file": "link_check_opus_new_job.98a39c5f.json",
+   "response_files": "<paper folder>/link_check_opus_new_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "qs": {
+   "started_utc": "2026-12-06T00:09:34+00:00",
+   "prompt": "pipeline/prompts/rate-signals-v3.md",
+   "requests": 12,
+   "est_worst_usd": 3.842,
+   "mode": "two raters and an adjudicator",
+   "started": "2026-12-06T00:09:34",
+   "jobs": {
+    "claude-opus-5-5": {
+     "provider": "anthropic",
+     "model": "claude-opus-5-5",
+     "ids": {
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-opus-q": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-opus-q",
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-opus-t": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-opus-t",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-opus-q": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-opus-q",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-opus-t": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-opus-t",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-opus-q": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-opus-q",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-opus-t": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-opus-t"
+     },
+     "submitted": 1796515774.911212,
+     "n": 6,
+     "id": "msgbatch_014o51S8ggfHi89yBR8YjTzj"
+    },
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-neon-q": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-neon-q",
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-neon-t": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-neon-t",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-neon-q": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-neon-q",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-neon-t": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-neon-t",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-neon-q": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-neon-q",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-neon-t": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-neon-t"
+     },
+     "submitted": 1796515793.211572,
+     "n": 6,
+     "id": "batches/bk1270s00smmuxpdo6l3w43i9uzdv7ow5jdr"
+    }
+   },
+   "status": "done",
+   "actual_usd": 2.6966,
+   "ended": "2026-12-06T00:14:44",
+   "cache_read_tokens": 14114,
+   "cache_write_tokens": 7057,
+   "prompt_caching": true,
+   "elapsed_s": 542,
+   "mode_used": "batch",
+   "adjudicator_prompt": "pipeline/prompts/adjudicate-signals-v2.md",
+   "summary": {
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+     "signals": 58,
+     "disagreed": 11,
+     "no_majority": 0
+    },
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language": {
+     "signals": 58,
+     "disagreed": 9,
+     "no_majority": 0
+    },
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": {
+     "signals": 58,
+     "disagreed": 8,
+     "no_majority": 0
+    }
+   }
+  },
+  "qs_adjudicate": {
+   "requests": 3,
+   "est_worst_usd": 0.363,
+   "mode": "batch",
+   "started": "2026-12-06T00:14:47",
+   "jobs": {
+    "gpt-6.2-sol": {
+     "provider": "openai",
+     "model": "gpt-6.2-sol",
+     "ids": {
+      "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-sol": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal__qs-sol",
+      "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-sol": "Wu-et-al-2026-NovBench-Evaluating-Large-Language__qs-sol",
+      "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-sol": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__qs-sol"
+     },
+     "submitted": 1796516087.717098,
+     "n": 3,
+     "id": "batch_6b14a902a43c81909dd83b77e349d0d6",
+     "input_file": "file-47QMEDTXvgGGBcVNebJZC1"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.1728,
+   "ended": "2026-12-06T00:17:02",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 134.5,
+   "mode_used": "batch"
+  },
+  "verify": {
+   "prompt": "pipeline/prompts/verify-item-v2.md",
+   "sonnet_called_for": {
+    "text items": 116,
+    "PIRD-OT findings": 44,
+    "of text items": 341,
+    "of PIRD-OT findings": 70
+   },
+   "status": "done",
+   "summary": {
+    "CLM fail": 6,
+    "CLM pass": 24,
+    "CLM split": 2,
+    "CVT fail": 1,
+    "CVT pass": 33,
+    "CVT split": 2,
+    "PIRDOT fail": 36,
+    "PIRDOT pass": 358,
+    "PIRDOT split": 26,
+    "QUALITY fail": 48,
+    "QUALITY pass": 210,
+    "QUALITY split": 38,
+    "QUE fail": 2,
+    "QUE pass": 18,
+    "QUE split": 2,
+    "QUOTE fail": 1,
+    "QUOTE pass": 137,
+    "QUOTE split": 1
+   }
+  },
+  "verify_sonnet": {
+   "requests": 160,
+   "est_worst_usd": 6.792,
+   "mode": "standard",
+   "started": "2026-12-06T00:47:50",
+   "jobs": {
+    "standard": true
+   },
+   "status": "done",
+   "actual_usd": 0.8554,
+   "ended": "2026-12-06T00:49:14",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true,
+   "elapsed_s": 83.7,
+   "mode_used": "standard"
+  },
+  "qs_code_checks": {
+   "status": "done",
+   "papers": {
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": {
+     "citekey": "mostafaNoveltyReviewerLargeScale2026",
+     "items": 36,
+     "elapsed_s": 19,
+     "error": null,
+     "requests": 24,
+     "cache_hits": 45,
+     "found_by": "doi",
+     "doi": "10.48550/arxiv.2602.06054"
+    },
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language": {
+     "citekey": "wuNovBenchEvaluatingLarge2026",
+     "items": 99,
+     "elapsed_s": 22,
+     "error": null,
+     "requests": 42,
+     "cache_hits": 112,
+     "found_by": "doi",
+     "doi": "10.18653/v1/2026.findings-acl.1607"
+    },
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": {
+     "citekey": "zhangNovGaugeFineGrainedBenchmark2026",
+     "items": 37,
+     "elapsed_s": 18,
+     "error": null,
+     "requests": 17,
+     "cache_hits": 43,
+     "found_by": "doi",
+     "doi": "10.48550/arxiv.2609.11234"
+    }
+   },
+   "elapsed_s": 59
+  },
+  "qs_export": {
+   "status": "done",
+   "papers": {
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal": "mostafaNoveltyReviewerLargeScale2026",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language": "wuNovBenchEvaluatingLarge2026",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma": "zhangNovGaugeFineGrainedBenchmark2026"
+   }
+  },
+  "verify_images": {
+   "status": "done",
+   "summary": {
+    "items with image": 503,
+    "scored": 497,
+    "voting (digit comparisons on quotes)": 141,
+    "judged correct": 128
+   }
+  },
+  "numbers_check": {
+   "status": "done",
+   "findings": 70,
+   "flagged": 4,
+   "numbers_for_jp": 3
+  },
+  "src_write": {
+   "model": "gpt-6.2-sol",
+   "effort": "medium",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/src-write-v3.md",
+   "requests": 3,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma"
+   ],
+   "actual_usd": 0.2783,
+   "elapsed_s": 164.7,
+   "job_file": "src_write_job.98a39c5f.json",
+   "response_files": "<paper folder>/src_write_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "src_tools": {
+   "model": "claude-sonnet-5-5",
+   "effort": "low",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/src-tools-v1.md",
+   "requests": 2,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language"
+   ],
+   "actual_usd": 0.006,
+   "elapsed_s": 122.9,
+   "job_file": "src_tools_job.60c7aef2.json",
+   "response_files": "<paper folder>/src_tools_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "src_judge": {
+   "model": "gemini-4-neon",
+   "effort": "medium",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/src-judge-v1.md",
+   "requests": 3,
+   "papers": [
+    "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma"
+   ],
+   "actual_usd": 0.2684,
+   "elapsed_s": 185.5,
+   "job_file": "src_judge_job.98a39c5f.json",
+   "response_files": "<paper folder>/src_judge_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "src_sample": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/src-sample-v1.md",
+   "requests": 3,
+   "papers": [
+    "mostafaNoveltyReviewerLargeScale2026",
+    "wuNovBenchEvaluatingLarge2026",
+    "zhangNovGaugeFineGrainedBenchmark2026"
+   ],
+   "actual_usd": 0.1554,
+   "elapsed_s": 62.0,
+   "job_file": "src_sample_job.d0001c68.json",
+   "response_files": "<paper folder>/src_sample_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "src_pirdot": {
+   "model": "claude-sonnet-5-5",
+   "effort": "medium",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/src-pirdot-v1.md",
+   "requests": 3,
+   "papers": [
+    "mostafaNoveltyReviewerLargeScale2026",
+    "wuNovBenchEvaluatingLarge2026",
+    "zhangNovGaugeFineGrainedBenchmark2026"
+   ],
+   "actual_usd": 0.2045,
+   "elapsed_s": 82.0,
+   "job_file": "src_pirdot_job.d0001c68.json",
+   "response_files": "<paper folder>/src_pirdot_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  },
+  "node_task": {
+   "model": "claude-sonnet-5-5",
+   "effort": "low",
+   "mode": "batch",
+   "prompt": "pipeline/prompts/node-task-v1.md",
+   "requests": 3,
+   "papers": [
+    "wuNovBenchEvaluatingLarge2026",
+    "mostafaNoveltyReviewerLargeScale2026",
+    "zhangNovGaugeFineGrainedBenchmark2026"
+   ],
+   "actual_usd": 0.016,
+   "elapsed_s": 122.7,
+   "job_file": "node_task_job.d0001c68.json",
+   "response_files": "<paper folder>/node_task_response.json",
+   "note": "added after the run by scripts/write_src.py (SRC pages); the cost is not counted in spent_usd above; the call records are in calls.jsonl with the same note"
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-05T19:08:51+00:00",
+   "msg": "stage picost: 3 request(s) to gemini-4-neon (batch); expected $1.36, worst case $1.65; spent so far $0.00 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:09:02+00:00",
+   "msg": "stage picost: batch job batches/nfvhg401kuvbh3rpr6804i0y8at18ynb58oc submitted"
+  },
+  {
+   "t": "2026-12-05T19:19:57+00:00",
+   "msg": "stage picost: 1 request(s) ended cut off by the output limit (Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__picost); retrying at medium effort (batch mode), then in standard mode"
+  },
+  {
+   "t": "2026-12-05T19:19:57+00:00",
+   "msg": "stage picost_cut1: 1 request(s), batch; worst case $0.57; spent so far $0.00 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:25:49+00:00",
+   "msg": "stage picost_cut1: done, actual $0.347 (worst case $0.57); total spent $0.35 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:25:50+00:00",
+   "msg": "stage picost: done, actual $1.497 (expected $1.357); total spent $1.84 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:25:52+00:00",
+   "msg": "[Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal] spans: 43 checked, 0 not found, 21 of 32 findings flagged"
+  },
+  {
+   "t": "2026-12-05T19:25:58+00:00",
+   "msg": "[Wu-et-al-2026-NovBench-Evaluating-Large-Language] spans: 52 checked, 0 not found, 9 of 19 findings flagged"
+  },
+  {
+   "t": "2026-12-05T19:26:03+00:00",
+   "msg": "[Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma] spans: 46 checked, 2 not found, 11 of 19 findings flagged"
+  },
+  {
+   "t": "2026-12-05T19:26:19+00:00",
+   "msg": "review stop question_merges opened: 2 proposal(s) for JP"
+  },
+  {
+   "t": "2026-12-05T19:27:49+00:00",
+   "msg": "stage quote_check: 184 request(s), standard; worst case $6.27; spent so far $1.84 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:28:54+00:00",
+   "msg": "stage quote_check: done, actual $0.418 (worst case $6.27); total spent $2.26 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:28:54+00:00",
+   "msg": "quote check: {'checked': 139, 'equals print': 136, 'meaning changed': 2}; quotes whose differences change the meaning: [('Wu', 'F6', 1, 'Extra trailing text: - - 2.7899 - - -'), ('Wu', 'F19', 1, 'Extra trailing hyphen from the unhighlighted Avg. Nov Eval column')]"
+  },
+  {
+   "t": "2026-12-05T19:28:54+00:00",
+   "msg": "stage recheck: 3 request(s) to gpt-6.2-sol (batch); expected $1.12, worst case $1.57; spent so far $2.26 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:29:12+00:00",
+   "msg": "stage recheck: batch job batch_6b1466083dfc819086f93fdf7b827494 submitted"
+  },
+  {
+   "t": "2026-12-05T19:33:41+00:00",
+   "msg": "stage recheck: done, actual $0.245 (expected $1.119); total spent $2.51 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:33:41+00:00",
+   "msg": "stage adjudicate: 2 request(s) to claude-sonnet-5-5 (batch); expected $0.55, worst case $0.74; spent so far $2.51 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:33:45+00:00",
+   "msg": "stage adjudicate: batch job msgbatch_01E3FCpR8QGTXFWeoGQNeu1K submitted"
+  },
+  {
+   "t": "2026-12-05T19:35:49+00:00",
+   "msg": "stage adjudicate: done, actual $0.168 (expected $0.545); total spent $2.68 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:36:01+00:00",
+   "msg": "stage checks_vision: 70 request(s), standard; worst case $3.88; spent so far $2.69 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:36:34+00:00",
+   "msg": "stage checks_vision: done, actual $0.310 (worst case $3.88); total spent $3.00 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:36:34+00:00",
+   "msg": "stage checks_opus: 14 request(s), standard; worst case $0.49; spent so far $3.00 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:36:54+00:00",
+   "msg": "stage checks_opus: done, actual $0.166 (worst case $0.49); total spent $3.16 of $15.00"
+  },
+  {
+   "t": "2026-12-05T19:36:54+00:00",
+   "msg": "checks: {'findings': 70, 'vision': 70, 'disputes': 14, 'fail': 0, 'cannot_verify': 7, 'needs_jp': 0}"
+  },
+  {
+   "t": "2026-12-05T19:36:54+00:00",
+   "msg": "PAUSED for review (question_merges): a person decides first"
+  },
+  {
+   "t": "2026-12-05T20:08:41+00:00",
+   "msg": "review stop question_merges approved by JP"
+  },
+  {
+   "t": "2026-12-05T20:08:41+00:00",
+   "msg": "stage draft_r0: 6 request(s), batch; worst case $0.58; spent so far $3.16 of $15.00"
+  },
+  {
+   "t": "2026-12-05T20:13:31+00:00",
+   "msg": "stage draft_r0: done, actual $0.344 (worst case $0.58); total spent $3.51 of $15.00"
+  },
+  {
+   "t": "2026-12-05T20:13:31+00:00",
+   "msg": "stage draft_check: 3 request(s), batch; worst case $0.65; spent so far $3.51 of $15.00"
+  },
+  {
+   "t": "2026-12-05T20:20:03+00:00",
+   "msg": "stage draft_check: done, actual $0.666 (worst case $0.65); total spent $4.17 of $15.00"
+  },
+  {
+   "t": "2026-12-05T20:20:13+00:00",
+   "msg": "stage draft_rework: 24 request(s), standard; worst case $3.16; spent so far $4.17 of $15.00"
+  },
+  {
+   "t": "2026-12-05T20:21:54+00:00",
+   "msg": "stage draft_rework: done, actual $1.250 (worst case $3.16); total spent $5.42 of $15.00"
+  },
+  {
+   "t": "2026-12-05T20:22:08+00:00",
+   "msg": "draft: {'Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal': {'nodes': 49, 'pass': 21}, 'Wu-et-al-2026-NovBench-Evaluating-Large-Language': {'nodes': 40, 'pass': 20}, 'Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma': {'nodes': 35, 'pass': 23}}"
+  },
+  {
+   "t": "2026-12-05T20:26:15+00:00",
+   "msg": "review stop question_tiers opened: the proposed question tiers wait for a human expert"
+  },
+  {
+   "t": "2026-12-05T20:26:15+00:00",
+   "msg": "PAUSED for review (question_tiers): a person decides first"
+  },
+  {
+   "t": "2026-12-05T20:44:20+00:00",
+   "msg": "review stop question_tiers approved by JP"
+  },
+  {
+   "t": "2026-12-05T20:44:20+00:00",
+   "msg": "review stop node_review opened: the drafted nodes wait for a human expert"
+  },
+  {
+   "t": "2026-12-05T20:44:20+00:00",
+   "msg": "PAUSED for review (node_review): a person decides first"
+  },
+  {
+   "t": "2026-12-05T22:14:57+00:00",
+   "msg": "review stop node_review approved by JP"
+  },
+  {
+   "t": "2026-12-05T22:14:57+00:00",
+   "msg": "review stop link_review opened: a human expert reviews the links, flagged ones first"
+  },
+  {
+   "t": "2026-12-05T22:14:57+00:00",
+   "msg": "PAUSED for review (link_review): a person decides first"
+  },
+  {
+   "t": "2026-12-05T23:57:21+00:00",
+   "msg": "review stop link_review approved by JP"
+  },
+  {
+   "t": "2026-12-06T00:01:48+00:00",
+   "msg": "review stop content_verification opened: JP checks the content of the kept nodes against the paper"
+  },
+  {
+   "t": "2026-12-06T00:01:48+00:00",
+   "msg": "PAUSED for review (content_verification): a person decides first"
+  },
+  {
+   "t": "2026-12-06T00:09:34+00:00",
+   "msg": "review stop content_verification approved by JP"
+  },
+  {
+   "t": "2026-12-06T00:09:34+00:00",
+   "msg": "stage qs: 12 request(s), batch; worst case $3.84; spent so far $5.42 of $15.00"
+  },
+  {
+   "t": "2026-12-06T00:14:44+00:00",
+   "msg": "stage qs: done, actual $2.697 (worst case $3.84); total spent $8.12 of $15.00"
+  },
+  {
+   "t": "2026-12-06T00:14:47+00:00",
+   "msg": "stage qs_adjudicate: 3 request(s), batch; worst case $0.36; spent so far $8.12 of $15.00"
+  },
+  {
+   "t": "2026-12-06T00:17:02+00:00",
+   "msg": "stage qs_adjudicate: done, actual $0.173 (worst case $0.36); total spent $8.29 of $15.00"
+  },
+  {
+   "t": "2026-12-06T00:18:36+00:00",
+   "msg": "quality signals: {'Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal': {'signals': 58, 'disagreed': 11, 'no_majority': 0}, 'Wu-et-al-2026-NovBench-Evaluating-Large-Language': {'signals': 58, 'disagreed': 9, 'no_majority': 0}, 'Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma': {'signals': 58, 'disagreed': 8, 'no_majority': 0}}"
+  },
+  {
+   "t": "2026-12-06T00:26:00+00:00",
+   "msg": "STOPPED: stage verify_sonnet: spent $8.29 + worst case $6.74 would pass the $15.00 cap; nothing was submitted"
+  },
+  {
+   "t": "2026-12-06T00:38:38+00:00",
+   "msg": "STOPPED: stage verify_sonnet: spent $8.29 + worst case $7.05 would pass the $15.00 cap; nothing was submitted"
+  },
+  {
+   "t": "2026-12-06T00:47:50+00:00",
+   "msg": "stage verify_sonnet: 160 request(s), standard; worst case $6.79; spent so far $8.29 of $16.00"
+  },
+  {
+   "t": "2026-12-06T00:49:14+00:00",
+   "msg": "stage verify_sonnet: done, actual $0.855 (worst case $6.79); total spent $9.15 of $16.00"
+  },
+  {
+   "t": "2026-12-06T00:49:14+00:00",
+   "msg": "verify: 945 items; {'CLM fail': 6, 'CLM pass': 24, 'CLM split': 2, 'CVT fail': 1, 'CVT pass': 33, 'CVT split': 2, 'PIRDOT fail': 36, 'PIRDOT pass': 358, 'PIRDOT split': 26, 'QUALITY fail': 48, 'QUALITY pass': 210, 'QUALITY split': 38, 'QUE fail': 2, 'QUE pass': 18, 'QUE split': 2, 'QUOTE fail': 1, 'QUOTE pass': 137, 'QUOTE split': 1}"
+  },
+  {
+   "t": "2026-12-06T00:50:29+00:00",
+   "msg": "verify_images: 497 of 503 screenshots scored by Liquid d1.2-ultra"
+  },
+  {
+   "t": "2026-12-06T00:51:35+00:00",
+   "msg": "run finished: status awaiting_spot_check_a; spent $9.15 of $16.00"
+  }
+ ],
+ "cutoff_retries": [
+  {
+   "stage": "picost",
+   "id": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma__picost",
+   "rung": 1,
+   "mode": "batch",
+   "effort": "medium",
+   "max_tokens": 65000,
+   "result": "done"
+  }
+ ],
+ "gates": {
+  "question_merges": {
+   "status": "approved",
+   "opened": "2026-12-05T19:26:19+00:00",
+   "note": "2 proposal(s) for JP",
+   "approved": "2026-12-05T20:08:41+00:00",
+   "by": "JP"
+  },
+  "question_tiers": {
+   "status": "approved",
+   "opened": "2026-12-05T20:26:15+00:00",
+   "note": "the proposed question tiers wait for a human expert",
+   "approved": "2026-12-05T20:44:20+00:00",
+   "by": "JP"
+  },
+  "node_review": {
+   "status": "approved",
+   "opened": "2026-12-05T20:44:20+00:00",
+   "note": "the drafted nodes wait for a human expert",
+   "approved": "2026-12-05T22:14:57+00:00",
+   "by": "JP"
+  },
+  "link_review": {
+   "status": "approved",
+   "opened": "2026-12-05T22:14:57+00:00",
+   "note": "a human expert reviews the links, flagged ones first",
+   "approved": "2026-12-05T23:57:21+00:00",
+   "by": "JP"
+  },
+  "content_verification": {
+   "status": "approved",
+   "opened": "2026-12-06T00:01:48+00:00",
+   "note": "JP checks the content of the kept nodes against the paper",
+   "approved": "2026-12-06T00:09:34+00:00",
+   "by": "JP"
+  }
+ },
+ "evd_rules_prompt": "draft-nodes-v6",
+ "cap_note": "raised from 15 to 16 by JP, 2026-12-05, all runs this month"
+}

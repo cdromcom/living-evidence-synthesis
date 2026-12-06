@@ -1,0 +1,72 @@
+```json
+{
+  "id": "E-F13",
+  "numbers": [
+    {
+      "number": "5.1-2025-11-13",
+      "found_in": "nowhere",
+      "where": "gpt-5.1-2025-11-13 is not in the finding, numbers_list, spans, or screenshot"
+    },
+    {
+      "number": "59",
+      "found_in": "span",
+      "where": "pdf page 13 span, numbers_list (Final analysed trials), and screenshot line 240"
+    },
+    {
+      "number": "62",
+      "found_in": "span",
+      "where": "pdf page 7 span, numbers_list (Validation sample trials), and screenshot line 137"
+    },
+    {
+      "number": "3",
+      "found_in": "nowhere",
+      "where": "derived from 2 + 1 full exclusions; not stated explicitly in the material"
+    },
+    {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Trial partially excluded for protocol ingestion failure (1 partial exclusion)"
+    },
+    {
+      "number": "2",
+      "found_in": "numbers_list",
+      "where": "Trials excluded for post-recruitment registration (also 'two trials' on screenshot line 239)"
+    },
+    {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Trial excluded for Letter-format GROBID ingestion failure"
+    },
+    {
+      "number": "1",
+      "found_in": "numbers_list",
+      "where": "Trial partially excluded for protocol ingestion failure"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported model name gpt-5.1-2025-11-13 not present in the material",
+    "Derived count '3 full exclusions' not stated in source (source states issues in 4 trials)",
+    "Imprecise wording for exclusion reasons compared with finding and numbers_list"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "RegCheck assessed 59 of 62 COMPare validation trials after issues in 4 trials (2 excluded for post-recruitment registration; 1 excluded for Letter-format GROBID failure; 1 partially excluded for protocol ingestion failure).",
+  "changes": [
+    {
+      "old": "gpt-5.1-2025-11-13 in RegCheck",
+      "new": "RegCheck",
+      "reason": "Remove unsupported model name not present in the material"
+    },
+    {
+      "old": "3 full exclusions and 1 partial exclusion",
+      "new": "issues in 4 trials",
+      "reason": "Use source figure of 4 trials with issues instead of derived count 3"
+    },
+    {
+      "old": "2 late registrations; 1 failed Letter parse; 1 failed protocol parse",
+      "new": "2 excluded for post-recruitment registration; 1 excluded for Letter-format GROBID failure; 1 partially excluded for protocol ingestion failure",
+      "reason": "Match finding exclusion reasons and preserve full versus partial exclusion"
+    }
+  ],
+  "note": "Removed unsupported model name gpt-5.1-2025-11-13 and replaced derived '3' with source-backed '4 trials'; note that lines 231-238 detailing the individual exclusions (2, 1, 1) are in the finding and numbers_list but omitted from the spans and screenshot."
+}
+```

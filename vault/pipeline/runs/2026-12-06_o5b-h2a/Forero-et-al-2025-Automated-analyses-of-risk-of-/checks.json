@@ -1,0 +1,1058 @@
+[
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, Gemini achieved 58% overall accuracy on ROBIS, with domain accuracies of 25% for Domain 1 and 55% each for Domains 2, 3, and 4.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9954638017073139,
+    "fidelity": 0.9125713124915555,
+    "numbers_in_source": 0.9822465213752969,
+    "table_cell_matches": 0.9198058853191287,
+    "_tokens": 851
+   },
+   "liquid": {
+    "relevancy": 0.9059967261529217,
+    "fidelity": 0.9800744691053433,
+    "numbers_in_source": 0.9923157131810092,
+    "table_cell_matches": 0.9180379566796089,
+    "_tokens": 778
+   },
+   "baseten": {
+    "relevancy": 0.9982992775885648,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1029
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.952,
+    "numbers_in_source": 0.98,
+    "table_cell_matches": 0.856
+   },
+   "score": 0.856,
+   "spread": 0.189
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text matches the quoted spans, Table 1 shows 58% overall accuracy and domain accuracies of 25%, 55%, 55%, and 55% for Gemini, and the methods text reports a sample size of 20 systematic reviews."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, ChatGPT achieved 38% overall accuracy on ROBIS, with domain accuracies of 15% for Domain 1, 50% for Domain 2, 25% for Domain 3, and 25% for Domain 4.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9952852883135153,
+    "fidelity": 0.9852056849050606,
+    "numbers_in_source": 0.9896167337074067,
+    "table_cell_matches": 0.9666620387318966,
+    "_tokens": 818
+   },
+   "liquid": {
+    "relevancy": 0.9379953105602777,
+    "fidelity": 0.9807405454258148,
+    "numbers_in_source": 0.9918622080119401,
+    "table_cell_matches": 0.9144907845780351,
+    "_tokens": 730
+   },
+   "baseten": {
+    "relevancy": 0.9990889488055994,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 970
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.984,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.862
+   },
+   "score": 0.862,
+   "spread": 0.261
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews and the table’s column headers are not shown.",
+   "reason": "The complete highlighted ChatGPT row shows 15, 50, 25, 25, and 38 in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, DeepSeek achieved 10% overall accuracy on ROBIS, with domain accuracies of 25% for Domain 1, 55% for Domain 2, 10% for Domain 3, and 15% for Domain 4.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9946290852510683,
+    "fidelity": 0.9793924267620294,
+    "numbers_in_source": 0.98640623722143,
+    "table_cell_matches": 0.9412877771584603,
+    "_tokens": 798
+   },
+   "liquid": {
+    "relevancy": 0.9135824747290067,
+    "fidelity": 0.982007857882663,
+    "numbers_in_source": 0.9910295408672355,
+    "table_cell_matches": 0.9558448778334996,
+    "_tokens": 724
+   },
+   "baseten": {
+    "relevancy": 0.9964063974185798,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 980
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.876,
+   "spread": 0.225
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews is stated outside the crop.",
+   "reason": "The complete highlighted DeepSeek row matches the quote and shows the four domain accuracies and the overall accuracy in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, QWEN achieved 0% overall accuracy on ROBIS, with domain accuracies of 20% for Domain 1, 15% for Domain 2, 25% for Domain 3, and 35% for Domain 4.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9933265186597802,
+    "fidelity": 0.9790883288411794,
+    "numbers_in_source": 0.9848082833341406,
+    "table_cell_matches": 0.9418451647135195,
+    "_tokens": 812
+   },
+   "liquid": {
+    "relevancy": 0.8999210573191072,
+    "fidelity": 0.9735742005671558,
+    "numbers_in_source": 0.9913821631371428,
+    "table_cell_matches": 0.9089089111584988,
+    "_tokens": 728
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 994
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.843
+   },
+   "score": 0.843,
+   "spread": 0.263
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews and the table’s column headers are not visible.",
+   "reason": "The complete highlighted QWEN row matches the quote and shows all five reported accuracy values in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, Gemini showed a Krippendorff's alpha of 0.308 and Cohen's kappa of 0.297 against human experts for overall ROBIS risk of bias.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9925359766374868,
+    "fidelity": 0.9810905017021813,
+    "numbers_in_source": 0.9963231439282407,
+    "table_cell_matches": 0.9725084092160636,
+    "_tokens": 639
+   },
+   "liquid": {
+    "relevancy": 0.9206098227206124,
+    "fidelity": 0.9630251621625656,
+    "numbers_in_source": 0.9902808420483924,
+    "table_cell_matches": 0.9762572980656912,
+    "_tokens": 568
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 829
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.956,
+    "table_cell_matches": 0.909
+   },
+   "score": 0.909,
+   "spread": 0.199
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the metric column headings, and the overall ROBIS risk-of-bias table context.",
+   "reason": "The complete highlighted Gemini–Human experts row shows 0.308 and 0.297 in the stated order, supporting the reported comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, ChatGPT showed a Krippendorff's alpha of 0.047 and Cohen's kappa of 0.186 against human experts for overall ROBIS risk of bias.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9948574744775728,
+    "fidelity": 0.9857583410751634,
+    "numbers_in_source": 0.9975081411917665,
+    "table_cell_matches": 0.9767492403339709,
+    "_tokens": 657
+   },
+   "liquid": {
+    "relevancy": 0.9197608084040443,
+    "fidelity": 0.9609110979082908,
+    "numbers_in_source": 0.9912327518915892,
+    "table_cell_matches": 0.9484877985402825,
+    "_tokens": 578
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 829
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.974,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.901
+   },
+   "score": 0.901,
+   "spread": 0.199
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the overall ROBIS risk-of-bias context, and the metric column headers.",
+   "reason": "The full highlighted ChatGPT–Human experts row is legible and shows 0.047 followed by 0.186, matching the quoted comparison and reported values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, DeepSeek showed a Krippendorff's alpha of -0.176 and Cohen's kappa of 0.034 against human experts for overall ROBIS risk of bias.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9939340774427617,
+    "fidelity": 0.985387028555326,
+    "numbers_in_source": 0.9970288445999925,
+    "table_cell_matches": 0.9764977056282339,
+    "_tokens": 643
+   },
+   "liquid": {
+    "relevancy": 0.930174804866846,
+    "fidelity": 0.9800744691053433,
+    "numbers_in_source": 0.9915290498796454,
+    "table_cell_matches": 0.9642403727711325,
+    "_tokens": 572
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 833
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.982,
+    "numbers_in_source": 0.98,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.096
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the column headers, and the overall ROBIS risk-of-bias context.",
+   "reason": "The full highlighted DeepSeek–Human experts row shows −0.176 and 0.034 in the reported order, with both signs preserved."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, QWEN showed a Krippendorff's alpha of -0.423 and Cohen's kappa of -0.042 against human experts for overall ROBIS risk of bias.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9933261045654821,
+    "fidelity": 0.9877331681374378,
+    "numbers_in_source": 0.9973834877124204,
+    "table_cell_matches": 0.9701457237169837,
+    "_tokens": 655
+   },
+   "liquid": {
+    "relevancy": 0.9323938775841122,
+    "fidelity": 0.9732751643518694,
+    "numbers_in_source": 0.991577458391199,
+    "table_cell_matches": 0.959587504802814,
+    "_tokens": 576
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 845
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.916
+   },
+   "score": 0.916,
+   "spread": 0.153
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the column headers identifying the two statistics, and the overall ROBIS risk-of-bias context.",
+   "reason": "The full highlighted QWEN–Human experts row matches the quote and shows both negative values in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, Gemini achieved 70% overall accuracy on AMSTAR 2, with critical-item accuracies of 70% (Item 2), 40% (Item 4), 45% (Item 7), 70% (Item 9), 70% (Item 11), 75% (Item 13), and 60% (Item 15).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9944237486842711,
+    "fidelity": 0.9489170781317006,
+    "numbers_in_source": 0.9832219216597667,
+    "table_cell_matches": 0.9314615937223445,
+    "_tokens": 1078
+   },
+   "liquid": {
+    "relevancy": 0.9412729955470649,
+    "fidelity": 0.9600333956082169,
+    "numbers_in_source": 0.9850004237291359,
+    "table_cell_matches": 0.8934987962820831,
+    "_tokens": 996
+   },
+   "baseten": {
+    "relevancy": 0.9980732653366725,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1258
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.86
+   },
+   "score": 0.86,
+   "spread": 0.177
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Sample size of 20 systematic reviews.",
+   "reason": "Both quoted spans are complete and the text confirms 70% overall accuracy, but the table headers are outside the crop, so the seven visible item scores cannot be verified against their specific AMSTAR 2 item numbers."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, QWEN achieved 70% overall accuracy on AMSTAR 2, with critical-item accuracies of 65% (Item 2), 50% (Item 4), 60% (Item 7), 90% (Item 9), 55% (Item 11), 85% (Item 13), and 30% (Item 15).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9944727486591276,
+    "fidelity": 0.980298948303436,
+    "numbers_in_source": 0.9883674396357164,
+    "table_cell_matches": 0.9560025347450938,
+    "_tokens": 1075
+   },
+   "liquid": {
+    "relevancy": 0.9231077461979108,
+    "fidelity": 0.8967541050973658,
+    "numbers_in_source": 0.9755781410999596,
+    "table_cell_matches": 0.9135825304317968,
+    "_tokens": 973
+   },
+   "baseten": {
+    "relevancy": 0.9975273768433653,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1257
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.955,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.907
+   },
+   "score": 0.907,
+   "spread": 0.104
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews and the table's column headers.",
+   "reason": "The full highlighted QWEN row matches the quote and shows all eight accuracy values in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, ChatGPT achieved 58% overall accuracy on AMSTAR 2, with critical-item accuracies of 75% (Item 2), 40% (Item 4), 65% (Item 7), 70% (Item 9), 55% (Item 11), 45% (Item 13), and 65% (Item 15).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9948779721914812,
+    "fidelity": 0.9752913505693426,
+    "numbers_in_source": 0.9876341997657706,
+    "table_cell_matches": 0.9467297647369155,
+    "_tokens": 1077
+   },
+   "liquid": {
+    "relevancy": 0.935947445061867,
+    "fidelity": 0.931661574450847,
+    "numbers_in_source": 0.9831932134264341,
+    "table_cell_matches": 0.914490812164096,
+    "_tokens": 975
+   },
+   "baseten": {
+    "relevancy": 0.9988304897349445,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1217
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.963,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.872
+   },
+   "score": 0.872,
+   "spread": 0.192
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews and the table's column headers are not visible.",
+   "reason": "The complete highlighted ChatGPT row matches the quote and shows all eight reported accuracy values in the expected order, with no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, DeepSeek achieved 30% overall accuracy on AMSTAR 2, with critical-item accuracies of 65% (Item 2), 50% (Item 4), 45% (Item 7), 75% (Item 9), 75% (Item 11), 80% (Item 13), and 80% (Item 15).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9947588941019089,
+    "fidelity": 0.9701648041008203,
+    "numbers_in_source": 0.978807514170242,
+    "table_cell_matches": 0.9315349827005677,
+    "_tokens": 1051
+   },
+   "liquid": {
+    "relevancy": 0.9393264018497585,
+    "fidelity": 0.9278885512056965,
+    "numbers_in_source": 0.9813847788666585,
+    "table_cell_matches": 0.9345473896976751,
+    "_tokens": 969
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1233
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.959,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.881
+   },
+   "score": 0.881,
+   "spread": 0.157
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews and the AMSTAR 2 column headers.",
+   "reason": "The full highlighted DeepSeek row matches the quote and shows all eight accuracy values in the reported order, with the final value lower than each of the preceding seven."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, Gemini showed a Krippendorff's alpha of 0.566 and Cohen's kappa of 0.560 against human experts for overall AMSTAR 2 confidence.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9951642652544972,
+    "fidelity": 0.9899682944375678,
+    "numbers_in_source": 0.9975856310256993,
+    "table_cell_matches": 0.9828695322148739,
+    "_tokens": 673
+   },
+   "liquid": {
+    "relevancy": 0.9412729955470649,
+    "fidelity": 0.9621930613958001,
+    "numbers_in_source": 0.9907689416651764,
+    "table_cell_matches": 0.9646368421883293,
+    "_tokens": 606
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 862
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.938,
+   "spread": 0.116
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the overall AMSTAR 2 confidence context, and the metric column headers.",
+   "reason": "The complete highlighted Gemini–Human experts row matches the quote and shows 0.566 and 0.560 in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, QWEN showed a Krippendorff's alpha of 0.597 and Cohen's kappa of 0.605 against human experts for overall AMSTAR 2 confidence.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9938485356492529,
+    "fidelity": 0.9856330607446598,
+    "numbers_in_source": 0.9953800478257877,
+    "table_cell_matches": 0.9787282100337273,
+    "_tokens": 689
+   },
+   "liquid": {
+    "relevancy": 0.944991690854386,
+    "fidelity": 0.9676594574531513,
+    "numbers_in_source": 0.9902808386530422,
+    "table_cell_matches": 0.9528232557911299,
+    "_tokens": 614
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 878
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.888
+   },
+   "score": 0.888,
+   "spread": 0.248
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the overall AMSTAR 2 confidence context, and the column headings identifying the two agreement metrics.",
+   "reason": "The complete highlighted QWEN–Human experts row shows 0.597 and 0.605 in the quoted order and makes no higher-or-lower claim."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, ChatGPT showed a Krippendorff's alpha of 0.465 and Cohen's kappa of 0.470 against human experts for overall AMSTAR 2 confidence.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9945888056640293,
+    "fidelity": 0.9866633495790068,
+    "numbers_in_source": 0.9970146784944923,
+    "table_cell_matches": 0.9854555453882798,
+    "_tokens": 691
+   },
+   "liquid": {
+    "relevancy": 0.9412729955470649,
+    "fidelity": 0.967295737951592,
+    "numbers_in_source": 0.9915290558056898,
+    "table_cell_matches": 0.9512396636202057,
+    "_tokens": 616
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 862
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.897
+   },
+   "score": 0.897,
+   "spread": 0.231
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the metric column headers, and the overall AMSTAR 2 confidence label.",
+   "reason": "The complete highlighted ChatGPT–Human experts row matches the quote and shows 0.465 and 0.470 in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "On 20 systematic reviews, DeepSeek showed a Krippendorff's alpha of 0.060 and Cohen's kappa of 0.169 against human experts for overall AMSTAR 2 confidence.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9954222718668079,
+    "fidelity": 0.9886568192148253,
+    "numbers_in_source": 0.9969024418059556,
+    "table_cell_matches": 0.976130653848309,
+    "_tokens": 677
+   },
+   "liquid": {
+    "relevancy": 0.9345474112763977,
+    "fidelity": 0.9744519142161884,
+    "numbers_in_source": 0.9926181574168476,
+    "table_cell_matches": 0.9399818810585857,
+    "_tokens": 610
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 866
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.982,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.932
+   },
+   "score": 0.932,
+   "spread": 0.095
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 20 systematic reviews, the overall AMSTAR 2 confidence outcome label, and the metric column headers.",
+   "reason": "The complete highlighted DeepSeek–Human experts row matches the quote and shows 0.060 and 0.169 in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "Across all four LLM chatbots, overall accuracy was higher for AMSTAR 2 than for ROBIS (Gemini 70% vs 58%, QWEN 70% vs 0%, ChatGPT 58% vs 38%, and DeepSeek 30% vs 10%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9919228480632328,
+    "fidelity": 0.9854599392956973,
+    "numbers_in_source": 0.9970944781559621,
+    "table_cell_matches": 0.8879972340026099,
+    "_tokens": 998
+   },
+   "liquid": {
+    "relevancy": 0.8707216665862466,
+    "fidelity": 0.9841220848225284,
+    "numbers_in_source": 0.9895900746777452,
+    "table_cell_matches": 0.8499180515240111,
+    "_tokens": 937
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1165
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.838
+   },
+   "score": 0.838,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The eight chatbot-specific overall accuracy percentages are reported in Tables 1 and 2, which are not visible in the crop.",
+   "reason": "The complete highlighted quote matches and states that accuracy was higher for AMSTAR 2 than for ROBIS for every chatbot; no numeric values are attributed to this crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "In ROBIS assessments, some LLM chatbots underestimated overall risk of bias or gave nearly fixed answers, with QWEN answering moderate in 90% of its ROBIS responses.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9196562730562373,
+    "fidelity": 0.974102566760275,
+    "numbers_in_source": 0.986558523450601,
+    "_tokens": 632
+   },
+   "liquid": {
+    "relevancy": 0.8361588106327521,
+    "fidelity": 0.93166155199028,
+    "numbers_in_source": 0.9851702546606453,
+    "_tokens": 579
+   },
+   "baseten": {
+    "relevancy": 0.7981867777396212,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9669140216112958,
+    "_tokens": 775
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.851,
+    "fidelity": 0.949,
+    "numbers_in_source": 0.98
+   },
+   "score": 0.851,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible and match the supplied text, which reports that some chatbots underestimated overall risk of bias or gave nearly fixed answers and explicitly labels 90% of QWEN’s ROBIS answers as moderate."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "In AMSTAR 2 assessments, some LLM chatbots overestimated the overall confidence in the results or exhibited nearly fixed answers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9188497882975092,
+    "fidelity": 0.8576453113832179,
+    "numbers_in_source": 0.7998553080551285,
+    "_tokens": 619
+   },
+   "liquid": {
+    "relevancy": 0.8819880039523896,
+    "fidelity": 0.9412729760463283,
+    "numbers_in_source": 0.837736361321957,
+    "_tokens": 572
+   },
+   "baseten": {
+    "relevancy": 0.8175744761936437,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.7981867777396212,
+    "_tokens": 759
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.873,
+    "fidelity": 0.923,
+    "numbers_in_source": 0.812
+   },
+   "score": 0.812,
+   "spread": 0.113
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Forero-et-al-2025-Automated-analyses-of-risk-of-/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Whether the observation applies specifically to AMSTAR 2 assessments.",
+   "reason": "The highlighted text matches the quote and supports the general observation, but its explicit example of nearly fixed answers is for ROBIS."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

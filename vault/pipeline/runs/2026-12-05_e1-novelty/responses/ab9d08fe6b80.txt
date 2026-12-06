@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table headers and metric scales, the full five-model roster, the comparison with general LLMs, and evidence that instruction-following failures caused the overall underperformance.",
+      "reason": "Both visible rows match the quoted values and show lower relevance and correctness in the reported RAG columns than in the zero-shot columns, while the highlighted prose confirms repetitive CycleReviewer evaluations and null or empty DeepReviewer evaluations."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "yes",
+    "D": "yes",
+    "O": "no",
+    "T": "no"
+  },
+  "reason": "O is mislabeled as accuracy because page 22 reports an F score of 0.591, and T gives experiment dates that are not reported in the passage, although the exact LLM version for the subset is also not reported."
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F32",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers identifying the assessment groups and the GPT-5 model designation are not visible; the total of 21 is inferred from the counts in each group rather than printed separately.",
+      "reason": "The complete Q9 row matches the quote and all six count-percentage pairs, with the second group showing fewer Yes and No ratings and more Unclear ratings than the first."
+    }
+  ]
+}

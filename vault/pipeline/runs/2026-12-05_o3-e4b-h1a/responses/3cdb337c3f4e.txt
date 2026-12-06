@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The SCIFACT test-set designation, the 300-claim count, and the FEVER qualifier for the Zero-shot baseline.",
+      "reason": "All three quoted rows are visible, the reported precision, recall, F1, and SD values match, and VERISCI ranks above Zero-shot and below Oracle rationale on both abstract-level F1 measures."
+    }
+  ]
+}

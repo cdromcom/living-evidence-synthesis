@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F35",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The column headers, the remaining model rows, and the caption defining the significance markers.",
+      "reason": "The full highlighted row matches the quote, and all three reported scores exceed the visible T5 11B scores, but the crop does not establish the overall ranking or show that ** means p < 0.05."
+    }
+  ]
+}

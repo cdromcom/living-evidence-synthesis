@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers and the explanation that the dash denotes a zero-shot setting.",
+      "reason": "The DetectGPT row shows all four reported percentages and N/A in the quoted order, and the prose confirms near-perfect OOD-REAL accuracy and zero OOD-GPT3 accuracy."
+    }
+  ]
+}

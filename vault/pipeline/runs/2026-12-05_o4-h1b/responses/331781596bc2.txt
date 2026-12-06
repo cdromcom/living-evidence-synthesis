@@ -1,0 +1,617 @@
+{"paper": {"title": "SPIRIT-CONSORT-ELM: Element-Level Assessment of Randomized Controlled Trial Reporting Using Large Language Models", "authors": "Lan Jiang, Xiangji Ying, Andrew W Brown, Mengfei Lan, Wenxuan Song, Joe D Menke, Colby J Vorland, Evan Mayo-Wilson, Halil Kilicoglu", "year": "2026", "venue": "medRxiv", "doi": "10.64898/2026.06.06.26354746", "version": "preprint v1", "task_type": "Reporting-guideline adherence and misreporting"},
+ "questions": [
+  {"id": "Q1", "original_wording": "To address this gap, we extended SPIRIT-CONSORT-TM by incorporating element-level annotations and using them to assess reporting completeness (SPIRIT-CONSORT-ELM).", "kind": "aim", "section": "Abstract", "pdf_page": 2, "reframed": "How completely are randomized controlled trial protocols and results publications reported at the element level?"},
+  {"id": "Q2", "original_wording": "We then developed an automated pipeline for element-level assessment using SPIRIT-CONSORT-ELM.", "kind": "statement", "section": "Abstract", "pdf_page": 2, "reframed": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"},
+  {"id": "Q3", "original_wording": "In this study, we assess the completeness of RCT publications at the element level.", "kind": "aim", "section": "Introduction", "pdf_page": 6, "reframed": "How completely are randomized controlled trial publications reported at the element level?"},
+  {"id": "Q4", "original_wording": "We evaluated the feasibility of automating element-level assessment by prompting two LLMs (proprietary GPT-5 and open-weight Qwen-2.5) to answer each question using item-related text annotated by experts or extracted by prior models.", "kind": "aim", "section": "Introduction", "pdf_page": 6, "reframed": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly measures the performance, speed, and cost of the primary automated GPT-5 pipeline on element-level reporting assessment.", "answers_QUE": ["Q2", "Q4"], "supports": [], "section": "Results", "statement": "On the test split of 20 protocol-results pairs (40 articles) across 119 questions, the default GPT-5 pipeline with SPIRIT-CONSORT-TM snippet retrieval and hand-crafted chain-of-thought prompting achieved a mean F1 of 0.822 (95% CI 0.794–0.847), accuracy of 0.852 (95% CI 0.826–0.876), and Gwet's AC1 of 0.796 (95% CI 0.76–0.829), taking 2.35 minutes and costing $1.45 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with PubMedBERT SPIRIT-CONSORT-TM evidence retrieval, hand-crafted CoT prompt template, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025); SPIRIT 2013 and CONSORT 2010", "context": "Zero-shot default pipeline via OpenAI API",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.822", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.852", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.796", "unit": "none", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "2.35", "unit": "minutes per article", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.45", "unit": "USD per article", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Test pairs", "value": "20", "unit": "protocol-results pairs", "pdf_page": 12, "table_or_figure": "Methods text", "row": "", "column": ""},
+    {"label": "Test articles", "value": "40", "unit": "articles", "pdf_page": 12, "table_or_figure": "Methods text", "row": "", "column": ""},
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 15, "table_or_figure": "Table 3", "row": "Caption", "column": ""},
+    {"label": "GPT-5 F1", "value": "0.822", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "F1 (95% CI)"},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 15, "table_or_figure": "Table 3", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "GPT-5 F1 95% CI", "value": "0.794–0.847", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "F1 (95% CI)"},
+    {"label": "GPT-5 Accuracy", "value": "0.852", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Accuracy (95% CI)"},
+    {"label": "GPT-5 Accuracy 95% CI", "value": "0.826–0.876", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Accuracy (95% CI)"},
+    {"label": "GPT-5 Gwet's AC1", "value": "0.796", "unit": "none", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "GPT-5 Gwet's AC1 95% CI", "value": "0.76–0.829", "unit": "none", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "GPT-5 Time", "value": "2.35", "unit": "minutes per article", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Time (mins/article)"},
+    {"label": "GPT-5 Cost", "value": "1.45", "unit": "USD per article", "pdf_page": 15, "table_or_figure": "Table 3", "row": "GPT-5 (gpt-5-chat-latest)", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "GPT-5 (gpt-5-chat-latest) 0.822 (0.794–0.847) 0.852 (0.826–0.876) 0.796 (0.76–0.829) 2.35 1.45", "pdf_page": 15},
+    {"text": "All evaluations were conducted on the test split of SPIRIT-CONSORT-TM (20 protocol–results pairs) to ensure consistency and avoid data leakage.", "pdf_page": 12}
+   ], "multi_page": true, "confidence": "high", "notes": "Table 3 spans pages 15 and 16. Note 20 protocol-results pairs equals 40 articles; Tables 5–7 format the lower CI bound of Gwet's AC1 as 0.760."},
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly measures the performance, speed, and cost of the open-weight Qwen-2.5 pipeline on element-level reporting assessment and compares it to GPT-5.", "answers_QUE": ["Q2", "Q4"], "supports": [], "section": "Results", "statement": "Under the same default pipeline across 119 questions on 20 test pairs, open-weight Qwen-2.5 (qwen2.5-72b-instruct) achieved a mean F1 of 0.803 (95% CI 0.773–0.830), accuracy of 0.835 (95% CI 0.807–0.861), and Gwet's AC1 of 0.773 (95% CI 0.731–0.811), taking 5.33 minutes per article (2.98 additional minutes over GPT-5) with negligible direct API cost and overlapping 95% CIs with GPT-5.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "Qwen-2.5 (qwen2.5-72b-instruct, 8-bit quantized via llama.cpp) with SPIRIT-CONSORT-TM retrieval, hand-crafted CoT prompt, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM (also compared with GPT-5)", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; qwen2.5-72b-instruct (2024); SPIRIT-CONSORT-TM (2025)", "context": "Run locally on a single NVIDIA H100 GPU; direct API cost negligible (excludes server/electricity)",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.803", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.835", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.773", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "5.33", "unit": "minutes per article", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "Direct API cost", "value": "Negligible", "unit": "USD per article", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Caption", "column": ""},
+    {"label": "Test pairs", "value": "20", "unit": "protocol-results pairs", "pdf_page": 12, "table_or_figure": "Methods text", "row": "", "column": ""},
+    {"label": "Qwen-2.5 F1", "value": "0.803", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "F1 (95% CI)"},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 15, "table_or_figure": "Table 3", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "Qwen-2.5 F1 95% CI", "value": "0.773–0.830", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "F1 (95% CI)"},
+    {"label": "Qwen-2.5 Accuracy", "value": "0.835", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Accuracy (95% CI)"},
+    {"label": "Qwen-2.5 Accuracy 95% CI", "value": "0.807–0.861", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Accuracy (95% CI)"},
+    {"label": "Qwen-2.5 Gwet's AC1", "value": "0.773", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Qwen-2.5 Gwet's AC1 95% CI", "value": "0.731–0.811", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Qwen-2.5 Time", "value": "5.33", "unit": "minutes per article", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Time (mins/article)"},
+    {"label": "Additional inference time vs GPT-5", "value": "2.98", "unit": "minutes per article", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Qwen-2.5 Direct API cost", "value": "Negligible", "unit": "USD per article", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Qwen-2.5 (qwen2.5-72b-instruct)", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "Qwen-2.5 (qwen2.5-72b-instruct) 0.803 (0.773–0.830) 0.835 (0.807–0.861) 0.773 (0.731–0.811) 5.33 Negligible†", "pdf_page": 16},
+    {"text": "On the other hand, Qwen-2.5 requires longer inference time than GPT-5 (2.98 additional minutes per article) and incurs electricity costs.", "pdf_page": 15}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-table discrepancy: Results prose on p. 15 states GPT-5 outperforms Qwen-2.5 by 2.1 pp in F1, 2 pp in accuracy, and 2.6 pp in Gwet's AC1, whereas Table 3 values yield differences of 1.9 pp F1 (0.822 vs 0.803), 1.7 pp accuracy (0.852 vs 0.835), and 2.3 pp Gwet's AC1 (0.796 vs 0.773)."},
+  {"id": "F3", "tier": "secondary", "tier_reason": "Provides the majority class baseline benchmark needed to interpret whether LLM performance exceeds trivial class-imbalance prediction.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Results", "statement": "A majority class baseline determined from the 80 non-test article pairs achieved a mean F1 of 0.712 (95% CI 0.670–0.754), accuracy of 0.780 (95% CI 0.742–0.816), and Gwet's AC1 of 0.693 (95% CI 0.631–0.751) with negligible time across 119 questions, below both GPT-5 and Qwen-2.5 on all metrics.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "Majority class baseline assigning the most frequent option from the 80 training/non-test pairs", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; SPIRIT-CONSORT-TM (2025)", "context": "Baseline comparator for skewed class distributions",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.712", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.780", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.693", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "Negligible", "unit": "minutes per article", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Time (mins/article)"}
+   ],
+   "numbers": [
+    {"label": "Non-test pairs for majority class", "value": "80", "unit": "article pairs", "pdf_page": 13, "table_or_figure": "Methods text", "row": "", "column": ""},
+    {"label": "Majority class F1", "value": "0.712", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "F1 (95% CI)"},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 15, "table_or_figure": "Table 3", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "Majority class F1 95% CI", "value": "0.670–0.754", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "F1 (95% CI)"},
+    {"label": "Majority class Accuracy", "value": "0.780", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Accuracy (95% CI)"},
+    {"label": "Majority class Accuracy 95% CI", "value": "0.742–0.816", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Accuracy (95% CI)"},
+    {"label": "Majority class Gwet's AC1", "value": "0.693", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Majority class Gwet's AC1 95% CI", "value": "0.631–0.751", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Majority class Time", "value": "Negligible", "unit": "minutes per article", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Majority class", "column": "Time (mins/article)"},
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 16, "table_or_figure": "Table 3", "row": "Caption", "column": ""}
+   ],
+   "spans": [
+    {"text": "Majority class 0.712 (0.670–0.754) 0.780 (0.742–0.816) 0.693 (0.631–0.751) Negligible -", "pdf_page": 16},
+    {"text": "Both GPT-5 and Qwen-2.5 perform better than the majority class for all evaluation metrics.", "pdf_page": 15}
+   ], "multi_page": true, "confidence": "high", "notes": "Table 3 spans pages 15 and 16."},
+  {"id": "F4", "tier": "primary", "tier_reason": "Directly evaluates GPT-5 using expert-annotated relevant text snippets as stated in Q4, establishing an upper bound isolating retrieval errors.", "answers_QUE": ["Q2", "Q4"], "supports": [], "section": "Results", "statement": "When provided with expert-annotated relevant snippets as an upper bound across 119 questions, GPT-5 achieved a mean F1 of 0.893 (95% CI 0.872–0.913), accuracy of 0.912 (95% CI 0.893–0.930), and Gwet's AC1 of 0.877 (95% CI 0.849–0.902) in 1.89 minutes and $1.09 per article, exceeding default SPIRIT-CONSORT-TM retrieval by +7.1 pp F1, +6.0 pp accuracy, and +8.1 pp Gwet's AC1.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with expert-annotated snippets from SPIRIT-CONSORT-TM, hand-crafted CoT prompt, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM (compared against default SPIRIT-CONSORT-TM retrieval)", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Upper-bound oracle evidence retrieval setting",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.893", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.912", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.877", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "1.89", "unit": "minutes per article", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.09", "unit": "USD per article", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 15, "table_or_figure": "Table 3", "row": "Caption", "column": ""},
+    {"label": "Expert-snippets F1", "value": "0.893", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "F1 (95% CI)"},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "Expert-snippets F1 95% CI", "value": "0.872–0.913", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "F1 (95% CI)"},
+    {"label": "Expert-snippets Accuracy", "value": "0.912", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Accuracy (95% CI)"},
+    {"label": "Expert-snippets Accuracy 95% CI", "value": "0.893–0.930", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Accuracy (95% CI)"},
+    {"label": "Expert-snippets Gwet's AC1", "value": "0.877", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Expert-snippets Gwet's AC1 95% CI", "value": "0.849–0.902", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Expert-snippets Time", "value": "1.89", "unit": "minutes per article", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Time (mins/article)"},
+    {"label": "Expert-snippets Cost", "value": "1.09", "unit": "USD per article", "pdf_page": 17, "table_or_figure": "Table 5", "row": "Expert-annotated snippets", "column": "Cost ($/article)"},
+    {"label": "F1 gain over default retrieval", "value": "+7.1", "unit": "percentage points", "pdf_page": 16, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Accuracy gain over default retrieval", "value": "+6.0", "unit": "percentage points", "pdf_page": 16, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Gwet's AC1 gain over default retrieval", "value": "+8.1", "unit": "percentage points", "pdf_page": 16, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Expert-annotated snippets 0.893 (0.872–0.913) 0.912 (0.893–0.930) 0.877 (0.849–0.902) 1.89 1.09", "pdf_page": 17},
+    {"text": "Using these snippets, GPT-5 achieves 0.893 F1, 0.912 accuracy, 0.877 Gwet’s AC1, higher than the results obtained with the default retrieval method (SPIRIT-CONSORT-TM model) reported above (+7.1 pp in F1, +6.0 pp in accuracy, and +8.1 pp in Gwet’s AC1).", "pdf_page": 16}
+   ], "multi_page": true, "confidence": "high", "notes": "Prose summary on p. 16 and Table 5 on p. 17 agree exactly."},
+  {"id": "F5", "tier": "primary", "tier_reason": "Directly quantifies overall element-level reporting coverage across the 200 RCT articles in SPIRIT-CONSORT-ELM.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results", "statement": "Across the 200 articles in SPIRIT-CONSORT-ELM (19,500 potential questions), human annotators explicitly answered 9,892 questions (51%, averaging 49.46 per article), whereas 9,608 questions (49%, averaging 48.04 per article) had no relevant text or were not applicable.", "P": "200 RCT articles (100 protocol-results pairs) in SPIRIT-CONSORT-ELM across 19,500 potential element-level questions", "I": "Not reported", "R": "Human expert element-level annotation based on SPIRIT-CONSORT-TM item-level snippets", "D": "Presence of relevant text and element-level reporting completeness across SPIRIT 2013 and CONSORT 2010", "T": "SPIRIT-CONSORT-TM (2025); human annotation dates Not reported", "context": "Corpus-wide human annotation coverage",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total articles", "value": "200", "unit": "articles", "pdf_page": 2, "table_or_figure": "Abstract", "row": "", "column": ""},
+    {"label": "Total potential questions", "value": "19,500", "unit": "questions", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Human answered questions count", "value": "9,892", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Human answered questions", "column": "Total number of questions"},
+    {"label": "Human answered questions proportion", "value": "51", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Human answered questions", "column": "Total number of questions"},
+    {"label": "Human answered questions per article", "value": "49.46", "unit": "questions per article", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Human answered questions", "column": "Average number of questions per article"},
+    {"label": "No relevant text count", "value": "9,608", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "No relevant text", "column": "Total number of questions"},
+    {"label": "No relevant text proportion", "value": "49", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "No relevant text", "column": "Total number of questions"},
+    {"label": "No relevant text per article", "value": "48.04", "unit": "questions per article", "pdf_page": 14, "table_or_figure": "Table 2", "row": "No relevant text", "column": "Average number of questions per article"}
+   ],
+   "spans": [
+    {"text": "Human answered questions 9,892 (51%) 49.46", "pdf_page": 14},
+    {"text": "No relevant text 9,608 (49%) 48.04", "pdf_page": 14},
+    {"text": "Across the dataset, annotators explicitly responded to 9,892 questions out of 19,500 potential questions (51%) (Table 2).", "pdf_page": 14}
+   ], "multi_page": false, "confidence": "high", "notes": "Human annotation study without an AI index test."},
+  {"id": "F6", "tier": "secondary", "tier_reason": "Quantifies reliability of the human reference standard used to train and evaluate the automated pipeline.", "answers_QUE": [], "supports": ["F1", "F2", "F4", "F5"], "section": "Results", "statement": "Across 50 double-annotated articles (25 pairs), inter-annotator agreement between the two experts reached 86.5% overall percentage agreement and a mean Gwet's AC1 of 0.782 (SD 0.219; median 0.821, IQR 0.251), ranging from 1.00 on some questions to 0.33 on pre-specified vs. post hoc adjusted analyses, with individual annotators achieving mean Gwet's AC1 of 0.893 and 0.891 against reconciled annotations.", "P": "50 double-annotated RCT articles (25 protocol-results pairs) from SPIRIT-CONSORT-ELM across 119 questions", "I": "Not reported", "R": "Independent double annotation by two experts (XY and AWB) and reconciled consensus annotations", "D": "Inter-rater reliability of element-level SPIRIT/CONSORT reporting annotations", "T": "SPIRIT-CONSORT-TM (2025); human annotation dates Not reported", "context": "Double-annotated subset (25% of corpus)",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Overall percentage agreement", "value": "86.5", "unit": "%", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Mean Gwet's AC1 (inter-annotator)", "value": "0.782", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Median Gwet's AC1 (inter-annotator)", "value": "0.821", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Mean Gwet's AC1 vs reconciled (annotator 1)", "value": "0.893", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Mean Gwet's AC1 vs reconciled (annotator 2)", "value": "0.891", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Double-annotated articles", "value": "50", "unit": "articles", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Double-annotated pairs", "value": "25", "unit": "protocol-results pairs", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Overall percentage agreement", "value": "86.5", "unit": "%", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Mean Gwet's AC1", "value": "0.782", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Gwet's AC1 SD", "value": "0.219", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Median Gwet's AC1", "value": "0.821", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Gwet's AC1 IQR", "value": "0.251", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Highest question agreement", "value": "1.00", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Lowest question agreement", "value": "0.33", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Annotator 1 Gwet's AC1 vs reconciled", "value": "0.893", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Annotator 2 Gwet's AC1 vs reconciled", "value": "0.891", "unit": "none", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Inter-annotator agreement was assessed using 50 double-annotated articles (25 pairs). The overall percentage agreement was 86.5%, with a mean Gwet’s AC1 of 0.782 (SD=0.219) and a median of 0.821 (IQR=0.251).", "pdf_page": 15},
+    {"text": "The two annotators achieved perfect agreement (agreement = 1.00) on some questions, such as the example illustrated in the Box above.", "pdf_page": 15},
+    {"text": "The lowest agreement (agreement = 0.33) was observed on questions regarding whether adjusted analyses were pre-specified or conducted post hoc. When compared to the reconciled data, one annotator achieved a mean Gwet's AC1 of 0.893 and the other achieved 0.891.", "pdf_page": 15}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F7", "tier": "secondary", "tier_reason": "Breaks down primary GPT-5 performance by question format to show how question complexity affects accuracy and agreement.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "For the default GPT-5 pipeline across 119 questions, check-one questions yielded higher F1 (0.829, 95% CI 0.794–0.861) than check-all-that-apply questions (0.805, 95% CI 0.759–0.847), whereas check-all-that-apply questions had higher accuracy (0.908, 95% CI 0.885–0.930 vs. 0.829, 95% CI 0.794–0.861) and Gwet's AC1 (0.855, 95% CI 0.815–0.893 vs. 0.771, 95% CI 0.724–0.815).", "P": "Test split of 40 RCT articles (20 protocol-results pairs) grouped by question type across 119 questions", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM retrieval, hand-crafted CoT prompt, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness for check-one vs. check-all-that-apply questions", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Subgroup analysis by question format",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1 (Check-one)", "value": "0.829", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy (Check-one)", "value": "0.829", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1 (Check-one)", "value": "0.771", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 (Check-all-that-apply)", "value": "0.805", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy (Check-all-that-apply)", "value": "0.908", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1 (Check-all-that-apply)", "value": "0.855", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "Gwet's AC1 (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "Check-one F1", "value": "0.829", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "F1 (95% CI)"},
+    {"label": "Check-one F1 95% CI", "value": "0.794-0.861", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "F1 (95% CI)"},
+    {"label": "Check-one Accuracy", "value": "0.829", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "Accuracy (95% CI)"},
+    {"label": "Check-one Accuracy 95% CI", "value": "0.794-0.861", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "Accuracy (95% CI)"},
+    {"label": "Check-one Gwet's AC1", "value": "0.771", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Check-one Gwet's AC1 95% CI", "value": "0.724-0.815", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-one", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Check-all-that-apply F1", "value": "0.805", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "F1 (95% CI)"},
+    {"label": "Check-all-that-apply F1 95% CI", "value": "0.759-0.847", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "F1 (95% CI)"},
+    {"label": "Check-all-that-apply Accuracy", "value": "0.908", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "Accuracy (95% CI)"},
+    {"label": "Check-all-that-apply Accuracy 95% CI", "value": "0.885-0.930", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "Accuracy (95% CI)"},
+    {"label": "Check-all-that-apply Gwet's AC1", "value": "0.855", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Check-all-that-apply Gwet's AC1 95% CI", "value": "0.815-0.893", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Check-all-that-apply", "column": "Gwet's AC1 (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Check-one 0.829 (0.794-0.861) 0.829 (0.794-0.861) 0.771 (0.724-0.815)", "pdf_page": 16},
+    {"text": "Check-all-that-apply 0.805 (0.759-0.847) 0.908 (0.885-0.930) 0.855 (0.815-0.893)", "pdf_page": 16}
+   ], "multi_page": false, "confidence": "high", "notes": "Higher accuracy and Gwet's AC1 on check-all-that-apply reflect agreement on unselected options."},
+  {"id": "F8", "tier": "secondary", "tier_reason": "Breaks down primary GPT-5 performance by reporting guideline (SPIRIT vs. CONSORT) to reveal domain differences.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "For the default GPT-5 pipeline across 119 questions, performance was higher on SPIRIT-related questions (F1 0.840, 95% CI 0.813–0.865; accuracy 0.868, 95% CI 0.845–0.891; Gwet's AC1 0.819, 95% CI 0.786–0.852) than on CONSORT-related questions (F1 0.780, 95% CI 0.742–0.815; accuracy 0.808, 95% CI 0.771–0.842; Gwet's AC1 0.736, 95% CI 0.688–0.782).", "P": "Test split of 40 RCT articles (20 protocol-results pairs) grouped by applicable reporting guideline", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM retrieval, hand-crafted CoT prompt, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness for SPIRIT vs. CONSORT questions", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Subgroup analysis by reporting guideline",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1 (SPIRIT)", "value": "0.840", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy (SPIRIT)", "value": "0.868", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1 (SPIRIT)", "value": "0.819", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 (CONSORT)", "value": "0.780", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy (CONSORT)", "value": "0.808", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1 (CONSORT)", "value": "0.736", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "Gwet's AC1 (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 16, "table_or_figure": "Table 4", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "SPIRIT F1", "value": "0.840", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "F1 (95% CI)"},
+    {"label": "SPIRIT F1 95% CI", "value": "0.813-0.865", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "F1 (95% CI)"},
+    {"label": "SPIRIT Accuracy", "value": "0.868", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "Accuracy (95% CI)"},
+    {"label": "SPIRIT Accuracy 95% CI", "value": "0.845-0.891", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "Accuracy (95% CI)"},
+    {"label": "SPIRIT Gwet's AC1", "value": "0.819", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "SPIRIT Gwet's AC1 95% CI", "value": "0.786-0.852", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "SPIRIT", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "CONSORT F1", "value": "0.780", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "F1 (95% CI)"},
+    {"label": "CONSORT F1 95% CI", "value": "0.742-0.815", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "F1 (95% CI)"},
+    {"label": "CONSORT Accuracy", "value": "0.808", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "Accuracy (95% CI)"},
+    {"label": "CONSORT Accuracy 95% CI", "value": "0.771-0.842", "unit": "proportion", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "Accuracy (95% CI)"},
+    {"label": "CONSORT Gwet's AC1", "value": "0.736", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "CONSORT Gwet's AC1 95% CI", "value": "0.688-0.782", "unit": "none", "pdf_page": 16, "table_or_figure": "Table 4", "row": "CONSORT", "column": "Gwet's AC1 (95% CI)"}
+   ],
+   "spans": [
+    {"text": "SPIRIT 0.840 (0.813-0.865) 0.868 (0.845-0.891) 0.819 (0.786-0.852)", "pdf_page": 16},
+    {"text": "CONSORT 0.780 (0.742-0.815) 0.808 (0.771-0.842) 0.736 (0.688-0.782)", "pdf_page": 16}
+   ], "multi_page": false, "confidence": "high", "notes": "Prose mentions '(SPIRIT vs. CONSORT vs. both)', but Table 4 reports only SPIRIT and CONSORT rows."},
+  {"id": "F9", "tier": "secondary", "tier_reason": "Ablation study isolating the accuracy, speed, and cost impact of removing chain-of-thought reasoning from the primary GPT-5 pipeline.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "Removing chain-of-thought reasoning from the hand-crafted GPT-5 prompt across 119 questions slightly lowered performance to F1 0.812 (95% CI 0.783–0.839), accuracy 0.844 (95% CI 0.816–0.869), and Gwet's AC1 0.782 (95% CI 0.743–0.818), while cutting time to 0.44 minutes and cost to $0.41 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM retrieval, hand-crafted prompt without CoT, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM (compared against default CoT prompt)", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Prompting ablation without chain-of-thought reasoning",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.812", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.844", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.782", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "0.44", "unit": "minutes per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "0.41", "unit": "USD per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "No-CoT F1", "value": "0.812", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "F1 (95% CI)"},
+    {"label": "No-CoT F1 95% CI", "value": "0.783–0.839", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "F1 (95% CI)"},
+    {"label": "No-CoT Accuracy", "value": "0.844", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Accuracy (95% CI)"},
+    {"label": "No-CoT Accuracy 95% CI", "value": "0.816–0.869", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Accuracy (95% CI)"},
+    {"label": "No-CoT Gwet's AC1", "value": "0.782", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "No-CoT Gwet's AC1 95% CI", "value": "0.743–0.818", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "No-CoT Time", "value": "0.44", "unit": "minutes per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Time (mins/article)"},
+    {"label": "No-CoT Cost", "value": "0.41", "unit": "USD per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Hand-crafted prompt w/o CoT", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "Hand-crafted prompt w/o CoT 0.812 (0.783–0.839) 0.844 (0.816–0.869) 0.782 (0.743–0.818) 0.44 0.41", "pdf_page": 17}
+   ], "multi_page": false, "confidence": "high", "notes": "Text-table discrepancy: Results prose on p. 17 states removing CoT drops accuracy by -1.2 pp, whereas Table 6 values yield -0.8 pp (0.844 vs 0.852); F1 (-1.0 pp) and Gwet's AC1 (-1.4 pp) match."},
+  {"id": "F10", "tier": "secondary", "tier_reason": "Ablation study comparing LLM-generated prompts against the hand-crafted prompt template in the primary GPT-5 pipeline.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "Using an LLM-generated prompt template with CoT across 119 questions achieved a mean F1 of 0.814 (95% CI 0.787–0.84), accuracy of 0.844 (95% CI 0.817–0.869), and Gwet's AC1 of 0.788 (95% CI 0.751–0.822), taking 1.43 minutes and costing $1.46 per article, slightly below the hand-crafted prompt.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM retrieval, LLM-generated per-question prompt with CoT, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM (compared against hand-crafted prompt)", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Prompting ablation with automatically generated per-question prompts",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.814", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.844", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.788", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "1.43", "unit": "minutes per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.46", "unit": "USD per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 17, "table_or_figure": "Table 6", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "LLM-generated prompt F1", "value": "0.814", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "F1 (95% CI)"},
+    {"label": "LLM-generated prompt F1 95% CI", "value": "0.787–0.84", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "F1 (95% CI)"},
+    {"label": "LLM-generated prompt Accuracy", "value": "0.844", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Accuracy (95% CI)"},
+    {"label": "LLM-generated prompt Accuracy 95% CI", "value": "0.817–0.869", "unit": "proportion", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Accuracy (95% CI)"},
+    {"label": "LLM-generated prompt Gwet's AC1", "value": "0.788", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "LLM-generated prompt Gwet's AC1 95% CI", "value": "0.751–0.822", "unit": "none", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "LLM-generated prompt Time", "value": "1.43", "unit": "minutes per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Time (mins/article)"},
+    {"label": "LLM-generated prompt Cost", "value": "1.46", "unit": "USD per article", "pdf_page": 17, "table_or_figure": "Table 6", "row": "LLM-generated prompt", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "LLM-generated prompt 0.814 (0.787–0.84) 0.844 (0.817–0.869) 0.788 (0.751–0.822) 1.43 1.46", "pdf_page": 17}
+   ], "multi_page": false, "confidence": "high", "notes": "Text-table discrepancy: Results prose on p. 17 states hand-crafted outperforms LLM-generated by +1.0 pp F1, whereas Table 6 values yield +0.8 pp F1 (0.822 vs 0.814); accuracy (+0.8 pp) and Gwet's AC1 (+0.8 pp) match."},
+  {"id": "F11", "tier": "secondary", "tier_reason": "Evaluates sensitivity of the primary GPT-5 pipeline to adding one-shot randomly selected in-context examples.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "Adding one-shot randomly selected in-context examples to GPT-5 with SPIRIT-CONSORT-TM-identified snippets across 119 questions achieved F1 0.828 (95% CI 0.802–0.853), accuracy 0.857 (95% CI 0.832–0.88), and the highest Gwet's AC1 under automated retrieval at 0.805 (95% CI 0.771–0.836; +0.9 pp over zero-shot), in 1.67 minutes and $1.73 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM snippets, hand-crafted CoT prompt, one-shot random in-context examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM (compared against zero-shot default)", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "In-context learning ablation with automated retrieval",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.828", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + random selection", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.857", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + random selection", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.805", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + random selection", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "1.67", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + random selection", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.73", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + random selection", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "F1", "value": "0.828", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "F1 (95% CI)"},
+    {"label": "F1 95% CI", "value": "0.802–0.853", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "F1 (95% CI)"},
+    {"label": "Accuracy", "value": "0.857", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy 95% CI", "value": "0.832–0.88", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "Accuracy (95% CI)"},
+    {"label": "Gwet's AC1", "value": "0.805", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 95% CI", "value": "0.771–0.836", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 gain over zero-shot", "value": "+0.9", "unit": "percentage points", "pdf_page": 18, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Time", "value": "1.67", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "Time (mins/article)"},
+    {"label": "Cost", "value": "1.73", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (SPIRIT-CONSORT-TM snippets)", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "+ random selection 0.828 (0.802–0.853) 0.857 (0.832–0.88) 0.805 (0.771–0.836) 1.67 1.73", "pdf_page": 18}
+   ], "multi_page": false, "confidence": "high", "notes": "First four rows of Table 7 correspond to SPIRIT-CONSORT-TM-identified snippets."},
+  {"id": "F12", "tier": "secondary", "tier_reason": "Evaluates sensitivity of the primary GPT-5 pipeline to one-shot in-context examples selected via SPIRIT-CONSORT-TM encoder embeddings.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "Adding one-shot semantically similar examples selected with SPIRIT-CONSORT-TM embeddings to GPT-5 with automated retrieval across 119 questions achieved F1 0.826 (95% CI 0.800–0.851), accuracy 0.855 (95% CI 0.830–0.878), and Gwet's AC1 0.800 (95% CI 0.766–0.832), in 2.39 minutes and $1.94 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM snippets, hand-crafted CoT prompt, one-shot SPIRIT-CONSORT-TM semantic similarity examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "In-context learning ablation with encoder-based semantic similarity (512-token limit)",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.826", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.855", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.800", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "2.39", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.94", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "F1", "value": "0.826", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "F1 (95% CI)"},
+    {"label": "F1 95% CI", "value": "0.800–0.851", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "F1 (95% CI)"},
+    {"label": "Accuracy", "value": "0.855", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy 95% CI", "value": "0.830–0.878", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "Accuracy (95% CI)"},
+    {"label": "Gwet's AC1", "value": "0.800", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 95% CI", "value": "0.766–0.832", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Time", "value": "2.39", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "Time (mins/article)"},
+    {"label": "Cost", "value": "1.94", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [automated]", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "+ semantic similarity (SPIRIT-CONSORT-TM) 0.826 (0.800–0.851) 0.855 (0.830–0.878) 0.800 (0.766–0.832) 2.39 1.94", "pdf_page": 18}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F13", "tier": "secondary", "tier_reason": "Evaluates sensitivity of the primary GPT-5 pipeline to one-shot in-context examples selected via Qwen-8B-Embedding.", "answers_QUE": [], "supports": ["F1"], "section": "Results", "statement": "Adding one-shot semantically similar examples selected with Qwen-8B-Embedding to GPT-5 with automated retrieval across 119 questions yielded the highest F1 (0.830, 95% CI 0.804–0.854; +0.8 pp vs. zero-shot) and accuracy (0.858, 95% CI 0.834–0.881; +0.6 pp vs. zero-shot) with Gwet's AC1 of 0.801 (95% CI 0.765–0.834), but increased time to 6.49 minutes and cost to $1.86 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM snippets, hand-crafted CoT prompt, one-shot Qwen-8B-Embedding semantic similarity examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; Qwen-8B-Embedding (June 2025); SPIRIT-CONSORT-TM (2025)", "context": "In-context learning ablation with locally run decoder-based embeddings",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.830", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.858", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.801", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "6.49", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.86", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "SPIRIT-CONSORT-TM-identified snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "F1", "value": "0.830", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "F1 (95% CI)"},
+    {"label": "F1 95% CI", "value": "0.804–0.854", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "F1 (95% CI)"},
+    {"label": "F1 gain vs zero-shot", "value": "+0.8", "unit": "percentage points", "pdf_page": 17, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Accuracy", "value": "0.858", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy 95% CI", "value": "0.834–0.881", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy gain vs zero-shot", "value": "+0.6", "unit": "percentage points", "pdf_page": 17, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Gwet's AC1", "value": "0.801", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 95% CI", "value": "0.765–0.834", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Time", "value": "6.49", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "Time (mins/article)"},
+    {"label": "Cost", "value": "1.86", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [automated]", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "+ semantic similarity (Qwen-8B-Embedding) 0.830 (0.804–0.854) 0.858 (0.834–0.881) 0.801 (0.765–0.834) 6.49 1.86", "pdf_page": 18},
+    {"text": "With the default evidence retrieval method (SPIRIT-CONSORT-TM), selecting examples based on semantic similarity using the Qwen-8B embedding model yields the best F1 and accuracy (+0.8 pp and +0.6 pp, respectively, compared to the zero-shot setting)", "pdf_page": 17}
+   ], "multi_page": true, "confidence": "high", "notes": "Prose on p. 17, Table 7 on p. 18."},
+  {"id": "F14", "tier": "secondary", "tier_reason": "Evaluates one-shot random in-context examples in the upper-bound expert-snippet setting.", "answers_QUE": [], "supports": ["F4"], "section": "Results", "statement": "With expert-annotated snippets across 119 questions, adding one-shot randomly selected in-context examples to GPT-5 achieved F1 0.895 (95% CI 0.874–0.914), accuracy 0.914 (95% CI 0.896–0.931), and Gwet's AC1 0.879 (95% CI 0.851–0.904), in 2.10 minutes and $1.75 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with expert-annotated snippets, hand-crafted CoT prompt, one-shot random in-context examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "In-context learning ablation with expert-annotated snippets",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.895", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + random selection", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.914", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + random selection", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.879", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + random selection", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "2.10", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + random selection", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.75", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + random selection", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "F1", "value": "0.895", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "F1 (95% CI)"},
+    {"label": "F1 95% CI", "value": "0.874–0.914", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "F1 (95% CI)"},
+    {"label": "Accuracy", "value": "0.914", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy 95% CI", "value": "0.896–0.931", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "Accuracy (95% CI)"},
+    {"label": "Gwet's AC1", "value": "0.879", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 95% CI", "value": "0.851–0.904", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Time", "value": "2.10", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "Time (mins/article)"},
+    {"label": "Cost", "value": "1.75", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ random selection (Expert-annotated snippets)", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "+ random selection 0.895 (0.874–0.914) 0.914 (0.896–0.931) 0.879 (0.851–0.904) 2.10 1.75", "pdf_page": 18}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F15", "tier": "secondary", "tier_reason": "Evaluates one-shot semantic similarity (SPIRIT-CONSORT-TM) in-context examples in the upper-bound expert-snippet setting, achieving the highest overall scores.", "answers_QUE": [], "supports": ["F4"], "section": "Results", "statement": "With expert-annotated snippets across 119 questions, selecting one-shot semantically similar examples via SPIRIT-CONSORT-TM embeddings achieved the best overall performance with F1 0.903 (95% CI 0.884–0.921), accuracy 0.920 (95% CI 0.903–0.936), and Gwet's AC1 0.889 (95% CI 0.864–0.912), taking 2.44 minutes and costing $2.01 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with expert-annotated snippets, hand-crafted CoT prompt, one-shot SPIRIT-CONSORT-TM semantic similarity examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "In-context learning ablation with expert-annotated snippets",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.903", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.920", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.889", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "2.44", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "2.01", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (SPIRIT-CONSORT-TM)", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "F1", "value": "0.903", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "F1 (95% CI)"},
+    {"label": "F1 95% CI", "value": "0.884–0.921", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "F1 (95% CI)"},
+    {"label": "Accuracy", "value": "0.920", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy 95% CI", "value": "0.903–0.936", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "Accuracy (95% CI)"},
+    {"label": "Gwet's AC1", "value": "0.889", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 95% CI", "value": "0.864–0.912", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Time", "value": "2.44", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "Time (mins/article)"},
+    {"label": "Cost", "value": "2.01", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (SPIRIT-CONSORT-TM) [expert]", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "+ semantic similarity (SPIRIT-CONSORT-TM) 0.903 (0.884–0.921) 0.920 (0.903–0.936) 0.889 (0.864–0.912) 2.44 2.01", "pdf_page": 18}
+   ], "multi_page": false, "confidence": "high", "notes": "Text-table discrepancy: Results prose on p. 18 states +1.1 pp Gwet's AC1 relative to zero-shot, whereas Table 7 values yield +1.2 pp (0.889 vs 0.877); F1 (+1.0 pp) and accuracy (+0.8 pp) match."},
+  {"id": "F16", "tier": "secondary", "tier_reason": "Evaluates one-shot semantic similarity (Qwen-8B-Embedding) in-context examples in the upper-bound expert-snippet setting.", "answers_QUE": [], "supports": ["F4"], "section": "Results", "statement": "With expert-annotated snippets across 119 questions, adding one-shot semantically similar examples selected via Qwen-8B-Embedding achieved F1 0.898 (95% CI 0.879–0.917), accuracy 0.916 (95% CI 0.898–0.933), and Gwet's AC1 0.883 (95% CI 0.857–0.907), taking 6.93 minutes and costing $1.84 per article.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM across 119 element-level questions", "I": "GPT-5 (gpt-5-chat-latest) with expert-annotated snippets, hand-crafted CoT prompt, one-shot Qwen-8B-Embedding semantic similarity examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; Qwen-8B-Embedding (June 2025)", "context": "In-context learning ablation with expert-annotated snippets and locally run embeddings",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.898", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (Qwen-8B-Embedding)", "column": "F1 (95% CI)"},
+    {"outcome": "accuracy", "measure": "Accuracy", "value": "0.916", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Accuracy (95% CI)"},
+    {"outcome": "consistency", "measure": "Gwet's AC1", "value": "0.883", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Gwet's AC1 (95% CI)"},
+    {"outcome": "time", "measure": "Processing time", "value": "6.93", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Time (mins/article)"},
+    {"outcome": "cost", "measure": "API cost", "value": "1.84", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Expert-annotated snippets + semantic similarity (Qwen-8B-Embedding)", "column": "Cost ($/article)"}
+   ],
+   "numbers": [
+    {"label": "Number of questions", "value": "119", "unit": "questions", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Caption", "column": ""},
+    {"label": "Confidence level", "value": "95", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 7", "row": "Header", "column": "F1 (95% CI)"},
+    {"label": "F1", "value": "0.898", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "F1 (95% CI)"},
+    {"label": "F1 95% CI", "value": "0.879–0.917", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "F1 (95% CI)"},
+    {"label": "Accuracy", "value": "0.916", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "Accuracy (95% CI)"},
+    {"label": "Accuracy 95% CI", "value": "0.898–0.933", "unit": "proportion", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "Accuracy (95% CI)"},
+    {"label": "Gwet's AC1", "value": "0.883", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Gwet's AC1 95% CI", "value": "0.857–0.907", "unit": "none", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "Gwet's AC1 (95% CI)"},
+    {"label": "Time", "value": "6.93", "unit": "minutes per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "Time (mins/article)"},
+    {"label": "Cost", "value": "1.84", "unit": "USD per article", "pdf_page": 18, "table_or_figure": "Table 7", "row": "+ semantic similarity (Qwen-8B-Embedding) [expert]", "column": "Cost ($/article)"}
+   ],
+   "spans": [
+    {"text": "+ semantic similarity (Qwen-8B-Embedding) 0.898 (0.879–0.917) 0.916 (0.898–0.933) 0.883 (0.857–0.907) 6.93 1.84", "pdf_page": 18}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F17", "tier": "secondary", "tier_reason": "Reports sensitivity to increasing the number of in-context examples beyond one-shot.", "answers_QUE": [], "supports": ["F11", "F12", "F13", "F14", "F15", "F16"], "section": "Discussion", "statement": "Using more in-context examples (3-shot and 5-shot) degraded overall LLM performance compared with fewer examples (numerical results not shown).", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM", "I": "GPT-5 with 3-shot and 5-shot in-context examples", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness across SPIRIT 2013 and CONSORT 2010 checklist items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest", "context": "Few-shot sensitivity analysis (results not shown)",
+   "metrics": [],
+   "numbers": [
+    {"label": "3-shot count", "value": "3", "unit": "examples", "pdf_page": 23, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "5-shot count", "value": "5", "unit": "examples", "pdf_page": 23, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "At the same time, using more in-context examples (3-shot and 5-shot) degraded the performance overall (results not shown).", "pdf_page": 23}
+   ], "multi_page": false, "confidence": "medium", "notes": "Exact metrics for 3-shot and 5-shot runs are not reported."},
+  {"id": "F18", "tier": "secondary", "tier_reason": "Contextualizes the aggregate GPT-5 vs. Qwen-2.5 comparison at the individual question level.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Discussion", "statement": "At the individual question level across the 119 questions, Qwen-2.5 outperformed GPT-5 on 23 questions and achieved the same performance on 39 questions.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) evaluated across 119 element-level questions", "I": "Qwen-2.5 (qwen2.5-72b-instruct) vs. GPT-5 (gpt-5-chat-latest) default pipelines", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Question-level relative performance across element-level reporting items", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest and qwen2.5-72b-instruct", "context": "Per-question win/tie comparison",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total questions", "value": "119", "unit": "questions", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Questions where Qwen-2.5 outperforms GPT-5", "value": "23", "unit": "questions", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Questions with tied performance", "value": "39", "unit": "questions", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "It is worth noting that while Qwen-2.5 underperforms GPT-5 overall, it outperforms GPT-5 on 23 of the 119 questions and achieves the same performance on 39 questions.", "pdf_page": 19}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F19", "tier": "secondary", "tier_reason": "Explains the guideline performance gap by comparing exclusively SPIRIT-specific vs. CONSORT-specific questions and their snippet lengths.", "answers_QUE": [], "supports": ["F1", "F8"], "section": "Discussion", "statement": "The performance gap for GPT-5 widened between SPIRIT-specific questions (F1 0.884) and CONSORT-specific questions (F1 0.750), corresponding to shorter average text snippets for SPIRIT-specific questions (~68 tokens) than CONSORT-specific questions (~195 tokens, of which 10 of 24 concern results).", "P": "SPIRIT-specific vs. CONSORT-specific question subsets on the 40-article test split", "I": "GPT-5 (gpt-5-chat-latest) with SPIRIT-CONSORT-TM retrieval, hand-crafted CoT prompt, zero-shot", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level reporting completeness on guideline-specific questions", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Guideline-exclusive question subsets",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1 (SPIRIT-specific)", "value": "0.884", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"outcome": "accuracy", "measure": "F1 (CONSORT-specific)", "value": "0.750", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "SPIRIT-specific F1", "value": "0.884", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "CONSORT-specific F1", "value": "0.750", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Average snippet length (SPIRIT-specific)", "value": "68", "unit": "tokens", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Average snippet length (CONSORT-specific)", "value": "195", "unit": "tokens", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "CONSORT-specific results questions", "value": "10", "unit": "questions", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Total CONSORT-specific questions", "value": "24", "unit": "questions", "pdf_page": 20, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "The performance gap was larger between SPIRIT-specific and CONSORT-specific questions (F1: 0.884 vs. 0.750).", "pdf_page": 20},
+    {"text": "One possible explanation is that CONSORT-specific questions often require assessing nuanced interpretations of trial results (10 of the 24 CONSORT-specific questions concern results)", "pdf_page": 20},
+    {"text": "the average snippet length was approximately 68 tokens for SPIRIT-specific questions, compared with approximately 195 tokens for CONSORT-specific questions.", "pdf_page": 20}
+   ], "multi_page": false, "confidence": "high", "notes": "Note that Table 2 lists 28 results-only questions whereas Discussion p. 20 refers to 24 CONSORT-specific questions (since some CONSORT questions apply to protocols and vice versa)."},
+  {"id": "F20", "tier": "secondary", "tier_reason": "Exploratory evaluation testing whether the default automated pipeline can act as a second assessor against reconciled human annotations.", "answers_QUE": [], "supports": ["F1"], "section": "Discussion", "statement": "In an exploratory analysis on 6 double-annotated test articles (3 pairs), the automated GPT-5 pipeline using SPIRIT-CONSORT-TM snippets achieved 80.2% agreement and a mean Gwet's AC1 of 0.684 with reconciled annotations, below inter-annotator agreement of 0.841 on the same subset.", "P": "6 double-annotated RCT articles (3 protocol-results pairs) in the SPIRIT-CONSORT-ELM test split", "I": "GPT-5 (gpt-5-chat-latest) with automatically identified SPIRIT-CONSORT-TM snippets", "R": "Reconciled double-annotated human consensus (and inter-annotator agreement on the same 6 articles)", "D": "Suitability of automated pipeline as a second assessor for element-level reporting", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest; SPIRIT-CONSORT-TM (2025)", "context": "Exploratory second-assessor analysis with automated snippets",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Percent agreement vs reconciled", "value": "80.2", "unit": "%", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Mean Gwet's AC1 vs reconciled", "value": "0.684", "unit": "none", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Inter-annotator agreement on subset", "value": "0.841", "unit": "none", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Subset articles", "value": "6", "unit": "articles", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Subset pairs", "value": "3", "unit": "protocol-results pairs", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Agreement with reconciled annotations", "value": "80.2", "unit": "%", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Mean Gwet's AC1 vs reconciled", "value": "0.684", "unit": "none", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Inter-annotator agreement on subset", "value": "0.841", "unit": "none", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "The evaluation was based on six articles (three pairs) in the test set that had been independently annotated by two annotators and for which reconciled annotations were available.", "pdf_page": 21},
+    {"text": "On this subset, the automated approach achieved 80.2% agreement with the reconciled annotations and a mean Gwet’s AC1 of 0.684.", "pdf_page": 21},
+    {"text": "Although still below inter-annotator agreement on this set (0.841), these results suggest that, with some refinement, the automated approach could effectively support semi-automated assessment workflows.", "pdf_page": 22}
+   ], "multi_page": true, "confidence": "high", "notes": "Text does not explicitly specify whether 0.841 is Gwet's AC1 or percentage agreement, though it immediately follows Gwet's AC1 of 0.763."},
+  {"id": "F21", "tier": "secondary", "tier_reason": "Exploratory evaluation isolating retrieval errors in the second-assessor analysis by supplying expert-annotated snippets.", "answers_QUE": [], "supports": ["F4", "F20"], "section": "Discussion", "statement": "On the same 6 double-annotated test articles, providing expert-annotated sentences instead of automated snippets increased GPT-5 agreement with reconciled annotations to 85.3% and mean Gwet's AC1 to 0.763 (versus 0.841 inter-annotator agreement).", "P": "6 double-annotated RCT articles (3 protocol-results pairs) in the SPIRIT-CONSORT-ELM test split", "I": "GPT-5 (gpt-5-chat-latest) provided with expert-annotated sentences", "R": "Reconciled double-annotated human consensus (and inter-annotator agreement on the same 6 articles)", "D": "Suitability of LLM as a second assessor without retrieval errors", "T": "Experiments run Feb 3–20, 2026; gpt-5-chat-latest", "context": "Exploratory second-assessor analysis with expert snippets",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Percent agreement vs reconciled", "value": "85.3", "unit": "%", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"outcome": "consistency", "measure": "Mean Gwet's AC1 vs reconciled", "value": "0.763", "unit": "none", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Subset articles", "value": "6", "unit": "articles", "pdf_page": 21, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Agreement with reconciled annotations", "value": "85.3", "unit": "%", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Mean Gwet's AC1 vs reconciled", "value": "0.763", "unit": "none", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Inter-annotator agreement on subset", "value": "0.841", "unit": "none", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "When expert-annotated sentences were provided to the model instead, agreement increased to 85.3% with a mean Gwet’s AC1 or 0.763.", "pdf_page": 22}
+   ], "multi_page": true, "confidence": "high", "notes": "Verbatim text contains typo 'AC1 or 0.763' meaning 'AC1 of 0.763'."},
+  {"id": "F22", "tier": "secondary", "tier_reason": "Tests an alternative end-to-end full-text LLM prompting strategy without specialized retrieval to justify the two-step pipeline.", "answers_QUE": [], "supports": ["F1", "F4"], "section": "Discussion", "statement": "On a small subset of 5 article pairs and 10 questions, prompting the LLM to process full article text directly without specialized retrieval achieved an F1 score of 0.476, markedly worse than the default SPIRIT-CONSORT-TM retrieval pipeline while incurring substantially higher cost.", "P": "Subset of 5 RCT article pairs (10 articles) and 10 element-level questions", "I": "LLM prompted to directly process full article text without separate retrieval", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness from full text", "T": "Experiments run Feb 3–20, 2026; exact LLM version for subset Not reported", "context": "Pilot ablation of full-text prompting",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.476", "unit": "proportion", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Subset pairs", "value": "5", "unit": "article pairs", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Subset questions", "value": "10", "unit": "questions", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Full-text F1", "value": "0.476", "unit": "proportion", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "These experiments were conducted on a small subset (5 article pairs and 10 questions). Both approaches performed markedly worse than the default retrieval method: the full-text approach achieved an F1 score of 0.476, while prompting the LLM to identify relevant text first improved the F1 score to 0.591.", "pdf_page": 22}
+   ], "multi_page": false, "confidence": "high", "notes": "Exact LLM model name (presumably GPT-5) and exact cost are not stated for this pilot experiment."},
+  {"id": "F23", "tier": "secondary", "tier_reason": "Tests an alternative two-step LLM-only retrieval-then-answering strategy against task-specific PubMedBERT retrieval.", "answers_QUE": [], "supports": ["F1", "F4"], "section": "Discussion", "statement": "On the same subset of 5 article pairs and 10 questions, prompting the LLM to first identify relevant text and then answer each question achieved an F1 score of 0.591, improving over direct full-text prompting but still markedly worse than task-specific SPIRIT-CONSORT-TM retrieval.", "P": "Subset of 5 RCT article pairs (10 articles) and 10 element-level questions", "I": "Two-step LLM prompting (first extract relevant text, then answer element-level question)", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Element-level RCT reporting completeness via LLM-based evidence retrieval", "T": "Experiments run Feb 3–20, 2026; exact LLM version for subset Not reported", "context": "Pilot ablation of LLM-based evidence retrieval",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "0.591", "unit": "proportion", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "Subset pairs", "value": "5", "unit": "article pairs", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Subset questions", "value": "10", "unit": "questions", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Two-step LLM retrieval F1", "value": "0.591", "unit": "proportion", "pdf_page": 22, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "while prompting the LLM to identify relevant text first improved the F1 score to 0.591. As these approaches yielded lower performance while incurring substantially higher cost, we did not extend them to the full test set.", "pdf_page": 22}
+   ], "multi_page": false, "confidence": "high", "notes": "Exact LLM model name and exact cost are not stated for this pilot experiment."},
+  {"id": "F24", "tier": "secondary", "tier_reason": "Qualitative error analysis identifying key failure modes of the automated LLM pipeline.", "answers_QUE": [], "supports": ["F1"], "section": "Discussion", "statement": "Qualitative error analysis showed that LLMs perform well on explicit element-presence questions but struggle with deeper contextual reasoning (such as mistaking non-effect-size standard errors or confidence intervals for effect-size precision) and suffer cascading errors on conditional questions when preceding dependency questions are answered incorrectly.", "P": "Test split of 40 RCT articles (20 protocol-results pairs) from SPIRIT-CONSORT-TM", "I": "Automated LLM element-level assessment pipeline (GPT-5 with SPIRIT-CONSORT-TM retrieval)", "R": "Expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Failure modes in element-level RCT reporting assessment", "T": "Experiments run Feb 3–20, 2026", "context": "Qualitative error analysis",
+   "metrics": [],
+   "numbers": [],
+   "spans": [
+    {"text": "On the other hand, models struggle with questions that require deeper contextual reasoning over the retrieved relevant text snippet.", "pdf_page": 23},
+    {"text": "We also observed a number of error cases where conditional questions are affected by incorrect responses to the questions that they depend on.", "pdf_page": 23}
+   ], "multi_page": true, "confidence": "high", "notes": "Error analysis continues onto page 24 with the adjusted-analyses conditional example."},
+  {"id": "F25", "tier": "secondary", "tier_reason": "Provides a practical API cost comparison for deploying open-weight Qwen-2.5 via a commercial API versus GPT-5.", "answers_QUE": [], "supports": ["F1", "F2"], "section": "Discussion", "statement": "For individual articles, API-based inference costs approximately $1.45 per article for GPT-5 compared with $0.45 per article for Qwen-2.5 via the Together AI API.", "P": "Single RCT article assessed across 119 element-level questions", "I": "GPT-5 via OpenAI API vs. Qwen-2.5 via Together AI API", "R": "Direct per-article API pricing comparison", "D": "Practical API cost of element-level RCT reporting assessment", "T": "February–June 2026 pricing (experiments Feb 3–20, 2026)", "context": "API deployment cost estimate",
+   "metrics": [
+    {"outcome": "cost", "measure": "API cost (GPT-5)", "value": "1.45", "unit": "USD per article", "pdf_page": 24, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"outcome": "cost", "measure": "API cost (Qwen-2.5 via Together AI)", "value": "0.45", "unit": "USD per article", "pdf_page": 24, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "numbers": [
+    {"label": "GPT-5 API cost", "value": "1.45", "unit": "USD per article", "pdf_page": 24, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Qwen-2.5 Together AI API cost", "value": "0.45", "unit": "USD per article", "pdf_page": 24, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "For individual articles, API-based use is relatively inexpensive ($1.45 for GPT-5 vs. $0.45 for Qwen-2.5 via the Together AI API; https://wwww.together.ai).", "pdf_page": 24}
+   ], "multi_page": false, "confidence": "high", "notes": "Verbatim text contains typo 'https://wwww.together.ai'."},
+  {"id": "F26", "tier": "tertiary", "tier_reason": "Descriptive statistics of the 119 questions comprising the SPIRIT-CONSORT-ELM framework.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Of the 119 SPIRIT-CONSORT-ELM questions, 85 (71%) are check-one (avg 1 option selected), 34 (29%) are check-all-that-apply (avg 1.63, SD 0.95), 2 are multi-element, and 26 are conditional; in Table 2, 95 (80%) associate with SPIRIT (avg 1.20, SD 0.63) and 71 (60%) with CONSORT (avg 1.22, SD 0.66), while 15 (13%) apply to protocols only (avg 1.00, SD 0.02), 28 (24%) to results only (avg 1.07, SD 0.31), and 76 (64%) to both (avg 1.26, SD 0.70).", "P": "119 element-level questions derived from 83 SPIRIT 2013 and CONSORT 2010 checklist items", "I": "Not reported", "R": "Expert-designed SPIRIT-CONSORT-ELM framework", "D": "Structural composition of element-level reporting questions", "T": "SPIRIT 2013 and CONSORT 2010; SPIRIT-CONSORT-TM (2025)", "context": "Dataset descriptive statistics",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total questions", "value": "119", "unit": "questions", "pdf_page": 13, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Check-one questions", "value": "85", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-one", "column": "Number of questions"},
+    {"label": "Check-one proportion", "value": "71", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-one", "column": "Number of questions"},
+    {"label": "Check-one avg options", "value": "1", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-one", "column": "Average number of selected options (SD)"},
+    {"label": "Check-all-that-apply questions", "value": "34", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-all-that-apply", "column": "Number of questions"},
+    {"label": "Check-all-that-apply proportion", "value": "29", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-all-that-apply", "column": "Number of questions"},
+    {"label": "Check-all-that-apply avg options", "value": "1.63", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-all-that-apply", "column": "Average number of selected options (SD)"},
+    {"label": "Check-all-that-apply SD", "value": "0.95", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Check-all-that-apply", "column": "Average number of selected options (SD)"},
+    {"label": "Multi-element questions", "value": "2", "unit": "questions", "pdf_page": 13, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Conditional questions", "value": "26", "unit": "questions", "pdf_page": 13, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "SPIRIT questions (Table 2)", "value": "95", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "SPIRIT", "column": "Number of questions"},
+    {"label": "SPIRIT proportion (Table 2)", "value": "80", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "SPIRIT", "column": "Number of questions"},
+    {"label": "SPIRIT avg options", "value": "1.20", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "SPIRIT", "column": "Average number of selected options (SD)"},
+    {"label": "SPIRIT SD", "value": "0.63", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "SPIRIT", "column": "Average number of selected options (SD)"},
+    {"label": "CONSORT questions (Table 2)", "value": "71", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "CONSORT", "column": "Number of questions"},
+    {"label": "CONSORT proportion (Table 2)", "value": "60", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "CONSORT", "column": "Number of questions"},
+    {"label": "CONSORT avg options", "value": "1.22", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "CONSORT", "column": "Average number of selected options (SD)"},
+    {"label": "CONSORT SD", "value": "0.66", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "CONSORT", "column": "Average number of selected options (SD)"},
+    {"label": "Protocol-only questions", "value": "15", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Protocol-only", "column": "Number of questions"},
+    {"label": "Protocol-only proportion", "value": "13", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Protocol-only", "column": "Number of questions"},
+    {"label": "Protocol-only avg options", "value": "1.00", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Protocol-only", "column": "Average number of selected options (SD)"},
+    {"label": "Protocol-only SD", "value": "0.02", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Protocol-only", "column": "Average number of selected options (SD)"},
+    {"label": "Results-only questions", "value": "28", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Results-only", "column": "Number of questions"},
+    {"label": "Results-only proportion", "value": "24", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Results-only", "column": "Number of questions"},
+    {"label": "Results-only avg options", "value": "1.07", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Results-only", "column": "Average number of selected options (SD)"},
+    {"label": "Results-only SD", "value": "0.31", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Results-only", "column": "Average number of selected options (SD)"},
+    {"label": "Both report types questions", "value": "76", "unit": "questions", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Both", "column": "Number of questions"},
+    {"label": "Both report types proportion", "value": "64", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Both", "column": "Number of questions"},
+    {"label": "Both report types avg options", "value": "1.26", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Both", "column": "Average number of selected options (SD)"},
+    {"label": "Both report types SD", "value": "0.70", "unit": "options", "pdf_page": 14, "table_or_figure": "Table 2", "row": "Both", "column": "Average number of selected options (SD)"}
+   ],
+   "spans": [
+    {"text": "Of 119 questions, 85 (71%) are “check-one”and 34 (29%) are “check-all-that-apply” questions.", "pdf_page": 13},
+    {"text": "SPIRIT 95 (80%) 1.20 (0.63)", "pdf_page": 14},
+    {"text": "CONSORT 71 (60%) 1.22 (0.66)", "pdf_page": 14},
+    {"text": "Protocol-only 15 (13%) 1.00 (0.02)", "pdf_page": 14},
+    {"text": "Results-only 28 (24%) 1.07 (0.31)", "pdf_page": 14},
+    {"text": "Both 76 (64%) 1.26 (0.70)", "pdf_page": 14}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-table discrepancy: Results prose on p. 13 states 89 questions are associated with SPIRIT and 63 with CONSORT (and 91 apply to protocols, 104 to results), whereas Table 2 on p. 14 reports 95 (80%) for SPIRIT and 71 (60%) for CONSORT."},
+  {"id": "F27", "tier": "tertiary", "tier_reason": "Illustrative descriptive examples of skewed item-level reporting prevalence across the 200 annotated articles.", "answers_QUE": [], "supports": [], "section": "Results", "statement": "Responses across the 200 articles were highly skewed: only participant inclusion criteria appeared in all 200 articles, early trial stopping applied to 13% of results publications (87% automatically coded 'No text to assess'), code sharing/access was reported in 7 articles (3.5%, 96.5% 'Not reported'), informed consent form appendix was 'No' in 198 articles (99%), and ethics approval source was 'Yes' in 194 articles (97%).", "P": "200 RCT articles (100 protocol-results pairs) in SPIRIT-CONSORT-ELM", "I": "Not reported", "R": "Human expert element-level annotations in SPIRIT-CONSORT-ELM", "D": "Distribution and skew of reporting completeness across specific checklist elements", "T": "SPIRIT-CONSORT-TM (2025); human annotation dates Not reported", "context": "Corpus-level label skew examples",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total articles", "value": "200", "unit": "articles", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Early trial stopping applicable results publications", "value": "13", "unit": "%", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Early trial stopping automatic 'No text to assess'", "value": "87", "unit": "%", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Articles reporting code sharing/access", "value": "7", "unit": "articles", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Proportion reporting code sharing/access", "value": "3.5", "unit": "%", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Code sharing/access automatically 'Not reported'", "value": "96.5", "unit": "%", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Articles answering 'No' to informed consent appendix", "value": "198", "unit": "articles", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Proportion answering 'No' to informed consent appendix", "value": "99", "unit": "%", "pdf_page": 14, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Articles answering 'Yes' to ethics approval source", "value": "194", "unit": "articles", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""},
+    {"label": "Proportion answering 'Yes' to ethics approval source", "value": "97", "unit": "%", "pdf_page": 15, "table_or_figure": "Results text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "In the most extreme case, only seven articles (3.5%) reported code sharing and access, resulting in 96.5% of articles being automatically coded as “Not reported”. Overall, only the item “participant inclusion criteria” was reported in all 200 articles.", "pdf_page": 14},
+    {"text": "For example, for the question that asked whether an informed consent form was included as appendix, “No” response was selected for 198 articles (99%).", "pdf_page": 14},
+    {"text": "In contrast, for the question assessing whether the manuscript specified where ethics approval has been obtained, or plans to seek such approval, “Yes” was selected for 194 articles (97%).", "pdf_page": 15}
+   ], "multi_page": true, "confidence": "high", "notes": "Prose spans pages 14 and 15."},
+  {"id": "F28", "tier": "tertiary", "tier_reason": "Side mapping comparing the SPIRIT 2013/CONSORT 2010-based question set against the newly released 2025 guidelines.", "answers_QUE": [], "supports": [], "section": "Discussion", "statement": "Mapping the 119 SPIRIT-CONSORT-ELM questions to updated 2025 checklists showed that 19 of 37 SPIRIT 2025 items were fully represented and 18 partially represented, while 12 of 28 CONSORT 2025 items were fully addressed and 16 partially addressed.", "P": "119 questions in SPIRIT-CONSORT-ELM mapped against SPIRIT 2025 (37 items) and CONSORT 2025 (28 items)", "I": "Not reported", "R": "SPIRIT 2025 and CONSORT 2025 checklists", "D": "Framework coverage of updated 2025 RCT reporting guidelines", "T": "SPIRIT 2025 and CONSORT 2025 guidelines (published 2025)", "context": "Guideline version alignment check",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total framework questions", "value": "119", "unit": "questions", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "SPIRIT 2025 items fully represented", "value": "19", "unit": "checklist items", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Total SPIRIT 2025 items", "value": "37", "unit": "checklist items", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "SPIRIT 2025 items partially represented", "value": "18", "unit": "checklist items", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "CONSORT 2025 items fully addressed", "value": "12", "unit": "checklist items", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "Total CONSORT 2025 items", "value": "28", "unit": "checklist items", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""},
+    {"label": "CONSORT 2025 items partially addressed", "value": "16", "unit": "checklist items", "pdf_page": 19, "table_or_figure": "Discussion text", "row": "", "column": ""}
+   ],
+   "spans": [
+    {"text": "Comparison of our framework with these updated checklists showed that that 19 of 37 checklist items were fully represented and 18 were partially represented across 119 questions. For CONSORT 2025, 12 of 28 items were fully addressed and 16 were partially addressed.", "pdf_page": 19}
+   ], "multi_page": false, "confidence": "high", "notes": "Verbatim text contains duplicated 'that that'; the first sentence refers to SPIRIT 2025 based on the 37-item count and preceding sentence."}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Limitations", "text": "Despite containing 19,500 element-level judgments, the corpus is based on a relatively modest number of articles (200 total, 40 test), which may limit diversity of reporting patterns.", "applies_to": ["F1", "F2", "F4", "F5"], "span": {"text": "First, although the corpus contains 19,500 element-level judgments, it is based on a relatively modest number of articles, which may limit the diversity of reporting patterns represented in the dataset.", "pdf_page": 24}},
+  {"id": "V2", "section": "Limitations", "text": "The best-performing automated end-to-end model achieved an F1 score of 0.822, which may not yet be high enough for reliable real-world adoption.", "applies_to": ["F1", "F2"], "span": {"text": "Second, the best-performing model achieved an overall F1 score of 0.822. Although this performance is encouraging, higher performance may be necessary for reliable real-world adoption.", "pdf_page": 24}},
+  {"id": "V3", "section": "Limitations", "text": "Computational cost and inference time can be substantial because 119 questions must be answered per article, and local open-weight models like Qwen-2.5 require significant GPU resources.", "applies_to": ["F1", "F2", "F13", "F16"], "span": {"text": "Third, the computational cost might be substantial in practice, as 119 questions must be answered for a single article. Although we find that an open-weight model (Qwen-2.5) achieves performance comparable to the proprietary model (GPT-5), it still requires significant GPU resources and relatively long inference times with limited computational resources.", "pdf_page": 24}},
+  {"id": "V4", "section": "Limitations", "text": "The framework is based on SPIRIT 2013 and CONSORT 2010 rather than the updated 2025 guidelines, so additional questions are needed for full alignment.", "applies_to": ["F1", "F2", "F5", "F28"], "span": {"text": "Finally, the current framework is based on the SPIRIT 2013 and CONSORT 2010 reporting guidelines. While our framework covers most items in these updated checklists, a small number of additional questions would need to be incorporated to fully align with the updated guidelines.", "pdf_page": 24}},
+  {"id": "V5", "section": "Discussion", "text": "Human annotators used pre-extracted text snippets, which lacked sufficient context in a small number of cases requiring full-text inspection; inter-annotator agreement (0.782 Gwet's AC1) also leaves room to improve guidelines, and 150 of 200 articles were single-annotated.", "applies_to": ["F5", "F6"], "span": {"text": "Providing text snippets substantially accelerated the annotation process; however, there were a small number of cases in which the provided text did not provide sufficient context and the annotators needed to examine the full text to answer the questions.", "pdf_page": 19}},
+  {"id": "V6", "section": "Discussion", "text": "The current automated approach does not process information presented in figures and tables, which particularly affects CONSORT-specific results questions.", "applies_to": ["F1", "F8", "F19"], "span": {"text": "One possible explanation is that CONSORT-specific questions often require assessing nuanced interpretations of trial results (10 of the 24 CONSORT-specific questions concern results) which are typically diffuse and lengthy in publications and might be presented in figures and tables that the current approach does not address.", "pdf_page": 20}},
+  {"id": "V7", "section": "Discussion", "text": "CoT reasoning increased response time more than fivefold and cost more than threefold for only +1.0 pp F1, and semantic-similarity one-shot examples increased time substantially for minor gains while 3-shot and 5-shot degraded performance.", "applies_to": ["F1", "F9", "F11", "F12", "F13", "F17"], "span": {"text": "Incorporating CoT reasoning into the prompt increased the response time by more than fivefold (0.44 vs. 2.35 minutes per article) and cost by more than threefold ($0.41 vs. $1.45 per article), while yielding a modest performance improvement (+1.0 pp). In this setting, the practical utility of CoT-style reasoning therefore appears limited.", "pdf_page": 20}},
+  {"id": "V8", "section": "Discussion", "text": "In the exploratory second-assessor comparison on 6 articles, the automated model used automatically retrieved snippets whereas humans used expert-annotated sentences, disadvantaging the model.", "applies_to": ["F20"], "span": {"text": "Because the model relies on automatically identified text snippets as input, whereas human annotators used expert-annotated sentences, this comparison somewhat disadvantages the model.", "pdf_page": 21}},
+  {"id": "V9", "section": "Results", "text": "Reported cost for locally run Qwen-2.5 reflects direct API cost only and excludes indirect infrastructure, server hosting, and electricity costs; API deployment also raises potential privacy concerns.", "applies_to": ["F2", "F25"], "span": {"text": "† Reflects direct API costs only; indirect infrastructure costs (e.g., server hosting) are not included.", "pdf_page": 16}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Discussion", "text": "SPIRIT-CONSORT-ELM is the first dataset and automated framework for assessing element-level reporting completeness in RCT publications, providing over 19,000 judgments as a fine-grained benchmark.", "answers_QUE": ["Q1", "Q3"], "supports": ["F5", "F6", "F26"], "span": {"text": "This study presents, to our knowledge, the first dataset and automated framework for assessing element-level reporting completeness in RCT publications. While relatively modest in size in terms of number of publications included, the corpus includes more than 19,000 judgments, providing sufficient scale for the development and evaluation of fine-grained assessment models.", "pdf_page": 18}},
+  {"id": "C2", "section": "Discussion", "text": "LLMs can answer fine-grained multiple-choice questions about RCT reporting with reasonable accuracy in zero-shot and one-shot settings, with GPT-5 and open-weight Qwen-2.5 achieving comparable performance.", "answers_QUE": ["Q2", "Q4"], "supports": ["F1", "F2", "F3", "F13", "F18"], "span": {"text": "Experiments show that LLMs can answer fine-grained, multiple-choice questions about RCT reporting with reasonable performance in both zero-shot (F1: 0.822) and one-shot settings (F1: 0.830). The higher-capacity GPT-5 model performs slightly better than the smaller Qwen-2.5 model, though the differences are modest and confidence intervals overlap.", "pdf_page": 19}},
+  {"id": "C3", "section": "Discussion", "text": "Task-specific sentence-level retrieval models offer clear advantages over general-purpose LLMs for evidence retrieval in fine-grained RCT reporting assessment, and improving retrieval quality can substantially boost overall performance.", "answers_QUE": ["Q2", "Q4"], "supports": ["F1", "F4", "F22", "F23"], "span": {"text": "This finding suggests that task-specific models offer clear advantages for evidence retrieval in fine-grained RCT reporting assessment, whereas general-purpose LLMs appear less capable of performing this step reliably.", "pdf_page": 22}},
+  {"id": "C4", "section": "Discussion", "text": "Chain-of-thought prompting improves transparency by showing how textual evidence leads to specific reporting judgments, despite limited accuracy gains.", "answers_QUE": ["Q2", "Q4"], "supports": ["F1", "F9"], "span": {"text": "Overall, these observations suggest that CoT prompting improves transparency by making explicit how textual evidence leads to specific reporting assessments, although its overall impact on performance appears limited, as mentioned above.", "pdf_page": 21}},
+  {"id": "C5", "section": "Discussion", "text": "With further refinement, the automated approach could effectively support semi-automated assessment workflows such as acting as a second assessor.", "answers_QUE": ["Q2", "Q4"], "supports": ["F20", "F21"], "span": {"text": "Although still below inter-annotator agreement on this set (0.841), these results suggest that, with some refinement, the automated approach could effectively support semi-automated assessment workflows.", "pdf_page": 22}},
+  {"id": "C6", "section": "Conclusions", "text": "Automating element-level reporting assessment is feasible and can provide actionable feedback for authors, precise screening for reviewers and editors, and higher-resolution data for meta-research, though further improvements are needed for practical use.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": ["F1", "F2", "F4", "F5", "F6"], "span": {"text": "LLM performance indicates that automating element-level reporting assessment is feasible, although further improvements may be needed to achieve higher reliability and practical use.", "pdf_page": 25}}
+ ],
+ "not_reported": [
+  "Publication years and clinical subfields of the 200 RCT articles in SPIRIT-CONSORT-TM",
+  "Exact dates when human element-level annotations were conducted in main text (REDCap form header in Supplement p. 30 shows instrument date 20240223 and print date 09-10-2024)",
+  "Exact GPT-5 snapshot release date corresponding to gpt-5-chat-latest during Feb 3–20, 2026",
+  "LLM decoding hyperparameters (temperature, top-p, max tokens, random seeds)",
+  "Exact numerical metrics for 3-shot and 5-shot in-context learning experiments (noted as results not shown)",
+  "Exact LLM model name, time, and cost for the 5-pair/10-question full-text and two-step LLM retrieval pilot experiments",
+  "Indirect server hosting and electricity costs for local Qwen-2.5 execution",
+  "Supplementary File Section A (prompt templates) and Section B (detailed per-question F1, accuracy, Gwet's AC1, sensitivity, specificity, PPV, and NPV) are referenced in the paper but are not included in the attached PDF (pages 30–53 contain only the REDCap rating instrument)"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": "not applicable",
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop refers to the other prompting styles collectively and does not name IO, IP, or FS.",
+      "reason": "The full quote confirms that ChatGPT often returned 'unknown' under CoT prompting, that those responses were scored as incorrect, and that this behavior was not observed with the other prompting styles."
+    }
+  ]
+}

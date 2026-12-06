@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 12,
+      "quote_start": "In total, we evaluate 59 Gemini 2.5 Pro-inserted",
+      "quote_end": "errors are judged to be valid scientific errors.",
+      "locator": "Results and Analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "We acknowledge that data leakage could still occur:",
+      "quote_end": "models were not post-trained on more recent data.",
+      "locator": "Benchmark Construction, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 17,
+      "quote_start": "Currently, the main FLAWS dataset consists only of",
+      "quote_end": "we encourage further expansion beyond computer science.",
+      "locator": "Limitations and Future Work",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "low-risk",
+      "page": 14,
+      "quote_start": "We estimate this value and its 95% confidence",
+      "quote_end": "via a bootstrap procedure with 1000 resamples.",
+      "locator": "Results and Analysis, Table 7",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "We release our code and benchmark dataset at https://github.com/xasayi/FLAWS.",
+      "quote_end": "We release our code and benchmark dataset at https://github.com/xasayi/FLAWS.",
+      "locator": "Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We evaluate five leading LLMs on our benchmark",
+      "quote_end": "in scientific papers, as shown in Table 1.",
+      "locator": "Introduction, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 31,
+      "quote_start": "To assess what evaluation metric best aligns with",
+      "quote_end": "papers that are not included in our benchmark.",
+      "locator": "Appendix C",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 31,
+      "quote_start": "We evaluate automated error identification against manual annotations",
+      "quote_end": "reported in Table 9 and Table 10.",
+      "locator": "Appendix C, Tables 9-11",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 14,
+      "quote_start": "We estimate this value and its 95% confidence",
+      "quote_end": "via a bootstrap procedure with 1000 resamples.",
+      "locator": "Results and Analysis, Table 7, Figure 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "To evaluate reliability more rigorously, we computed Krippendorff’s",
+      "quote_end": "of [0.62, 0.80], indicating substantial inter-annotator agreement.",
+      "locator": "Results and Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "We acknowledge that data leakage could still occur:",
+      "quote_end": "models were not post-trained on more recent data.",
+      "locator": "Benchmark Construction, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 6,
+      "quote_start": "Using the OpenReview API, we retrieved metadata of",
+      "quote_end": "arXiv on October 9, 2025, obtaining 623 papers.",
+      "locator": "Benchmark Construction",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 14,
+      "quote_start": "Table 6 shows the learned coefficients parameterizing the",
+      "quote_end": "bands representing the model’s 95% confidence interval.",
+      "locator": "Results and Analysis, Table 6, Figure 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 17,
+      "quote_start": "Current frontier LLMs have an accuracy of no",
+      "quote_end": "limitations and future directions to build on this work.",
+      "locator": "Limitations and Future Work",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "In this work, we introduce Fault Localization Across",
+      "quote_end": "errors that undermine key claims in research papers.",
+      "locator": "Abstract",
+      "confidence": "high"
+    }
+  ]
+}
+```

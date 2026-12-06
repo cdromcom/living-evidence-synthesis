@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F25",
+  "numbers": [
+    {
+      "number": "10",
+      "found_in": "numbers_list",
+      "where": "Paraphrased papers tested: 10 (text, printed page 11); also in finding P"
+    },
+    {
+      "number": "1",
+      "found_in": "span",
+      "where": "span and screenshot state 'detect 1 case each'; also in numbers_list"
+    },
+    {
+      "number": "0",
+      "found_in": "numbers_list",
+      "where": "Cases penalized: 0 (text, printed page 11); span states 'does not penalize the one it detects'"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison to Novelty Reviewer, which does not appear in the finding, span, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "SciLlama checked 10 paraphrased research reports for copied ideas, detecting 1 case and penalizing 0 cases.",
+  "changes": [
+    {
+      "old": "detecting and penalizing fewer cases than Novelty Reviewer (1 detected; 0 penalized)",
+      "new": "detecting 1 case and penalizing 0 cases",
+      "reason": "Remove unsupported comparison to Novelty Reviewer"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer so the statement reports only SciLlama's supported detection and penalty counts."
+}
+```

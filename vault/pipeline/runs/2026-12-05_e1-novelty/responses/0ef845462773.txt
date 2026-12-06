@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "First, our work exclusively utilizes the paper introduction as",
+      "quote_end": "omit detailed content required to fully support the evaluation.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Second, the data used are sourced from COLING and",
+      "quote_end": "corresponds to accepted papers, potentially introducing selection bias.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "In addition, our benchmark is constructed from a limited",
+      "quote_end": "scoring rubrics, and cover broader interdisciplinary areas.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "Furthermore, performance in clarity improves significantly in",
+      "quote_end": "clarity improves significantly in the RAG scenario.",
+      "locator": "Result Analysis, Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "We access closed-source models via their official APIs, while",
+      "quote_end": "to guarantee output determinism and prevent truncation.",
+      "locator": "Experiments, Section 4.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "Based on our proposed evaluation metrics, we assessed a",
+      "quote_end": "SEA-E and SEA-S (Yu et al., 2024b).",
+      "locator": "Experiments, Section 4.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Human refers to the performance of human reviewers on",
+      "quote_end": "our evaluation metrics. ’-’ indicates not applicable.",
+      "locator": "Experiments, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "The COLING 2020 dataset corresponds to a manually annotated",
+      "quote_end": "extraction models, rather than for large-scale benchmarking.",
+      "locator": "NovBench, Section 3.1.4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 18,
+      "quote_start": "Finally, we conduct input perturbation experiments by modifying novelty",
+      "quote_end": "remains largely stable across all evaluation dimensions.",
+      "locator": "Appendix H.1, Table 5",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "not-addressed",
+      "page": 6,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "The inter-annotator agreement, measured by Fleiss’ κ,",
+      "quote_end": "measured by Fleiss’ κ, reached 0.72, indicating substantial agreement.",
+      "locator": "Experiments, Section 4.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Section 4.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Results show that model performance is largely consistent across",
+      "quote_end": "is not driven by memorization or temporal leakage.",
+      "locator": "Result Analysis, Section 5.5",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Experiments, Section 4.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Our proposed automatic metrics demonstrated a high correlation with",
+      "quote_end": "judgments (Spearman ρ is 0.61, with p < 0.001).",
+      "locator": "Experiments, Section 4.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "Our proposed automatic metrics demonstrated a high correlation with",
+      "quote_end": "judgments (Spearman ρ is 0.61, with p < 0.001).",
+      "locator": "Experiments, Section 4.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Extensive experiments on both general and specialized LLMs under",
+      "quote_end": "fine-tuned models often suffer from instruction-following deficiencies.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "We conduct a comprehensive empirical analysis that identifies key",
+      "quote_end": "future development of more reliable AI-assisted peer review.",
+      "locator": "Introduction",
+      "confidence": "high"
+    }
+  ]
+}
+```

@@ -1,0 +1,330 @@
+{
+  "nodes": [
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "statement": "Four PhD students built the human reference for CLAIM-BENCH from 100 research reports in artificial intelligence and machine learning and annotated slightly more unique evidence passages than unique claims (335 vs. 331; 346 annotations total).",
+      "quote": "The dataset for this study was curated by 4 PhD students with research experience.",
+      "page": "3",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "The dataset description gives the size and source of the human claim annotations.",
+        "E-F2": "The dataset description gives the size and source of the human evidence annotations.",
+        "E-F3": "The annotated reports define the reference set for comparing claim and evidence reasoning.",
+        "E-F4": "The annotated reports define the texts used to compare how far models looked for evidence.",
+        "E-F5": "The dataset description defines the reports used to compare prompting strategies.",
+        "E-F6": "The dataset description defines the common test set for the model and strategy comparisons.",
+        "E-F7": "The dataset description identifies the source of the human claims used for the type comparison.",
+        "E-F8": "The dataset description identifies the source of the human passages used for the evidence type comparison."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "Using Gemini 2.5, the study found that human raters who set the reference for 30 CLAIM-BENCH research reports in artificial intelligence and machine learning agreed more on claims than on evidence (Cohen's kappa: 0.66 vs. 0.30).",
+      "quote": "The automated procedure was validated manually on a sample of 10 papers, confirming arithmetic accuracy. The results yielded κ = 0.66 (substantial agreement) for claims and κ = 0.30 (fair agreement) for evidence.",
+      "page": "18",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F1": "Human agreement on claim sentences shows how reliably the reference identifies claims.",
+        "E-F2": "Human agreement on evidence sentences shows how reliably the reference identifies supporting passages.",
+        "E-F3": "Agreement on claims and evidence qualifies the annotations used to check model links.",
+        "E-F4": "Disagreement about evidence locations qualifies comparisons of claim to evidence distance.",
+        "E-F5": "Uneven human agreement qualifies comparisons of prompting strategies against the same annotations.",
+        "E-F6": "Human disagreement limits how confidently model differences can be interpreted against the reference.",
+        "E-F7": "Claim agreement qualifies which sentences entered the human claim type comparison.",
+        "E-F8": "Evidence agreement qualifies which passages entered the human evidence type comparison."
+      }
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "statement": "Claude 3.5 Sonnet took less time than Gemini-Exp_1114 to extract and link claims and evidence in 100 CLAIM-BENCH research reports in artificial intelligence and machine learning (Single-Pass: 31 vs. 682 seconds; Three-Pass: 46 vs. 303 seconds).",
+      "quote": "Figure 7: Execution time comparison (box plots): Single-Pass (■) is fastest, One-by-One (■) is slowest. Models vary greatly in speed (e.g., Claude consistently fast; LLaMA/Phi often requiring >1000s).",
+      "page": "24",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F4", "E-F5", "E-F6"],
+      "link_reasons": {
+        "E-F1": "End-to-end runtime puts the claim extraction results in context without timing that step separately.",
+        "E-F2": "End-to-end runtime puts the evidence extraction results in context without timing that step separately.",
+        "E-F4": "Runtime adds an efficiency measure to comparisons of strategies for tracing distant evidence.",
+        "E-F5": "Timing differences show how much execution time can vary across prompting strategies.",
+        "E-F6": "The runtime comparison adds speed to the comparison of models and prompting strategies."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can LLMs trace claims to their supporting evidence in research reports?",
+      "original_wording": "To address this gap, we introduce CLAIM-BENCH, a new benchmark designed to jointly evaluate three critical skills in claim-evidence reasoning: claim extraction, evidence extraction, and claim-evidence link validation."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can LLMs follow the reasoning in research reports beyond matching words and phrases?",
+      "original_wording": "Behind these tasks, a fundamental question emerges: to what extent do these LLMs truly understand scientific papers beyond surface-level pattern recognition?"
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How accurately can LLMs judge whether the evidence in a research report supports a claim?",
+      "original_wording": "While these benchmarks involve claims and evidences, they do not measure a finer-grained verification task: whether the evidence presented in a full scientific paper supports its claims. This claim-evidence reasoning capability is precisely what we target."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How well can LLMs find support for claims when the evidence is scattered across a research report?",
+      "original_wording": "It is specifically designed to test the challenging task of long-range scientific argument tracing, where claims must be validated against evidence dispersed throughout a document."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs that find more evidence also propose plausible links that do not support the claim.",
+      "quote": "The first is over-generation of plausible but incorrect links, prevalent in high-recall models like LLaMA and Claude.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F2", "E-F3"],
+      "link_reasons": {
+        "Q-Q2": "Plausible but incorrect links show that a convincing match need not reflect sound reasoning.",
+        "Q-Q3": "The claim identifies false links as an error in judging whether evidence supports a claim.",
+        "E-F2": "The evidence extraction results show how broader coverage can come with more incorrect matches.",
+        "E-F3": "The link reasoning results bear directly on whether the proposed links are valid."
+      },
+      "link_stances": {"Q-Q2": "refutes", "Q-Q3": "refutes", "E-F2": "supports", "E-F3": "supports"}
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.",
+      "quote": "A closer look at the models’ errors reveals two primary failure modes.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F4", "E-F5"],
+      "link_reasons": {
+        "Q-Q2": "Missing distant context limits a model's ability to follow an argument across a report.",
+        "Q-Q4": "The claim identifies when models miss evidence that sits far from the claim.",
+        "E-F4": "The distance analysis shows how far models reach to find supporting evidence.",
+        "E-F5": "The prompting comparison bears on whether a single pass can recover distant support."
+      },
+      "link_stances": {"Q-Q2": "refutes", "Q-Q4": "refutes", "E-F4": "supports", "E-F5": "supports"}
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLMs identify clearly stated claims more precisely than they identify supporting evidence.",
+      "quote": "Notably, models showed higher precision in extracting explicit claims",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "Q-Q1": "Finding the stated claim is one part of tracing it to supporting evidence.",
+        "Q-Q2": "The contrast shows that models are stronger at finding explicit statements than supporting passages.",
+        "E-F1": "The claim extraction results show how precisely models identify explicit claims.",
+        "E-F2": "The evidence extraction results supply the comparison with finding supporting passages."
+      },
+      "link_stances": {"Q-Q1": "supports", "Q-Q2": "refutes", "E-F1": "supports", "E-F2": "supports"}
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLMs make more incorrect selections when they try to retrieve more scattered evidence.",
+      "quote": "extracting dispersed evidence proved challenging, yielding higher recall but lower precision and increased sentence gaps.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q4"],
+      "supports": ["E-F2", "E-F4"],
+      "link_reasons": {
+        "Q-Q1": "Incorrect evidence selections limit how reliably models trace claims to their support.",
+        "Q-Q2": "The trade-off shows that finding more candidate passages does not ensure sound reasoning.",
+        "Q-Q4": "The claim explains what models lose when they try to cover more widely scattered evidence.",
+        "E-F2": "The evidence extraction results show the trade-off between coverage and correct selections.",
+        "E-F4": "Sentence gaps show how far models reach when selecting supporting passages."
+      },
+      "link_stances": {"Q-Q1": "refutes", "Q-Q2": "refutes", "Q-Q4": "refutes", "E-F2": "supports", "E-F4": "supports"}
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Prompting strategies trade speed for output quality when LLMs trace claims to evidence.",
+      "quote": "Moreover, our comparative analysis across three strategies revealed substantial trade-offs between computational efficiency, precision, and coverage.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F3", "E-F5", "E-F6", "E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The speed and quality trade-off helps explain what different prompting strategies deliver when tracing claims.",
+        "Q-Q4": "The trade-off matters when choosing how thoroughly to look for evidence across a report.",
+        "E-F3": "The link reasoning results supply a quality measure for the strategy comparison.",
+        "E-F5": "The strategy comparison shows how prompting changes the evidence models recover.",
+        "E-F6": "The model and strategy comparison supplies performance results to read alongside runtime.",
+        "E-F11": "The runtime comparison shows the speed differences behind the trade-off."
+      },
+      "link_stances": {"Q-Q1": "supports", "Q-Q4": "supports", "E-F3": "supports", "E-F5": "supports", "E-F6": "supports", "E-F11": "supports"}
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence.",
+      "quote": "Closed-source models generally displayed more stable performances, while open-source models offered broad yet inconsistent coverage.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F3", "E-F5", "E-F6"],
+      "link_reasons": {
+        "Q-Q1": "The claim distinguishes model groups by the stability of their claim tracing performance.",
+        "Q-Q4": "Uneven coverage makes retrieval of scattered evidence less dependable.",
+        "E-F3": "The link reasoning comparison helps show how performance varies across models.",
+        "E-F5": "The strategy comparison bears on whether retrieval performance holds up across prompting methods.",
+        "E-F6": "The cross-model results support the comparison of performance stability."
+      },
+      "link_stances": {"Q-Q1": "supports", "Q-Q4": "supports", "E-F3": "supports", "E-F5": "supports", "E-F6": "supports"}
+    },
+    {
+      "id": "C-C4a",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLMs can pull isolated facts from research reports.",
+      "quote": "they can extract isolated facts",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F7", "E-F8"],
+      "link_reasons": {
+        "Q-Q2": "Finding isolated facts establishes a basic capability but does not demonstrate deeper reasoning.",
+        "E-F7": "The claim type comparison shows what kinds of statements models extract.",
+        "E-F8": "The evidence type comparison shows what kinds of passages models retrieve."
+      },
+      "link_stances": {"Q-Q2": "supports", "E-F7": "supports", "E-F8": "supports"}
+    },
+    {
+      "id": "C-C4b",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLMs struggle to connect reported data to the conclusions that authors draw from them.",
+      "quote": "fail at the higher-order task of connecting data to an author’s conclusions, a core component of deep scientific comprehension.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F8"],
+      "link_reasons": {
+        "Q-Q2": "Connecting data to a conclusion requires more than recognizing matching words.",
+        "Q-Q3": "The claim identifies a weakness in judging whether reported data support a conclusion.",
+        "E-F8": "The comparison shows that models identify expert evidence less often than human annotators do."
+      },
+      "link_stances": {"Q-Q2": "refutes", "Q-Q3": "refutes", "E-F8": "supports"}
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive, limiting generalizability.",
+      "quote": "First, the benchmark primarily focuses on recent papers from select domains, which are after the LLMs’ knowledge cutoff but might limit the generalizability.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9"],
+      "link_reasons": {
+        "E-F1": "Claim extraction may differ in reports from other fields or with denser mathematics.",
+        "E-F2": "Evidence extraction may differ in reports that present support in other ways.",
+        "E-F3": "Link validation may be harder in reports that rely more heavily on mathematical arguments.",
+        "E-F4": "Short reports do not show how far models can trace evidence in much longer documents.",
+        "E-F5": "The strategy comparison may not transfer to longer or more math-intensive reports.",
+        "E-F6": "Model rankings may differ outside the narrow set of reports tested.",
+        "E-F7": "The mix of claim types may differ in other research fields.",
+        "E-F8": "The mix of evidence types may differ in other research fields.",
+        "E-F9": "The curated dataset represents a narrow slice of research reports."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The study did not test architectures designed specifically for reasoning across long research reports.",
+      "quote": "Second, the evaluation relies on existing LLM architectures.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The claim extraction results cover only the architectures tested.",
+        "E-F2": "The evidence extraction results do not cover architectures designed for long reports.",
+        "E-F3": "The link reasoning results do not test architectures built for that task.",
+        "E-F4": "The observed evidence distances do not establish what specialized architectures could reach.",
+        "E-F5": "Prompting strategies may behave differently on architectures designed for long reports.",
+        "E-F6": "The model comparison excludes architectures designed for long scientific arguments.",
+        "E-F7": "The observed mix of claim types may differ with specialized architectures.",
+        "E-F8": "The observed mix of evidence types may differ with specialized architectures.",
+        "E-F11": "The timing comparison does not cover architectures designed for long reports."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Human raters often marked different supporting sentences, making the evidence reference less reliable.",
+      "quote": "The lower agreement for evidence was anticipated, given sparse and dispersed evidence sentences (<0.3% of total text). Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement.",
+      "applies_to": ["E-F2", "E-F4", "E-F5", "E-F6", "E-F8", "E-F10"],
+      "link_reasons": {
+        "E-F2": "A model can find a valid passage that does not match the human annotation.",
+        "E-F4": "Different valid supporting passages can produce different distances from the same claim.",
+        "E-F5": "Some apparent strategy differences may depend on which valid passage humans marked.",
+        "E-F6": "Differences from the reference may reflect annotation choices as well as model mistakes.",
+        "E-F8": "Different human evidence selections can change which passages enter the type comparison.",
+        "E-F10": "Raters can disagree on sentence boundaries even when they identify the same underlying support."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons.",
+      "quote": "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.",
+      "applies_to": ["E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F7": "The model that assigned claim types was also a source of outputs being compared.",
+        "E-F8": "The model that assigned evidence types was also a source of outputs being compared."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "Gemini's measured runtime included delays from the API and rate limiting.",
+      "quote": "The execution times recorded for Gemini exhibit some variability, which may partially stem from fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting.",
+      "applies_to": ["E-F11"],
+      "link_reasons": {
+        "E-F11": "The measured time difference includes service delays as well as model processing time."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral.",
+      "quote": "“N/A” indicates the model-strategy combination was not executed.",
+      "applies_to": ["E-F4", "E-F5", "E-F11"],
+      "link_reasons": {
+        "E-F4": "The missing runs leave the distance comparison incomplete for One-by-One prompting.",
+        "E-F5": "The distance analysis cannot compare every model under the same set of strategies.",
+        "E-F11": "The missing distance results prevent matching those One-by-One timing entries to distance results."
+      }
+    }
+  ],
+  "dropped_links": [
+    {"node": "C-C1a", "link": "Q-Q4", "reason": "The supplied quote does not tie the incorrect links to evidence distance."},
+    {"node": "C-C1a", "link": "E-F1", "reason": "Finding claims does not establish whether the proposed links are invalid."},
+    {"node": "C-C1a", "link": "E-F4", "reason": "Sentence distance alone does not show whether a link is logically valid."},
+    {"node": "C-C1a", "link": "E-F5", "reason": "The strategy comparison does not directly establish over-generation of invalid links."},
+    {"node": "C-C1b", "link": "Q-Q3", "reason": "Missing distant evidence is a retrieval failure, not a judgment about a given passage."},
+    {"node": "C-C1b", "link": "E-F1", "reason": "Finding claims does not show whether models miss their distant evidence."},
+    {"node": "C-C1b", "link": "E-F2", "reason": "Overall extraction results do not isolate evidence far from a claim."},
+    {"node": "C-C1b", "link": "E-F3", "reason": "The distance and prompting comparisons bear more directly on missed long-range context."},
+    {"node": "C-C2a", "link": "Q-Q3", "reason": "Extraction precision does not show whether the model can judge a proposed link."},
+    {"node": "C-C2a", "link": "Q-Q4", "reason": "The precision comparison does not isolate evidence scattered across the report."},
+    {"node": "C-C2a", "link": "E-F4", "reason": "Sentence distance does not measure the precision of explicit claim extraction."},
+    {"node": "C-C2b", "link": "Q-Q3", "reason": "Selecting the wrong passage is distinct from judging whether a given passage supports a claim."},
+    {"node": "C-C2b", "link": "E-F1", "reason": "Explicit claim extraction does not measure the coverage of scattered evidence."},
+    {"node": "C-C3b", "link": "E-F11", "reason": "Runtime does not show how consistently models trace claims to evidence."},
+    {"node": "C-C4a", "link": "Q-Q3", "reason": "Extracting a fact does not establish whether it supports a claim."},
+    {"node": "C-C4b", "link": "E-F7", "reason": "The types of claims extracted do not show whether models connect data to conclusions."}
+  ]
+}

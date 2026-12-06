@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Ten LLMs checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence and scored higher with checklists than with manuscripts alone (accuracy 78.7-79.7% vs. 45.2%; sensitivity 86.4-88.0% vs. 55.3%).",
+      "quote": "Mean accuracy ranged from 78.7% to 79.7% for structured formats versus 45.2% for the control (Markdown: 79.2%, 95% CI 77.0–81.3).",
+      "page": "5"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Ten LLMs checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence and scored higher with each checklist format than with manuscripts alone, with no significant differences among checklist formats (p<0.01; p>0.9).",
+      "quote": "Each structured format significantly outperformed the control (p<0.01), whereas differences among structured formats were not statistically significant (p>0.9).",
+      "page": "5"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT-4o, Grok-4-fast, and GPT-5 checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence; GPT-4o was less accurate than Grok-4-fast and less specific than GPT-5 (accuracy 70.6% vs. 82.8%; specificity 33.9% vs. 85.7%).",
+      "quote": "Accuracy varied across models, ranging from 70.6% (GPT-4o) to 82.8% (Grok-4-fast) (Figure 3).",
+      "page": "5"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT-4o checked 10 Suda et al. emergency medicine systematic reviews for PRISMA adherence and had lower accuracy, higher sensitivity, and lower specificity than GPT-5 (adjusted p=0.018, p<0.05, and p at most 0.001, respectively).",
+      "quote": "Post-hoc testing identified GPT-4o as having significantly lower accuracy versus GPT-5 (adjusted p=0.018), higher sensitivity than GPT-5 (adjusted p<0.05), and lower specificity than GPT-5 (adjusted p≤0.001).",
+      "page": "5"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Grok-4 Fast and GPT-4o checked 10 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence; Grok-4 Fast scored highest and GPT-4o lowest among 12 models (accuracy 83.0% vs. 68.5%).",
+      "quote": "Accuracy ranged from 68.5% (95% CI 64.4–72.3%) for GPT-4o to 83.0% for Grok-4 Fast.",
+      "page": "8"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Qwen3-Max checked 120 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence and matched human ratings more often on main-body items than on abstract items (accuracy 80.1% vs. 71.8%; 78.2% overall).",
+      "quote": "Main-body items achieved 80.1% accuracy, while abstract items showed 71.8% accuracy.",
+      "page": "9"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Qwen3-Max checked 120 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence and missed protocol amendments more often than data availability when humans rated the items as reported (false negatives 86.2% vs. 60.4%).",
+      "quote": "main 24c (Registration and protocol – amendments) 8 50 58 86.2%",
+      "page": "11"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Qwen3-Max checked 120 Tsuge et al. rehabilitation systematic reviews for PRISMA adherence and marked every case humans rated as nonadherent as adherent for 14 checklist items (false positives 100%).",
+      "quote": "Fourteen items showed 100% FP proportions.",
+      "page": "9"
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F1", "link": "Q-Q2", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F1", "link": "Q-Q3", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F2", "link": "Q-Q1", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F2", "link": "Q-Q3", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F3", "link": "Q-Q2", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F3", "link": "Q-Q4", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F4", "link": "Q-Q1", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F4", "link": "Q-Q2", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F4", "link": "Q-Q4", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F5", "link": "Q-Q2", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F5", "link": "Q-Q4", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F6", "link": "Q-Q2", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F6", "link": "Q-Q4", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F6", "link": "Q-Q5", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F7", "link": "Q-Q5", "reason": "No source question was supplied; direct evidence-to-question links are not used."},
+    {"node": "E-F8", "link": "Q-Q5", "reason": "No source question was supplied; direct evidence-to-question links are not used."}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F37",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the TRAIN + GPT3 training configuration, explicitly label the 75% result as TEST-CC, or show the Table 3 values for OOD-GPT3 (100.0%), TECG (100.0%), TEST (65.7%), and OOD-REAL (29.1%).",
+      "reason": "The full highlighted quote matches, reports 75% accuracy, and attributes the higher accuracy on fake-only datasets to a high-recall bias."
+    }
+  ]
+}

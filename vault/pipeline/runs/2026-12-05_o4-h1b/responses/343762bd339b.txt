@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the strict/lenient metric headers, the 95% confidence level, or whether the sentences are from the test set, and it labels the enhanced PURE model only as “Our model.”",
+      "reason": "The highlighted heading and complete row match the quoted text, and all six scores and interval bounds appear in the stated order."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F13",
+  "numbers": [
+    {
+      "number": "255",
+      "found_in": "numbers_list",
+      "where": "MIDL 2026 evaluation set size, text, printed page 10"
+    },
+    {
+      "number": "0.1176",
+      "found_in": "span",
+      "where": "Table 2, MIDL 2026 / Llama-3.1-8B-Instruct, F1 Score (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.22",
+      "found_in": "span",
+      "where": "Table 2, MIDL 2026 / Llama-3.1-8B-Instruct, Accuracy (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison to 'the fine-tuned Novelty Reviewer' and direction ('less closely than') not present in the finding, span, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Llama-3.1-8B-Instruct rated novelty in 255 MIDL 2026 medical imaging research reports, evaluated against reviewer consensus (F1 score = 0.1176; accuracy = 0.22).",
+  "changes": [
+    {
+      "old": "matching reviewer consensus less closely than the fine-tuned Novelty Reviewer",
+      "new": "evaluated against reviewer consensus",
+      "reason": "Remove unsupported comparator and direction not present in the source material"
+    }
+  ],
+  "note": "Removed the unsupported comparison to the fine-tuned Novelty Reviewer; all reported numbers match the source."
+}
+```

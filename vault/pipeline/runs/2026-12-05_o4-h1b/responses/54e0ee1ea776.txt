@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "Table 2 column headers and caption reporting p < 0.0001; comparator scores and the sentence-only baseline description.",
+      "reason": "The highlighted text and BioGPT row match the quoted spans and support the reported performance ordering, but the crop omits the headers and caption needed to verify the metric assignments and p-value."
+    }
+  ]
+}

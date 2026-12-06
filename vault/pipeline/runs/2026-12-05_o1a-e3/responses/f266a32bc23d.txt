@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Gemini-2.5-Pro and GPT-5 led Grok-4 at detecting injected errors in 46 NeurIPS AI research reports in Fast mode (F1 score: 41.4% and 40.6% vs. 36.1%).",
+      "quote": "Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%); GPT-5 reaches the highest EC (51.4%) by reporting more findings, while Gemini-2.5-Pro is more balanced in FP.",
+      "page": 7
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT-5 detected more injected errors in NeurIPS AI research reports in Standard mode than Gemini-2.5-Pro, Claude-Sonnet-4.5, O4-Mini, or Grok-4 (mean error coverage: 0.62 vs. 0.52, 0.47, 0.44, and 0.44; overall: 0.50).",
+      "quote": "Figure 6 shows that detectability also depends on the synthesis model: GPT-5 errors are most detectable on average, while Grok-4 errors are more concealed.",
+      "page": 7
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurIPS AI research reports in Deep than Standard or Fast mode (error coverage: 57.3% vs. 48.4% vs. 35.1%; 70.3% vs. 60.7% vs. 53.8%; 80.6% vs. 69.6% vs. 67.7%).",
+      "quote": "Across all model combinations, increasing analytical depth consistently improves coverage for most error categories.",
+      "page": 14
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT-5-2025-08-07 zero-shot checked 50 PubPeer research reports and matched more issues in Standard mode than with a global scan or section audit alone (soft issue coverage: 34.21% vs. 24.34% and 21.71%).",
+      "quote": "Standard (global scan + memory-guided section audit) 19 full + 14 partial 34.21 46.00",
+      "page": 7
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Bespoke PaperAudit-Review ranked 50 ICLR AI submissions closer to human reviewers than Baseline or DeepReview did (Spearman correlation: 0.142 vs. 0.119 and 0.075; pairwise accuracy: 0.557 vs. 0.545 and 0.529).",
+      "quote": "PaperAudit 0.148 0.142 0.109 0.557",
+      "page": 9
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Bespoke PaperAudit-Review covered more human-identified strengths and weaknesses on 50 ICLR AI submissions than Baseline or DeepReview did (strength coverage: 0.886 vs. 0.876 and 0.844; weakness coverage: 0.591 vs. 0.568 and 0.482).",
+      "quote": "PaperAudit 0.886 0.591 0.468 0.444",
+      "page": 9
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Gemini-2.5-Pro and GPT-5 used bespoke PaperAudit-Review to score ICML AI research reports lower after GPT-5 or O4-Mini injected errors than before (mean scores out of 10: 6.31 and 6.07 vs. 6.81; 6.45 and 6.28 vs. 6.93).",
+      "quote": "Using 10-point review scores, corrupted papers receive lower ratings than originals, especially in technical quality and clarity (Appendix B.7; Table 9).",
+      "page": 8
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Fine-tuned Qwen3-14B outperformed its base model at finding injected errors in 1,209 held-out ICML research report sections (Detection@1 F1 score: 55.8% vs. 18.5%; Detection@all F1 score: 60.2% vs. 42.0%).",
+      "quote": "Qwen3-8B after SFT+RL becomes comparable to larger general-purpose models, and Qwen3-14B reaches the best Detection@1 F1 (55.8%) under our fixed held-out protocol.",
+      "page": 9
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F1", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F3", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F4", "link": "Q-Q1", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F4", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F9", "link": "Q-Q1", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F9", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F10", "link": "Q-Q2", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F10", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F11", "link": "Q-Q2", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F11", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F12", "link": "Q-Q2", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F12", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F14", "link": "Q-Q1", "reason": "The extraction gives a question ID but no question wording."},
+    {"node": "E-F14", "link": "Q-Q3", "reason": "The extraction gives a question ID but no question wording."}
+  ]
+}

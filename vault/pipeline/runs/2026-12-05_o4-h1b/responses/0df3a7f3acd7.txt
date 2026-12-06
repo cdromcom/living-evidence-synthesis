@@ -1,0 +1,358 @@
+{
+  "nodes": [
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The random baseline showed how well a scorer could match reviewers without reading the reports.",
+        "E-F2": "The random baseline showed how well a scorer could match reviewers without reading the reports.",
+        "E-F3": "The random baseline showed how well a scorer could match reviewers without reading the reports.",
+        "E-F4": "The random baseline showed how well a scorer could match reviewers without reading the reports.",
+        "E-F5": "The random baseline showed how well a scorer could match reviewers without reading the reports."
+      },
+      "statement": "A prevalence-based random baseline scored TRIPOD reporting in 70 medical prediction model research reports against double-reviewer scores (89 assessments; mean F1 score 0.58; median 0.62; range 0.00-1.00; interquartile range 0.39-0.79).",
+      "quote": "Baseline 0.58 (0.00–1.00) 0.64 (0.39–0.82) 0.59 (0.00–1.00) 0.62 (0.38–0.81) 0.58 (0.00–1.00) 0.62 (0.39–0.79)",
+      "page": "6"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7"],
+      "link_reasons": {
+        "E-F7": "Manual checks confirmed that the supporting quotes came from the original reports."
+      },
+      "statement": "Gemini-2.5-pro retrieved supporting TRIPOD quotes from medical prediction model research reports, and manual checks found every checked quote in the original text.",
+      "quote": "Furthermore, manual evaluation of the quotes retrieved by Gemini-2.5-pro revealed no hallucinations, meaning that the retrieved quotes were genuinely present in the original paper.",
+      "page": "4"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7"],
+      "link_reasons": {
+        "E-F7": "The mismatch analysis showed why automatic matching missed quotes that human reviewers found correct."
+      },
+      "statement": "Gemini-2.5-pro retrieved TRIPOD quotes from medical prediction model research reports that often missed the automatic match by trimming extra words or using another valid passage (correctness: 21-73% by automatic match vs. 80-97% by hand).",
+      "quote": "most often, the LLM captured the relevant text within the quote but missed irrelevant words at the beginning or end of the reference quote, or, the LLM quoted a different yet equally correct part of the text.",
+      "page": "4"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F10": "False misses left fewer subitems on which to evaluate the model's quote correctness.",
+        "E-F11": "False misses left fewer subitems on which to evaluate the model's quote correctness."
+      },
+      "statement": "Granite3.3 and Llama3.2 missed reported TRIPOD subitems in medical prediction model research reports, leaving fewer subitems with quotes to check than for Gemini-2.5-pro and GPT-5 (2-22 and 3-34 vs. 19-50 and 16-49).",
+      "quote": "however, some LLMs, such as Granite3.3 and Llama3.2, often falsely predicted ‘‘not reported,’’ and hence, no accompanying quote was returned (see applicable subitems in Table 2).",
+      "page": "4"
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F15", "E-F16", "E-F17", "E-F18", "E-F19"],
+      "link_reasons": {
+        "E-F1": "The open-access filter defined the reports used to test checklist scores.",
+        "E-F2": "The open-access filter defined the reports used to test checklist scores.",
+        "E-F3": "The open-access filter defined the reports used to test checklist scores.",
+        "E-F4": "The open-access filter defined the reports used to test checklist scores.",
+        "E-F5": "The open-access filter defined the reports used to test checklist scores.",
+        "E-F7": "Reference quotes were available for only a subset of the reports used for scoring.",
+        "E-F8": "Reference quotes were available for only a subset of the reports used for scoring.",
+        "E-F9": "Reference quotes were available for only a subset of the reports used for scoring.",
+        "E-F10": "Reference quotes were available for only a subset of the reports used for scoring.",
+        "E-F11": "Reference quotes were available for only a subset of the reports used for scoring.",
+        "E-F15": "The filtered sample defined the workload for the resource estimate.",
+        "E-F16": "The filtered sample defined the workload for the resource estimate.",
+        "E-F17": "The filtered sample defined the workload for the resource estimate.",
+        "E-F18": "The filtered sample defined the workload for the resource estimate.",
+        "E-F19": "The filtered sample defined the workload for the resource estimate."
+      },
+      "statement": "Open-access filtering cut the TRIPOD benchmark from 154 to 70 medical prediction model research reports scored by two reviewers in a prior systematic review, and only 7 had reference quotes.",
+      "quote": "However, for the proprietary LLMs, to avoid violating publisher’s terms for articles not published open access, we could only use the papers that are publicly available, which reduced the dataset to 70 papers (Appendix E).",
+      "page": "3"
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How much time and money do LLMs need to check research reports against reporting guidelines?",
+      "original_wording": "We aimed to evaluate whether LLMs can accurately and efficiently assess the quality and completeness of reporting in prediction model studies based on the Transparent Reporting of a multivariable prediction model for Individual Prognosis or Diagnosis (TRIPOD) reporting guideline."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+      "original_wording": "Here, we aimed to explore the potential of LLMs for the development of an automated checklist assessment tool for assessing the reporting quality of a highly active medical research field, that of prediction model studies, using the TRIPOD checklist (www.tripod-statement.org) [7,20]."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How well can LLMs find quotes that support their reporting guideline judgments?",
+      "original_wording": "We assessed the performance and efficiency of the LLMs in terms of (1) score correctness (sensitivity, precision, and F1-score), (2) supporting text quote correctness, and (3) the resources required."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F6"],
+      "link_reasons": {
+        "Q-Q2": "The claim sets a lower bound on checklist scoring performance by comparing it with a random baseline.",
+        "E-F1": "This model matched reviewer checklist scores better than the prevalence-based random baseline.",
+        "E-F2": "This model matched reviewer checklist scores better than the prevalence-based random baseline.",
+        "E-F6": "The baseline showed how well random guesses matched reviewer checklist scores."
+      },
+      "statement": "Some LLMs score reporting checklist items substantially better than prevalence-based random guessing.",
+      "quote": "It was found that mainly Gemini-2.5-pro and GPT-5 showed sufficient performance in terms of scoring the subitems as ‘‘reported’’ or ‘‘not reported’’ with an average F1-score of up to 0.74 for Gemini-2.5-pro, substantially higher than the event rate–based random baseline model with an F1-score of 0.58."
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "answers_QUE": ["Q-Q3"],
+      "supports": ["E-F7", "E-F12"],
+      "link_reasons": {
+        "Q-Q3": "The claim describes how well a model finds source passages that back up its judgments.",
+        "E-F7": "Human reviewers found that most checked quotes supported the checklist judgments.",
+        "E-F12": "Manual checks found the retrieved quotes in the original reports."
+      },
+      "statement": "LLMs can often back up reporting checklist judgments with relevant quotes from the source text.",
+      "quote": "Moreover, Gemini-2.5-pro also demonstrated its capability to support the scoring with quotes from the paper’s text, with 80% to 97% of the quotes being correct depending on the paper that was assessed."
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F15", "E-F16", "E-F17", "E-F18", "E-F19"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes the time needed to run automated reporting checks.",
+        "E-F15": "The benchmark timed this model's reporting checks.",
+        "E-F16": "The benchmark timed this model's reporting checks.",
+        "E-F17": "The benchmark timed this model's reporting checks.",
+        "E-F18": "The benchmark timed this model's reporting checks.",
+        "E-F19": "The benchmark timed this model's reporting checks."
+      },
+      "statement": "LLMs can complete reporting checklist assessments in well under an hour on average.",
+      "quote": "all 5 LLMs took 18.8 to 34.2 minutes on average"
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F15", "E-F16"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes the direct cost of running a reporting check through a paid service.",
+        "E-F15": "This proprietary model's measured fee showed that a reporting check could be inexpensive to run.",
+        "E-F16": "This proprietary model's measured fee showed that a reporting check could be inexpensive to run."
+      },
+      "statement": "Proprietary LLMs can check reporting guideline adherence at low cost per assessment.",
+      "quote": "the costs of around 1 dollar per assessment of the 2 proprietary LLMs (Gemini-2.5-pro and GPT-5) were low."
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F7"],
+      "link_reasons": {
+        "Q-Q2": "The claim explains what current scoring accuracy means for relying on LLM judgments.",
+        "E-F1": "The model still made checklist scoring errors when compared with human reviewers.",
+        "E-F2": "The model still made checklist scoring errors when compared with human reviewers.",
+        "E-F7": "Human review found that some quotes did not adequately support checklist judgments."
+      },
+      "statement": "LLMs can assist with reporting checklist scoring but are not reliable enough to replace human judgment.",
+      "quote": "While their performance in scoring and quote retrieval is encouraging, it is not yet sufficient for full automation. Therefore, we recommend that the current LLMs to be only implemented in an assistive manner for scoring prediction model studies, while researchers, reviewers, and editors remain in charge of the final decisions."
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F1", "E-F2", "E-F3"],
+      "link_reasons": {
+        "Q-Q2": "The claim suggests that reporting checklist performance can be similar across study designs.",
+        "E-F1": "This score provides one point of comparison with earlier work on trial reporting.",
+        "E-F2": "This score provides one point of comparison with earlier work on trial reporting.",
+        "E-F3": "This score provides one point of comparison with earlier work on trial reporting."
+      },
+      "statement": "LLMs show similar reporting checklist performance across some study designs.",
+      "quote": "The similarity in performance of those LLMs with our LLMs suggests that both general domain and domain-specific LLMs perform similarly and also consistently across study designs, which suggests that the implementation of LLMs for automated adherence assessment is broadly feasible."
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The benchmark used a convenience sample of open-access medical prediction model reports from a prior systematic review.",
+      "quote": "Our dataset consisted of a set of included studies within a previously manually conducted systematic review on medical prediction models [22] and thereby may reflect a somewhat nonrandom sample.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F20"],
+      "link_reasons": {
+        "E-F1": "The checklist scores may not generalize beyond this convenience sample.",
+        "E-F2": "The checklist scores may not generalize beyond this convenience sample.",
+        "E-F3": "The checklist scores may not generalize beyond this convenience sample.",
+        "E-F4": "The checklist scores may not generalize beyond this convenience sample.",
+        "E-F5": "The checklist scores may not generalize beyond this convenience sample.",
+        "E-F7": "Quote retrieval may work differently outside this convenience sample.",
+        "E-F8": "Quote retrieval may work differently outside this convenience sample.",
+        "E-F9": "Quote retrieval may work differently outside this convenience sample.",
+        "E-F10": "Quote retrieval may work differently outside this convenience sample.",
+        "E-F11": "Quote retrieval may work differently outside this convenience sample.",
+        "E-F20": "The starting pool was already nonrandom before the open-access filter."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The open-access reports may have been in the models' pretraining data.",
+      "quote": "Additionally, these studies could have been part of the training data for some of the LLMs, which could potentially have impacted the measured performance of the LLMs.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Prior exposure to the reports may have affected checklist scoring.",
+        "E-F2": "Prior exposure to the reports may have affected checklist scoring.",
+        "E-F3": "Prior exposure to the reports may have affected checklist scoring.",
+        "E-F4": "Prior exposure to the reports may have affected checklist scoring.",
+        "E-F5": "Prior exposure to the reports may have affected checklist scoring.",
+        "E-F7": "Prior exposure to the reports may have affected quote retrieval.",
+        "E-F8": "Prior exposure to the reports may have affected quote retrieval.",
+        "E-F9": "Prior exposure to the reports may have affected quote retrieval.",
+        "E-F10": "Prior exposure to the reports may have affected quote retrieval.",
+        "E-F11": "Prior exposure to the reports may have affected quote retrieval."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The benchmark used the 2015 TRIPOD checklist rather than TRIPOD+AI because reference scores were only available for the older version.",
+      "quote": "Furthermore, we did not use the most recent version of TRIPOD, as the reference data that we used correspond to the TRIPOD adherence checklist [7], while this checklist has been recently updated to the currently used TRIPOD + AI adherence checklist (www.tripod-statement.org) [6].",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The scoring result does not establish performance on the updated checklist.",
+        "E-F2": "The scoring result does not establish performance on the updated checklist.",
+        "E-F3": "The scoring result does not establish performance on the updated checklist.",
+        "E-F4": "The scoring result does not establish performance on the updated checklist.",
+        "E-F5": "The scoring result does not establish performance on the updated checklist.",
+        "E-F7": "The quote check covered items from the older checklist only.",
+        "E-F8": "The quote check covered items from the older checklist only.",
+        "E-F9": "The quote check covered items from the older checklist only.",
+        "E-F10": "The quote check covered items from the older checklist only.",
+        "E-F11": "The quote check covered items from the older checklist only."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "Reference quotes were available for only 7 reports.",
+      "quote": "In addition, we only had limited reference data for the quotes as these are costly to collect, but with these data, we could already gain some relevant insight in the ability of LLMs to return supporting quotes from scientific papers.",
+      "applies_to": ["E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "E-F7": "The quote correctness results cover only the small subset with reference quotes.",
+        "E-F8": "The quote correctness results cover only the small subset with reference quotes.",
+        "E-F9": "The quote correctness results cover only the small subset with reference quotes.",
+        "E-F10": "The quote correctness results cover only the small subset with reference quotes.",
+        "E-F11": "The quote correctness results cover only the small subset with reference quotes.",
+        "E-F12": "The absence of fabricated quotes was observed only within the small quote evaluation subset.",
+        "E-F13": "The mismatch patterns come from the small subset with reference quotes."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The models could not read tables, figures, or supplementary files that might contain relevant reporting details.",
+      "quote": "Also, tables and figures as well as supplementary files could not be accessed by the LLMs within our setup while these could report relevant information for the subitems, which may have led to a potential underestimation of performance.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The model could miss items reported only in material it could not read.",
+        "E-F2": "The model could miss items reported only in material it could not read.",
+        "E-F3": "The model could miss items reported only in material it could not read.",
+        "E-F4": "The model could miss items reported only in material it could not read.",
+        "E-F5": "The model could miss items reported only in material it could not read.",
+        "E-F7": "The model could not retrieve supporting text from material it could not read.",
+        "E-F8": "The model could not retrieve supporting text from material it could not read.",
+        "E-F9": "The model could not retrieve supporting text from material it could not read.",
+        "E-F10": "The model could not retrieve supporting text from material it could not read.",
+        "E-F11": "The model could not retrieve supporting text from material it could not read."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The study did not set a threshold for acceptable LLM performance before the benchmark.",
+      "quote": "Finally, our study was not registered upfront (although a study protocol for internal use was prepared upfront), and we did not define thresholds for acceptable performance of the LLM upfront.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "No preset threshold showed whether checklist scoring was good enough for use.",
+        "E-F2": "No preset threshold showed whether checklist scoring was good enough for use.",
+        "E-F3": "No preset threshold showed whether checklist scoring was good enough for use.",
+        "E-F4": "No preset threshold showed whether checklist scoring was good enough for use.",
+        "E-F5": "No preset threshold showed whether checklist scoring was good enough for use.",
+        "E-F7": "No preset threshold showed whether quote retrieval was good enough for use.",
+        "E-F8": "No preset threshold showed whether quote retrieval was good enough for use.",
+        "E-F9": "No preset threshold showed whether quote retrieval was good enough for use.",
+        "E-F10": "No preset threshold showed whether quote retrieval was good enough for use.",
+        "E-F11": "No preset threshold showed whether quote retrieval was good enough for use."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "The benchmark used an unoptimized prompt with brief TRIPOD item descriptions.",
+      "quote": "We did not follow specific processes to optimize this prompt.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Checklist scoring may differ with prompts that explain the items in more detail.",
+        "E-F2": "Checklist scoring may differ with prompts that explain the items in more detail.",
+        "E-F3": "Checklist scoring may differ with prompts that explain the items in more detail.",
+        "E-F4": "Checklist scoring may differ with prompts that explain the items in more detail.",
+        "E-F5": "Checklist scoring may differ with prompts that explain the items in more detail.",
+        "E-F7": "Quote retrieval may differ with prompts that explain the items in more detail.",
+        "E-F8": "Quote retrieval may differ with prompts that explain the items in more detail.",
+        "E-F9": "Quote retrieval may differ with prompts that explain the items in more detail.",
+        "E-F10": "Quote retrieval may differ with prompts that explain the items in more detail.",
+        "E-F11": "Quote retrieval may differ with prompts that explain the items in more detail."
+      }
+    }
+  ],
+  "dropped_links": [
+    {"node": "C-C1", "link": "Q-Q1", "reason": "The claim compares scoring correctness, not time or cost."},
+    {"node": "C-C1", "link": "Q-Q3", "reason": "The claim does not address supporting quotes."},
+    {"node": "C-C2", "link": "Q-Q1", "reason": "The claim does not address time or cost."},
+    {"node": "C-C2", "link": "Q-Q2", "reason": "Correct quotes do not establish the accuracy of checklist scoring."},
+    {"node": "C-C3a", "link": "Q-Q3", "reason": "Run time does not establish quote correctness."},
+    {"node": "C-C3b", "link": "Q-Q3", "reason": "Service fees do not establish quote correctness."},
+    {"node": "C-C4", "link": "Q-Q1", "reason": "The need for human oversight does not establish time or cost."},
+    {"node": "C-C4", "link": "E-F15", "reason": "Resource use does not establish whether checklist scores are reliable enough to automate."},
+    {"node": "C-C4", "link": "E-F16", "reason": "Resource use does not establish whether checklist scores are reliable enough to automate."},
+    {"node": "V-V6", "link": "E-F15", "reason": "The caveat does not identify a missing threshold for time or cost."},
+    {"node": "V-V6", "link": "E-F16", "reason": "The caveat does not identify a missing threshold for time or cost."},
+    {"node": "V-V6", "link": "E-F17", "reason": "The caveat does not identify a missing threshold for run time."},
+    {"node": "V-V6", "link": "E-F18", "reason": "The caveat does not identify a missing threshold for run time."},
+    {"node": "V-V6", "link": "E-F19", "reason": "The caveat does not identify a missing threshold for run time."}
+  ]
+}

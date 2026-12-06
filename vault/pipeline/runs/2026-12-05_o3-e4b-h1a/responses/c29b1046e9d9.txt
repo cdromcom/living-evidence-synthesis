@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "We adopt TREC-style pooling in our setting with",
+      "quote_end": "greater uncertainty in our test collection.",
+      "locator": "Section 8",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "Overall, for fair model comparisons, the performance of",
+      "quote_end": "performance of models used for data collection.",
+      "locator": "Section 5.3, Table 6",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "In the context of this paper, we derive",
+      "quote_end": "test collection, and do not provide additional claims.",
+      "locator": "Section 8",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 13,
+      "quote_start": "Characteristics of claims for which 0 ECAPs were",
+      "quote_end": "All differences are significant at the 0.05 level.",
+      "locator": "Appendix B.1, Table 7",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 1,
+      "quote_start": "Our dataset is available at https://github.com/dwadden/scifact-open.",
+      "quote_end": "Our dataset is available at https://github.com/dwadden/scifact-open.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "We evaluate all models from Table 1 on",
+      "quote_end": "the difficulty of our new test collection.",
+      "locator": "Section 4, Table 1, Table 5",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We use the claims from the SCIFACT-ORIG test",
+      "quote_end": "test set as our claims for SCIFACT-OPEN.",
+      "locator": "Section 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "We perform substantial analysis (§5) to better understand",
+      "quote_end": "able to discern substantive performance differences across models.",
+      "locator": "Section 5, Section 8",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "Subscripts indicate standard deviations over 1,000 bootstrap-resampled versions",
+      "quote_end": "of the claims in SCIFACT-OPEN (see Appendix C).",
+      "locator": "Section 4, Table 5",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "From the roughly 6.5 million articles that pass",
+      "quote_end": "include the 5K abstracts from SCIFACT-ORIG.",
+      "locator": "Section 3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 3,
+      "quote_start": "We choose to limit the corpus to 500K",
+      "quote_end": "sufficient annotation coverage of the available evidence.",
+      "locator": "Section 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Model performance drops by 15 to 30",
+      "quote_end": "to large corpora unseen during training.",
+      "locator": "Section 4, Table 5",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 13,
+      "quote_start": "All differences are significant at the 0.05 level.",
+      "quote_end": "All differences are significant at the 0.05 level.",
+      "locator": "Appendix B.1, Table 7",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "In particular, the performance of existing models declines",
+      "quote_end": "not yet ready for deployment at scale.",
+      "locator": "Section 7",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 12,
+      "quote_start": "Early in annotation, we noticed that the systems",
+      "quote_end": "due to differences in negative sampling rate.",
+      "locator": "Appendix A.4",
+      "confidence": "high"
+    }
+  ]
+}
+```

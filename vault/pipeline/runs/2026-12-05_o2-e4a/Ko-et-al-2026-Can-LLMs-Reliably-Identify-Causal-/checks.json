@@ -1,0 +1,1371 @@
+[
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Under Basic prompting on 1,000 abstracts, Gemini 3.1 Pro achieves the highest end-to-end weighted F1 (0.853), followed by Claude Opus 4.6 (0.834), Llama 3.3 70B (0.831), Qwen 3.5 397B (0.830), Claude Sonnet 4.5 (0.820), GPT-4o (0.810), GPT-5 (0.805), and GPT-4o mini (0.799).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9863845384578284,
+    "fidelity": 0.9540988434775692,
+    "numbers_in_source": 0.979347917091137,
+    "table_cell_matches": 0.9089131435270145,
+    "_tokens": 1461
+   },
+   "liquid": {
+    "relevancy": 0.9386642107304028,
+    "fidelity": 0.9800744759945055,
+    "numbers_in_source": 0.9914803700008278,
+    "table_cell_matches": 0.9656095323123732,
+    "_tokens": 1272
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1614
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.967,
+    "numbers_in_source": 0.978,
+    "table_cell_matches": 0.897
+   },
+   "score": 0.897,
+   "spread": 0.148
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 1,000 abstracts, the end-to-end evaluation scope, and the full version and parameter labels for models referred to by shortened names.",
+   "reason": "Both quoted spans are fully visible and match, and the highlighted text reports all eight weighted F1 scores in the stated Basic-prompting order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "More elaborate prompting strategies do not consistently improve end-to-end weighted F1: Basic is best for 3 of 8 models (Gemini 3.1 Pro 0.853, Llama 3.3 70B 0.831, GPT-5 0.805) and ties CoT for GPT-4o mini (0.799), while best alternative scores are 0.846 for Claude Opus 4.6 (SR), 0.836 for Qwen 3.5 397B (FS), 0.827 for GPT-4o (CoT), and 0.823 for Claude Sonnet 4.5 (SR), with lowest overall score 0.711 for GPT-4o mini (SR).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9870258220943796,
+    "fidelity": 0.9389114705373464,
+    "numbers_in_source": 0.9793076619820575,
+    "table_cell_matches": 0.8013743102313124,
+    "_tokens": 1391
+   },
+   "liquid": {
+    "relevancy": 0.8934988634212365,
+    "fidelity": 0.9345474328551134,
+    "numbers_in_source": 0.9776872116207627,
+    "table_cell_matches": 0.8197010993033061,
+    "_tokens": 1220
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1540
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.935,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.799
+   },
+   "score": 0.799,
+   "spread": 0.097
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Table 1’s column headers and first six model rows, including the full model names.",
+   "reason": "Both quoted spans are visible and the prose supports the conclusion that more elaborate prompts do not consistently improve performance, but the cropped table prevents verification of all cited row and column assignments and of 0.711 as the overall minimum."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Open-weight models perform competitively with proprietary models: under Basic prompting Llama 3.3 70B (0.831) ranks third and Qwen 3.5 397B (0.830) ranks fourth out of 8 models, and under Few-Shot prompting Qwen 3.5 397B ties Claude Opus 4.6 for the highest weighted F1 at 0.836.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9830739028879688,
+    "fidelity": 0.9729919519534412,
+    "numbers_in_source": 0.9886927088421322,
+    "table_cell_matches": 0.8872233933736223,
+    "_tokens": 945
+   },
+   "liquid": {
+    "relevancy": 0.9144907845780351,
+    "fidelity": 0.9431609345449079,
+    "numbers_in_source": 0.9720457967953804,
+    "table_cell_matches": 0.875837916061859,
+    "_tokens": 823
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1113
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.962,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.823
+   },
+   "score": 0.823,
+   "spread": 0.181
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Llama 3.3 70B's Basic score of 0.831, Claude Opus 4.6's Few-Shot table entry, and the full count of eight models.",
+   "reason": "The full highlighted quote confirms the rankings and the tie at 0.836, and Qwen's scores are visible, but the table is cut off before the Llama and Claude Opus rows."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F4",
+  "tier": "secondary",
+  "statement": "Across all 32 end-to-end model-prompt configurations, overall accuracy ranges from 0.698 (GPT-4o mini SR) to 0.853 (Gemini 3.1 Pro Basic) and macro F1 ranges from 0.644 (GPT-4o mini SR) to 0.808 (Gemini 3.1 Pro Basic).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9290679942712367,
+    "fidelity": 0.9436096876585653,
+    "numbers_in_source": 0.9846805957006248,
+    "table_cell_matches": 0.9528646964852345,
+    "_tokens": 935
+   },
+   "liquid": {
+    "relevancy": 0.7730003459450037,
+    "fidelity": 0.9595874774420711,
+    "numbers_in_source": 0.9846549747602096,
+    "table_cell_matches": 0.9309218813820258,
+    "_tokens": 817
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1123
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.872,
+    "fidelity": 0.958,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.887
+   },
+   "score": 0.872,
+   "spread": 0.176
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 32 configurations, the model names for the highlighted rows, the metric headers, and the remaining rows needed to verify the extrema across all configurations.",
+   "reason": "Both highlighted rows match the quoted spans, and the Basic row has the higher value in both reported metric positions: 0.853 versus 0.698 and 0.808 versus 0.644."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "Using 1,000 bootstrap resamples under Basic prompting, 95% confidence intervals for weighted F1 overlap among top-tier models (Gemini 3.1 Pro [0.831, 0.874] vs Claude Opus 4.6 [0.810, 0.860], Llama 3.3 70B [0.806, 0.855], Qwen 3.5 397B [0.805, 0.856]), whereas false-positive rate 95% CIs do not overlap between Gemini 3.1 Pro ([23.7%, 34.6%]) and GPT-5 ([45.8%, 57.5%]).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9447632004047103,
+    "fidelity": 0.8793139564480186,
+    "numbers_in_source": 0.9794835985903181,
+    "table_cell_matches": 0.7672011954536676,
+    "_tokens": 1407
+   },
+   "liquid": {
+    "relevancy": 0.6616071144346484,
+    "fidelity": 0.9366370078424174,
+    "numbers_in_source": 0.9784313262048653,
+    "table_cell_matches": 0.8758378776990595,
+    "_tokens": 1213
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1574
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.851,
+    "fidelity": 0.928,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.832
+   },
+   "score": 0.832,
+   "spread": 0.285
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 1,000 bootstrap resamples, the Basic prompting setting, and the 95% confidence level are not shown in the crop.",
+   "reason": "The highlighted spans match the quotes, and the visible rows show the reported overlap among the weighted F1 intervals and no overlap between the Gemini 3.1 Pro and GPT-5 false-positive rate intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Under Basic prompting, all 8 LLMs show a systematic class-level F1 asymmetry, scoring 0.867 (GPT-4o and GPT-4o mini) to 0.901 (Gemini 3.1 Pro) on truly causal conclusions versus 0.581 (GPT-5) to 0.715 (Gemini 3.1 Pro) on truly non-causal conclusions, with per-model gaps ranging from 0.186 (Gemini 3.1 Pro) to 0.303 (GPT-5).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.985681643205606,
+    "fidelity": 0.8259064310617931,
+    "numbers_in_source": 0.9621767004768,
+    "table_cell_matches": 0.8902506263083154,
+    "_tokens": 1189
+   },
+   "liquid": {
+    "relevancy": 0.9286582127939896,
+    "fidelity": 0.9294202613263113,
+    "numbers_in_source": 0.9747381336954616,
+    "table_cell_matches": 0.9231077211580132,
+    "_tokens": 1040
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1376
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.943,
+    "table_cell_matches": 0.902
+   },
+   "score": 0.896,
+   "spread": 0.107
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": false,
+   "quote_matches": false,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted prose sentence and the column headers identifying the Basic-prompting F1 metrics.",
+   "reason": "The two quoted table rows match, and the displayed values support the reported ranges and gaps, but the prose portion of the quote is not visible."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Under Basic prompting, all 8 LLMs exhibit high false-positive rates on truly non-causal abstracts—ranging from 29.2% (Gemini 3.1 Pro) and 31.9% (GPT-4o) to 44.5% (Claude Sonnet 4.5) and 51.5% (GPT-5)—compared with much lower missed rates on truly causal abstracts of 6.5% (GPT-5) to 14.9% (GPT-4o).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9860406604990478,
+    "fidelity": 0.793177769671647,
+    "numbers_in_source": 0.9396667915163628,
+    "table_cell_matches": 0.8538985953302506,
+    "_tokens": 1147
+   },
+   "liquid": {
+    "relevancy": 0.8945938446106848,
+    "fidelity": 0.9040091525055918,
+    "numbers_in_source": 0.9523008730501258,
+    "table_cell_matches": 0.8795602432691022,
+    "_tokens": 1008
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1321
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.867,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.867,
+   "spread": 0.111
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The total of 8 models and the GPT-5 table row, including its 6.5% Basic missed rate.",
+   "reason": "The quoted spans match and the visible rows show higher false-positive rates than missed rates, but the GPT-5 row is outside the crop, so the 6.5% lower endpoint of the missed-rate range cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Few-Shot prompting reduces false-positive rates across all 8 LLMs by an average of 13.3 percentage points (from −1.5 pp for Llama 3.3 70B to −28.0 pp for Claude Sonnet 4.5), improves non-causal F1 for 6 of 8 models (mean Δ = +0.026), and is largely neutral on aggregate weighted F1 (mean Δ = −0.007, ranging from −0.028 for GPT-4o to +0.006 for Qwen 3.5 397B).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9776884590477204,
+    "fidelity": 0.8471697230696297,
+    "numbers_in_source": 0.9498522054735382,
+    "table_cell_matches": 0.8424443570644053,
+    "_tokens": 1273
+   },
+   "liquid": {
+    "relevancy": 0.870721626875994,
+    "fidelity": 0.9108050697522632,
+    "numbers_in_source": 0.9769180069978647,
+    "table_cell_matches": 0.8019817810427279,
+    "_tokens": 1137
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.5,
+    "_tokens": 1457
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.943,
+    "fidelity": 0.884,
+    "numbers_in_source": 0.936,
+    "table_cell_matches": 0.715
+   },
+   "score": 0.715,
+   "spread": 0.342
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table 2 is not shown, so the full model version labels and the model-specific weighted F1 endpoints (−0.028 for GPT-4o and +0.006 for Qwen 3.5 397B) are not visible.",
+   "reason": "The highlighted quote is complete across the two columns and matches the reported false-positive reduction, improvement in non-causal F1, and near-neutral change in weighted F1."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Chain-of-Thought prompting improves weighted F1 for only 2 of 8 LLMs (Claude Opus 4.6 by +0.001 and GPT-4o by +0.017), notably degrades Claude Sonnet 4.5 by −0.019 (reducing FPR by −30.7 pp while its missed rate triples from 0.077 under Basic to 0.236 under CoT), and increases FPR for GPT-5 (+1.9 pp).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.979849399771333,
+    "fidelity": 0.5291985275530352,
+    "numbers_in_source": 0.8723026583313369,
+    "table_cell_matches": 0.5005409715448941,
+    "_tokens": 1298
+   },
+   "liquid": {
+    "relevancy": 0.8945938778758218,
+    "fidelity": 0.42542235197607536,
+    "numbers_in_source": 0.7344376856035179,
+    "table_cell_matches": 0.7253221095236229,
+    "_tokens": 1158
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.6224593312018546,
+    "numbers_in_source": 0.679178699175393,
+    "table_cell_matches": 0.5621765008857981,
+    "_tokens": 1466
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.526,
+    "numbers_in_source": 0.762,
+    "table_cell_matches": 0.596
+   },
+   "score": 0.526,
+   "spread": 0.225
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "Claude Sonnet 4.5’s FPR decrease of 30.7 percentage points, GPT-5’s FPR increase of 1.9 percentage points, and the table headers needed to identify the +0.001 entry.",
+   "reason": "The visible prose supports the reported directions but gives Claude Opus a weighted F1 gain of +0.002, not +0.001."
+  },
+  "dispute": false,
+  "final": "fail"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Self-Refinement prompting yields highly model-dependent effects: Qwen 3.5 397B reduces false positives by 32.7 percentage points (27.4% flips, ΔF1,w = −0.054), GPT-5 is the only model whose false positives increase (+8.1 pp, 7.5% flips, ΔF1,w = −0.014), GPT-4o mini flips 40.1% of predictions with 0.0 pp net FPR change (ΔF1,w = −0.088), and Claude Opus 4.6 achieves the largest weighted F1 gain (+0.012, −4.3 pp FPR, 5.8% flips).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9825484336817335,
+    "fidelity": 0.91915723592762,
+    "numbers_in_source": 0.9829740858828847,
+    "table_cell_matches": 0.7995309914527986,
+    "_tokens": 1651
+   },
+   "liquid": {
+    "relevancy": 0.8758378776990595,
+    "fidelity": 0.8345690488689224,
+    "numbers_in_source": 0.9467668254597437,
+    "table_cell_matches": 0.8329668448243026,
+    "_tokens": 1501
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1812
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.902,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.828
+   },
+   "score": 0.828,
+   "spread": 0.118
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Table 2 column headers; GPT-5's flip rate and weighted F1 change; GPT-4o mini's weighted F1 change; Claude Opus 4.6's flip rate, FPR change, and largest weighted F1 gain.",
+   "reason": "The highlighted prose and Qwen row match the quoted evidence, but the cropped table prevents verification of the remaining numbers and the largest weighted F1 gain."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Under Basic prompting with an SBERT cosine similarity threshold of 0.7, 26.4% (GPT-5) to 41.2% (GPT-4o mini) of end-to-end errors across the 8 LLMs are associated with imperfect extraction, whereas 59% to 74% occur despite high-similarity extractions.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9895130415989403,
+    "fidelity": 0.9442565761863578,
+    "numbers_in_source": 0.9744687374514803,
+    "table_cell_matches": 0.9065638151071073,
+    "_tokens": 860
+   },
+   "liquid": {
+    "relevancy": 0.9638396496032552,
+    "fidelity": 0.9437774673937817,
+    "numbers_in_source": 0.9650290515332739,
+    "table_cell_matches": 0.7945359658731412,
+    "_tokens": 755
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1045
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.945,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.851
+   },
+   "score": 0.851,
+   "spread": 0.112
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Basic prompting label and the table column headers are not visible.",
+   "reason": "The highlighted text confirms the 0.7 threshold and the 59–74% range, and the eight visible model rows show GPT-5 at the low end (26.4%) and GPT-4o mini at the high end (41.2%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Under Basic prompting, LLMs exhibit a 'lucky recovery' pattern in 15.3% (Claude Opus 4.6) to 25.3% (GPT-4o mini) of abstracts, assigning the correct end-to-end causal label despite imperfect conclusion extraction (SBERT cosine < 0.7).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8472879748433355,
+    "fidelity": 0.8847769230439483,
+    "numbers_in_source": 0.9848881045306253,
+    "table_cell_matches": 0.9585387127300085,
+    "_tokens": 797
+   },
+   "liquid": {
+    "relevancy": 0.7206921815626183,
+    "fidelity": 0.9117396666877842,
+    "numbers_in_source": 0.9642403727711325,
+    "table_cell_matches": 0.933118962856365,
+    "_tokens": 711
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 976
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.801,
+    "fidelity": 0.907,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.928
+   },
+   "score": 0.801,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Basic prompting setting and full set of model rows needed to confirm the minimum and maximum.",
+   "reason": "The crop shows both quoted rows, the 0.7 threshold, and the reported lucky-recovery pattern, but the table header is cut off, so the 15.3 and 25.3 values cannot be verified against the labeled Lucky column."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "Providing human-annotated conclusions as input (classification-only under Basic prompting) lowers weighted F1 for all 8 LLMs by an average of −0.022 (mean 0.801 vs 0.823 end-to-end), with per-model drops ranging from −0.006 (GPT-5) to −0.050 (GPT-4o mini).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9727310500416095,
+    "fidelity": 0.5410733028084904,
+    "numbers_in_source": 0.9612284908004335,
+    "table_cell_matches": 0.908106982954958,
+    "_tokens": 981
+   },
+   "liquid": {
+    "relevancy": 0.790736101482614,
+    "fidelity": 0.7344377544083375,
+    "numbers_in_source": 0.8667674698539626,
+    "table_cell_matches": 0.8843731522145352,
+    "_tokens": 840
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1166
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.903,
+    "fidelity": 0.719,
+    "numbers_in_source": 0.907,
+    "table_cell_matches": 0.857
+   },
+   "score": 0.719,
+   "spread": 0.34
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Basic prompting setting and the other six model rows, which are needed to confirm that every model declined and that the two visible drops are the range endpoints.",
+   "reason": "The highlighted quote and all cited values are visible and match, showing a mean weighted F1 decrease from 0.823 to 0.801 and declines for both visible models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "For conclusion extraction under Basic prompting, all 8 LLMs outperform all 4 rule-based heuristics: LLM mean SBERT cosine similarity ranges from 0.740 (GPT-4o mini, 0.665 ≥ 0.7) to 0.782 (Qwen 3.5 397B, 0.786 ≥ 0.7), whereas rule-based heuristics range from 0.592 (last sentence, 0.299 ≥ 0.7) to 0.686 (last 30% of abstract, 0.512 ≥ 0.7), a 0.096 advantage for the best LLM.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9764641517507349,
+    "fidelity": 0.8745553172954734,
+    "numbers_in_source": 0.9319744546682857,
+    "table_cell_matches": 0.8205406544912649,
+    "_tokens": 1555
+   },
+   "liquid": {
+    "relevancy": 0.8967540724352945,
+    "fidelity": 0.9507006862735488,
+    "numbers_in_source": 0.9835710092738871,
+    "table_cell_matches": 0.8795602806399455,
+    "_tokens": 1336
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1711
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.931,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.839
+   },
+   "score": 0.839,
+   "spread": 0.095
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted quotes and Table B.6 match the finding: all eight LLMs outperform all four heuristics on both reported metrics, and the best LLM leads the best heuristic by 0.096 in mean SBERT cosine similarity."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On classification-only inputs (human-annotated conclusions), fine-tuned SciBERT achieves the highest aggregate weighted F1 (0.842, non-causal F1 0.682), surpassing all 8 LLMs under Basic prompting (0.749 for GPT-4o mini to 0.820 for Gemini 3.1 Pro) by 2.2 to 9.3 percentage points, while TF-IDF with Logistic Regression (0.778) and SVM (0.775) also outperform GPT-4o mini (0.749) and TF-IDF RandomForest reaches 0.734.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9866073082653745,
+    "fidelity": 0.8325655439783765,
+    "numbers_in_source": 0.9217354599611666,
+    "table_cell_matches": 0.8849516164365367,
+    "_tokens": 1368
+   },
+   "liquid": {
+    "relevancy": 0.8934988298516644,
+    "fidelity": 0.9595874774420711,
+    "numbers_in_source": 0.9846549800904782,
+    "table_cell_matches": 0.9079473065198397,
+    "_tokens": 1243
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1546
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.911,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.876,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The use of human-annotated conclusions and Basic prompting, the full Gemini 3.1 Pro name for the 0.820 result, the table headers identifying 0.682 as non-causal F1, and the attribution of 0.734 to RandomForest.",
+   "reason": "The full highlighted quote is visible, the cited values appear in the SciBERT row or accompanying text, and the text confirms the stated performance comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "In classification-only evaluation, fine-tuned SciBERT exhibits a higher false-positive rate (0.358) than 7 of 8 LLMs—whose FPRs range from 0.127 (GPT-4o mini) and 0.192 (GPT-4o) to 0.308 (Llama 3.3 70B), with only GPT-5 higher at 0.396—while classical TF-IDF classifiers have the highest FPRs (0.427 to 0.750).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9694890907229001,
+    "fidelity": 0.8928761670150519,
+    "numbers_in_source": 0.9708922414989727,
+    "table_cell_matches": 0.7438336623872878,
+    "_tokens": 1218
+   },
+   "liquid": {
+    "relevancy": 0.7689178480653931,
+    "fidelity": 0.8807794852980975,
+    "numbers_in_source": 0.9586813604817841,
+    "table_cell_matches": 0.8945938778758216,
+    "_tokens": 1075
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1385
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.904,
+    "fidelity": 0.905,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.84
+   },
+   "score": 0.84,
+   "spread": 0.205
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Classification-only FPRs for GPT-4o (0.192) and Llama 3.3 70B (0.308).",
+   "reason": "The highlighted evidence matches the quote and supports the stated comparisons, but the crop omits the two classification-only table rows needed to verify those FPRs."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "In human validation of 100 stratified GPT-4o (Basic) extraction pairs on a 5-point scale, mean human scores increase monotonically with SBERT cosine similarity from 4.00 ([0.00, 0.50]) to 4.88 ((0.85, 1.01]; overall mean 4.44, 79% scoring 4 or 5, 0 scoring 1), with Spearman ρ = 0.397 (p < 0.0001) and Pearson r = 0.412 (p < 0.0001).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6781398491518966,
+    "fidelity": 0.8723210350753534,
+    "numbers_in_source": 0.9626942850883998,
+    "table_cell_matches": 0.681799609396486,
+    "_tokens": 1413
+   },
+   "liquid": {
+    "relevancy": 0.4884423360391291,
+    "fidelity": 0.9366370078424173,
+    "numbers_in_source": 0.9634345813541488,
+    "table_cell_matches": 0.8923938078141637,
+    "_tokens": 1227
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1590
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.615,
+    "fidelity": 0.927,
+    "numbers_in_source": 0.94,
+    "table_cell_matches": 0.768
+   },
+   "score": 0.615,
+   "spread": 0.211
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Table B.5’s cosine-bin bounds and endpoint means, the sample size of 100 pairs, and the stratified GPT-4o (Basic) sampling setup.",
+   "reason": "The highlighted text supports the monotonic increase and confirms the reported correlations and overall ratings, but Table B.5 is not visible, so the endpoint means of 4.00 and 4.88 cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Among 117 non-causal abstracts persistently misclassified as causal by GPT-5 under both Basic and CoT prompts, 43.6% (51/117) are extraction-induced and 56.4% (66/117) are classification-inherent; Few-Shot prompting corrects 29.1% (34/117) overall, resolving 43.1% (22/51) of extraction-induced cases versus 18.2% (12/66) of classification-inherent cases.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8542969531734633,
+    "fidelity": 0.9782398699364736,
+    "numbers_in_source": 0.9879695534417183,
+    "table_cell_matches": 0.82881503706634,
+    "_tokens": 1223
+   },
+   "liquid": {
+    "relevancy": 0.7065194386699708,
+    "fidelity": 0.9301748506920167,
+    "numbers_in_source": 0.9309219040676728,
+    "table_cell_matches": 0.7829820357474975,
+    "_tokens": 1095
+   },
+   "baseten": {
+    "relevancy": 0.7772998611746911,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1431
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.779,
+    "fidelity": 0.961,
+    "numbers_in_source": 0.955,
+    "table_cell_matches": 0.781
+   },
+   "score": 0.779,
+   "spread": 0.148
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly state that the 117 cases are the same abstracts misclassified under both Basic and CoT prompts.",
+   "reason": "The highlighted rows and paragraph match the quoted spans and reported values, including the higher Few-Shot recovery rate for extraction-induced cases (43.1%) than for classification-inherent cases (18.2%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "In direct causal classification without an extraction step on 200 randomly sampled abstracts across 4 models (GPT-5, Claude Opus 4.6, Gemini 3.1 Pro, Qwen 3.5 397B), false-positive rates diverge more sharply than in the two-stage pipeline, with GPT-5 remaining the most biased and Qwen 3.5 397B the most calibrated.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8322957634514945,
+    "fidelity": 0.9431372750328922,
+    "numbers_in_source": 0.9920927833085412,
+    "_tokens": 734
+   },
+   "liquid": {
+    "relevancy": 0.6564117217059227,
+    "fidelity": 0.9108050697522632,
+    "numbers_in_source": 0.9323938998214539,
+    "_tokens": 654
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.6224593312018546,
+    "_tokens": 882
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.775,
+    "fidelity": 0.929,
+    "numbers_in_source": 0.849
+   },
+   "score": 0.775,
+   "spread": 0.37
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote confirms that four models directly classified 200 randomly sampled abstracts and that false-positive rates diverged more sharply than in the two-stage pipeline, with GPT-5 the most biased and Qwen the most calibrated."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The actual false-positive rates per model and the baseline pipeline's rates are not in the crop. The statement says 'two-stage pipeline' where the quote says 'end-to-end pipeline'; this is a reasonable paraphrase given the opening sentence.",
+   "reason": "Both highlighted sentences are fully visible and match the quote. The crop shows 200 abstracts, the four named models, false-positive rates diverging more sharply, GPT-5 most biased and Qwen most calibrated."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F20",
+  "tier": "primary",
+  "statement": "Across all 32 model-prompt configurations on 20 disciplines, weighted F1 varies substantially by field: biomedical disciplines (such as Cancer Biology, Developmental Biology, Immunology, Neuroscience, Oncology, Cell Biology, and Molecular Biology / Genetics) achieve median weighted F1 approaching or exceeding 0.9 with compact interquartile ranges, whereas physical-science disciplines (Materials Science, Biochemistry/Molecular Biology, Chemistry, Condensed Matter Physics) show lower medians and wider variation.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9851453273307926,
+    "fidelity": 0.9275398200983201,
+    "numbers_in_source": 0.96121530264033,
+    "table_cell_matches": 0.6402785587053903,
+    "_tokens": 744
+   },
+   "liquid": {
+    "relevancy": 0.9162813987472517,
+    "fidelity": 0.7344376167986872,
+    "numbers_in_source": 0.9089089111584988,
+    "table_cell_matches": 0.6080849482771644,
+    "_tokens": 663
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.5312093733737563,
+    "_tokens": 916
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.875,
+    "numbers_in_source": 0.907,
+    "table_cell_matches": 0.593
+   },
+   "score": 0.593,
+   "spread": 0.228
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The first quoted span about biomedical disciplines, their compact interquartile ranges, the 0.9 median weighted F1 benchmark, and the Figure 1 counts of 32 configurations and 20 disciplines.",
+   "reason": "The visible highlight matches the second quoted span and supports the lower medians and wider variation for the listed physical-science disciplines, but the first quoted span and its 0.9 benchmark are outside the crop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F21",
+  "tier": "primary",
+  "statement": "Across all 32 model-prompt configurations, biomedical disciplines achieve a higher mean specificity of 0.669 compared with 0.588 for physical and chemical disciplines, with a smaller sensitivity gap; hierarchical clustering separates high-sensitivity biomedical fields from low-sensitivity physical-science fields and shows a sensitivity-specificity inversion between GPT-family models (high sensitivity, low specificity) and conservative configurations such as Qwen 3.5 397B (SR) and Claude Sonnet 4.5 (SR).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9770274039076818,
+    "fidelity": 0.16084983935203528,
+    "numbers_in_source": 0.7415718589300944,
+    "table_cell_matches": 0.5170398501262573,
+    "_tokens": 743
+   },
+   "liquid": {
+    "relevancy": 0.9180379301353274,
+    "fidelity": 0.37010937668322347,
+    "numbers_in_source": 0.8247696725245804,
+    "table_cell_matches": 0.3281194543862172,
+    "_tokens": 652
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.5,
+    "numbers_in_source": 0.32082130082460697,
+    "table_cell_matches": 0.34864513533394575,
+    "_tokens": 932
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.344,
+    "numbers_in_source": 0.629,
+    "table_cell_matches": 0.398
+   },
+   "score": 0.344,
+   "spread": 0.504
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_numbers_list,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The first quoted span, the specificity values 0.669 and 0.588, the 32 configurations, the smaller sensitivity gap, the clustering results, and the comparison with the named conservative configurations.",
+   "reason": "The highlighted sentence matches the second quoted span and supports the low-specificity claim for GPT-family models, but the first quoted span and its numerical comparison are not visible."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F22",
+  "tier": "secondary",
+  "statement": "Pre-adjudication inter-annotator agreement between the 2 human authors on causal versus non-causal classification across the 1,000 abstracts is Cohen's κ = 0.638.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5218128900952177,
+    "fidelity": 0.9091151447637199,
+    "numbers_in_source": 0.972118094590054,
+    "_tokens": 567
+   },
+   "liquid": {
+    "relevancy": 0.540370956585546,
+    "fidelity": 0.9399819009607033,
+    "numbers_in_source": 0.9755781495049691,
+    "_tokens": 502
+   },
+   "baseten": {
+    "relevancy": 0.6513548646660542,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 727
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.571,
+    "fidelity": 0.942,
+    "numbers_in_source": 0.963
+   },
+   "score": 0.571,
+   "spread": 0.13
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the two annotators were authors or that they classified 1,000 abstracts.",
+   "reason": "The full highlighted quote reports a pre-adjudication Cohen’s κ of 0.638 for causal versus non-causal classification and describes the agreement as substantial."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the two annotators are the human authors or that the sample is 1,000 abstracts.",
+   "reason": "The highlighted text matches the quote and shows pre-adjudication Cohen's κ of 0.638 for causal/non-causal classification, described as substantial agreement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F23",
+  "tier": "tertiary",
+  "statement": "In the final adjudicated dataset of 1,000 abstracts (50 per discipline across 20 disciplines), 74.0% (n=740) are labeled causal and 26.0% (n=260) non-causal, with per-discipline causal shares ranging from 50% in Materials Science (25/50) to 98% in Organic Chemistry (49/50; 1 non-causal abstract).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3329683875730122,
+    "fidelity": 0.8390780620057583,
+    "numbers_in_source": 0.9664153233787399,
+    "table_cell_matches": 0.8674561718497257,
+    "_tokens": 984
+   },
+   "liquid": {
+    "relevancy": 0.27930788944916746,
+    "fidelity": 0.9366369659693654,
+    "numbers_in_source": 0.9634345813541488,
+    "table_cell_matches": 0.879560243269102,
+    "_tokens": 854
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1170
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.302,
+    "fidelity": 0.915,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.887
+   },
+   "score": 0.302,
+   "spread": 0.132
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The adjudication process, the explicit sampling design of 50 abstracts per discipline across 20 disciplines, and the full table needed to confirm that these are the minimum and maximum across all disciplines.",
+   "reason": "The highlighted text gives the 74.0% (740) causal and 26.0% (260) non-causal split, and the highlighted rows show 25 of 50 causal abstracts in Materials Science versus 49 of 50 in Organic Chemistry, with one non-causal abstract in the latter."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table's column headers are cut off, so the labels for 25/25/50 and 49/1/98 (causal, non-causal, causal %) are not visible. The crop also does not show '1,000 abstracts', '50 per discipline' or '20 disciplines'. The row values are consistent with the statement: 25+25=50 gives 50%, and 49+1=50 gives 98%. The 740+260=1,000 split is also consistent.",
+   "reason": "The highlighted sentence gives 74.0% (n=740) causal and 26.0% (n=260) non-causal, and the highlighted rows show Materials Science 25/25/50 and Organic Chemistry 49/1/98, matching the statement's numbers and the range from 50% to 98%."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "id": "F24",
+  "tier": "secondary",
+  "statement": "API-level safety refusals occurred for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts (excluded from metric computation), whereas all other evaluated LLMs exhibited refusal rates below 0.5%.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7324382350146337,
+    "fidelity": 0.9792319838038447,
+    "numbers_in_source": 0.9915583812648731,
+    "_tokens": 598
+   },
+   "liquid": {
+    "relevancy": 0.6108363659059066,
+    "fidelity": 0.9604745693263321,
+    "numbers_in_source": 0.9866159479107569,
+    "_tokens": 532
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 743
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.614,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.967
+   },
+   "score": 0.614,
+   "spread": 0.232
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote reports approximately 2.6% refusals for Claude Opus 4.6, confirms that those rows were excluded from metric computation, and gives refusal rates below 0.5% for the other models."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

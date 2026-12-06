@@ -1,0 +1,27 @@
+```json
+{"adjudications": [
+{"id":"F2","verdict":"A","fields":[
+{"field":"metrics[0].value (GPT 5 β_j)","a":"2.10","b":"2.10","correct":"2.10","pdf_page":15,"table_or_figure":"Table 7(b)","row":"GPT 5","column":"βj / 95% CI / Rank","span":"GPT 5 2.10 [1.93, 2.29] 1"},
+{"field":"numbers (Gemini 2.5 Pro β_j and CI)","a":"1.41 [1.01, 1.84]","b":"1.41 [1.01, 1.84]","correct":"1.41 [1.01, 1.84]","pdf_page":15,"table_or_figure":"Table 7(b)","row":"Gemini 2.5 Pro","column":"βj / 95% CI / Rank","span":"Gemini 2.5 Pro 1.41 [1.01, 1.84] 5"}],
+"reason":"All five β_j values, CIs and ranks match Table 7(b) on page 15. A's bootstrap details (1000 resamples, k=1 to 10) are on page 14. The two readers do not actually conflict on any value."},
+{"id":"F5","verdict":"A","fields":[
+{"field":"numbers GPT 5 γ_{i,1..10}","a":"-0.48, -0.55, -0.41, -0.49","b":"not extracted (B extracted a different claim, the GPT 5 deployment recommendation)","correct":"-0.48(±0.19), -0.55(±0.14), -0.41(±0.11), -0.49(±0.11); Gemini 2.5 Pro baseline 0.0","pdf_page":15,"table_or_figure":"Table 6","row":"Insertion (i): GPT 5","column":"γ_{i,1}, γ_{i,3}, γ_{i,6}, γ_{i,10}","span":"GPT 5 -0.48(±0.19) -0.55(±0.14) -0.41(±0.11) -0.49(±0.11)"}],
+"reason":"A's Table 6 values and its reading that smaller γ means harder errors are all correct. B's statement is a different finding, though it is also supported on page 15 and the 50% threshold text continues onto page 16."},
+{"id":"F6","verdict":"A","fields":[
+{"field":"Table 8 medians and means","a":"GPT 5 median 9, mean 8.56 / 8.43; DeepSeek 9, 7.77 / 7.65; Claude 5, 5.41 / 5.32; Grok 5 / 4, 4.88 / 4.60; Gemini 4, 3.83 / 3.79","b":"medians 5, 9, 4, 9, 5 (Gemini-inserted) and 5, 9, 4, 9, 4 (GPT 5-inserted)","correct":"Same as A; B's medians agree with A's","pdf_page":17,"table_or_figure":"Table 8","row":"Gemini 2.5 Pro insertion / GPT 5 identification","column":"Median, Mean, Std","span":"GPT 5 9 8.56 1.62"}],
+"reason":"All of A's Table 8 values match the table on page 17, and B's medians agree. The prose on page 16 says DeepSeek and GPT 5 typically produce 9 spans, Claude and Grok about 5, and Gemini 4."},
+{"id":"F9","verdict":"A","fields":[
+{"field":"Krippendorff α and CI","a":"0.93 [0.89, 0.96]","b":"0.93 [0.89, 0.96]","correct":"0.93 [0.89, 0.96]","pdf_page":13,"table_or_figure":"Section 5.1 text","row":"","column":"","span":"obtaining α = 0.93 with a 95% confidence interval of [0.89, 0.96]"},
+{"field":"Table 4a precision, recall, support","a":"label 1: 0.91, 0.98, 63; label 0: 0.99, 0.97, 190","b":"same","correct":"same","pdf_page":13,"table_or_figure":"Table 4(a)","row":"1","column":"Precision / Recall / Support","span":"1 0.91 0.98 63"},
+{"field":"Levenshtein threshold page","a":"pdf_page 11","b":"not given","correct":"pdf_page 9 (page 11 is not in the excerpt)","pdf_page":9,"table_or_figure":"Section 3.2.2(c) text","row":"","column":"","span":"An error is considered successfully identified, and therefore filtered, if the similarity exceeds 0.5."}],
+"reason":"The values agree and match the PDF. A's page locator for the 0.5 threshold is wrong; the threshold appears on page 9. The confusion matrix in Table 4(b) is consistent with Table 4(a) as labelled (Human rows, Auto columns), contrary to B's note."},
+{"id":"F13","verdict":"A","fields":[
+{"field":"Algorithm/Proof sample size page","a":"181 (pdf_page 15)","b":"106 + 75 (pdf_page 34)","correct":"181 = 106 + 75, page 34","pdf_page":34,"table_or_figure":"Table 16 caption","row":"","column":"","span":"Table 16: Error identification capabilities for Errors in Algorithm/Proof for 106 Gemini 2.5 Pro and 75 GPT 5 errors."},
+{"field":"GPT 5 β_j in Table 17","a":"6.59 [3.13, 9.77]","b":"6.59","correct":"6.59 [3.13, 9.77]","pdf_page":35,"table_or_figure":"Table 17","row":"GPT 5","column":"βj / 95% CI / Rank","span":"GPT 5 6.59 [3.13, 9.77] 1"}],
+"reason":"All of A's β_j values, ranks and sample sizes (257+104=361, 106+75=181, 54+43=97) match Tables 15 to 17. A's page for the 181 sample size should be 34, not 15."},
+{"id":"F14","verdict":"A","fields":[
+{"field":"Table 3 PDF Compilation row","a":"Gemini 448 (72%), 1287 (32%); GPT 5 265 (43%), 468 (5%)","b":"448 and 265 papers within subsets; 1287 and 468 errors","correct":"Gemini 448 (72%) papers, 1287 (32%) errors; GPT 5 265 (43%) papers, 468 (5%) errors","pdf_page":7,"table_or_figure":"Table 3","row":"PDF Compilation","column":"# Papers / # Errors","span":"PDF Compilation 448 (72%) 1287 (32%) 265 (43%) 468 (5%)"},
+{"field":"Internal-ID survival","a":"Gemini 39%, GPT 5 7%","b":"Gemini 1560, GPT 5 632 errors","correct":"Gemini 1560 (39%), GPT 5 632 (7%)","pdf_page":9,"table_or_figure":"Section 3.2.2(c) text","row":"","column":"","span":"After this internal identification step, only 39% of the Gemini 2.5 Pro-generated errors remain while only 7% of the GPT 5-generated errors remain."}],
+"reason":"A's counts and percentages match Table 3 and the text, and B's counts agree. B adds that the 713 benchmark pairs are sampled across the two subsets (448 + 265), which does not conflict with A. B's remark about Table 13 cannot be checked because that page is not in the excerpt."}
+]}
+```

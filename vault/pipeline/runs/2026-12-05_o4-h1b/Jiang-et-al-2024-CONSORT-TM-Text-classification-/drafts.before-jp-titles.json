@@ -1,0 +1,5000 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked individual sentences from 50 biomedical trial reports in CONSORT-TM for reporting items against human labels (overall F1 score: 0.65; mean across items: 0.59; AUC: 0.94).",
+     "quote": "Baseline PubMedBERT [A] 0.66 (0.03) 0.64 ( 0.04) 0.65 (0.03) 0.59 (0.02) 0.94(0.01)",
+     "page": "13"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked reporting items in CONSORT-TM biomedical trial sentences and beat the sentence-only baseline when given the innermost section header (overall F1 score: 0.68; mean across items: 0.60; AUC: 0.95).",
+     "quote": "(A) + innermost section headers prepended * 0.69 (0.03) 0.66 (0.04) 0.68 (0.03) 0.60 (0.02) 0.95 (0.01)",
+     "page": "13"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked reporting items in CONSORT-TM biomedical trial sentences and beat the sentence-only baseline when given the outermost section header (overall F1 score: 0.69; mean across items: 0.62; AUC: 0.95).",
+     "quote": "(A) + outermost section headers prepended* 0.70 (0.04) 0.67 (0.04) 0.69 (0.04) 0.62 (0.01) 0.95 (0.01)",
+     "page": "13"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and scored higher with all section headers than with one header or none (overall F1 score: 0.70; mean across items: 0.63; AUC: 0.96).",
+     "quote": "(A) + all section headers prepended [B] * 0.71 (0.02) 0.69 (0.04) 0.70 (0.03) 0.63 (0.03) 0.96 (0.00)",
+     "page": "13"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and had mixed results when it added absolute sentence position to section headers (overall F1 score: 0.71; mean across items: 0.62; AUC: 0.95).",
+     "quote": "(B) + absolute sentence position * 0.72 (0.03) 0.69 (0.03) 0.71 (0.03) 0.62 (0.03) 0.95 (0.00)",
+     "page": "13"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and beat the sentence-only baseline with section headers and relative sentence position (overall F1 score: 0.70; mean across items: 0.63; AUC: 0.95).",
+     "quote": "(B) + relative sentence position * 0.71 (0.02) 0.69 0.03) 0.70 (0.02) 0.63 (0.01) 0.95 (0.01)",
+     "page": "13"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and beat the sentence-only baseline with all section headers and nearby sentences (overall F1 score: 0.71; mean across items: 0.64; AUC: 0.96).",
+     "quote": "(B) + contextual information * 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.64 (0.02) 0.96 (0.01)",
+     "page": "13"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "BioGPT checked CONSORT-TM biomedical trial sentences for reporting items and beat sentence-only PubMedBERT overall but scored lower across items and trailed PubMedBERT with more context (F1 score: 0.68 overall; 0.55 across items).",
+     "quote": "BioGPT * 0.68 0.68 0.68 0.55 -",
+     "page": "13"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 zero-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the reported fine-tuned model results (overall F1 score: 0.51; mean across items: 0.49).",
+     "quote": "GPT-4 (zero-shot) 0.48 0.54 0.51 0.49 -",
+     "page": "13"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 one-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored lower than with zero-shot prompting (F1 score: 0.48 both overall and across items).",
+     "quote": "GPT-4 (one-shot) 0.50 0.45 0.48 0.48 -",
+     "page": "13"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 five-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the zero-shot and one-shot versions (overall F1 score: 0.46; mean across items: 0.47).",
+     "quote": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -",
+     "page": "13"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences against human labels (F1 score above 0.8 for 8 of 34 reporting items; below 0.5 for 9 items; 0.00 for changes to trial design and changes to outcomes).",
+     "quote": "The best-performing PubMedBERT model yields over 0.8 F1 score for 8 items at the sentence level (out of 34), all of which contain more than 100 instances in the dataset (Supplementary File Table S2).",
+     "page": "14"
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "type": "EVD",
+     "source_id": "F13",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences against human labels (F1 score: 0.89 for objectives; 0.75 for methods; 0.62 for results; 0.88 for registration; 0.83 for protocol access; 0.79 for funding).",
+     "quote": "The performance is highest for items related to Introduction (0.89 F1 for 2b (Objectives)), followed by Methods sections (0.75 F1). It is lowest for Results-related items (0.62 F1).",
+     "page": "14"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT plus rules checked whether CONSORT-TM biomedical trial reports mentioned reporting items anywhere, against human labels (overall F1 score: 0.95; mean across items: 0.79; at least 0.8 for 26 of 36 items).",
+     "quote": "The article-level classification results combine both the best-performing PubMedBERT model (2b to 25) and the rule-based method (1a and 1b), reaching high micro-F1 score of 0.95 (Supplementary File Table S2).",
+     "page": "14"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "Bespoke rules checked 50 CONSORT-TM biomedical trial reports for titles that identified randomization and for structured abstracts, matching human labels (F1 score: 1.00 for each item).",
+     "quote": "Both items 1a and 1b are recognized accurately, showing that the simple rules are sufficient for these items.",
+     "page": "14"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "BioGPT checked CONSORT-TM biomedical trial sentences against human labels (F1 score: 0.55 across items; 0.95 for data collection setting; 0.91 for registration; 0.90 each for eligibility and sample size; 0.00 for 6 items).",
+     "quote": "MACRO 0.59 0.55 0.55",
+     "page": "35"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 zero-shot checked sentences from 10 CONSORT-TM biomedical trials and beat reported PubMedBERT scores on two rare items (F1 score: 1.00 vs. 0.48 for stopping guidelines; 0.74 vs. 0.40 for allocation concealment).",
+     "quote": "GPT-4 showed improved recognition of some rare items, such as 7b (Interim Analysis/Stopping Guidelines), 9 (Allocation Concealment), and 11b (Similarity of Interventions); while its performance on common items, such as 6a (Outcomes), and 12a (Statistical Methods for Outcomes) was notably lower.",
+     "page": "12"
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "type": "EVD",
+     "source_id": "F18",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and gained no overall improvement from GPT-4-generated training examples (F1 score with and without examples: 0.64 overall; 0.59 across items).",
+     "quote": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63",
+     "page": "15"
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "type": "EVD",
+     "source_id": "F19",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and did not significantly beat its baseline after training on GPT-4 rephrasings (overall F1 score: 0.65; mean across items: 0.59).",
+     "quote": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62",
+     "page": "15"
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "type": "EVD",
+     "source_id": "F20",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and did not significantly beat its baseline after training on EDA examples (overall F1 score: 0.65; mean across items: 0.59).",
+     "quote": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64",
+     "page": "15"
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "type": "EVD",
+     "source_id": "F21",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and gained most with UMLS-EDA examples, though not significantly over baseline (overall F1 score: 0.66, up 2 percentage points; mean across items: 0.60).",
+     "quote": "For the baseline model (sentence text only), UMLS-EDA improves the results most (2 percentage points).",
+     "page": "15"
+    },
+    "E-F22": {
+     "id": "E-F22",
+     "type": "EVD",
+     "source_id": "F22",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and had no significant change with GPT-4-generated examples (overall F1 score: 0.71 either way; mean across items: 0.63 vs. 0.64 without examples).",
+     "quote": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63",
+     "page": "15"
+    },
+    "E-F23": {
+     "id": "E-F23",
+     "type": "EVD",
+     "source_id": "F23",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and did not differ significantly from its unaugmented version after training on GPT-4 rephrasings (overall F1 score: 0.71; mean across items: 0.62).",
+     "quote": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62",
+     "page": "15"
+    },
+    "E-F24": {
+     "id": "E-F24",
+     "type": "EVD",
+     "source_id": "F24",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and did not differ significantly from its unaugmented version after training on EDA examples (overall F1 score: 0.71; mean across items: 0.64).",
+     "quote": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64",
+     "page": "15"
+    },
+    "E-F25": {
+     "id": "E-F25",
+     "type": "EVD",
+     "source_id": "F25",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and scored higher across items with UMLS-EDA than with GPT-4 examples, but did not significantly beat the original (overall F1 score: 0.71; mean across items: 0.66).",
+     "quote": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66",
+     "page": "15"
+    },
+    "E-F26": {
+     "id": "E-F26",
+     "type": "EVD",
+     "source_id": "F26",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT trained on methods checked CONSORT-TM biomedical trial methods sentences and beat full-report training overall but scored lower across reporting items (overall F1 score: 0.79 vs. 0.75; mean across items: 0.61 vs. 0.63).",
+     "quote": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63",
+     "page": "16"
+    },
+    "E-F27": {
+     "id": "E-F27",
+     "type": "EVD",
+     "source_id": "F27",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT trained on results checked CONSORT-TM biomedical trial results sentences and beat full-report training overall but scored lower across reporting items (overall F1 score: 0.63 vs. 0.62; mean across items: 0.59 vs. 0.64).",
+     "quote": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64",
+     "page": "16"
+    },
+    "E-F28": {
+     "id": "E-F28",
+     "type": "EVD",
+     "source_id": "F28",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked discussion reporting items in CONSORT-TM biomedical trials and scored higher overall with section-only than full-report training, but lower across items (overall F1 score: 0.68 vs. 0.67; mean across items: 0.57 vs. 0.60).",
+     "quote": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60",
+     "page": "16"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 189,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 220,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 226,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 220,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 206,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 194,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F13": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 185,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 217,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F18": {
+     "chars": 220,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F19": {
+     "chars": 207,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F20": {
+     "chars": 202,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F21": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "UMLS"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F22": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F23": {
+     "chars": 224,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F24": {
+     "chars": 219,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F25": {
+     "chars": 241,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "UMLS"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F26": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F27": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F28": {
+     "chars": 240,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked individual sentences from 50 biomedical trial reports in CONSORT-TM for reporting items against human labels (overall F1 score: 0.65; mean across items: 0.59; AUC: 0.94).",
+     "quote": "Baseline PubMedBERT [A] 0.66 (0.03) 0.64 ( 0.04) 0.65 (0.03) 0.59 (0.02) 0.94(0.01)",
+     "page": "13"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked reporting items in CONSORT-TM biomedical trial sentences and beat the sentence-only baseline when given the innermost section header (overall F1 score: 0.68; mean across items: 0.60; AUC: 0.95).",
+     "quote": "(A) + innermost section headers prepended * 0.69 (0.03) 0.66 (0.04) 0.68 (0.03) 0.60 (0.02) 0.95 (0.01)",
+     "page": "13"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked reporting items in CONSORT-TM biomedical trial sentences and beat the sentence-only baseline when given the outermost section header (overall F1 score: 0.69; mean across items: 0.62; AUC: 0.95).",
+     "quote": "(A) + outermost section headers prepended* 0.70 (0.04) 0.67 (0.04) 0.69 (0.04) 0.62 (0.01) 0.95 (0.01)",
+     "page": "13"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and scored higher with all section headers than with one header or none (overall F1 score: 0.70; mean across items: 0.63; AUC: 0.96).",
+     "quote": "(A) + all section headers prepended [B] * 0.71 (0.02) 0.69 (0.04) 0.70 (0.03) 0.63 (0.03) 0.96 (0.00)",
+     "page": "13"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and had mixed results when it added absolute sentence position to section headers (overall F1 score: 0.71; mean across items: 0.62; AUC: 0.95).",
+     "quote": "(B) + absolute sentence position * 0.72 (0.03) 0.69 (0.03) 0.71 (0.03) 0.62 (0.03) 0.95 (0.00)",
+     "page": "13"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and beat the sentence-only baseline with section headers and relative sentence position (overall F1 score: 0.70; mean across items: 0.63; AUC: 0.95).",
+     "quote": "(B) + relative sentence position * 0.71 (0.02) 0.69 0.03) 0.70 (0.02) 0.63 (0.01) 0.95 (0.01)",
+     "page": "13"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and beat the sentence-only baseline with all section headers and nearby sentences (overall F1 score: 0.71; mean across items: 0.64; AUC: 0.96).",
+     "quote": "(B) + contextual information * 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.64 (0.02) 0.96 (0.01)",
+     "page": "13"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "BioGPT checked CONSORT-TM biomedical trial sentences for reporting items and beat sentence-only PubMedBERT overall but scored lower across items and trailed PubMedBERT with more context (F1 score: 0.68 overall; 0.55 across items).",
+     "quote": "BioGPT * 0.68 0.68 0.68 0.55 -",
+     "page": "13"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 zero-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the reported fine-tuned model results (overall F1 score: 0.51; mean across items: 0.49).",
+     "quote": "GPT-4 (zero-shot) 0.48 0.54 0.51 0.49 -",
+     "page": "13"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 one-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored lower than with zero-shot prompting (F1 score: 0.48 both overall and across items).",
+     "quote": "GPT-4 (one-shot) 0.50 0.45 0.48 0.48 -",
+     "page": "13"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 five-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the zero-shot and one-shot versions (overall F1 score: 0.46; mean across items: 0.47).",
+     "quote": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -",
+     "page": "13"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences against human labels (F1 score above 0.8 for 8 of 34 reporting items; below 0.5 for 9 items; 0.00 for changes to trial design and changes to outcomes).",
+     "quote": "The best-performing PubMedBERT model yields over 0.8 F1 score for 8 items at the sentence level (out of 34), all of which contain more than 100 instances in the dataset (Supplementary File Table S2).",
+     "page": "14"
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "type": "EVD",
+     "source_id": "F13",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences against human labels (F1 score: 0.89 for objectives; 0.75 for methods; 0.62 for results; 0.88 for registration; 0.83 for protocol access; 0.79 for funding).",
+     "quote": "The performance is highest for items related to Introduction (0.89 F1 for 2b (Objectives)), followed by Methods sections (0.75 F1). It is lowest for Results-related items (0.62 F1).",
+     "page": "14"
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT plus rules checked whether CONSORT-TM biomedical trial reports mentioned reporting items anywhere, against human labels (overall F1 score: 0.95; mean across items: 0.79; at least 0.8 for 26 of 36 items).",
+     "quote": "The article-level classification results combine both the best-performing PubMedBERT model (2b to 25) and the rule-based method (1a and 1b), reaching high micro-F1 score of 0.95 (Supplementary File Table S2).",
+     "page": "14"
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "Bespoke rules checked 50 CONSORT-TM biomedical trial reports for titles that identified randomization and for structured abstracts, matching human labels (F1 score: 1.00 for each item).",
+     "quote": "Both items 1a and 1b are recognized accurately, showing that the simple rules are sufficient for these items.",
+     "page": "14"
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "BioGPT checked CONSORT-TM biomedical trial sentences against human labels (F1 score: 0.55 across items; 0.95 for data collection setting; 0.91 for registration; 0.90 each for eligibility and sample size; 0.00 for 6 items).",
+     "quote": "MACRO 0.59 0.55 0.55",
+     "page": "35"
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "type": "EVD",
+     "source_id": "F17",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "GPT-4 zero-shot checked sentences from 10 CONSORT-TM biomedical trials and beat reported PubMedBERT scores on two rare items (F1 score: 1.00 vs. 0.48 for stopping guidelines; 0.74 vs. 0.40 for allocation concealment).",
+     "quote": "GPT-4 showed improved recognition of some rare items, such as 7b (Interim Analysis/Stopping Guidelines), 9 (Allocation Concealment), and 11b (Similarity of Interventions); while its performance on common items, such as 6a (Outcomes), and 12a (Statistical Methods for Outcomes) was notably lower.",
+     "page": "12"
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "type": "EVD",
+     "source_id": "F18",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and gained no overall improvement from GPT-4-generated training examples (F1 score with and without examples: 0.64 overall; 0.59 across items).",
+     "quote": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63",
+     "page": "15"
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "type": "EVD",
+     "source_id": "F19",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and did not significantly beat its baseline after training on GPT-4 rephrasings (overall F1 score: 0.65; mean across items: 0.59).",
+     "quote": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62",
+     "page": "15"
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "type": "EVD",
+     "source_id": "F20",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and did not significantly beat its baseline after training on EDA examples (overall F1 score: 0.65; mean across items: 0.59).",
+     "quote": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64",
+     "page": "15"
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "type": "EVD",
+     "source_id": "F21",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and gained most with UMLS-EDA examples, though not significantly over baseline (overall F1 score: 0.66, up 2 percentage points; mean across items: 0.60).",
+     "quote": "For the baseline model (sentence text only), UMLS-EDA improves the results most (2 percentage points).",
+     "page": "15"
+    },
+    "E-F22": {
+     "id": "E-F22",
+     "type": "EVD",
+     "source_id": "F22",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and had no significant change with GPT-4-generated examples (overall F1 score: 0.71 either way; mean across items: 0.63 vs. 0.64 without examples).",
+     "quote": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63",
+     "page": "15"
+    },
+    "E-F23": {
+     "id": "E-F23",
+     "type": "EVD",
+     "source_id": "F23",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and did not differ significantly from its unaugmented version after training on GPT-4 rephrasings (overall F1 score: 0.71; mean across items: 0.62).",
+     "quote": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62",
+     "page": "15"
+    },
+    "E-F24": {
+     "id": "E-F24",
+     "type": "EVD",
+     "source_id": "F24",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and did not differ significantly from its unaugmented version after training on EDA examples (overall F1 score: 0.71; mean across items: 0.64).",
+     "quote": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64",
+     "page": "15"
+    },
+    "E-F25": {
+     "id": "E-F25",
+     "type": "EVD",
+     "source_id": "F25",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and scored higher across items with UMLS-EDA than with GPT-4 examples, but did not significantly beat the original (overall F1 score: 0.71; mean across items: 0.66).",
+     "quote": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66",
+     "page": "15"
+    },
+    "E-F26": {
+     "id": "E-F26",
+     "type": "EVD",
+     "source_id": "F26",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT trained on methods checked CONSORT-TM biomedical trial methods sentences and beat full-report training overall but scored lower across reporting items (overall F1 score: 0.79 vs. 0.75; mean across items: 0.61 vs. 0.63).",
+     "quote": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63",
+     "page": "16"
+    },
+    "E-F27": {
+     "id": "E-F27",
+     "type": "EVD",
+     "source_id": "F27",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT trained on results checked CONSORT-TM biomedical trial results sentences and beat full-report training overall but scored lower across reporting items (overall F1 score: 0.63 vs. 0.62; mean across items: 0.59 vs. 0.64).",
+     "quote": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64",
+     "page": "16"
+    },
+    "E-F28": {
+     "id": "E-F28",
+     "type": "EVD",
+     "source_id": "F28",
+     "tier": "primary",
+     "link_reasons": {},
+     "statement": "PubMedBERT checked discussion reporting items in CONSORT-TM biomedical trials and scored higher overall with section-only than full-report training, but lower across items (overall F1 score: 0.68 vs. 0.67; mean across items: 0.57 vs. 0.60).",
+     "quote": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60",
+     "page": "16"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 189,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 210,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 220,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 226,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 220,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 206,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 194,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F13": {
+     "chars": 213,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F15": {
+     "chars": 185,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F16": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F17": {
+     "chars": 217,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F18": {
+     "chars": 220,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F19": {
+     "chars": 207,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F20": {
+     "chars": 202,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F21": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "UMLS"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F22": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F23": {
+     "chars": 224,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F24": {
+     "chars": 219,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F25": {
+     "chars": 241,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "UMLS"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F26": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F27": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F28": {
+     "chars": 240,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F29": {
+    "id": "E-F29",
+    "type": "EVD",
+    "source_id": "F29",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13",
+     "E-F14",
+     "E-F15",
+     "E-F16",
+     "E-F17",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25",
+     "E-F26",
+     "E-F27",
+     "E-F28"
+    ],
+    "link_reasons": {
+     "E-F1": "The corpus defines the human reference for the baseline.",
+     "E-F2": "The corpus defines the human reference for the input comparison.",
+     "E-F3": "The corpus defines the human reference for the input comparison.",
+     "E-F4": "The corpus defines the human reference for the input comparison.",
+     "E-F5": "The corpus describes the pool of sentences available for evaluation.",
+     "E-F6": "The corpus describes the pool of sentences available for evaluation.",
+     "E-F7": "The corpus defines the human reference for the best sentence classifier.",
+     "E-F8": "The corpus defines the human reference for the BioGPT evaluation.",
+     "E-F9": "The corpus defines the source of the human labels used to check GPT-4.",
+     "E-F10": "The corpus defines the source of the human labels used to check GPT-4.",
+     "E-F11": "The corpus defines the source of the human labels used to check GPT-4.",
+     "E-F12": "The corpus shows how the checklist items were represented in the labeled sentences.",
+     "E-F13": "The corpus describes the human annotations behind the item-level evaluation.",
+     "E-F14": "The corpus identifies the trial reports behind the article-level evaluation.",
+     "E-F15": "The corpus describes the checklist labels available across the trial reports.",
+     "E-F16": "The corpus describes the source of the human reference labels.",
+     "E-F17": "The corpus describes the pool of reports from which the GPT-4 test set was drawn.",
+     "E-F18": "The small corpus explains why the study tested extra training examples.",
+     "E-F19": "The small corpus explains why the study tested extra training examples.",
+     "E-F20": "The small corpus explains why the study tested extra training examples.",
+     "E-F21": "The small corpus explains why the study tested extra training examples.",
+     "E-F22": "The small corpus explains why the study tested extra training examples.",
+     "E-F23": "The small corpus explains why the study tested extra training examples.",
+     "E-F24": "The small corpus explains why the study tested extra training examples.",
+     "E-F25": "The small corpus explains why the study tested extra training examples.",
+     "E-F26": "The corpus describes the trial reports and human labels behind the section-specific comparison.",
+     "E-F27": "The corpus describes the trial reports and human labels behind the section-specific comparison.",
+     "E-F28": "The corpus describes the trial reports and human labels behind the section-specific comparison."
+    },
+    "statement": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM, giving the models a reference for 36 of the 37 annotated checklist items after Background was excluded.",
+    "quote": "It contains a total of 10,709 sentences, 4,845 (45%) of which are annotated with 5,246 labels (i.e., a multi-label corpus).",
+    "page": 6
+   },
+   "E-F30": {
+    "id": "E-F30",
+    "type": "EVD",
+    "source_id": "F30",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F18": "The inspection shows whether GPT-4 training examples made sense.",
+     "E-F19": "The inspection shows whether GPT-4 training examples made sense.",
+     "E-F20": "The inspection shows that rule-based edits could change what a training sentence meant.",
+     "E-F21": "The inspection shows that rule-based edits could change what a training sentence meant.",
+     "E-F22": "The inspection separates the quality of GPT-4 examples from their effect on the classifier.",
+     "E-F23": "The inspection separates the quality of GPT-4 examples from their effect on the classifier.",
+     "E-F24": "The inspection identifies meaning changes in the rule-based training examples.",
+     "E-F25": "The inspection identifies meaning changes in the rule-based training examples."
+    },
+    "statement": "GPT-4 generated coherent training sentences for rare CONSORT items and mostly kept the original meaning when rephrasing, while EDA and UMLS-EDA changed the meaning in examples the authors checked.",
+    "quote": "GPT-4 is able to generate to coherent sentences in \"generative\" setting from the item descriptions. Using GPT-4 for rephrasing also seem to largely preserve the semantic content of the sentence. On the other hand, EDA and UMLS-EDA methods do not preserve meaning.",
+    "page": 14
+   },
+   "E-F31": {
+    "id": "E-F31",
+    "type": "EVD",
+    "source_id": "F31",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F7": "The error breakdown shows what the best model got wrong against the human labels.",
+     "E-F12": "The error breakdown distinguishes wrong labels from completely missed checklist items."
+    },
+    "statement": "PubMedBERT checking CONSORT-TM trial sentences against human labels most often erred by assigning a different item (37.2%, including 15.7% with partial overlap; 29.3% labeled unmarked sentences; 33.5% missed marked sentences entirely).",
+    "quote": "Most error cases involved sentences predicted to report a CONSORT item different from the original label (37.2% of errors).",
+    "page": 36
+   },
+   "E-F32": {
+    "id": "E-F32",
+    "type": "EVD",
+    "source_id": "F32",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F7": "The confusion analysis shows which checklist items the best model struggled to tell apart.",
+     "E-F12": "The confusion analysis identifies which items were mixed up and which were most often missed or falsely flagged."
+    },
+    "statement": "PubMedBERT checking CONSORT-TM trial sentences against human labels most often confused outcome results with binary outcome results or ancillary analyses and most often missed or falsely flagged interpretation.",
+    "quote": "The most confusion occurred between Outcome Results (17a) and related items Binary Outcome Results (17b) and Ancillary Analyses (18). This was followed by Statistical Methods for Outcomes (12a) and Statistical Methods for Other Analyses (12b).",
+    "page": 37
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can language models tell whether trial reports include items required by reporting guidelines?",
+    "original_wording": "To develop text classification models for determining whether the checklist items in the CONSORT reporting guidelines are reported in randomized controlled trial publications."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How much do extra training examples improve recognition of reporting checklist items?",
+    "original_wording": "To address the problem of small training dataset, we used several data augmentation methods (EDA, UMLS-EDA, text generation and rephrasing with GPT-4) and assessed their impact on the fine-tuned PubMedBERT model."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "Do models trained for specific report sections recognize checklist items more accurately than a single model for the whole report?",
+    "original_wording": "We also fine-tuned PubMedBERT models limited to checklist items associated with specific sections (e.g., Methods) to evaluate whether such models could improve performance compared to the single full model."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can language models recognize individual reporting checklist items in trial reports?",
+    "original_wording": "We develop and evaluate the first NLP models targeting automatic recognition of all CONSORT checklist items at fine granularity."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How do surrounding text, section headings, and sentence position affect recognition of reporting checklist items?",
+    "original_wording": "We compare different input representations and features for the task (context size, section information, sentence position)."
+   },
+   "Q-Q6": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How accurately do fine-tuned generative models recognize reporting checklist items compared with fine-tuned text classifiers?",
+    "original_wording": "We fine-tune a GPT-based model (BioGPT23) to study whether it confers any benefits over the models based on the BERT architecture24."
+   },
+   "Q-Q7": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How accurately can prompted LLMs recognize reporting checklist items in trial reports?",
+    "original_wording": "We assess in-context learning using GPT-4 for the task."
+   },
+   "Q-Q8": {
+    "id": "Q-Q8",
+    "type": "QUE",
+    "source_id": "Q8",
+    "title": "How much do LLM-generated training examples improve checklist item recognition compared with rule-based examples?",
+    "original_wording": "To address the data size and imbalance, we assess the ability of GPT-4 to generate useful training instances for this task and compare it to other data augmentation methods (EDA25, UMLS-EDA26)."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Fine-tuned text classifiers can recognize commonly reported checklist items in trial reports.",
+    "quote": "For common items such as Eligibility Criteria (4a), Outcomes (6a), Sample Size Determination (7a), and Registration (23), its performance is over 0.8 F1 score, indicating that the model could be used for recognizing such items in practice.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies commonly reported items as a practical use for text classifiers.",
+     "Q-Q4": "The claim addresses recognition of individual checklist items that appear often.",
+     "E-F7": "The best sentence classifier establishes overall performance against human labels.",
+     "E-F12": "The item-level scores show which common checklist items the classifier recognized well."
+    },
+    "link_stance": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F7": "supports",
+     "E-F12": "supports"
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Text classifiers can help screen trial reports for whether they report specific checklist items.",
+    "quote": "Recognition of CONSORT items at the article level is high (0.95 micro-F1). While article-level predictions may be less useful than sentence-level predictions, they can facilitate automatic screening by pointing out whether or not a publications reports a specific item.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F14",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether models can flag the presence of checklist items in whole reports.",
+     "Q-Q4": "The claim addresses recognition of specific items at the report level.",
+     "E-F14": "Whole-report recognition scores show how well the classifier flags reported items.",
+     "E-F15": "The report-level results give further evidence for screening reports for checklist items."
+    },
+    "link_stance": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F14": "supports",
+     "E-F15": "supports"
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Surrounding sentences and section headings together slightly improve checklist item recognition.",
+    "quote": "The impact of incorporating longer context versus document structure is similar and they act synergistically to further improve the performance, although this additional improvement is small.",
+    "answers_QUE": [
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q5": "The claim explains how surrounding sentences and headings affect recognition when used together.",
+     "E-F1": "The baseline anchors the comparison with richer inputs.",
+     "E-F2": "The input comparison helps isolate what context adds to the classifier.",
+     "E-F3": "The input comparison helps show the value of adding information beyond the target sentence.",
+     "E-F4": "The input comparison helps distinguish the effects of context and document structure.",
+     "E-F7": "The best model shows how the combined inputs perform."
+    },
+    "link_stance": {
+     "Q-Q5": "supports",
+     "E-F1": "supports",
+     "E-F2": "supports",
+     "E-F3": "supports",
+     "E-F4": "supports",
+     "E-F7": "supports"
+    }
+   },
+   "C-C4a": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Fine-tuned generative models show no clear advantage over fine-tuned text classifiers at recognizing checklist items.",
+    "quote": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning, or fine-tuning them.",
+    "answers_QUE": [
+     "Q-Q6"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q6": "The claim answers whether fine-tuning a generative model improves on a fine-tuned text classifier.",
+     "E-F7": "The fine-tuned text classifier provides the comparison point.",
+     "E-F8": "The fine-tuned BioGPT result tests whether a generative model improves recognition."
+    },
+    "link_stance": {
+     "Q-Q6": "supports",
+     "E-F7": "supports",
+     "E-F8": "supports"
+    }
+   },
+   "C-C4b": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Prompted generative models show no clear advantage over fine-tuned classifiers at recognizing checklist items.",
+    "quote": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning",
+    "answers_QUE": [
+     "Q-Q7"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q7": "The claim puts prompted recognition in context by comparing it with fine-tuned classification.",
+     "E-F7": "The fine-tuned classifier provides a benchmark for prompted recognition.",
+     "E-F9": "This GPT-4 result tests checklist item recognition by prompting.",
+     "E-F10": "This GPT-4 result shows whether another prompt setup helps recognition.",
+     "E-F11": "This GPT-4 result rounds out the evidence across the tested prompt setups."
+    },
+    "link_stance": {
+     "Q-Q7": "supports",
+     "E-F7": "supports",
+     "E-F9": "supports",
+     "E-F10": "supports",
+     "E-F11": "supports"
+    }
+   },
+   "C-C4c": {
+    "id": "C-C4c",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLM-generated training examples offer no clear gains for text classifiers that recognize reporting checklist items.",
+    "quote": "We did not observe significant benefits from using LLMs for data augmentation",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q8"
+    ],
+    "supports": [
+     "E-F18",
+     "E-F19",
+     "E-F22",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies LLM-generated examples as a training approach with no clear benefit.",
+     "Q-Q8": "The claim addresses the modest gains from the LLM-based methods in the augmentation comparison.",
+     "E-F18": "The augmentation result tests whether GPT-4 examples improve the classifier.",
+     "E-F19": "The augmentation result tests another way of making GPT-4 training examples.",
+     "E-F22": "The augmentation result checks whether GPT-4 examples help the longer-context model.",
+     "E-F23": "The augmentation result checks the other GPT-4 method with the longer-context model."
+    },
+    "link_stance": {
+     "Q-Q2": "supports",
+     "Q-Q8": "supports",
+     "E-F18": "supports",
+     "E-F19": "supports",
+     "E-F22": "supports",
+     "E-F23": "supports"
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Extra training examples help checklist item recognition more when models see only the target sentence.",
+    "quote": "Data augmentation had a more pronounced effect when it is used to enhance the baseline PubMedBERT model, in contrast to the best-performing model that uses longer contexts. This suggests that longer contexts, to some extent, could compensate for data scarcity.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q5",
+     "Q-Q8"
+    ],
+    "supports": [
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies when extra training examples are more useful.",
+     "Q-Q5": "The claim shows that the amount of text a model sees changes how much extra examples help.",
+     "Q-Q8": "The claim identifies an input difference that matters when comparing LLM and rule-based examples.",
+     "E-F18": "The sentence-only result shows how much this set of GPT-4 examples helps with less context.",
+     "E-F19": "The sentence-only result tests a second GPT-4 augmentation method with less context.",
+     "E-F20": "The sentence-only result shows the effect of a rule-based augmentation method with less context.",
+     "E-F21": "The sentence-only result shows the effect of the other rule-based method with less context.",
+     "E-F22": "The longer-context result shows how much GPT-4 examples add when the model sees more text.",
+     "E-F23": "The longer-context result tests the second GPT-4 augmentation method when the model sees more text.",
+     "E-F24": "The longer-context result checks whether rule-based examples still help when the model sees more text.",
+     "E-F25": "The longer-context result checks the other rule-based method when the model sees more text."
+    },
+    "link_stance": {
+     "Q-Q2": "supports",
+     "Q-Q5": "supports",
+     "Q-Q8": "supports",
+     "E-F18": "supports",
+     "E-F19": "supports",
+     "E-F20": "supports",
+     "E-F21": "supports",
+     "E-F22": "supports",
+     "E-F23": "supports",
+     "E-F24": "supports",
+     "E-F25": "supports"
+    }
+   },
+   "C-C6": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "statement": "Section-specific classifiers offer little advantage over a single model for recognizing reporting checklist items.",
+    "quote": "However, because the differences are minor, it seems more efficient to train and perform predictions using a single full model.",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F26",
+     "E-F27",
+     "E-F28"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim answers whether training for individual sections improves checklist item recognition.",
+     "E-F26": "The section comparison tests whether specialized training improves recognition.",
+     "E-F27": "The section comparison shows how specialization performs relative to the full model.",
+     "E-F28": "The section comparison helps show whether any advantage holds across sections."
+    },
+    "link_stance": {
+     "Q-Q3": "refutes",
+     "E-F26": "supports",
+     "E-F27": "supports",
+     "E-F28": "supports"
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The small training set contained few examples of infrequently reported checklist items.",
+    "quote": "A limitation of our study is the limited training data size, especially for the infrequently reported CONSORT checklist items. We attempted to address this issue using data augmentation; however, the effect was minimal.",
+    "applies_to": [
+     "E-F1",
+     "E-F7",
+     "E-F12",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F1": "The baseline learned rare items from few real examples.",
+     "E-F7": "The best model still trained on few examples of rare items.",
+     "E-F12": "Rare items had little training coverage, which limits how well the model could learn them.",
+     "E-F18": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F19": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F20": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F21": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F22": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F23": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F24": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F25": "The augmentation result comes from a setting with few real examples of rare items."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study tested few prompting strategies for generative models.",
+    "quote": "Our exploration of generative models was limited. A more systematic exploration of prompting strategies is needed in future work.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F9": "The result applies to the prompt tested, not to GPT-4 under other prompts.",
+     "E-F10": "Other prompt designs might change the result.",
+     "E-F11": "The result does not establish how much alternative prompts could improve recognition.",
+     "E-F17": "The comparison covers only the prompting choices the study tried."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The models detected whether reports mentioned checklist items, not whether the reporting or methods were adequate.",
+    "quote": "We have focused on recognizing sentences reporting CONSORT checklist items, a first step toward assessing adherence (e.g., whether the statistical methods used are appropriate), which we have not attempted in this study.",
+    "applies_to": [
+     "E-F1",
+     "E-F7",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "The baseline measures item detection, not reporting quality.",
+     "E-F7": "The best sentence classifier was not tested on whether trial methods were appropriate.",
+     "E-F12": "Recognizing an individual item does not establish that it was reported adequately.",
+     "E-F14": "Flagging an item in a report does not show that the report meets the guideline for that item."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study tested GPT-4 in-context learning on only 10 randomly sampled trial reports rather than the full corpus.",
+    "quote": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set, because the model yielded only modest performance in preliminary experiments (see Results) and using OpenAI API for GPT-4 incurs significant cost.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F9": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+     "E-F10": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+     "E-F11": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+     "E-F17": "The small GPT-4 test set limits what the comparison shows about performance across the corpus."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "BioGPT saw only the target sentence during fine-tuning, without the surrounding text that could help it classify the sentence.",
+    "quote": "BioGPT fine-tuning involved only the target sentence, and adding surrounding sentence could possibly improve performance; however, fine-tuning BioGPT is much more computationally intensive to fine-tuning PubMedBERT.",
+    "applies_to": [
+     "E-F8",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F8": "The BioGPT result does not show how the model performs with surrounding sentences.",
+     "E-F16": "The comparison cannot establish what BioGPT would do with more context."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit.",
+    "quote": "In GPT-4-based augmentation, we only provide the target sentence for rephrasing and let GPT-4 generate corresponding preceding and trailing sentences. This may have led to inconsistencies between the sentences generated and reduced the effectiveness of this approach.",
+    "applies_to": [
+     "E-F18",
+     "E-F19",
+     "E-F22",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "E-F18": "The result comes from examples made without the original surrounding sentences.",
+     "E-F19": "The result comes from examples made without the original surrounding sentences.",
+     "E-F22": "The result may reflect whether the invented context fit the target sentence.",
+     "E-F23": "The result may reflect whether the invented context fit the target sentence."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Human annotators agreed less on closely related checklist items, making those labels a less certain reference.",
+    "quote": "We note that inter-annotator agreement for these labels was lower, as annotators often confused them as well2.",
+    "applies_to": [
+     "E-F7",
+     "E-F12",
+     "E-F32"
+    ],
+    "link_reasons": {
+     "E-F7": "Some model disagreements were against labels that humans also found hard to distinguish.",
+     "E-F12": "Scores for closely related items rely on labels with lower human agreement.",
+     "E-F32": "The items the model confused were also hard for annotators to tell apart."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C4a",
+    "link": "Q-Q2",
+    "reason": "The fine-tuning comparison does not test extra training examples."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q7",
+    "reason": "The fine-tuning comparison does not test recognition by prompting."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q8",
+    "reason": "The fine-tuning comparison does not compare ways of generating training examples."
+   },
+   {
+    "node": "C-C4b",
+    "link": "Q-Q2",
+    "reason": "The prompting comparison does not test extra training examples."
+   },
+   {
+    "node": "C-C4b",
+    "link": "Q-Q6",
+    "reason": "The prompting comparison does not test fine-tuning a generative model."
+   },
+   {
+    "node": "C-C4b",
+    "link": "Q-Q8",
+    "reason": "The prompting comparison does not compare generated training examples."
+   },
+   {
+    "node": "C-C4c",
+    "link": "Q-Q6",
+    "reason": "Generating extra training examples does not test fine-tuning a generative model."
+   },
+   {
+    "node": "C-C4c",
+    "link": "Q-Q7",
+    "reason": "Prompting a model to generate training examples does not test prompted recognition."
+   }
+  ],
+  "writing_rules": {
+   "E-F29": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F30": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "UMLS"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F31": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F32": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 109,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 130,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 99,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 113,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q6": {
+    "chars": 125,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q7": {
+    "chars": 86,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q8": {
+    "chars": 113,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4a": {
+    "chars": 117,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4b": {
+    "chars": 110,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4c": {
+    "chars": 115,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 102,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C6": {
+    "chars": 114,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 87,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 64,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 114,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 126,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 110,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked individual sentences from 50 biomedical trial reports in CONSORT-TM for reporting items against human labels (overall F1 score: 0.65; mean across items: 0.59; AUC: 0.94).",
+    "quote": "Baseline PubMedBERT [A] 0.66 (0.03) 0.64 ( 0.04) 0.65 (0.03) 0.59 (0.02) 0.94(0.01)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 189,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.899,
+     "numbers_in_source": 0.903
+    },
+    "score": 0.899,
+    "spread": 0.176
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "PubMedBERT checked individual sentences from 50 biomedical trial reports in CONSORT-TM for reporting items against human labels",
+      "verdict": "supported",
+      "words": "Baseline PubMedBERT [A]"
+     },
+     {
+      "detail": "overall F1 score: 0.65; mean across items: 0.59; AUC: 0.94",
+      "verdict": "supported",
+      "words": "Baseline PubMedBERT [A] 0.66 (0.03) 0.64 ( 0.04) 0.65 (0.03) 0.59 (0.02) 0.94(0.01)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked reporting items in CONSORT-TM biomedical trial sentences and beat the sentence-only baseline when given the innermost section header (overall F1 score: 0.68; mean across items: 0.60; AUC: 0.95).",
+    "quote": "(A) + innermost section headers prepended * 0.69 (0.03) 0.66 (0.04) 0.68 (0.03) 0.60 (0.02) 0.95 (0.01)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.861,
+     "numbers_in_source": 0.941
+    },
+    "score": 0.861,
+    "spread": 0.102
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "PubMedBERT beat the sentence-only baseline when given the innermost section header",
+      "verdict": "supported",
+      "words": "(A) + innermost section headers prepended *"
+     },
+     {
+      "detail": "overall F1 score: 0.68; mean across items: 0.60; AUC: 0.95",
+      "verdict": "supported",
+      "words": "(A) + innermost section headers prepended * 0.69 (0.03) 0.66 (0.04) 0.68 (0.03) 0.60 (0.02) 0.95 (0.01)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked reporting items in CONSORT-TM biomedical trial sentences and beat the sentence-only baseline when given the outermost section header (overall F1 score: 0.69; mean across items: 0.62; AUC: 0.95).",
+    "quote": "(A) + outermost section headers prepended* 0.70 (0.04) 0.67 (0.04) 0.69 (0.04) 0.62 (0.01) 0.95 (0.01)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.871,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.871,
+    "spread": 0.093
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "PubMedBERT beat the sentence-only baseline when given the outermost section header",
+      "verdict": "supported",
+      "words": "(A) + outermost section headers prepended*"
+     },
+     {
+      "detail": "overall F1 score: 0.69; mean across items: 0.62; AUC: 0.95",
+      "verdict": "supported",
+      "words": "(A) + outermost section headers prepended* 0.70 (0.04) 0.67 (0.04) 0.69 (0.04) 0.62 (0.01) 0.95 (0.01)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and scored higher with all section headers than with one header or none (overall F1 score: 0.70; mean across items: 0.63; AUC: 0.96).",
+    "quote": "(A) + all section headers prepended [B] * 0.71 (0.02) 0.69 (0.04) 0.70 (0.03) 0.63 (0.03) 0.96 (0.00)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.781,
+     "numbers_in_source": 0.922
+    },
+    "score": 0.781,
+    "spread": 0.234
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "PubMedBERT scored higher with all section headers than with one header or none",
+      "verdict": "supported",
+      "words": "(A) + all section headers prepended [B] * 0.71 (0.02) 0.69 (0.04) 0.70 (0.03) 0.63 (0.03) 0.96 (0.00)"
+     },
+     {
+      "detail": "overall F1 score: 0.70; mean across items: 0.63; AUC: 0.96",
+      "verdict": "supported",
+      "words": "0.70 (0.03) 0.63 (0.03) 0.96 (0.00)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and had mixed results when it added absolute sentence position to section headers (overall F1 score: 0.71; mean across items: 0.62; AUC: 0.95).",
+    "quote": "(B) + absolute sentence position * 0.72 (0.03) 0.69 (0.03) 0.71 (0.03) 0.62 (0.03) 0.95 (0.00)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.656,
+     "numbers_in_source": 0.922
+    },
+    "score": 0.656,
+    "spread": 0.13
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "PubMedBERT had mixed results when it added absolute sentence position to section headers",
+      "verdict": "supported",
+      "words": "Incorporating positional information does not improve results."
+     },
+     {
+      "detail": "overall F1 score: 0.71; mean across items: 0.62; AUC: 0.95",
+      "verdict": "supported",
+      "words": "(B) + absolute sentence position * 0.72 (0.03) 0.69 (0.03) 0.71 (0.03) 0.62 (0.03) 0.95 (0.00)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and beat the sentence-only baseline with section headers and relative sentence position (overall F1 score: 0.70; mean across items: 0.63; AUC: 0.95).",
+    "quote": "(B) + relative sentence position * 0.71 (0.02) 0.69 0.03) 0.70 (0.02) 0.63 (0.01) 0.95 (0.01)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.866,
+     "numbers_in_source": 0.954
+    },
+    "score": 0.866,
+    "spread": 0.107
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "PubMedBERT beat the sentence-only baseline with section headers and relative sentence position",
+      "verdict": "supported",
+      "words": "(B) + relative sentence position *"
+     },
+     {
+      "detail": "overall F1 score: 0.70; mean across items: 0.63; AUC: 0.95",
+      "verdict": "supported",
+      "words": "(B) + relative sentence position * 0.71 (0.02) 0.69 0.03) 0.70 (0.02) 0.63 (0.01) 0.95 (0.01)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and beat the sentence-only baseline with all section headers and nearby sentences (overall F1 score: 0.71; mean across items: 0.64; AUC: 0.96).",
+    "quote": "(B) + contextual information * 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.64 (0.02) 0.96 (0.01)",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.883,
+     "numbers_in_source": 0.954
+    },
+    "score": 0.883,
+    "spread": 0.075
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "PubMedBERT beat the sentence-only baseline with all section headers and nearby sentences",
+      "verdict": "supported",
+      "words": "(B) + contextual information *"
+     },
+     {
+      "detail": "overall F1 score: 0.71; mean across items: 0.64; AUC: 0.96",
+      "verdict": "supported",
+      "words": "(B) + contextual information * 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.64 (0.02) 0.96 (0.01)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "BioGPT checked CONSORT-TM biomedical trial sentences for reporting items and beat sentence-only PubMedBERT overall but scored lower across items and trailed PubMedBERT with more context (F1 score: 0.68 overall; 0.55 across items).",
+    "quote": "BioGPT * 0.68 0.68 0.68 0.55 -",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.89,
+     "numbers_in_source": 0.954
+    },
+    "score": 0.89,
+    "spread": 0.057
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "BioGPT beat sentence-only PubMedBERT overall but scored lower across items and trailed PubMedBERT with more context",
+      "verdict": "supported",
+      "words": "BioGPT fine-tuning yields modest improvement over the baseline PubMedBERT model; however, it is outperformed by PubMedBERT models which use richer input representations."
+     },
+     {
+      "detail": "F1 score: 0.68 overall; 0.55 across items",
+      "verdict": "supported",
+      "words": "BioGPT * 0.68 0.68 0.68 0.55 -"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "GPT-4 zero-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the reported fine-tuned model results (overall F1 score: 0.51; mean across items: 0.49).",
+    "quote": "GPT-4 (zero-shot) 0.48 0.54 0.51 0.49 -",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.661,
+     "numbers_in_source": 0.867
+    },
+    "score": 0.661,
+    "spread": 0.393
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-4 zero-shot checked sentences from 10 biomedical trial reports in CONSORT-TM",
+      "verdict": "supported",
+      "words": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set"
+     },
+     {
+      "detail": "scored below the reported fine-tuned model results (overall F1 score: 0.51; mean across items: 0.49)",
+      "verdict": "supported",
+      "words": "GPT-4 (zero-shot) 0.48 0.54 0.51 0.49 -"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "GPT-4 one-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored lower than with zero-shot prompting (F1 score: 0.48 both overall and across items).",
+    "quote": "GPT-4 (one-shot) 0.50 0.45 0.48 0.48 -",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 194,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.866,
+     "numbers_in_source": 0.909
+    },
+    "score": 0.866,
+    "spread": 0.18
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-4 one-shot checked sentences from 10 biomedical trial reports and scored lower than with zero-shot prompting",
+      "verdict": "supported",
+      "words": "Surprisingly, providing example sentences (one-shot and five-shot) degraded the GPT-4 performance further."
+     },
+     {
+      "detail": "F1 score: 0.48 both overall and across items",
+      "verdict": "supported",
+      "words": "GPT-4 (one-shot) 0.50 0.45 0.48 0.48 -"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "GPT-4 five-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the zero-shot and one-shot versions (overall F1 score: 0.46; mean across items: 0.47).",
+    "quote": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -",
+    "page": "13"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 204,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.583,
+     "numbers_in_source": 0.871
+    },
+    "score": 0.583,
+    "spread": 0.402
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-4 five-shot checked sentences from 10 biomedical trial reports in CONSORT-TM for reporting items and scored below the zero-shot and one-shot versions (overall F1 score: 0.46; mean across items: 0.47).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.583,
+      "numbers_in_source": 0.871
+     },
+     "score": 0.583,
+     "spread": 0.402
+    },
+    "numbers": [
+     {
+      "number": "10",
+      "found_in": "numbers_list",
+      "where": "Sampled test articles (pdf_page 11), also in finding statement and P"
+     },
+     {
+      "number": "0.46",
+      "found_in": "span",
+      "where": "Table 2 row GPT-4 (five-shot), column F1 (Micro-F1); also in numbers_list and screenshot"
+     },
+     {
+      "number": "0.47",
+      "found_in": "span",
+      "where": "Table 2 row GPT-4 (five-shot), column Macro-F1; also in numbers_list and screenshot"
+     }
+    ],
+    "fidelity_problems": [],
+    "verdict": "ok",
+    "proposal": "",
+    "changes": [],
+    "note": "All numbers, model details, dataset, and comparison match the finding, Numbers list, and Table 2 screenshot; the 0.583 fidelity score likely reflects that the quoted table row lacks the column headers, sample size, and zero-shot/one-shot comparison.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-4 five-shot checked sentences from 10 biomedical trial reports and scored below the zero-shot and one-shot versions",
+      "verdict": "supported",
+      "words": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -"
+     },
+     {
+      "detail": "overall F1 score: 0.46; mean across items: 0.47",
+      "verdict": "supported",
+      "words": "GPT-4 (five-shot) 0.50 0.42 0.46 0.47 -"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (gemini-4-neon kept it despite the low decision-model score)"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences against human labels (F1 score above 0.8 for 8 of 34 reporting items; below 0.5 for 9 items; 0.00 for changes to trial design and changes to outcomes).",
+    "quote": "The best-performing PubMedBERT model yields over 0.8 F1 score for 8 items at the sentence level (out of 34), all of which contain more than 100 instances in the dataset (Supplementary File Table S2).",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.923,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.923,
+    "spread": 0.13
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "PubMedBERT F1 score above 0.8 for 8 of 34 reporting items",
+      "verdict": "supported",
+      "words": "The best-performing PubMedBERT model yields over 0.8 F1 score for 8 items at the sentence level (out of 34)"
+     },
+     {
+      "detail": "below 0.5 for 9 items",
+      "verdict": "supported",
+      "words": "F1 score remains under 0.5 for another 9 items"
+     },
+     {
+      "detail": "0.00 for changes to trial design and changes to outcomes",
+      "verdict": "supported",
+      "words": "Changes to Trial Design (3b) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00); Changes to Outcomes (6b) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00) 0.00 (0.00)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences against human labels (F1 score: 0.89 for objectives; 0.75 for methods; 0.62 for results; 0.88 for registration; 0.83 for protocol access; 0.79 for funding).",
+    "quote": "The performance is highest for items related to Introduction (0.89 F1 for 2b (Objectives)), followed by Methods sections (0.75 F1). It is lowest for Results-related items (0.62 F1).",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.701,
+     "numbers_in_source": 0.78
+    },
+    "score": 0.701,
+    "spread": 0.525
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "F1 score: 0.89 for objectives; 0.75 for methods; 0.62 for results",
+      "verdict": "supported",
+      "words": "The performance is highest for items related to Introduction (0.89 F1 for 2b (Objectives)), followed by Methods sections (0.75 F1). It is lowest for Results-related items (0.62 F1)."
+     },
+     {
+      "detail": "0.88 for registration; 0.83 for protocol access; 0.79 for funding",
+      "verdict": "supported",
+      "words": "Funding (25) 0.77 (0.10) 0.83 (0.16) 0.79 (0.08) 0.99 (0.02)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT plus rules checked whether CONSORT-TM biomedical trial reports mentioned reporting items anywhere, against human labels (overall F1 score: 0.95; mean across items: 0.79; at least 0.8 for 26 of 36 items).",
+    "quote": "The article-level classification results combine both the best-performing PubMedBERT model (2b to 25) and the rule-based method (1a and 1b), reaching high micro-F1 score of 0.95 (Supplementary File Table S2).",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.813,
+     "numbers_in_source": 0.851
+    },
+    "score": 0.813,
+    "spread": 0.261
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "PubMedBERT plus rules checked whether CONSORT-TM biomedical trial reports mentioned reporting items anywhere",
+      "verdict": "supported",
+      "words": "The article-level classification results combine both the best-performing PubMedBERT model (2b to 25) and the rule-based method (1a and 1b)"
+     },
+     {
+      "detail": "overall F1 score: 0.95; mean across items: 0.79",
+      "verdict": "supported",
+      "words": "MICRO 0.72 (0.02) 0.71 (0.03) 0.71 (0.02) 0.95 (0.01); MACRO 0.68 (0.04) 0.63 (0.03) 0.64 (0.02) 0.79 (0.03)"
+     },
+     {
+      "detail": "at least 0.8 for 26 of 36 items",
+      "verdict": "supported",
+      "words": "26 out of 36 items are recognized with F1 score of 0.8 or higher"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "Bespoke rules checked 50 CONSORT-TM biomedical trial reports for titles that identified randomization and for structured abstracts, matching human labels (F1 score: 1.00 for each item).",
+    "quote": "Both items 1a and 1b are recognized accurately, showing that the simple rules are sufficient for these items.",
+    "page": "14"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 185,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.912,
+     "numbers_in_source": 0.942
+    },
+    "score": 0.912,
+    "spread": 0.079
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Bespoke rules checked 50 CONSORT-TM biomedical trial reports for titles that identified randomization and for structured abstracts",
+      "verdict": "supported",
+      "words": "Both items 1a and 1b are recognized accurately, showing that the simple rules are sufficient for these items."
+     },
+     {
+      "detail": "F1 score: 1.00 for each item",
+      "verdict": "supported",
+      "words": "Title Randomized (1a) - - - 1.00; Structured Abstract (1b) - - - 1.00"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "BioGPT checked CONSORT-TM biomedical trial sentences against human labels (F1 score: 0.55 across items; 0.95 for data collection setting; 0.91 for registration; 0.90 each for eligibility and sample size; 0.00 for 6 items).",
+    "quote": "MACRO 0.59 0.55 0.55",
+    "page": "35"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 222,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.863,
+     "numbers_in_source": 0.92
+    },
+    "score": 0.863,
+    "spread": 0.168
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "BioGPT F1 score: 0.55 across items",
+      "verdict": "supported",
+      "words": "MACRO 0.59 0.55 0.55"
+     },
+     {
+      "detail": "0.95 for data collection setting; 0.91 for registration; 0.90 each for eligibility and sample size; 0.00 for 6 items",
+      "verdict": "supported",
+      "words": "Data Collection Setting (4b) 1.00 0.91 0.95; Sample Size Determination (7a) 0.88 0.92 0.90"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "GPT-4 zero-shot checked sentences from 10 CONSORT-TM biomedical trials and beat reported PubMedBERT scores on two rare items (F1 score: 1.00 vs. 0.48 for stopping guidelines; 0.74 vs. 0.40 for allocation concealment).",
+    "quote": "GPT-4 showed improved recognition of some rare items, such as 7b (Interim Analysis/Stopping Guidelines), 9 (Allocation Concealment), and 11b (Similarity of Interventions); while its performance on common items, such as 6a (Outcomes), and 12a (Statistical Methods for Outcomes) was notably lower.",
+    "page": "12"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.884,
+     "numbers_in_source": 0.955
+    },
+    "score": 0.884,
+    "spread": 0.132
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "GPT-4 zero-shot checked sentences from 10 CONSORT-TM biomedical trials and beat reported PubMedBERT scores on two rare items",
+      "verdict": "supported",
+      "words": "GPT-4 showed improved recognition of some rare items, such as 7b (Interim Analysis/Stopping Guidelines), 9 (Allocation Concealment)"
+     },
+     {
+      "detail": "F1 score: 1.00 vs. 0.48 for stopping guidelines; 0.74 vs. 0.40 for allocation concealment",
+      "verdict": "supported",
+      "words": "Interim Analyses/ Stopping Guidelines (7b) 1.00 1.00 1.00; Allocation Concealment (9) 0.64 0.88 0.74"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and gained no overall improvement from GPT-4-generated training examples (F1 score with and without examples: 0.64 overall; 0.59 across items).",
+    "quote": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.79,
+     "numbers_in_source": 0.79
+    },
+    "score": 0.79,
+    "spread": 0.381
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "PubMedBERT gained no overall improvement from GPT-4-generated training examples",
+      "verdict": "supported",
+      "words": "Original 0.65 0.64 0.64 0.59 0.72 0.71 0.71 0.64; + GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63"
+     },
+     {
+      "detail": "F1 score with and without examples: 0.64 overall; 0.59 across items",
+      "verdict": "supported",
+      "words": "0.64 0.59"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and did not significantly beat its baseline after training on GPT-4 rephrasings (overall F1 score: 0.65; mean across items: 0.59).",
+    "quote": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.659,
+     "numbers_in_source": 0.846
+    },
+    "score": 0.659,
+    "spread": 0.47
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "PubMedBERT did not significantly beat its baseline after training on GPT-4 rephrasings",
+      "verdict": "supported",
+      "words": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62"
+     },
+     {
+      "detail": "overall F1 score: 0.65; mean across items: 0.59",
+      "verdict": "supported",
+      "words": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and did not significantly beat its baseline after training on EDA examples (overall F1 score: 0.65; mean across items: 0.59).",
+    "quote": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.627,
+     "numbers_in_source": 0.752
+    },
+    "score": 0.627,
+    "spread": 0.485
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "PubMedBERT did not significantly beat its baseline after training on EDA examples",
+      "verdict": "supported",
+      "words": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64"
+     },
+     {
+      "detail": "overall F1 score: 0.65; mean across items: 0.59",
+      "verdict": "supported",
+      "words": "+ EDA 0.66 0.64 0.65 0.59"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked CONSORT-TM biomedical trial sentences for reporting items and gained most with UMLS-EDA examples, though not significantly over baseline (overall F1 score: 0.66, up 2 percentage points; mean across items: 0.60).",
+    "quote": "For the baseline model (sentence text only), UMLS-EDA improves the results most (2 percentage points).",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "UMLS"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.677,
+     "numbers_in_source": 0.911
+    },
+    "score": 0.677,
+    "spread": 0.353
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "PubMedBERT gained most with UMLS-EDA examples, though not significantly over baseline",
+      "verdict": "supported",
+      "words": "For the baseline model (sentence text only), UMLS-EDA improves the results most (2 percentage points)."
+     },
+     {
+      "detail": "overall F1 score: 0.66, up 2 percentage points; mean across items: 0.60",
+      "verdict": "supported",
+      "words": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F22": {
+   "node": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and had no significant change with GPT-4-generated examples (overall F1 score: 0.71 either way; mean across items: 0.63 vs. 0.64 without examples).",
+    "quote": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.885,
+     "numbers_in_source": 0.886
+    },
+    "score": 0.885,
+    "spread": 0.174
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F22",
+    "details": [
+     {
+      "detail": "PubMedBERT with context had no significant change with GPT-4-generated examples",
+      "verdict": "supported",
+      "words": "The performance differences between the data augmentation method and the original models are not statistically significant."
+     },
+     {
+      "detail": "overall F1 score: 0.71 either way; mean across items: 0.63 vs. 0.64 without examples",
+      "verdict": "supported",
+      "words": "+ GPT-4 generative 0.65 0.63 0.64 0.59 0.71 0.71 0.71 0.63"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F23": {
+   "node": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and did not differ significantly from its unaugmented version after training on GPT-4 rephrasings (overall F1 score: 0.71; mean across items: 0.62).",
+    "quote": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.753,
+     "numbers_in_source": 0.861
+    },
+    "score": 0.753,
+    "spread": 0.313
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F23",
+    "details": [
+     {
+      "detail": "PubMedBERT with context did not differ significantly from its unaugmented version after training on GPT-4 rephrasings",
+      "verdict": "supported",
+      "words": "+ GPT-4 rephrasing 0.66 0.64 0.65 0.59 0.72 0.70 0.71 0.62"
+     },
+     {
+      "detail": "overall F1 score: 0.71; mean across items: 0.62",
+      "verdict": "supported",
+      "words": "0.72 0.70 0.71 0.62"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F24": {
+   "node": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and did not differ significantly from its unaugmented version after training on EDA examples (overall F1 score: 0.71; mean across items: 0.64).",
+    "quote": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.684,
+     "numbers_in_source": 0.891
+    },
+    "score": 0.684,
+    "spread": 0.479
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F24",
+    "details": [
+     {
+      "detail": "PubMedBERT with context did not differ significantly from its unaugmented version after training on EDA examples",
+      "verdict": "supported",
+      "words": "+ EDA 0.66 0.64 0.65 0.59 0.73 0.70 0.71 0.64"
+     },
+     {
+      "detail": "overall F1 score: 0.71; mean across items: 0.64",
+      "verdict": "supported",
+      "words": "0.73 0.70 0.71 0.64"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F25": {
+   "node": {
+    "id": "E-F25",
+    "type": "EVD",
+    "source_id": "F25",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT with context checked CONSORT-TM biomedical trial reporting items and scored higher across items with UMLS-EDA than with GPT-4 examples, but did not significantly beat the original (overall F1 score: 0.71; mean across items: 0.66).",
+    "quote": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66",
+    "page": "15"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "UMLS"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.613,
+     "numbers_in_source": 0.869
+    },
+    "score": 0.613,
+    "spread": 0.289
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F25",
+    "details": [
+     {
+      "detail": "PubMedBERT with context scored higher across items with UMLS-EDA than with GPT-4 examples, but did not significantly beat the original",
+      "verdict": "supported",
+      "words": "+ UMLS-EDA 0.67 0.65 0.66 0.60 0.72 0.71 0.71 0.66"
+     },
+     {
+      "detail": "overall F1 score: 0.71; mean across items: 0.66",
+      "verdict": "supported",
+      "words": "0.72 0.71 0.71 0.66"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F26": {
+   "node": {
+    "id": "E-F26",
+    "type": "EVD",
+    "source_id": "F26",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT trained on methods checked CONSORT-TM biomedical trial methods sentences and beat full-report training overall but scored lower across reporting items (overall F1 score: 0.79 vs. 0.75; mean across items: 0.61 vs. 0.63).",
+    "quote": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63",
+    "page": "16"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.772,
+     "numbers_in_source": 0.91
+    },
+    "score": 0.772,
+    "spread": 0.209
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F26",
+    "details": [
+     {
+      "detail": "PubMedBERT trained on methods beat full-report training overall but scored lower across reporting items",
+      "verdict": "supported",
+      "words": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63"
+     },
+     {
+      "detail": "overall F1 score: 0.79 vs. 0.75; mean across items: 0.61 vs. 0.63",
+      "verdict": "supported",
+      "words": "Methods 0.79 0.78 0.79 0.61 0.71 0.78 0.75 0.63"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F27": {
+   "node": {
+    "id": "E-F27",
+    "type": "EVD",
+    "source_id": "F27",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT trained on results checked CONSORT-TM biomedical trial results sentences and beat full-report training overall but scored lower across reporting items (overall F1 score: 0.63 vs. 0.62; mean across items: 0.59 vs. 0.64).",
+    "quote": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64",
+    "page": "16"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.798,
+     "numbers_in_source": 0.902
+    },
+    "score": 0.798,
+    "spread": 0.143
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F27",
+    "details": [
+     {
+      "detail": "PubMedBERT trained on results beat full-report training overall but scored lower across reporting items",
+      "verdict": "supported",
+      "words": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64"
+     },
+     {
+      "detail": "overall F1 score: 0.63 vs. 0.62; mean across items: 0.59 vs. 0.64",
+      "verdict": "supported",
+      "words": "Results 0.64 0.62 0.63 0.59 0.59 0.65 0.62 0.64"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F28": {
+   "node": {
+    "id": "E-F28",
+    "type": "EVD",
+    "source_id": "F28",
+    "tier": "primary",
+    "link_reasons": {},
+    "statement": "PubMedBERT checked discussion reporting items in CONSORT-TM biomedical trials and scored higher overall with section-only than full-report training, but lower across items (overall F1 score: 0.68 vs. 0.67; mean across items: 0.57 vs. 0.60).",
+    "quote": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60",
+    "page": "16"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 240,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.888,
+     "numbers_in_source": 0.927
+    },
+    "score": 0.888,
+    "spread": 0.14
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F28",
+    "details": [
+     {
+      "detail": "PubMedBERT scored higher overall with section-only than full-report training on discussion items, but lower across items",
+      "verdict": "supported",
+      "words": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60"
+     },
+     {
+      "detail": "overall F1 score: 0.68 vs. 0.67; mean across items: 0.57 vs. 0.60",
+      "verdict": "supported",
+      "words": "Discussion 0.70 0.67 0.68 0.57 0.64 0.68 0.67 0.60"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F29": {
+   "node": {
+    "id": "E-F29",
+    "type": "EVD",
+    "source_id": "F29",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12",
+     "E-F13",
+     "E-F14",
+     "E-F15",
+     "E-F16",
+     "E-F17",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25",
+     "E-F26",
+     "E-F27",
+     "E-F28"
+    ],
+    "link_reasons": {
+     "E-F1": "The corpus defines the human reference for the baseline.",
+     "E-F2": "The corpus defines the human reference for the input comparison.",
+     "E-F3": "The corpus defines the human reference for the input comparison.",
+     "E-F4": "The corpus defines the human reference for the input comparison.",
+     "E-F5": "The corpus describes the pool of sentences available for evaluation.",
+     "E-F6": "The corpus describes the pool of sentences available for evaluation.",
+     "E-F7": "The corpus defines the human reference for the best sentence classifier.",
+     "E-F8": "The corpus defines the human reference for the BioGPT evaluation.",
+     "E-F9": "The corpus defines the source of the human labels used to check GPT-4.",
+     "E-F10": "The corpus defines the source of the human labels used to check GPT-4.",
+     "E-F11": "The corpus defines the source of the human labels used to check GPT-4.",
+     "E-F12": "The corpus shows how the checklist items were represented in the labeled sentences.",
+     "E-F13": "The corpus describes the human annotations behind the item-level evaluation.",
+     "E-F14": "The corpus identifies the trial reports behind the article-level evaluation.",
+     "E-F15": "The corpus describes the checklist labels available across the trial reports.",
+     "E-F16": "The corpus describes the source of the human reference labels.",
+     "E-F17": "The corpus describes the pool of reports from which the GPT-4 test set was drawn.",
+     "E-F18": "The small corpus explains why the study tested extra training examples.",
+     "E-F19": "The small corpus explains why the study tested extra training examples.",
+     "E-F20": "The small corpus explains why the study tested extra training examples.",
+     "E-F21": "The small corpus explains why the study tested extra training examples.",
+     "E-F22": "The small corpus explains why the study tested extra training examples.",
+     "E-F23": "The small corpus explains why the study tested extra training examples.",
+     "E-F24": "The small corpus explains why the study tested extra training examples.",
+     "E-F25": "The small corpus explains why the study tested extra training examples.",
+     "E-F26": "The corpus describes the trial reports and human labels behind the section-specific comparison.",
+     "E-F27": "The corpus describes the trial reports and human labels behind the section-specific comparison.",
+     "E-F28": "The corpus describes the trial reports and human labels behind the section-specific comparison."
+    },
+    "statement": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM, giving the models a reference for 36 of the 37 annotated checklist items after Background was excluded.",
+    "quote": "It contains a total of 10,709 sentences, 4,845 (45%) of which are annotated with 5,246 labels (i.e., a multi-label corpus).",
+    "page": 6,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.594,
+     "numbers_in_source": 0.828
+    },
+    "score": 0.594,
+    "spread": 0.475
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM, giving the models a reference for 36 of the 37 annotated checklist items after Background was excluded.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.594,
+      "numbers_in_source": 0.828
+     },
+     "score": 0.594,
+     "spread": 0.475
+    },
+    "numbers": [
+     {
+      "number": "4,845",
+      "found_in": "span",
+      "where": "span 2, numbers_list, and screenshot (annotated sentences)"
+     },
+     {
+      "number": "10,709",
+      "found_in": "span",
+      "where": "span 2, numbers_list, and screenshot (total sentences)"
+     },
+     {
+      "number": "50",
+      "found_in": "span",
+      "where": "span 1, numbers_list, and screenshot (RCT publications)"
+     },
+     {
+      "number": "36",
+      "found_in": "numbers_list",
+      "where": "numbers_list (Evaluated CONSORT items) and finding statement"
+     },
+     {
+      "number": "37",
+      "found_in": "span",
+      "where": "spans 1 and 3, numbers_list, and screenshot (CONSORT checklist items)"
+     }
+    ],
+    "fidelity_problems": [
+     "mentions models and giving them a reference, which is not in the finding, spans, or screenshot"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM, with 36 of the 37 annotated checklist items evaluated after Background was excluded.",
+    "changes": [
+     {
+      "old": "giving the models a reference for 36 of the 37 annotated checklist items",
+      "new": "with 36 of the 37 annotated checklist items evaluated",
+      "reason": "remove unsupported mention of models and align with finding statement"
+     }
+    ],
+    "note": "Removed the unsupported claim about giving models a reference and aligned the phrasing with the finding statement; note that the sentence excluding Background (2a) is visible in the screenshot but not included in the extracted spans.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 177,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.556,
+      "numbers_in_source": 0.827
+     },
+     "score": 0.556,
+     "spread": 0.518
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F29",
+    "details": [
+     {
+      "detail": "Human raters labeled 4,845 of 10,709 sentences in 50 biomedical trial reports in CONSORT-TM",
+      "verdict": "supported",
+      "words": "The CONSORT-TM corpus21 consists of 50 RCT publications annotated at the sentence level with 37 CONSORT checklist items. It contains a total of 10,709 sentences, 4,845 (45%) of which are annotated with 5,246 labels"
+     },
+     {
+      "detail": "reference for 36 of the 37 annotated checklist items after Background was excluded",
+      "verdict": "supported",
+      "words": "37 CONSORT checklist items"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F30": {
+   "node": {
+    "id": "E-F30",
+    "type": "EVD",
+    "source_id": "F30",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F18": "The inspection shows whether GPT-4 training examples made sense.",
+     "E-F19": "The inspection shows whether GPT-4 training examples made sense.",
+     "E-F20": "The inspection shows that rule-based edits could change what a training sentence meant.",
+     "E-F21": "The inspection shows that rule-based edits could change what a training sentence meant.",
+     "E-F22": "The inspection separates the quality of GPT-4 examples from their effect on the classifier.",
+     "E-F23": "The inspection separates the quality of GPT-4 examples from their effect on the classifier.",
+     "E-F24": "The inspection identifies meaning changes in the rule-based training examples.",
+     "E-F25": "The inspection identifies meaning changes in the rule-based training examples."
+    },
+    "statement": "GPT-4 generated coherent training sentences for rare CONSORT items and mostly kept the original meaning when rephrasing, while EDA and UMLS-EDA changed the meaning in examples the authors checked.",
+    "quote": "GPT-4 is able to generate to coherent sentences in \"generative\" setting from the item descriptions. Using GPT-4 for rephrasing also seem to largely preserve the semantic content of the sentence. On the other hand, EDA and UMLS-EDA methods do not preserve meaning.",
+    "page": 14,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "UMLS"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.85,
+     "numbers_in_source": 0.765
+    },
+    "score": 0.765,
+    "spread": 0.214
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F30",
+    "details": [
+     {
+      "detail": "GPT-4 generated coherent training sentences for rare CONSORT items and mostly kept the original meaning when rephrasing",
+      "verdict": "supported",
+      "words": "GPT-4 is able to generate to coherent sentences in \"generative\" setting from the item descriptions. Using GPT-4 for rephrasing also seem to largely preserve the semantic content of the sentence."
+     },
+     {
+      "detail": "EDA and UMLS-EDA changed the meaning in examples the authors checked",
+      "verdict": "supported",
+      "words": "On the other hand, EDA and UMLS-EDA methods do not preserve meaning."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F31": {
+   "node": {
+    "id": "E-F31",
+    "type": "EVD",
+    "source_id": "F31",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F7": "The error breakdown shows what the best model got wrong against the human labels.",
+     "E-F12": "The error breakdown distinguishes wrong labels from completely missed checklist items."
+    },
+    "statement": "PubMedBERT checking CONSORT-TM trial sentences against human labels most often erred by assigning a different item (37.2%, including 15.7% with partial overlap; 29.3% labeled unmarked sentences; 33.5% missed marked sentences entirely).",
+    "quote": "Most error cases involved sentences predicted to report a CONSORT item different from the original label (37.2% of errors).",
+    "page": 36,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.818,
+     "numbers_in_source": 0.964
+    },
+    "score": 0.818,
+    "spread": 0.212
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F31",
+    "details": [
+     {
+      "detail": "PubMedBERT most often erred by assigning a different item (37.2%, including 15.7% with partial overlap)",
+      "verdict": "supported",
+      "words": "Most error cases involved sentences predicted to report a CONSORT item different from the original label (37.2% of errors). These types of overlaps, accounting for 15.7% of the total number of errors"
+     },
+     {
+      "detail": "29.3% labeled unmarked sentences; 33.5% missed marked sentences entirely",
+      "verdict": "supported",
+      "words": "About 29.3% of the errors involved negative sentences that were predicted to report a CONSORT item, and the rest (33.5%) were those labeled with a CONSORT item but for which no CONSORT label was predicted."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F32": {
+   "node": {
+    "id": "E-F32",
+    "type": "EVD",
+    "source_id": "F32",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F7": "The confusion analysis shows which checklist items the best model struggled to tell apart.",
+     "E-F12": "The confusion analysis identifies which items were mixed up and which were most often missed or falsely flagged."
+    },
+    "statement": "PubMedBERT checking CONSORT-TM trial sentences against human labels most often confused outcome results with binary outcome results or ancillary analyses and most often missed or falsely flagged interpretation.",
+    "quote": "The most confusion occurred between Outcome Results (17a) and related items Binary Outcome Results (17b) and Ancillary Analyses (18). This was followed by Statistical Methods for Outcomes (12a) and Statistical Methods for Other Analyses (12b).",
+    "page": 37,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.848,
+     "numbers_in_source": 0.767
+    },
+    "score": 0.767,
+    "spread": 0.153
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F32",
+    "details": [
+     {
+      "detail": "PubMedBERT most often confused outcome results with binary outcome results or ancillary analyses",
+      "verdict": "supported",
+      "words": "The most confusion occurred between Outcome Results (17a) and related items Binary Outcome Results (17b) and Ancillary Analyses (18)."
+     },
+     {
+      "detail": "most often missed or falsely flagged interpretation",
+      "verdict": "supported",
+      "words": "The label that was most often completely missed or incorrectly predicted was Interpretation (22)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can language models tell whether trial reports include items required by reporting guidelines?",
+    "original_wording": "To develop text classification models for determining whether the checklist items in the CONSORT reporting guidelines are reported in randomized controlled trial publications."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 109,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How much do extra training examples improve recognition of reporting checklist items?",
+    "original_wording": "To address the problem of small training dataset, we used several data augmentation methods (EDA, UMLS-EDA, text generation and rephrasing with GPT-4) and assessed their impact on the fine-tuned PubMedBERT model."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "Do models trained for specific report sections recognize checklist items more accurately than a single model for the whole report?",
+    "original_wording": "We also fine-tuned PubMedBERT models limited to checklist items associated with specific sections (e.g., Methods) to evaluate whether such models could improve performance compared to the single full model."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 130,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can language models recognize individual reporting checklist items in trial reports?",
+    "original_wording": "We develop and evaluate the first NLP models targeting automatic recognition of all CONSORT checklist items at fine granularity."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How do surrounding text, section headings, and sentence position affect recognition of reporting checklist items?",
+    "original_wording": "We compare different input representations and features for the task (context size, section information, sentence position)."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q6": {
+   "node": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How accurately do fine-tuned generative models recognize reporting checklist items compared with fine-tuned text classifiers?",
+    "original_wording": "We fine-tune a GPT-based model (BioGPT23) to study whether it confers any benefits over the models based on the BERT architecture24."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 125,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q7": {
+   "node": {
+    "id": "Q-Q7",
+    "type": "QUE",
+    "source_id": "Q7",
+    "title": "How accurately can prompted LLMs recognize reporting checklist items in trial reports?",
+    "original_wording": "We assess in-context learning using GPT-4 for the task."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q8": {
+   "node": {
+    "id": "Q-Q8",
+    "type": "QUE",
+    "source_id": "Q8",
+    "title": "How much do LLM-generated training examples improve checklist item recognition compared with rule-based examples?",
+    "original_wording": "To address the data size and imbalance, we assess the ability of GPT-4 to generate useful training instances for this task and compare it to other data augmentation methods (EDA25, UMLS-EDA26)."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Fine-tuned text classifiers can recognize commonly reported checklist items in trial reports.",
+    "quote": "For common items such as Eligibility Criteria (4a), Outcomes (6a), Sample Size Determination (7a), and Registration (23), its performance is over 0.8 F1 score, indicating that the model could be used for recognizing such items in practice.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies commonly reported items as a practical use for text classifiers.",
+     "Q-Q4": "The claim addresses recognition of individual checklist items that appear often.",
+     "E-F7": "The best sentence classifier establishes overall performance against human labels.",
+     "E-F12": "The item-level scores show which common checklist items the classifier recognized well."
+    },
+    "link_stance": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F7": "supports",
+     "E-F12": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F7": "Loose match: it gives overall F1 across all items, not scores for the common items (eligibility, outcomes, sample size, registration) the claim is about."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "Fine-tuned text classifiers can recognize commonly reported checklist items in trial reports",
+      "verdict": "supported",
+      "words": "For common items such as Eligibility Criteria (4a), Outcomes (6a), Sample Size Determination (7a), and Registration (23), its performance is over 0.8 F1 score, indicating that the model could be used for recognizing such items in practice."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Text classifiers can help screen trial reports for whether they report specific checklist items.",
+    "quote": "Recognition of CONSORT items at the article level is high (0.95 micro-F1). While article-level predictions may be less useful than sentence-level predictions, they can facilitate automatic screening by pointing out whether or not a publications reports a specific item.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F14",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether models can flag the presence of checklist items in whole reports.",
+     "Q-Q4": "The claim addresses recognition of specific items at the report level.",
+     "E-F14": "Whole-report recognition scores show how well the classifier flags reported items.",
+     "E-F15": "The report-level results give further evidence for screening reports for checklist items."
+    },
+    "link_stance": {
+     "Q-Q1": "supports",
+     "Q-Q4": "supports",
+     "E-F14": "supports",
+     "E-F15": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F15": "Loose match: this evidence tests simple rules on two items (title and structured abstract), not a text classifier, so it only partly supports the screening claim."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Text classifiers can help screen trial reports for whether they report specific checklist items",
+      "verdict": "supported",
+      "words": "they can facilitate automatic screening by pointing out whether or not a publications reports a specific item."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Surrounding sentences and section headings together slightly improve checklist item recognition.",
+    "quote": "The impact of incorporating longer context versus document structure is similar and they act synergistically to further improve the performance, although this additional improvement is small.",
+    "answers_QUE": [
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q5": "The claim explains how surrounding sentences and headings affect recognition when used together.",
+     "E-F1": "The baseline anchors the comparison with richer inputs.",
+     "E-F2": "The input comparison helps isolate what context adds to the classifier.",
+     "E-F3": "The input comparison helps show the value of adding information beyond the target sentence.",
+     "E-F4": "The input comparison helps distinguish the effects of context and document structure.",
+     "E-F7": "The best model shows how the combined inputs perform."
+    },
+    "link_stance": {
+     "Q-Q5": "supports",
+     "E-F1": "supports",
+     "E-F2": "supports",
+     "E-F3": "supports",
+     "E-F4": "supports",
+     "E-F7": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F2": "Loose match: it shows only the innermost header effect, not the combined effect of headings and surrounding sentences the claim states.",
+     "E-F3": "Loose match: it shows only the outermost header effect, not the combined effect of headings and surrounding sentences the claim states."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Surrounding sentences and section headings together slightly improve checklist item recognition",
+      "verdict": "partly",
+      "words": "The impact of incorporating longer context versus document structure is similar and they act synergistically to further improve the performance, although this additional improvement is small."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that the small improvement is the additional gain from combining both features over using either alone (e.g., 'Combining surrounding sentences and section headings provides a small additional improvement in checklist item recognition.')."
+   },
+   "status": "pass with notes"
+  },
+  "C-C4a": {
+   "node": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Fine-tuned generative models show no clear advantage over fine-tuned text classifiers at recognizing checklist items.",
+    "quote": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning, or fine-tuning them.",
+    "answers_QUE": [
+     "Q-Q6"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q6": "The claim answers whether fine-tuning a generative model improves on a fine-tuned text classifier.",
+     "E-F7": "The fine-tuned text classifier provides the comparison point.",
+     "E-F8": "The fine-tuned BioGPT result tests whether a generative model improves recognition."
+    },
+    "link_stance": {
+     "Q-Q6": "supports",
+     "E-F7": "supports",
+     "E-F8": "supports"
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4a",
+    "details": [
+     {
+      "detail": "Fine-tuned generative models show no clear advantage over fine-tuned text classifiers at recognizing checklist items",
+      "verdict": "supported",
+      "words": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning, or fine-tuning them."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4b": {
+   "node": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Prompted generative models show no clear advantage over fine-tuned classifiers at recognizing checklist items.",
+    "quote": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning",
+    "answers_QUE": [
+     "Q-Q7"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q7": "The claim puts prompted recognition in context by comparing it with fine-tuned classification.",
+     "E-F7": "The fine-tuned classifier provides a benchmark for prompted recognition.",
+     "E-F9": "This GPT-4 result tests checklist item recognition by prompting.",
+     "E-F10": "This GPT-4 result shows whether another prompt setup helps recognition.",
+     "E-F11": "This GPT-4 result rounds out the evidence across the tested prompt setups."
+    },
+    "link_stance": {
+     "Q-Q7": "supports",
+     "E-F7": "supports",
+     "E-F9": "supports",
+     "E-F10": "supports",
+     "E-F11": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q7": "Weak match: the question asks how accurate prompted LLMs are in absolute terms, while the claim only compares them with fine-tuned classifiers."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 110,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4b",
+    "details": [
+     {
+      "detail": "Prompted generative models show no clear advantage over fine-tuned classifiers at recognizing checklist items",
+      "verdict": "supported",
+      "words": "We did not observe significant benefits from using LLMs for data augmentation or in-context learning"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4c": {
+   "node": {
+    "id": "C-C4c",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "LLM-generated training examples offer no clear gains for text classifiers that recognize reporting checklist items.",
+    "quote": "We did not observe significant benefits from using LLMs for data augmentation",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q8"
+    ],
+    "supports": [
+     "E-F18",
+     "E-F19",
+     "E-F22",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies LLM-generated examples as a training approach with no clear benefit.",
+     "Q-Q8": "The claim addresses the modest gains from the LLM-based methods in the augmentation comparison.",
+     "E-F18": "The augmentation result tests whether GPT-4 examples improve the classifier.",
+     "E-F19": "The augmentation result tests another way of making GPT-4 training examples.",
+     "E-F22": "The augmentation result checks whether GPT-4 examples help the longer-context model.",
+     "E-F23": "The augmentation result checks the other GPT-4 method with the longer-context model."
+    },
+    "link_stance": {
+     "Q-Q2": "supports",
+     "Q-Q8": "supports",
+     "E-F18": "supports",
+     "E-F19": "supports",
+     "E-F22": "supports",
+     "E-F23": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q8": "Loose match: the question compares LLM examples with rule-based examples, but the claim only says LLM examples gave no clear gain and cites no rule-based evidence."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 115,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4c",
+    "details": [
+     {
+      "detail": "LLM-generated training examples offer no clear gains for text classifiers that recognize reporting checklist items",
+      "verdict": "supported",
+      "words": "We did not observe significant benefits from using LLMs for data augmentation"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Extra training examples help checklist item recognition more when models see only the target sentence.",
+    "quote": "Data augmentation had a more pronounced effect when it is used to enhance the baseline PubMedBERT model, in contrast to the best-performing model that uses longer contexts. This suggests that longer contexts, to some extent, could compensate for data scarcity.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q5",
+     "Q-Q8"
+    ],
+    "supports": [
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies when extra training examples are more useful.",
+     "Q-Q5": "The claim shows that the amount of text a model sees changes how much extra examples help.",
+     "Q-Q8": "The claim identifies an input difference that matters when comparing LLM and rule-based examples.",
+     "E-F18": "The sentence-only result shows how much this set of GPT-4 examples helps with less context.",
+     "E-F19": "The sentence-only result tests a second GPT-4 augmentation method with less context.",
+     "E-F20": "The sentence-only result shows the effect of a rule-based augmentation method with less context.",
+     "E-F21": "The sentence-only result shows the effect of the other rule-based method with less context.",
+     "E-F22": "The longer-context result shows how much GPT-4 examples add when the model sees more text.",
+     "E-F23": "The longer-context result tests the second GPT-4 augmentation method when the model sees more text.",
+     "E-F24": "The longer-context result checks whether rule-based examples still help when the model sees more text.",
+     "E-F25": "The longer-context result checks the other rule-based method when the model sees more text."
+    },
+    "link_stance": {
+     "Q-Q2": "supports",
+     "Q-Q5": "supports",
+     "Q-Q8": "supports",
+     "E-F18": "supports",
+     "E-F19": "supports",
+     "E-F20": "supports",
+     "E-F21": "supports",
+     "E-F22": "supports",
+     "E-F23": "supports",
+     "E-F24": "supports",
+     "E-F25": "supports"
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q5": "Loose match: the question is about how context, headings and position affect recognition, while the claim is about how much augmentation helps with or without context.",
+     "Q-Q8": "Loose match: the claim contrasts sentence-only with longer-context models, not LLM-generated with rule-based examples."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "Extra training examples help checklist item recognition more when models see only the target sentence",
+      "verdict": "supported",
+      "words": "Data augmentation had a more pronounced effect when it is used to enhance the baseline PubMedBERT model, in contrast to the best-performing model that uses longer contexts."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C6": {
+   "node": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "statement": "Section-specific classifiers offer little advantage over a single model for recognizing reporting checklist items.",
+    "quote": "However, because the differences are minor, it seems more efficient to train and perform predictions using a single full model.",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F26",
+     "E-F27",
+     "E-F28"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim answers whether training for individual sections improves checklist item recognition.",
+     "E-F26": "The section comparison tests whether specialized training improves recognition.",
+     "E-F27": "The section comparison shows how specialization performs relative to the full model.",
+     "E-F28": "The section comparison helps show whether any advantage holds across sections."
+    },
+    "link_stance": {
+     "Q-Q3": "refutes",
+     "E-F26": "supports",
+     "E-F27": "supports",
+     "E-F28": "supports"
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C6",
+    "details": [
+     {
+      "detail": "Section-specific classifiers offer little advantage over a single model for recognizing reporting checklist items",
+      "verdict": "supported",
+      "words": "However, because the differences are minor, it seems more efficient to train and perform predictions using a single full model."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The small training set contained few examples of infrequently reported checklist items.",
+    "quote": "A limitation of our study is the limited training data size, especially for the infrequently reported CONSORT checklist items. We attempted to address this issue using data augmentation; however, the effect was minimal.",
+    "applies_to": [
+     "E-F1",
+     "E-F7",
+     "E-F12",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21",
+     "E-F22",
+     "E-F23",
+     "E-F24",
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F1": "The baseline learned rare items from few real examples.",
+     "E-F7": "The best model still trained on few examples of rare items.",
+     "E-F12": "Rare items had little training coverage, which limits how well the model could learn them.",
+     "E-F18": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F19": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F20": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F21": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F22": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F23": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F24": "The augmentation result comes from a setting with few real examples of rare items.",
+     "E-F25": "The augmentation result comes from a setting with few real examples of rare items."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The small training set contained few examples of infrequently reported checklist items",
+      "verdict": "supported",
+      "words": "A limitation of our study is the limited training data size, especially for the infrequently reported CONSORT checklist items."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study tested few prompting strategies for generative models.",
+    "quote": "Our exploration of generative models was limited. A more systematic exploration of prompting strategies is needed in future work.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F9": "The result applies to the prompt tested, not to GPT-4 under other prompts.",
+     "E-F10": "Other prompt designs might change the result.",
+     "E-F11": "The result does not establish how much alternative prompts could improve recognition.",
+     "E-F17": "The comparison covers only the prompting choices the study tried."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 64,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The study tested few prompting strategies for generative models",
+      "verdict": "supported",
+      "words": "Our exploration of generative models was limited. A more systematic exploration of prompting strategies is needed in future work."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The models detected whether reports mentioned checklist items, not whether the reporting or methods were adequate.",
+    "quote": "We have focused on recognizing sentences reporting CONSORT checklist items, a first step toward assessing adherence (e.g., whether the statistical methods used are appropriate), which we have not attempted in this study.",
+    "applies_to": [
+     "E-F1",
+     "E-F7",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "The baseline measures item detection, not reporting quality.",
+     "E-F7": "The best sentence classifier was not tested on whether trial methods were appropriate.",
+     "E-F12": "Recognizing an individual item does not establish that it was reported adequately.",
+     "E-F14": "Flagging an item in a report does not show that the report meets the guideline for that item."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The models detected whether reports mentioned checklist items, not whether the reporting or methods were adequate",
+      "verdict": "supported",
+      "words": "We have focused on recognizing sentences reporting CONSORT checklist items, a first step toward assessing adherence (e.g., whether the statistical methods used are appropriate), which we have not attempted in this study."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study tested GPT-4 in-context learning on only 10 randomly sampled trial reports rather than the full corpus.",
+    "quote": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set, because the model yielded only modest performance in preliminary experiments (see Results) and using OpenAI API for GPT-4 incurs significant cost.",
+    "applies_to": [
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F9": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+     "E-F10": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+     "E-F11": "The GPT-4 estimate comes from a small sample rather than the full corpus.",
+     "E-F17": "The small GPT-4 test set limits what the comparison shows about performance across the corpus."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The study tested GPT-4 in-context learning on only 10 randomly sampled trial reports rather than the full corpus",
+      "verdict": "supported",
+      "words": "To evaluate in-context learning with GPT-4, we randomly sampled 10 articles as the test set"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "BioGPT saw only the target sentence during fine-tuning, without the surrounding text that could help it classify the sentence.",
+    "quote": "BioGPT fine-tuning involved only the target sentence, and adding surrounding sentence could possibly improve performance; however, fine-tuning BioGPT is much more computationally intensive to fine-tuning PubMedBERT.",
+    "applies_to": [
+     "E-F8",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F8": "The BioGPT result does not show how the model performs with surrounding sentences.",
+     "E-F16": "The comparison cannot establish what BioGPT would do with more context."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 126,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "BioGPT saw only the target sentence during fine-tuning, without the surrounding text that could help it classify the sentence",
+      "verdict": "supported",
+      "words": "BioGPT fine-tuning involved only the target sentence, and adding surrounding sentence could possibly improve performance"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit.",
+    "quote": "In GPT-4-based augmentation, we only provide the target sentence for rephrasing and let GPT-4 generate corresponding preceding and trailing sentences. This may have led to inconsistencies between the sentences generated and reduced the effectiveness of this approach.",
+    "applies_to": [
+     "E-F18",
+     "E-F19",
+     "E-F22",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "E-F18": "The result comes from examples made without the original surrounding sentences.",
+     "E-F19": "The result comes from examples made without the original surrounding sentences.",
+     "E-F22": "The result may reflect whether the invented context fit the target sentence.",
+     "E-F23": "The result may reflect whether the invented context fit the target sentence."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit",
+      "verdict": "partly",
+      "words": "In GPT-4-based augmentation, we only provide the target sentence for rephrasing and let GPT-4 generate corresponding preceding and trailing sentences. This may have led to inconsistencies between the sentences generated"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that this occurred during GPT-4-based data augmentation (e.g., 'During GPT-4-based data augmentation, GPT-4 invented neighboring sentences for the target sentence, so the added context might not fit.')."
+   },
+   "status": "pass with notes"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Human annotators agreed less on closely related checklist items, making those labels a less certain reference.",
+    "quote": "We note that inter-annotator agreement for these labels was lower, as annotators often confused them as well2.",
+    "applies_to": [
+     "E-F7",
+     "E-F12",
+     "E-F32"
+    ],
+    "link_reasons": {
+     "E-F7": "Some model disagreements were against labels that humans also found hard to distinguish.",
+     "E-F12": "Scores for closely related items rely on labels with lower human agreement.",
+     "E-F32": "The items the model confused were also hard for annotators to tell apart."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 110,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Human annotators agreed less on closely related checklist items, making those labels a less certain reference",
+      "verdict": "supported",
+      "words": "We note that inter-annotator agreement for these labels was lower, as annotators often confused them as well2."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  }
+ }
+}

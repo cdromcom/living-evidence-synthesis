@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not explicitly label the percentage triplets as task, problem, and method.",
+      "reason": "The full highlighted quote contains all reported values and confirms that grouping has lower hallucination rates and shorter evidence spans than pairwise evaluation, while mismatch remains the main failure."
+    }
+  ]
+}

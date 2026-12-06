@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Large Language Model Risk of Bias Assessment",
+      "quote_end": "for Studies in Environmental Health: Proof-of-Concept Study",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Several studies have evaluated RoB assessment by large",
+      "quote_end": "in human workflows and in studies other than RCTs.",
+      "locator": "Introduction, Background",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In this study, we aim to focus on",
+      "quote_end": "across 8 of the 9 domains of the NavGuide?",
+      "locator": "Introduction, Purpose of the Study",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "In this study, we aim to focus on",
+      "quote_end": "across 8 of the 9 domains of the NavGuide?",
+      "locator": "Introduction, Purpose of the Study",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The reference standard for this study consisted of 128",
+      "quote_end": "on PFAS exposure, testing, and clinical follow-up [20].",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Results are presented only for the citations in each",
+      "quote_end": "No paper-domain pair was assessed as “high” RoB.",
+      "locator": "Results, Citations Assessed and Estimated Costs",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The papers were identified through a comprehensive database search",
+      "quote_end": "via the Ovid interface), and Scopus in March 2021.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "The passages extracted by the reviewers were combined to",
+      "quote_end": "the reviewers’ rationale or the full-text papers.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Twelve citations could not be assessed for at least",
+      "quote_end": "by the LLM (a total of 1007 paper-domain pairs).",
+      "locator": "Results, Citations Assessed and Estimated Costs",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "All LLM assessments were conducted with GPT-5-mini using Azure",
+      "quote_end": "was done before providing the passages for assessment).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "All LLM assessments were conducted with GPT-5-mini using Azure",
+      "quote_end": "was done before providing the passages for assessment).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Default model settings for reasoning effort and verbosity were",
+      "quote_end": "The API was used rather than the web interface.",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The implementation used structured output, and the schema for",
+      "quote_end": "justification of why it chose that answer [23,24]).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "For each paper-domain pair, the LLM was provided with",
+      "quote_end": "the 5-level scale set out in the NavGuide [1].",
+      "locator": "Methods, Study Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "We also calculated the following concordance measures for overall",
+      "quote_end": "unweighted by category size, to compare raters.",
+      "locator": "Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The purpose of the partial-match analysis was to assess",
+      "quote_end": "a more meaningful impact and be of greater concern.",
+      "locator": "Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Two experienced reviewers independently assessed RoB in all 128",
+      "quote_end": "that they used in making their assessments.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Three team members (GA, SQ, and WY) reviewed each",
+      "quote_end": "the discrepancies and to reassess the consensus RoB.",
+      "locator": "Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We evaluated the performance of 2 LLMs (GPT-5-mini and",
+      "quote_end": "quantify concordance and identify patterns of discrepancy.",
+      "locator": "Methods, Study Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We used the detailed set of instructions for assessing",
+      "quote_end": "The full guide is included in Multimedia Appendix 1.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The 2 human reviewers, while reviewing 1007 paper-domain pairs,",
+      "quote_end": "with each other and 97.5% (n=981) partial match.",
+      "locator": "Results, Overall Performance, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "Two experienced reviewers independently assessed RoB in all 128",
+      "quote_end": "that they used in making their assessments.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "The LLM was asked to return a RoB rating",
+      "quote_end": "Full details and prompts are provided in Multimedia Appendix 1.",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "We presented each LLM with the same guidance that",
+      "quote_end": "to the human reviewer, along with a generic prompt.",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "All LLM assessments were conducted with GPT-5-mini using Azure",
+      "quote_end": "was done before providing the passages for assessment).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Based on these assumptions, the estimated LLM cost was",
+      "quote_end": "using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.",
+      "locator": "Results, Citations Assessed and Estimated Costs",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "This research did not include human participants.",
+      "quote_end": "This research did not include human participants.",
+      "locator": "Methods, Ethical Considerations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Research reported in this publication was supported by the",
+      "quote_end": "Institutes of Health under award number R43ES037589.",
+      "locator": "Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "Several of the authors of the report are employed",
+      "quote_end": "performed by authors not employed by PICO Portal.",
+      "locator": "Conflicts of Interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The protocol was prospectively registered through the Open Science",
+      "quote_end": "prospectively registered through the Open Science Framework [19].",
+      "locator": "Methods, Study Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Trial Registration: OSF Registries osf.io/srtqd; https://osf.io/srtqd",
+      "quote_end": "Trial Registration: OSF Registries osf.io/srtqd; https://osf.io/srtqd",
+      "locator": "Abstract, Trial Registration",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "The data for these analyses are available through a",
+      "quote_end": "analyses are available through a GitHub repository [35].",
+      "locator": "Data Availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Full details and prompts are provided in Multimedia Appendix 1.",
+      "quote_end": "Full details and prompts are provided in Multimedia Appendix 1.",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "This research did not include human participants.",
+      "quote_end": "This research did not include human participants.",
+      "locator": "Methods, Ethical Considerations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The LLMs were able to assess RoB in most",
+      "quote_end": "by the LLM (a total of 1007 paper-domain pairs).",
+      "locator": "Results, Citations Assessed and Estimated Costs",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "The human RoB consensus rating was “low” for 924",
+      "quote_end": "No paper-domain pair was assessed as “high” RoB.",
+      "locator": "Results, Citations Assessed and Estimated Costs",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "All LLM assessments were conducted with GPT-5-mini using Azure",
+      "quote_end": "was done before providing the passages for assessment).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "For exact matches, GPT-5-mini achieved 64.5% (647/1003) concordance",
+      "quote_end": "achieving 91.4% (922/1006) concordance with the human consensus.",
+      "locator": "Results, Overall Performance, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    }
+  ]
+}
+```

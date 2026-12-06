@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "First, although the included studies were selected",
+      "quote_end": "particularly with respect to generalizability beyond the included study contexts.",
+      "locator": "Discussion, Limitations",
+      "reason": "The 10 studies were selected to cover varied designs and data sources, but the small purposive sample and use of specific model versions and prompts limit generalization."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The adjudicated responses constituted the reference standard against",
+      "quote_end": "reference standard against which all LLM outputs were compared.",
+      "locator": "Methods, Human Reference Standard",
+      "reason": "The adjudicated expert reference is appropriate, but no simple baseline is reported to show how much the models improve on a default response strategy."
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We selected studies using a purposive sampling",
+      "quote_end": "to maximize methodological heterogeneity relevant to bias appraisal.",
+      "locator": "Methods, Selection of Real-World Evidence Studies",
+      "reason": "The test set is described, but the paper does not establish whether it was held out from prompt development or whether the published studies appeared in model training data."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "Cell values: point estimate (%) with 95%",
+      "quote_end": "with 95% bootstrapped CI in parentheses.",
+      "locator": "Results, Figure 1",
+      "reason": "The paper reports the magnitude of model performance with point estimates and confidence intervals, as well as assessment times in minutes."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "Our findings indicate that model architecture, training approach,",
+      "quote_end": "any particular model for structured bias assessment.",
+      "locator": "Conclusions",
+      "reason": "The recommendation to retain human oversight is supported, but the conclusion attributes performance to model architecture, training, and context capacity without isolating those factors."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Each of the 10 studies was submitted to every LLM",
+      "quote_end": "designed to elicit structured, evidence-based reasoning.",
+      "locator": "Methods, Assessment Procedure; Supplementary Appendix A",
+      "reason": "The paper identifies the existing API models and describes how they were adapted to the task through prompts and conditional rubric injection."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Two independent reviewers with training in pharmacoepidemiology",
+      "quote_end": "each study at the item level using the framework.",
+      "locator": "Methods, Human Reference Standard",
+      "reason": "The paper explicitly reports the two primary annotators’ relevant training in pharmacoepidemiology."
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Ten published RWE studies were selected",
+      "quote_end": "were selected as test cases for bias appraisal.",
+      "locator": "Methods, Selection of Real-World Evidence Studies; Table 1",
+      "reason": "The source publications are identified, but the paper does not say where the item-level human labels and model responses can be accessed or why they are unavailable."
+    }
+  ]
+}

@@ -1,0 +1,2505 @@
+[
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 500 random PPDB examples, increasing parameter counts in T5 (220M, 770M, 3B, 11B) and GPT-3 (350M, 1.3B, 6.7B, 175B) raises both semantic similarity (BERTScore, BARTScore) and count-based similarity (ROUGE-L, BLEU), with T5 showing its steepest increase from 3B to 11B and GPT-3 175B reaching the highest semantic similarity.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9557958513619402,
+    "fidelity": 0.18026599485928294,
+    "numbers_in_source": 0.8872525894468478,
+    "_tokens": 1029
+   },
+   "liquid": {
+    "relevancy": 0.9126654941503799,
+    "fidelity": 0.402987877368949,
+    "numbers_in_source": 0.887872390697696,
+    "_tokens": 918
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.6224593312018546,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1169
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.402,
+    "numbers_in_source": 0.9
+   },
+   "score": 0.402,
+   "spread": 0.442
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 500, the random sampling procedure, and the identification of the dataset as PPDB.",
+   "reason": "The full highlighted quote matches and lists all eight model sizes; the text supports the semantic similarity trends and the visible plot supports the increases in ROUGE-L and BLEU."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The '500 random PPDB examples' sample size and the PPDB dataset name are not in the crop (the Figure 1 caption says only 'a sample of the dataset'). The top of the plot is cropped, so the highest BERTScore and BARTScore points for the larger models are not visible.",
+   "reason": "The highlighted text is complete and lists all eight model sizes. It states that semantic scores rise with parameters, that T5 rises most from 3B to 11B, and that GPT-3 175B is highest. In Figure 1, the visible ROUGE-L and BLEU lines for both models also rise with parameters."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Across 500 PPDB original and human-paraphrase pairs paraphrased half by GPT-3 175B and half by T5 11B, average BERTScore is highest between human and machine paraphrases (81%), followed by machine paraphrases versus originals (79%) and human paraphrases versus originals (76%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9541848035751789,
+    "fidelity": 0.955639048923501,
+    "numbers_in_source": 0.9831950296290148,
+    "_tokens": 755
+   },
+   "liquid": {
+    "relevancy": 0.786884752569139,
+    "fidelity": 0.9613429862910362,
+    "numbers_in_source": 0.9630251747240609,
+    "_tokens": 688
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 906
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.878,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.96
+   },
+   "score": 0.878,
+   "spread": 0.167
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are fully visible and confirm the 500 PPDB pairs, the even split between GPT-3 (175B) and T5 (11B), and the BERTScore ordering: human vs. machine paraphrases (81%), machine paraphrases vs. originals (79%), and human paraphrases vs. originals (76%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Fifty human participants identify SpinnerChief control paraphrases with 82% mean accuracy (95% CI: 76%-89%) compared with 50% chance, selecting 'I don't know' on 2.8% of items.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9788022415153478,
+    "fidelity": 0.9692978717705182,
+    "numbers_in_source": 0.9961995842922959,
+    "table_cell_matches": 0.9725919548305524,
+    "_tokens": 787
+   },
+   "liquid": {
+    "relevancy": 0.9189035143750847,
+    "fidelity": 0.982007857882663,
+    "numbers_in_source": 0.9931880436555486,
+    "table_cell_matches": 0.9496057598575991,
+    "_tokens": 725
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 972
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.942
+   },
+   "score": 0.942,
+   "spread": 0.068
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 50 participants, the 50% chance baseline, and the accompanying prose quote are not shown in this table crop.",
+   "reason": "The full SpinnerChief control row matches the table quote and shows 82% mean accuracy, a 76%–89% confidence interval, and 2.8% 'I don't know' responses; the reported accuracy is above the stated chance baseline."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Human accuracy in identifying BERT-paraphrased text is 67% (95% CI: 63%-71%; 4.9% 'I don't know'), which is significantly lower than on the SpinnerChief control (t = 14.2, p = 1e-11).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9653317572403902,
+    "fidelity": 0.8550980559734609,
+    "numbers_in_source": 0.9546928993127323,
+    "table_cell_matches": 0.8957718939672279,
+    "_tokens": 799
+   },
+   "liquid": {
+    "relevancy": 0.8361588106327521,
+    "fidelity": 0.5518318827747386,
+    "numbers_in_source": 0.9419087455427859,
+    "table_cell_matches": 0.9126654660316914,
+    "_tokens": 716
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 975
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.924,
+    "fidelity": 0.79,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.901
+   },
+   "score": 0.79,
+   "spread": 0.411
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SpinnerChief control row and its accuracy are not shown, so the lower-than-control direction is not independently visible.",
+   "reason": "The complete BERT row matches the quote and all reported values, and the p-value supports a statistically significant difference."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The SpinnerChief control row and the paper's description of what the t-test compares are not in the crop.",
+   "reason": "The row text matches the quote, but the column headers are cut off, so the crop does not show which value is accuracy, CI, t, p or 'I don't know', nor that the test is against SpinnerChief with BERT lower, so the numbers' labels and the direction cannot be confirmed."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Human accuracy in identifying RoBERTa-paraphrased text is 65% (95% CI: 61%-70%; 5.5% 'I don't know'), significantly lower than on the SpinnerChief control (t = 18.1, p = 1e-29).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9716255291291095,
+    "fidelity": 0.9373568268950336,
+    "numbers_in_source": 0.9831221871972462,
+    "table_cell_matches": 0.9222399012475915,
+    "_tokens": 809
+   },
+   "liquid": {
+    "relevancy": 0.8640749698282354,
+    "fidelity": 0.602561620297389,
+    "numbers_in_source": 0.9553544005013258,
+    "table_cell_matches": 0.9359474662106485,
+    "_tokens": 726
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 996
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.934,
+    "fidelity": 0.836,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.921
+   },
+   "score": 0.836,
+   "spread": 0.364
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SpinnerChief control row and its accuracy are not shown.",
+   "reason": "The full RoBERTa row matches the quote and all reported values, and the p-value supports the stated statistical significance."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which column is the CI, the t-statistic with p-value, and the 'I don't know' rate) and the SpinnerChief control row are not in the crop, so the comparison to the control is not directly visible.",
+   "reason": "The RoBERTa row shows 65%, 61%–70%, 18.1 (1e-29) and 5.5% exactly as quoted, and the very small p-value is consistent with the claimed significant difference."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Human accuracy in identifying T5 11B-paraphrased text drops to 56% (95% CI: 51%-59%; 7.1% 'I don't know'), significantly lower than on the SpinnerChief control (t = 16.6, p = 1e-16).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9816313334869995,
+    "fidelity": 0.9387294506353168,
+    "numbers_in_source": 0.9922302936647815,
+    "table_cell_matches": 0.9398781157563978,
+    "_tokens": 880
+   },
+   "liquid": {
+    "relevancy": 0.8720172857079227,
+    "fidelity": 0.7065193655222188,
+    "numbers_in_source": 0.9617702796708202,
+    "table_cell_matches": 0.9309219040676728,
+    "_tokens": 787
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1067
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.944,
+    "fidelity": 0.864,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.932
+   },
+   "score": 0.864,
+   "spread": 0.24
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The control's SpinnerChief label and its accuracy are not shown.",
+   "reason": "The full highlighted row matches the quote and all reported values, and the reported p-value supports the claim of a statistically significant difference."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Human accuracy in identifying GPT-3 175B-paraphrased text is the lowest at 53% (95% CI: 49%-55%; 7.2% 'I don't know'), barely above 50% chance and significantly lower than on the SpinnerChief control (t = 19.2, p = 1e-34).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9784552847973099,
+    "fidelity": 0.8920213944957852,
+    "numbers_in_source": 0.9670036015569723,
+    "table_cell_matches": 0.9123584102292465,
+    "_tokens": 966
+   },
+   "liquid": {
+    "relevancy": 0.9517730473732111,
+    "fidelity": 0.9089089111584988,
+    "numbers_in_source": 0.982806875807919,
+    "table_cell_matches": 0.8988750965428836,
+    "_tokens": 857
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1140
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.921,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.905
+   },
+   "score": 0.905,
+   "spread": 0.071
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The other rows needed to confirm that 53% was the lowest accuracy, the stated 50% chance baseline, and the SpinnerChief control's identity and accuracy.",
+   "reason": "The full highlighted row matches the quote and all crop-sourced values; 53% is numerically just above the stated 50% baseline, and the reported p-value supports significance against the control, not against chance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Across 55 human raters (50 degree-holding AMT workers and 5 plagiarism experts) on a 1-to-5 Likert scale, original Wikipedia texts achieve the highest mean ratings: clarity 3.98 (±0.78), fluency 4.21 (±0.81), and coherence 3.81 (±0.92).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9449770119242672,
+    "fidelity": 0.8894784173688159,
+    "numbers_in_source": 0.9913678191616874,
+    "table_cell_matches": 0.9373588988189496,
+    "_tokens": 920
+   },
+   "liquid": {
+    "relevancy": 0.846945077387729,
+    "fidelity": 0.7065193655222188,
+    "numbers_in_source": 0.9189035669525095,
+    "table_cell_matches": 0.9548587626357637,
+    "_tokens": 834
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1100
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.902,
+    "fidelity": 0.83,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.932
+   },
+   "score": 0.83,
+   "spread": 0.187
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The other Table 5 rows and column headers, the Wikipedia source, the rater count and qualifications, and the 1-to-5 Likert scale.",
+   "reason": "The full Original row is visible and all three mean–SD pairs match, but the other rows are not visible, so the claim that these means were the highest cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Across 55 human raters on a 1-to-5 Likert scale, SpinnerChief paraphrases receive the lowest mean quality ratings: clarity 2.52 (±1.15), fluency 2.94 (±1.19), and coherence 2.83 (±1.23).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9559427274056654,
+    "fidelity": 0.7613151846279491,
+    "numbers_in_source": 0.9882816924800812,
+    "table_cell_matches": 0.9606653174962101,
+    "_tokens": 869
+   },
+   "liquid": {
+    "relevancy": 0.8454406296754108,
+    "fidelity": 0.5830318485783351,
+    "numbers_in_source": 0.8484375517236787,
+    "table_cell_matches": 0.9563301688810888,
+    "_tokens": 817
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.7057850278370112,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1051
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.911,
+    "fidelity": 0.683,
+    "numbers_in_source": 0.932,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.683,
+   "spread": 0.178
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 55 raters, the 1-to-5 scale, the column headings, and the other systems’ ratings needed to confirm the lowest ranking.",
+   "reason": "The full highlighted SpinnerChief row matches all three reported means and standard deviations in order, with nothing in the crop contradicting the stated ranking."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Across 55 human raters on a 1-to-5 Likert scale, BERT paraphrases (15% word-change frequency) receive mean scores of 3.45 (±1.29) for clarity, 3.34 (±0.90) for fluency, and 3.73 (±1.22) for coherence (highest coherence among paraphrasing models).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9604507348341111,
+    "fidelity": 0.4173955475874703,
+    "numbers_in_source": 0.9813058286203435,
+    "table_cell_matches": 0.9388947303059854,
+    "_tokens": 920
+   },
+   "liquid": {
+    "relevancy": 0.837736361321957,
+    "fidelity": 0.7112901131873929,
+    "numbers_in_source": 0.9553544005013258,
+    "table_cell_matches": 0.9496057598575991,
+    "_tokens": 835
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.5621765008857981,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1086
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.907,
+    "fidelity": 0.564,
+    "numbers_in_source": 0.965,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.564,
+   "spread": 0.294
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 55 raters, the 1-to-5 Likert scale, the 15% word-change frequency, and the other models’ coherence scores.",
+   "reason": "The complete BERT row shows all three means and standard deviations, and the bolded coherence score of 3.73 supports the reported ranking, though the comparator rows are outside the crop."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which column is clarity, fluency and coherence), the 55 raters, the 1-to-5 scale, the 15% word-change setting, and the other models' coherence scores are not in the crop.",
+   "reason": "The BERT row shows 3.45 (±1.29), 3.34 (±0.90) and 3.73 (±1.22) exactly as stated, and the bolded last value is consistent with the highest-coherence claim, though the comparator rows and column labels are outside the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Across 55 human raters on a 1-to-5 Likert scale, GPT-3 paraphrases receive the highest ratings among paraphrasing models for clarity (3.92 ±0.97) and fluency (3.60 ±1.02), and 3.72 (±1.07) for coherence.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9753936537593824,
+    "fidelity": 0.8548312711816248,
+    "numbers_in_source": 0.9907506985680921,
+    "table_cell_matches": 0.9298544985473842,
+    "_tokens": 978
+   },
+   "liquid": {
+    "relevancy": 0.8528432673186089,
+    "fidelity": 0.4254222657444612,
+    "numbers_in_source": 0.9231077461979108,
+    "table_cell_matches": 0.9437774299562128,
+    "_tokens": 890
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1137
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.933,
+    "fidelity": 0.738,
+    "numbers_in_source": 0.946,
+    "table_cell_matches": 0.903
+   },
+   "score": 0.738,
+   "spread": 0.507
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 55 raters, the 1-to-5 Likert scale, the column headers, and the other models’ scores.",
+   "reason": "The complete GPT-3 row matches all three reported means and standard deviations, and the bolded clarity and fluency means support the stated ranking."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which column is clarity, fluency or coherence), the other paraphrasing models' rows, and the 55-rater sample size and 1-to-5 scale are not in the crop.",
+   "reason": "The GPT-3 row shows 3.92 (±0.97), 3.60 (±1.02) and 3.72 (±1.07) exactly as quoted, and bold on only the first two means fits the claim that GPT-3 is highest on clarity and fluency but not on coherence."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, the human baseline achieves 83.25% accuracy on arXiv, 79.32% on student theses, and 84.96% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9834624418645543,
+    "fidelity": 0.9542534196601441,
+    "numbers_in_source": 0.9709421676467879,
+    "table_cell_matches": 0.9862328208289196,
+    "_tokens": 724
+   },
+   "liquid": {
+    "relevancy": 0.9301748277794349,
+    "fidelity": 0.986917833193194,
+    "numbers_in_source": 0.992271514713398,
+    "table_cell_matches": 0.9271112617814989,
+    "_tokens": 649
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9902915235185259,
+    "numbers_in_source": 0.9840936082881853,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 896
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.953
+   },
+   "score": 0.953,
+   "spread": 0.059
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers identifying SpinnerChief and the arXiv, student theses, and Wikipedia datasets.",
+   "reason": "The full highlighted Human Baseline row matches the quote, and its first three values are 83.25, 79.32, and 84.96 in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, PlagScan (classified positive at >50% text-match) achieves F1-macro scores of 55.07% on arXiv, 49.29% on student theses, and 57.10% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.99309362123482,
+    "fidelity": 0.9630955608430709,
+    "numbers_in_source": 0.9942169989893337,
+    "table_cell_matches": 0.9679081813633238,
+    "_tokens": 777
+   },
+   "liquid": {
+    "relevancy": 0.9735742096431584,
+    "fidelity": 0.984301718500501,
+    "numbers_in_source": 0.992826926159137,
+    "table_cell_matches": 0.9239242012232511,
+    "_tokens": 712
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9525741268224334,
+    "_tokens": 957
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.986,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.948
+   },
+   "score": 0.948,
+   "spread": 0.044
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption specifying the >50% text-match threshold and the headers identifying the metric, paraphraser, and datasets.",
+   "reason": "The full highlighted PlagScan row matches the quote and shows 55.07, 49.29, and 57.10 as its first three scores, in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, word2vec + Naive Bayes achieves F1-macro scores of 65.89% on arXiv, 58.24% on student theses, and 66.83% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9918139563511901,
+    "fidelity": 0.9860541418924907,
+    "numbers_in_source": 0.9970109605587324,
+    "table_cell_matches": 0.9887394333026586,
+    "_tokens": 755
+   },
+   "liquid": {
+    "relevancy": 0.9455894929648566,
+    "fidelity": 0.9876434493527789,
+    "numbers_in_source": 0.9926181548319427,
+    "table_cell_matches": 0.9301748277794349,
+    "_tokens": 687
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 930
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.988,
+    "numbers_in_source": 0.991,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.084
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The headers identifying SpinnerChief, the three datasets, and the F1-macro metric are not visible.",
+   "reason": "The full highlighted row matches the quote, and its first three values are 65.89, 58.24, and 66.83 in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, BERT achieves F1-macro scores of 64.59% on arXiv, 63.59% on student theses, and 57.45% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9944762204407306,
+    "fidelity": 0.9822028970489818,
+    "numbers_in_source": 0.9970450924715757,
+    "table_cell_matches": 0.9717176953789889,
+    "_tokens": 715
+   },
+   "liquid": {
+    "relevancy": 0.9345474112763977,
+    "fidelity": 0.9796179341324797,
+    "numbers_in_source": 0.9924900101905244,
+    "table_cell_matches": 0.8967541050973658,
+    "_tokens": 648
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9840936082881853,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 883
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.984,
+    "numbers_in_source": 0.991,
+    "table_cell_matches": 0.924
+   },
+   "score": 0.924,
+   "spread": 0.075
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers identifying SpinnerChief and the three datasets, and the F1-macro label.",
+   "reason": "The full highlighted BERT row matches the quote, and its first three values match the finding in order: 64.59, 63.59, and 57.45."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, RoBERTa achieves F1-macro scores of 66.00% on arXiv, 58.24% on student theses, and 58.94% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9937207973658851,
+    "fidelity": 0.9806027947466818,
+    "numbers_in_source": 0.9971620347444653,
+    "table_cell_matches": 0.9827091034908818,
+    "_tokens": 726
+   },
+   "liquid": {
+    "relevancy": 0.9443876885101722,
+    "fidelity": 0.9735742005671558,
+    "numbers_in_source": 0.9909261879701614,
+    "table_cell_matches": 0.9019841007287431,
+    "_tokens": 659
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9890130573694068,
+    "numbers_in_source": 0.9840936082881853,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 902
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.991,
+    "table_cell_matches": 0.922
+   },
+   "score": 0.922,
+   "spread": 0.102
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SpinnerChief and dataset column headers, the F1-macro metric label, and the percent unit are not visible.",
+   "reason": "The full highlighted RoBERTa row matches the quote, its first three scores are 66.00, 58.24, and 58.94 in the stated order, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, Longformer is the strongest autoencoding detector with F1-macro scores of 78.34% on arXiv, 74.82% on student theses, and 67.11% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9926702476491052,
+    "fidelity": 0.7851508052188346,
+    "numbers_in_source": 0.9971167853997174,
+    "table_cell_matches": 0.9802937721129075,
+    "_tokens": 723
+   },
+   "liquid": {
+    "relevancy": 0.9162813987472517,
+    "fidelity": 0.684493765850449,
+    "numbers_in_source": 0.975301214824918,
+    "table_cell_matches": 0.883185860397317,
+    "_tokens": 656
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 899
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.788,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.915
+   },
+   "score": 0.788,
+   "spread": 0.209
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers identifying the SpinnerChief datasets and other autoencoding detector rows needed to verify Longformer's ranking.",
+   "reason": "The full highlighted Longformer row matches the quote and shows 78.34, 74.82, and 67.11 in the expected order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, few-shot T5 11B achieves statistically significant (p < 0.05) F1-macro scores of 82.92% on arXiv, 83.45% on student theses, and 79.92% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9926717393748431,
+    "fidelity": 0.9496791668891265,
+    "numbers_in_source": 0.9837632464826228,
+    "table_cell_matches": 0.9500062035410864,
+    "_tokens": 841
+   },
+   "liquid": {
+    "relevancy": 0.9301748277794349,
+    "fidelity": 0.9214505441843697,
+    "numbers_in_source": 0.9807405454258148,
+    "table_cell_matches": 0.927111237942399,
+    "_tokens": 746
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1004
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.943,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.937,
+   "spread": 0.062
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "SpinnerChief and dataset column headers, the few-shot setting, and the caption defining ** as p < 0.05.",
+   "reason": "The T5 11B row shows 82.92**, 83.45**, and 79.92**, but the crop omits the headers and caption needed to verify the dataset assignments and significance threshold."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "On SpinnerChief paraphrases, few-shot GPT-3 175B achieves statistically significant (p < 0.05) F1-macro scores of 83.20% on arXiv, 82.11% on student theses, and 79.68% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9928428144917886,
+    "fidelity": 0.9641004290072095,
+    "numbers_in_source": 0.987324694964535,
+    "table_cell_matches": 0.9694325642913113,
+    "_tokens": 878
+   },
+   "liquid": {
+    "relevancy": 0.9399818810585857,
+    "fidelity": 0.9263262110422054,
+    "numbers_in_source": 0.9776871962292458,
+    "table_cell_matches": 0.924732767515995,
+    "_tokens": 773
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9626731126558706,
+    "_tokens": 1030
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.976,
+    "fidelity": 0.956,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.952
+   },
+   "score": 0.952,
+   "spread": 0.055
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Column headers identifying SpinnerChief and the three datasets, the caption defining ** and the p < 0.05 threshold, and the few-shot and F1-macro labels.",
+   "reason": "The highlighted row matches the quote and shows all three scores, but the missing headers and caption prevent verification of the dataset assignments and the claimed significance threshold."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F20",
+  "tier": "primary",
+  "statement": "On BERT paraphrases (15% masking), the human baseline achieves 68.93% accuracy on arXiv, 63.41% on student theses, and 69.08% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9827924491522196,
+    "fidelity": 0.9549740948599997,
+    "numbers_in_source": 0.9922162641479317,
+    "table_cell_matches": 0.9648173623202171,
+    "_tokens": 759
+   },
+   "liquid": {
+    "relevancy": 0.9338367579315597,
+    "fidelity": 0.9830974320770118,
+    "numbers_in_source": 0.9903363107334879,
+    "table_cell_matches": 0.9621930613958001,
+    "_tokens": 659
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 921
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.974,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.956
+   },
+   "score": 0.956,
+   "spread": 0.049
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The BERT and dataset column headers and the 15% masking setting.",
+   "reason": "The highlighted Human Baseline row contains 68.93, 63.41, and 69.08 in the quoted order, but the crop omits the headers needed to verify which dataset each value belongs to."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F21",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, PlagScan (>50% text-match) achieves F1-macro scores of 57.73% on arXiv, 50.22% on student theses, and 59.04% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9938466667220263,
+    "fidelity": 0.9780484705139805,
+    "numbers_in_source": 0.9953062323365811,
+    "table_cell_matches": 0.9717102247780807,
+    "_tokens": 766
+   },
+   "liquid": {
+    "relevancy": 0.9741625466804935,
+    "fidelity": 0.9872857500609448,
+    "numbers_in_source": 0.9926181561243952,
+    "table_cell_matches": 0.9366369659693654,
+    "_tokens": 678
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 938
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.986,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.057
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The caption specifying the >50% text-match threshold and the headers identifying the BERT columns for arXiv, student theses, and Wikipedia.",
+   "reason": "The highlighted PlagScan row matches the full quote and contains all three reported scores, but the crop omits the caption and headers needed to verify the threshold and column assignments."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F22",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, word2vec + Naive Bayes achieves F1-macro scores of 62.12% on arXiv, 59.96% on student theses, and 63.38% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9943294279475036,
+    "fidelity": 0.9941021556597092,
+    "numbers_in_source": 0.9983028578690721,
+    "table_cell_matches": 0.9895118143914985,
+    "_tokens": 744
+   },
+   "liquid": {
+    "relevancy": 0.9231077211580132,
+    "fidelity": 0.9802989648603274,
+    "numbers_in_source": 0.9918154197249524,
+    "table_cell_matches": 0.9126655222690601,
+    "_tokens": 656
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 912
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.985,
+    "numbers_in_source": 0.99,
+    "table_cell_matches": 0.942
+   },
+   "score": 0.942,
+   "spread": 0.077
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The headers identifying the BERT columns, their datasets, and the F1-macro metric.",
+   "reason": "The highlighted w2v + NB row contains the full quoted span and shows 62.12, 59.96, and 63.38 in the stated order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F23",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, the BERT detector improves markedly over its SpinnerChief results, achieving F1-macro scores of 80.83% on arXiv, 74.74% on student theses, and 83.21% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9887156188425721,
+    "fidelity": 0.5937723801726948,
+    "numbers_in_source": 0.9749772365209918,
+    "table_cell_matches": 0.9656351084581757,
+    "_tokens": 731
+   },
+   "liquid": {
+    "relevancy": 0.9069765896220852,
+    "fidelity": 0.6943934713380894,
+    "numbers_in_source": 0.9050075313090735,
+    "table_cell_matches": 0.9338367579315597,
+    "_tokens": 649
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 892
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.737,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.737,
+   "spread": 0.33
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers identifying the paraphrasers, datasets, and F1-macro metric are not visible.",
+   "reason": "The full highlighted BERT row matches the quote, and the three cited scores (80.83, 74.74, and 83.21) each exceed the corresponding score in the preceding group (64.59, 63.59, and 57.45)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F24",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, RoBERTa achieves F1-macro scores of 70.41% on arXiv, 68.99% on student theses, and 72.18% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9914051987322893,
+    "fidelity": 0.9751143505172066,
+    "numbers_in_source": 0.9958926246308797,
+    "table_cell_matches": 0.9710591699969751,
+    "_tokens": 728
+   },
+   "liquid": {
+    "relevancy": 0.9263261869667495,
+    "fidelity": 0.9830011260998982,
+    "numbers_in_source": 0.9884618720517674,
+    "table_cell_matches": 0.8807794112104521,
+    "_tokens": 641
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9924227587321393,
+    "numbers_in_source": 0.9820137900379085,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 896
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.984,
+    "numbers_in_source": 0.989,
+    "table_cell_matches": 0.928
+   },
+   "score": 0.928,
+   "spread": 0.09
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the column headers identifying BERT paraphrases, the three datasets, or the F1-macro metric.",
+   "reason": "The full highlighted RoBERTa row matches the quote and shows 70.41, 68.99, and 72.18 in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F25",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, Longformer achieves F1-macro scores of 65.18% on arXiv, 65.72% on student theses, and 69.98% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9925099780973953,
+    "fidelity": 0.9817173984882018,
+    "numbers_in_source": 0.9968168975880624,
+    "table_cell_matches": 0.9728992967521232,
+    "_tokens": 718
+   },
+   "liquid": {
+    "relevancy": 0.9359474873594235,
+    "fidelity": 0.9707615560458098,
+    "numbers_in_source": 0.9911823828823751,
+    "table_cell_matches": 0.9247327429621359,
+    "_tokens": 631
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 886
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.917
+   },
+   "score": 0.917,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The headers identifying the metric as F1-macro and the three columns as BERT paraphrases for arXiv, student theses, and Wikipedia.",
+   "reason": "The complete highlighted Longformer row matches the quote and shows 65.18, 65.72, and 69.98 in the stated order, with no comparative claim to check."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F26",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, few-shot T5 11B achieves statistically significant (p < 0.05) F1-macro scores of 84.66% on arXiv, 78.09% on student theses, and 82.37% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9951101390874955,
+    "fidelity": 0.9619711877885533,
+    "numbers_in_source": 0.9868867781325672,
+    "table_cell_matches": 0.9629250253102586,
+    "_tokens": 842
+   },
+   "liquid": {
+    "relevancy": 0.9059966961082704,
+    "fidelity": 0.8901535247331227,
+    "numbers_in_source": 0.9738699895419206,
+    "table_cell_matches": 0.9650290396278363,
+    "_tokens": 727
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 996
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.938,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.953
+   },
+   "score": 0.938,
+   "spread": 0.089
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Few-shot setting, F1-macro metric label, BERT and dataset column headers, and the caption defining the significance markers.",
+   "reason": "The highlighted row contains all three reported scores with double asterisks, but the crop lacks the headers and caption needed to verify their dataset assignments and the p < 0.05 threshold."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F27",
+  "tier": "primary",
+  "statement": "On BERT paraphrases, few-shot GPT-3 175B achieves the highest overall F1-macro scores across all three corpora: 87.21% on arXiv, 81.02% on student theses, and 84.48% on Wikipedia (all p < 0.05).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9934629527860798,
+    "fidelity": 0.8972905597694754,
+    "numbers_in_source": 0.9840910702907569,
+    "table_cell_matches": 0.9708881715751762,
+    "_tokens": 880
+   },
+   "liquid": {
+    "relevancy": 0.9345474112763977,
+    "fidelity": 0.8528433115924097,
+    "numbers_in_source": 0.9729728474384891,
+    "table_cell_matches": 0.9484878157763937,
+    "_tokens": 756
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1022
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.901,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.945
+   },
+   "score": 0.901,
+   "spread": 0.1
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Column headers, the full set of comparator rows, the few-shot setting, and the caption defining the significance markers.",
+   "reason": "The three GPT-3 scores match and exceed the corresponding visible T5 scores, but the crop does not establish the overall ranking or show that the double asterisks mean p < 0.05."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F28",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, human detection accuracy falls to near-chance levels across all domains: 55.74% on arXiv, 50.60% on student theses, and 52.82% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9902223124025668,
+    "fidelity": 0.9419846329358861,
+    "numbers_in_source": 0.9848742022760876,
+    "table_cell_matches": 0.9794548032649217,
+    "_tokens": 813
+   },
+   "liquid": {
+    "relevancy": 0.9144907845780351,
+    "fidelity": 0.729904122294742,
+    "numbers_in_source": 0.9714106744207243,
+    "table_cell_matches": 0.8988750644761276,
+    "_tokens": 706
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 973
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.88,
+    "numbers_in_source": 0.978,
+    "table_cell_matches": 0.939
+   },
+   "score": 0.88,
+   "spread": 0.237
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers identifying GPT-3 175B and the three domains are not visible.",
+   "reason": "The full highlighted Human Baseline row matches the quote, and its last three values (55.74, 50.60, and 52.82) are lower than the preceding human scores and close to the corresponding Random baseline values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F29",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, PlagScan (>50% text-match) performs at or below random chance with F1-macro scores of 49.28% on arXiv, 48.90% on student theses, and 50.19% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.991070957326516,
+    "fidelity": 0.8996271395385681,
+    "numbers_in_source": 0.9893974660451403,
+    "table_cell_matches": 0.9694578753615725,
+    "_tokens": 841
+   },
+   "liquid": {
+    "relevancy": 0.8923938078141637,
+    "fidelity": 0.7136582391830443,
+    "numbers_in_source": 0.9548587474299327,
+    "table_cell_matches": 0.9345473896976751,
+    "_tokens": 748
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1011
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.855,
+    "numbers_in_source": 0.956,
+    "table_cell_matches": 0.936
+   },
+   "score": 0.855,
+   "spread": 0.239
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "fail",
+   "unseen": "The caption with the >50% text-match threshold, the GPT-3 175B and dataset column headers, and an explicit random-chance baseline.",
+   "reason": "The highlighted row matches all three quoted scores, but 50.19% is above the conventional 50% chance benchmark, so 'near chance' is more accurate than 'at or below chance.'"
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which dataset and paraphrase model each column belongs to), the >50% text-match setting, and the 50% chance baseline are not in the crop. The statement's mapping of the last three values to arXiv, theses and Wikipedia for GPT-3 175B therefore rests on the table layout elsewhere in the paper.",
+   "reason": "The PlagScan row is fully shown and its last three values (49.28, 48.90, 50.19) match the statement; 50.19 is only 0.19 points above 50, so 'at or below chance' is a fair description and does not reverse the direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F30",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, word2vec + Naive Bayes achieves near-random F1-macro scores of 52.78% on arXiv, 51.01% on student theses, and 51.15% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.991129739015894,
+    "fidelity": 0.972419219791689,
+    "numbers_in_source": 0.9868376042357602,
+    "table_cell_matches": 0.9742364728583003,
+    "_tokens": 825
+   },
+   "liquid": {
+    "relevancy": 0.9239242260191751,
+    "fidelity": 0.7709654909046909,
+    "numbers_in_source": 0.9646368421883293,
+    "table_cell_matches": 0.9197608084040443,
+    "_tokens": 729
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 992
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.894,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.947
+   },
+   "score": 0.894,
+   "spread": 0.201
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F30.png",
+  "sol": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, GPT-3 model size, F1-macro label, and random baseline are not shown.",
+   "reason": "The highlighted row matches the full quote and ends with 52.78, 51.01, and 51.15 in the stated order, all close to 50%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F31",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, fine-tuned BERT achieves near-random F1-macro scores of 52.44% on arXiv, 50.89% on student theses, and 52.59% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9887566320617174,
+    "fidelity": 0.9502284908750886,
+    "numbers_in_source": 0.9828454943442212,
+    "table_cell_matches": 0.9665926186192758,
+    "_tokens": 801
+   },
+   "liquid": {
+    "relevancy": 0.8967541050973658,
+    "fidelity": 0.7689179107475311,
+    "numbers_in_source": 0.9796179411762038,
+    "table_cell_matches": 0.8967540724352945,
+    "_tokens": 706
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 959
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.891,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.891,
+   "spread": 0.184
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F31.png",
+  "sol": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the column headers, the F1-macro metric label, the BERT fine-tuning setup, the GPT-3 175B model size, or the chance baseline.",
+   "reason": "The full highlighted BERT row matches the quote, and its last three scores are 52.44, 50.89, and 52.59, all close to 50%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F32",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, fine-tuned RoBERTa achieves near-random F1-macro scores of 53.14% on arXiv, 49.90% on student theses, and 53.81% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9896852277260468,
+    "fidelity": 0.9644257744987083,
+    "numbers_in_source": 0.9838416324094903,
+    "table_cell_matches": 0.977511878362744,
+    "_tokens": 812
+   },
+   "liquid": {
+    "relevancy": 0.9126655222690601,
+    "fidelity": 0.7411461937035047,
+    "numbers_in_source": 0.971729967271456,
+    "table_cell_matches": 0.9030013435014896,
+    "_tokens": 717
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 979
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.879,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.879,
+   "spread": 0.223
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F32.png",
+  "sol": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers, the F1-macro label, the GPT-3 parameter count, RoBERTa fine-tuning details, and an explicit random baseline.",
+   "reason": "The full highlighted RoBERTa row matches the quote, and its last three scores are 53.14, 49.90, and 53.81, all close to 50%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F33",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, fine-tuned Longformer achieves near-random F1-macro scores of 54.70% on arXiv, 50.84% on student theses, and 53.99% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.988641317055444,
+    "fidelity": 0.9594993054511264,
+    "numbers_in_source": 0.9835826826473312,
+    "table_cell_matches": 0.9702338198173937,
+    "_tokens": 802
+   },
+   "liquid": {
+    "relevancy": 0.8901534902387225,
+    "fidelity": 0.6844939182223471,
+    "numbers_in_source": 0.9572855933541063,
+    "table_cell_matches": 0.9009573600284644,
+    "_tokens": 707
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 969
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.859,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.922
+   },
+   "score": 0.859,
+   "spread": 0.275
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F33.png",
+  "sol": {
+   "id": "F33",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The GPT-3 175B column headers and dataset labels, the fine-tuning setup, and the random-baseline definition.",
+   "reason": "The complete highlighted Longformer row matches the quote and ends with 54.70, 50.84, and 53.99 in the stated order, all within five percentage points of 50%."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F34",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, few-shot T5 11B outperforms humans and all non-autoregressive detectors with statistically significant (p < 0.05) F1-macro scores of 59.80% on arXiv, 61.42% on student theses, and 62.72% on Wikipedia.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9816229055756832,
+    "fidelity": 0.4928190877564384,
+    "numbers_in_source": 0.9642154471422316,
+    "table_cell_matches": 0.9751870752616693,
+    "_tokens": 935
+   },
+   "liquid": {
+    "relevancy": 0.7945360234631077,
+    "fidelity": 0.5575426223666929,
+    "numbers_in_source": 0.9366369659693654,
+    "table_cell_matches": 0.9301748506920167,
+    "_tokens": 811
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.7772998611746911,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1086
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.913,
+    "fidelity": 0.609,
+    "numbers_in_source": 0.927,
+    "table_cell_matches": 0.948
+   },
+   "score": 0.609,
+   "spread": 0.284
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F34.png",
+  "sol": {
+   "id": "F34",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Column headers, the caption defining the double asterisks, human and non-autoregressive comparator scores, and the few-shot setting.",
+   "reason": "The full quoted row and all three score values are visible, but the crop omits the headers, caption, and comparator rows needed to verify the score assignments, p < 0.05 threshold, and claimed outperformance."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F35",
+  "tier": "primary",
+  "statement": "On GPT-3 175B paraphrases, few-shot GPT-3 175B achieves the highest overall F1-macro scores across all three corpora: 66.52% on arXiv, 64.38% on student theses, and 65.79% on Wikipedia (all p < 0.05).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9838812755329772,
+    "fidelity": 0.8620002388561391,
+    "numbers_in_source": 0.9771087094176973,
+    "table_cell_matches": 0.9766468705631962,
+    "_tokens": 962
+   },
+   "liquid": {
+    "relevancy": 0.8720173250786872,
+    "fidelity": 0.8001394930214192,
+    "numbers_in_source": 0.9323938775841122,
+    "table_cell_matches": 0.9517730473732111,
+    "_tokens": 832
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1102
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.947,
+    "fidelity": 0.865,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.954
+   },
+   "score": 0.865,
+   "spread": 0.132
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F35.png",
+  "sol": {
+   "id": "F35",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The column headers, the remaining model rows, and the caption defining the significance markers.",
+   "reason": "The full highlighted row matches the quote, and all three reported scores exceed the visible T5 11B scores, but the crop does not establish the overall ranking or show that ** means p < 0.05."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F36",
+  "tier": "secondary",
+  "statement": "The random-guessing baseline achieves F1-macro scores from 48.28% to 53.23% across all nine settings: SpinnerChief (51.72% arXiv, 53.23% theses, 49.21% Wiki), BERT (51.90% arXiv, 50.24% theses, 48.28% Wiki), and GPT-3 (50.61% arXiv, 50.30% theses, 49.77% Wiki).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6913893140205069,
+    "fidelity": 0.9795486568282857,
+    "numbers_in_source": 0.9891891825173168,
+    "table_cell_matches": 0.9815824590964495,
+    "_tokens": 1170
+   },
+   "liquid": {
+    "relevancy": 0.35409079025540113,
+    "fidelity": 0.9386642107304028,
+    "numbers_in_source": 0.9786739319887404,
+    "table_cell_matches": 0.8585522082163695,
+    "_tokens": 1057
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1316
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.575,
+    "fidelity": 0.95,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.886
+   },
+   "score": 0.575,
+   "spread": 0.337
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F36.png",
+  "sol": {
+   "id": "F36",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The F1-macro metric label and the model and dataset column headers are not visible.",
+   "reason": "The highlighted Random row contains all nine quoted values in order, with a minimum of 48.28 and a maximum of 53.23."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F36",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers are not in the crop, so the mapping of the nine values to SpinnerChief/BERT/GPT-3 and arXiv/theses/Wiki is not visible. The F1-macro metric label is also not visible.",
+   "reason": "The highlighted Random row shows all nine quoted values in order, and the stated range of 48.28% to 53.23% matches the row's minimum and maximum."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F37",
+  "tier": "secondary",
+  "statement": "Across the two human evaluation experiments involving 105 participants (1,250 text evaluations in part 1 and 1,340 in part 2), 138 assessments (approximately 10%) were rejected and excluded for quality-control failures such as >90% copied text.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.38791493190792975,
+    "fidelity": 0.45941669604443275,
+    "numbers_in_source": 0.7343106548236084,
+    "_tokens": 736
+   },
+   "liquid": {
+    "relevancy": 0.3488211411313696,
+    "fidelity": 0.7299041918421957,
+    "numbers_in_source": 0.9239242012232511,
+    "_tokens": 645
+   },
+   "baseten": {
+    "relevancy": 0.24508501313237172,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 886
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.327,
+    "fidelity": 0.694,
+    "numbers_in_source": 0.854
+   },
+   "score": 0.327,
+   "spread": 0.434
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F37.png",
+  "sol": {
+   "id": "F37",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 105 participants.",
+   "reason": "Both quoted spans are fully visible and match, and the crop reports 1,250 and 1,340 text evaluations, 138 assessments rejected (≈10% as reported), and a copied-text exclusion threshold of >90%."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F37",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 105 participants is not in the crop. Neither is the claim that the rejections span both experiments with quality-control failures as the cause, beyond the >90% text-match rule shown. The crop gives the participant counts only indirectly (1,250 and 1,340 evaluations), and the ≈10% is the paper's own figure.",
+   "reason": "Both highlighted spans are fully visible and match the quotes, and the crop shows 1,250 and 1,340 text evaluations, 138 rejected assessments (≈10%) and the >90% copied-text exclusion rule, as the finding states."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F38",
+  "tier": "secondary",
+  "statement": "Human participants took an average of 8.07 (±6.82) minutes to rate 10 examples (95% within 3-14 minutes; three outliers took 23, 27, and 43 minutes) and had an average of 1200 (±590) prior successful tasks.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7235910921085713,
+    "fidelity": 0.9838935366992747,
+    "numbers_in_source": 0.9930270216945516,
+    "_tokens": 992
+   },
+   "liquid": {
+    "relevancy": 0.6135807421946962,
+    "fidelity": 0.9753012063270121,
+    "numbers_in_source": 0.9870662395455514,
+    "_tokens": 863
+   },
+   "baseten": {
+    "relevancy": 0.5312093733737563,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 1133
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.623,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.985
+   },
+   "score": 0.623,
+   "spread": 0.192
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F38.png",
+  "sol": {
+   "id": "F38",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not specify whether the successful tasks were completed before the study.",
+   "reason": "The full highlighted quote matches the reported values and identifies the three longer completion times as outliers."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F39",
+  "tier": "secondary",
+  "statement": "Inter-annotator agreement among the 50 human participants in the Q2 paraphrase-detection study was high, with a Fleiss' kappa of 0.84.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.698625506074006,
+    "fidelity": 0.9310413444312834,
+    "numbers_in_source": 0.9927621978898286,
+    "_tokens": 559
+   },
+   "liquid": {
+    "relevancy": 0.5660796084388472,
+    "fidelity": 0.6693270778044078,
+    "numbers_in_source": 0.9484877813041659,
+    "_tokens": 495
+   },
+   "baseten": {
+    "relevancy": 0.4378234991142019,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 703
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.568,
+    "fidelity": 0.858,
+    "numbers_in_source": 0.958
+   },
+   "score": 0.568,
+   "spread": 0.305
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F39.png",
+  "sol": {
+   "id": "F39",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 50 and Q2's paraphrase-detection task.",
+   "reason": "The full highlighted quote reports Fleiss’ κ = 0.84 for Q2, supporting the characterization of high inter-annotator agreement."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F39",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The number of participants (50) and the description of Q2 as the paraphrase-detection study are not shown in the crop.",
+   "reason": "The highlighted sentence is complete and matches the quote, reports Fleiss' κ = 0.84 for Q2, and that value is conventionally read as high agreement."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F40",
+  "tier": "secondary",
+  "statement": "In the Q4 quality-rating study, Fleiss' kappa inter-annotator agreement was 0.66 among the 5 plagiarism experts and 0.79 among the 50 AMT participants, while agreement between the expert group and the AMT group was much lower at 0.41.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5761770860628885,
+    "fidelity": 0.821749666959203,
+    "numbers_in_source": 0.9771652751239467,
+    "_tokens": 788
+   },
+   "liquid": {
+    "relevancy": 0.32557603580951305,
+    "fidelity": 0.6919348714484815,
+    "numbers_in_source": 0.9301748277794349,
+    "_tokens": 706
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 923
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.417,
+    "fidelity": 0.815,
+    "numbers_in_source": 0.953
+   },
+   "score": 0.417,
+   "spread": 0.251
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F40.png",
+  "sol": {
+   "id": "F40",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify κ as Fleiss’ kappa, specify that the experts specialize in plagiarism, or describe Q4 as a quality-rating task; it calls the 50 raters the remaining participants without explicitly identifying them as AMT workers.",
+   "reason": "Both quoted spans are visible, and the crop reports κ = 0.66 for five experts, κ = 0.79 for the remaining 50 participants, and a lower κ = 0.41 between the expert and AMT groups."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F40",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the kappa is Fleiss' kappa, that the experts are plagiarism experts, that Q4 is a quality-rating question, and that the 50 participants are the AMT group are not shown in the crop.",
+   "reason": "Both highlighted spans appear in full and match the quotes. They give κ = 0.66 for the five experts, 0.79 for the 50 participants and 0.41 between the expert and AMT groups, so 0.41 is correctly described as lower than the other two."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F41",
+  "tier": "secondary",
+  "statement": "In Q4 paraphrase quality assessments, agreement between Ph.D. and bachelor's degree participants was lower (κ = 0.57) than agreement within the Ph.D. group (κ = 0.79) or within the master's degree group (κ = 0.77).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4910290332593373,
+    "fidelity": 0.958951598760442,
+    "numbers_in_source": 0.9928738461161923,
+    "_tokens": 716
+   },
+   "liquid": {
+    "relevancy": 0.30072256564535776,
+    "fidelity": 0.8197011514403071,
+    "numbers_in_source": 0.9694201617545114,
+    "_tokens": 645
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 879
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.371,
+    "fidelity": 0.914,
+    "numbers_in_source": 0.962
+   },
+   "score": 0.371,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F41.png",
+  "sol": {
+   "id": "F41",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Q4 designation and the appendix and page identifiers are not visible.",
+   "reason": "The full quote is visible and reports lower agreement between Ph.D. and bachelor’s degree participants (κ = 0.57) than within either the Ph.D. group (κ = 0.79) or the master’s degree group (κ = 0.77)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F41",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That this passage belongs to Q4 is not shown in the crop. Neither is the definition of the agreement measure (κ) or the study design.",
+   "reason": "The full quote is visible and matches. The crop shows κ = 0.57 for Ph.D. vs. bachelor's, which is lower than κ = 0.79 within Ph.D. and κ = 0.77 within master's, as the finding states."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F42",
+  "tier": "tertiary",
+  "statement": "The constructed machine-paraphrase dataset contains 200,000 examples generated with the best configurations of GPT-3 and T5 from arXiv (20,966), Wikipedia (39,241), and student graduation theses (5,226).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.2303045134558747,
+    "fidelity": 0.949867103223884,
+    "numbers_in_source": 0.9909800145998869,
+    "_tokens": 624
+   },
+   "liquid": {
+    "relevancy": 0.1719139951554543,
+    "fidelity": 0.9294203076091025,
+    "numbers_in_source": 0.9680192546766068,
+    "_tokens": 533
+   },
+   "baseten": {
+    "relevancy": 0.10669059394565118,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 763
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.17,
+    "fidelity": 0.949,
+    "numbers_in_source": 0.969
+   },
+   "score": 0.17,
+   "spread": 0.124
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F42.png",
+  "sol": {
+   "id": "F42",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches the supplied text and reports the same dataset total, source-specific counts, and use of the best configuration of both models."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F42",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show how the 200,000 total relates to the three source counts, which sum to only 65,433. The statement repeats the paper's own figures, so this is a possible inconsistency in the paper, not a transcription error. The crop also names GPT-3 and T5 only in the line just before the highlight, which is why the statement can say 'best configurations of GPT-3 and T5'.",
+   "reason": "The highlighted sentence is fully visible and matches the quote, and 200,000, 20,966, 39,241 and 5,226 all appear with the same values and sources; there is no comparison, so direction is not at issue."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "id": "F43",
+  "tier": "tertiary",
+  "statement": "Of 105 participants, 99 provided demographic data showing an average age of 24 years (range 18-41) with no significant age difference between men and women (two-sided t-test, p = 0.87), 78% with English as first language, and among Q4 participants 68% holding a bachelor's, 24% a master's, and 8% a Ph.D. degree.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.28357054678610805,
+    "fidelity": 0.9688484565552744,
+    "numbers_in_source": 0.9923996820117762,
+    "_tokens": 909
+   },
+   "liquid": {
+    "relevancy": 0.5057796041207762,
+    "fidelity": 0.9793858482593202,
+    "numbers_in_source": 0.9846549800904782,
+    "_tokens": 800
+   },
+   "baseten": {
+    "relevancy": 0.1645164628965632,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 1067
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.318,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.975
+   },
+   "score": 0.318,
+   "spread": 0.341
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Wahle-et-al-2022-How-Large-Language-Models-are-T/crops/F43.png",
+  "sol": {
+   "id": "F43",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted sentence stating that 99 of 105 participants provided demographic information.",
+   "reason": "The visible highlights match the age, education, and first-language quotes and support the reported lack of a significant age difference, but the crop omits an explicitly quoted sentence."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ }
+]

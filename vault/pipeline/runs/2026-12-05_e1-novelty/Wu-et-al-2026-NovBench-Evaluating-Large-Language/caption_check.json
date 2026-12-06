@@ -1,0 +1,473 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "The pipeline for constructing NovBench, consisting of four stages.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure1.png",
+   "page": 3,
+   "body": "NLPeer Introduction Human Annotation Novelty Descriptions S1: Subset Annotation Best Model on Subset NLPeer 2 Introduction Novelty Descriptions S3: Automatic Extraction of Novelty Evaluations Best Model for Novelty Evaluations Extraction Review Aspect Dataset Novelty Evaluations Test Model Performance EMNLP 2023 reviews S4: Sentiment-Based Normalization of Novelty Evaluations Extraction of Novelty Evaluations Sentiment Structuring of Novelty Evaluations S2: Automatic Extraction of Novelty Descriptions In-context Learning Figure 1: The pipeline for constructing NovBench, consisting of four stages.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "Dataset statistics of Novbench and COLING 2020 (subset in Figure 1), including paper count, av- erage novelty description (Avg. Nov Desc) sentence count, and average novelty evaluations (Avg. Nov Eval) count. ’-’ indicates not applicable.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/table1.png",
+   "page": 4,
+   "body": "COLING 2020 87 6.1 - NovBench 1,684 5.3 7.7 Table 1: Dataset statistics of Novbench and COLING 2020 (subset in Figure 1), including paper count, av- erage novelty description (Avg. Nov Desc) sentence count, and average novelty evaluations (Avg. Nov Eval) count. ’-’ indicates not applicable.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "One Example of NovBench. The left side shows the novelty descriptions from the paper introduc- tions, while the right side presents the structured novelty evaluations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure2.png",
+   "page": 4,
+   "body": "To answer the question, we first define an evaluation suite of physical concepts covering visual and embodied concepts. We compose a Visual and Embodied Concepts evaluation benchmark VEC , with examples shown in Table 1. With the benchmark, we examine a wide range of LMs. We design two forms of probing tasks. The former (Color, Shape and Material) asks models to make a choice between two tail options given the head object. The latter (Size, Height, and all embodied concepts) requires LMs to judge whether the relation is valid given the head and the tail. Our zero (few)-shot results on the VEC benchmark show that: (i) Moderate-sized LMs such as BERT and RoBERTa exhibit a random-level understanding of both visual and embodied concepts. (ii) A decent visual understanding of specific concepts emerges as LMs scale up, while they still struggle to understand the embodied knowledge with performance slightly better than random guessing.\" (iii) Image-grounded caption text-only pre-training, instruction tuning, and visual supervision could provide performance gain regarding visual concepts, yet only the last one enhances the understanding of embodied knowledge of LMs. We further investigate the source of embodied knowledge in VLMs. A case study demonstrates that embodied knowledge in the VLM of CLIP is potentially rooted in the rich semantics of image representations. We thus devise a knowledge distillation method to transfer the learned embodied knowledge in VLMs into LMs, resulting i",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 13
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "The evaluation performance of different models under various prompting strategies. For each metric, the best-performing general model is highlighted in bold, and the best-performing specialized model is underlined. Rel. denotes Relevance, Cov. denotes Coverage, and DistAcc denotes Correctness. Human refers to the performance of human reviewers on our evaluation metrics. ’-’ indicates not applicable.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/table2.png",
+   "page": 6,
+   "body": "Model Zero Shot Few Shot RAG Rel. Cov. Clarity DistAcc Rel. Cov. Clarity DistAcc Rel. Cov. Clarity DistAcc General LLMs DeepSeek-R1-70B 3.4885 0.2074 0.6470 0.6572 3.4452 0.2112 0.6455 0.6274 3.0376 0.1500 0.6626 0.6260 DeepSeek-R1-14B 3.4058 0.2053 0.6404 0.6436 3.3844 0.2252 0.6483 0.6606 3.0715 0.1713 0.6628 0.6417 DeepSeek-R1-8B 2.9475 0.1603 0.4949 0.5143 3.4703 0.2190 0.6160 0.6517 2.4988 0.1284 0.5459 0.5220 Qwen3-32B 3.4747 0.2065 0.6609 0.6555 3.4175 0.2242 0.6497 0.6944 3.2555 0.1692 0.6679 0.6604 Qwen3-14B 3.3892 0.1974 0.6634 0.6627 3.3656 0.2238 0.6487 0.6734 3.2015 0.1673 0.6681 0.6245 Qwen3-8B 3.5769 0.1996 0.6471 0.6595 3.4061 0.2240 0.6487 0.6784 3.3042 0.1732 0.6593 0.6737 GPT-4o 3.6983 0.2332 0.6595 0.6979 3.5609 0.2391 0.6587 0.7091 3.4481 0.2237 0.6668 0.6965 GPT-5 3.2772 0.1591 0.6209 0.4830 3.3124 0.1806 0.6164 0.5411 3.2300 0.1673 0.6666 0.6453 gpt-oss-120b 3.2586 0.1787 0.6535 0.4376 3.1897 0.1830 0.6613 0.5107 3.1424 0.1644 0.6656 0.6027 gpt-oss-20b 3.3158 0.1843 0.6270 0.5785 3.3298 0.2098 0.6364 0.6461 3.1372 0.1676 0.6269 0.6430 Gemini-2.5-flash 3.4711 0.2120 0.6414 0.6011 3.4726 0.2364 0.6573 0.6590 3.5089 0.2270 0.6682 0.5923 Specialized LLMs CycleReviewer-70B 3.4632 0.2198 0.6598 0.6326 3.3426 0.2209 0.6494 0.6522 3.0292 0.1522 0.6587 0.4892 CycleReviewer-8B 3.0712 0.1577 0.6377 0.3837 3.0833 0.1892 0.6206 0.4088 2.8853 0.1336 0.5817 0.2785 DeepReviewer-14B 2.7402 0.1173 0.6425 0.6356 2.7161 0.1140 0.6130 0.6301 2.7288 0.1193 0.6161 0.5246 Deep",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Examples of Instruction-Following Failures by the Specialized Model.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure3.png",
+   "page": 8,
+   "body": "Positive: The paper presents a novel approach to a C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C…. Model: Reviewer2 Positive Novelty Evaluations\\\\n-\\\\n\\\\n Neutral Novelty Evaluations\\\\n-\\\\n\\\\n Negative Novelty Evaluations\\\\n-\\\\n\\\\n\\\\n## Step 1: Read the paper and understand its contributions\\\\nThis paper investigates the representation of gender in neural language models, particularly in relation to the arbitrariness of gender assignment to nouns. The authors propose a new method using canonical correlation analysis to correlate the gender of inanimate nouns with their lexical semantic meaning across 18 languages. They find a significant correlation, suggesting that gender systems are not entirely arbitrary but reflect underlying semantic features. They also introduce a new dataset, MuST-SHE, to study gender bias in speech translation, and explore the impact of training data gender imbalance and model architecture on gender repres",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 17
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Comparison of Sentiment Polarity Distribu- tions Among Human, General LLM, and Specialized LLM.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure4.png",
+   "page": 8,
+   "body": "Figure 4: Comparison of Sentiment Polarity Distribu- tions Among Human, General LLM, and Specialized LLM.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "The Zero-Shot Prompt for Novelty Descrip- tion Extraction.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure5.png",
+   "page": 14,
+   "body": "You are a senior academic reviewer familiar with how research papers describe their novelty. Given a sentence from the Introduction section of a paper, determine whether it describes the novelty of this paper. Novelty typically includes introducing new methods, models, tasks, datasets, perspectives, or achieving new improvements or combinations that have not been explored before. Only consider whether the sentence refers to this paper's novelty—not the novelty of prior work. Answer with: Yes — if the sentence describes the novelty of this paper No — otherwise Sentence: {sentence} Figure 5: The Zero-Shot Prompt for Novelty Descrip- tion Extraction.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "caption": "The Few-Shot Prompt for Novelty Description Extraction.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure6.png",
+   "page": 15,
+   "body": "You are a senior academic reviewer familiar with how research papers describe their novelty. Your task is to determine whether a given sentence from the Introduction section describes the novelty or contribution of this paper. Definition of Novelty: Novelty includes introducing new methods, models, tasks, datasets, perspectives, or achieving new improvements or combinations that have not been explored before. Do NOT mark sentences as novel if they only discuss prior work’s novelty or general background. Answer strictly with: - Yes — if the sentence describes this paper’s novelty. - No — otherwise. Examples: # Simple clear cases Sentence: \"In this paper, we propose a novel transformer-based architecture that integrates syntactic information into language modeling.\" Answer: Yes Sentence: \"Previous studies have explored the use of graph neural networks for text classification.\" Answer: No …… # Borderline cases Sentence: \"We show that applying existing attention mechanisms to longer documents leads to performance improvements.\" Answer: No Sentence: \"This paper is the first to conduct a comprehensive comparison of previously proposed algorithms for neural parsing.\" Answer: Yes …… Now classify the following sentence: Sentence: {sentence} Figure 6: The Few-Shot Prompt for Novelty Description Extraction.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 13",
+   "kind": "figure",
+   "num": "13",
+   "caption": "The Prompt for Structuring Novelty Evaluations based Sentiment.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure13.png",
+   "page": 19,
+   "body": "You are a review analysis assistant. I am providing a set of reviewer comments regarding the novelty of a paper. Your task: 1. Deduplicate and consolidate comments that are semantically identical or very similar into a single, concise statement. 2. Categorize each consolidated comment into one of the following classes: - Positive Novelty Evaluations - Neutral Novelty Evaluations - Negative Novelty Evaluations 3. Use the exact output format: Positive Novelty Evaluations - [Consolidated positive comment 1] - [Consolidated positive comment 2] Neutral Novelty Evaluations - [Consolidated neutral comment 1] Negative Novelty Evaluations - [Consolidated negative comment 1] - [Consolidated negative comment 2] Here are the evaluations: {reviews} Figure 13: The Prompt for Structuring Novelty Evaluations based Sentiment.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "The Step by Step Prompt for Novelty Description Extraction.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure7.png",
+   "page": 16,
+   "body": "# Step 1 and Step 2 You are a careful academic language analyst. Given the sentence below, perform two tasks: 1. Briefly summarize what the sentence is mainly saying. 2. Indicate whether it refers to this paper's own work, or to prior work or general background. Sentence: {sentence} Answer format: Main idea: ... Refers to: [This paper / Previous work / General background] #Step 3 Given the following context: Main idea: {main_idea} Refers to: {refers_to} Does this sentence describe the novelty or original contribution of this paper? Novelty may include introducing a new method, dataset, model, task, theory, or a new combination/improvement. Do not rely only on keywords like “new” or “novel” — base your judgment on meaning. Answer with: Yes or No. Figure 7: The Step by Step Prompt for Novelty Description Extraction.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "The Context Prompt for Novelty Description Extraction. We set the context window size to 2, meaning we utilized the two preceding sentences and the two succeeding sentences as contextual information. Boundary conditions were handled such that the first sentence included only succeeding context (post-text), and the last sentence included only preceding context (pre-text).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure8.png",
+   "page": 17,
+   "body": "You are a senior academic reviewer familiar with how research papers describe their novelty. You will be given a **target sentence** from the Introduction section of a research paper, along with its **context** (several surrounding sentences). Your task is to determine whether the **target sentence** describes the novelty or contribution of **this paper**. - Novelty typically includes introducing new methods, models, tasks, datasets, perspectives, or achieving new improvements or combinations that have not been explored before. - Only consider whether the target sentence refers to **this paper’s novelty**—not the novelty of prior work. - Use the provided context to assist your judgment, but base your decision specifically on the target sentence. Answer with: - Yes — if the target sentence describes the novelty of this paper. - No — otherwise. Context: {context} Target sentence: {sentence} Figure 8: The Context Prompt for Novelty Description Extraction. We set the context window size to 2, meaning we utilized the two preceding sentences and the two succeeding sentences as contextual information. Boundary conditions were handled such that the first sentence included only succeeding context (post-text), and the last sentence included only preceding context (pre-text).",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 9",
+   "kind": "figure",
+   "num": "9",
+   "caption": "The performance of various LLMs on novelty description extraction under different prompt.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure9.png",
+   "page": 18,
+   "body": "Figure 9: The performance of various LLMs on novelty description extraction under different prompt.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 10",
+   "kind": "figure",
+   "num": "10",
+   "caption": "The performance of various LLMs on novelty evaluation extraction under different prompt.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure10.png",
+   "page": 18,
+   "body": "Yuan’s model Yuan’s model Figure 10: The performance of various LLMs on novelty evaluation extraction under different prompt.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 11",
+   "kind": "figure",
+   "num": "11",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 12",
+   "kind": "figure",
+   "num": "12",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 14",
+   "kind": "figure",
+   "num": "14",
+   "caption": "An Example for Human Evaluation.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure14.png",
+   "page": 21,
+   "body": "Positive Novelty Evaluations - This paper conducts in-depth research on the relationship between the weight space and loss landscape of fine-tuned language models, providing new ideas and methods for the study of deep learning. - Additionally, they proposed a new method to visualize the similarities between fine-tuned models and discussed the limitations of fine-tuning techniques in deep learning. - The paper offers a unique and intriguing perspective by investigating the relationships between different models in the weight space and loss landscape. Neutral Novelty Evaluations - While most previous research has concentrated on understanding individual models trained on specific datasets, this study delves into the connections between various models trained or tested on distinct datasets. Negative Novelty Evaluations - Besides, this paper explores the limitations of fine-tuned models, providing new ideas and methods for the study of deep learning. review_text explores the relationship between the weights of different finetuned models and the capabilities they exhibit. We analyze the weight space , where each model is represented by a weight vector θ ∈ R n . We find that distance characterizes models' knowledge and similarity. Particularly, after finetuning a pretrained model on similar datasets, the resulting models are close to each other in weight space (§2.3). Throughout the paper, we consider 3 granularities (§3.1), showing that (i) models finetuned on the same data are cl",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 16
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 15",
+   "kind": "figure",
+   "num": "15",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 16",
+   "kind": "figure",
+   "num": "16",
+   "caption": "The zero shot prompt for different LLMs on NovBench.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure16.png",
+   "page": 23,
+   "body": "You are a peer-review expert specializing in novelty evaluation of academic papers. I will provide sentences from the introduction of a paper that describe its novelty. Your task is to evaluate the novelty of the paper and present your evaluation strictly in the following format: Positive Novelty Evaluations - Neutral Novelty Evaluations - Negative Novelty Evaluations - Rules: - If the work is highly innovative, add an item under \"Positive\". - If the work shows some improvement but is only moderately new, add it under \"Neutral\". - If the work lacks substantial novelty, add it under \"Negative\". - Each category can contain multiple evaluations or remain empty (with only a dash). - Keep evaluations concise and academic in tone. Input: \\\"\\\"\\\" {sentences} \\\"\\\"\\\" Figure 16: The zero shot prompt for different LLMs on NovBench.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 5,
+    "DNA-VL-STEER-2B": 3,
+    "harrier-oss-v1-0.6b": 13
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 17",
+   "kind": "figure",
+   "num": "17",
+   "caption": "The few shot prompt for different LLMs on NovBench.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure17.png",
+   "page": 24,
+   "body": "You are a peer-review expert specializing in novelty evaluation of academic papers. I will provide sentences from the introduction of a paper that describe its novelty. Your task is to evaluate the novelty of the paper and present your evaluation strictly in the following format: Positive Novelty Evaluations - Neutral Novelty Evaluations - Negative Novelty Evaluations - Rules: - If the work is highly innovative, add an item under \"Positive\". - If the work shows some improvement but is only moderately new, add it under \"Neutral\". - If the work lacks substantial novelty, add it under \"Negative\". - Each category can contain multiple evaluations or remain empty (with only a dash). - Keep evaluations concise and academic in tone. ### Example 1 Input: {input_1} Output: {output_1} ### Example 2 Input: {input_2} Output: {output_2} ### Now it's your turn: Input: {sentences} Figure 17: The few shot prompt for different LLMs on NovBench.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 6,
+    "DNA-VL-STEER-2B": 4,
+    "harrier-oss-v1-0.6b": 14
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 18",
+   "kind": "figure",
+   "num": "18",
+   "caption": "The RAG prompt for different LLMs on NovBench.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure18.png",
+   "page": 25,
+   "body": "You are a peer-review expert specializing in novelty evaluation of academic papers. I will provide: 1. Sentences from the introduction of a paper that describe its novelty. 2. Titles and abstracts of 5 related papers retrieved from a local literature database. Your task is to evaluate the novelty of the given paper by comparing it against the retrieved references. Output your evaluation strictly in the following format: Positive Novelty Evaluations - Neutral Novelty Evaluations - Negative Novelty Evaluations - Rules: - If the contribution introduces a fundamentally new idea not present in the retrieved references, write it under \"Positive\". - If the contribution is similar to but not exactly the same as retrieved references, write it under \"Neutral\". - If the claimed contribution overlaps strongly with retrieved references and lacks originality, write it under \"Negative\". - Each section can be empty if not applicable (just keep the dash). - Keep evaluations concise, academic in tone, and grounded in the retrieved references. [Input Sentences] {sentences} [Retrieved References] 1. Title: {retrieved_title_1} Abstract: {retrieved_abstract_1} 2. Title: {retrieved_title_2} Abstract: {retrieved_abstract_2} 3. Title: {retrieved_title_3} Abstract: {retrieved_abstract_3} 4. Title: {retrieved_title_4} Abstract: {retrieved_abstract_4} 5. Title: {retrieved_title_5} Abstract: {retrieved_abstract_5} Figure 18: The RAG prompt for different LLMs on NovBench.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 7,
+    "DNA-VL-STEER-2B": 3,
+    "harrier-oss-v1-0.6b": 14
+   },
+   "votes": 0,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 19",
+   "kind": "figure",
+   "num": "19",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 20",
+   "kind": "figure",
+   "num": "20",
+   "caption": "Case Outputs of SEA-S and GPT-4o Compared with Novelty Descriptions from the Paper Introduction and Human Reviewer Evaluations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure20.png",
+   "page": 27,
+   "body": "Gold output: Positive Novelty Evaluations - The paper presents a novel PIE method that enhances an encoder's ability to represent intent. - The proposed method demonstrates significant improvement in the representational ability of LLMs used as encoders in task-oriented dialogue tasks. - This paper introduces a new intent-aware contrastive learning objective that improves intent classification performance compared to baselines. - The paper introduces an innovative algorithm for generating pseudo intent names from utterances across multiple dialogue datasets. - The idea of assigning roles to words using IRL for creating pseudo intents to pre-train the encoder is innovative and interesting. - The authors introduce a unique pre-training approach for text encoders, leveraging contrastive learning combined with intent pseudo-labels. - The paper proposes a novel and inspiring method for the intent classification task, achieving state-of-the-art performance. Neutral Novelty Evaluations - None Negative Novelty Evaluations - The proposed method seems to be very similar to already published works. GPT-4o output: Positive Novelty Evaluations - The paper proposes a novel pre-training method specifically designed for zero- and few-shot intent classification (IC) tasks, which represents an innovative direction in pre-training techniques for this domain. - To the best of the authors' knowledge, the work is the first to extract key information from utterances and use it as pseudo labels for ",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 21",
+   "kind": "figure",
+   "num": "21",
+   "caption": "Case Outputs of SEA-S and GPT-4o Compared with Novelty Descriptions from the Paper Introduction and Human Reviewer Evaluations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure21.png",
+   "page": 28,
+   "body": "Gold output: Positive Novelty Evaluations - The paper introduces a novel benchmark evaluation suite (VEC) that covers a wide range of physical concepts, including both visual and embodied attributes, filling a gap in the field by providing a standardized framework to evaluate language models' understanding of physical attributes. - The finding that we can effectively distill embodied knowledge from VLMs to less capable LLMs is quite inspiring. - Probing LMs with physical concepts is a novel and interesting topic that provides insights on how to further improve and align current LMs to the real world. - The paper is well-written and easy to follow. Neutral Novelty Evaluations - The main contributions of this paper include conducting in-depth analysis with different types of LLMs and VLMs on their understanding of visual concepts and embodied concepts, providing insights on what physical concepts are well-captured and struggled by LLMs, and showing evidence that vision-language pretraining helps learn embodied knowledge. Negative Novelty Evaluations - Compared to GPT-3 era models, newer models like ChatGPT contain much richer physical commonsense knowledge and can perform complex reasoning about physical interactions, suggesting that the paper's findings may be less novel in the context of recent advancements. GPT-4o output: Positive Novelty Evaluations - The definition of a comprehensive evaluation suite (Visual and Embodied Concepts evaluation benchmark, VEC) is a significant",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 22",
+   "kind": "figure",
+   "num": "22",
+   "caption": "Case Outputs of SEA-S and GPT-4o Compared with Novelty Descriptions from the Paper Introduction and Human Reviewer Evaluations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure22.png",
+   "page": 29,
+   "body": "Gold output: Positive Novelty Evaluations - The paper proposes a new loss function for training deep learning classifiers in the Learning under Label Proportions (LLP) setup, supported by a theoretical background and good experimental results. - The application of LLM to natural language tasks is new and of some interest, and the authors claim it to be one of the preliminary works discussing the application of LLP to NLP tasks. - This paper introduces a robust objective function for the learning from label proportions (LLP) setting, applying the total variation distance as a tight lower bound of the KL divergence. Neutral Novelty Evaluations - The paper is relatively clearly written and includes a simple ablation study. Negative Novelty Evaluations - None. GPT-4o output: ### Positive Novelty Evaluations - The introduction of a novel loss formulation based on a parametrization of the Total Variation Distance (TVD), which retains outlier robustness while offering functional flexibility. - Theoretical contributions supporting the proposed novel loss formulation. - Empirical demonstration of the novel formulation's effectiveness, with strong results across diverse configurations, models, and datasets, including up to a 40% improvement in weighted precision on the BERT model. - Highlighting and addressing undesirable properties of the DLLP objective, making strides in the LLP domain. - Preliminary work in applying the LLP paradigm to natural language processing tasks. ### Neutral ",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 23",
+   "kind": "figure",
+   "num": "23",
+   "caption": "Case Outputs of SEA-S and GPT-4o Compared with Novelty Descriptions from the Paper Introduction and Human Reviewer Evaluations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure23.png",
+   "page": 30,
+   "body": "Gold output: Positive Novelty Evaluations - This paper introduces a novel multi-modal unsupervised neural machine translation method based on self-collected word-level images, addressing lexical confusion and providing a new perspective on leveraging visual information for NLP. - The proposed method offers a valuable dataset that can facilitate multimodal NLP research and development, potentially leading to new tasks or challenges that combine vision and language. Neutral Novelty Evaluations - The authors leverage search engines to extract images for training with denoising autoencoder loss and backtranslation based loss. Negative Novelty Evaluations - None. GPT-4o output: **Positive Novelty Evaluations** - The integration of word-level image information into the UNMT process to address lexical confusion represents a distinct and innovative approach not commonly explored in prior multi-modal UNMT research. - The proposal to use word-level images, rather than sentence-level images, introduces increased flexibility and practicality in data collection, representing an improvement over existing methodologies. - The development of a unique mechanism involving augmented encoded images, adjusted position/language encoding information, and a visible matrix demonstrates a novel methodological contribution to the UNMT framework. **Neutral Novelty Evaluations** - The demonstration of new state-of-the-art results for specific language directions on the Multi30k dataset suggests some incr",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 3
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 24",
+   "kind": "figure",
+   "num": "24",
+   "caption": "Case Outputs of SEA-S and GPT-4o Compared with Novelty Descriptions from the Paper Introduction and Human Reviewer Evaluations.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/caption_crops/figure24.png",
+   "page": 31,
+   "body": "Gold output: Positive Novelty Evaluations - The authors contribute new AMR representations/linearizations involving pointers to dismiss variables and encode parent-child relations, along with an extension of the decoding process using hierarchical attention. - This paper introduces a new method for AMR parsing called CHAP, which adds graph structure to the decoder architecture while maintaining compatibility with pretrained transformer decoders. - The new decoder architecture features significant modifications, including a hierarchical attention mechanism based on Transformer Grammars. - Overall, this paper proposes a novel architecture for AMR parsing that outperforms recent baselines, except for a concurrent project called LeakDistill. - The method itself seems to be an innovative improvement over prior work. - This paper presents a novel AMR parser. Neutral Novelty Evaluations - No other applications beyond AMR parsing are discussed. Negative Novelty Evaluations - [No negative comments found.] GPT-4o output: Positive Novelty Evaluations - The introduction of new target forms of AMR parsing offers significant potential for advancing parsing methodologies. - The use of a tree-structured representation for the base layer, accompanied by pointers for coreferences, simplifies AMR structure modeling and addresses shortcomings of traditional variable-based coreference approaches. - The proposal of Causal Hierarchical Attention (CHA) inspired by Transformer Grammars introduces a u",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 32,
+  "tested": 22,
+  "matches": 17,
+  "flagged": [
+   "Figure 6",
+   "Figure 14",
+   "Figure 16",
+   "Figure 17",
+   "Figure 18"
+  ],
+  "no_crop": [
+   "Figure 11",
+   "Figure 12",
+   "Table 3",
+   "Table 4",
+   "Table 7",
+   "Table 5",
+   "Table 6",
+   "Table 8",
+   "Figure 15",
+   "Figure 19"
+  ]
+ }
+}

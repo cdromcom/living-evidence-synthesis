@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F2",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "Table 1’s column headers and first six model rows, including the full model names.",
+      "reason": "Both quoted spans are visible and the prose supports the conclusion that more elaborate prompts do not consistently improve performance, but the cropped table prevents verification of all cited row and column assignments and of 0.711 as the overall minimum."
+    }
+  ]
+}

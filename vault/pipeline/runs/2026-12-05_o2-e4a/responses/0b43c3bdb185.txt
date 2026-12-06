@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 18,
+      "quote_start": "The results yielded κ = 0.66 (substantial agreement)",
+      "quote_end": "and κ = 0.30 (fair agreement) for evidence.",
+      "locator": "Appendix B.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 22,
+      "quote_start": "The categorization of the outputs themselves was",
+      "quote_end": "using the claude-3-5-sonnet-20241022 model to ensure consistency.",
+      "locator": "Appendix C.1, Footnote 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "First, the benchmark primarily focuses on recent",
+      "quote_end": "knowledge cutoff but might limit the generalizability.",
+      "locator": "Section 8 Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "high-risk",
+      "page": 7,
+      "quote_start": "Table 2: The highest performance (across all strategies)",
+      "quote_end": "reported are F1, Precision (P), and Recall (R).",
+      "locator": "Section 5.3, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "For API-based models (GPT-4-Turbo, Claude 3.5 Sonnet,",
+      "quote_end": "context of ≥128K tokens, following provider recommendations.",
+      "locator": "Section 4 Experimental Setup",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We evaluate six state-of-the-art LLMs, chosen to",
+      "quote_end": "architectural families while sharing a ≥128K-token context window.",
+      "locator": "Section 4 Experimental Setup",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The dataset for this study was curated by",
+      "quote_end": "publication, ensuring familiarity with scientific writing standards.",
+      "locator": "Section 3.1 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "After compiling the initial annotations (100 papers),",
+      "quote_end": "ensure an unbiased assessment of their capabilities.",
+      "locator": "Section 3.1 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 21,
+      "quote_start": "Figure 6 plots mean recall for three",
+      "quote_end": "buckets (< 15 k, 15–20 k, ≥ 20 k tokens).",
+      "locator": "Appendix C, Figure 6",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "For instance, Claude and LLaMA demonstrate high",
+      "quote_end": "184.9), suggesting increased noise and inconsistent performance.",
+      "locator": "Section 5.3 Claims vs Evidence Extraction",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 18,
+      "quote_start": "Additionally, we automated Cohen’s κ computation using",
+      "quote_end": "LLM assistant (Gemini 2.5) on the 30-paper subset.",
+      "locator": "Appendix B.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The selection criteria for papers were designed to",
+      "quote_end": "avoiding model memorization and bottlenecks from symbolic reasoning.",
+      "locator": "Section 3.1 Dataset",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "We find that closed-source models like GPT-4 and",
+      "quote_end": "F1-score of only 0.59 on claim identification.",
+      "locator": "Abstract",
+      "confidence": "low"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 9,
+      "quote_start": "We systematically explored diverse LLM architectures",
+      "quote_end": "diverse LLM architectures and prompting strategies.",
+      "locator": "Section 7 Conclusion",
+      "confidence": "high"
+    }
+  ]
+}
+```

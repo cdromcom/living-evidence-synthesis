@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "Evidence suggests that risk of bias assessments in",
+      "quote_end": "may also represent errors on part of reviewers.",
+      "locator": "Discussion, Strengths and limitation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "We did not collect data in duplicate because",
+      "quote_end": "to the ChatGPT interface, which we deemed unlikely.",
+      "locator": "Methods, Data collection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "Our study was limited to parallel randomized trials",
+      "quote_end": "common studies typically included in systematic reviews.",
+      "locator": "Discussion, Strengths and limitation",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "low-risk",
+      "page": 7,
+      "quote_start": "We present the inter-rater agreement, represented by weighted",
+      "quote_end": "some concerns, high risk of bias) (27).",
+      "locator": "Methods, Agreement between ChatGPT and consensus-based risk of bias assessments",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "It is possible that the performance that we",
+      "quote_end": "the inherent stochasticity in its response generation.",
+      "locator": "Discussion, Strengths and limitation",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "To do this, we sampled Cochrane systematic reviews",
+      "quote_end": "assessment with those presented in Cochrane reviews.",
+      "locator": "Background",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We define consensus-based as two reviewers agreeing on",
+      "quote_end": "second reviewer confirming the first reviewers’ judgments.",
+      "locator": "Methods, Eligibility criteria",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "We piloted the prompts using 15 trials drawn",
+      "quote_end": "discussion and input by the co-authors (23-25).",
+      "locator": "Methods, ChatGPT prompts",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "To study how different prompts may influence risk",
+      "quote_end": "yield the best risk of bias judgments.",
+      "locator": "Methods, ChatGPT prompts",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 8,
+      "quote_start": "Agreement for overall risk of bias ranged between",
+      "quote_end": "for the minimal and optimized prompts, respectively.",
+      "locator": "Results, Agreement between ChatGPT and consensus-based risk of bias judgments from Cochrane review authors",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "Unlike percentage agreement, the weighted kappa accounts for",
+      "quote_end": "some concerns, high risk of bias) (27).",
+      "locator": "Methods, Agreement between ChatGPT and consensus-based risk of bias assessments",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Data synthesis and analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "The ChatGPT prompts do not include any information",
+      "quote_end": "judgments that are presented in the review.",
+      "locator": "Methods, ChatGPT prompts",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 6,
+      "quote_start": "We used the kappaSize package in R (Vienna,",
+      "quote_end": "using ChatGPT for risk of bias assessments.",
+      "locator": "Methods, Sample size estimation",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 16,
+      "quote_start": "Overall risk of bias rating 0.17 (0.02, 0.32)",
+      "quote_end": "0.11 (-0.04, 0.27) 0.16 (0.01, 0.3)",
+      "locator": "Results, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 8,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "We found only slight to fair agreement between",
+      "quote_end": "suboptimal for performing risk of bias assessments.",
+      "locator": "Conclusion",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "confirmatory",
+      "page": 9,
+      "quote_start": "We hypothesized that ChatGPT may be more reliable",
+      "quote_end": "we performed secondary analyses stratified by these factors.",
+      "locator": "Results, Agreement between ChatGPT and consensus-based risk of bias judgments from Cochrane review authors",
+      "confidence": "high"
+    }
+  ]
+}
+```

@@ -1,0 +1,111 @@
+> [!success] **Summary**
+> The paper asks how well large language models judge the novelty of research reports and whether they can recognize copied ideas when the wording changes. The authors trained Novelty Reviewer on judgments drawn from peer reviews and tested it with and without a search for related research. Both versions matched reviewer ratings better than the comparison models, including at a medical imaging venue absent from training. Adding literature search improved the reported scores, and the system found most known sources in a small paraphrase test. The ratings reflect reviewer opinion, not objective novelty. The search depends on database coverage, and the experiments do not establish performance beyond English-language machine learning.
+
+### ❓ Questions
+- [[Q-Q1]] How well can large language models judge the novelty of research reports?
+- [[Q-Q2]] How well can large language models find copied ideas when a research report uses different wording?
+- [[Q-Q3]] How well can a model trained on peer reviews assess novelty and explain its judgment by comparing a report with prior work?
+
+### 🔬 Methods
+- **Design.** The authors compared a fine-tuned large language model (LLM), with and without literature retrieval, against general-purpose and specialist models.
+- **Reference standard.** Expert-Consensus Novelty Alignments (ECNA) are paper-level ratings and explanations that an LLM compiled from official peer reviews.
+- **Tools.**
+  - **Novelty Reviewer:** The fine-tuned model rates novelty and explains its judgment, with or without retrieved literature.
+  - **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and 9).
+  - **GPT-OSS-20B:** General-purpose baseline (Section 5.1, p. 9).
+  - **Mistral-7B-Instruct-v0.1:** General-purpose baseline (Section 5.1, p. 9).
+  - **Qwen2.5-14B-Instruct-1M:** General-purpose baseline (Section 5.1, p. 9).
+  - **SciLlama:** Science-focused baseline.
+  - **Paper Reviewer:** Model fine-tuned to write peer reviews.
+  - **OpenReviewer:** Specialist peer-review baseline.
+  - **Semantic Scholar:** Scholarly database used to retrieve candidate prior work.
+  - **Rating metrics:** Accuracy is the share of exact matches, precision measures how often a predicted label is correct, and recall measures how often a reference label is recovered.
+  - **F1:** A score that balances precision and recall; higher is better (Table 2, p. 11).
+  - **Explanation metrics:** Entailment–contradiction natural language inference (E–C NLI) checks agreement and conflict with the reference. The LLM judge rates correctness, coverage, and consistency.
+  - **BERTScore and AlignScore:** BERTScore measures overlap in meaning; AlignScore measures factual consistency with the source.
+- **Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4). The authors used 25,951 reports for training and 500 for held-out evaluation (Section 5.1, p. 9).
+- **Additional tests.** The venue-transfer test used 255 public Medical Imaging with Deep Learning (MIDL) submissions (Section 5.2, p. 10). The source-matching test used 10 paraphrased research reports (Section 5.3, p. 11).
+- **Procedure.**
+  1. Collect submissions and official reviews through OpenReview.
+  2. Copy passages about novelty from each review.
+  3. Combine those passages using reviewer agreement and, in ties, weigh the arguments and reviewer confidence when available.
+  4. Assign an ordinal label: not novel, limited novelty, moderately novel, or highly novel.
+  5. Fine-tune the model to produce a rating, an assessment, and review excerpts from manuscript text.
+  6. Extract the new manuscript’s ideas, methods, contributions, data sources, and experiments.
+  7. Retrieve candidate papers from Semantic Scholar using those fields.
+  8. Rank candidates using direct similarity and how connected each candidate is to the others in a similarity graph.
+  9. Generate a novelty rating and explanation using the manuscript and, in the full version, the selected prior work.
+  10. Compare model ratings and explanations with ECNA, and check whether models identify known sources in the paraphrase test.
+
+**Table 1, p. 4.** Submissions and reviews by venue and year, selected rows.
+
+| Venue | | 2022 | 2023 | 2024 | 2025 | Total |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| ICLR | Papers | 2,420 | 3,431 | 6,644 | 10,474 | 22,969 |
+| | Reviews | 6,056 | 7,908 | 16,102 | 26,842 | 56,908 |
+| Total | Papers | 4,963 | 6,539 | 10,463 | 15,934 | 37,899 |
+| | Reviews | 11,643 | 16,039 | 25,449 | 48,890 | 102,021 |
+
+### 📊 Findings
+- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3231 F1, ahead of every comparison model (Table 2, p. 11). Its explanations also led on E–C NLI (0.7603), LLM judge (7.824), BERTScore (0.78), and AlignScore (0.84) (Table 2, p. 11).
+- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0.3066 recall, and 0.3012 F1 (Table 2, p. 11). Its explanations also trailed the retrieval version: E–C NLI 0.7421, LLM judge 7.523, BERTScore 0.77, and AlignScore 0.81 (Table 2, p. 11).
+- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.6659, LLM judge 7.033, BERTScore 0.72, and AlignScore 0.79 (Table 2, p. 11).
+- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, and 0.0894 F1, below both tuned versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.4832, LLM judge 5.492, BERTScore 0.67, and AlignScore 0.65 (Table 2, p. 11).
+- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5529, LLM judge 3.566, BERTScore 0.55, and AlignScore 0.58 (Table 2, p. 11).
+- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.4498, LLM judge 6.992, BERTScore 0.48, and AlignScore 0.52 (Table 2, p. 11).
+- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5436, LLM judge 5.614, BERTScore 0.63, and AlignScore 0.60 (Table 2, p. 11).
+- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.6816, LLM judge 5.871, BERTScore 0.71, and AlignScore 0.77 (Table 2, p. 11).
+- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5139, LLM judge 6.186, BERTScore 0.62, and AlignScore 0.67 (Table 2, p. 11).
+- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 recall, and 0.2902 F1, ahead of every comparison model (Table 2, p. 11). Its explanations also led on E–C NLI (0.7512), LLM judge (7.664), BERTScore (0.79), and AlignScore (0.81) (Table 2, p. 11).
+- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, 0.2921 precision, 0.2552 recall, and 0.2801 F1 (Table 2, p. 11). Its explanations trailed the retrieval version: E–C NLI 0.7422, LLM judge 7.613, BERTScore 0.78, and AlignScore 0.80 (Table 2, p. 11).
+- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.6913, LLM judge 7.184, BERTScore 0.73, and AlignScore 0.79 (Table 2, p. 11).
+- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, below both tuned versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5214, LLM judge 5.883, BERTScore 0.69, and AlignScore 0.68 (Table 2, p. 11).
+- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5741, LLM judge 4.021, BERTScore 0.57, and AlignScore 0.55 (Table 2, p. 11).
+- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.4687, LLM judge 7.102, BERTScore 0.49, and AlignScore 0.46 (Table 2, p. 11).
+- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5568, LLM judge 5.947, BERTScore 0.64, and AlignScore 0.61 (Table 2, p. 11).
+- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.7034, LLM judge 6.214, BERTScore 0.72, and AlignScore 0.76 (Table 2, p. 11).
+- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5362, LLM judge 6.447, BERTScore 0.63, and AlignScore 0.68 (Table 2, p. 11).
+- [[E-F19]] **Primary: Novelty Reviewer found most known sources.** It identified the original research report in 9 of 10 paraphrase cases, more than any baseline (Section 5.3, p. 11). It gave all 9 matched reports a negative novelty rating (Section 5.3, p. 11).
+- [[E-F20]] **Primary: GPT found fewer known sources.** GPT-OSS-20B identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized fewer reports, giving 3 a negative novelty rating (Section 5.3, p. 11).
+- [[E-F21]] **Primary: Qwen found fewer known sources.** Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized fewer reports, giving 2 a negative novelty rating (Section 5.3, p. 11).
+- [[E-F22]] **Primary: OpenReviewer found fewer known sources.** It identified 2 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It gave both matched reports a negative novelty rating.
+- [[E-F23]] **Primary: The base model found one source.** Llama-3.1-8B-Instruct identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper does not explicitly say whether it penalized the match.
+- [[E-F24]] **Primary: Paper Reviewer found one source.** It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper does not explicitly say whether it penalized the match.
+- [[E-F25]] **Primary: SciLlama found but did not penalize.** It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). Unlike Novelty Reviewer, it did not give its matched report a negative novelty rating.
+- [[E-F26]] **Primary: Mistral found no known sources.** Mistral-7B-Instruct-v0.1 identified none of the original reports, unlike Novelty Reviewer (Section 5.3, p. 11). Finding no source does not tell us whether it assigned a low novelty rating.
+- [[E-F27]] **Secondary: Baselines gave more high ratings.** Compared with ECNA, the baselines favored moderate or high novelty. Novelty Reviewer used low ratings more often and more closely matched the reference proportions (Figure 4, p. 11).
+- **Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences (Section 3.4, p. 1). The summary comparison with source reviews yielded an E–C NLI score of 0.79 (Section 3.4, p. 1).
+- **Secondary: An expert checked the aggregate labels.** On a separate sample of 500 reports, the LLM’s novelty label matched the expert’s label in 83% of cases (Section 3.4, p. 1). Both assessed the same reviews rather than independently judging the manuscripts.
+- **Secondary: Reviewers did not always agree.** The aggregation recorded unanimous novelty judgments for 18,727 reports, majority agreement for 12,477, and evenly split judgments for 6,695 (Section 3.3, p. 1).
+- **Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. 4).
+
+### 💡 Claim supported
+- [[C-C1a]] Novelty Reviewer used novelty labels in proportions closer to the reviewer-derived labels than the baselines did. Similar proportions do not establish agreement on individual reports.
+- [[C-C1b]] The system gives readers written explanations and identifies related work they can inspect. The paper measures agreement with reference explanations, not whether readers found the reports easy to interpret.
+- [[C-C1c]] Novelty Reviewer matched reviewer-derived ratings and explanations better than the tested baselines. The result supports using it to assist reviewers, not to replace their judgment.
+- [[C-C1d]] Novelty Reviewer found more known sources than the baselines in the paraphrase test. The small test used deliberately rewritten reports and does not establish how often the system would wrongly flag original work.
+- [[C-C1e]] Novelty Reviewer matched reviewer judgments at a venue absent from fine-tuning. This shows transfer to the tested venue, not across fields generally.
+- [[C-C2a]] Both versions of Novelty Reviewer outperformed the tested baselines on the held-out benchmark. The advantage did not require literature retrieval.
+- [[C-C2b]] Adding retrieved prior work improved Novelty Reviewer’s reported rating and explanation scores compared with the version without retrieval. The paper does not report uncertainty around that improvement.
+- [[C-C3]] Both versions outperformed the comparison models at MIDL, the unseen medical imaging venue. The evidence covers that venue, not medical imaging venues generally.
+- [[C-C4]] The tested baselines tended to rate reports as more novel than the reviewer-derived labels did. The comparison shows a tendency across ratings, not that each baseline overrated each report.
+
+### 🚧 Caveats
+- [[V-V1]] **Database coverage matters.** Relevant prior work can be missing from the search results. "The retrieval pipeline currently depends on the coverage and quality of external scholarly databases (Semantic Scholar)." (pp. 11–12)
+- [[V-V2]] **Training venues limit transfer.** The medical imaging test does not establish that the model works outside machine learning. "Additionally, our data comes from NeurIPS and ICLR. This makes the model more suitable for AI and ML research themes." (p. 12)
+- [[V-V3]] **Agreement is not objective novelty.** The benchmark measures how closely model judgments match labels derived from peer reviews. "The dataset inherits the subjectivity of peer review as ECNA labels encode reviewer opinion, not ground-truth novelty." (p. 12)
+- [[V-V4]] **Language coverage is narrow.** The corpus does not establish performance for research reports written in other languages. "Finally, the dataset covers only English-language machine learning venues." (p. 12)
+- [[V-V5]] **The labels are unevenly distributed.** Overall accuracy does not show how well the system separates less common novelty categories. "under a label distribution skewed toward moderate novelty." (p. 10)
+
+### 📭 Not reported
+- Inference time per report and monetary or token costs for training or evaluation.
+- Learning rate, batch size, epoch count, and total training time.
+- The number of retrieved papers included in the final model input.
+- Why the reported training and held-out sets do not account for the full corpus.
+- The averaging method for precision, recall, and the score that balances them, along with significance tests and confidence intervals.
+- Exact percentages in the rating distribution plot and which evaluation set it depicts.
+- Prompts for baselines, knowledge extraction, aggregation, and the LLM judge.
+- Specific model checkpoints for natural language inference and sentence embeddings.
+- Whether the base model and Paper Reviewer penalized their matched reports, which Novelty Reviewer version ran the paraphrase test, and the source venue.
+- Exact dates for data collection, fine-tuning, and evaluation.
+- The paper’s digital object identifier.

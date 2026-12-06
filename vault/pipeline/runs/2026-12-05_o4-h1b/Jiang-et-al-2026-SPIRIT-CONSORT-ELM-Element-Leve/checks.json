@@ -1,0 +1,1582 @@
+[
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On the test split of 20 protocol-results pairs (40 articles) across 119 questions, the default GPT-5 pipeline with SPIRIT-CONSORT-TM snippet retrieval and hand-crafted chain-of-thought prompting achieved a mean F1 of 0.822 (95% CI 0.794–0.847), accuracy of 0.852 (95% CI 0.826–0.876), and Gwet's AC1 of 0.796 (95% CI 0.76–0.829), taking 2.35 minutes and costing $1.45 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9947729563223011,
+    "fidelity": 0.961642759328422,
+    "numbers_in_source": 0.9947316063458859,
+    "table_cell_matches": 0.9388853188813988,
+    "_tokens": 1360
+   },
+   "liquid": {
+    "relevancy": 0.9467668254597437,
+    "fidelity": 0.870721626875994,
+    "numbers_in_source": 0.9726671973157198,
+    "table_cell_matches": 0.9683752014864333,
+    "_tokens": 1213
+   },
+   "baseten": {
+    "relevancy": 0.9978172835546547,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1531
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.928,
+    "numbers_in_source": 0.957,
+    "table_cell_matches": 0.879
+   },
+   "score": 0.879,
+   "spread": 0.237
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The explicit count of 40 articles, the 119 questions, the default pipeline configuration, and the table headers specifying the metrics, 95% confidence level, and per-article time and cost units.",
+   "reason": "Both quoted spans are fully visible and match, and the test-pair count and GPT-5 row values agree with the finding, which makes no comparative claim."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Under the same default pipeline across 119 questions on 20 test pairs, open-weight Qwen-2.5 (qwen2.5-72b-instruct) achieved a mean F1 of 0.803 (95% CI 0.773–0.830), accuracy of 0.835 (95% CI 0.807–0.861), and Gwet's AC1 of 0.773 (95% CI 0.731–0.811), taking 5.33 minutes per article (2.98 additional minutes over GPT-5) with negligible direct API cost and overlapping 95% CIs with GPT-5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9835794175850004,
+    "fidelity": 0.6326406249722789,
+    "numbers_in_source": 0.9318544622953548,
+    "table_cell_matches": 0.9141926202231404,
+    "_tokens": 1485
+   },
+   "liquid": {
+    "relevancy": 0.8179863558632685,
+    "fidelity": 0.4884423360391291,
+    "numbers_in_source": 0.7206920395390358,
+    "table_cell_matches": 0.9338367579315597,
+    "_tokens": 1310
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1667
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.932,
+    "fidelity": 0.682,
+    "numbers_in_source": 0.862,
+    "table_cell_matches": 0.927
+   },
+   "score": 0.682,
+   "spread": 0.436
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The shared default pipeline, 119 questions, 20 test pairs, open-weight status, table headers confirming the metric labels and 95% confidence level, the cost footnote, and GPT-5's confidence intervals needed to verify overlap.",
+   "reason": "Both quoted spans are fully visible and match, and the highlighted evidence shows the reported Qwen-2.5 values, negligible cost, and 2.98 additional minutes per article relative to GPT-5."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which column is F1, accuracy and Gwet's AC1, and that 5.33 is minutes per article), the 119 questions and 20 test pairs, the default pipeline, the GPT-5 values behind the overlapping-CI claim, and the 'direct API cost' wording.",
+   "reason": "Both highlighted spans are complete and match the quotes, the row shows 0.803 (0.773–0.830), 0.835 (0.807–0.861), 0.773 (0.731–0.811), 5.33 and Negligible, and the text gives 2.98 additional minutes versus GPT-5, so the longer-time direction is right."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F3",
+  "tier": "secondary",
+  "statement": "A majority class baseline determined from the 80 non-test article pairs achieved a mean F1 of 0.712 (95% CI 0.670–0.754), accuracy of 0.780 (95% CI 0.742–0.816), and Gwet's AC1 of 0.693 (95% CI 0.631–0.751) with negligible time across 119 questions, below both GPT-5 and Qwen-2.5 on all metrics.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.933697749240913,
+    "fidelity": 0.9413539921873564,
+    "numbers_in_source": 0.9709667769486381,
+    "table_cell_matches": 0.9499053276474788,
+    "_tokens": 1153
+   },
+   "liquid": {
+    "relevancy": 0.8001394930214192,
+    "fidelity": 0.9345473896976751,
+    "numbers_in_source": 0.980957682481314,
+    "table_cell_matches": 0.9791511543168845,
+    "_tokens": 1021
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1341
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.876,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.945
+   },
+   "score": 0.876,
+   "spread": 0.134
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 80 non-test article pairs used to determine the baseline, the 119 questions, and the table headers specifying the metric labels and 95% confidence level.",
+   "reason": "Both quoted spans are fully visible, the majority-class row matches all three scores and interval bounds and reports negligible time, and the text confirms that both models outperform the baseline on all evaluation metrics."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "When provided with expert-annotated relevant snippets as an upper bound across 119 questions, GPT-5 achieved a mean F1 of 0.893 (95% CI 0.872–0.913), accuracy of 0.912 (95% CI 0.893–0.930), and Gwet's AC1 of 0.877 (95% CI 0.849–0.902) in 1.89 minutes and $1.09 per article, exceeding default SPIRIT-CONSORT-TM retrieval by +7.1 pp F1, +6.0 pp accuracy, and +8.1 pp Gwet's AC1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9894696370358553,
+    "fidelity": 0.9816485644894596,
+    "numbers_in_source": 0.9925006460426604,
+    "table_cell_matches": 0.9532897366712502,
+    "_tokens": 1397
+   },
+   "liquid": {
+    "relevancy": 0.8901535247331227,
+    "fidelity": 0.9563301688810888,
+    "numbers_in_source": 0.9747381336954616,
+    "table_cell_matches": 0.9714106548262136,
+    "_tokens": 1246
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1584
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.935
+   },
+   "score": 0.935,
+   "spread": 0.1
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 119-question count, the upper-bound framing, and the headers specifying 95% confidence and per-article runtime and cost units.",
+   "reason": "Both quoted spans are visible and match, the table row contains the reported values and interval bounds, and the text confirms all three gains over default retrieval."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Across the 200 articles in SPIRIT-CONSORT-ELM (19,500 potential questions), human annotators explicitly answered 9,892 questions (51%, averaging 49.46 per article), whereas 9,608 questions (49%, averaging 48.04 per article) had no relevant text or were not applicable.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8720032140876346,
+    "fidelity": 0.9629188964398181,
+    "numbers_in_source": 0.9898177874993485,
+    "table_cell_matches": 0.9437967980225039,
+    "_tokens": 828
+   },
+   "liquid": {
+    "relevancy": 0.8654269475643757,
+    "fidelity": 0.9425380142574066,
+    "numbers_in_source": 0.9669280789469337,
+    "table_cell_matches": 0.8733018486343728,
+    "_tokens": 718
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1017
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.877,
+    "fidelity": 0.96,
+    "numbers_in_source": 0.977,
+    "table_cell_matches": 0.872
+   },
+   "score": 0.872,
+   "spread": 0.146
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the total of 200 articles or the full explanation that some questions were not applicable.",
+   "reason": "The highlighted quote is complete, and the visible table rows and results text match the counts, percentages, and per-article averages, with slightly more questions answered than classified as having no relevant text."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "Across 50 double-annotated articles (25 pairs), inter-annotator agreement between the two experts reached 86.5% overall percentage agreement and a mean Gwet's AC1 of 0.782 (SD 0.219; median 0.821, IQR 0.251), ranging from 1.00 on some questions to 0.33 on pre-specified vs. post hoc adjusted analyses, with individual annotators achieving mean Gwet's AC1 of 0.893 and 0.891 against reconciled annotations.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7730405588231548,
+    "fidelity": 0.9871061483728267,
+    "numbers_in_source": 0.995079537342324,
+    "_tokens": 1177
+   },
+   "liquid": {
+    "relevancy": 0.5231029835728719,
+    "fidelity": 0.9714106548262136,
+    "numbers_in_source": 0.9837567576918281,
+    "_tokens": 1049
+   },
+   "baseten": {
+    "relevancy": 0.6224593312018546,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 1326
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.64,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.984
+   },
+   "score": 0.64,
+   "spread": 0.25
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The annotators’ expert status and whether the 25 pairs were protocol–results pairs.",
+   "reason": "The highlighted text matches the quoted spans and confirms all reported values, including perfect agreement on some questions, the lowest agreement on whether adjusted analyses were pre-specified or post hoc, and both annotators’ scores against the reconciled data."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "For the default GPT-5 pipeline across 119 questions, check-one questions yielded higher F1 (0.829, 95% CI 0.794–0.861) than check-all-that-apply questions (0.805, 95% CI 0.759–0.847), whereas check-all-that-apply questions had higher accuracy (0.908, 95% CI 0.885–0.930 vs. 0.829, 95% CI 0.794–0.861) and Gwet's AC1 (0.855, 95% CI 0.815–0.893 vs. 0.771, 95% CI 0.724–0.815).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9524423752631026,
+    "fidelity": 0.987411305439195,
+    "numbers_in_source": 0.9959420599326033,
+    "table_cell_matches": 0.9692028239433802,
+    "_tokens": 1579
+   },
+   "liquid": {
+    "relevancy": 0.8890180345898072,
+    "fidelity": 0.9680192655977977,
+    "numbers_in_source": 0.9859914262356433,
+    "table_cell_matches": 0.9687272932075437,
+    "_tokens": 1378
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1822
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.936,
+    "fidelity": 0.95,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.944
+   },
+   "score": 0.936,
+   "spread": 0.094
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The default GPT-5 pipeline, the total of 119 questions, and the column headers identifying the metrics and 95% confidence level.",
+   "reason": "Both highlighted rows match the quote and reported values, with higher F1 for check-one questions and higher accuracy and Gwet’s AC1 for check-all-that-apply questions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "For the default GPT-5 pipeline across 119 questions, performance was higher on SPIRIT-related questions (F1 0.840, 95% CI 0.813–0.865; accuracy 0.868, 95% CI 0.845–0.891; Gwet's AC1 0.819, 95% CI 0.786–0.852) than on CONSORT-related questions (F1 0.780, 95% CI 0.742–0.815; accuracy 0.808, 95% CI 0.771–0.842; Gwet's AC1 0.736, 95% CI 0.688–0.782).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9695779385191858,
+    "fidelity": 0.9879902733632256,
+    "numbers_in_source": 0.9960596906501586,
+    "table_cell_matches": 0.966292315264709,
+    "_tokens": 1541
+   },
+   "liquid": {
+    "relevancy": 0.9294202844677104,
+    "fidelity": 0.953340150825719,
+    "numbers_in_source": 0.983940445877137,
+    "table_cell_matches": 0.9512396472575343,
+    "_tokens": 1338
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1713
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.95
+   },
+   "score": 0.95,
+   "spread": 0.091
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The default GPT-5 pipeline designation, the total of 119 questions, and the column headers identifying the metrics and 95% confidence level.",
+   "reason": "Both quoted rows are fully visible, all point estimates and interval bounds match, and SPIRIT has higher point estimates than CONSORT in all three columns."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "Removing chain-of-thought reasoning from the hand-crafted GPT-5 prompt across 119 questions slightly lowered performance to F1 0.812 (95% CI 0.783–0.839), accuracy 0.844 (95% CI 0.816–0.869), and Gwet's AC1 0.782 (95% CI 0.743–0.818), while cutting time to 0.44 minutes and cost to $0.41 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9481619868048492,
+    "fidelity": 0.9388182506342023,
+    "numbers_in_source": 0.995161168707892,
+    "table_cell_matches": 0.9825505185238377,
+    "_tokens": 1264
+   },
+   "liquid": {
+    "relevancy": 0.9019840695403523,
+    "fidelity": 0.6379381848753835,
+    "numbers_in_source": 0.9455894929648566,
+    "table_cell_matches": 0.9710878826478596,
+    "_tokens": 1121
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1468
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.936,
+    "fidelity": 0.827,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.945
+   },
+   "score": 0.827,
+   "spread": 0.301
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 119-question count, GPT-5 model identification, 95% confidence level, time and cost units and per-article basis, and the with-CoT comparator needed to confirm the decreases and their magnitude.",
+   "reason": "The complete highlighted row matches the quote and all row values; the crop does not show the comparator, so it cannot independently confirm the decreases."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Using an LLM-generated prompt template with CoT across 119 questions achieved a mean F1 of 0.814 (95% CI 0.787–0.84), accuracy of 0.844 (95% CI 0.817–0.869), and Gwet's AC1 of 0.788 (95% CI 0.751–0.822), taking 1.43 minutes and costing $1.46 per article, slightly below the hand-crafted prompt.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9594805488544405,
+    "fidelity": 0.8327568935430573,
+    "numbers_in_source": 0.988526601680546,
+    "table_cell_matches": 0.9660508739486986,
+    "_tokens": 1235
+   },
+   "liquid": {
+    "relevancy": 0.9331189408404075,
+    "fidelity": 0.7366862320503786,
+    "numbers_in_source": 0.9517730311804545,
+    "table_cell_matches": 0.9750212116224746,
+    "_tokens": 1088
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.7057850278370112,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1442
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.758,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.945
+   },
+   "score": 0.758,
+   "spread": 0.127
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 119-question count, the CoT setting, the column headers (including the 95% confidence level and per-article units), and the hand-crafted prompt comparator.",
+   "reason": "The highlighted row contains the complete quote and all reported row values; the comparison with the hand-crafted prompt is outside the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "Adding one-shot randomly selected in-context examples to GPT-5 with SPIRIT-CONSORT-TM-identified snippets across 119 questions achieved F1 0.828 (95% CI 0.802–0.853), accuracy 0.857 (95% CI 0.832–0.88), and the highest Gwet's AC1 under automated retrieval at 0.805 (95% CI 0.771–0.836; +0.9 pp over zero-shot), in 1.67 minutes and $1.73 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9724607785524162,
+    "fidelity": 0.8941423751187141,
+    "numbers_in_source": 0.9733054396614841,
+    "table_cell_matches": 0.9753626315396173,
+    "_tokens": 1318
+   },
+   "liquid": {
+    "relevancy": 0.9373196027831473,
+    "fidelity": 0.922283164780277,
+    "numbers_in_source": 0.9646368421883293,
+    "table_cell_matches": 0.9621930613958001,
+    "_tokens": 1171
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1502
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.899,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.924
+   },
+   "score": 0.899,
+   "spread": 0.14
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers and caption (including the 95% confidence level, 119 questions, and time and cost units), the GPT-5 one-shot and SPIRIT-CONSORT-TM settings, and the comparator rows needed to verify the highest AC1 under automated retrieval and the +0.9 percentage-point gain over zero-shot.",
+   "reason": "The complete random-selection row matches the quoted values and interval bounds, while the ranking and gain depend on comparator rows outside the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Adding one-shot semantically similar examples selected with SPIRIT-CONSORT-TM embeddings to GPT-5 with automated retrieval across 119 questions achieved F1 0.826 (95% CI 0.800–0.851), accuracy 0.855 (95% CI 0.830–0.878), and Gwet's AC1 0.800 (95% CI 0.766–0.832), in 2.39 minutes and $1.94 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9659899557311951,
+    "fidelity": 0.9492318929748702,
+    "numbers_in_source": 0.9896106857127545,
+    "table_cell_matches": 0.9550188528940102,
+    "_tokens": 1320
+   },
+   "liquid": {
+    "relevancy": 0.9294203076091025,
+    "fidelity": 0.9496057260937562,
+    "numbers_in_source": 0.982806875807919,
+    "table_cell_matches": 0.9634345689264606,
+    "_tokens": 1166
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1490
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.941,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.937
+   },
+   "score": 0.937,
+   "spread": 0.07
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 119-question count, GPT-5, the one-shot and automated retrieval settings, and the column headers identifying the metrics, 95% confidence level, and per-article time and cost units.",
+   "reason": "The crop shows the full quoted row with all eight reported values in order, and the finding reports those values without claiming a comparative improvement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Adding one-shot semantically similar examples selected with Qwen-8B-Embedding to GPT-5 with automated retrieval across 119 questions yielded the highest F1 (0.830, 95% CI 0.804–0.854; +0.8 pp vs. zero-shot) and accuracy (0.858, 95% CI 0.834–0.881; +0.6 pp vs. zero-shot) with Gwet's AC1 of 0.801 (95% CI 0.765–0.834), but increased time to 6.49 minutes and cost to $1.86 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9661712414085348,
+    "fidelity": 0.9610499263538931,
+    "numbers_in_source": 0.9827531818638107,
+    "table_cell_matches": 0.9709150605776831,
+    "_tokens": 1473
+   },
+   "liquid": {
+    "relevancy": 0.9162813987472517,
+    "fidelity": 0.8945938446106848,
+    "numbers_in_source": 0.9781860145211378,
+    "table_cell_matches": 0.924732767515995,
+    "_tokens": 1326
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1645
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.932,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.943
+   },
+   "score": 0.932,
+   "spread": 0.068
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 119-question count, GPT-5 and one-shot settings, table headers, and baseline time and cost needed to verify the increases are not shown.",
+   "reason": "Both quoted spans are visible and match, the highlighted row matches the reported values, and the prose confirms the F1 and accuracy gains over zero-shot."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "With expert-annotated snippets across 119 questions, adding one-shot randomly selected in-context examples to GPT-5 achieved F1 0.895 (95% CI 0.874–0.914), accuracy 0.914 (95% CI 0.896–0.931), and Gwet's AC1 0.879 (95% CI 0.851–0.904), in 2.10 minutes and $1.75 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9712413962961985,
+    "fidelity": 0.9662080652869355,
+    "numbers_in_source": 0.9864002512350886,
+    "table_cell_matches": 0.9643964790908611,
+    "_tokens": 1231
+   },
+   "liquid": {
+    "relevancy": 0.9386642513514931,
+    "fidelity": 0.9572855933541063,
+    "numbers_in_source": 0.9889774967342561,
+    "table_cell_matches": 0.9729728567152941,
+    "_tokens": 1086
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1422
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.954,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.935
+   },
+   "score": 0.935,
+   "spread": 0.122
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 119-question count, expert-annotated snippet label, GPT-5 and one-shot setup, column headings (including the 95% confidence level), and the time and cost units and per-article basis.",
+   "reason": "The complete random-selection row matches the quoted values in order, and the finding reports those values without claiming a change relative to a baseline."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "With expert-annotated snippets across 119 questions, selecting one-shot semantically similar examples via SPIRIT-CONSORT-TM embeddings achieved the best overall performance with F1 0.903 (95% CI 0.884–0.921), accuracy 0.920 (95% CI 0.903–0.936), and Gwet's AC1 0.889 (95% CI 0.864–0.912), taking 2.44 minutes and costing $2.01 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.975445432759094,
+    "fidelity": 0.9304594279399709,
+    "numbers_in_source": 0.9915665315823813,
+    "table_cell_matches": 0.9853967890568769,
+    "_tokens": 1306
+   },
+   "liquid": {
+    "relevancy": 0.8499180515240111,
+    "fidelity": 0.7926424897150136,
+    "numbers_in_source": 0.9543578545371754,
+    "table_cell_matches": 0.9740166778049987,
+    "_tokens": 1164
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1485
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.933,
+    "fidelity": 0.879,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.942
+   },
+   "score": 0.879,
+   "spread": 0.138
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Expert annotation, the 119-question count, the one-shot setup, column headers specifying the confidence level and units, and comparator rows needed to establish best overall performance.",
+   "reason": "The full highlighted row matches the quote and all reported row values, with no visible evidence contradicting the performance claim."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "With expert-annotated snippets across 119 questions, adding one-shot semantically similar examples selected via Qwen-8B-Embedding achieved F1 0.898 (95% CI 0.879–0.917), accuracy 0.916 (95% CI 0.898–0.933), and Gwet's AC1 0.883 (95% CI 0.857–0.907), taking 6.93 minutes and costing $1.84 per article.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9668244209380171,
+    "fidelity": 0.9708443917661783,
+    "numbers_in_source": 0.9923442933371823,
+    "table_cell_matches": 0.9724025382823912,
+    "_tokens": 1307
+   },
+   "liquid": {
+    "relevancy": 0.9108050410931221,
+    "fidelity": 0.9393263817443065,
+    "numbers_in_source": 0.9786739319887404,
+    "table_cell_matches": 0.9723581887958076,
+    "_tokens": 1165
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1486
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.95,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.946,
+   "spread": 0.079
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the 119-question count, the expert annotation or one-shot setup, or the column headers that identify the metrics, the 95% confidence level, and the time and cost units and per-article basis.",
+   "reason": "The full quoted row is visible and all reported row values match; the finding reports those values without claiming a comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "Using more in-context examples (3-shot and 5-shot) degraded overall LLM performance compared with fewer examples (numerical results not shown).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7846013925251871,
+    "fidelity": 0.8736636085598947,
+    "numbers_in_source": 0.9857772599839426,
+    "_tokens": 538
+   },
+   "liquid": {
+    "relevancy": 0.635263965952488,
+    "fidelity": 0.7520793433343781,
+    "numbers_in_source": 0.9366369869058946,
+    "_tokens": 494
+   },
+   "baseten": {
+    "relevancy": 0.5621765008857981,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 699
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.661,
+    "fidelity": 0.847,
+    "numbers_in_source": 0.952
+   },
+   "score": 0.661,
+   "spread": 0.222
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact number of examples in the comparator condition is not specified.",
+   "reason": "The full highlighted quote matches, identifies the 3-shot and 5-shot settings, and states that using more examples degraded overall performance without showing numerical results."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "At the individual question level across the 119 questions, Qwen-2.5 outperformed GPT-5 on 23 questions and achieved the same performance on 39 questions.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.899389902303001,
+    "fidelity": 0.9937857288641312,
+    "numbers_in_source": 0.9982005477784386,
+    "_tokens": 624
+   },
+   "liquid": {
+    "relevancy": 0.781011309278321,
+    "fidelity": 0.9723581793140174,
+    "numbers_in_source": 0.9900557799152594,
+    "_tokens": 556
+   },
+   "baseten": {
+    "relevancy": 0.7772998611746911,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9706877692486436,
+    "_tokens": 770
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.819,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.986
+   },
+   "score": 0.819,
+   "spread": 0.122
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and confirms that Qwen-2.5 outperformed GPT-5 on 23 of 119 questions and tied on 39."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F19",
+  "tier": "secondary",
+  "statement": "The performance gap for GPT-5 widened between SPIRIT-specific questions (F1 0.884) and CONSORT-specific questions (F1 0.750), corresponding to shorter average text snippets for SPIRIT-specific questions (~68 tokens) than CONSORT-specific questions (~195 tokens, of which 10 of 24 concern results).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9305182735514302,
+    "fidelity": 0.7804035606713497,
+    "numbers_in_source": 0.9766301707103796,
+    "_tokens": 828
+   },
+   "liquid": {
+    "relevancy": 0.8329668939069349,
+    "fidelity": 0.8707215871657309,
+    "numbers_in_source": 0.9774336397119225,
+    "_tokens": 754
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 994
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.889,
+    "fidelity": 0.855,
+    "numbers_in_source": 0.965
+   },
+   "score": 0.855,
+   "spread": 0.134
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify GPT-5 or show the comparison relative to which the gap was larger.",
+   "reason": "All quoted spans and six values are visible, and the crop supports higher F1 and shorter average snippets for SPIRIT-specific questions, with 10 of 24 CONSORT-specific questions concerning results."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "In an exploratory analysis on 6 double-annotated test articles (3 pairs), the automated GPT-5 pipeline using SPIRIT-CONSORT-TM snippets achieved 80.2% agreement and a mean Gwet's AC1 of 0.684 with reconciled annotations, below inter-annotator agreement of 0.841 on the same subset.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9651519412651548,
+    "fidelity": 0.9385489040216295,
+    "numbers_in_source": 0.9890672880604888,
+    "_tokens": 849
+   },
+   "liquid": {
+    "relevancy": 0.8667675105929583,
+    "fidelity": 0.9661807038668853,
+    "numbers_in_source": 0.9872129930701109,
+    "_tokens": 775
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 995
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.954,
+    "numbers_in_source": 0.972
+   },
+   "score": 0.93,
+   "spread": 0.098
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exploratory designation, the GPT-5 model name, and the identification of the snippets as SPIRIT-CONSORT-TM.",
+   "reason": "All quoted spans are visible and match, and the crop confirms six articles in three pairs, 80.2% agreement with reconciled annotations, and a mean Gwet’s AC1 of 0.684, below the inter-annotator agreement of 0.841."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F21",
+  "tier": "secondary",
+  "statement": "On the same 6 double-annotated test articles, providing expert-annotated sentences instead of automated snippets increased GPT-5 agreement with reconciled annotations to 85.3% and mean Gwet's AC1 to 0.763 (versus 0.841 inter-annotator agreement).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.964078340501431,
+    "fidelity": 0.5989162192250436,
+    "numbers_in_source": 0.9291760163730616,
+    "_tokens": 697
+   },
+   "liquid": {
+    "relevancy": 0.8890180345898072,
+    "fidelity": 0.877089498367494,
+    "numbers_in_source": 0.9707615560458098,
+    "_tokens": 627
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 847
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.941,
+    "fidelity": 0.794,
+    "numbers_in_source": 0.941
+   },
+   "score": 0.794,
+   "spread": 0.306
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F22",
+  "tier": "secondary",
+  "statement": "On a small subset of 5 article pairs and 10 questions, prompting the LLM to process full article text directly without specialized retrieval achieved an F1 score of 0.476, markedly worse than the default SPIRIT-CONSORT-TM retrieval pipeline while incurring substantially higher cost.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9430844704304029,
+    "fidelity": 0.2578754797137254,
+    "numbers_in_source": 0.9721327471583607,
+    "_tokens": 630
+   },
+   "liquid": {
+    "relevancy": 0.7964167070693488,
+    "fidelity": 0.4481682044712064,
+    "numbers_in_source": 0.8999209937750798,
+    "_tokens": 567
+   },
+   "baseten": {
+    "relevancy": 0.8807970779778823,
+    "fidelity": 0.8354835371034369,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 782
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.873,
+    "fidelity": 0.514,
+    "numbers_in_source": 0.937
+   },
+   "score": 0.514,
+   "spread": 0.578
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the default retrieval method by its SPIRIT-CONSORT-TM name or show the cost comparison.",
+   "reason": "The full highlighted quote matches and confirms the subset of 5 article pairs and 10 questions and the full-text F1 score of 0.476, which it describes as markedly worse than the default retrieval method."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The claim of substantially higher cost, the name SPIRIT-CONSORT-TM for the default retrieval pipeline, and the detail that the full-text approach used no specialized retrieval are not shown in the crop.",
+   "reason": "The highlighted quote is complete and matches. It shows the 5 article pairs and 10 questions and the full-text F1 of 0.476, and it says both approaches performed markedly worse than the default retrieval method."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F23",
+  "tier": "secondary",
+  "statement": "On the same subset of 5 article pairs and 10 questions, prompting the LLM to first identify relevant text and then answer each question achieved an F1 score of 0.591, improving over direct full-text prompting but still markedly worse than task-specific SPIRIT-CONSORT-TM retrieval.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9249777415458318,
+    "fidelity": 0.7458713710291683,
+    "numbers_in_source": 0.9425201558792986,
+    "_tokens": 622
+   },
+   "liquid": {
+    "relevancy": 0.7668575607527579,
+    "fidelity": 0.6135806585520052,
+    "numbers_in_source": 0.9263262110422054,
+    "_tokens": 563
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 778
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.875,
+    "fidelity": 0.755,
+    "numbers_in_source": 0.936
+   },
+   "score": 0.755,
+   "spread": 0.291
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The subset of 5 article pairs and 10 questions, the identification of the 0.476 approach as direct full-text prompting, and the identity and score of the SPIRIT-CONSORT-TM comparator.",
+   "reason": "The full highlighted quote matches and reports an improvement from 0.476 to 0.591, while stating that both approaches yielded lower performance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F24",
+  "tier": "secondary",
+  "statement": "Qualitative error analysis showed that LLMs perform well on explicit element-presence questions but struggle with deeper contextual reasoning (such as mistaking non-effect-size standard errors or confidence intervals for effect-size precision) and suffer cascading errors on conditional questions when preceding dependency questions are answered incorrectly.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8720082168267206,
+    "fidelity": 0.33443297561056473,
+    "numbers_in_source": 0.8745592930295694,
+    "_tokens": 521
+   },
+   "liquid": {
+    "relevancy": 0.7868847525691391,
+    "fidelity": 0.5745776480239246,
+    "numbers_in_source": 0.8783302547602075,
+    "_tokens": 469
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.679178699175393,
+    "numbers_in_source": 0.8354835371034369,
+    "_tokens": 672
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.831,
+    "fidelity": 0.529,
+    "numbers_in_source": 0.863
+   },
+   "score": 0.529,
+   "spread": 0.345
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop starts mid-sentence and does not fully show the discussion of strong performance on explicit element-presence questions.",
+   "reason": "Both highlighted spans match in full, and the visible text supports the contextual reasoning difficulty, the effect-size precision example, and the cascading errors on conditional questions."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The claim that LLMs 'perform well on explicit element-presence questions' is only partly visible. The crop starts mid-sentence at '...evidence snippets, leading to an affirmative response (\"Yes\")', and the contrast 'On the other hand' implies a positive earlier statement that is not shown.",
+   "reason": "Both highlighted spans are complete and match the quotes. The surrounding text supports the contextual-reasoning struggles, the standard error and confidence interval example, and the cascading errors on conditional questions. The finding has no numbers."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F25",
+  "tier": "secondary",
+  "statement": "For individual articles, API-based inference costs approximately $1.45 per article for GPT-5 compared with $0.45 per article for Qwen-2.5 via the Together AI API.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9627067159407946,
+    "fidelity": 0.985178596768336,
+    "numbers_in_source": 0.994171884590106,
+    "_tokens": 612
+   },
+   "liquid": {
+    "relevancy": 0.7584888740439936,
+    "fidelity": 0.8999210573191072,
+    "numbers_in_source": 0.9887225973282716,
+    "_tokens": 545
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9770226300899744,
+    "_tokens": 761
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.875,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.987
+   },
+   "score": 0.875,
+   "spread": 0.204
+  },
+  "why_vision": [
+   "flagged: quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": false,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "",
+   "reason": "The crop confirms both costs and their comparison, but the highlighted URL is https://www.together.ai, whereas the supplied quote has an extra w."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text reads 'https://wwww.together.ai' with four w's, matching the supplied quote, so the earlier fail on the URL was a misread; $1.45 for GPT-5 and $0.45 for Qwen-2.5 are both shown and GPT-5 is the more expensive."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F26",
+  "tier": "tertiary",
+  "statement": "Of the 119 SPIRIT-CONSORT-ELM questions, 85 (71%) are check-one (avg 1 option selected), 34 (29%) are check-all-that-apply (avg 1.63, SD 0.95), 2 are multi-element, and 26 are conditional; in Table 2, 95 (80%) associate with SPIRIT (avg 1.20, SD 0.63) and 71 (60%) with CONSORT (avg 1.22, SD 0.66), while 15 (13%) apply to protocols only (avg 1.00, SD 0.02), 28 (24%) to results only (avg 1.07, SD 0.31), and 76 (64%) to both (avg 1.26, SD 0.70).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.09241753516943448,
+    "fidelity": 0.7900071208817032,
+    "numbers_in_source": 0.915077282299679,
+    "table_cell_matches": 0.8155107218584567,
+    "_tokens": 1759
+   },
+   "liquid": {
+    "relevancy": 0.13592503017176463,
+    "fidelity": 0.9214505952516318,
+    "numbers_in_source": 0.9723581982775945,
+    "table_cell_matches": 0.7849397320951477,
+    "_tokens": 1614
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1980
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.143,
+    "fidelity": 0.884,
+    "numbers_in_source": 0.902,
+    "table_cell_matches": 0.785
+   },
+   "score": 0.143,
+   "spread": 0.155
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The check-one mean of 1 option, the check-all-that-apply SD of 0.95, the 2 multi-element questions, and the 26 conditional questions.",
+   "reason": "The highlighted quote is complete and matches, and the visible counts, percentages, means, and standard deviations support the reported breakdown."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SD of 0.95 for check-all-that-apply questions, the average of 1 option for check-one questions, the counts of 2 multi-element and 26 conditional questions, the table's column headers and caption (the 'Table 2' label and the meaning of the n (%) and mean (SD) columns), and the rest of the 1.63 sentence are not in the crop.",
+   "reason": "The highlighted sentence and all five table rows match the finding (119, 85 (71%), 34 (29%), 95 (80%) 1.20 (0.63), 71 (60%) 1.22 (0.66), 15 (13%) 1.00 (0.02), 28 (24%) 1.07 (0.31), 76 (64%) 1.26 (0.70)), and the finding makes no comparison that the crop contradicts."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F27",
+  "tier": "tertiary",
+  "statement": "Responses across the 200 articles were highly skewed: only participant inclusion criteria appeared in all 200 articles, early trial stopping applied to 13% of results publications (87% automatically coded 'No text to assess'), code sharing/access was reported in 7 articles (3.5%, 96.5% 'Not reported'), informed consent form appendix was 'No' in 198 articles (99%), and ethics approval source was 'Yes' in 194 articles (97%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3850869184289592,
+    "fidelity": 0.5521459125308837,
+    "numbers_in_source": 0.8308093832751962,
+    "_tokens": 920
+   },
+   "liquid": {
+    "relevancy": 0.39743837970261087,
+    "fidelity": 0.8934988634212365,
+    "numbers_in_source": 0.9419087262401264,
+    "_tokens": 830
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 1074
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.359,
+    "fidelity": 0.801,
+    "numbers_in_source": 0.889
+   },
+   "score": 0.359,
+   "spread": 0.406
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Early trial stopping: 13% applicable and 87% coded “No text to assess”; ethics approval source: 194 articles (97%) coded “Yes”.",
+   "reason": "The two visible highlighted spans match and support the reported response skew, but the crop cuts off the ethics-approval quote and does not show the early-stopping figures."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "id": "F28",
+  "tier": "tertiary",
+  "statement": "Mapping the 119 SPIRIT-CONSORT-ELM questions to updated 2025 checklists showed that 19 of 37 SPIRIT 2025 items were fully represented and 18 partially represented, while 12 of 28 CONSORT 2025 items were fully addressed and 16 partially addressed.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5966881502651245,
+    "fidelity": 0.9762755434163671,
+    "numbers_in_source": 0.987699613227787,
+    "_tokens": 787
+   },
+   "liquid": {
+    "relevancy": 0.19437236110292846,
+    "fidelity": 0.9523008890745357,
+    "numbers_in_source": 0.9714106744207243,
+    "_tokens": 677
+   },
+   "baseten": {
+    "relevancy": 0.0953494648991095,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9706877692486436,
+    "_tokens": 922
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.295,
+    "fidelity": 0.969,
+    "numbers_in_source": 0.977
+   },
+   "score": 0.295,
+   "spread": 0.501
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not name the SPIRIT-CONSORT-ELM framework or explicitly identify the 37-item checklist as SPIRIT 2025.",
+   "reason": "The full highlighted quote matches and reports 119 questions, with 19 of 37 items fully represented and 18 partially represented, and 12 of 28 CONSORT 2025 items fully addressed and 16 partially addressed."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the first checklist is SPIRIT 2025 (the crop says only 'these updated checklists' and 'checklist items') and that the framework is named SPIRIT-CONSORT-ELM; both are presumably stated in the preceding sentence, which the crop does not show.",
+   "reason": "The highlighted text matches the quote in full, including the repeated 'that that', and shows 19 of 37 fully and 18 partially represented across 119 questions, plus 12 of 28 fully and 16 partially addressed for CONSORT 2025, with the same values as the statement."
+  },
+  "final": "pass"
+ }
+]

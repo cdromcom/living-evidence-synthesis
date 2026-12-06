@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F14",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Table 2 is outside the crop, so the applicable-subitem ranges and the numerical comparison across models were not verified.",
+      "reason": "The full highlighted quote matches and confirms that Granite3.3 and Llama3.2 often falsely predicted “not reported” and therefore returned no quote; no numerical values are attributed to this crop."
+    }
+  ]
+}

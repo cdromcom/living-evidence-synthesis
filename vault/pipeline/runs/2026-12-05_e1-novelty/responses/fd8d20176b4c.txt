@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The sample size of 100 and the restriction to stratified, non-hallucinated positive outputs.",
+      "reason": "The full quoted span is visible, and the crop confirms the reported agreement, confidence interval, kappa, unsupported-reasoning metrics, and that humans marked only 2 of 48 judge-supported cases as unsupported."
+    }
+  ]
+}

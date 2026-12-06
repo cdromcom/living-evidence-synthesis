@@ -1,0 +1,71 @@
+run 2026-12-06_o5b-h2a: 4 paper(s), mode batch, cap $20.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Adam-et-al-2026-Large-Language: 17 supports, 9 refutes; unlinked EVDs proposed: {'E-F7': {'clm': None, 'stance': '', 'why': 'Describes the low-risk benchmark mix; no claim covers it'}, 'E-F10': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Human pairs agree more than LLMs do, so LLMs fall short of that bar'}, 'E-F11': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Human direction agreement is a bar LLMs reach less reliably'}, 'E-F12': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Human direction agreement is a bar LLMs reach less reliably'}, 'E-F13': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Human direction agreement is a bar LLMs reach less reliably'}, 'E-F15': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Exact match is only moderate even for the best-matched class'}, 'E-F16': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Weaker match on probably-low ratings shows unreliability'}, 'E-F17': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Weak match on probably-high ratings shows unreliability'}, 'E-F27': {'clm': None, 'stance': '', 'why': 'Cost comparison; no claim in this paper covers cost'}, 'E-F28': {'clm': None, 'stance': '', 'why': 'Cost comparison; no claim in this paper covers cost'}}
+Cheng-et-al-2026-Head-to-head-: 27 supports, 2 refutes; unlinked EVDs proposed: {'E-F1': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Shows high binary accuracy for DeepSeek-R1 with the standard prompt.'}, 'E-F2': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Shows high binary accuracy for ChatGPT-5 with the standard prompt.'}, 'E-F5': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Shows good three-level accuracy for DeepSeek-R1.'}, 'E-F6': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Shows good three-level accuracy for ChatGPT-5.'}, 'E-F15': {'clm': 'C-C1b', 'stance': 'supports', 'why': 'Accuracy rose in domain 2 with revised prompts.'}, 'E-F16': {'clm': 'C-C5', 'stance': 'supports', 'why': 'Accuracy varied by domain, so LLMs are uneven and need human checks.'}, 'E-F17': {'clm': 'C-C5', 'stance': 'supports', 'why': 'Accuracy fell in review 5 after revision, showing limits without human oversight.'}, 'E-F19': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Model agreement reached moderate levels in places, though it was inconsistent.'}, 'E-F20': {'clm': 'C-C5', 'stance': 'supports', 'why': 'No better at catching high-risk trials, so humans stay essential.'}, 'E-F22': {'clm': None, 'stance': '', 'why': 'Human rater agreement is only a benchmark; no claim covers it'}}
+Forero-et-al-2025-Automated-an: 37 supports, 8 refutes; unlinked EVDs proposed: {'E-F17': {'clm': 'C-C6', 'stance': 'supports', 'why': 'Accuracy was lower on ROBIS, showing tool-dependent errors that limit use.'}}
+Lettner-et-al-2026-A-new-peer-: 32 supports, 7 refutes; unlinked EVDs proposed: {'E-F11': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Shows LLMs shifting expert ratings to unclear or no, casting doubt on standalone use'}, 'E-F12': {'clm': None, 'stance': '', 'why': 'Describes the sample of trials and journals; no claim covers study design'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 12:09:32, ended 12:09:32, 0 s; {'Adam-et-': (7, 3), 'Cheng-et': (9, 1), 'Forero-e': (1, 0), 'Lettner-': (1, 1)}
+121 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/link_review.tsv
+107 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/content_verification.html
+stage verify_sonnet: 367 request(s), batch; worst case $7.52; spent so far $8.78 of $20.00
+stage verify_sonnet: done, actual $0.921 (worst case $7.52); total spent $9.70 of $20.00
+verify: 1179 items; {'CLM fail': 8, 'CLM pass': 30, 'CLM split': 2, 'CVT fail': 9, 'CVT pass': 41, 'CVT split': 6, 'PIRDOT fail': 193, 'PIRDOT pass': 258, 'PIRDOT split': 35, 'QUALITY fail': 93, 'QUALITY pass': 297, 'QUALITY split': 29, 'QUE fail': 5, 'QUE pass': 19, 'QUE split': 2, 'QUOTE pass': 152}
+verify_images: 518 of 608 screenshots scored by Liquid d1.2-ultra
+Adam-et-al-2026-Large-La: 83 checks in 80 s; 107 network requests (90 from cache); paper found by doi; DOI 10.2196/99716
+Cheng-et-al-2026-Head-to: 72 checks in 44 s; 53 network requests (72 from cache); paper found by doi; DOI 10.1177/20552076261487043
+Forero-et-al-2025-Automa: 69 checks in 15 s; 9 network requests (70 from cache); paper found by doi; DOI 10.1093/jamia/ocaf117
+Lettner-et-al-2026-A-new: 68 checks in 23 s; 18 network requests (60 from cache); paper found by doi; DOI 10.17219/acem/216070
+Adam-et-al-2026-Large-La: 62 signals exported for adamLargeLanguageModel2026
+Cheng-et-al-2026-Head-to: 62 signals exported for chengHeadToHeadEvaluationLarge2026
+Forero-et-al-2025-Automa: 62 signals exported for foreroAutomatedAnalysesRisk2025
+Lettner-et-al-2026-A-new: 62 signals exported for lettnerNewPeerReviewer2026
+quality signals workbook: saved /Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/qs_gsheet/LIVES - Appraisals - 2026-12-06 - Batch 01 - Quality appraisal, TRIPOD-LLM and Quality signals (Pangram included) (o5b h2a).xlsx. Next (Claude): create the Drive folders, upload the screenshot shards (drive_upload_plan.py, run id 2026-12-06_o5b-h2a-qs), rebuild with --link-map, upload the sheet to 03 - AI-assisted Appraisals/date/batch.
+run finished: status awaiting_spot_check_a; spent $9.70 of $20.00
+# Timing report for 2026-12-06_o5b-h2a
+
+4 paper(s). Minutes unless stated.
+
+## Extract and rate (pipeline stages, whole batch)
+
+| Stage | Mode | Minutes | Papers in the stage | Share per paper |
+| --- | --- | --- | --- | --- |
+| picost | batch | 10.4 | 4 | 2.6 |
+| quote_check | standard | 1.4 | 4 | 0.3 |
+| recheck | batch | 3.7 | 4 | 0.9 |
+| adjudicate | batch | 1.2 | 4 | 0.3 |
+| checks_vision | standard | 0.7 | 4 | 0.2 |
+| checks_opus | standard | 0.3 | 4 | 0.1 |
+| draft_r0 | batch | 19.1 | 4 | 4.8 |
+| draft_check | batch | 7.2 | 4 | 1.8 |
+| draft_rework | standard | 0.8 | 4 | 0.2 |
+| question_tier | batch | 2.1 | 4 | 0.5 |
+| link_reasons | batch | 1.7 | 4 | 0.4 |
+| qs | two raters and an adjudicator | 20.2 | 4 | 5.0 |
+| qs_adjudicate | batch | 2.3 | 4 | 0.6 |
+| verify_sonnet | batch | 5.0 | 4 | 1.3 |
+| **Total of stage times** |  | **76.0** |  | **19.0** |
+
+A batch stage covers all its papers at once, so the share per paper is the stage time divided by the papers in that stage. A stage log that was merged from a resumed run lists stages of several sessions.
+
+## Publish (SRC page, review sheet, screenshots)
+
+### Per paper
+
+| Paper | Step | Started (UTC) | Minutes |
+| --- | --- | --- | --- |
+| (none recorded) |  |  |  |
+
+### Per batch (the whole run)
+
+| Step | Minutes |
+| --- | --- |
+| (none recorded) |  |
+
+Publish total (SRC batch, sheet and screenshot steps, whole run): 0.0 minutes. Per-paper rows for src_write and src_judge show the same shared wait for every paper in the batch, so they are not added up.
+

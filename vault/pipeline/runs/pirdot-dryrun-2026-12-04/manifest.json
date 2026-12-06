@@ -1,0 +1,214 @@
+{
+ "run_id": "pirdot-dryrun-2026-12-04",
+ "created_utc": "2026-12-05T04:55:23+00:00",
+ "status": "dry-run",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 12.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 0.0,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "41a2cb45f0c21796",
+   "llm_batch.py": "2c95a46df9245644",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "86c870482ff350a7"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Akyon-et-al-2024-Evaluating-the-capabilities-of-": {
+   "sha256": "61f76ad3b0c3a769b9a62597b26efd83cc23c0eb38d423188e8ce525bebc7455",
+   "stages": {},
+   "pdf": "~/Documents/living-synthesis/sysrev/dgraph/source/pdfs/seed-papers/Akyon et al. - 2024 - Evaluating the capabilities of generative AI tools in understanding medical papers Qualitative stud.pdf",
+   "preflight": {
+    "pages": 30,
+    "chars_per_page": 2178,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 26,
+      "printed": "26",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 27,
+      "printed": "27",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 28,
+      "printed": "28",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 29,
+      "printed": "29",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 30,
+      "printed": "30",
+      "source": "pdf-position"
+     }
+    ],
+    "printed_page_source": "pdf-position",
+    "size_mb": 1.45
+   },
+   "source_pdf": "Akyon et al. - 2024 - Evaluating the capabilities of generative AI tools in understanding medical papers Qualitative stud.pdf"
+  }
+ },
+ "stage_log": {}
+}

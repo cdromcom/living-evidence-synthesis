@@ -1,0 +1,63 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Confusion matrix for RegCheck’s outcome classification against the COMPare 269",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/caption_crops/table2.png",
+   "page": 15,
+   "body": "Table 2. Confusion matrix for RegCheck’s outcome classification against the COMPare 269 Trials reports for RQ2. 270",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Outcome misreporting detection performance of RegCheck against the COMPare 308",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Cummins-et-al-2026-Automating-clinical-trial-out/caption_crops/table4.png",
+   "page": 18,
+   "body": "Table 4. Outcome misreporting detection performance of RegCheck against the COMPare 308 Trials reports (RQ3). 309",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 4,
+  "tested": 2,
+  "matches": 2,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Table 3"
+  ]
+ }
+}

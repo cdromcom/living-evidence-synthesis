@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "Third, for this review, the preponderance of study-domain",
+      "quote_end": "or “probably high” assessments and no “high” assessments.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "Fourth, there is some risk of contamination of",
+      "quote_end": "as to whether it is repeating from training data.",
+      "locator": "Discussion, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "high-risk",
+      "page": 8,
+      "quote_start": "First, we only evaluated a single SR.",
+      "quote_end": "our findings to other topics or study designs.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "low-risk",
+      "page": 3,
+      "quote_start": "We also calculated the following concordance measures for",
+      "quote_end": "which is unweighted by category size, to compare raters.",
+      "locator": "Methods, Evaluation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 3,
+      "quote_start": "All LLM assessments were conducted with GPT-5-mini using",
+      "quote_end": "done before providing the passages for assessment).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "The 2 human reviewers, while reviewing 1007 paper-domain",
+      "quote_end": "each other and 97.5% (n=981) partial match.",
+      "locator": "Results, Overall Performance, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "Two experienced reviewers independently assessed RoB in all",
+      "quote_end": "papers that they used in making their assessments.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "All LLM assessments were conducted with GPT-5-mini using",
+      "quote_end": "done before providing the passages for assessment).",
+      "locator": "Methods, Models and Tasks",
+      "confidence": "low"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "The performance of a second LLM (Gemini-3) was",
+      "quote_end": "assess RoB based on the passages they identified.",
+      "locator": "Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "GPT-5-mini 1003 64.5 (61.5-67.5) 0.882 (0.863-0.902)",
+      "quote_end": "0.882 (0.863-0.902) 0.199 (0.136-0.262) 0.311 (0.269-0.347)",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "We also calculated the following concordance measures for",
+      "quote_end": "which is unweighted by category size, to compare raters.",
+      "locator": "Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 8,
+      "quote_start": "Fourth, there is some risk of contamination of",
+      "quote_end": "as to whether it is repeating from training data.",
+      "locator": "Discussion, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 2,
+      "quote_start": "These papers comprise the open-access full-text papers of",
+      "quote_end": "texts and to avoid infringing on copyright laws.",
+      "locator": "Methods, Reference Standard Creation",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "The Gwet AC2, which is less sensitive to",
+      "quote_end": "exact matches and 0.614 for partial matches.",
+      "locator": "Results, Overall Performance",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Our results suggest that although concordance was moderate",
+      "quote_end": "an independent second reviewer without human oversight.",
+      "locator": "Abstract, Conclusions",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "In this study, we aim to focus on",
+      "quote_end": "across 8 of the 9 domains of the NavGuide?",
+      "locator": "Introduction, Purpose of the Study",
+      "confidence": "medium"
+    }
+  ]
+}
+```

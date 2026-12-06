@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "",
+      "reason": "All three quoted spans are visible and confirm that 128 annotations (3%) had disjoint spans, that disjoint mentions were excluded from training and evaluation, and that a 10-token maximum span length covered about 95% of term annotations."
+    }
+  ]
+}

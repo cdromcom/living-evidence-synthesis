@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "yes",
+    "D": "yes",
+    "O": "no",
+    "T": "no"
+  },
+  "reason": "O is not fully supported: page 8 reports LLM F1 below 0.10 rather than an upper bound of 0.16, and several other exact metrics are absent; T is only partly supported because the passage confirms the 2013–2018 publication window but does not report a September 2025 evaluation date."
+}

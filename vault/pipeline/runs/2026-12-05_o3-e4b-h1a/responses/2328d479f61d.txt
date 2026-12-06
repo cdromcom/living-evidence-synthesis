@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 2,
+      "quote_start": "While changes in NeurIPS paper submissions cannot be causally",
+      "quote_end": "meaningfully helped some authors to improve their submissions.",
+      "locator": "Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "We received 539 responses to the pre-usage survey and",
+      "quote_end": "(due to multiple submissions for the same paper).",
+      "locator": "Section 4.1.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "Participation was fully voluntary, and participants were recruited through",
+      "quote_end": "released 8 days before the abstract submission deadline.",
+      "locator": "Section 3.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 15,
+      "quote_start": "Each bar and the corresponding confidence intervals are based",
+      "quote_end": "three times, yielding 234 × 3 data points per bar.",
+      "locator": "Section 5.1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The papers and LLM outputs were kept confidential and",
+      "quote_end": "to NeurIPS reviewers, meta reviewers, and program chairs.",
+      "locator": "Section 3.3",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "While preparing the Checklist Assistant, we experimented with various",
+      "quote_end": "verify robustness and calibrate the scores.",
+      "locator": "Section 3.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 39,
+      "quote_start": "To analyze performance across varying attack budgets, we additionally",
+      "quote_end": "from the first round and the first two rounds.",
+      "locator": "Appendix E, Figure 13",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "Responses to survey questions pre- and post-usage of the",
+      "quote_end": "95% confidence intervals for the sample proportion.",
+      "locator": "Section 4.1.3, Figure 5",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "Thus, a statistically significant majority of authors responded positively",
+      "quote_end": "adjusted p-values of 0.001, 0.002, and 0.007 respectively).",
+      "locator": "Section 4.1.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "Comparing pre- and post-usage responses, there was a statistically",
+      "quote_end": "respectively with effect sizes of −0.23 and −0.2.",
+      "locator": "Section 4.1.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Thus, a statistically significant majority of authors responded positively",
+      "quote_end": "adjusted p-values of 0.001, 0.002, and 0.007 respectively).",
+      "locator": "Section 4.1.3",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 17,
+      "quote_start": "Our analysis also revealed that authors who used the",
+      "quote_end": "more likely to make substantive revisions to their submissions.",
+      "locator": "Section 6",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 7,
+      "quote_start": "In our evaluations, we seek to address two main",
+      "quote_end": "use of an LLM-automated Author Checklist Assistant:",
+      "locator": "Section 4",
+      "confidence": "high"
+    }
+  ]
+}
+```

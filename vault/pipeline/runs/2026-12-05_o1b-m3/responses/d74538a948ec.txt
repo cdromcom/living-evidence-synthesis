@@ -1,0 +1,497 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {"detail": "Few-shot T5 and GPT-3 paraphrased 500 examples from the PPDB dataset", "verdict": "supported", "words": "We test the 220M, 770M, 3B, and 11B versions of T5 and the 350M, 1.3B, 6.7B, and 175B versions of GPT-3"},
+        {"detail": "Outputs scored higher on semantic and word overlap with the originals as model size increased", "verdict": "supported", "words": "With the increasing number of parameters, both models’ semantic similarity scores (BERTScore, BARTScore) also rise."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {"detail": "Few-shot GPT-3 175B and T5 11B paraphrased originals from 500 PPDB pairs", "verdict": "supported", "words": "We sampled 500 examples pairs (i.e., original, human-paraphrased) from the PPDB corpus and paraphrased half of the original versions with GPT-3 (175B) and the other half with T5 (11B)."},
+        {"detail": "Human and machine paraphrases were more alike than either was to the originals (mean BERTScore: 81% vs. 79% for machine vs. original and 76% for human vs. original)", "verdict": "supported", "words": "The average BERTScore between human-paraphrases and originals (76%) is lower than between machine-generated paraphrases and originals (79%). The similarity between human-paraphrases and machine-generated paraphrases is highest (81%)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {"detail": "Fifty crowdworkers distinguished SpinnerChief paraphrases from original paragraphs better than chance (mean accuracy: 82% vs. 50%)", "verdict": "supported", "words": "SpinnerChief (Control) 82% 76%-89% - 2.8 %"},
+        {"detail": "95% confidence interval: 76-89%; unsure: 2.8%", "verdict": "supported", "words": "SpinnerChief (Control) 82% 76%-89% - 2.8 %"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {"detail": "Crowdworkers distinguished BERT paraphrases from original paragraphs less accurately than SpinnerChief paraphrases", "verdict": "supported", "words": "BERT 67% 63%–71% 14.2 (1e-11) 4.9%"},
+        {"detail": "Accuracy: 67%; 95% confidence interval: 63-71%; unsure: 4.9%; p = 1e-11", "verdict": "supported", "words": "BERT 67% 63%–71% 14.2 (1e-11) 4.9%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {"detail": "Crowdworkers distinguished RoBERTa paraphrases from original paragraphs less accurately than SpinnerChief paraphrases", "verdict": "supported", "words": "RoBERTa 65% 61%–70% 18.1 (1e-29) 5.5%"},
+        {"detail": "Accuracy: 65%; 95% confidence interval: 61-70%; unsure: 5.5%; p = 1e-29", "verdict": "supported", "words": "RoBERTa 65% 61%–70% 18.1 (1e-29) 5.5%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {"detail": "Crowdworkers distinguished few-shot T5 11B paraphrases from original paragraphs less accurately than SpinnerChief paraphrases", "verdict": "supported", "words": "T5 11B 56% 51%–59% 16.6 (1e-16) 7.1%"},
+        {"detail": "Accuracy: 56%; 95% confidence interval: 51-59%; unsure: 7.1%; p = 1e-16", "verdict": "supported", "words": "T5 11B 56% 51%–59% 16.6 (1e-16) 7.1%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {"detail": "Crowdworkers distinguished few-shot GPT-3 175B paraphrases from original paragraphs less accurately than SpinnerChief", "verdict": "supported", "words": "GPT-3 175B 53% 49%–55% 19.2 (1e-34) 7.2%"},
+        {"detail": "Accuracy: 53% vs. 50% chance; 95% confidence interval: 49-55%; unsure: 7.2%; p = 1e-34 vs. SpinnerChief", "verdict": "supported", "words": "GPT-3 175B 53% 49%–55% 19.2 (1e-34) 7.2%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {"detail": "Fifty-five human raters scored original Wikipedia texts higher than machine paraphrases for clarity, fluency, and coherence", "verdict": "supported", "words": "Original 3.98 (±0.78) 4.21 (±0.81) 3.81 (±0.92)"},
+        {"detail": "Means on a 1-5 scale: 3.98; 4.21; 3.81, respectively", "verdict": "supported", "words": "Original 3.98 (±0.78) 4.21 (±0.81) 3.81 (±0.92)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {"detail": "Fifty-five human raters scored SpinnerChief Wikipedia paraphrases lower than originals and other paraphrases for clarity, fluency, and coherence", "verdict": "supported", "words": "SpinnerChief 2.52 (±1.15) 2.94 (±1.19) 2.83 (±1.23)"},
+        {"detail": "Means on a 1-5 scale: 2.52; 2.94; 2.83, respectively", "verdict": "supported", "words": "SpinnerChief 2.52 (±1.15) 2.94 (±1.19) 2.83 (±1.23)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {"detail": "Fifty-five human raters scored BERT Wikipedia paraphrases as more coherent than other machine paraphrases", "verdict": "supported", "words": "BERT 3.45 (±.1.29) 3.34 (±0.90) 3.73 (±1.22)"},
+        {"detail": "Means on a 1-5 scale: clarity 3.45; fluency 3.34; coherence 3.73", "verdict": "supported", "words": "BERT 3.45 (±.1.29) 3.34 (±0.90) 3.73 (±1.22)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {"detail": "Fifty-five human raters scored few-shot GPT-3 175B Wikipedia paraphrases clearer and more fluent than other machine paraphrases", "verdict": "supported", "words": "GPT-3 3.92 (±0.97) 3.60 (±1.02) 3.72 (±1.07)"},
+        {"detail": "Found less coherent than BERT's", "verdict": "partly", "words": "GPT-3 3.92 (±0.97) 3.60 (±1.02) 3.72 (±1.07)"},
+        {"detail": "Means on a 1-5 scale: clarity 3.92; fluency 3.60; coherence 3.72", "verdict": "supported", "words": "GPT-3 3.92 (±0.97) 3.60 (±1.02) 3.72 (±1.07)"}
+      ],
+      "overall": "minor",
+      "fix": "GPT-3's mean coherence (3.72 ±1.07) is only 0.01 below BERT's (3.73 ±1.22) with no statistical test reported; soften 'found ... less coherent than BERT's' to 'rated slightly lower on coherence than BERT's (3.72 vs. 3.73)'."
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {"detail": "Crowdworkers distinguished SpinnerChief paraphrases from original paragraphs less accurately in student theses than in arXiv or Wikipedia", "verdict": "supported", "words": "Human Baseline† 83.25 79.32 84.96 68.93 63.41 69.08 55.74 50.60 52.82"},
+        {"detail": "Accuracy: 79.32% vs. 83.25% and 84.96%, respectively", "verdict": "supported", "words": "Human Baseline† 83.25 79.32 84.96"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "PlagScan distinguished SpinnerChief paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs", "verdict": "supported", "words": "PlagScan†† 55.07 49.29 57.10 57.73 50.22 59.04 49.28 48.90 50.19"},
+        {"detail": "F1 score: 49.29% vs. 55.07% and 57.10%, respectively", "verdict": "supported", "words": "PlagScan†† 55.07 49.29 57.10"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {"detail": "Word2vec with Naive Bayes distinguished SpinnerChief paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs", "verdict": "supported", "words": "w2v + NB 65.89 58.24 66.83 62.12 59.96 63.38 52.78 51.01 51.15"},
+        {"detail": "F1 score: 58.24% vs. 65.89% and 66.83%, respectively", "verdict": "supported", "words": "w2v + NB 65.89 58.24 66.83"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {"detail": "Fine-tuned BERT distinguished SpinnerChief paraphrases from originals less well in Wikipedia than in arXiv or student thesis paragraphs", "verdict": "supported", "words": "BERT 64.59 63.59 57.45 80.83 74.74 83.21 52.44 50.89 52.59"},
+        {"detail": "F1 score: 57.45% vs. 64.59% and 63.59%, respectively", "verdict": "supported", "words": "BERT 64.59 63.59 57.45"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "Fine-tuned RoBERTa distinguished SpinnerChief paraphrases from originals better in arXiv than in student thesis or Wikipedia paragraphs", "verdict": "supported", "words": "RoBERTa 66.00 58.24 58.94 70.41 68.99 72.18 53.14 49.90 53.81"},
+        {"detail": "F1 score: 66.00% vs. 58.24% and 58.94%, respectively", "verdict": "supported", "words": "RoBERTa 66.00 58.24 58.94"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {"detail": "Fine-tuned Longformer beat BERT and RoBERTa at distinguishing SpinnerChief paraphrases from originals", "verdict": "supported", "words": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98 54.70 50.84 53.99"},
+        {"detail": "F1 score by corpus: arXiv 78.34%; student theses 74.82%; Wikipedia 67.11%", "verdict": "supported", "words": "Longformer 78.34 74.82 67.11"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {"detail": "Few-shot T5 11B distinguished SpinnerChief paraphrases from originals better in student theses than in arXiv or Wikipedia paragraphs", "verdict": "supported", "words": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗ 84.66∗∗ 78.09∗∗ 82.37∗∗ 59.80∗∗ 61.42∗∗ 62.72∗∗"},
+        {"detail": "F1 score: 83.45% vs. 82.92% and 79.92%, respectively; all p < 0.05", "verdict": "supported", "words": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {"detail": "Few-shot GPT-3 175B distinguished SpinnerChief paraphrases from originals better in arXiv than in student thesis or Wikipedia paragraphs", "verdict": "supported", "words": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗ 87.21∗∗ 81.02∗∗ 84.48∗∗ 66.52∗∗ 64.38∗∗ 65.79∗∗"},
+        {"detail": "F1 score: 83.20% vs. 82.11% and 79.68%, respectively; all p < 0.05", "verdict": "supported", "words": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "details": [
+        {"detail": "Crowdworkers distinguished BERT paraphrases from originals less accurately in student theses than in arXiv or Wikipedia paragraphs", "verdict": "supported", "words": "Human Baseline† 83.25 79.32 84.96 68.93 63.41 69.08 55.74 50.60 52.82"},
+        {"detail": "Accuracy: 63.41% vs. 68.93% and 69.08%, respectively", "verdict": "supported", "words": "68.93 63.41 69.08"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F21",
+      "details": [
+        {"detail": "PlagScan distinguished BERT paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs", "verdict": "supported", "words": "PlagScan†† 55.07 49.29 57.10 57.73 50.22 59.04 49.28 48.90 50.19"},
+        {"detail": "F1 score: 50.22% vs. 57.73% and 59.04%, respectively", "verdict": "supported", "words": "57.73 50.22 59.04"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F22",
+      "details": [
+        {"detail": "Word2vec with Naive Bayes distinguished BERT paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs", "verdict": "supported", "words": "w2v + NB 65.89 58.24 66.83 62.12 59.96 63.38 52.78 51.01 51.15"},
+        {"detail": "F1 score: 59.96% vs. 62.12% and 63.38%, respectively", "verdict": "supported", "words": "62.12 59.96 63.38"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F23",
+      "details": [
+        {"detail": "Fine-tuned BERT detected BERT paraphrases better than SpinnerChief paraphrases", "verdict": "supported", "words": "BERT 64.59 63.59 57.45 80.83 74.74 83.21 52.44 50.89 52.59"},
+        {"detail": "F1 score: arXiv 80.83% vs. 64.59%; student theses 74.74% vs. 63.59%; Wikipedia 83.21% vs. 57.45%", "verdict": "supported", "words": "BERT 64.59 63.59 57.45 80.83 74.74 83.21"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F24",
+      "details": [
+        {"detail": "Fine-tuned RoBERTa distinguished BERT paraphrases from originals better in Wikipedia than in arXiv or student thesis paragraphs", "verdict": "supported", "words": "RoBERTa 66.00 58.24 58.94 70.41 68.99 72.18 53.14 49.90 53.81"},
+        {"detail": "F1 score: 72.18% vs. 70.41% and 68.99%, respectively", "verdict": "supported", "words": "70.41 68.99 72.18"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F25",
+      "details": [
+        {"detail": "Fine-tuned Longformer detected BERT paraphrases worse than SpinnerChief paraphrases on arXiv and theses but better on Wikipedia", "verdict": "supported", "words": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98 54.70 50.84 53.99"},
+        {"detail": "F1 score: arXiv 65.18% vs. 78.34%; theses 65.72% vs. 74.82%; Wikipedia 69.98% vs. 67.11%", "verdict": "supported", "words": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F26",
+      "details": [
+        {"detail": "Few-shot T5 11B detected BERT paraphrases best on arXiv, but trailed the BERT detector on Wikipedia", "verdict": "supported", "words": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗ 84.66∗∗ 78.09∗∗ 82.37∗∗"},
+        {"detail": "F1 score: arXiv 84.66%; student theses 78.09%; Wikipedia 82.37% vs. BERT's 83.21%", "verdict": "supported", "words": "84.66∗∗ 78.09∗∗ 82.37∗∗"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F27",
+      "details": [
+        {"detail": "Few-shot GPT-3 175B beat all other automated detectors at distinguishing BERT paraphrases from originals", "verdict": "supported", "words": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗ 87.21∗∗ 81.02∗∗ 84.48∗∗ 66.52∗∗ 64.38∗∗ 65.79∗∗"},
+        {"detail": "F1 score: arXiv 87.21%; student theses 81.02%; Wikipedia 84.48%; all p < 0.05", "verdict": "supported", "words": "87.21∗∗ 81.02∗∗ 84.48∗∗"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F28",
+      "details": [
+        {"detail": "Crowdworkers distinguished GPT-3 175B paraphrases from originals with near-chance accuracy on all three sources", "verdict": "supported", "words": "Human Baseline† 83.25 79.32 84.96 68.93 63.41 69.08 55.74 50.60 52.82"},
+        {"detail": "arXiv 55.74%; student theses 50.60%; Wikipedia 52.82%", "verdict": "supported", "words": "55.74 50.60 52.82"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F29",
+      "details": [
+        {"detail": "PlagScan distinguished GPT-3 175B paraphrases from originals about as well as random guesses", "verdict": "supported", "words": "PlagScan†† 55.07 49.29 57.10 57.73 50.22 59.04 49.28 48.90 50.19"},
+        {"detail": "F1 score: arXiv 49.28%; student theses 48.90%; Wikipedia 50.19%", "verdict": "supported", "words": "49.28 48.90 50.19"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F30",
+      "details": [
+        {"detail": "Word2vec with Naive Bayes distinguished GPT-3 175B paraphrases from originals about as well as random guesses", "verdict": "supported", "words": "w2v + NB 65.89 58.24 66.83 62.12 59.96 63.38 52.78 51.01 51.15"},
+        {"detail": "F1 score: arXiv 52.78%; student theses 51.01%; Wikipedia 51.15%", "verdict": "supported", "words": "52.78 51.01 51.15"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F31",
+      "details": [
+        {"detail": "Fine-tuned BERT distinguished GPT-3 175B paraphrases from originals about as well as random guesses", "verdict": "supported", "words": "BERT 64.59 63.59 57.45 80.83 74.74 83.21 52.44 50.89 52.59"},
+        {"detail": "F1 score: arXiv 52.44%; student theses 50.89%; Wikipedia 52.59%", "verdict": "supported", "words": "52.44 50.89 52.59"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F32",
+      "details": [
+        {"detail": "Fine-tuned RoBERTa distinguished GPT-3 175B paraphrases from originals about as well as random guesses", "verdict": "supported", "words": "RoBERTa 66.00 58.24 58.94 70.41 68.99 72.18 53.14 49.90 53.81"},
+        {"detail": "F1 score: arXiv 53.14%; student theses 49.90%; Wikipedia 53.81%", "verdict": "supported", "words": "53.14 49.90 53.81"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F33",
+      "details": [
+        {"detail": "Fine-tuned Longformer distinguished GPT-3 175B paraphrases from originals about as well as random guesses", "verdict": "supported", "words": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98 54.70 50.84 53.99"},
+        {"detail": "F1 score: arXiv 54.70%; student theses 50.84%; Wikipedia 53.99%", "verdict": "supported", "words": "54.70 50.84 53.99"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F34",
+      "details": [
+        {"detail": "Few-shot T5 11B beat fine-tuned detectors at distinguishing GPT-3 175B paraphrases from originals", "verdict": "supported", "words": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗ 84.66∗∗ 78.09∗∗ 82.37∗∗ 59.80∗∗ 61.42∗∗ 62.72∗∗"},
+        {"detail": "F1 score: arXiv 59.80%; student theses 61.42%; Wikipedia 62.72%; all p < 0.05", "verdict": "supported", "words": "59.80∗∗ 61.42∗∗ 62.72∗∗"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F35",
+      "details": [
+        {"detail": "Few-shot GPT-3 175B beat all other automated detectors at distinguishing its own paraphrases from originals", "verdict": "supported", "words": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗ 87.21∗∗ 81.02∗∗ 84.48∗∗ 66.52∗∗ 64.38∗∗ 65.79∗∗"},
+        {"detail": "F1 score: arXiv 66.52%; student theses 64.38%; Wikipedia 65.79%; all p < 0.05", "verdict": "supported", "words": "66.52∗∗ 64.38∗∗ 65.79∗∗"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F36",
+      "details": [
+        {"detail": "Random guessing against known original and paraphrased labels set the chance baseline for all SpinnerChief, BERT and GPT-3 tests on arXiv, student theses and Wikipedia", "verdict": "supported", "words": "Random 51.72 53.23 49.21 51.90 50.24 48.28 50.61 50.30 49.77"},
+        {"detail": "F1 score: 48.28-53.23%", "verdict": "supported", "words": "53.23 ... 48.28"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F37",
+      "details": [
+        {"detail": "Across two human studies of paraphrase detection and quality with 105 raters", "verdict": "supported", "words": "For the first experiment, each participant evaluated five texts for five models resulting in 1,250 text evaluations. For the second experiment, each participant evaluated ten texts for three parameters, totaling 1,340 text evaluations."},
+        {"detail": "Kept assessments that passed quality checks and excluded those that failed (138 excluded)", "verdict": "supported", "words": "Across experiments, 138 assessments (≈10%) were rejected and not included in the experiments."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F38",
+      "details": [
+        {"detail": "Human raters took an average of 8.07 minutes to rate 10 original and paraphrased texts (standard deviation: 6.82 minutes)", "verdict": "supported", "words": "The average time to rate ten examples was 8.07 (± 6.82) minutes."},
+        {"detail": "3-14 minutes for most tasks; outliers: 23, 27 and 43 minutes", "verdict": "supported", "words": "The majority of tasks in this study were performed within 3 - 14 minutes (95% of mass in the interval of [µ−2σ, µ+2σ]). Three participants took significantly longer (23, 27, and 43 minutes), and their ratings were considered outliers on the distribution."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F39",
+      "details": [
+        {"detail": "The 50 human raters who served as the detection benchmark agreed strongly with one another beyond chance when distinguishing machine paraphrases from original text (Fleiss' kappa: 0.84)", "verdict": "supported", "words": "The inter-annotator agreement according to Fleiss Kappa (Fleiss and Cohen, 1973) of participants for Q2 was κ = 0.84."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F40",
+      "details": [
+        {"detail": "5 plagiarism experts and 50 Mechanical Turk workers rating Wikipedia paraphrases for clarity, fluency and coherence agreed less across groups than within them", "verdict": "supported", "words": "The agreement between the expert group and the AMT group was κ = 0.41"},
+        {"detail": "Fleiss' kappa: 0.41 across groups; 0.66 for experts; 0.79 for workers", "verdict": "supported", "words": "The inter-annotator agreement of the five experts in Q4 was κ = 0.66 and for the remaining 50 participants in Q4 it was κ = 0.79."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F41",
+      "details": [
+        {"detail": "Human raters judging paraphrase quality agreed less across the Ph.D. and bachelor's groups than within either the Ph.D. or master's group", "verdict": "supported", "words": "When looking at participants with a Ph.D. and a bachelor’s degree, assessments of paraphrasing quality deviated more κ = 0.57 than within the respective groups of participants with a Ph.D. degree κ = 0.79 and a master’s degree κ = 0.77."},
+        {"detail": "Fleiss' kappa: 0.57 across groups; 0.79 within Ph.D.; 0.77 within master's", "verdict": "supported", "words": "κ = 0.57 ... κ = 0.79 ... κ = 0.77"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F42",
+      "details": [
+        {"detail": "GPT-3 and T5 in their best configurations generated a dataset of 200,000 examples from arXiv, Wikipedia and student graduation theses", "verdict": "supported", "words": "We then generate a dataset composed of 200,000 examples from arXiv (20,966), Wikipedia (39,241), and student graduation theses (5,226) using the best configuration of both models."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F43",
+      "details": [
+        {"detail": "Of 105 human raters, 99 reported demographics", "verdict": "supported", "words": "Out of all 105 participants, 99 provided demographic information."},
+        {"detail": "Averaged 24 years of age, with no significant age difference between men and women (range: 18-41 years; two-sided t-test: p = 0.87)", "verdict": "supported", "words": "Participants were 24 years old on average (18 - 41). There was no significant difference in age between men and women with a two-sided T-Test (p=0.87)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {"detail": "Large language models can make automated plagiarism easier", "verdict": "partly", "words": "our results suggest that large language models may increase the number of automated plagiarism cases"},
+        {"detail": "By generating convincing paraphrases", "verdict": "supported", "words": "through convincing paraphrasing of original work."}
+      ],
+      "overall": "minor",
+      "fix": "Match the paper's wording more closely: 'Large language models may increase automated plagiarism cases by generating convincing paraphrases.'"
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {"detail": "Larger language models tend to produce better paraphrases than smaller ones", "verdict": "supported", "words": "We conclude that scaling models’ size positively influences their performance at the task of paraphrasing, which agrees with previous research (Kaplan et al., 2020)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {"detail": "Human raters do not reliably identify paraphrases from large autoregressive language models", "verdict": "supported", "words": "Our findings on human detection against autoregressive models corroborate with recent results (Clark et al., 2021), challenging the common choice of humans as the gold standard."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {"detail": "Commercial plagiarism checkers can be unreliable at detecting machine-paraphrased text", "verdict": "supported", "words": "Across experiments, PlagScan is not able to reliably identify machine-paraphrasing."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {"detail": "Language models can outperform human raters at detecting machine paraphrases even when their scores are low", "verdict": "supported", "words": "Even though the absolute results of GPT-3 and T5 are low, they can perform better than humans at the detection task."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "The study did not detail how human-written and machine-generated paraphrases differ", "verdict": "supported", "words": "we did not detail the similarities and differences between human- and machine-generated paraphrases."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "Language model detectors did not cite original sources, so their flags could only guide human review", "verdict": "supported", "words": "models can only be used as a support tool to identify sentences and paragraphs for more detailed deliberation."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "Automated plagiarism flags can wrongly accuse authors, so experts should make the final decision", "verdict": "supported", "words": "While the binary classification of machine-paraphrased examples in this study can indicate how automated detection solutions would point out potential plagiarism cases, a team of experts should make a final decision on such cases."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "The human evaluation recorded gender in only two categories, which may not represent all raters", "verdict": "supported", "words": "We adopted a binary classification in gender for our human evaluation, which we plan to improve in future work so it can be more inclusive."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "The automated detectors were not explicitly trained to identify paraphrases from large autoregressive models", "verdict": "supported", "words": "While detection results on large autoregressive paraphrasing seem low, models were not explicitly trained on the task and are predicted based on previous fine-tuning on other data (upper part) or not fine-tuning (lower part)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {"detail": "The authors assumed that PlagScan did not index the student theses in the test set", "verdict": "supported", "words": "As in (Wahle et al., 2022a), we assume PlagScan indexes Wikipedia and arXiv but not student theses used in the MPC."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {"detail": "The hardest detection set used student theses written by people who spoke English as a second language", "verdict": "supported", "words": "Student theses pose the most challenging scenario for both humans and neural approaches, as it contains challenging examples and is written by non-native English as a second language speakers."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V8",
+      "details": [
+        {"detail": "The benchmark covered only English text from arXiv, Wikipedia and student theses", "verdict": "supported", "words": "Over the scope of English, our approach could be applied to other languages and even generate paraphrases from one language to another using multilinugal models and data."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

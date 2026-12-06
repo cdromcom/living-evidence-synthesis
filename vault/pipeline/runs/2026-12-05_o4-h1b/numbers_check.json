@@ -1,0 +1,475 @@
+{
+ "checked_findings": 119,
+ "flagged": [
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "F20",
+   "pages": [
+    10,
+    15
+   ],
+   "numbers": [
+    "6",
+    "0.66",
+    "0.64",
+    "0.65",
+    "0.59"
+   ],
+   "not_on_cited_pages": [
+    "6"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Adding EDA augmented data (6 variations per single-label rare-item instance) to baseline PubMedBERT yielded 0.66 precision, 0.64 recall, 0.65 micro-F1, and 0.59 macro-F1 (not statistically significant",
+   "tokens": [
+    "6"
+   ],
+   "found": [
+    0.23730137034660842
+   ],
+   "control": [
+    0.2655623832013129
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/crops/F20.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2024-CONSORT-TM-Text-classification-/highlights/F20_s1_p15.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+   "id": "F17",
+   "pages": [
+    3,
+    4
+   ],
+   "numbers": [
+    "2011",
+    "108,713",
+    "80,896",
+    "6,000",
+    "500",
+    "100",
+    "200"
+   ],
+   "not_on_cited_pages": [
+    "108,713",
+    "80,896",
+    "200"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "108,713",
+    "6,000",
+    "80,896"
+   ],
+   "statement": "Searching PubMed Central (2011-2022) identified 108,713 RCT protocol candidates, of which 80,896 were excluded for lacking a ClinicalTrials.gov identifier; 6,000 citations (500 per year) were randomly",
+   "tokens": [
+    "108,713",
+    "80,896",
+    "200"
+   ],
+   "found": [
+    0.01023280681774364,
+    0.005668217560682375,
+    0.10540615538931515
+   ],
+   "control": [
+    0.013007752509800559,
+    0.01308217136148991,
+    0.04318958897483843
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/highlights/F17_s1_p3.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/highlights/F17_s2_p3.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "F1",
+   "pages": [
+    12,
+    15
+   ],
+   "numbers": [
+    "20",
+    "40",
+    "119",
+    "0.822",
+    "95%",
+    "0.794",
+    "0.847",
+    "0.852",
+    "95%",
+    "0.826",
+    "0.876",
+    "0.796",
+    "95%",
+    "0.76",
+    "0.829",
+    "2.35",
+    "1.45"
+   ],
+   "not_on_cited_pages": [
+    "40"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On the test split of 20 protocol-results pairs (40 articles) across 119 questions, the default GPT-5 pipeline with SPIRIT-CONSORT-TM snippet retrieval and hand-crafted chain-of-thought prompting achie",
+   "tokens": [
+    "40"
+   ],
+   "found": [
+    0.012787006929889171
+   ],
+   "control": [
+    0.013007761568036917
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F1.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/highlights/F1_merged_p12-15.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "F20",
+   "pages": [
+    21,
+    22
+   ],
+   "numbers": [
+    "6",
+    "3",
+    "80.2%",
+    "0.684",
+    "0.841"
+   ],
+   "not_on_cited_pages": [
+    "6",
+    "3"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In an exploratory analysis on 6 double-annotated test articles (3 pairs), the automated GPT-5 pipeline using SPIRIT-CONSORT-TM snippets achieved 80.2% agreement and a mean Gwet's AC1 of 0.684 with rec",
+   "tokens": [
+    "6",
+    "3"
+   ],
+   "found": [
+    0.07057971553228948,
+    0.36206181512461655
+   ],
+   "control": [
+    0.05683910327847437,
+    0.21898863038568608
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F20.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/highlights/F20_merged_p21-22.png"
+   ],
+   "result": [
+    "too short to check by image",
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "F21",
+   "pages": [
+    21,
+    22
+   ],
+   "numbers": [
+    "6",
+    "85.3%",
+    "0.763",
+    "0.841"
+   ],
+   "not_on_cited_pages": [
+    "6"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On the same 6 double-annotated test articles, providing expert-annotated sentences instead of automated snippets increased GPT-5 agreement with reconciled annotations to 85.3% and mean Gwet's AC1 to 0",
+   "tokens": [
+    "6"
+   ],
+   "found": [
+    null
+   ],
+   "control": [
+    null
+   ],
+   "images": [],
+   "result": [
+    "no screenshot"
+   ]
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "F27",
+   "pages": [
+    14,
+    15
+   ],
+   "numbers": [
+    "200",
+    "200",
+    "13%",
+    "87%",
+    "7",
+    "3.5%",
+    "96.5%",
+    "198",
+    "99%",
+    "194",
+    "97%"
+   ],
+   "not_on_cited_pages": [
+    "7"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Responses across the 200 articles were highly skewed: only participant inclusion criteria appeared in all 200 articles, early trial stopping applied to 13% of results publications (87% automatically c",
+   "tokens": [
+    "7"
+   ],
+   "found": [
+    0.1032458949026342
+   ],
+   "control": [
+    0.38095225008797573
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/crops/F27.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/highlights/F27_s1_p14.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve/highlights/F27_s2_p14.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "F5",
+   "pages": [
+    8
+   ],
+   "numbers": [
+    "10",
+    "12",
+    "68.5%",
+    "95%",
+    "64.4",
+    "72.3%",
+    "83.0%",
+    "95%",
+    "79.6",
+    "86.0%",
+    "5",
+    "80%",
+    "83.0%",
+    "3",
+    "81.3%",
+    "81.1%",
+    "80.9%",
+    "80.2%",
+    "97.0%",
+    "32.2%",
+    "96.0%",
+    "55.0%"
+   ],
+   "not_on_cited_pages": [
+    "12"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In validation on 10 rehabilitation systematic reviews across 12 LLMs, accuracy ranged from 68.5% (95% CI 64.4–72.3%) for GPT-4o to 83.0% (95% CI 79.6–86.0%) for Grok-4 Fast, with 5 models exceeding 80",
+   "tokens": [
+    "12"
+   ],
+   "found": [
+    0.1372884775415299
+   ],
+   "control": [
+    0.07939017727938745
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F5.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/highlights/F5_s1_p8.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/highlights/F5_s2_p8.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "F14",
+   "pages": [
+    8,
+    9
+   ],
+   "numbers": [
+    "10",
+    "3",
+    "27.0",
+    "207.8",
+    "4.5",
+    "12",
+    "31.8",
+    "42.8",
+    "53.7",
+    "56.1",
+    "2.5",
+    "76.4",
+    "3",
+    "113.0",
+    "117.8",
+    "4.1",
+    "122.4",
+    "140.4",
+    "185.4"
+   ],
+   "not_on_cited_pages": [
+    "12"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In the validation cohort (n=10 rehabilitation systematic reviews, Markdown input; Table 3), mean processing time per systematic review ranged from 27.0 s (Grok-4 Fast) to 207.8 s (Claude Sonnet 4.5) a",
+   "tokens": [
+    "12"
+   ],
+   "found": [
+    0.10650117014833559
+   ],
+   "control": [
+    0.04876033637979426
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F14.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/highlights/F14_merged_p8-9.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "F15",
+   "pages": [
+    8,
+    9
+   ],
+   "numbers": [
+    "10",
+    "3",
+    "0.002",
+    "0.562",
+    "4.1",
+    "12",
+    "0.003",
+    "0.005",
+    "0.027",
+    "0.043",
+    "2.5",
+    "0.045",
+    "3",
+    "0.054",
+    "0.111",
+    "0.159",
+    "4.5",
+    "0.163",
+    "0.181"
+   ],
+   "not_on_cited_pages": [
+    "12"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In the validation cohort (n=10 rehabilitation systematic reviews, Markdown input; Table 3), mean API cost per review ranged from $0.002 (GPT-OSS-120B) to $0.562 (Claude Opus 4.1) across all 12 LLMs (Q",
+   "tokens": [
+    "12"
+   ],
+   "found": [
+    0.0828360600786158
+   ],
+   "control": [
+    0.010590073052819013
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F15.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/highlights/F15_merged_p8-9.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "F18",
+   "pages": [
+    4
+   ],
+   "numbers": [
+    "108",
+    "264",
+    "238",
+    "295",
+    "282",
+    "253",
+    "4,674",
+    "3,920",
+    "5,801",
+    "4,239",
+    "5,100",
+    "2020",
+    "5",
+    "12",
+    "4",
+    "6",
+    "6",
+    "5",
+    "28",
+    "41",
+    "25",
+    "32",
+    "28",
+    "28"
+   ],
+   "not_on_cited_pages": [
+    "2020"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Across the 108 Creative Commons-licensed systematic reviews, abstracts had a median of 264 words (IQR 238–295; Suda 282, Tsuge 253) and main bodies 4,674 words (IQR 3,920–5,801; Suda 4,239, Tsuge 5,10",
+   "tokens": [
+    "2020"
+   ],
+   "found": [
+    0.024559954233624125
+   ],
+   "control": [
+    0.01605955412286307
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/crops/F18.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/highlights/F18_s1_p4.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Kataoka-et-al-2025-Large-language-models-for-aut/highlights/F18_s2_p4.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+> [!success] **Summary**
+> How closely do large language models match expert judgments about bias in real-world evidence reports, and how much faster can they complete the same task?
+>
+> The authors used a structured bias checklist to compare model ratings for published medication studies with ratings from independent reviewers whose disagreements a third reviewer resolved.
+>
+> Models finished faster than the reviewers, but agreement varied widely. Even the best model matched only about two-thirds of expert ratings, so the authors recommend using models to assist rather than replace experts.
+>
+> The benchmark used a small, handpicked set of reports and limited the text models could see. It did not test whether models gave sound explanations or produced the same ratings on repeat runs.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can large language models assess bias in published real-world evidence reports compared with expert reviewers?
+- [[Q-Q2]] How closely do models from different providers match expert judgments on a structured bias checklist?
+
+### 🔬 Methods
+- **Design.** A head-to-head benchmark compared large language model (LLM) ratings with expert ratings for published real-world evidence (RWE) reports.
+- **Tools.**
+  - APPRAISE, the Appraisal of Potential Bias in Real-World Evidence Studies, provided the checklist for judging bias in observational research.
+  - R Shiny automated text extraction, prompting, model calls, and response parsing.
+  - SAS was used for the statistical analysis.
+  - Claude-Haiku-4.5, Anthropic’s efficiency-oriented model (LLM Selection and Configuration, p. 1065).
+  - Claude-Opus-4.1, an Anthropic Opus model (Figure 1, p. 1067).
+  - Claude-Sonnet-4, an Anthropic Sonnet model (Figure 1, p. 1067).
+  - Claude-Sonnet-4.5, an Anthropic Sonnet model (Figure 1, p. 1067).
+  - Claude-Sonnet-4.6, an Anthropic Sonnet model (Figure 1, p. 1067).
+  - Claude-Opus-4.5, an Anthropic Opus model (Figure 1, p. 1067).
+  - Claude-Opus-4.6, an Anthropic Opus model (Figure 1, p. 1067).
+  - GPT-4 turbo, a general-purpose OpenAI model (LLM Selection and Configuration, p. 1065).
+  - GPT-4.1, an OpenAI GPT model (Figure 1, p. 1067).
+  - GPT-4.1 mini, a compact OpenAI model (LLM Selection and Configuration, p. 1065).
+  - GPT-4.1 nano, a compact OpenAI model (LLM Selection and Configuration, p. 1065).
+  - GPT-4o, a general-purpose OpenAI model (LLM Selection and Configuration, p. 1065).
+  - GPT-4o mini, a compact OpenAI model (LLM Selection and Configuration, p. 1065).
+  - GPT-5.1, an OpenAI flagship model (LLM Selection and Configuration, p. 1065).
+  - GPT-5.2, an OpenAI flagship model (LLM Selection and Configuration, p. 1065).
+  - GPT-5.4, an OpenAI flagship model (LLM Selection and Configuration, p. 1065).
+  - GPT-5.4-mini, a compact OpenAI model (LLM Selection and Configuration, p. 1065).
+  - GPT-5.4-nano, a compact OpenAI model (LLM Selection and Configuration, p. 1065).
+  - o3, an OpenAI reasoning model (LLM Selection and Configuration, p. 1065).
+  - o3-mini, an OpenAI reasoning model (LLM Selection and Configuration, p. 1065).
+  - o4-mini, an OpenAI reasoning model (LLM Selection and Configuration, p. 1065).
+  - Gemini-2.5-flash, a Google Flash model (Figure 1, p. 1067).
+  - Gemini-2.5-flash-lite, a lightweight Google model (LLM Selection and Configuration, p. 1065).
+  - Gemini-2.5-pro, a Google Pro model (Figure 1, p. 1067).
+  - Gemini-3-flash-preview, a Google Flash preview (Figure 1, p. 1067).
+  - Gemini-3.1-flashlite-preview, a lightweight Google preview (Figure 1, p. 1067).
+  - Gemini-3.1-pro-preview, a Google Pro preview (Figure 1, p. 1067).
+  - GROK-3 mini-beta, an xAI mini beta model (Figure 1, p. 1067).
+  - GROK-3-beta, an xAI beta model (Figure 1, p. 1067).
+  - GROK-4, an xAI Grok model (Figure 1, p. 1067).
+  - GROK-4.1 FNR, an xAI configuration (Figure 1, p. 1067).
+  - GROK-4.1 FR, an xAI configuration (Figure 1, p. 1067).
+  - GROK-4.2 FNR, an xAI configuration (Figure 1, p. 1067).
+  - GROK-4.2 FR, an xAI configuration (Figure 1, p. 1067).
+  - GROK-code-fast 1, an xAI Grok variant (Figure 1, p. 1067).
+  - Llama-3.1-8B, a Meta Llama model (Figure 1, p. 1067).
+  - Llama-3.3-70B, a Meta Llama model (Figure 1, p. 1067).
+  - Llama-4 Scout, a Meta Llama model (Figure 1, p. 1067).
+  - Deepseek-chat, DeepSeek’s conversational model.
+  - Deepseek-reasoner, DeepSeek’s reasoning model.
+- **Sample.** The authors did not report the initial pool or exclusions. They selected 10 published reports to vary study design, data source, sample size, and how the studies handled confounding (Selection of Real-World Evidence Studies, p. 1064).
+- **Procedure.**
+  1. Have two reviewers trained in pharmacoepidemiology independently rate each report with APPRAISE (Human Reference Standard, p. 1064).
+  2. Have a third reviewer resolve disagreements to establish the reference ratings (Human Reference Standard, p. 1064).
+  3. Give each model a system prompt asking it to base its judgments on the report.
+  4. Ask each model to choose an allowed answer and cite supporting study details for each of 28 items (Assessment Procedure, p. 1065).
+  5. Supply the first 50,000 characters in standard mode or relevant retrieved passages in retrieval mode (Table A1, pp. 1076–1078).
+  6. Show the model the guidance for its chosen response before it finalizes the rating.
+  7. Compare the final ratings with the adjudicated labels and record how long each appraisal takes.
+
+**Table 1, p. 1064.** Study designs, data sources, and sample sizes for selected rows.
+
+| Article number | Study design | Dataset used | Sample size |
+| --- | --- | --- | --- |
+| 1 | Retrospective cohort | Optum Clinformatics Data Mart | 87,751 |
+| 2 | Retrospective cohort (target trial emulation) | Medicare fee-for-service | 14,295 |
+| 3 | Retrospective cohort | Danish national registry | 2,025,691 |
+| 5 | Retrospective medical record review | UT Electronic Medical Records | 104 |
+| 10 | Retrospective cohort (target trial emulation) | Sweden National Registries | 148,581 |
+
+### 📊 Findings
+- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per model (Outcomes and Statistical Analysis, p. 1065). Claude-Sonnet-4.6 led at 66.1%, ahead of o3 at 65.4% and Gemini-3.1-pro-preview at 65.0%; GPT-4o mini scored lowest at 12.9% (Figure 1, p. 1067). Median APPRAISE accuracy against the expert ratings was 52.0% (Figure 4, p. 1070).
+- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded the descriptive items and scored APPRAISE items 3–28 (Outcomes and Statistical Analysis, pp. 1065–1066). Against expert APPRAISE ratings, o3 led at 66.9%, ahead of GROK-4 at 65.5% and Gemini-3.1-pro-preview at 65.4% (Classification Performance, p. 1066). Claude-Sonnet-4.6 scored 63.3%, while GPT-4o mini scored lowest at 30.9% against those ratings (Classification Performance, p. 1066).
+- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds the items experts assigned to that category. Gemini-3.1-pro-preview led on APPRAISE precision at 68.1%, versus a model median of 52.5% against expert ratings (Figure 1, p. 1067; Figure 3, p. 1069). GROK-4’s leading APPRAISE recall is not yet confirmed by a human: the figure gives 61.3%, while the text gives a maximum of 61.4% (Figure 1, p. 1067; Classification Performance, p. 1066).
+- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-4.5 (Figure 1, p. 1067). Their macro F1 scores were 63.3% and 33.4%, respectively (Figure 1, p. 1067). The full provider ranking is not yet confirmed by a human.
+- [[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GPT-4o mini (Figure 1, p. 1067). The full provider ranking is not yet confirmed by a human.
+- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% and 42.2% for Gemini-2.5-flash-lite (Figure 1, p. 1067). The full provider comparison is not yet confirmed by a human.
+- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and 31.0% for GROK-4.2 FNR (Figure 1, p. 1067). The full provider ranking is not yet confirmed by a human.
+- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figure 1, p. 1067). Llama-3.1-8B had the higher macro F1, at 55.8% versus 54.9% against the same ratings (Figure 1, p. 1067).
+- **Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings (Figure 1, p. 1067). Their macro F1 scores against those ratings were 51.4% and 47.7%, respectively (Figure 1, p. 1067).
+- [[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (Assessment Times, p. 1066). The median across models was 5.0 minutes (Figure 4, p. 1070). The study did not measure how long experts would take to check or correct model ratings.
+- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (Assessment Times, p. 1066). Models in the fastest group averaged 0.80 to 1.57 minutes (Assessment Times, p. 1066).
+- **Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for chance agreement (Additional Analysis, p. 1066). The reported 95% confidence interval was 0.60 to 0.74 (Additional Analysis, p. 1066).
+- **Secondary: The best closed model scored higher.** Against expert APPRAISE ratings, the leading closed model reached 66.1% accuracy, versus 55.7% for the leading open model (Figure 1, p. 1067; Figure 2, p. 1068). The comparison of how those benchmarks changed over release dates is not yet confirmed by a human.
+- **Secondary: Some scores varied by bias domain.** The authors described performance as broadly consistent across domains, but the full domain comparison is not yet confirmed by a human. Against expert APPRAISE ratings, Claude-Sonnet-4.5 scored 69.29% accuracy on study design bias versus 38.75% on confounding bias (Table C1, p. 1091).
+- **Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093). Claude-Sonnet-4.6 ranged from 46.43% to 82.14% against the same ratings, despite the authors describing performance across reports as consistent (Table C2, p. 1093; Additional Analysis, p. 1066).
+- **Tertiary: The test reports differed in scale.** The selected reports ranged from a medical record review with 104 participants to a registry cohort with 2,025,691 participants (Table 1, p. 1064). These figures describe the underlying research populations, not the number of independent reports used to benchmark the models.
+
+### 💡 Claim supported
+- [[C-C1a]] Agreement with expert bias judgments varied widely by model. The results do not support treating models as interchangeable.
+- [[C-C2]] Even the best-performing model disagreed with experts on a substantial share of the structured bias ratings.
+- [[C-C3]] The model with the best balance of precision and recall did not have the highest overall accuracy. The choice of metric changes which model leads.
+- [[C-C4b]] The authors suggest higher-capacity reasoning models for detailed appraisal. The benchmark compared finished systems, so it cannot isolate the effect of reasoning capacity.
+- [[C-C5]] The authors recommend using models to assist rather than replace experts. The benchmark shows faster draft ratings, not that a combined workflow saves time without sacrificing quality.
+
+### 🚧 Caveats
+- [[V-V1]] **Small, selected sample.** Performance may differ on a broader set of observational research reports. "the sample may not fully capture the breadth of variability observed across all pharmacoepidemiology studies." (p. 1072)
+- [[V-V2]] **Judgment-based reference.** A mismatch with the adjudicated rating is not necessarily an objectively wrong answer. "human assessments are inherently subject to variability." is the authors’ point: "Second, although human adjudication served as the reference standard, human assessments are inherently subject to variability." (p. 1072)
+- [[V-V3]] **Limited report text.** Models may have missed relevant methods in longer reports. "relevant methodological details appearing beyond this threshold were inaccessible to the model during assessment" (p. 1072)
+- [[V-V4]] **Model versions change.** These rankings apply to the versions tested. "Developers update models continuously, and performance characteristics may differ in subsequent versions." (p. 1072)
+- [[V-V5]] **Explanations were not checked.** A model could match the expert rating without giving a sound reason. "the study evaluated ﬁnal item-level classiﬁcation agreement but did not assess the validity or coherence of the model’s stated reasoning." (p. 1072)
+- [[V-V6]] **Repeatability is unknown.** The benchmark did not establish whether the same model would give the same rating again. "classiﬁcation responses may vary across repeated runs using identical prompts, and the reproducibility of assessments was not evaluated." (p. 1072)
+- [[V-V7]] **All mismatches counted equally.** An uncertain answer received the same penalty as an answer that directly opposed the expert rating. "All misclassiﬁcations were treated equally regardless of degree of discordance." (p. 1072)
+- [[V-V8]] **Prompt effects were not isolated.** The paper describes both standard and retrieval modes but does not report separate quantitative results for them. "prompt ablation or sensitivity analyses varying the prompting architecture were not conducted." (p. 1072)

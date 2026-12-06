@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 3,
+  "tested": 0,
+  "matches": 0,
+  "flagged": [],
+  "no_crop": [
+   "Figure 1",
+   "Table 1",
+   "Table 2"
+  ]
+ }
+}

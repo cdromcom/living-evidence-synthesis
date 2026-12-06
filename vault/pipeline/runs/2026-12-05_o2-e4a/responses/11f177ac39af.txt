@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Table 1's test-set size of 91 and the Table 2 header defining 'Yes' as inclusion of NEI labels.",
+      "reason": "Both quoted spans are visible, the zero-shot GPT-4 row shows 80.1 and 79.1, and the highlighted text identifies zero-shot GPT-4 as the best-performing setting on SCitance."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 80 non-test article pairs used to determine the baseline, the 119 questions, and the table headers specifying the metric labels and 95% confidence level.",
+      "reason": "Both quoted spans are fully visible, the majority-class row matches all three scores and interval bounds and reports negligible time, and the text confirms that both models outperform the baseline on all evaluation metrics."
+    }
+  ]
+}

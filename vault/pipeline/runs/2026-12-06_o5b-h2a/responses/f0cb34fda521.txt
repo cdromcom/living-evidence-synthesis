@@ -1,0 +1,117 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and agreed with both human raters most on Q8 and Q9 (100%; Q6: 92.3%; Q1, Q10 and Q12: 84.6%).",
+      "quote": "Perfect agreement (100%) was observed for Q8 (“Were outcomes measured in the same way for treatment groups?”) and Q9 (“Were outcomes measured reliably?”).",
+      "page": "3"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and agreed with both human raters least on Q13, Q7 and Q3 (38.5%, 46.2% and 53.8%, respectively).",
+      "quote": "In contrast, the lowest levels of agreement were observed for Q13 (trial design adequacy; 38.5%), Q7 (blinding of outcome assessors; 46.2%), and Q3 (baseline comparability; 53.8%).",
+      "page": "3"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and differed from the expert (mean deviation: 17.77%; Q8, Q9 and Q11: 0%; Q2, Q3, Q7 and Q13: 38.5%).",
+      "quote": "Overall, the mean deviation between CGPT and R1 was 17.8%.",
+      "page": "4"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and differed from the expert (mean deviation: 17.18%; Q8, Q9, Q11 and Q12: 0%; Q2, Q3 and Q7: 38.5%).",
+      "quote": "The mean deviation between DS and R1 was 17.2%.",
+      "page": "4"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and agreed with each other on most ratings (91.12% overall; six domains: 100%; Q4: 61.54%).",
+      "quote": "When comparing the 2 AI systems directly, CGPT and DS agreed on 91.1% of ratings overall.",
+      "page": "4"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 and DeepSeek-R1 gave 169 JBI ratings of orthopedic trials and lined up more closely with each other than either did with either human reviewer (Kendall's tau: 0.787 vs. 0.612-0.706; human pair: 0.792).",
+      "quote": "The highest agreement was observed between CGPT and DS (τ = 0.787), followed by DS and R2 (τ = 0.706), DS and R1 (τ = 0.684), CGPT and R2 (τ = 0.627), and CGPT and R1 (τ = 0.612).",
+      "page": "4"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 and DeepSeek-R1 gave 169 JBI ratings of orthopedic trials, and their ratings correlated more strongly with each other than any pair involving a human reviewer (Pearson's r: 0.91 vs. 0.64-0.76 for mixed pairs and 0.89 for humans).",
+      "quote": "0.91 0.67 0.64 0.76 0.68 0.89",
+      "page": "5"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "ChatGPT-4 and DeepSeek-R1 appraised orthopedic trials with the JBI checklist and reversed the expert's yes or no judgments more often than the novice did across 169 ratings (8.9% and 7.7% vs. 2.4%).",
+      "quote": "In contrast, CGPT exhibited 15 “binary flips” (8.9%) and DS 13 (7.7%) relative to R1 (Table 6).",
+      "page": "5"
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F1", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F1", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F1", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F2", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F2", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F2", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F2", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F3", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F3", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F3", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F4", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F4", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F4", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F4", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F6", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F6", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F6", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F8", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F8", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F8", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F8", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F9", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F9", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F9", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F9", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F10", "link": "Q-Q1", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F10", "link": "Q-Q2", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F10", "link": "Q-Q3", "reason": "No question text was supplied, and evidence cannot link directly to a question."},
+    {"node": "E-F10", "link": "Q-Q4", "reason": "No question text was supplied, and evidence cannot link directly to a question."}
+  ]
+}

@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "SCIFACT-OPEN: Towards open-domain scientific claim verification",
+      "quote_end": "SCIFACT-OPEN: Towards open-domain scientific claim verification",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "This gives rise to the question of the scalability",
+      "quote_end": "corpora containing hundreds of thousands of documents.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "The task of scientific claim verification (Wadden",
+      "quote_end": "relative to a corpus of research literature.",
+      "locator": "Section 1 Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Our goal is to construct a test collection which",
+      "quote_end": "a large corpus of scientific literature.",
+      "locator": "Section 3 The SCIFACT-OPEN dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "For our corpus, we filter the S2ORC dataset (Lo",
+      "quote_end": "include the 5K abstracts from SCIFACT-ORIG.",
+      "locator": "Section 3 The SCIFACT-OPEN dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Table 2a provides an overview of the claims, corpus,",
+      "quote_end": "which were judged to be ECAPs (i.e. to contain evidence).",
+      "locator": "Section 3.2 Dataset statistics, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "We use 2019-09-28 release of the the S2ORC corpus",
+      "quote_end": "(Lo et al., 2020) as our source of abstracts.",
+      "locator": "Appendix A.1 Corpus",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "We filter for documents whose mag_field_of_study",
+      "quote_end": "related to other articles found in the literature.",
+      "locator": "Appendix A.1 Corpus",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "As mentioned in §3, we removed 21 claims from",
+      "quote_end": "came from or the year the article was published.",
+      "locator": "Appendix A.2 Claims and evidence",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "The available systems were VERT5ERINI (Pradeep et al., 2021)",
+      "quote_end": "MULTIVERS (Wadden et al., 2022), formerly called LongChecker.",
+      "locator": "Appendix A.4 Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "For our models, we utilized all state-of-the-art models developed",
+      "quote_end": "code and checkpoints were available (to our knowledge).",
+      "locator": "Section 3.1 Pooling for evidence collection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "For each CAP, we compute the softmax scores associated",
+      "quote_end": "confidence that the CAP contains evidence.",
+      "locator": "Section 3.1 Pooling for evidence collection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "For each CAP, we compute the softmax scores associated",
+      "quote_end": "d top-ranked predictions to the annotation pool.",
+      "locator": "Section 3.1 Pooling for evidence collection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We set k = 50 for abstract retrieval.",
+      "quote_end": "dataset can be used for reliable model evaluation.",
+      "locator": "Section 3.1 Pooling for evidence collection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Models are evaluated on their precision, recall, and",
+      "quote_end": "in the dataset (or equivalently, in identifying ECAPs).",
+      "locator": "Section 2.1 Task definition",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Due to the wide variation in the precision and",
+      "quote_end": "area under the precision / recall curve.",
+      "locator": "Section 4 Model performance on SCIFACT-OPEN",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "To collect evidence from the SCIFACT-OPEN corpus, we",
+      "quote_end": "all un-annotated CAPs have y(c, a) = NEI.",
+      "locator": "Section 3.1 Pooling for evidence collection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "If it might contain evidence, the first annotator assigns",
+      "quote_end": "and collectively decide on a final label.",
+      "locator": "Appendix A.2 Claims and evidence",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "We evaluate all models from Table 1 on SCIFACT-OPEN.",
+      "quote_end": "assess the difficulty of our new test collection.",
+      "locator": "Section 4 Model performance on SCIFACT-OPEN",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "First, every CAP in the annotation pool is assigned",
+      "quote_end": "it is marked NEI and annotation stops.",
+      "locator": "Appendix A.2 Claims and evidence",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "Evidence annotations were performed by three professional annotators",
+      "quote_end": "undergraduate degrees in fields related to biology.",
+      "locator": "Appendix A.2 Claims and evidence",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Evidence annotations were performed by three professional annotators",
+      "quote_end": "undergraduate degrees in fields related to biology.",
+      "locator": "Appendix A.2 Claims and evidence",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "First, a small collection of candidate abstracts is retrieved",
+      "quote_end": "no relevant evidence (NEI) with respect to the claim.",
+      "locator": "Section 2.2 SCIFACT-ORIG",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "First, a small collection of candidate abstracts is retrieved",
+      "quote_end": "no relevant evidence (NEI) with respect to the claim.",
+      "locator": "Section 2.2 SCIFACT-ORIG",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "Given a claim c and a corpus of research",
+      "quote_end": "y(c, a) ∈ {SUPPORTS, REFUTES} for each evidence abstract.",
+      "locator": "Section 2.1 Task definition",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "For our models, we utilized all state-of-the-art models developed",
+      "quote_end": "code and checkpoints were available (to our knowledge).",
+      "locator": "Section 3.1 Pooling for evidence collection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "This research was supported by NSF IIS-2044660, ONR",
+      "quote_end": "a Sloan fellowship and gifts from AI2.",
+      "locator": "Acknowledgments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Our dataset is available at https://github.com/dwadden/scifact-open.",
+      "quote_end": "Our dataset is available at https://github.com/dwadden/scifact-open.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "As mentioned in §3.1, the total number of annotated",
+      "quote_end": "1000) due to overlap in system predictions.",
+      "locator": "Section 3.2 Dataset statistics, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 13,
+      "quote_start": "Table 7 shows these results quantitatively by examining the",
+      "quote_end": "vs. claims for which it discovered none.",
+      "locator": "Appendix B.1 Unequal allocation of evidence, Table 7",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "Fig. 8a shows the distribution of evidence amongst claims",
+      "quote_end": "SCIFACT-ORIG and evidence collected during pooling separately.",
+      "locator": "Appendix B.1 Unequal allocation of evidence, Figure 8",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Table 4a shows counts for different specificity relationships.",
+      "quote_end": "exhibit some form of specificity mismatch.",
+      "locator": "Section 3.3 Evidence phenomena in SCIFACT-OPEN, Table 4",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-applicable",
+      "page": 12,
+      "quote_start": "For pooled annotation collection, we used all models achieving",
+      "quote_end": "early summer 2021, when annotation collection began.",
+      "locator": "Appendix A.4 Models",
+      "confidence": "medium"
+    }
+  ]
+}
+```

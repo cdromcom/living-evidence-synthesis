@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "",
+      "reason": "The full quote is visible and confirms that OpenAI cost more than Claude (about $400 versus $160) and that the open-source experiments used about 40 total GPU hours on four A6000 GPUs with 48 GB each."
+    }
+  ]
+}

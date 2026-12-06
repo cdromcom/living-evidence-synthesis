@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The maximal-prompt column header, the ChatGPT-4 and Cochrane reviewer labels, and the labels identifying the statistic as weighted kappa and the interval as a 95% confidence interval are not visible.",
+      "reason": "The full highlighted row matches the quote, and its rightmost entry is 0.12 (-0.13, 0.36), a point estimate consistent with slight agreement even though the interval includes zero."
+    }
+  ]
+}

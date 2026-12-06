@@ -1,0 +1,16 @@
+```json
+{"adjudications": [
+  {"id": "F10", "verdict": "A", "fields": [
+    {"field": "numbers[5].value (BERT clarity SD)", "a": "1.29", "b": "unreadable", "correct": "1.29", "pdf_page": 7, "table_or_figure": "Table 5", "row": "BERT", "column": "Clarity", "span": "BERT 3.45 (±.1.29) 3.34 (±0.90) 3.73 (±1.22)"},
+    {"field": "numbers[4].value (BERT clarity mean)", "a": "3.45", "b": "3.45", "correct": "3.45", "pdf_page": 7, "table_or_figure": "Table 5", "row": "BERT", "column": "Clarity", "span": "BERT 3.45 (±.1.29) 3.34 (±0.90) 3.73 (±1.22)"}
+  ], "reason": "Table 5 prints the clarity SD as '±.1.29', a stray-period typo that can only mean 1.29, so reader B's 'unreadable' is not warranted. All other BERT values agree, and 3.73 is the highest coherence among the paraphrasing models (GPT-3 3.72, SpinnerChief 2.83)."},
+  {"id": "F37", "verdict": "A", "fields": [
+    {"field": "numbers[3].value (rejected assessments)", "a": "138", "b": "138", "correct": "138", "pdf_page": 4, "table_or_figure": "Text (Section 3.2)", "row": "", "column": "", "span": "Across experiments, 138 assessments (≈10%) were rejected and not included in the experiments."},
+    {"field": "numbers[1].value / numbers[2].value (evaluation counts)", "a": "1,250 and 1,340", "b": "not extracted", "correct": "1,250 and 1,340", "pdf_page": 4, "table_or_figure": "Text (Section 3.2)", "row": "", "column": "", "span": "For the first experiment, each participant evaluated five texts for five models resulting in 1,250 text evaluations. For the second experiment, each participant evaluated ten texts for three parameters, totaling 1,340 text evaluations."}
+  ], "reason": "All values both readers share (105, 50, 50, 5, >95%, >1,000, 138, ≈10%) match page 4. Reader A also correctly captured the 1,250 and 1,340 evaluation counts. The only difference is that B gives 'Not reported' for the locator, whereas these are text in Section 3.2."},
+  {"id": "F42", "verdict": "A", "fields": [
+    {"field": "numbers[0].value (total dataset size)", "a": "200,000", "b": "200000", "correct": "200,000", "pdf_page": 3, "table_or_figure": "Text (Section 3)", "row": "", "column": "", "span": "We then generate a dataset composed of 200,000 examples from arXiv (20,966), Wikipedia (39,241), and student graduation theses (5,226) using the best configuration of both models."},
+    {"field": "numbers[1..3].value (source counts)", "a": "20,966 / 39,241 / 5,226", "b": "20966 / 39241 / 5226", "correct": "20,966 / 39,241 / 5,226", "pdf_page": 3, "table_or_figure": "Text (Section 3)", "row": "", "column": "", "span": "from arXiv (20,966), Wikipedia (39,241), and student graduation theses (5,226)"}
+  ], "reason": "Both readers give the same numbers as the PDF, differing only in number formatting and in B's 'Not reported' locator. The three source counts sum to 65,433, not 200,000, which is an inconsistency in the paper itself and not a reader error."}
+]}
+```

@@ -1,0 +1,21 @@
+{"links": [
+{"i": 0, "verdict": "keep", "stance": "supports", "why": "Claim gives a partial positive answer: LLMs are accurate on simpler descriptive items."},
+{"i": 1, "verdict": "weak", "stance": "supports", "why": "CASP agreement range reaches 100% crude on some items, but it is not broken down by item simplicity."},
+{"i": 2, "verdict": "weak", "stance": "supports", "why": "JBI kappa reaches 0.83 on some items; the link to simple items is only implied."},
+{"i": 3, "verdict": "keep", "stance": "supports", "why": "Stating aims is a simple item, and crude agreement was 95.2%."},
+{"i": 4, "verdict": "keep", "stance": "supports", "why": "Ethics is a fairly descriptive item, with moderate kappa and 81% agreement."},
+{"i": 5, "verdict": "weak", "stance": "refutes", "why": "Ethical approval is a simple item, yet chance-corrected agreement was only limited (kappa 0.20)."},
+{"i": 6, "verdict": "remove", "stance": "supports", "why": "Whether conclusions follow from analysis is an interpretive item, not a simple one."},
+{"i": 7, "verdict": "weak", "stance": "supports", "why": "Yes counts match on ethics, but the model never gave a no rating; mixed alignment."},
+{"i": 8, "verdict": "keep", "stance": "supports", "why": "Kappa falls to none on some CASP items, showing sharp divergence."},
+{"i": 9, "verdict": "keep", "stance": "supports", "why": "Kappa falls to none and crude agreement to 4.8% on some JBI items."},
+{"i": 10, "verdict": "keep", "stance": "supports", "why": "Fit of design and analysis is interpretive, and agreement on it was low."},
+{"i": 11, "verdict": "weak", "stance": "supports", "why": "Says accuracy depends on the checklist; only an indirect answer to how accurate."},
+{"i": 12, "verdict": "keep", "stance": "supports", "why": "The same item scored kappa .83 on JBI vs .03 on CASP, so the checklist shapes agreement."},
+{"i": 13, "verdict": "keep", "stance": "supports", "why": "Participant voices scored .81 on JBI vs .05 on CASP, so the checklist matters."},
+{"i": 14, "verdict": "weak", "stance": "refutes", "why": "States LLMs are not reliable overall but does not name which aspects; a loose negative answer."},
+{"i": 15, "verdict": "weak", "stance": "supports", "why": "Recommends a tool-development path; only loosely about setting up a repeatable process."},
+{"i": 16, "verdict": "weak", "stance": "supports", "why": "Poor CASP agreement motivates new tools, but nothing is said about rapid reviews."},
+{"i": 17, "verdict": "weak", "stance": "supports", "why": "Variable JBI agreement motivates new tools; indirect support only."},
+{"i": 18, "verdict": "weak", "stance": "supports", "why": "Existing checklists failed even with full notes, which motivates AI-compatible tools."}
+]}

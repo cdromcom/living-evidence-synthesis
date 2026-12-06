@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F21",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop omits the column headers, including the well-studied group label, and the footnote explaining ARSJOINT's eval-only status.",
+      "reason": "All quoted rows and reported values match, and the three models with higher recall all have higher F1 than the two models tied at 22.5 recall, though the highest-recall model does not have the highest F1."
+    }
+  ]
+}

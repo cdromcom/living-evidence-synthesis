@@ -1,0 +1,1546 @@
+{
+ "run_id": "2026-12-05_o5-h1c-h2a",
+ "created_utc": "2026-12-06T04:40:14+00:00",
+ "status": "stopped",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 16.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 2.9546,
+ "question": "In benchmarking experiments, how accurately, consistently, quickly, and cost-effectively can large language models (LLMs), fine-tuned or pretrained language models from 2023 onward, and AI agents judge the quality, validity, or correctness of research outputs, including abstracts, preprints, manuscripts, published journal articles and conference papers, theses and dissertations, peer review reports, and citations, when their judgments are compared with human experts or another reference standard?",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "c99c18ba3f5436e2",
+   "llm_batch.py": "481c1578a1a61607",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "98f28ef9f108376a"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Ying-et-al-2026-An-automated-approach-to-improve": {
+   "sha256": "041e443edcfc7389a64d16342a3a4a98ec84993e4817c0b5e00b6c6e11f928fd",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 27,
+     "tokens_in": 87491,
+     "tokens_out": 51074,
+     "cost_usd": 0.6188
+    },
+    "spans": {
+     "status": "done",
+     "spans": 44,
+     "not_found": 21,
+     "flagged": 19
+    }
+   },
+   "supplements": [
+    {
+     "file": "Ying et al. - 2026 - Supplementary - 1.pdf",
+     "pages": 36
+    }
+   ],
+   "main_pages": 41,
+   "supplement_sha256": [
+    "3823ac0d1a63f3a7"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/2026-12-05_o5-h1c-h2a/Ying-et-al-2026-An-automated-approach-to-improve/combined.pdf",
+   "preflight": {
+    "pages": 77,
+    "chars_per_page": 1952,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "-40",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "-39",
+      "source": "offset"
+     },
+     {
+      "pdf": 3,
+      "printed": "-38",
+      "source": "offset"
+     },
+     {
+      "pdf": 4,
+      "printed": "-37",
+      "source": "offset"
+     },
+     {
+      "pdf": 5,
+      "printed": "-36",
+      "source": "offset"
+     },
+     {
+      "pdf": 6,
+      "printed": "-35",
+      "source": "offset"
+     },
+     {
+      "pdf": 7,
+      "printed": "50",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "-33",
+      "source": "offset"
+     },
+     {
+      "pdf": 9,
+      "printed": "-32",
+      "source": "offset"
+     },
+     {
+      "pdf": 10,
+      "printed": "-31",
+      "source": "offset"
+     },
+     {
+      "pdf": 11,
+      "printed": "-30",
+      "source": "offset"
+     },
+     {
+      "pdf": 12,
+      "printed": "-29",
+      "source": "offset"
+     },
+     {
+      "pdf": 13,
+      "printed": "-28",
+      "source": "offset"
+     },
+     {
+      "pdf": 14,
+      "printed": "-27",
+      "source": "offset"
+     },
+     {
+      "pdf": 15,
+      "printed": "-26",
+      "source": "offset"
+     },
+     {
+      "pdf": 16,
+      "printed": "-25",
+      "source": "offset"
+     },
+     {
+      "pdf": 17,
+      "printed": "-24",
+      "source": "offset"
+     },
+     {
+      "pdf": 18,
+      "printed": "-23",
+      "source": "offset"
+     },
+     {
+      "pdf": 19,
+      "printed": "-22",
+      "source": "offset"
+     },
+     {
+      "pdf": 20,
+      "printed": "-21",
+      "source": "offset"
+     },
+     {
+      "pdf": 21,
+      "printed": "-20",
+      "source": "offset"
+     },
+     {
+      "pdf": 22,
+      "printed": "-19",
+      "source": "offset"
+     },
+     {
+      "pdf": 23,
+      "printed": "-18",
+      "source": "offset"
+     },
+     {
+      "pdf": 24,
+      "printed": "-17",
+      "source": "offset"
+     },
+     {
+      "pdf": 25,
+      "printed": "-16",
+      "source": "offset"
+     },
+     {
+      "pdf": 26,
+      "printed": "-15",
+      "source": "offset"
+     },
+     {
+      "pdf": 27,
+      "printed": "-14",
+      "source": "offset"
+     },
+     {
+      "pdf": 28,
+      "printed": "-13",
+      "source": "offset"
+     },
+     {
+      "pdf": 29,
+      "printed": "-12",
+      "source": "offset"
+     },
+     {
+      "pdf": 30,
+      "printed": "-11",
+      "source": "offset"
+     },
+     {
+      "pdf": 31,
+      "printed": "-10",
+      "source": "offset"
+     },
+     {
+      "pdf": 32,
+      "printed": "-9",
+      "source": "offset"
+     },
+     {
+      "pdf": 33,
+      "printed": "-8",
+      "source": "offset"
+     },
+     {
+      "pdf": 34,
+      "printed": "-7",
+      "source": "offset"
+     },
+     {
+      "pdf": 35,
+      "printed": "-6",
+      "source": "offset"
+     },
+     {
+      "pdf": 36,
+      "printed": "-5",
+      "source": "offset"
+     },
+     {
+      "pdf": 37,
+      "printed": "-4",
+      "source": "offset"
+     },
+     {
+      "pdf": 38,
+      "printed": "43",
+      "source": "text"
+     },
+     {
+      "pdf": 39,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 40,
+      "printed": "-1",
+      "source": "offset"
+     },
+     {
+      "pdf": 41,
+      "printed": "0",
+      "source": "offset"
+     },
+     {
+      "pdf": 42,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 43,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 44,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 45,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 46,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 47,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 48,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 49,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 50,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 51,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 52,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 53,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 54,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 55,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 56,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 57,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 58,
+      "printed": "17",
+      "source": "text"
+     },
+     {
+      "pdf": 59,
+      "printed": "18",
+      "source": "text"
+     },
+     {
+      "pdf": 60,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 61,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 62,
+      "printed": "21",
+      "source": "text"
+     },
+     {
+      "pdf": 63,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 64,
+      "printed": "23",
+      "source": "text"
+     },
+     {
+      "pdf": 65,
+      "printed": "24",
+      "source": "text"
+     },
+     {
+      "pdf": 66,
+      "printed": "25",
+      "source": "text"
+     },
+     {
+      "pdf": 67,
+      "printed": "2017",
+      "source": "text"
+     },
+     {
+      "pdf": 68,
+      "printed": "27",
+      "source": "text"
+     },
+     {
+      "pdf": 69,
+      "printed": "28",
+      "source": "text"
+     },
+     {
+      "pdf": 70,
+      "printed": "29",
+      "source": "text"
+     },
+     {
+      "pdf": 71,
+      "printed": "30",
+      "source": "text"
+     },
+     {
+      "pdf": 72,
+      "printed": "31",
+      "source": "text"
+     },
+     {
+      "pdf": 73,
+      "printed": "32",
+      "source": "text"
+     },
+     {
+      "pdf": 74,
+      "printed": "33",
+      "source": "text"
+     },
+     {
+      "pdf": 75,
+      "printed": "34",
+      "source": "text"
+     },
+     {
+      "pdf": 76,
+      "printed": "35",
+      "source": "text"
+     },
+     {
+      "pdf": 77,
+      "printed": "36",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 3.31
+   },
+   "source_pdf": "Ying et al. - 2026 - An automated approach to improve clinical trial registration and to identify outcome changes on.pdf",
+   "quotes_not_found_other": 0,
+   "flagged": [
+    "F1",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F18",
+    "F2",
+    "F25",
+    "F26",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ],
+   "span_miss_rate": 0.477
+  },
+  "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia": {
+   "sha256": "5924a2f52dc8e21618c50d10c73ed9f67998e3aceefc9a01deb3c16c02a88936",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 22,
+     "tokens_in": 84462,
+     "tokens_out": 54680,
+     "cost_usd": 0.5368
+    }
+   },
+   "supplements": [
+    {
+     "file": "Adam et al. - 2026 - Supplementary - 2.pdf",
+     "pages": 8
+    },
+    {
+     "file": "Adam et al. - 2026 - Supplementary - 3.pdf",
+     "pages": 10
+    },
+    {
+     "file": "Adam et al. - 2026 - Supplementary - 4.pdf",
+     "pages": 8
+    },
+    {
+     "file": "Adam et al. - 2026 - Supplementary - 5.pdf",
+     "pages": 10
+    },
+    {
+     "file": "Adam et al. - 2026 - Supplementary - 6.pdf",
+     "pages": 8
+    },
+    {
+     "file": "Adam et al. - 2026 - Supplementary - 7.pdf",
+     "pages": 10
+    }
+   ],
+   "main_pages": 11,
+   "supplement_sha256": [
+    "0391325aab40ca6b",
+    "6dba002bad686300",
+    "0391325aab40ca6b",
+    "6dba002bad686300",
+    "0391325aab40ca6b",
+    "6dba002bad686300"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/2026-12-05_o5-h1c-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/combined.pdf",
+   "preflight": {
+    "pages": 65,
+    "chars_per_page": 2706,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 26,
+      "printed": "26",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 27,
+      "printed": "27",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 28,
+      "printed": "28",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 29,
+      "printed": "29",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 30,
+      "printed": "30",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 31,
+      "printed": "31",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 32,
+      "printed": "32",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 33,
+      "printed": "33",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 34,
+      "printed": "34",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 35,
+      "printed": "35",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 36,
+      "printed": "36",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 37,
+      "printed": "37",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 38,
+      "printed": "38",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 39,
+      "printed": "39",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 40,
+      "printed": "40",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 41,
+      "printed": "41",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 42,
+      "printed": "42",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 43,
+      "printed": "43",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 44,
+      "printed": "44",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 45,
+      "printed": "45",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 46,
+      "printed": "46",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 47,
+      "printed": "47",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 48,
+      "printed": "48",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 49,
+      "printed": "49",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 50,
+      "printed": "50",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 51,
+      "printed": "51",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 52,
+      "printed": "52",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 53,
+      "printed": "53",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 54,
+      "printed": "54",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 55,
+      "printed": "55",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 56,
+      "printed": "56",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 57,
+      "printed": "57",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 58,
+      "printed": "58",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 59,
+      "printed": "59",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 60,
+      "printed": "60",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 61,
+      "printed": "61",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 62,
+      "printed": "62",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 63,
+      "printed": "63",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 64,
+      "printed": "64",
+      "source": "pdf-position"
+     },
+     {
+      "pdf": 65,
+      "printed": "65",
+      "source": "pdf-position"
+     }
+    ],
+    "printed_page_source": "pdf-position",
+    "size_mb": 1.56
+   },
+   "source_pdf": "Adam et al. - 2026 - Large Language Model Risk of Bias Assessment for Studies in Environmental Health Proof-of-Concept.pdf"
+  },
+  "Cheng-et-al-2026-Head-to-head-evaluation-of-larg": {
+   "sha256": "5c5a529a29cc2ed0b6cba5f3133b0fee727da6f4097af8578f11b92bb7c3bc9e",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 16,
+     "tokens_in": 70808,
+     "tokens_out": 62165,
+     "cost_usd": 0.5724
+    }
+   },
+   "supplements": [
+    {
+     "file": "Cheng et al. - 2026 - Supplementary - 1.pdf",
+     "pages": 53
+    },
+    {
+     "file": "Cheng et al. - 2026 - Supplementary - 2.pdf",
+     "pages": 6
+    }
+   ],
+   "main_pages": 15,
+   "supplement_sha256": [
+    "041ba9225752f193",
+    "e4bf36e527de02e1"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/2026-12-05_o5-h1c-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/combined.pdf",
+   "preflight": {
+    "pages": 74,
+    "chars_per_page": 1254,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "offset"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "offset"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "offset"
+     },
+     {
+      "pdf": 19,
+      "printed": "19",
+      "source": "offset"
+     },
+     {
+      "pdf": 20,
+      "printed": "20",
+      "source": "offset"
+     },
+     {
+      "pdf": 21,
+      "printed": "21",
+      "source": "offset"
+     },
+     {
+      "pdf": 22,
+      "printed": "22",
+      "source": "offset"
+     },
+     {
+      "pdf": 23,
+      "printed": "23",
+      "source": "offset"
+     },
+     {
+      "pdf": 24,
+      "printed": "24",
+      "source": "offset"
+     },
+     {
+      "pdf": 25,
+      "printed": "25",
+      "source": "offset"
+     },
+     {
+      "pdf": 26,
+      "printed": "26",
+      "source": "offset"
+     },
+     {
+      "pdf": 27,
+      "printed": "27",
+      "source": "offset"
+     },
+     {
+      "pdf": 28,
+      "printed": "28",
+      "source": "offset"
+     },
+     {
+      "pdf": 29,
+      "printed": "29",
+      "source": "offset"
+     },
+     {
+      "pdf": 30,
+      "printed": "30",
+      "source": "offset"
+     },
+     {
+      "pdf": 31,
+      "printed": "31",
+      "source": "offset"
+     },
+     {
+      "pdf": 32,
+      "printed": "32",
+      "source": "offset"
+     },
+     {
+      "pdf": 33,
+      "printed": "33",
+      "source": "offset"
+     },
+     {
+      "pdf": 34,
+      "printed": "34",
+      "source": "offset"
+     },
+     {
+      "pdf": 35,
+      "printed": "35",
+      "source": "offset"
+     },
+     {
+      "pdf": 36,
+      "printed": "36",
+      "source": "offset"
+     },
+     {
+      "pdf": 37,
+      "printed": "37",
+      "source": "offset"
+     },
+     {
+      "pdf": 38,
+      "printed": "38",
+      "source": "offset"
+     },
+     {
+      "pdf": 39,
+      "printed": "39",
+      "source": "offset"
+     },
+     {
+      "pdf": 40,
+      "printed": "40",
+      "source": "offset"
+     },
+     {
+      "pdf": 41,
+      "printed": "41",
+      "source": "offset"
+     },
+     {
+      "pdf": 42,
+      "printed": "42",
+      "source": "offset"
+     },
+     {
+      "pdf": 43,
+      "printed": "43",
+      "source": "offset"
+     },
+     {
+      "pdf": 44,
+      "printed": "44",
+      "source": "offset"
+     },
+     {
+      "pdf": 45,
+      "printed": "45",
+      "source": "offset"
+     },
+     {
+      "pdf": 46,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 47,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 48,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 49,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 50,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 51,
+      "printed": "51",
+      "source": "offset"
+     },
+     {
+      "pdf": 52,
+      "printed": "52",
+      "source": "offset"
+     },
+     {
+      "pdf": 53,
+      "printed": "53",
+      "source": "offset"
+     },
+     {
+      "pdf": 54,
+      "printed": "54",
+      "source": "offset"
+     },
+     {
+      "pdf": 55,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 56,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 57,
+      "printed": "40",
+      "source": "text"
+     },
+     {
+      "pdf": 58,
+      "printed": "58",
+      "source": "offset"
+     },
+     {
+      "pdf": 59,
+      "printed": "59",
+      "source": "offset"
+     },
+     {
+      "pdf": 60,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 61,
+      "printed": "25",
+      "source": "text"
+     },
+     {
+      "pdf": 62,
+      "printed": "38",
+      "source": "text"
+     },
+     {
+      "pdf": 63,
+      "printed": "51",
+      "source": "text"
+     },
+     {
+      "pdf": 64,
+      "printed": "64",
+      "source": "offset"
+     },
+     {
+      "pdf": 65,
+      "printed": "65",
+      "source": "offset"
+     },
+     {
+      "pdf": 66,
+      "printed": "66",
+      "source": "offset"
+     },
+     {
+      "pdf": 67,
+      "printed": "67",
+      "source": "offset"
+     },
+     {
+      "pdf": 68,
+      "printed": "68",
+      "source": "offset"
+     },
+     {
+      "pdf": 69,
+      "printed": "69",
+      "source": "offset"
+     },
+     {
+      "pdf": 70,
+      "printed": "70",
+      "source": "offset"
+     },
+     {
+      "pdf": 71,
+      "printed": "71",
+      "source": "offset"
+     },
+     {
+      "pdf": 72,
+      "printed": "72",
+      "source": "offset"
+     },
+     {
+      "pdf": 73,
+      "printed": "73",
+      "source": "offset"
+     },
+     {
+      "pdf": 74,
+      "printed": "74",
+      "source": "offset"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 3.76
+   },
+   "source_pdf": "Cheng et al. - 2026 - Head-to-head evaluation of large language models for automated risk of bias assessment in.pdf"
+  },
+  "Forero-et-al-2025-Automated-analyses-of-risk-of-": {
+   "sha256": "ed5c9df769ba17a499d115ecbc089bd8d57feb497f7212435e1c6f4273f3dfcf",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 19,
+     "tokens_in": 15998,
+     "tokens_out": 38109,
+     "cost_usd": 0.3098
+    }
+   },
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H2-risk-of-bias-and-appraisal/Forero et al. - 2025 - Automated analyses of risk of bias and critical appraisal of systematic reviews (ROBIS and AMSTAR.pdf",
+   "preflight": {
+    "pages": 6,
+    "chars_per_page": 5389,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1471",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "1472",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "1473",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "1474",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "1475",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "1476",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 1.25
+   },
+   "source_pdf": "Forero et al. - 2025 - Automated analyses of risk of bias and critical appraisal of systematic reviews (ROBIS and AMSTAR.pdf"
+  },
+  "Lettner-et-al-2026-A-new-peer-reviewer-Comparing": {
+   "sha256": "d9dcf9b092fa45901c166db8bc1bb05b26a5d15fb5ba69afc2d33f7ded51c86f",
+   "stages": {
+    "picost": {
+     "status": "done",
+     "findings": 11,
+     "tokens_in": 28399,
+     "tokens_out": 47986,
+     "cost_usd": 0.4025
+    }
+   },
+   "supplements": [
+    {
+     "file": "Lettner et al. - 2026 - Supplementary - 2.pdf",
+     "pages": 5
+    }
+   ],
+   "main_pages": 9,
+   "supplement_sha256": [
+    "baf03053b81ef07e"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/2026-12-05_o5-h1c-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/combined.pdf",
+   "preflight": {
+    "pages": 14,
+    "chars_per_page": 3437,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1445",
+      "source": "offset"
+     },
+     {
+      "pdf": 2,
+      "printed": "1446",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "1447",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "1448",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "1450",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "1451",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "1452",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "1453",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "0",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "0",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": "1458",
+      "source": "offset"
+     }
+    ],
+    "printed_page_source": "offset",
+    "size_mb": 0.27
+   },
+   "source_pdf": "Lettner et al. - 2026 - A new peer reviewer Comparing AI with human performance in randomized controlled trial risk-of-bias.pdf"
+  }
+ },
+ "stage_log": {
+  "picost": {
+   "model": "gemini-4-neon",
+   "mode": "batch",
+   "requests": 5,
+   "est_expected_usd": 2.47,
+   "est_worst_usd": 2.958,
+   "started": "2026-12-06T04:40:14+00:00",
+   "job": {
+    "provider": "google",
+    "model": "gemini-4-neon",
+    "ids": {
+     "Ying-et-al-2026-An-automated-approach-to-improve__picost": "Ying-et-al-2026-An-automated-approach-to-improve__picost",
+     "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia__picost": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia__picost",
+     "Cheng-et-al-2026-Head-to-head-evaluation-of-larg__picost": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg__picost",
+     "Forero-et-al-2025-Automated-analyses-of-risk-of-__picost": "Forero-et-al-2025-Automated-analyses-of-risk-of-__picost",
+     "Lettner-et-al-2026-A-new-peer-reviewer-Comparing__picost": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing__picost"
+    },
+    "submitted": 1796532014.1242518,
+    "n": 5,
+    "id": "batches/020mvouw8dy7ry8tw22r3z8r7qhshasj00ry"
+   },
+   "cutoff_retried": 1,
+   "status": "done",
+   "actual_usd": 2.4403,
+   "ended": "2026-12-06T05:02:26+00:00",
+   "failed": 0,
+   "needs_jp": 0
+  },
+  "picost_cut1": {
+   "requests": 1,
+   "est_worst_usd": 0.654,
+   "mode": "batch",
+   "started": "2026-12-06T04:51:31",
+   "jobs": {
+    "gemini-4-neon": {
+     "provider": "google",
+     "model": "gemini-4-neon",
+     "ids": {
+      "Ying-et-al-2026-An-automated-approach-to-improve__picost": "Ying-et-al-2026-An-automated-approach-to-improve__picost"
+     },
+     "submitted": 1796532691.658257,
+     "n": 1,
+     "id": "batches/btwx832ijvuv07d33pquxbpx5bxfu92h9o2m"
+    }
+   },
+   "status": "done",
+   "actual_usd": 0.5143,
+   "ended": "2026-12-06T05:02:26",
+   "cache_read_tokens": 0,
+   "cache_write_tokens": 0,
+   "prompt_caching": true
+  }
+ },
+ "events": [
+  {
+   "t": "2026-12-06T04:40:14+00:00",
+   "msg": "stage picost: 5 request(s) to gemini-4-neon (batch); expected $2.47, worst case $2.96; spent so far $0.00 of $16.00"
+  },
+  {
+   "t": "2026-12-06T04:41:36+00:00",
+   "msg": "stage picost: batch job batches/020mvouw8dy7ry8tw22r3z8r7qhshasj00ry submitted"
+  },
+  {
+   "t": "2026-12-06T04:51:31+00:00",
+   "msg": "stage picost: 1 request(s) ended cut off by the output limit (Ying-et-al-2026-An-automated-approach-to-improve__picost); retrying at medium effort (batch mode), then in standard mode"
+  },
+  {
+   "t": "2026-12-06T04:51:31+00:00",
+   "msg": "stage picost_cut1: 1 request(s), batch; worst case $0.65; spent so far $0.00 of $16.00"
+  },
+  {
+   "t": "2026-12-06T05:02:25+00:00",
+   "msg": "stage picost: 1 request(s) ended cut off by the output limit (Ying-et-al-2026-An-automated-approach-to-improve__picost); retrying at medium effort (batch mode), then in standard mode"
+  },
+  {
+   "t": "2026-12-06T05:02:26+00:00",
+   "msg": "stage picost_cut1: done, actual $0.514 (worst case $0.65); total spent $0.51 of $16.00"
+  },
+  {
+   "t": "2026-12-06T05:02:26+00:00",
+   "msg": "stage picost: done, actual $2.440 (expected $2.470); total spent $2.95 of $16.00"
+  },
+  {
+   "t": "2026-12-06T05:02:31+00:00",
+   "msg": "[Ying-et-al-2026-An-automated-approach-to-improve] spans: 44 checked, 21 not found, 19 of 27 findings flagged"
+  },
+  {
+   "t": "2026-12-06T05:02:31+00:00",
+   "msg": "STOPPED: Ying-et-al-2026-An-automated-approach-to-improve: 21 of 44 spans not found in the PDF (over 25%): the extraction is unreliable"
+  }
+ ],
+ "cutoff_retries": [
+  {
+   "stage": "picost",
+   "id": "Ying-et-al-2026-An-automated-approach-to-improve__picost",
+   "rung": 1,
+   "mode": "batch",
+   "effort": "medium",
+   "max_tokens": 65000,
+   "result": "done"
+  }
+ ],
+ "stop_reason": "Ying-et-al-2026-An-automated-approach-to-improve: 21 of 44 spans not found in the PDF (over 25%): the extraction is unreliable"
+}

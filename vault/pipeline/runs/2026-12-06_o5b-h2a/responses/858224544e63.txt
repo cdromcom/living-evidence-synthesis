@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 56-RCT sample size, the chain-of-thought prompt optimization, the mapping of LLM-1 and LLM-2 to DeepSeek-R1 and ChatGPT-5, and the table column headers.",
+      "reason": "Both quoted spans are visible, all seven metrics and the accuracy confidence interval match the Overall row, and the text reports higher post-hoc accuracy for LLM-2 than for LLM-1 (89.3% vs. 86.8%)."
+    }
+  ]
+}

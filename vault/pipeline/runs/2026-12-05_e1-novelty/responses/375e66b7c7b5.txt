@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F3",
+  "numbers": [
+    {
+      "number": "500",
+      "found_in": "numbers_list",
+      "where": "Evaluation set size on printed page 9 (also in finding statement and P)"
+    },
+    {
+      "number": "0.2268",
+      "found_in": "span",
+      "where": "Table 2, F1 Score for GPT-OSS-20B on printed page 11 (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.53",
+      "found_in": "span",
+      "where": "Table 2, Accuracy for GPT-OSS-20B on printed page 11 (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison to Novelty Reviewer, which is not mentioned in the finding, span, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-OSS-20B rated novelty in 500 ICLR and NeurIPS machine learning research reports, evaluated against reviewer consensus (F1 score = 0.2268; accuracy = 0.53).",
+  "changes": [
+    {
+      "old": "matching reviewer consensus less closely than Novelty Reviewer",
+      "new": "evaluated against reviewer consensus",
+      "reason": "Remove unsupported comparison to Novelty Reviewer"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer because no comparator model appears in the provided finding, span, or screenshot."
+}
+```

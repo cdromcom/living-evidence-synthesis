@@ -1,0 +1,424 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {"detail": "ChatGPT o3 appraised 100 medical trials from Cochrane reviews with RoB 1", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, ChatGPT o3"},
+        {"detail": "Cohen's kappa = 0.36, 95% CI 0.18-0.54 with human reviewers", "verdict": "supported", "words": "ChatGPT o3 0.36 (0.18–0.54)"},
+        {"detail": "Gwet's AC2 = 0.53, 95% CI 0.37-0.69", "verdict": "supported", "words": "0.53 (0.37–0.69)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {"detail": "Google Gemini Flash 2.0 appraised 100 medical trials from Cochrane reviews with RoB 1", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, Google Gemini Flash 2.0"},
+        {"detail": "Cohen's kappa = 0.27, 95% CI 0.07-0.46 with human reviewers", "verdict": "supported", "words": "Google Gemini Flash 2.0 0.27 (0.07–0.46)"},
+        {"detail": "Gwet's AC2 = 0.52, 95% CI 0.31-0.73", "verdict": "supported", "words": "0.52 (0.31–0.73)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {"detail": "DeepSeek v3 appraised 100 medical trials from Cochrane reviews with RoB 1 and had the highest agreement among the models", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, DeepSeek v3 achieved the highest interobserver agreement among the four models"},
+        {"detail": "Cohen's kappa = 0.39, 95% CI 0.20-0.59", "verdict": "supported", "words": "DeepSeek v3 0.39 (0.20–0.59)"},
+        {"detail": "Gwet's AC2 = 0.55, 95% CI 0.35-0.74", "verdict": "supported", "words": "0.55 (0.35–0.74)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {"detail": "Grok 3 appraised 100 medical trials from Cochrane reviews with RoB 1", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, Grok 3"},
+        {"detail": "Cohen's kappa = 0.28, 95% CI 0.10-0.46 with human reviewers", "verdict": "supported", "words": "Grok 3 0.28 (0.10–0.46)"},
+        {"detail": "Gwet's AC2 = 0.51, 95% CI 0.32-0.69", "verdict": "supported", "words": "0.51 (0.32–0.69)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {"detail": "ChatGPT o3 rated overall RoB 2 in 100 trials from medical meta-analyses", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, ChatGPT o3"},
+        {"detail": "Cohen's kappa = 0.06, 95% CI -0.07 to 0.18 with human reviewers", "verdict": "supported", "words": "ChatGPT o3 0.36 (0.18–0.54) 0.06 (−0.07 to 0.18)"},
+        {"detail": "Gwet's AC2 = 0.17, 95% CI 0.04-0.31", "verdict": "supported", "words": "0.17 (0.04–0.31)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {"detail": "Google Gemini Flash 2.0 rated overall RoB 2 in 100 trials from medical meta-analyses and led the models in human agreement", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, Google Gemini Flash 2.0 achieved the highest interobserver agreement among the four models"},
+        {"detail": "Cohen's kappa = 0.13, 95% CI -0.04 to 0.31", "verdict": "supported", "words": "Google Gemini Flash 2.0 0.27 (0.07–0.46) 0.13 (−0.04 to 0.31)"},
+        {"detail": "Gwet's AC2 = 0.45, 95% CI 0.30-0.60", "verdict": "supported", "words": "0.45 (0.3–0.6)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {"detail": "DeepSeek v3 rated overall RoB 2 in 100 trials from medical meta-analyses", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, DeepSeek v3"},
+        {"detail": "Cohen's kappa = 0.12, 95% CI -0.01 to 0.25 with human reviewers", "verdict": "supported", "words": "DeepSeek v3 0.39 (0.20–0.59) 0.12 (−0.01 to 0.25)"},
+        {"detail": "Gwet's AC2 = 0.23, 95% CI 0.09-0.37", "verdict": "supported", "words": "0.23 (0.09–0.37)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {"detail": "Grok 3 rated overall RoB 2 in 100 trials from medical meta-analyses", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, Grok 3"},
+        {"detail": "Cohen's kappa = 0.09, 95% CI -0.05 to 0.22 with human reviewers", "verdict": "supported", "words": "Grok 3 0.28 (0.10–0.46) 0.09 (−0.05 to 0.22)"},
+        {"detail": "Gwet's AC2 = 0.30, 95% CI 0.17-0.43", "verdict": "supported", "words": "0.3 (0.17–0.43)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {"detail": "ChatGPT o3 appraised 100 medical trials from Cochrane reviews with RoB 1 in a separate session", "verdict": "supported", "words": "On repeat RoB 1 assessments across 100 RCTs, ChatGPT o3"},
+        {"detail": "Cohen's kappa = 0.65, 95% CI 0.49-0.81", "verdict": "supported", "words": "ChatGPT o3 0.65 (0.49–0.81)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {"detail": "Google Gemini Flash 2.0 appraised 100 medical trials from Cochrane reviews with RoB 1 and had the lowest agreement between its own sessions among the models", "verdict": "supported", "words": "On repeat RoB 1 assessments across 100 RCTs, Google Gemini Flash 2.0 achieved the lowest intraobserver reliability among the four models"},
+        {"detail": "Cohen's kappa = 0.47, 95% CI 0.33-0.60", "verdict": "supported", "words": "Gemini Flash 2.0 0.47 (0.33–0.60)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {"detail": "DeepSeek v3 appraised 100 medical trials from Cochrane reviews with RoB 1 in a separate session", "verdict": "supported", "words": "On repeat RoB 1 assessments across 100 RCTs, DeepSeek v3"},
+        {"detail": "Cohen's kappa = 0.55, 95% CI 0.34-0.75", "verdict": "supported", "words": "DeepSeek v3 0.55 (0.34–0.75)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {"detail": "Grok 3 appraised 100 medical trials from Cochrane reviews with RoB 1 and had the highest agreement between its own sessions among the models", "verdict": "supported", "words": "On repeat RoB 1 assessments across 100 RCTs, Grok 3 achieved the highest intraobserver reliability among the four models"},
+        {"detail": "Cohen's kappa = 0.71, 95% CI 0.60-0.83", "verdict": "supported", "words": "Grok 3 0.71 (0.60–0.83)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "ChatGPT o3 rated overall RoB 2 in 100 trials from medical meta-analyses in a separate session", "verdict": "supported", "words": "On repeat RoB 2 assessments across 100 RCTs, ChatGPT o3"},
+        {"detail": "Cohen's kappa = 0.48, 95% CI 0.31-0.66", "verdict": "supported", "words": "ChatGPT o3 0.48 (0.31–0.66)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {"detail": "Google Gemini Flash 2.0 rated overall RoB 2 in 100 trials from medical meta-analyses and tied with Grok 3 for the highest agreement between its own sessions", "verdict": "supported", "words": "On repeat RoB 2 assessments across 100 RCTs, Google Gemini Flash 2.0 achieved intraobserver reliability of Cohen's κ = 0.52 (95% CI 0.34–0.69), tied with Grok 3 for highest on RoB 2"},
+        {"detail": "Cohen's kappa = 0.52, 95% CI 0.34-0.69", "verdict": "supported", "words": "Gemini Flash 2.0 0.52 (0.34–0.69)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {"detail": "DeepSeek v3 rated overall RoB 2 in 100 trials from medical meta-analyses and had the lowest agreement between its own sessions among the models", "verdict": "supported", "words": "On repeat RoB 2 assessments across 100 RCTs, DeepSeek v3 achieved the lowest intraobserver reliability among the four models"},
+        {"detail": "Cohen's kappa = 0.34, 95% CI 0.14-0.54", "verdict": "supported", "words": "DeepSeek v3 0.34 (0.14–0.54)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "Grok 3 rated overall RoB 2 in 100 trials from medical meta-analyses and tied with Google Gemini Flash 2.0 for the highest agreement between its own sessions", "verdict": "supported", "words": "On repeat RoB 2 assessments across 100 RCTs, Grok 3 achieved intraobserver reliability of Cohen's κ = 0.52 (95% CI 0.35–0.69), tied with Google Gemini Flash 2.0 for highest on RoB 2"},
+        {"detail": "Cohen's kappa = 0.52, 95% CI 0.35-0.69", "verdict": "supported", "words": "Grok 3 0.52 (0.35–0.69)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {"detail": "ChatGPT o3 classified bias risk in 100 medical trials from Cochrane reviews with RoB 1 against human ratings", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, ChatGPT o3"},
+        {"detail": "F1 score = 0.87; sensitivity for high or unclear risk = 0.98; specificity = 0.62; negative predictive value = 0.97", "verdict": "supported", "words": "ChatGPT o3 0.65 (0.49–0.81) 0.82 0.98 0.62 0.93 0.97 0.53 (0.37–0.69) 0.87"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {"detail": "Google Gemini Flash 2.0 rated 100 medical trials from Cochrane reviews with RoB 1 against human ratings", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, Google Gemini Flash 2.0"},
+        {"detail": "F1 score = 0.83; sensitivity for high or unclear risk = 0.93; specificity = 0.69; negative predictive value = 0.95", "verdict": "supported", "words": "Gemini Flash 2.0 0.47 (0.33–0.60) 0.75 0.93 0.69 0.94 0.95 0.52 (0.31–0.73) 0.83"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {"detail": "DeepSeek v3 classified bias risk in 100 medical trials from Cochrane reviews with RoB 1 against human ratings", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, DeepSeek v3"},
+        {"detail": "F1 score = 0.92; sensitivity for high or unclear risk = 0.96; specificity = 0.54; negative predictive value = 0.97", "verdict": "supported", "words": "DeepSeek v3 0.55 (0.34–0.75) 0.92 0.96 0.54 0.93 0.97 0.55 (0.35–0.74) 0.92"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "details": [
+        {"detail": "Grok 3 classified bias risk in 100 medical trials from Cochrane reviews with RoB 1 against human ratings", "verdict": "supported", "words": "On RoB 1 across 100 RCTs, Grok 3"},
+        {"detail": "F1 score = 0.92; sensitivity for high or unclear risk = 0.99; specificity = 0.69; negative predictive value = 0.96", "verdict": "supported", "words": "Grok 3 0.71 (0.60–0.83) 0.72 0.99 0.69 0.94 0.96 0.51 (0.32–0.69) 0.92"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F21",
+      "details": [
+        {"detail": "ChatGPT o3 rated overall RoB 2 in 100 trials from medical meta-analyses against human ratings", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, ChatGPT o3"},
+        {"detail": "F1 score = 0.45; sensitivity for high risk or some concerns = 0.96; specificity = 0.78; negative predictive value = 0.48", "verdict": "supported", "words": "ChatGPT o3 0.48 (0.31–0.66) 0.55 0.96 0.78 0.38 0.48 0.17 (0.04–0.31) 0.45"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F22",
+      "details": [
+        {"detail": "Google Gemini Flash 2.0 rated overall RoB 2 in 100 trials from medical meta-analyses against human ratings", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, Google Gemini Flash 2.0"},
+        {"detail": "F1 score = 0.09; sensitivity for high risk or some concerns = 0.47; specificity = 0.99; negative predictive value = 0.61", "verdict": "supported", "words": "Gemini Flash 2.0 0.52 (0.34–0.69) 0.05 0.47 0.99 0.5 0.61 0.45 (0.3–0.6) 0.09"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F23",
+      "details": [
+        {"detail": "DeepSeek v3 rated overall RoB 2 in 100 trials from medical meta-analyses against human ratings", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, DeepSeek v3"},
+        {"detail": "F1 score = 0.43; sensitivity for high risk or some concerns = 0.98; specificity = 0.80; negative predictive value = 0.51", "verdict": "supported", "words": "DeepSeek v3 0.34 (0.14–0.54) 0.5 0.98 0.8 0.38 0.51 0.23 (0.09–0.37) 0.43"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F24",
+      "details": [
+        {"detail": "Grok 3 rated overall RoB 2 in 100 trials from medical meta-analyses against human ratings", "verdict": "supported", "words": "On RoB 2 overall Domain 6 across 100 RCTs, Grok 3"},
+        {"detail": "F1 score = 0.24; sensitivity for high risk or some concerns = 0.94; specificity = 0.89; negative predictive value = 0.52", "verdict": "supported", "words": "Grok 3 0.52 (0.35–0.69) 0.2 0.94 0.89 0.31 0.52 0.3 (0.17–0.43) 0.24"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F25",
+      "details": [
+        {"detail": "ChatGPT o3, DeepSeek v3, Google Gemini Flash 2.0, and Grok 3 rated trials with RoB 1 and RoB 2", "verdict": "supported", "words": "ChatGPT o3 (May 2025), DeepSeek v3 (April 2025), Google Gemini Flash 2.0 (April 2025), and Grok 3 (April 2025)"},
+        {"detail": "adjusting for source review clusters gave similar confidence intervals for kappa and AC2", "verdict": "supported", "words": "Cluster-adjusted confidence intervals for κ and AC2 were similar to the primary estimates and did not change interpretation (eTables 4A and 4B)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F26",
+      "details": [
+        {"detail": "All four models rated trials from medical meta-analyses as some concerns or high more often than experts did with RoB 2", "verdict": "supported", "words": "indicating a systematic shift toward ‘Some concerns/High’ relative to the gold standard."},
+        {"detail": "Stuart-Maxwell raw and adjusted p below 0.001", "verdict": "supported", "words": "Stuart–Maxwell rejected equality of category proportions for all models (raw and BH-adjusted p < 0.001)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F27",
+      "details": [
+        {"detail": "ChatGPT o3 rated trials from medical meta-analyses with RoB 2", "verdict": "supported", "words": "Fig. 2: Pooled 3 × 3 Heat Map of ChatGPT o3 vs Gold-Standard Ratings for Risk of Bias 2."},
+        {"detail": "within high: 42% low, 23% some concerns, 35% high", "verdict": "supported", "words": "42% 23% 35%"},
+        {"detail": "within some concerns: 76% low, 17% some concerns, 7% high", "verdict": "supported", "words": "76% 17% 7%"},
+        {"detail": "within low: 94% low, 3% some concerns, 3% high", "verdict": "supported", "words": "94% 3% 3%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F28",
+      "details": [
+        {"detail": "ChatGPT o3 and DeepSeek v3 agreed no better with experts overall on RoB 2 after expert ratings replaced selective reporting ratings for trials without protocols", "verdict": "supported", "words": "This did not improve overall RoB 2 performance metrics"},
+        {"detail": "Cohen's kappa: 0.05 vs. 0.19; 95% CIs: -0.07 to 0.18 vs. 0.02-0.36", "verdict": "partly", "words": "Cohen κ remained steady at 0.05 (95% CI −0.07 to 0.18) for ChatGPT o3 and 0.19 (95% CI 0.02–0.36) for DeepSeek v3"}
+      ],
+      "overall": "minor",
+      "fix": "Specify which value belongs to which model instead of using 'vs.' (which can be misread as before vs. after): e.g., '(ChatGPT o3: Cohen's kappa = 0.05, 95% CI -0.07 to 0.18; DeepSeek v3: 0.19, 95% CI 0.02-0.36)'."
+    },
+    {
+      "node": "E-F29",
+      "details": [
+        {"detail": "DeepSeek v3 and ChatGPT o3 agreed more with experts on RoB 2 selective reporting after expert ratings replaced elevated ratings for trials without protocols", "verdict": "supported", "words": "imputing the gold-standard Domain 5 rating markedly improved Domain 5 interobserver reliability"},
+        {"detail": "Cohen's kappa: 0.96 vs. 0.95", "verdict": "partly", "words": "Highest k values were seen for DeepSeek v3 (0.96) and ChatGPT o3 (0.95)."}
+      ],
+      "overall": "minor",
+      "fix": "Label each model's kappa explicitly instead of using 'vs.': e.g., '(DeepSeek v3: Cohen's kappa = 0.96; ChatGPT o3: 0.95)'."
+    },
+    {
+      "node": "E-F30",
+      "details": [
+        {"detail": "RoB 1 benchmark drew 700 expert reference ratings for 100 randomized trials", "verdict": "supported", "words": "For RoB 1 analysis, we included a total of 100 RCTs and 700 individual RoB assessments."},
+        {"detail": "from 10 Cochrane reviews in orthopaedics and trauma, paediatrics, oncology, and cardiology", "verdict": "supported", "words": "drawn from 10 Cochrane reviews published between 2024 and 2025: 3 in orthopaedics and trauma, 3 in paediatrics, 2 in oncology, and 2 in cardiology."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F31",
+      "details": [
+        {"detail": "RoB 2 benchmark used published expert ratings for 100 randomized trials from 6 meta-analyses", "verdict": "supported", "words": "The RoB 2 validation corpus comprised 100 RCTs drawn from 6 meta-analyses"},
+        {"detail": "in internal medicine, vascular surgery, cardiology, and pulmonary medicine", "verdict": "supported", "words": "For RoB 2 analysis, two reviews were from the field of internal medicine,33,34 two from vascular surgery,35,36 one in cardiology37 and one from pulmonary medicine.38"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F32",
+      "details": [
+        {"detail": "All four models most often rated trial bias as low across RoB 1 and RoB 2, but their rating distributions differed", "verdict": "supported", "words": "Across all models, low-risk judgements predominated, although the absolute distribution varied (eTable 3)."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {"detail": "LLMs are not yet reliable enough to judge trial risk of bias without human oversight", "verdict": "supported", "words": "None of the evaluated LLM were reliable enough for independent machine-automated risk-of-bias judgement with either the RoB 1 or RoB 2 tools."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {"detail": "LLMs show only fair agreement with expert ratings on basic risk-of-bias checks", "verdict": "supported", "words": "For the Cochrane RoB 1 instrument, all models achieved fair agreement with human reviewers; DeepSeek v3 performed best but remained below the level typically reported for trained reviewers.39"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {"detail": "On contextual bias assessments, the best LLM agreement approaches levels reported for trained reviewers", "verdict": "supported", "words": "For RoB2, interobserver reliability was substantially lower for RoB 2, with the highest κ being only 0.13 (Gemini Flash 2.0) but this is also typical to trained human reviewers who typically reach κ values of 0.15–0.20."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {"detail": "Overly strict LLM ratings appear to drive trial bias disagreements more than missing protocols do", "verdict": "supported", "words": "suggesting that discordance arose primarily from overly stringent classification rather than protocol retrieval failures."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {"detail": "Non-reasoning LLMs can match or outperform reasoning LLMs at judging trial risk of bias", "verdict": "supported", "words": "The performance of DeepSeek v3, a non-reasoning model, was unexpectedly positive, as it matched or exceeded reasoning-based models such as ChatGPT o3 and Grok 3."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C6",
+      "details": [
+        {"detail": "LLMs distinguish trial bias levels better on simple categorical checks than on contextual assessments", "verdict": "supported", "words": "The diagnostic metrics further show that models distinguished levels of bias more effectively with RoB 1 than with RoB 2, suggesting that current LLMs manage simple categorical reasoning but struggle when contextual judgement is required for domain-based assessments."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C7",
+      "details": [
+        {"detail": "LLMs may help screen trials for bias or provide a second assessment under human oversight", "verdict": "supported", "words": "At present, LLMs may assist reviewers through supervised triage or as secondary assessors to reduce reviewer workload."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "Published expert ratings may contain errors, so disagreement with them does not always mean the model is wrong", "verdict": "supported", "words": "The main limitation is reliance on the gold standard reference, i.e., published RoB judgements that themselves may carry error."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "Selecting trials alphabetically and chronologically rather than at random may limit how well the results generalize", "verdict": "supported", "words": "Trial selection was alphabetical and chronological rather than random, which may have introduced selection bias and may limit generalisability."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "Too few trials per subgroup prevented comparisons by clinical specialty or publication date", "verdict": "supported", "words": "not performed, as the study was not powered for between-group comparisons and the number of trials per subgroup was limited."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "Trials came from few reviews, so expert ratings for trials in the same review may be correlated", "verdict": "supported", "words": "Trials were clustered within a small number of source reviews and meta-analyses, and human assessments within each cluster may be correlated."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "When one rating dominates, kappa can make disagreement on contextual bias assessments look worse than it is", "verdict": "supported", "words": "Finally, κ down-weights agreement when one class dominates; thus, low κ for RoB 2 may overstate practical disagreement."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {"detail": "The models may have seen the published reference meta-analyses during training, so the benchmark may not test unseen material", "verdict": "supported", "words": "The authors can also not exclude the possibility of data contamination, where the LLM might have been trained on the published meta-analyses used as gold reference."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {"detail": "The tested models failed to retrieve public trial protocols even when prompted", "verdict": "supported", "words": "All tested LLMs systemically failed to retrieve publicly available protocols even when prompted to retrieve them"},
+        {"detail": "and given the correct registration numbers by their own search", "verdict": "partly", "words": "and after correctly identifying registration numbers."}
+      ],
+      "overall": "minor",
+      "fix": "Replace 'and given the correct registration numbers by their own search' with 'and after correctly identifying the registration numbers' since the extraction does not mention a search."
+    },
+    {
+      "node": "V-V8",
+      "details": [
+        {"detail": "Rapid model updates limit how long these performance estimates apply", "verdict": "supported", "words": "Large-language models evolve on a rapid release cycle and continued progress is likely to improve their reliability in risk-of-bias assessment."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

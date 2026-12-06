@@ -1,0 +1,115 @@
+{
+ "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve": {
+  "links": {
+   "E-F3|C-C3": {
+    "verdict": "weak",
+    "stance": "refutes",
+    "why": "GPT-3.5 reaches only a modest F1 on citances; the claim rests mainly on GPT-4's results"
+   },
+   "E-F4|C-C3": {
+    "verdict": "weak",
+    "stance": "refutes",
+    "why": "GPT-3.5 few-shot also scores only a modest F1 on citances, which tempers the general LLM claim"
+   },
+   "E-F8|C-C1": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "GPT-4 zero-shot scores below few-shot, consistent with examples helping it approach fine-tuned models"
+   },
+   "E-F9|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT-3.5 with citance examples (39.0) is close to claim examples (39.9), so they are comparable"
+   },
+   "E-F10|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Claim-example score (39.9) is nearly equal to the citance-example score, so citances work as well"
+   },
+   "E-F11|C-C1": {
+    "verdict": "remove",
+    "stance": "",
+    "why": "Zero-shot GPT-3.5 does not test prompting with citation examples against fine-tuned models"
+   },
+   "E-F18|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Shows LLMs can generate negations, but the finding is about negation style, not reduced labeling needs"
+   }
+  },
+  "unlinked": {
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset size and label distribution description; no claim is tested"
+   }
+  }
+ },
+ "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm": {
+  "links": {},
+  "unlinked": {
+   "E-F9": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes how the human reference dataset was built; no claim covers this."
+   },
+   "E-F10": {
+    "clm": null,
+    "stance": "",
+    "why": "Measures human rater agreement on the reference, not LLM performance; it checks the reference."
+   }
+  }
+ },
+ "Koechli-et-al-2026-Large-Language-Models-for-Sup": {
+  "links": {
+   "E-F14|C-C1": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Agreement among human raters checks the quality of the reference labels; it says nothing about LLM accuracy."
+   }
+  },
+  "unlinked": {
+   "E-F15": {
+    "clm": null,
+    "stance": "",
+    "why": "The positive/negative split of the reference labels describes the dataset, not any claim."
+   }
+  }
+ },
+ "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific": {
+  "links": {
+   "E-F5|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Even the best zero-shot models reach only modest F1 (0.57–0.77), which suggests weak out-of-box ability."
+   },
+   "E-F15|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Low zero-shot F1 that rises with in-context examples hints at weak out-of-box ability, but examples are not training."
+   },
+   "E-F17|C-C3": {
+    "verdict": "remove",
+    "stance": "",
+    "why": "Compares multi-panel and single-panel input formats; it does not test whether models locate the right panel."
+   }
+  },
+  "unlinked": {
+   "E-F13": {
+    "clm": null,
+    "stance": "",
+    "why": "Annotator validation of the edited labels; this checks data quality, not a claim about models."
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "Cost and compute figures; no claim covers these."
+   },
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset composition description; fits no claim."
+   }
+  }
+ }
+}

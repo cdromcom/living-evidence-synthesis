@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Comparative performance of large language models for",
+      "quote_end": "for appraising bias in real-world evidence studies",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "However, LLMs differ considerably in architecture, parameter count,",
+      "quote_end": "bias appraisal has not been systematically examined.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "As the volume and complexity of RWE submissions",
+      "quote_end": "is time-intensive and demands specialized expertise.11,12",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "To address this gap, we evaluated LLMs from",
+      "quote_end": "studies, benchmarked against a human-adjudicated reference standard.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Ten published RWE studies were selected as test",
+      "quote_end": "maximize methodological heterogeneity relevant to bias appraisal.",
+      "locator": "Methods, Selection of Real-World Evidence Studies, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Overall accuracy, defined as the proportion of items",
+      "quote_end": "(with a total of 280 assessments per model).",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "TABLE 1 Characteristics of Assessed Real-World Evidence Studies",
+      "quote_end": "TABLE 1 Characteristics of Assessed Real-World Evidence Studies",
+      "locator": "Methods, Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Second, for each of the 28 items, the",
+      "quote_end": "and the study text (truncated to 50,000 characters).",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Because global accuracy can obscure how well a",
+      "quote_end": "for items 3 through 28 (260 assessments per model).",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "We evaluated 40 LLMs from 6 AI technology",
+      "quote_end": "reasoning models to lightweight, efficiency-oriented variants.35",
+      "locator": "Methods, LLM Selection and Configuration",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The application supported models from all 6 AI",
+      "quote_end": "detected at runtime based on API key availability.",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each of the 10 studies was submitted to",
+      "quote_end": "architecture designed to elicit structured, evidence-based reasoning.",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Model responses were captured as structured outputs at",
+      "quote_end": "direct comparison with the human reference standard.",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "The prompt instructed the model to select the",
+      "quote_end": "by selecting “Unclear” or “Unsure” where applicable.",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Overall accuracy, defined as the proportion of items",
+      "quote_end": "for items 3 through 28 (260 assessments per model).",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "Where the primary objective is rapid screening of",
+      "quote_end": "offer superior epistemic reliability despite lower global accuracy.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "In cases of disagreement, a third reviewer served",
+      "quote_end": "against which all LLM outputs were compared.",
+      "locator": "Methods, Human Reference Standard",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Second, although human adjudication served as the reference",
+      "quote_end": "degree of evaluative subjectivity cannot be ruled out.",
+      "locator": "Discussion, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We conducted a comparative diagnostic accuracy study comparing",
+      "quote_end": "studies against a human-adjudicated reference standard.",
+      "locator": "Methods, Study Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "All assessments were conducted using the APPRAISE framework,",
+      "quote_end": "based on information reported in the study.",
+      "locator": "Methods, Appraisal Framework",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Interrater agreement between the 2 human reviewers prior",
+      "quote_end": "indicating substantial agreement (Supplementary Appendix C, Figure C1).",
+      "locator": "Results, Additional Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Two independent reviewers with training in pharmacoepidemiology appraised",
+      "quote_end": "study at the item level using the framework.",
+      "locator": "Methods, Human Reference Standard",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The complete prompt templates and all domain-specific rubrics",
+      "quote_end": "in Supplementary Appendix A (available in online article).",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "Each item requires the assessor to evaluate whether",
+      "quote_end": "the primary basis for classification performance metrics.",
+      "locator": "Methods, Appraisal Framework",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": 4,
+      "quote_start": "The application supported models from all 6 AI",
+      "quote_end": "detected at runtime based on API key availability.",
+      "locator": "Methods, Assessment Procedure",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "All evaluated LLMs were significantly faster, with average",
+      "quote_end": "17.22 minutes relative to the human benchmark.",
+      "locator": "Results, Assessment Times",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "The study did not involve human subjects; the",
+      "quote_end": "Institutional Review Board deemed it exempt from review.",
+      "locator": "Methods, Study Design",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "The authors have no disclosures to report.",
+      "quote_end": "The authors have no disclosures to report.",
+      "locator": "Disclosures",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "partial",
+      "page": 25,
+      "quote_start": "Link to the R Shiny application: APPRAISE RWE TOOL",
+      "quote_end": "Link to the R Shiny application: APPRAISE RWE TOOL",
+      "locator": "Supplementary Appendix B",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": 2,
+      "quote_start": "The study did not involve human subjects; the",
+      "quote_end": "Institutional Review Board deemed it exempt from review.",
+      "locator": "Methods, Study Design",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Overall accuracy, defined as the proportion of items",
+      "quote_end": "for items 3 through 28 (260 assessments per model).",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "This diversity was intended to expose models to",
+      "quote_end": "potential bias across different study contexts (Table 1).",
+      "locator": "Methods, Selection of Real-World Evidence Studies, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "Ten published RWE studies were selected as test",
+      "quote_end": "were selected as test cases for bias appraisal.25–34",
+      "locator": "Methods, Selection of Real-World Evidence Studies",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Across the 10 included studies, 280 APPRAISE item-level",
+      "quote_end": "280 APPRAISE item-level assessments were evaluated per model.",
+      "locator": "Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "Fourth, the LLMs evaluated represent specific model versions",
+      "quote_end": "and performance characteristics may differ in subsequent versions.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    }
+  ]
+}
+```

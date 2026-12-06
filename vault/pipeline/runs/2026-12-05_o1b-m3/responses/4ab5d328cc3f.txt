@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F22",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The headers identifying the BERT columns, their datasets, and the F1-macro metric.",
+      "reason": "The highlighted w2v + NB row contains the full quoted span and shows 62.12, 59.96, and 63.38 in the stated order; the finding makes no directional comparison."
+    }
+  ]
+}

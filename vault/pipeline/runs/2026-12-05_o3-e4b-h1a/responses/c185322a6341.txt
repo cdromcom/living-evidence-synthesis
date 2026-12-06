@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F9",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not state that all 999 outcomes were correctly extracted and classified.",
+      "reason": "The crop shows the quoted accuracy, sensitivity, specificity, confidence intervals, and confusion-matrix counts relative to COMPare; the counts yield the stated sensitivity denominator of 531 and specificity denominator of 468."
+    }
+  ]
+}

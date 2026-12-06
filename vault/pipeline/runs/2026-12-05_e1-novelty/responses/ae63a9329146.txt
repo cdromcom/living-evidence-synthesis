@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": false,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The second quoted span, the 0.5–3.0 percentage-point range, the 18-model count, and the full-paper pairwise judgment results for raw F1 and Verified F1.",
+      "reason": "The highlighted text matches the first quoted span and confirms three runs at temperature 0.6, but the second span is absent, so the claimed range and characterization of the variability cannot be verified."
+    }
+  ]
+}

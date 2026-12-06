@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F10",
+  "numbers": [
+    {
+      "number": "1,684",
+      "found_in": "nowhere",
+      "where": "in finding P, not in span, numbers_list, or screenshot"
+    },
+    {
+      "number": "0.246",
+      "found_in": "span",
+      "where": "Table 3, GPT-3.5 Few, Cov. (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "0.731",
+      "found_in": "span",
+      "where": "Table 3, GPT-3.5 Few, DistAcc (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported claim that GPT-3.5 beat GPT-4o and Gemini-2.5-flash in few-shot coverage and correctness"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-3.5 assessed novelty in 1,684 EMNLP 2023 NLP research reports, keeping pace with GPT-4o and Gemini-2.5-flash, with few-shot coverage of 0.246 and correctness of 0.731.",
+  "changes": [
+    {
+      "old": " and beating both in few-shot coverage and correctness (coverage: 0.246; correctness: 0.731)",
+      "new": ", with few-shot coverage of 0.246 and correctness of 0.731",
+      "reason": "removed unsupported claim that GPT-3.5 beat both comparators"
+    }
+  ],
+  "note": "Removed the unsupported claim that GPT-3.5 beat GPT-4o and Gemini-2.5-flash in few-shot coverage and correctness, as the material only supports competitive performance and reports GPT-3.5's own scores."
+}
+```

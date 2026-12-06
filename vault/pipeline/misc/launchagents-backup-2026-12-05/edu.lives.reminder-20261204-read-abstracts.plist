@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>edu.lives.reminder-20261204-read-abstracts</string>
+<key>ProgramArguments</key><array><string>/bin/bash</string><string>/Users/ppatel/Documents/living-synthesis/pipeline/scripts/reminder_once.sh</string><string>edu.lives.reminder-20261204-read-abstracts</string><string>Friday run (extraction and quality signals): 1) read titles and abstracts of the PDFs in off-shoot-papers first (batch of 30 to 40 new papers, seeds afterwards); 2) JP prefers PIRD over PICOST for extraction, or a hybrid starting with the papers that passed the Dataset check (33 of 111 link open data; list in ~/.cache/lives-bench/screening/seed_dataset/by_report.csv); decide this before starting; 3) check Claude's 29 task-type labels.</string></array>
+<key>StartCalendarInterval</key><dict><key>Month</key><integer>12</integer><key>Day</key><integer>4</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>15</integer></dict>
+</dict></plist>

@@ -1,0 +1,1097 @@
+[
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, zero-shot GPT-4 achieved 80.1 Micro-F1 and 79.1 Macro-F1, the highest performance among all tested models on SCitance.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.98582402914179,
+    "fidelity": 0.9729842570876304,
+    "numbers_in_source": 0.9957434530681486,
+    "table_cell_matches": 0.9722142718353044,
+    "_tokens": 907
+   },
+   "liquid": {
+    "relevancy": 0.8934987962820831,
+    "fidelity": 0.9512396472575343,
+    "numbers_in_source": 0.9843017130494789,
+    "table_cell_matches": 0.9577557927100392,
+    "_tokens": 824
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9706877692486436,
+    "_tokens": 1100
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.967,
+    "numbers_in_source": 0.971,
+    "table_cell_matches": 0.967
+   },
+   "score": 0.958,
+   "spread": 0.101
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table 1's test-set size of 91 and the Table 2 header defining 'Yes' as inclusion of NEI labels.",
+   "reason": "Both quoted spans are visible, the zero-shot GPT-4 row shows 80.1 and 79.1, and the highlighted text identifies zero-shot GPT-4 as the best-performing setting on SCitance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, few-shot GPT-4 prompted with SCitance in-context examples achieved 75.4 Micro-F1 and 73.3 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9864322805017354,
+    "fidelity": 0.9900181923122513,
+    "numbers_in_source": 0.9977828656705379,
+    "table_cell_matches": 0.9588058470382447,
+    "_tokens": 843
+   },
+   "liquid": {
+    "relevancy": 0.8585522510574409,
+    "fidelity": 0.9761229490873041,
+    "numbers_in_source": 0.990500849386654,
+    "table_cell_matches": 0.9795022092516895,
+    "_tokens": 760
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1037
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.954
+   },
+   "score": 0.946,
+   "spread": 0.134
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCitance test set size of 91, the SCitance source of the in-context examples, and the headers identifying the NEI flag and the Micro-F1 and Macro-F1 columns.",
+   "reason": "The full highlighted row matches the quote and shows 75.4 and 73.3 in the stated order; the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, zero-shot GPT-3.5 achieved 44.2 Micro-F1 and 34.5 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9866615360987825,
+    "fidelity": 0.9736154118256157,
+    "numbers_in_source": 0.9958848035027889,
+    "table_cell_matches": 0.9841833604934341,
+    "_tokens": 876
+   },
+   "liquid": {
+    "relevancy": 0.9089089111584988,
+    "fidelity": 0.9870662395455514,
+    "numbers_in_source": 0.9933808015412331,
+    "table_cell_matches": 0.973722504521561,
+    "_tokens": 793
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9579122720843811,
+    "_tokens": 1068
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.972
+   },
+   "score": 0.962,
+   "spread": 0.081
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The test-set size of 91 and the table headers identifying the NEI and F1 columns.",
+   "reason": "Both quoted spans are visible, the zero-shot GPT-3.5 row shows 44.2 and 34.5, and the prose confirms that 44.2 is the zero-shot Micro-F1."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, few-shot GPT-3.5 prompted with SCitance in-context examples achieved 43.7 Micro-F1 and 36.5 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9872358139694583,
+    "fidelity": 0.990548374375518,
+    "numbers_in_source": 0.9981368562083445,
+    "table_cell_matches": 0.9751397480133649,
+    "_tokens": 867
+   },
+   "liquid": {
+    "relevancy": 0.8454405835780562,
+    "fidelity": 0.9704316482717815,
+    "numbers_in_source": 0.990555077733073,
+    "table_cell_matches": 0.9642403849351132,
+    "_tokens": 784
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1059
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.94,
+    "fidelity": 0.982,
+    "numbers_in_source": 0.988,
+    "table_cell_matches": 0.948
+   },
+   "score": 0.94,
+   "spread": 0.142
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCitance test-set size of 91, the use of SCitance in-context examples, and the headers identifying the NEI setting and the two F1 metrics.",
+   "reason": "The full highlighted row matches the quote and shows 43.7 and 36.5 in the expected columns, with no comparative claim to verify."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, the supervised baseline MultiVerS (trained on claim-abstract pairs) achieved 73.8 Micro-F1 and 73.6 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8698747512911601,
+    "fidelity": 0.9817892019895815,
+    "numbers_in_source": 0.9949449252791557,
+    "table_cell_matches": 0.9703311098853512,
+    "_tokens": 813
+   },
+   "liquid": {
+    "relevancy": 0.6485486391339393,
+    "fidelity": 0.9726671879369473,
+    "numbers_in_source": 0.9908216569279195,
+    "table_cell_matches": 0.9467668254597437,
+    "_tokens": 725
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1003
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.733,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.928
+   },
+   "score": 0.733,
+   "spread": 0.221
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCitance test set size of 91, the dataset name and test split, MultiVerS's supervised training on claim–abstract pairs, and the column headers identifying NEI inclusion and the two F1 metrics.",
+   "reason": "The complete highlighted MultiVerS* row matches the quote and shows 73.8 and 73.6 in the reported order, with no directional comparison claimed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-4 prompted with SCitance citance ICL examples achieved an F1 score of 71.7.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9891476109060444,
+    "fidelity": 0.9716748904256626,
+    "numbers_in_source": 0.9976286475450263,
+    "table_cell_matches": 0.9658406596652843,
+    "_tokens": 741
+   },
+   "liquid": {
+    "relevancy": 0.8585522082163695,
+    "fidelity": 0.9437774486750002,
+    "numbers_in_source": 0.9866159432523941,
+    "table_cell_matches": 0.9586813465078765,
+    "_tokens": 679
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 926
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.952,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.952
+   },
+   "score": 0.946,
+   "spread": 0.133
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the SciFact test-set label, the dense retrieval method, the SCitance source of the citance examples, or the F1 column header.",
+   "reason": "Both quoted spans are fully visible, and the crop shows retrieval of the top 3 documents per claim and a score of 71.7 in the GPT-4 few-shot citance row."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-4 prompted with SciFact claim ICL examples achieved an F1 score of 72.2.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9845219358298279,
+    "fidelity": 0.9640743109928507,
+    "numbers_in_source": 0.9963732314649704,
+    "table_cell_matches": 0.9591219907380606,
+    "_tokens": 677
+   },
+   "liquid": {
+    "relevancy": 0.8667675105929583,
+    "fidelity": 0.8999210573191072,
+    "numbers_in_source": 0.959136823467185,
+    "table_cell_matches": 0.9419087262401264,
+    "_tokens": 617
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 867
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.947,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.9
+   },
+   "score": 0.9,
+   "spread": 0.161
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The top-3 dense document retrieval setting is described elsewhere; the F1 column header is above the crop.",
+   "reason": "Table 3 shows 72.2 for GPT-4 with claim examples versus 71.7 with citance examples, consistent with the quoted marginal improvement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On the SciFact test set using top-3 dense document retrieval, zero-shot GPT-4 achieved an F1 score of 68.6.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.991322750904892,
+    "fidelity": 0.9786465629782324,
+    "numbers_in_source": 0.9977091896148873,
+    "table_cell_matches": 0.9342454020514428,
+    "_tokens": 652
+   },
+   "liquid": {
+    "relevancy": 0.9425380524700306,
+    "fidelity": 0.9479200511294898,
+    "numbers_in_source": 0.9658009412594621,
+    "table_cell_matches": 0.918037903591038,
+    "_tokens": 593
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 841
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.953,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.911
+   },
+   "score": 0.911,
+   "spread": 0.053
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the document retrieval method was dense.",
+   "reason": "The crop shows both quoted spans, reports 68.6 for zero-shot GPT-4 on the SciFact test set, and states that the top 3 documents per claim were used as evidence."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-3.5 prompted with SCitance citance ICL examples achieved an F1 score of 39.0.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9851292902518716,
+    "fidelity": 0.9869020114593797,
+    "numbers_in_source": 0.9978063361249598,
+    "table_cell_matches": 0.9877691330840283,
+    "_tokens": 740
+   },
+   "liquid": {
+    "relevancy": 0.8571425648699541,
+    "fidelity": 0.9621930485627083,
+    "numbers_in_source": 0.9784313262048653,
+    "table_cell_matches": 0.9538516722919252,
+    "_tokens": 677
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 924
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.974,
+    "table_cell_matches": 0.949
+   },
+   "score": 0.945,
+   "spread": 0.135
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SciFact test-set label, the F1 column header, the top-3 dense retrieval setting, and the identification of the citance examples as coming from SCitance.",
+   "reason": "The highlighted GPT-3.5 row shows the complete quoted condition and the score of 39.0, and the finding makes no directional comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-3.5 prompted with SciFact claim ICL examples achieved an F1 score of 39.9.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9788347571904331,
+    "fidelity": 0.9810791397719033,
+    "numbers_in_source": 0.9981014117108034,
+    "table_cell_matches": 0.9822339943073934,
+    "_tokens": 672
+   },
+   "liquid": {
+    "relevancy": 0.7926424897150136,
+    "fidelity": 0.9473464287950506,
+    "numbers_in_source": 0.9855042642816209,
+    "table_cell_matches": 0.9271112617814989,
+    "_tokens": 612
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 858
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.917,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.909
+   },
+   "score": 0.909,
+   "spread": 0.187
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SciFact test set, the top-3 dense document retrieval setting, the GPT-3.5 model label, the F1 column header, and whether the ICL claims came from SciFact are not shown.",
+   "reason": "The complete highlighted row pairs “Few-shot (ICL w/ claims)” with 39.9, matching the reported score without making a comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On the SciFact test set using top-3 dense document retrieval, zero-shot GPT-3.5 achieved an F1 score of 35.0.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9842908877751668,
+    "fidelity": 0.9614493104489392,
+    "numbers_in_source": 0.9960489074700561,
+    "table_cell_matches": 0.9540298394097579,
+    "_tokens": 671
+   },
+   "liquid": {
+    "relevancy": 0.9286582127939896,
+    "fidelity": 0.9455895111151161,
+    "numbers_in_source": 0.9646368301542616,
+    "table_cell_matches": 0.9263261869667495,
+    "_tokens": 611
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 858
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.925
+   },
+   "score": 0.925,
+   "spread": 0.064
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Table 3 column header and printed page number are not visible.",
+   "reason": "The prose states that the top 3 documents were retrieved per claim, Table 3 shows 35.0 for zero-shot GPT-3.5 on SciFact, and the highlighted sentence matches the quoted comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "On the SciFact test set, the supervised baseline MultiVerS fine-tuned on SciFact claims achieved an F1 score of 72.5, the highest score in Table 3.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8064556379925456,
+    "fidelity": 0.8711733342285962,
+    "numbers_in_source": 0.9867634460124867,
+    "table_cell_matches": 0.9848425736288924,
+    "_tokens": 608
+   },
+   "liquid": {
+    "relevancy": 0.5346236671691871,
+    "fidelity": 0.8162589598300347,
+    "numbers_in_source": 0.9595874774420711,
+    "table_cell_matches": 0.9437774486750002,
+    "_tokens": 549
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 796
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.673,
+    "fidelity": 0.873,
+    "numbers_in_source": 0.96,
+    "table_cell_matches": 0.902
+   },
+   "score": 0.673,
+   "spread": 0.272
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Table 3 caption, F1 column header, SciFact test-set context, and the other scores in Table 3",
+   "reason": "The highlighted row matches the quote and shows 72.5, but the other rows are not visible, so the claim that it was the highest score cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "On the SCitance test set excluding NEI instances (citance-abstract pairs), zero-shot GPT-4 achieved 88.1 Micro-F1 and 88.1 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9483139752715121,
+    "fidelity": 0.9693375234226682,
+    "numbers_in_source": 0.9831096181274508,
+    "table_cell_matches": 0.9371506593831629,
+    "_tokens": 777
+   },
+   "liquid": {
+    "relevancy": 0.8499180965230209,
+    "fidelity": 0.9687273038947559,
+    "numbers_in_source": 0.98959007649481,
+    "table_cell_matches": 0.959587504802814,
+    "_tokens": 700
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 964
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.917,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.905
+   },
+   "score": 0.905,
+   "spread": 0.142
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCitance test-set label, the header identifying “No” as excluding NEI, and the Micro-F1 and Macro-F1 column headers.",
+   "reason": "The complete highlighted row matches the quote and shows 88.1 in both score columns for zero-shot GPT-4 on citance-abstract pairs."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "On the SCitance test set excluding NEI instances (citance-abstract pairs), few-shot GPT-4 achieved 86.8 Micro-F1 and 86.7 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.95788931224403,
+    "fidelity": 0.9765792704723395,
+    "numbers_in_source": 0.9893233502601821,
+    "table_cell_matches": 0.9385082442161264,
+    "_tokens": 779
+   },
+   "liquid": {
+    "relevancy": 0.8280859546236765,
+    "fidelity": 0.9676594574531513,
+    "numbers_in_source": 0.9920009744473545,
+    "table_cell_matches": 0.9665564068411081,
+    "_tokens": 702
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 966
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.906,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.906,
+   "spread": 0.13
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The SCitance test-set label and the column headers defining “No” and identifying Micro-F1 and Macro-F1 are not visible.",
+   "reason": "The complete highlighted few-shot GPT-4 row matches the quote and shows 86.8 and 86.7 in the stated order, with no directional comparison claimed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "In the citance-only ablation without evidence abstracts (excluding NEI), zero-shot GPT-4 dropped to 69.7 Micro-F1 and 68.4 Macro-F1, indicating that negation generation did not introduce strong exploitable shortcuts.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9436613242685541,
+    "fidelity": 0.9422776207187175,
+    "numbers_in_source": 0.9911095982527207,
+    "table_cell_matches": 0.9373240595980176,
+    "_tokens": 822
+   },
+   "liquid": {
+    "relevancy": 0.8127661158748886,
+    "fidelity": 0.7389223715519618,
+    "numbers_in_source": 0.982210966027382,
+    "table_cell_matches": 0.9271112379423992,
+    "_tokens": 746
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9796676466573412,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1010
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.883,
+    "fidelity": 0.878,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.93
+   },
+   "score": 0.878,
+   "spread": 0.214
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The comparison showing that performance dropped and the quoted interpretation about negation-generation shortcuts.",
+   "reason": "The highlighted row matches the quoted table entry and shows 69.7 and 68.4, but the crop does not show the second quoted span or the baseline needed to verify the drop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "In the citance-only ablation without evidence abstracts (excluding NEI), few-shot GPT-4 dropped to 71.6 Micro-F1 and 70.9 Macro-F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9481160311496845,
+    "fidelity": 0.8777451647588695,
+    "numbers_in_source": 0.9898500319730679,
+    "table_cell_matches": 0.9559561004695443,
+    "_tokens": 773
+   },
+   "liquid": {
+    "relevancy": 0.816258906920776,
+    "fidelity": 0.7065193655222188,
+    "numbers_in_source": 0.9798474747486472,
+    "table_cell_matches": 0.9399819009607033,
+    "_tokens": 697
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 963
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.904,
+    "fidelity": 0.844,
+    "numbers_in_source": 0.98,
+    "table_cell_matches": 0.934
+   },
+   "score": 0.844,
+   "spread": 0.24
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, the heading identifying “No” as the NEI setting, and the with-evidence baseline for the reported drop.",
+   "reason": "The full highlighted citance-only few-shot GPT-4 row matches the quote and shows 71.6 and 70.9 in the reported order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "An independent two-tailed t-test comparing GPT-2 perplexity score distributions between original citances and GPT-3.5-generated negations found no statistically significant difference (t = 0.727, p = 0.468).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5721074876440987,
+    "fidelity": 0.9313702122060828,
+    "numbers_in_source": 0.9950277903421594,
+    "table_cell_matches": 0.5144148447780024,
+    "_tokens": 690
+   },
+   "liquid": {
+    "relevancy": 0.3946733532948128,
+    "fidelity": 0.8654269064791129,
+    "numbers_in_source": 0.9638396250128857,
+    "table_cell_matches": 0.49422039587922384,
+    "_tokens": 611
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 872
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.429,
+    "fidelity": 0.924,
+    "numbers_in_source": 0.97,
+    "table_cell_matches": 0.544
+   },
+   "score": 0.429,
+   "spread": 0.251
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify GPT-2 as the perplexity model or name the two groups as original citances and GPT-3.5-generated negations.",
+   "reason": "The full highlighted quote reports an independent two-tailed t-test with t = 0.727 and p = 0.468 and states that the difference between the two perplexity distributions was not statistically significant."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the two distributions are GPT-2 perplexities for original citances versus GPT-3.5-generated negations is not shown in the crop. Only the Radford et al. 2019 citation and the reference to Figure 1 appear.",
+   "reason": "The highlighted sentence is fully visible and matches the quote. It gives an independent two-tailed t-test with t = 0.727 and p = 0.468 and says the difference is not statistically significant, as the finding states."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "In a qualitative evaluation of 6 prompt variants on 20 SCitance citances, GPT-4 tended to negate passively by inserting words like 'not' whereas GPT-3.5 flipped word meanings, and the minimal-edit negation prompt yielded the best results.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5260022931161206,
+    "fidelity": 0.7352135547072409,
+    "numbers_in_source": 0.9939565408109817,
+    "table_cell_matches": 0.3674573454176218,
+    "_tokens": 690
+   },
+   "liquid": {
+    "relevancy": 0.27698692203131847,
+    "fidelity": 0.4711328303885484,
+    "numbers_in_source": 0.9683752014864333,
+    "table_cell_matches": 0.42542235197607536,
+    "_tokens": 628
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.7310585786300049,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 860
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.424,
+    "fidelity": 0.646,
+    "numbers_in_source": 0.943,
+    "table_cell_matches": 0.481
+   },
+   "score": 0.424,
+   "spread": 0.284
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the citances as coming from SCitance, explicitly describe GPT-3.5's tendency to flip word meanings, or say that the minimal-edit prompt performed best.",
+   "reason": "Both highlighted quotes are complete and match, and they confirm the six prompts, twenty citances, and GPT-4's tendency to insert negation words rather than flip word meanings."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that GPT-3.5 flipped word meanings (only implied by the contrast with GPT-4), that the minimal-edit prompt gave the best results, or that the citances come from SCitance. These parts need support from elsewhere in the paper.",
+   "reason": "Both highlighted quotes are complete and match, 'six prompts' and 'twenty citances' agree with the statement, and the crop supports GPT-4 negating by inserting words like 'not' rather than flipping word meanings."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "The constructed SCitance dataset contains 656 total citance-abstract instances (251 Support, 225 Refute, and 180 NEI), split into 467 train, 98 dev, and 91 test instances.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.35388249764062907,
+    "fidelity": 0.9892730075647822,
+    "numbers_in_source": 0.9964815637976718,
+    "table_cell_matches": 0.9923825972621413,
+    "_tokens": 821
+   },
+   "liquid": {
+    "relevancy": 0.31053466243862377,
+    "fidelity": 0.9830011143102239,
+    "numbers_in_source": 0.9873580939685698,
+    "table_cell_matches": 0.9586813325339646,
+    "_tokens": 697
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 996
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.32,
+    "fidelity": 0.984,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.952
+   },
+   "score": 0.32,
+   "spread": 0.088
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The dataset name, the description of the instances as citance–abstract pairs, and the class column headers are not visible.",
+   "reason": "All four quoted rows are fully visible and match, including the class counts, split totals, and grand total of 656."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The table's column header row is cut off, so the crop does not show which column is Support, Refute or NEI. It also does not show that the instances are citance-abstract pairs.",
+   "reason": "All four quoted rows match and add up (178+38+35=251, 467+98+91=656, and so on), but the header with the class labels is cropped out, so the assignment of 251/225/180 to Support/Refute/NEI cannot be confirmed from this crop."
+  },
+  "final": "cannot verify"
+ }
+]

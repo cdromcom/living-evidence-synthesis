@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Table 20’s attribution of 67 pairs to Gemini 2.5 Pro and 48 to GPT 5; the crop shows the counts as 67 + 48 = 115 but does not label them by model.",
+      "reason": "All quoted text and accuracy values are visible, and the prose identifies GPT 5 as the leader at k=10, which distinguishes that column from the k=3 column where DeepSeek Reasoner v3.1 and Grok 4 score higher than GPT 5."
+    }
+  ]
+}

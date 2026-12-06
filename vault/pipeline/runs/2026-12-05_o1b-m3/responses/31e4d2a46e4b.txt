@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F26",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column headers, table identifier, and page numbers are not shown.",
+      "reason": "The highlighted LR-2gram (tf-idf) row for TRAIN-CG contains all five reported percentages in the stated order, and the finding makes no additional comparison."
+    }
+  ]
+}

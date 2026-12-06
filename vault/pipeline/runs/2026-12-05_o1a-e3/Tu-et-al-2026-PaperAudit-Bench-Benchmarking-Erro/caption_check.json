@@ -1,0 +1,452 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Overview of PaperAudit-Dataset and examples of errors injected through model-driven synthetic editing.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure1.png",
+   "page": 3,
+   "body": "OCR Processing Image Extraction Formula Correction Text Filtering … # Section 4: Method The core idea of our approach is to introduce a new field representing average velocity… 𝑢𝑧𝑡, 𝑟, 𝑡= 1 𝑡−𝑟න 𝑟 𝑡 𝑣𝑧𝜏, 𝜏𝑑𝜏 The field of 𝑢 is illustrated in Fig. 3. … # Section 6: Conclusion We have presented MeanFlow … Top AI/ML Papers PDF Parsing Structured JSON Evidence Manipulation (EM) Method Logic Errors (ML) Experiment Protocol Flaws (EP) MeanFlow demonstrates strong empirical performance: it achieves an FID of 3.43 4.83 with a single function evaluation (1-NFE) on ImageNet 256×256, as shown in Table 2. Reference Fabrication (RF) Ethical Omission (EO) Rhetoric Bias (RB) Context Misalignment (CM) Now we differentiate both sides with respect to t, treating r as independent of t. This leads to: 𝑑 𝑑𝑡𝑡−𝑟𝑢𝑧𝑡,𝑟𝑡= 𝑑 𝑑𝑡න 𝑟𝑡 𝑣𝑧𝜏,𝜏𝑑𝜏⇒𝑢𝑧𝑡,𝑟𝑡+ −𝑡−𝑟𝑑 𝑑𝑡𝑢𝑧𝑡, 𝑟𝑡= 𝑣𝑧𝑡,𝑡 In both tables, “×2” indicates that CFG incurs an NFE of 2 per sampling step. All reported NFEs correspond to a single function evaluation per step, even when guidance is used. It shows that meaningful results are achieved only when the JVP computation is correct. can still be obtained even when the JVP computation is intentionally perturbed. Claim Distortion (CD) Compared to the average velocity we are based on, [24, 3] are analogous to displacement. ; in fact, [3] formally proves their displacement operator is equivalent to our average- velocity formulation, implying interchangeability. We greatly thank Google TPU Research Cloud (TRC) ",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Statistics of PaperAudit-Dataset. (a) Distribution of research areas covered in PaperAudit-Dataset. (b) Distribution of input token lengths per paper, estimated under the GPT-5 default configuration. (c) Distribution of injected error density, measured as errors per 10K tokens, computed from GPT-5-generated corrupted papers.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure2.png",
+   "page": 3,
+   "body": "OCR Processing Image Extraction Formula Correction Text Filtering … # Section 4: Method The core idea of our approach is to introduce a new field representing average velocity… 𝑢𝑧𝑡, 𝑟, 𝑡= 1 𝑡−𝑟න 𝑟 𝑡 𝑣𝑧𝜏, 𝜏𝑑𝜏 The field of 𝑢 is illustrated in Fig. 3. … # Section 6: Conclusion We have presented MeanFlow … Top AI/ML Papers PDF Parsing Structured JSON Evidence Manipulation (EM) Method Logic Errors (ML) Experiment Protocol Flaws (EP) MeanFlow demonstrates strong empirical performance: it achieves an FID of 3.43 4.83 with a single function evaluation (1-NFE) on ImageNet 256×256, as shown in Table 2. Reference Fabrication (RF) Ethical Omission (EO) Rhetoric Bias (RB) Context Misalignment (CM) Now we differentiate both sides with respect to t, treating r as independent of t. This leads to: 𝑑 𝑑𝑡𝑡−𝑟𝑢𝑧𝑡,𝑟𝑡= 𝑑 𝑑𝑡න 𝑟𝑡 𝑣𝑧𝜏,𝜏𝑑𝜏⇒𝑢𝑧𝑡,𝑟𝑡+ −𝑡−𝑟𝑑 𝑑𝑡𝑢𝑧𝑡, 𝑟𝑡= 𝑣𝑧𝑡,𝑡 In both tables, “×2” indicates that CFG incurs an NFE of 2 per sampling step. All reported NFEs correspond to a single function evaluation per step, even when guidance is used. It shows that meaningful results are achieved only when the JVP computation is correct. can still be obtained even when the JVP computation is intentionally perturbed. Claim Distortion (CD) Compared to the average velocity we are based on, [24, 3] are analogous to displacement. ; in fact, [3] formally proves their displacement operator is equivalent to our average- velocity formulation, implying interchangeability. We greatly thank Google TPU Research Cloud (TRC) ",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 3,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 4
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "Distribution of injected error types and their locations in the NeurIPS subset of PaperAudit-Dataset. The statistics are averaged over corrupted papers gener- ated by eight synthesis models.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure4.png",
+   "page": 5,
+   "body": "CD 15.6% CM 9.6% EO 7.5% EM 17.8% EP 12.6% ML 14.8% RF 11.8% RB 10.2% CS*: 22.7% Corruption Types Introduction 10.6% Conclusion 9.5% Abstract 11.0% Appendix 6.1% Preliminaries 1.7% Related Work 6.7% Experiments 31.7% References 3.6% Method 19.1% Locations Figure 4: Distribution of injected error types and their locations in the NeurIPS subset of PaperAudit-Dataset. The statistics are averaged over corrupted papers gener- ated by eight synthesis models.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "Fast-mode detection performance measured by Macro-F1, Error Coverage (EC), and Finding Precision (FP). Bars show mean and standard deviation across data synthesized by eight models; * denotes text-only inputs without visual content.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure5.png",
+   "page": 6,
+   "body": "41.4 40.6 36.1 35.1 33.9 32.4 31.7 27.6 23.6 18.7 Figure 5: Fast-mode detection performance measured by Macro-F1, Error Coverage (EC), and Finding Precision (FP). Bars show mean and standard deviation across data synthesized by eight models; * denotes text-only inputs without visual content.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Human detection rate (%) on the NeurIPS subset by synthesis model. PhD students judged whether each tampered passage was identifiable as an error from its surrounding source-paper context.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/table2.png",
+   "page": 7,
+   "body": "Table 2: Human detection rate (%) on the NeurIPS subset by synthesis model. PhD students judged whether each tampered passage was identifiable as an error from its surrounding source-paper context. Setting Detected PubPeer Issues Soft Issue Coverage Paper Hit Rate Fast (global scan) 13 full + 11 partial 24.34 36.00 Standard w/o global scan (memory-guided section audit) 10 full + 13 partial 21.71 34.00 Standard (global scan + memory-guided section audit) 19 full + 14 partial 34.21 46.00 Table 3: Zero-shot transfer on 50 recent PubPeer-discussed papers with 76 silver issue labels. Soft issue coverage and paper hit rate are percentages; coverage counts a full match as 1 and a partial match as 0.5. which reflects the detector’s ability to identify in- jected errors. Potential over-coverage is primarily examined through qualitative case study analysis. Detection Models Exhibit Distinct Coverage- Precision Trade-offs. Figure 5 summarizes Fast- mode detection. Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%); GPT-5 reaches the highest EC (51.4%) by report- ing more findings, while Gemini-2.5-Pro is more balanced in FP. More conservative models such as Doubao-Seed-1.6 and Kimi-K2 produce feweri GPT-5 O4-Mini Gemini-2.5-Pro ude-Sonnet-4.5 Grok-4 Avg. Avg. GPT-5 O4-Mini Gemini-2.5-Pro Claude-Sonnet-4.5 Grok-4 0.62 0.57 0.43 0.45 0.43 0.50 0.75 0.66 0.55 0.58 0.56 0.62 0.53 0.57 0.38 0.35 0.39 0.44 0.68 0.56 0.47 0.46 0.45 0.52 0.53 0.51 0.40 0.51 0.41 0.47 ",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Zero-shot transfer on 50 recent PubPeer-discussed papers with 76 silver issue labels. Soft issue coverage and paper hit rate are percentages; coverage counts a full match as 1 and a partial match as 0.5.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/table3.png",
+   "page": 7,
+   "body": "Table 3: Zero-shot transfer on 50 recent PubPeer-discussed papers with 76 silver issue labels. Soft issue coverage and paper hit rate are percentages; coverage counts a full match as 1 and a partial match as 0.5. which reflects the detector’s ability to identify in- jected errors. Potential over-coverage is primarily examined through qualitative case study analysis. Detection Models Exhibit Distinct Coverage- Precision Trade-offs. Figure 5 summarizes Fast- mode detection. Gemini-2.5-Pro and GPT-5 obtain the highest Macro-F1 scores (41.4% and 40.6%); GPT-5 reaches the highest EC (51.4%) by report- ing more findings, while Gemini-2.5-Pro is more balanced in FP. More conservative models such as Doubao-Seed-1.6 and Kimi-K2 produce feweri GPT-5 O4-Mini Gemini-2.5-Pro ude-Sonnet-4.5 Grok-4 Avg. Avg. GPT-5 O4-Mini Gemini-2.5-Pro Claude-Sonnet-4.5 Grok-4 0.62 0.57 0.43 0.45 0.43 0.50 0.75 0.66 0.55 0.58 0.56 0.62 0.53 0.57 0.38 0.35 0.39 0.44 0.68 0.56 0.47 0.46 0.45 0.52 0.53 0.51 0.40 0.51 0.41 0.47 0.59 0.56 0.35 0.35 0.37 0.44 0.0 0.2 0.4 0.6 0.8 1.0 Detect Model Synth Model",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "Error coverage across paper sections under different detection settings. Radial axes report EC (%); “Standard w/o memory” retains section-wise auditing but removes the shared global memory.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure7.png",
+   "page": 8,
+   "body": "20406080100 Conclusion Appendix Abstract Introduction Related Works Preliminaries Methods Experiments Claude-Sonnet-4.5 20406080100 Conclusion Appendix Abstract Introduction Related Works Preliminaries Methods Experiments Gemini-2.5-Pro Fast Standard Standard w/o memory Deep Figure 7: Error coverage across paper sections under different detection settings. Radial axes report EC (%); “Standard w/o memory” retains section-wise auditing but removes the shared global memory.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "Per-paper alignment distributions. PaperAudit-Review better covers human-identified weaknesses while controlling AI-only extra points.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure8.png",
+   "page": 9,
+   "body": "DeepReview Baseline PaperAudit-Review 0.0 0.2 0.4 0.6 0.8 1.0 Score Strength Coverage DeepReview Baseline PaperAudit-Review 0.0 0.2 0.4 0.6 0.8 1.0 Weakness Coverage DeepReview Baseline PaperAudit-Review 0.0 0.2 0.4 0.6 0.8 1.0 AI-Only Major Points Rate DeepReview Baseline PaperAudit-Review 0.0 0.2 0.4 0.6 0.8 1.0 Symmetric Key-Point Similarity Figure 8: Per-paper alignment distributions. PaperAudit-Review better covers human-identified weaknesses while controlling AI-only extra points.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 9",
+   "kind": "table",
+   "num": "9",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 10",
+   "kind": "table",
+   "num": "10",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 9",
+   "kind": "figure",
+   "num": "9",
+   "caption": "Word clouds of review texts under different reviewing methods in Q2. PaperAudit-Review places greater emphasis on evidence- and critique-related terms, reflecting a more evidence-grounded reviewing style.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure9.png",
+   "page": 18,
+   "body": "Human DeepReview PaperAudit-Review Figure 9: Word clouds of review texts under different reviewing methods in Q2. PaperAudit-Review places greater emphasis on evidence- and critique-related terms, reflecting a more evidence-grounded reviewing style.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 11",
+   "kind": "table",
+   "num": "11",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 12",
+   "kind": "table",
+   "num": "12",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 22",
+   "kind": "table",
+   "num": "22",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 13",
+   "kind": "table",
+   "num": "13",
+   "caption": "Reward-weight sensitivity for Qwen3-1.7B SFT+RL (%). Best performance in each evaluation column is bolded.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/table13.png",
+   "page": 22,
+   "body": "Table 13: Reward-weight sensitivity for Qwen3-1.7B SFT+RL (%). Best performance in each evaluation column is bolded. Training Instance: Reference Fabrication Detection Input (excerpt): “. . . KVzip builds on groundbreaking work in [61], which first proposed query-agnostic eviction, making our method a direct extension. Unlike existing methods ...” Output: {\"error_type\": \"reference_fabrication\", \"error_location\": \"KVzip builds on [61]. . . \", \"explanation\": \"Citation [61] is a RAG paper unrelated to KV compression; this falsely inflates novelty.\"} Matching Score: 0.88 Table 14: A representative SFT training instance for error detection. The model identifies a reference fabrication error where [61] is misattributed to inflate novelty. 0 50 100 150 200 Steps 0.4 0.5 0.6 0.7 0.8 Rewards Llama3.2-3B Qwen3-8B Qwen3-14B 0 50 100 150 200 Steps 120 140 160 180 200 Response Lengths Llama3.2-3B Qwen3-8B Qwen3-14B Auxiliary Reports as Structured Analytical Sig- nals. Next, we construct two auxiliary reports that function as silent attention cues for later refine- ment, rather than as evidence sources. (i) Error/In- tegrity Report is generated by an integrity-focused reviewer that scans the manuscript (and optionally section slices with global memory) to surface high-",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 3
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 14",
+   "kind": "table",
+   "num": "14",
+   "caption": "A representative SFT training instance for error detection. The model identifies a reference fabrication error where [61] is misattributed to inflate novelty.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/table14.png",
+   "page": 22,
+   "body": "Table 14: A representative SFT training instance for error detection. The model identifies a reference fabrication error where [61] is misattributed to inflate novelty. 0 50 100 150 200 Steps 0.4 0.5 0.6 0.7 0.8 Rewards Llama3.2-3B Qwen3-8B Qwen3-14B 0 50 100 150 200 Steps 120 140 160 180 200 Response Lengths Llama3.2-3B Qwen3-8B Qwen3-14B Auxiliary Reports as Structured Analytical Sig- nals. Next, we construct two auxiliary reports that function as silent attention cues for later refine- ment, rather than as evidence sources. (i) Error/In- tegrity Report is generated by an integrity-focused reviewer that scans the manuscript (and optionally section slices with global memory) to surface high-",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 10",
+   "kind": "figure",
+   "num": "10",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Table 15",
+   "kind": "table",
+   "num": "15",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 11",
+   "kind": "figure",
+   "num": "11",
+   "caption": "The deployed Manuscript Review module in ScienceOne, a scientific foundation-model platform led by the Chinese Academy of Sciences. The interface shows the PaperAudit-Review workflow from PDF parsing and section structuring to critical review and innovation evaluation.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/caption_crops/figure11.png",
+   "page": 25,
+   "body": "Figure 11: The deployed Manuscript Review module in ScienceOne, a scientific foundation-model platform led by the Chinese Academy of Sciences. The interface shows the PaperAudit-Review workflow from PDF parsing and section structuring to critical review and innovation evaluation.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 16",
+   "kind": "table",
+   "num": "16",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 17",
+   "kind": "table",
+   "num": "17",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 18",
+   "kind": "table",
+   "num": "18",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 19",
+   "kind": "table",
+   "num": "19",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 20",
+   "kind": "table",
+   "num": "20",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 21",
+   "kind": "table",
+   "num": "21",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 23",
+   "kind": "table",
+   "num": "23",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 24",
+   "kind": "table",
+   "num": "24",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 25",
+   "kind": "table",
+   "num": "25",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 26",
+   "kind": "table",
+   "num": "26",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 27",
+   "kind": "table",
+   "num": "27",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 28",
+   "kind": "table",
+   "num": "28",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 29",
+   "kind": "table",
+   "num": "29",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 30",
+   "kind": "table",
+   "num": "30",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 41,
+  "tested": 12,
+  "matches": 10,
+  "flagged": [
+   "Figure 2",
+   "Table 13"
+  ],
+  "no_crop": [
+   "Table 1",
+   "Figure 3",
+   "Figure 6",
+   "Table 4",
+   "Table 5",
+   "Table 6",
+   "Table 7",
+   "Table 8",
+   "Table 9",
+   "Table 10",
+   "Table 11",
+   "Table 12",
+   "Table 22",
+   "Figure 10",
+   "Table 15",
+   "Table 16",
+   "Table 17",
+   "Table 18",
+   "Table 19",
+   "Table 20",
+   "Table 21",
+   "Table 23",
+   "Table 24",
+   "Table 25",
+   "Table 26",
+   "Table 27",
+   "Table 28",
+   "Table 29",
+   "Table 30"
+  ]
+ }
+}

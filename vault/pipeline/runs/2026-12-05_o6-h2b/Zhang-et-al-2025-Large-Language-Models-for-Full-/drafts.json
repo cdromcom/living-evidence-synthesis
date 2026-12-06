@@ -1,0 +1,3922 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and psychology journals on 14 criteria, scoring higher on F1 but lower on accuracy than individual human reviewers (F1 score: 64.0% vs. 57.1%; accuracy: 87.5% vs. 88.8%).",
+     "quote": "Advanced reasoning LLMs (GPT-5 and GPT-o3) achieved comparable performances, which achieved 87.5% accuracy and 64.0% F1.",
+     "page": 7,
+     "link_reasons": {}
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 appraised mediation research reports in psychiatry and psychology, and their average scores tracked human reviewers' averages across 14 criteria (Pearson correlation: 0.71 for accuracy and 0.95 for F1 score).",
+     "quote": "Figure 2. Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance.",
+     "page": 7,
+     "link_reasons": {}
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for randomized exposure and nearly matched the best human reviewer (accuracy: 0.95-0.97 vs. 0.98; F1 score: 0.91-0.94 vs. 0.96).",
+     "quote": "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal benefit from detailed prompting.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in the expected order in psychiatry and psychology research reports, beating GPT-4o but trailing the best human reviewer (F1 score: 0.85-0.88 vs. 0.61-0.76 vs. 0.97-0.98).",
+     "quote": "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here, achieving high accuracy (0.86–0.93) and consistent F1 scores (0.85–0.88).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline mediator and outcome adjustment, trailing the best human reviewer but beating GPT-4o and GPT-4o-mini (accuracy: 0.94-0.97 vs. 0.98-0.99 vs. 0.89-0.93 vs. 0.73-0.78).",
+     "quote": "Determining whether the model adjusted for baseline measures of the mediator or outcome generally showed high but model-dependent performance: GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97), while GPT-4o-mini consistently performed more poorly.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology mediation research reports for covariate inclusion and trailed the best human reviewer (F1 score: 0.81-0.84 vs. 0.96-0.98; accuracy: 0.77-0.82 vs. 0.95-0.97).",
+     "quote": "Similar patterns held for exposure–outcome and mediator–outcome covariates, with GPT-o3 yielding the highest AUC (0.79–0.83) and precision (0.73–0.77), followed by GPT-5.",
+     "page": 17,
+     "link_reasons": {}
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for post-exposure controls and trailed the best human reviewer (F1 score: 0.23-0.37 vs. 0.89; accuracy: 0.74-0.93 vs. 0.99).",
+     "quote": "Identifying whether the model included post-exposure controls proved particularly challenging: despite high accuracy (>0.86), F1 scores were low (<0.37) due to poor precision (LLMs: 0.15–0.30 vs. the best human reviewer: 0.89).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator-outcome linearity tests, nearly matching the best human reviewer on accuracy but not F1 (accuracy: 0.91-0.92 vs. 0.93; F1 score: 0.00-0.03 vs. 0.17).",
+     "quote": "Severe class imbalance, characterized by the rarity of explicit linearity and interaction assessments in original studies, led to extremely low F1 scores (<0.10 for LLMs, 0.17 for humans) despite high accuracy (0.91–0.92).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for exposure-mediator interaction tests, beating GPT-4o and GPT-4o-mini but trailing the best human reviewer (F1 score: 0.53-0.59 vs. 0.22-0.26 vs. 0.03-0.04 vs. 0.89).",
+     "quote": "Reasoning models (GPT-5, GPT-o3) managed slightly better performance on interaction effects, reaching moderate F1 scores (0.50–0.60 compared to 0.89 for the best human reviewer), whereas non-reasoning models showed significantly weaker outcomes.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 identified causal mediation methods in psychiatry and psychology research reports better with detailed prompts but trailed the best human reviewer (F1 score: 0.48 to 0.78 for GPT-5, 0.19 to 0.54 for GPT-o3, 1.00 for the human).",
+     "quote": "Specifically, detailed prompting significantly improved performance in identifying studies that explicitly used causal mediation methods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35), alongside notable accuracy improvements.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports and trailed the best human reviewer (F1 score for assumption discussion: 0.44-0.54 vs. 0.98; for sensitivity analysis: 0.08-0.41 vs. 0.89).",
+     "quote": "However, detailed prompts had minimal impact on whether studies discussed underlying assumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement (+0.10 F1).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "statement": "Claude Sonnet 4 and Gemini 2.5 appraised mediation research reports in psychiatry and psychology and nearly matched GPT-5 and GPT-o3 in accuracy on most of the 14 criteria.",
+     "quote": "Both models demonstrated performance patterns broadly similar to the GPT family, with accuracies closely matching those of GPT-5 and o3 across most criteria.",
+     "page": 26,
+     "link_reasons": {}
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "type": "EVD",
+     "source_id": "F13",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-4o appraised mediation research reports in psychiatry and psychology; GPT-5 mainly overread wording as evidence of sound methods, while GPT-4o also mistook pre-exposure demographics for post-exposure controls.",
+     "quote": "Although reasoning models like GPT-5 achieved the high overall accuracy comparable to average human reviewers, most of its mistakes involve overinterpreting weak or misleading linguistic cues.",
+     "page": 9,
+     "link_reasons": {}
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 225,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 218,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.94",
+      "-0.97"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 248,
+     "length_ok": false,
+     "numbers_not_on_card": [
+      "-0.76",
+      "-0.88",
+      "-0.98"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.78",
+      "-0.93",
+      "-0.97",
+      "-0.99"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.82",
+      "-0.84",
+      "-0.97",
+      "-0.98"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.37",
+      "-0.93"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.03",
+      "-0.92"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.04",
+      "-0.26",
+      "-0.59"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.41",
+      "-0.54"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F12": {
+     "chars": 172,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F13": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and psychology journals on 14 criteria, scoring higher on F1 but lower on accuracy than individual human reviewers (F1 score: 64.0% vs. 57.1%; accuracy: 87.5% vs. 88.8%).",
+     "quote": "Advanced reasoning LLMs (GPT-5 and GPT-o3) achieved comparable performances, which achieved 87.5% accuracy and 64.0% F1.",
+     "page": 7,
+     "link_reasons": {}
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 appraised mediation research reports in psychiatry and psychology, and their average scores tracked human reviewers' averages across 14 criteria (Pearson correlation: 0.71 for accuracy and 0.95 for F1 score).",
+     "quote": "Figure 2. Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance.",
+     "page": 7,
+     "link_reasons": {}
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for randomized exposure and nearly matched the best human reviewer (accuracy: 0.95-0.97 vs. 0.98; F1 score: 0.91-0.94 vs. 0.96).",
+     "quote": "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal benefit from detailed prompting.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in the expected order in psychiatry and psychology research reports, beating GPT-4o but trailing the best human reviewer (F1 score: 0.85-0.88 vs. 0.61-0.76 vs. 0.97-0.98).",
+     "quote": "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here, achieving high accuracy (0.86–0.93) and consistent F1 scores (0.85–0.88).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline mediator and outcome adjustment, trailing the best human reviewer but beating GPT-4o and GPT-4o-mini (accuracy: 0.94-0.97 vs. 0.98-0.99 vs. 0.89-0.93 vs. 0.73-0.78).",
+     "quote": "Determining whether the model adjusted for baseline measures of the mediator or outcome generally showed high but model-dependent performance: GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97), while GPT-4o-mini consistently performed more poorly.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology mediation research reports for covariate inclusion and trailed the best human reviewer (F1 score: 0.81-0.84 vs. 0.96-0.98; accuracy: 0.77-0.82 vs. 0.95-0.97).",
+     "quote": "Similar patterns held for exposure–outcome and mediator–outcome covariates, with GPT-o3 yielding the highest AUC (0.79–0.83) and precision (0.73–0.77), followed by GPT-5.",
+     "page": 17,
+     "link_reasons": {}
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for post-exposure controls and trailed the best human reviewer (F1 score: 0.23-0.37 vs. 0.89; accuracy: 0.74-0.93 vs. 0.99).",
+     "quote": "Identifying whether the model included post-exposure controls proved particularly challenging: despite high accuracy (>0.86), F1 scores were low (<0.37) due to poor precision (LLMs: 0.15–0.30 vs. the best human reviewer: 0.89).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator-outcome linearity tests, nearly matching the best human reviewer on accuracy but not F1 (accuracy: 0.91-0.92 vs. 0.93; F1 score: 0.00-0.03 vs. 0.17).",
+     "quote": "Severe class imbalance, characterized by the rarity of explicit linearity and interaction assessments in original studies, led to extremely low F1 scores (<0.10 for LLMs, 0.17 for humans) despite high accuracy (0.91–0.92).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for exposure-mediator interaction tests, beating GPT-4o and GPT-4o-mini but trailing the best human reviewer (F1 score: 0.53-0.59 vs. 0.22-0.26 vs. 0.03-0.04 vs. 0.89).",
+     "quote": "Reasoning models (GPT-5, GPT-o3) managed slightly better performance on interaction effects, reaching moderate F1 scores (0.50–0.60 compared to 0.89 for the best human reviewer), whereas non-reasoning models showed significantly weaker outcomes.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-o3 identified causal mediation methods in psychiatry and psychology research reports better with detailed prompts but trailed the best human reviewer (F1 score: 0.48 to 0.78 for GPT-5, 0.19 to 0.54 for GPT-o3, 1.00 for the human).",
+     "quote": "Specifically, detailed prompting significantly improved performance in identifying studies that explicitly used causal mediation methods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35), alongside notable accuracy improvements.",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports and trailed the best human reviewer (F1 score for assumption discussion: 0.44-0.54 vs. 0.98; for sensitivity analysis: 0.08-0.41 vs. 0.89).",
+     "quote": "However, detailed prompts had minimal impact on whether studies discussed underlying assumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement (+0.10 F1).",
+     "page": 8,
+     "link_reasons": {}
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "statement": "Claude Sonnet 4 and Gemini 2.5 appraised mediation research reports in psychiatry and psychology and nearly matched GPT-5 and GPT-o3 in accuracy on most of the 14 criteria.",
+     "quote": "Both models demonstrated performance patterns broadly similar to the GPT family, with accuracies closely matching those of GPT-5 and o3 across most criteria.",
+     "page": 26,
+     "link_reasons": {}
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "type": "EVD",
+     "source_id": "F13",
+     "tier": "primary",
+     "statement": "GPT-5 and GPT-4o appraised mediation research reports in psychiatry and psychology; GPT-5 mainly overread wording as evidence of sound methods, while GPT-4o also mistook pre-exposure demographics for post-exposure controls.",
+     "quote": "Although reasoning models like GPT-5 achieved the high overall accuracy comparable to average human reviewers, most of its mistakes involve overinterpreting weak or misleading linguistic cues.",
+     "page": 9,
+     "link_reasons": {}
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 225,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 218,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.94",
+      "-0.97"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F4": {
+     "chars": 248,
+     "length_ok": false,
+     "numbers_not_on_card": [
+      "-0.76",
+      "-0.88",
+      "-0.98"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.78",
+      "-0.93",
+      "-0.97",
+      "-0.99"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.82",
+      "-0.84",
+      "-0.97",
+      "-0.98"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.37",
+      "-0.93"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 230,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.03",
+      "-0.92"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.04",
+      "-0.26",
+      "-0.59"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.41",
+      "-0.54"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F12": {
+     "chars": 172,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F13": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "Seven human reviewers varied in appraising mediation research reports against expert consensus, and the best reviewer did worse on linearity tests (average accuracy 97.7%; average F1 score 89.3% vs. 0.17 for linearity).",
+    "quote": "Moreover, human performance also varied substantially across reviewers: the top-performing reviewer achieved near-perfect performance on almost all criteria, with an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell to 0.17.",
+    "page": 7,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The best reviewer’s scores show how much an overall comparison can depend on the human baseline.",
+     "E-F2": "Variation among reviewers adds context to comparisons that use average human performance.",
+     "E-F3": "Variation among reviewers shows that the human baseline was not uniform across criteria.",
+     "E-F4": "The spread in human performance qualifies comparisons with models on individual criteria.",
+     "E-F5": "Individual reviewer scores put comparisons with average human performance in context.",
+     "E-F6": "The reviewer breakdown shows that a single human baseline hides differences among reviewers.",
+     "E-F7": "Human scores varied enough to matter when interpreting criterion-level comparisons.",
+     "E-F8": "Even the best human reviewer had a low F1 score on linearity tests.",
+     "E-F9": "Weaker reviewers missed positive cases and also flagged cases that consensus did not.",
+     "E-F10": "The range of reviewer performance qualifies comparisons with human accuracy.",
+     "E-F11": "The reviewers’ false positives and false negatives add context to model error patterns."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "GPT-5 and GPT-o3 gained more from detailed than basic prompts when identifying causal mediation in psychology and psychiatry research reports, while gains on temporal ordering were smaller (F1 score gains: 0.30-0.35 vs. about 0.01-0.03).",
+    "quote": "Second, detailed prompting yielded targeted rather than uniform gains, most notably improving causal mediation identification.",
+    "page": 9,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4",
+     "E-F8",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F3": "The prompt comparison shows that gains on one appraisal criterion did not carry over to every criterion.",
+     "E-F4": "Causal mediation identification showed the largest reported F1 gains from detailed prompts.",
+     "E-F8": "The linearity example shows that detailed prompts could make positive cases harder to detect.",
+     "E-F10": "Temporal ordering showed small F1 gains, and GPT-o3 ranked cases less well with detailed prompts.",
+     "E-F11": "The prompt comparison documents losses as well as gains in criterion-level performance."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "LLMs appraising mediation research reports were more accurate on shorter reports (mean word count: 623 in the most accurate fifth vs. 3,089 in the least accurate fifth; two-sample t-test p < 0.001).",
+    "quote": "Articles in the top accuracy quintile (highest 20%) averaged only 623 words, whereas those in the bottom accuracy quintile (lowest 20%) averaged significantly longer at 3,089 words (two-sample t-test; p<0.001).",
+    "page": 9,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The word-count comparison shows that overall appraisal accuracy varied with report length.",
+     "E-F3": "The length comparison gives corpus-level context without isolating its effect on this criterion.",
+     "E-F4": "Report length was associated with accuracy across reports, not tested separately for this criterion.",
+     "E-F5": "The length comparison adds context about the reports on which the models were most accurate.",
+     "E-F6": "The models’ least accurate reports were longer, a source of variation beyond the criteria themselves.",
+     "E-F7": "The word-count comparison qualifies benchmark accuracy without attributing errors on this criterion to length.",
+     "E-F8": "The report-level association does not establish whether length explains errors on this criterion.",
+     "E-F9": "The length result helps explain why scores from this collection may not carry over to reports of other lengths.",
+     "E-F10": "The most accurate reports were shorter, but the analysis does not isolate this criterion.",
+     "E-F11": "The length result adds report-level context to model errors without identifying a cause."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "LLMs appraising mediation research reports showed no significant accuracy difference between reports with and without an explicit methods section, and publication year was not significantly associated with accuracy (methods section p = 0.8).",
+    "quote": "Conversely, LLM performance did not differ significantly between papers with and without an explicit Methods section (p=0.8), suggesting that LLMs effectively identified methodological details even without explicit structural cues.",
+    "page": 9,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall accuracy showed no detected association with a methods heading or publication year.",
+     "E-F3": "The methods-section comparison adds context without testing the effect of headings on this criterion alone.",
+     "E-F4": "Neither report feature was associated with overall accuracy, but the analysis did not isolate this criterion.",
+     "E-F5": "The report-level comparison checks whether an explicit methods section made appraisal easier overall.",
+     "E-F6": "The analysis found no overall accuracy difference by methods heading, not equivalence on this criterion.",
+     "E-F7": "The report-level analysis does not show whether methods headings matter for this criterion specifically.",
+     "E-F8": "The heading and year results qualify the benchmark as a whole rather than explaining this criterion’s errors.",
+     "E-F9": "The analysis offers no evidence that the presence of a methods heading explained overall accuracy differences.",
+     "E-F10": "The publication-year result concerns overall accuracy rather than performance on this criterion alone.",
+     "E-F11": "The report-level analysis did not identify methods headings or year as explanations for overall accuracy differences."
+    }
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports showed weak confidence-score discrimination for randomization with both basic and detailed prompts (AUC: 0.22-0.62 vs. 0.33-0.49; PR-AUC: 0.19-0.40).",
+    "quote": "PR-AUC values were modest across models (0.19–0.40), consistent with <20% prevalence for this criterion and score-calibration differences; despite this, operating-point precision and recall remained high.",
+    "page": 17,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F3": "Randomization showed that strong binary judgments could coexist with weak confidence-score rankings.",
+     "E-F7": "Low positive prevalence helps explain why precision-recall results gave a different picture from AUC.",
+     "E-F8": "The sensitivity-analysis example shows why high AUC alone can mislead when positive cases are rare.",
+     "E-F11": "The gap between hard labels and confidence-score rankings exposes a weakness binary accuracy can miss."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "The Stuart et al. benchmark used 180 psychiatry and psychology research reports to assess mediation methods against expert consensus on 14 yes-or-no criteria (2,520 judgments per model run; fewer than 20% positive for randomization).",
+    "quote": "Each criterion required a binary assessment (Yes/No), yielding 2,520 total binary classifications per model run.",
+    "page": 5,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs appraise mediation methods in full-text research reports compared with expert reviewers?",
+    "original_wording": "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs judge the rigor of methods in full-text research reports?",
+    "original_wording": "To address these gaps, we designed and evaluated an LLM-based pipeline to automate methodological quality assessment from full-text articles."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How do LLMs’ errors in appraising research methods compare with those of expert reviewers?",
+    "original_wording": "We evaluated whether LLMs can reliably perform expert-level methodological review by comparing their performance against human experts and summarizing detailed error patterns."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs can match average human reviewers at extracting straightforward details about research methods.",
+    "quote": "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies where LLMs can reach the average human reviewer’s performance.",
+     "Q-Q2": "The claim limits human-level performance to straightforward details about methods.",
+     "Q-Q3": "The claim identifies the kind of judgment on which model errors need not exceed the average reviewer’s.",
+     "E-F1": "The overall comparison sets the human baseline for interpreting performance on simpler criteria.",
+     "E-F3": "The comparison on straightforward criteria supports parity with average reviewers on explicit details.",
+     "E-F4": "The causal mediation result helps define the boundary of the claim about straightforward extraction.",
+     "E-F5": "The criterion-level comparison helps show which details models can extract as well as people.",
+     "E-F7": "Performance on an individual criterion helps show why parity should be judged criterion by criterion.",
+     "E-F8": "Weak detection on difficult criteria limits the parity claim to straightforward extraction.",
+     "E-F9": "Performance on harder judgments shows why parity on simple extraction does not imply parity across the appraisal.",
+     "E-F11": "Criterion-level errors help distinguish simple extraction from assessments that still challenge models."
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Even advanced LLMs fall short of the best human reviewers at appraising research methods.",
+    "quote": "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim answers whether the tested models reach the strongest human performance.",
+     "Q-Q2": "The claim sets a limit on the accuracy of automated methods appraisal.",
+     "Q-Q3": "The claim distinguishes the strongest reviewers from the average human baseline when comparing errors.",
+     "E-F1": "The overall benchmark compares model performance with the human reviewer baseline.",
+     "E-F3": "Strong performance on straightforward criteria does not establish parity across the full appraisal.",
+     "E-F7": "Criterion-level performance adds context to the overall gap with the strongest reviewers.",
+     "E-F8": "Poor detection on some criteria helps explain why high overall accuracy does not establish expert-level appraisal.",
+     "E-F9": "Results on difficult judgments show where model performance can fall short.",
+     "E-F11": "Criterion-level errors help explain why strong models can still trail the best reviewers overall.",
+     "E-F14": "The strongest reviewer’s results show how high the human benchmark was and where even that reviewer struggled."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Human reviewers and LLMs may both rely on superficial wording when appraising research methods.",
+    "quote": "This suggests that while language models may overly rely on superficial linguistic cues, human reviewers may share similar tendencies.",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F13",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim offers a possible explanation for similar error patterns in people and models.",
+     "E-F2": "The correlation across criteria suggests shared difficulty but does not establish that both groups use the same cues.",
+     "E-F13": "The error patterns provide context for the hypothesis that superficial wording can mislead both groups.",
+     "E-F14": "False positives and missed cases among reviewers show that these kinds of errors are not unique to LLMs."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Accuracy alone can hide how poorly LLMs detect rare features when appraising research methods.",
+    "quote": "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers.",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim explains why overall accuracy is not enough to judge methods appraisal.",
+     "E-F7": "The criterion-level results show why accuracy can be misleading when positive cases are uncommon.",
+     "E-F8": "Weak detection of positive cases illustrates what an aggregate score can hide.",
+     "E-F18": "The confidence-score results show why precision-recall measures matter when positive cases are rare."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Methods appraisal benchmarks can provide a template for evaluating LLMs in other evidence reviews.",
+    "quote": "Our evaluation framework and pipeline are readily generalizable, providing a robust foundation for reproducible benchmarking and facilitating responsible integration of LLMs into diverse evidence-synthesis workflows.",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim concerns how to measure appraisal accuracy in other reviews, not how well the models will perform there.",
+     "E-F1": "The comparison with an expert reference standard illustrates the proposed benchmarking template.",
+     "E-F12": "The pipeline evidence grounds the proposed reuse of the evaluation approach."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The benchmark covered mediation analysis in psychiatry and psychology, so the results may not generalize to other methods.",
+    "quote": "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The overall comparison does not establish performance in other methodological domains.",
+     "E-F2": "Human and model performance may track differently on criteria outside mediation analysis.",
+     "E-F3": "Success on explicit mediation details may not transfer to other appraisal tasks.",
+     "E-F4": "The result concerns causal mediation rather than causal methods in general.",
+     "E-F5": "This criterion was assessed only in the context of mediation research.",
+     "E-F6": "The reported performance reflects a criterion applied to mediation reports.",
+     "E-F7": "The prevalence and difficulty of the criterion may differ in other domains.",
+     "E-F8": "The result does not establish how models judge analogous checks outside mediation analysis.",
+     "E-F9": "The difficult judgments tested may not resemble those in other methodological domains.",
+     "E-F10": "The result is limited to the temporal relationships examined in mediation reports.",
+     "E-F11": "The error patterns may not recur when the models appraise different methods.",
+     "E-F12": "The pipeline was demonstrated on mediation analysis rather than on other appraisal tasks."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The benchmark scored yes-or-no labels and did not test open-ended methods appraisals.",
+    "quote": "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The overall scores measure label agreement, not the quality of a written appraisal.",
+     "E-F3": "A correct label does not show that the model can explain the relevant methods detail.",
+     "E-F4": "Identifying causal mediation does not test whether the model can justify its assessment.",
+     "E-F5": "The score does not capture nuance beyond the yes-or-no judgment.",
+     "E-F6": "Performance on a fixed label does not establish competence at open-ended review.",
+     "E-F7": "The evaluation measures binary decisions rather than the quality of the model’s reasoning.",
+     "E-F8": "A binary label does not capture partial or qualified judgments about the criterion.",
+     "E-F9": "The model was not scored on how well it explained the harder judgments.",
+     "E-F10": "A temporal-order label does not reveal how well the model explains conflicting evidence.",
+     "E-F11": "The error analysis concerns incorrect labels rather than errors in written critiques.",
+     "E-F12": "The pipeline was not validated for open-ended methodological review."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The comparison required expert consensus labels, which are rarely available in routine methods reviews.",
+    "quote": "Additionally, comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Repeating the overall comparison requires a reference standard that routine review may lack.",
+     "E-F2": "The comparison across criteria relies on a common set of consensus labels.",
+     "E-F14": "The individual reviewer scores depend on access to the reconciled labels."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Rare positive cases can make accuracy look high even when models miss most of them.",
+    "quote": "As in many LLM benchmarks, class imbalance is a serious concern in our dataset: depending on the distribution of positives and negatives, a naïve classifier that always predicts one class could achieve deceptively high accuracy.",
+    "applies_to": [
+     "E-F1",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F11",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall accuracy can be driven by correct predictions of the common class.",
+     "E-F7": "A strong accuracy score can mask poor detection of a rare feature.",
+     "E-F8": "Rare positive labels can make weak detection look better when only accuracy is reported.",
+     "E-F9": "When positive cases are sparse, many correct negatives can conceal missed cases.",
+     "E-F11": "The balance of positive and negative cases affects how much each error type contributes to accuracy.",
+     "E-F18": "Rare positive cases matter when interpreting precision-recall performance from confidence scores."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "GPT-5 results came from single runs rather than averages across repeated runs like the other models.",
+    "quote": "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F1": "The models’ overall scores were not based on the same amount of repetition.",
+     "E-F2": "The single runs leave GPT-5’s contribution to the model comparison less certain.",
+     "E-F3": "The GPT-5 result does not show whether its performance repeats across runs.",
+     "E-F4": "The GPT-5 result on causal mediation lacks a repeated-run check.",
+     "E-F5": "The criterion-level comparison gives less information about GPT-5’s run-to-run stability.",
+     "E-F6": "A single run cannot show how much GPT-5’s result varies across runs.",
+     "E-F7": "The GPT-5 estimate for this criterion was not averaged over repeated runs.",
+     "E-F8": "The evaluation cannot show whether GPT-5’s performance on this criterion repeats.",
+     "E-F9": "The observed GPT-5 errors may not recur at the same rate on another run.",
+     "E-F10": "The GPT-5 result cannot establish how consistently it judges temporal ordering.",
+     "E-F11": "GPT-5’s observed errors cannot be separated from run-to-run variation.",
+     "E-F15": "The prompt comparison does not establish whether GPT-5’s gains repeat across runs."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Reviewers gave no continuous confidence scores, so their judgments could not be compared with models using AUC or PR-AUC.",
+    "quote": "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study.",
+    "applies_to": [
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F6": "The model’s confidence-score discrimination cannot be compared directly with that of human reviewers.",
+     "E-F7": "The confidence-based metrics have no equivalent human benchmark for this result.",
+     "E-F8": "The model’s ranking of cases cannot be judged against a human confidence ranking.",
+     "E-F18": "The randomization and sensitivity-analysis AUC results apply only to models."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "The reconciled reference labels could miss a problem if both reviewers overlooked it.",
+    "quote": "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Model and human accuracy both depend on the consensus not overlooking problems.",
+     "E-F2": "Shared reviewer oversights could affect comparisons based on the reconciled labels.",
+     "E-F14": "A reviewer’s agreement with consensus cannot reveal errors that both reviewers missed."
+    }
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The benchmark did not isolate whether reasoning architecture itself improved methods appraisal.",
+    "quote": "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models.",
+    "applies_to": [
+     "E-F1",
+     "E-F4",
+     "E-F9",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall differences between models cannot be attributed to their reasoning architectures alone.",
+     "E-F4": "The causal mediation comparison does not isolate architecture as the reason for a model’s performance.",
+     "E-F9": "Performance on harder judgments does not establish an intrinsic advantage for reasoning architectures.",
+     "E-F12": "The evaluated pipeline does not establish that its results depend on a particular reasoning architecture."
+    }
+   }
+  },
+  "dropped_links": [],
+  "writing_rules": {
+   "E-F14": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 237,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.03",
+     "-0.35"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F17": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.40",
+     "-0.49",
+     "-0.62"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F19": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 112,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 81,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 90,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "C-C4": {
+    "chars": 94,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 122,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 83,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 121,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 95,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and psychology journals on 14 criteria, scoring higher on F1 but lower on accuracy than individual human reviewers (F1 score: 64.0% vs. 57.1%; accuracy: 87.5% vs. 88.8%).",
+    "quote": "Advanced reasoning LLMs (GPT-5 and GPT-o3) achieved comparable performances, which achieved 87.5% accuracy and 64.0% F1.",
+    "page": 7,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 244,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.93,
+     "numbers_in_source": 0.957
+    },
+    "score": 0.93,
+    "spread": 0.097
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and psychology journals on 14 criteria",
+      "verdict": "supported",
+      "words": "Across 14 methodological criteria in 180 full-text articles ... Advanced reasoning LLMs (GPT-5 and GPT-o3)"
+     },
+     {
+      "detail": "scoring higher on F1 (64.0% vs. 57.1%) and lower on accuracy (87.5% vs. 88.8%)",
+      "verdict": "supported",
+      "words": "averaged 88.8% accuracy and 57.1% F1 ... achieved 87.5% accuracy and 64.0% F1"
+     },
+     {
+      "detail": "than individual human reviewers",
+      "verdict": "partly",
+      "words": "individual human reviewers (before reconciliation) averaged 88.8% accuracy and 57.1% F1"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that the comparison is to pre-reconciliation averages across individual human reviewers (and averaged across GPT-5 and GPT-o3)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 appraised mediation research reports in psychiatry and psychology, and their average scores tracked human reviewers' averages across 14 criteria (Pearson correlation: 0.71 for accuracy and 0.95 for F1 score).",
+    "quote": "Figure 2. Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance.",
+    "page": 7,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.513,
+     "numbers_in_source": 0.744
+    },
+    "score": 0.513,
+    "spread": 0.551
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5 and GPT-o3 appraised mediation research reports in psychiatry and psychology, and their average scores tracked human reviewers' averages across 14 criteria (Pearson correlation: 0.71 for accuracy and 0.95 for F1 score).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.513,
+      "numbers_in_source": 0.744
+     },
+     "score": 0.513,
+     "spread": 0.551
+    },
+    "numbers": [
+     {
+      "number": "14",
+      "found_in": "numbers_list",
+      "where": "Number of methodological criteria (Figure 2, Both panels, Points); not shown in spans or screenshot"
+     },
+     {
+      "number": "0.71",
+      "found_in": "span",
+      "where": "page 1 span ('accuracy correlation 0.71'), screenshot, and numbers_list (Figure 2, Left panel)"
+     },
+     {
+      "number": "0.95",
+      "found_in": "numbers_list",
+      "where": "F1 Pearson r (Figure 2, Right panel, Annotation); conflicts with 0.97 in the page 1 span and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "F1 correlation is 0.95 in the Numbers list (Figure 2) but 0.97 in the page 1 span and screenshot",
+     "Figure 2 plot is absent from the screenshot, so 0.95 and 14 criteria cannot be verified visually"
+    ],
+    "verdict": "extraction_problem",
+    "proposal": "",
+    "changes": [],
+    "note": "Check Figure 2 on page 7 of the PDF to verify whether the right-panel F1 Pearson correlation annotation is 0.95 (as in the Numbers list) or 0.97 (as in the page 1 text and screenshot), and confirm the 14 criteria.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 appraised mediation research reports in psychiatry and psychology",
+      "verdict": "supported",
+      "words": "advanced reasoning LLMs (GPT-5 and GPT-o3)"
+     },
+     {
+      "detail": "average scores tracked human reviewers' averages across 14 criteria",
+      "verdict": "supported",
+      "words": "Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance."
+     },
+     {
+      "detail": "Pearson correlation: 0.71 for accuracy and 0.95 for F1 score",
+      "verdict": "supported",
+      "words": "Pearson r = 0.71 for accuracy and r = 0.95 for F1 in Figure 2"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for randomized exposure and nearly matched the best human reviewer (accuracy: 0.95-0.97 vs. 0.98; F1 score: 0.91-0.94 vs. 0.96).",
+    "quote": "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal benefit from detailed prompting.",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 218,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.94",
+     "-0.97"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.732,
+     "numbers_in_source": 0.818
+    },
+    "score": 0.732,
+    "spread": 0.407
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for randomized exposure",
+      "verdict": "supported",
+      "words": "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized"
+     },
+     {
+      "detail": "nearly matched the best human reviewer (accuracy: 0.95-0.97 vs. 0.98; F1 score: 0.91-0.94 vs. 0.96)",
+      "verdict": "supported",
+      "words": "achieved 0.95–0.97 accuracy across basic and detailed prompts (best human reviewer: 0.98) and 0.91–0.94 F1 (best human reviewer: 0.96 in Figure 4)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in the expected order in psychiatry and psychology research reports, beating GPT-4o but trailing the best human reviewer (F1 score: 0.85-0.88 vs. 0.61-0.76 vs. 0.97-0.98).",
+    "quote": "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here, achieving high accuracy (0.86–0.93) and consistent F1 scores (0.85–0.88).",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 248,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-0.76",
+     "-0.88",
+     "-0.98"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.897,
+     "numbers_in_source": 0.951
+    },
+    "score": 0.897,
+    "spread": 0.082
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in the expected order in psychiatry and psychology research reports",
+      "verdict": "supported",
+      "words": "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here ... Whether exposure temporally preceded mediator and whether mediator temporally preceded outcome"
+     },
+     {
+      "detail": "beating GPT-4o (F1 score: 0.85-0.88 vs. 0.61-0.76)",
+      "verdict": "supported",
+      "words": "consistent F1 scores (0.85–0.88). GPT-4o showed mixed performance (accuracy 0.61–0.75; F1 0.61–0.76)"
+     },
+     {
+      "detail": "trailing the best human reviewer (F1 score: 0.97-0.98)",
+      "verdict": "supported",
+      "words": "best human reviewer: 0.97–0.99 accuracy, 0.97–0.98 F1"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline mediator and outcome adjustment, trailing the best human reviewer but beating GPT-4o and GPT-4o-mini (accuracy: 0.94-0.97 vs. 0.98-0.99 vs. 0.89-0.93 vs. 0.73-0.78).",
+    "quote": "Determining whether the model adjusted for baseline measures of the mediator or outcome generally showed high but model-dependent performance: GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97), while GPT-4o-mini consistently performed more poorly.",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 246,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.78",
+     "-0.93",
+     "-0.97",
+     "-0.99"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.89,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.89,
+    "spread": 0.071
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline mediator and outcome adjustment",
+      "verdict": "supported",
+      "words": "Determining whether the model adjusted for baseline measures of the mediator or outcome ... GPT-5 and GPT-o3"
+     },
+     {
+      "detail": "trailing the best human reviewer (accuracy: 0.94-0.97 vs. 0.98-0.99)",
+      "verdict": "supported",
+      "words": "GPT-5 and GPT-o3 achieved 0.94–0.97 accuracy (best human reviewer: 0.98–0.99)"
+     },
+     {
+      "detail": "beating GPT-4o (0.89-0.93) and GPT-4o-mini (0.73-0.78)",
+      "verdict": "supported",
+      "words": "compared with 0.89–0.93 for GPT-4o and 0.73–0.78 for GPT-4o-mini"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology mediation research reports for covariate inclusion and trailed the best human reviewer (F1 score: 0.81-0.84 vs. 0.96-0.98; accuracy: 0.77-0.82 vs. 0.95-0.97).",
+    "quote": "Similar patterns held for exposure–outcome and mediator–outcome covariates, with GPT-o3 yielding the highest AUC (0.79–0.83) and precision (0.73–0.77), followed by GPT-5.",
+    "page": 17,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2",
+     "stance": "supports",
+     "why": "LLMs trailed the best human reviewer on covariate checks."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.82",
+     "-0.84",
+     "-0.97",
+     "-0.98"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.682,
+     "numbers_in_source": 0.897
+    },
+    "score": 0.682,
+    "spread": 0.352
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 checked psychiatry and psychology mediation research reports for covariate inclusion",
+      "verdict": "supported",
+      "words": "Across the three covariate-inclusion criteria, GPT-5 and GPT-o3"
+     },
+     {
+      "detail": "trailed the best human reviewer (F1 score: 0.81-0.84 vs. 0.96-0.98; accuracy: 0.77-0.82 vs. 0.95-0.97)",
+      "verdict": "supported",
+      "words": "achieved 0.77–0.82 accuracy and 0.81–0.84 F1 (best human reviewer: 0.95–0.97 accuracy, 0.96–0.98 F1)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for post-exposure controls and trailed the best human reviewer (F1 score: 0.23-0.37 vs. 0.89; accuracy: 0.74-0.93 vs. 0.99).",
+    "quote": "Identifying whether the model included post-exposure controls proved particularly challenging: despite high accuracy (>0.86), F1 scores were low (<0.37) due to poor precision (LLMs: 0.15–0.30 vs. the best human reviewer: 0.89).",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.37",
+     "-0.93"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.69,
+     "numbers_in_source": 0.796
+    },
+    "score": 0.69,
+    "spread": 0.482
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for post-exposure controls",
+      "verdict": "supported",
+      "words": "Identifying whether the model included post-exposure controls proved particularly challenging"
+     },
+     {
+      "detail": "trailed the best human reviewer (F1 score: 0.23-0.37 vs. 0.89; accuracy: 0.74-0.93 vs. 0.99)",
+      "verdict": "supported",
+      "words": "yielding 0.23–0.37 F1 (best human reviewer: 0.89) ... and 0.74–0.93 accuracy (best human reviewer: 0.99)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator-outcome linearity tests, nearly matching the best human reviewer on accuracy but not F1 (accuracy: 0.91-0.92 vs. 0.93; F1 score: 0.00-0.03 vs. 0.17).",
+    "quote": "Severe class imbalance, characterized by the rarity of explicit linearity and interaction assessments in original studies, led to extremely low F1 scores (<0.10 for LLMs, 0.17 for humans) despite high accuracy (0.91–0.92).",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 230,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.03",
+     "-0.92"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.837,
+     "numbers_in_source": 0.897
+    },
+    "score": 0.837,
+    "spread": 0.197
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator-outcome linearity tests",
+      "verdict": "supported",
+      "words": "On mediator-outcome linearity assessments ... GPT-5 and GPT-o3"
+     },
+     {
+      "detail": "nearly matching the best human reviewer on accuracy (0.91-0.92 vs. 0.93) but not F1 (0.00-0.03 vs. 0.17)",
+      "verdict": "supported",
+      "words": "0.00–0.03 for GPT-5 and GPT-o3) and humans (0.17) ... despite 0.91–0.92 accuracy for reasoning models (best human reviewer: 0.93)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for exposure-mediator interaction tests, beating GPT-4o and GPT-4o-mini but trailing the best human reviewer (F1 score: 0.53-0.59 vs. 0.22-0.26 vs. 0.03-0.04 vs. 0.89).",
+    "quote": "Reasoning models (GPT-5, GPT-o3) managed slightly better performance on interaction effects, reaching moderate F1 scores (0.50–0.60 compared to 0.89 for the best human reviewer), whereas non-reasoning models showed significantly weaker outcomes.",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.04",
+     "-0.26",
+     "-0.59"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.685,
+     "numbers_in_source": 0.874
+    },
+    "score": 0.685,
+    "spread": 0.281
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for exposure-mediator interaction tests",
+      "verdict": "supported",
+      "words": "Reasoning models (GPT-5, GPT-o3) managed slightly better performance on interaction effects"
+     },
+     {
+      "detail": "beating GPT-4o and GPT-4o-mini but trailing the best human reviewer (F1 score: 0.53-0.59 vs. 0.22-0.26 vs. 0.03-0.04 vs. 0.89)",
+      "verdict": "supported",
+      "words": "achieved moderate F1 scores of 0.53–0.59 ... (best human reviewer: 0.89 F1 ... whereas non-reasoning models had much lower F1 (GPT-4o: 0.22–0.26; GPT-4o-mini: 0.03–0.04)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-o3 identified causal mediation methods in psychiatry and psychology research reports better with detailed prompts but trailed the best human reviewer (F1 score: 0.48 to 0.78 for GPT-5, 0.19 to 0.54 for GPT-o3, 1.00 for the human).",
+    "quote": "Specifically, detailed prompting significantly improved performance in identifying studies that explicitly used causal mediation methods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35), alongside notable accuracy improvements.",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C2",
+     "stance": "supports",
+     "why": "Even with detailed prompts, LLMs trailed the best human."
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 244,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.871,
+     "numbers_in_source": 0.962
+    },
+    "score": 0.871,
+    "spread": 0.194
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 identified causal mediation methods in psychiatry and psychology research reports better with detailed prompts",
+      "verdict": "supported",
+      "words": "detailed prompting significantly improved performance in identifying studies that explicitly used causal mediation methods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35)"
+     },
+     {
+      "detail": "trailed the best human reviewer (F1 score: 0.48 to 0.78 for GPT-5, 0.19 to 0.54 for GPT-o3, 1.00 for the human)",
+      "verdict": "supported",
+      "words": "GPT-5 (+0.30, from 0.48 to 0.78 ... and GPT-o3 (+0.35, from 0.19 to 0.54 ... though all models remained below the best human reviewer (1.00 accuracy and 1.00 F1)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports and trailed the best human reviewer (F1 score for assumption discussion: 0.44-0.54 vs. 0.98; for sensitivity analysis: 0.08-0.41 vs. 0.89).",
+    "quote": "However, detailed prompts had minimal impact on whether studies discussed underlying assumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement (+0.10 F1).",
+    "page": 8,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.41",
+     "-0.54"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.712,
+     "numbers_in_source": 0.862
+    },
+    "score": 0.712,
+    "spread": 0.175
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports and trailed the best human reviewer",
+      "verdict": "supported",
+      "words": "Across models and prompts, F1 remained modest ... and low ... vs. ... for best human reviewer"
+     },
+     {
+      "detail": "F1 score for assumption discussion: 0.44-0.54 vs. 0.98; for sensitivity analysis: 0.08-0.41 vs. 0.89",
+      "verdict": "supported",
+      "words": "assumption discussion (0.44–0.54 vs. 0.98 for best human reviewer ... and low on sensitivity analyses (0.08–0.41 vs. 0.89 for best human reviewer)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "statement": "Claude Sonnet 4 and Gemini 2.5 appraised mediation research reports in psychiatry and psychology and nearly matched GPT-5 and GPT-o3 in accuracy on most of the 14 criteria.",
+    "quote": "Both models demonstrated performance patterns broadly similar to the GPT family, with accuracies closely matching those of GPT-5 and o3 across most criteria.",
+    "page": 26,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 172,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.773,
+     "numbers_in_source": 0.838
+    },
+    "score": 0.773,
+    "spread": 0.128
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "Claude Sonnet 4 and Gemini 2.5 appraised mediation research reports in psychiatry and psychology",
+      "verdict": "supported",
+      "words": "two additional non-ChatGPT models (Claude Sonnet 4 and Gemini 2.5)"
+     },
+     {
+      "detail": "nearly matched GPT-5 and GPT-o3 in accuracy on most of the 14 criteria",
+      "verdict": "supported",
+      "words": "with accuracies closely matching those of GPT-5 and o3 across most criteria"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "primary",
+    "statement": "GPT-5 and GPT-4o appraised mediation research reports in psychiatry and psychology; GPT-5 mainly overread wording as evidence of sound methods, while GPT-4o also mistook pre-exposure demographics for post-exposure controls.",
+    "quote": "Although reasoning models like GPT-5 achieved the high overall accuracy comparable to average human reviewers, most of its mistakes involve overinterpreting weak or misleading linguistic cues.",
+    "page": 9,
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.769,
+     "numbers_in_source": 0.818
+    },
+    "score": 0.769,
+    "spread": 0.122
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-4o appraised mediation research reports in psychiatry and psychology",
+      "verdict": "supported",
+      "words": "reasoning models like GPT-5 ... Older models such as GPT-4o"
+     },
+     {
+      "detail": "GPT-5 mainly overread wording as evidence of sound methods",
+      "verdict": "supported",
+      "words": "most of its mistakes involve overinterpreting weak or misleading linguistic cues"
+     },
+     {
+      "detail": "GPT-4o also mistook pre-exposure demographics for post-exposure controls",
+      "verdict": "supported",
+      "words": "it often misclassified routine demographic adjustments—such as “adjusted for age, sex, and depressive mood”—as control for post-exposure variables, when these covariates were actually pre-exposure factors"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "Seven human reviewers varied in appraising mediation research reports against expert consensus, and the best reviewer did worse on linearity tests (average accuracy 97.7%; average F1 score 89.3% vs. 0.17 for linearity).",
+    "quote": "Moreover, human performance also varied substantially across reviewers: the top-performing reviewer achieved near-perfect performance on almost all criteria, with an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell to 0.17.",
+    "page": 7,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The best reviewer’s scores show how much an overall comparison can depend on the human baseline.",
+     "E-F2": "Variation among reviewers adds context to comparisons that use average human performance.",
+     "E-F3": "Variation among reviewers shows that the human baseline was not uniform across criteria.",
+     "E-F4": "The spread in human performance qualifies comparisons with models on individual criteria.",
+     "E-F5": "Individual reviewer scores put comparisons with average human performance in context.",
+     "E-F6": "The reviewer breakdown shows that a single human baseline hides differences among reviewers.",
+     "E-F7": "Human scores varied enough to matter when interpreting criterion-level comparisons.",
+     "E-F8": "Even the best human reviewer had a low F1 score on linearity tests.",
+     "E-F9": "Weaker reviewers missed positive cases and also flagged cases that consensus did not.",
+     "E-F10": "The range of reviewer performance qualifies comparisons with human accuracy.",
+     "E-F11": "The reviewers’ false positives and false negatives add context to model error patterns."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.908,
+     "numbers_in_source": 0.971
+    },
+    "score": 0.908,
+    "spread": 0.036
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "Seven human reviewers varied in appraising mediation research reports against expert consensus",
+      "verdict": "supported",
+      "words": "There were seven human reviewers in the original Stuart et al.[7] study and there is substantial variation in their performance"
+     },
+     {
+      "detail": "the best reviewer did worse on linearity tests (average accuracy 97.7%; average F1 score 89.3% vs. 0.17 for linearity)",
+      "verdict": "supported",
+      "words": "the top-performing reviewer achieved near-perfect performance on almost all criteria, with an average accuracy of 97.7% and F1 of 89.3%, except for linearity tests, where the F1 fell to 0.17"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "GPT-5 and GPT-o3 gained more from detailed than basic prompts when identifying causal mediation in psychology and psychiatry research reports, while gains on temporal ordering were smaller (F1 score gains: 0.30-0.35 vs. about 0.01-0.03).",
+    "quote": "Second, detailed prompting yielded targeted rather than uniform gains, most notably improving causal mediation identification.",
+    "page": 9,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4",
+     "E-F8",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F3": "The prompt comparison shows that gains on one appraisal criterion did not carry over to every criterion.",
+     "E-F4": "Causal mediation identification showed the largest reported F1 gains from detailed prompts.",
+     "E-F8": "The linearity example shows that detailed prompts could make positive cases harder to detect.",
+     "E-F10": "Temporal ordering showed small F1 gains, and GPT-o3 ranked cases less well with detailed prompts.",
+     "E-F11": "The prompt comparison documents losses as well as gains in criterion-level performance."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Prompt-detail effects are not covered by any claim here."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 237,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.03",
+     "-0.35"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.787,
+     "numbers_in_source": 0.903
+    },
+    "score": 0.787,
+    "spread": 0.281
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "GPT-5 and GPT-o3 gained more from detailed than basic prompts when identifying causal mediation in psychology and psychiatry research reports (F1 score gains: 0.30-0.35)",
+      "verdict": "supported",
+      "words": "detailed prompting yielded targeted rather than uniform gains, most notably improving causal mediation identification ... large F1 gains on causal mediation (+0.30 to +0.35)"
+     },
+     {
+      "detail": "while gains on temporal ordering were smaller (about 0.01-0.03)",
+      "verdict": "partly",
+      "words": "Prompt engineering provided only modest improvements (F1 gains: ~0.01–0.03; accuracy gains: ~0.01–0.06)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that the ~0.01–0.03 temporal ordering F1 gains were reported across evaluated models rather than isolated solely to GPT-5 and GPT-o3."
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "LLMs appraising mediation research reports were more accurate on shorter reports (mean word count: 623 in the most accurate fifth vs. 3,089 in the least accurate fifth; two-sample t-test p < 0.001).",
+    "quote": "Articles in the top accuracy quintile (highest 20%) averaged only 623 words, whereas those in the bottom accuracy quintile (lowest 20%) averaged significantly longer at 3,089 words (two-sample t-test; p<0.001).",
+    "page": 9,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "The word-count comparison shows that overall appraisal accuracy varied with report length.",
+     "E-F3": "The length comparison gives corpus-level context without isolating its effect on this criterion.",
+     "E-F4": "Report length was associated with accuracy across reports, not tested separately for this criterion.",
+     "E-F5": "The length comparison adds context about the reports on which the models were most accurate.",
+     "E-F6": "The models’ least accurate reports were longer, a source of variation beyond the criteria themselves.",
+     "E-F7": "The word-count comparison qualifies benchmark accuracy without attributing errors on this criterion to length.",
+     "E-F8": "The report-level association does not establish whether length explains errors on this criterion.",
+     "E-F9": "The length result helps explain why scores from this collection may not carry over to reports of other lengths.",
+     "E-F10": "The most accurate reports were shorter, but the analysis does not isolate this criterion.",
+     "E-F11": "The length result adds report-level context to model errors without identifying a cause."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Report length effects on accuracy are not covered by any claim."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.899,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.899,
+    "spread": 0.154
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "LLMs appraising mediation research reports were more accurate on shorter reports",
+      "verdict": "supported",
+      "words": "LLMs performed significantly worse on longer articles"
+     },
+     {
+      "detail": "mean word count: 623 in the most accurate fifth vs. 3,089 in the least accurate fifth; two-sample t-test p < 0.001",
+      "verdict": "supported",
+      "words": "Articles in the top accuracy quintile (highest 20%) averaged only 623 words, whereas those in the bottom accuracy quintile (lowest 20%) averaged significantly longer at 3,089 words (two-sample t-test; p<0.001)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "LLMs appraising mediation research reports showed no significant accuracy difference between reports with and without an explicit methods section, and publication year was not significantly associated with accuracy (methods section p = 0.8).",
+    "quote": "Conversely, LLM performance did not differ significantly between papers with and without an explicit Methods section (p=0.8), suggesting that LLMs effectively identified methodological details even without explicit structural cues.",
+    "page": 9,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall accuracy showed no detected association with a methods heading or publication year.",
+     "E-F3": "The methods-section comparison adds context without testing the effect of headings on this criterion alone.",
+     "E-F4": "Neither report feature was associated with overall accuracy, but the analysis did not isolate this criterion.",
+     "E-F5": "The report-level comparison checks whether an explicit methods section made appraisal easier overall.",
+     "E-F6": "The analysis found no overall accuracy difference by methods heading, not equivalence on this criterion.",
+     "E-F7": "The report-level analysis does not show whether methods headings matter for this criterion specifically.",
+     "E-F8": "The heading and year results qualify the benchmark as a whole rather than explaining this criterion’s errors.",
+     "E-F9": "The analysis offers no evidence that the presence of a methods heading explained overall accuracy differences.",
+     "E-F10": "The publication-year result concerns overall accuracy rather than performance on this criterion alone.",
+     "E-F11": "The report-level analysis did not identify methods headings or year as explanations for overall accuracy differences."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Methods section and year effects are not covered by any claim."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.928,
+     "numbers_in_source": 0.959
+    },
+    "score": 0.928,
+    "spread": 0.059
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "LLMs appraising mediation research reports showed no significant accuracy difference between reports with and without an explicit methods section (p = 0.8)",
+      "verdict": "supported",
+      "words": "LLM performance did not differ significantly between papers with and without an explicit Methods section (p=0.8)"
+     },
+     {
+      "detail": "publication year was not significantly associated with accuracy",
+      "verdict": "supported",
+      "words": "whereas publication year showed no significant effect"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports showed weak confidence-score discrimination for randomization with both basic and detailed prompts (AUC: 0.22-0.62 vs. 0.33-0.49; PR-AUC: 0.19-0.40).",
+    "quote": "PR-AUC values were modest across models (0.19–0.40), consistent with <20% prevalence for this criterion and score-calibration differences; despite this, operating-point precision and recall remained high.",
+    "page": 17,
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F3": "Randomization showed that strong binary judgments could coexist with weak confidence-score rankings.",
+     "E-F7": "Low positive prevalence helps explain why precision-recall results gave a different picture from AUC.",
+     "E-F8": "The sensitivity-analysis example shows why high AUC alone can mislead when positive cases are rare.",
+     "E-F11": "The gap between hard labels and confidence-score rankings exposes a weakness binary accuracy can miss."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.40",
+     "-0.49",
+     "-0.62"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.781,
+     "numbers_in_source": 0.912
+    },
+    "score": 0.781,
+    "spread": 0.179
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 appraising mediation research reports showed weak confidence-score discrimination for randomization with both basic and detailed prompts",
+      "verdict": "supported",
+      "words": "GPT-4o exhibited higher discrimination under basic prompting (AUC 0.62) than other models (0.22–0.36); this difference narrowed with detailed prompting (GPT-4o 0.49; others 0.33–0.44)"
+     },
+     {
+      "detail": "AUC: 0.22-0.62 vs. 0.33-0.49; PR-AUC: 0.19-0.40",
+      "verdict": "supported",
+      "words": "AUC was 0.22–0.62 (basic) and 0.33–0.49 (detailed) and PR-AUC was 0.19–0.40"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "The Stuart et al. benchmark used 180 psychiatry and psychology research reports to assess mediation methods against expert consensus on 14 yes-or-no criteria (2,520 judgments per model run; fewer than 20% positive for randomization).",
+    "quote": "Each criterion required a binary assessment (Yes/No), yielding 2,520 total binary classifications per model run.",
+    "page": 5,
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C5",
+     "stance": "supports",
+     "why": "Describes the benchmark design that could serve as a template."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.885,
+     "numbers_in_source": 0.949
+    },
+    "score": 0.885,
+    "spread": 0.106
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "The Stuart et al. benchmark used 180 psychiatry and psychology research reports to assess mediation methods against expert consensus",
+      "verdict": "supported",
+      "words": "We analyzed the same set of 180 articles analyzed by Stuart et al. [7], which were selected from the articles published between 2013 and 2018 in the 15 highest-impact psychiatry and psychology journals"
+     },
+     {
+      "detail": "14 yes-or-no criteria (2,520 judgments per model run; fewer than 20% positive for randomization)",
+      "verdict": "supported",
+      "words": "Each criterion required a binary assessment (Yes/No), yielding 2,520 total binary classifications per model run ... consistent with <20% prevalence for this criterion"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?",
+    "original_wording": "Here, using causal mediation analysis as a representative methodological domain, we benchmarked state-of-the-art LLMs against expert human reviewers across 180 full-text scientific articles.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 112,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?",
+    "original_wording": "To address these gaps, we designed and evaluated an LLM-based pipeline to automate methodological quality assessment from full-text articles.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 81,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How do LLMs’ errors in appraising research methods compare with those of expert reviewers?",
+    "original_wording": "We evaluated whether LLMs can reliably perform expert-level methodological review by comparing their performance against human experts and summarizing detailed error patterns.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs can match average human reviewers at extracting straightforward details about research methods.",
+    "quote": "Our study demonstrates that as of September 2025, state-of-the-art LLMs can match average human reviewers in extracting straightforward methodological information from systematic reviews.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies where LLMs can reach the average human reviewer’s performance.",
+     "Q-Q2": "The claim limits human-level performance to straightforward details about methods.",
+     "Q-Q3": "The claim identifies the kind of judgment on which model errors need not exceed the average reviewer’s.",
+     "E-F1": "The overall comparison sets the human baseline for interpreting performance on simpler criteria.",
+     "E-F3": "The comparison on straightforward criteria supports parity with average reviewers on explicit details.",
+     "E-F4": "The causal mediation result helps define the boundary of the claim about straightforward extraction.",
+     "E-F5": "The criterion-level comparison helps show which details models can extract as well as people.",
+     "E-F7": "Performance on an individual criterion helps show why parity should be judged criterion by criterion.",
+     "E-F8": "Weak detection on difficult criteria limits the parity claim to straightforward extraction.",
+     "E-F9": "Performance on harder judgments shows why parity on simple extraction does not imply parity across the appraisal.",
+     "E-F11": "Criterion-level errors help distinguish simple extraction from assessments that still challenge models."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Says LLMs match average humans on simple method items, a direct partial answer on accuracy."
+     },
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Compares LLM performance with human reviewers on straightforward method items."
+     },
+     "E-F4": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Strong LLM scores on the fairly simple temporal-order check back the claim."
+     },
+     "E-F7": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: LLMs did poorly on post-exposure controls, though this item may not count as straightforward."
+     },
+     "E-F8": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Accuracy near the best human, with humans also low on F1; this rare item is not clearly straightforward."
+     },
+     "E-F9": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: LLMs trail humans on interaction tests; this is a harder item than simple extraction."
+     },
+     "E-F11": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: LLMs trail on assumptions and sensitivity analysis, partly against the claim of matching humans."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says LLMs match average human reviewers, a positive answer on accuracy."
+     },
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says LLMs can match average humans, so they evaluate rigor accurately."
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Says LLMs are on par with average humans, so their errors are comparable."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "LLM accuracy and F1 are comparable to individual human reviewers."
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Near-human accuracy on a simple design check."
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Reasoning models performed strongly on temporal order."
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Accuracy close to human level on baseline adjustment."
+     },
+     "E-F7": {
+      "stance": "refutes",
+      "why": "LLMs trailed humans far behind on post-exposure controls."
+     },
+     "E-F8": {
+      "stance": "refutes",
+      "why": "LLM F1 near zero on linearity, below humans."
+     },
+     "E-F9": {
+      "stance": "refutes",
+      "why": "LLMs fell well short on interaction tests."
+     },
+     "E-F11": {
+      "stance": "refutes",
+      "why": "LLMs were weak on assumptions and sensitivity analyses."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "LLMs can match average human reviewers",
+      "verdict": "partly",
+      "words": "as of September 2025, state-of-the-art LLMs can match average human reviewers"
+     },
+     {
+      "detail": "at extracting straightforward details about research methods",
+      "verdict": "supported",
+      "words": "in extracting straightforward methodological information from systematic reviews"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Qualify 'LLMs' as 'state-of-the-art LLMs' (as of September 2025) to match the scope of the claim."
+   },
+   "status": "content verified by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Even advanced LLMs fall short of the best human reviewers at appraising research methods.",
+    "quote": "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers, highlighting the importance of criterion-specific deployment strategies.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim answers whether the tested models reach the strongest human performance.",
+     "Q-Q2": "The claim sets a limit on the accuracy of automated methods appraisal.",
+     "Q-Q3": "The claim distinguishes the strongest reviewers from the average human baseline when comparing errors.",
+     "E-F1": "The overall benchmark compares model performance with the human reviewer baseline.",
+     "E-F3": "Strong performance on straightforward criteria does not establish parity across the full appraisal.",
+     "E-F7": "Criterion-level performance adds context to the overall gap with the strongest reviewers.",
+     "E-F8": "Poor detection on some criteria helps explain why high overall accuracy does not establish expert-level appraisal.",
+     "E-F9": "Results on difficult judgments show where model performance can fall short.",
+     "E-F11": "Criterion-level errors help explain why strong models can still trail the best reviewers overall.",
+     "E-F14": "The strongest reviewer’s results show how high the human benchmark was and where even that reviewer struggled."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Answers that LLM accuracy is limited, since they still fall short of the best humans."
+     },
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Directly compares LLMs with the best human reviewers on method appraisal."
+     },
+     "E-F14": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: The best human was near-perfect on almost all criteria, above what the LLMs scored."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Says even advanced LLMs fall short of the best humans, a shortfall."
+     },
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Reports a gap versus top reviewers, so accuracy is limited."
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "LLM errors exceed those of the best expert reviewers."
+     },
+     "E-F1": {
+      "stance": "refutes",
+      "why": "Shows parity with average humans, not a clear shortfall."
+     },
+     "E-F3": {
+      "stance": "refutes",
+      "why": "Models nearly matched the best human reviewer here."
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Best human reviewer clearly outperformed all models."
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Models trailed the best human, though only by a little."
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Best model F1 was far below the best human."
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Large F1 gap to the best human reviewer."
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Best human reviewer was near-perfect on almost all criteria."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Even advanced LLMs fall short of the best human reviewers at appraising research methods",
+      "verdict": "supported",
+      "words": "Notably, even the most advanced LLM models tested remain outperformed by the best human reviewers"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Human reviewers and LLMs may both rely on superficial wording when appraising research methods.",
+    "quote": "This suggests that while language models may overly rely on superficial linguistic cues, human reviewers may share similar tendencies.",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F2",
+     "E-F13",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim offers a possible explanation for similar error patterns in people and models.",
+     "E-F2": "The correlation across criteria suggests shared difficulty but does not establish that both groups use the same cues.",
+     "E-F13": "The error patterns provide context for the hypothesis that superficial wording can mislead both groups.",
+     "E-F14": "False positives and missed cases among reviewers show that these kinds of errors are not unique to LLMs."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Describes an error tendency shared by LLMs and human reviewers."
+     },
+     "E-F2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Human and LLM scores correlate across criteria, which hints at shared failure modes."
+     },
+     "E-F14": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: The best human also failed on linearity, as LLMs did, hinting at shared cue reliance."
+     }
+    },
+    "link_stance": {
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Says humans and LLMs share a tendency to rely on wording, so their errors are alike."
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "LLM scores track human scores across criteria, so both find the same items hard."
+     },
+     "E-F13": {
+      "stance": "supports",
+      "why": "Model errors came from overreading wording cues."
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Humans also struggled on rare linearity tests, a shared weakness."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Human reviewers and LLMs may both rely on superficial wording when appraising research methods",
+      "verdict": "supported",
+      "words": "This suggests that while language models may overly rely on superficial linguistic cues, human reviewers may share similar tendencies"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Accuracy alone can hide how poorly LLMs detect rare features when appraising research methods.",
+    "quote": "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers.",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim explains why overall accuracy is not enough to judge methods appraisal.",
+     "E-F7": "The criterion-level results show why accuracy can be misleading when positive cases are uncommon.",
+     "E-F8": "Weak detection of positive cases illustrates what an aggregate score can hide.",
+     "E-F18": "The confidence-score results show why precision-recall measures matter when positive cases are rare."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q2": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Shows high accuracy hides poor LLM detection of rare features, limiting the accuracy answer."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "refutes",
+      "why": "Says high accuracy can mask poor detection of rare features."
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "High accuracy but very low F1 hid weak detection."
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "High accuracy coexisted with near-zero F1 on a rare feature."
+     },
+     "E-F18": {
+      "stance": "supports",
+      "why": "Weak score discrimination on a rare criterion despite decent accuracy."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Accuracy alone can hide how poorly LLMs detect rare features when appraising research methods",
+      "verdict": "partly",
+      "words": "To mitigate this, we recommend complementary metrics less sensitive to class imbalance, such as F1 scores and PR-AUC, which provide better discriminatory power when benchmarking models against human reviewers"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Include the recommendation from C4 to pair accuracy with class-imbalance-resistant metrics such as F1 and PR-AUC."
+   },
+   "status": "content verified by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Methods appraisal benchmarks can provide a template for evaluating LLMs in other evidence reviews.",
+    "quote": "Our evaluation framework and pipeline are readily generalizable, providing a robust foundation for reproducible benchmarking and facilitating responsible integration of LLMs into diverse evidence-synthesis workflows.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F1",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The comparison with an expert reference standard illustrates the proposed benchmarking template.",
+     "E-F12": "The pipeline evidence grounds the proposed reuse of the evaluation approach."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q2": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: About whether the framework generalizes, not about how accurate LLMs are."
+     },
+     "E-F1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Shows the benchmark yields clear results, but does not test use in other reviews."
+     },
+     "E-F12": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: The framework applied across model families, loosely backing its reuse elsewhere."
+     }
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Frames the benchmark as a sound basis for measuring LLM accuracy."
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "The 180-report, 14-criterion benchmark worked for comparing LLMs and humans."
+     },
+     "E-F12": {
+      "stance": "supports",
+      "why": "Other LLMs showed similar patterns, so the benchmark generalizes across models."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "Methods appraisal benchmarks can provide a template for evaluating LLMs in other evidence reviews",
+      "verdict": "supported",
+      "words": "Our evaluation framework and pipeline are readily generalizable, providing a robust foundation for reproducible benchmarking and facilitating responsible integration of LLMs into diverse evidence-synthesis workflows"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The benchmark covered mediation analysis in psychiatry and psychology, so the results may not generalize to other methods.",
+    "quote": "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The overall comparison does not establish performance in other methodological domains.",
+     "E-F2": "Human and model performance may track differently on criteria outside mediation analysis.",
+     "E-F3": "Success on explicit mediation details may not transfer to other appraisal tasks.",
+     "E-F4": "The result concerns causal mediation rather than causal methods in general.",
+     "E-F5": "This criterion was assessed only in the context of mediation research.",
+     "E-F6": "The reported performance reflects a criterion applied to mediation reports.",
+     "E-F7": "The prevalence and difficulty of the criterion may differ in other domains.",
+     "E-F8": "The result does not establish how models judge analogous checks outside mediation analysis.",
+     "E-F9": "The difficult judgments tested may not resemble those in other methodological domains.",
+     "E-F10": "The result is limited to the temporal relationships examined in mediation reports.",
+     "E-F11": "The error patterns may not recur when the models appraise different methods.",
+     "E-F12": "The pipeline was demonstrated on mediation analysis rather than on other appraisal tasks."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 122,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The benchmark covered mediation analysis in psychiatry and psychology, so the results may not generalize to other methods",
+      "verdict": "supported",
+      "words": "First, it specifically focuses on synthesizing methodological details of mediation analysis; thus, our findings might not translate directly to other methodological domains"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The benchmark scored yes-or-no labels and did not test open-ended methods appraisals.",
+    "quote": "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "The overall scores measure label agreement, not the quality of a written appraisal.",
+     "E-F3": "A correct label does not show that the model can explain the relevant methods detail.",
+     "E-F4": "Identifying causal mediation does not test whether the model can justify its assessment.",
+     "E-F5": "The score does not capture nuance beyond the yes-or-no judgment.",
+     "E-F6": "Performance on a fixed label does not establish competence at open-ended review.",
+     "E-F7": "The evaluation measures binary decisions rather than the quality of the model’s reasoning.",
+     "E-F8": "A binary label does not capture partial or qualified judgments about the criterion.",
+     "E-F9": "The model was not scored on how well it explained the harder judgments.",
+     "E-F10": "A temporal-order label does not reveal how well the model explains conflicting evidence.",
+     "E-F11": "The error analysis concerns incorrect labels rather than errors in written critiques.",
+     "E-F12": "The pipeline was not validated for open-ended methodological review."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The benchmark scored yes-or-no labels and did not test open-ended methods appraisals",
+      "verdict": "supported",
+      "words": "Second, our evaluation relied on binary labels, whereas more nuanced, open-ended assessments could enhance the applicability of our findings to broader methodological synthesis"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The comparison required expert consensus labels, which are rarely available in routine methods reviews.",
+    "quote": "Additionally, comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Repeating the overall comparison requires a reference standard that routine review may lack.",
+     "E-F2": "The comparison across criteria relies on a common set of consensus labels.",
+     "E-F14": "The individual reviewer scores depend on access to the reconciled labels."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The comparison required expert consensus labels, which are rarely available in routine methods reviews",
+      "verdict": "supported",
+      "words": "Additionally, comparative evaluations of this nature depend heavily on gold-standard reference labels, which are seldom accessible in practice"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Rare positive cases can make accuracy look high even when models miss most of them.",
+    "quote": "As in many LLM benchmarks, class imbalance is a serious concern in our dataset: depending on the distribution of positives and negatives, a naïve classifier that always predicts one class could achieve deceptively high accuracy.",
+    "applies_to": [
+     "E-F1",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F11",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall accuracy can be driven by correct predictions of the common class.",
+     "E-F7": "A strong accuracy score can mask poor detection of a rare feature.",
+     "E-F8": "Rare positive labels can make weak detection look better when only accuracy is reported.",
+     "E-F9": "When positive cases are sparse, many correct negatives can conceal missed cases.",
+     "E-F11": "The balance of positive and negative cases affects how much each error type contributes to accuracy.",
+     "E-F18": "Rare positive cases matter when interpreting precision-recall performance from confidence scores."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 83,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Rare positive cases can make accuracy look high even when models miss most of them",
+      "verdict": "supported",
+      "words": "class imbalance is a serious concern in our dataset: depending on the distribution of positives and negatives, a naïve classifier that always predicts one class could achieve deceptively high accuracy"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "GPT-5 results came from single runs rather than averages across repeated runs like the other models.",
+    "quote": "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F1": "The models’ overall scores were not based on the same amount of repetition.",
+     "E-F2": "The single runs leave GPT-5’s contribution to the model comparison less certain.",
+     "E-F3": "The GPT-5 result does not show whether its performance repeats across runs.",
+     "E-F4": "The GPT-5 result on causal mediation lacks a repeated-run check.",
+     "E-F5": "The criterion-level comparison gives less information about GPT-5’s run-to-run stability.",
+     "E-F6": "A single run cannot show how much GPT-5’s result varies across runs.",
+     "E-F7": "The GPT-5 estimate for this criterion was not averaged over repeated runs.",
+     "E-F8": "The evaluation cannot show whether GPT-5’s performance on this criterion repeats.",
+     "E-F9": "The observed GPT-5 errors may not recur at the same rate on another run.",
+     "E-F10": "The GPT-5 result cannot establish how consistently it judges temporal ordering.",
+     "E-F11": "GPT-5’s observed errors cannot be separated from run-to-run variation.",
+     "E-F15": "The prompt comparison does not establish whether GPT-5’s gains repeat across runs."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "GPT-5 results came from single runs rather than averages across repeated runs like the other models",
+      "verdict": "supported",
+      "words": "Results for GPT-4o, GPT-4o-mini, and GPT-o3 are all averaged over 5 runs; GPT-5 used single runs due to preview access limitations"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Reviewers gave no continuous confidence scores, so their judgments could not be compared with models using AUC or PR-AUC.",
+    "quote": "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study.",
+    "applies_to": [
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F6": "The model’s confidence-score discrimination cannot be compared directly with that of human reviewers.",
+     "E-F7": "The confidence-based metrics have no equivalent human benchmark for this result.",
+     "E-F8": "The model’s ranking of cases cannot be judged against a human confidence ranking.",
+     "E-F18": "The randomization and sensitivity-analysis AUC results apply only to models."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 121,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Reviewers gave no continuous confidence scores, so their judgments could not be compared with models using AUC or PR-AUC",
+      "verdict": "supported",
+      "words": "Note that we did not compute AUC and PR-AUC for the human benchmark, as these metrics require continuous confidence scores, which were not provided by reviewers in the initial study"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "The reconciled reference labels could miss a problem if both reviewers overlooked it.",
+    "quote": "Importantly, this consensus process also enables us to assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Model and human accuracy both depend on the consensus not overlooking problems.",
+     "E-F2": "Shared reviewer oversights could affect comparisons based on the reconciled labels.",
+     "E-F14": "A reviewer’s agreement with consensus cannot reveal errors that both reviewers missed."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "The reconciled reference labels could miss a problem if both reviewers overlooked it",
+      "verdict": "supported",
+      "words": "assess the accuracy of individual human reviewers against the consensus standard, under the assumption that at least one reviewer would have identified any methodological error or oversight"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The benchmark did not isolate whether reasoning architecture itself improved methods appraisal.",
+    "quote": "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks as well as exploring fine-tuning of open-weight models.",
+    "applies_to": [
+     "E-F1",
+     "E-F4",
+     "E-F9",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall differences between models cannot be attributed to their reasoning architectures alone.",
+     "E-F4": "The causal mediation comparison does not isolate architecture as the reason for a model’s performance.",
+     "E-F9": "Performance on harder judgments does not establish an intrinsic advantage for reasoning architectures.",
+     "E-F12": "The evaluated pipeline does not establish that its results depend on a particular reasoning architecture."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "The benchmark did not isolate whether reasoning architecture itself improved methods appraisal",
+      "verdict": "supported",
+      "words": "future studies could systematically investigate whether reasoning models inherently outperform others on such tasks"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  }
+ }
+}

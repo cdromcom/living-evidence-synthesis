@@ -1,0 +1,771 @@
+{
+ "checked_findings": 81,
+ "flagged": [
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "F5",
+   "pages": [
+    4,
+    5
+   ],
+   "numbers": [
+    "8",
+    "1",
+    "28.3%",
+    "36",
+    "1",
+    "28.1%",
+    "36",
+    "128",
+    "4",
+    "90.5%",
+    "114",
+    "126",
+    "8",
+    "90.3%",
+    "112",
+    "81.7%",
+    "103",
+    "2",
+    "68.5%",
+    "87",
+    "3",
+    "53.2%",
+    "67",
+    "7",
+    "51.2%",
+    "63",
+    "6",
+    "50.8%",
+    "65",
+    "5"
+   ],
+   "not_on_cited_pages": [
+    "28.3%",
+    "112",
+    "103",
+    "68.5%",
+    "53.2%",
+    "51.2%",
+    "63",
+    "6",
+    "50.8%",
+    "65"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "GPT-5-mini exact-match concordance with human consensus varied widely across the 8 NavGuide domains, lowest in domain 1 (selection bias: 28.3%, n=36 in Figure 1; 28.1%, 36/128 in text) and highest in ",
+   "tokens": [
+    "28.3%",
+    "112",
+    "103",
+    "68.5%",
+    "53.2%",
+    "51.2%",
+    "63",
+    "6",
+    "50.8%",
+    "65"
+   ],
+   "found": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "control": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F5.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/highlights/F5_s1_p5.png"
+   ],
+   "result": [
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot",
+    "no screenshot"
+   ]
+  },
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "F7",
+   "pages": [
+    4
+   ],
+   "numbers": [
+    "124",
+    "128",
+    "8",
+    "1,007",
+    "12",
+    "924",
+    "58",
+    "25",
+    "0"
+   ],
+   "not_on_cited_pages": [
+    "12"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "LLMs assessed 124 to 128 citations per domain across 8 NavGuide domains (1,007 paper-domain pairs total), excluding 12 citations for at least one domain due to missing or misformatted passages; human ",
+   "tokens": [
+    "12"
+   ],
+   "found": [
+    0.3205202440459503
+   ],
+   "control": [
+    0.18548111266235376
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F7.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/highlights/F7_s1_p4.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/highlights/F7_s2_p4.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "F15",
+   "pages": [
+    5,
+    7
+   ],
+   "numbers": [
+    "924",
+    "66.2%",
+    "612",
+    "924",
+    "93.6%",
+    "865",
+    "924",
+    "6.4%",
+    "59",
+    "924"
+   ],
+   "not_on_cited_pages": [
+    "6.4%"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "When human consensus was rated 'low' RoB (n=924), GPT-5-mini achieved 66.2% (612/924) exact-match concordance, 93.6% (865/924) partial-match concordance, and 6.4% (59/924) directional disagreement.",
+   "tokens": [
+    "6.4%"
+   ],
+   "found": [
+    null
+   ],
+   "control": [
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F15.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/highlights/F15_s1_p5.png"
+   ],
+   "result": [
+    "no screenshot"
+   ]
+  },
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "F16",
+   "pages": [
+    5
+   ],
+   "numbers": [
+    "58",
+    "39.7%",
+    "23",
+    "58",
+    "72.4%",
+    "42",
+    "58",
+    "27.6%",
+    "16",
+    "58"
+   ],
+   "not_on_cited_pages": [
+    "27.6%",
+    "16"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "When human consensus was rated 'probably low' RoB (n=58), GPT-5-mini achieved 39.7% (23/58) exact-match concordance, 72.4% (42/58) partial-match concordance, and 27.6% (16/58) directional disagreement",
+   "tokens": [
+    "27.6%",
+    "16"
+   ],
+   "found": [
+    null,
+    null
+   ],
+   "control": [
+    null,
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F16.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/highlights/F16_s1_p5.png"
+   ],
+   "result": [
+    "no screenshot",
+    "no screenshot"
+   ]
+  },
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "F17",
+   "pages": [
+    5
+   ],
+   "numbers": [
+    "25",
+    "48%",
+    "12",
+    "25",
+    "60%",
+    "15",
+    "25",
+    "40%",
+    "10",
+    "25"
+   ],
+   "not_on_cited_pages": [
+    "40%",
+    "10"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "When human consensus was rated 'probably high' RoB (n=25), GPT-5-mini achieved 48% (12/25) exact-match concordance, 60% (15/25) partial-match concordance, and 40% (10/25) directional disagreement.",
+   "tokens": [
+    "40%",
+    "10"
+   ],
+   "found": [
+    0.9089089111584988,
+    0.5830318485783351
+   ],
+   "control": [
+    0.03344359315889199,
+    0.5
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/crops/F17.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/highlights/F17_s1_p5.png"
+   ],
+   "result": [
+    "seen on screenshot",
+    "unclear (a changed number also scored high)"
+   ]
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "F10",
+   "pages": [
+    9,
+    10
+   ],
+   "numbers": [
+    "56",
+    "60",
+    "954.4",
+    "956.1",
+    "16"
+   ],
+   "not_on_cited_pages": [
+    "954.4",
+    "956.1"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Across 56 RCTs, most LLM RoB-2 assessments completed within 60 seconds, saving an average of 954.4 seconds per RCT for DeepSeek-R1 and 956.1 seconds per RCT for ChatGPT-5 (approximately 16 minutes) co",
+   "tokens": [
+    "954.4",
+    "956.1"
+   ],
+   "found": [
+    0.011149234694764568,
+    0.016711544556423437
+   ],
+   "control": [
+    null,
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F10.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/highlights/F10_s1_p9.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "F12",
+   "pages": [
+    7,
+    14,
+    66
+   ],
+   "numbers": [
+    "1",
+    "2021",
+    "2020",
+    "2018",
+    "0.81",
+    "95%",
+    "-0.53",
+    "2.15",
+    "56.2%",
+    "0.0195",
+    "315",
+    "300",
+    "0.46",
+    "95%",
+    "-1.15",
+    "2.07",
+    "83.4%",
+    "0.0001",
+    "229",
+    "218"
+   ],
+   "not_on_cited_pages": [
+    "2021",
+    "2018",
+    "0.81",
+    "-0.53",
+    "2.15",
+    "56.2%",
+    "0.0195",
+    "315",
+    "300",
+    "0.46",
+    "-1.15",
+    "2.07",
+    "83.4%",
+    "0.0001",
+    "229",
+    "218"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "-0.53",
+    "-1.15"
+   ],
+   "statement": "In Study 1 post-hoc meta-reanalysis after excluding LLM-1 high-risk RCTs (Ansund 2021, Hojan 2020, Ma 2018), random-effects pooled mean difference was 0.81 (95% CI -0.53 to 2.15; I² 56.2%, p=0.0195; N",
+   "tokens": [
+    "2021",
+    "2018",
+    "0.81",
+    "-0.53",
+    "2.15",
+    "56.2%",
+    "0.0195",
+    "315",
+    "300",
+    "0.46",
+    "-1.15",
+    "2.07",
+    "83.4%",
+    "0.0001",
+    "229",
+    "218"
+   ],
+   "found": [
+    0.03127268541803531,
+    0.07689227884198684,
+    0.9835710092738871,
+    0.8019817250196203,
+    0.9431608967215258,
+    0.8819879672337663,
+    0.9528232399335145,
+    0.9818024768455021,
+    0.9894703132238821,
+    0.9818024673912916,
+    0.8783302924599063,
+    0.4711328303885484,
+    0.9650290515332739,
+    0.9239242508150916,
+    0.3593961107599609,
+    0.990500849386654
+   ],
+   "control": [
+    0.10540615538931515,
+    0.07526720793015353,
+    0.05207991403921583,
+    0.05746196663627844,
+    0.33067300027464747,
+    0.6769569923610974,
+    0.5802189452871933,
+    0.08109645933619902,
+    0.030924399297513908,
+    0.02554809456627491,
+    0.07057973867368861,
+    0.9543578545371754,
+    0.04041250887755524,
+    0.08371857419147259,
+    0.2269996540549964,
+    0.0864174974195942
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F12.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/highlights/F12_s1_p66.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "unclear (a changed number also scored high)",
+    "unclear (a changed number also scored high)",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "F13",
+   "pages": [
+    7,
+    13,
+    67
+   ],
+   "numbers": [
+    "2",
+    "2012",
+    "2022",
+    "0.00",
+    "95%",
+    "-0.39",
+    "0.38",
+    "84.2%",
+    "0.05",
+    "95%",
+    "-0.06",
+    "0.16",
+    "58.9%",
+    "0.85",
+    "95%",
+    "0.44",
+    "1.61",
+    "0.0%",
+    "0.87",
+    "95%",
+    "0.28",
+    "2.69",
+    "77.7%"
+   ],
+   "not_on_cited_pages": [
+    "2012",
+    "2022",
+    "0.00",
+    "-0.39",
+    "0.38",
+    "84.2%",
+    "0.05",
+    "-0.06",
+    "0.16",
+    "58.9%",
+    "0.85",
+    "0.44",
+    "1.61",
+    "0.87",
+    "0.28",
+    "2.69",
+    "77.7%"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "-0.06",
+    "-0.39"
+   ],
+   "statement": "In Study 2 post-hoc meta-reanalysis after excluding LLM-1 high-risk RCTs (Lam 2012, Zotcheva 2022), random-effects estimates were SMD 0.00 (95% CI -0.39 to 0.38; I² 84.2%) for exercise on global cogni",
+   "tokens": [
+    "2012",
+    "2022",
+    "0.00",
+    "-0.39",
+    "0.38",
+    "84.2%",
+    "0.05",
+    "-0.06",
+    "0.16",
+    "58.9%",
+    "0.85",
+    "0.44",
+    "1.61",
+    "0.87",
+    "0.28",
+    "2.69",
+    "77.7%"
+   ],
+   "found": [
+    0.40298796224255284,
+    0.5403709565855458,
+    0.8162589598300348,
+    0.7926424317328173,
+    0.38095225008797573,
+    0.7770315111997879,
+    0.5745775617923057,
+    0.5,
+    0.6894654130914639,
+    0.24792052511170318,
+    0.8720172463371475,
+    0.5914375064477252,
+    0.3809523332820143,
+    0.8667675513319435,
+    0.86941481543974,
+    0.12542458844575574,
+    0.7790277373662133
+   ],
+   "control": [
+    0.2610776284480382,
+    0.22699977785836445,
+    0.84544053748069,
+    0.27930781843738156,
+    0.591437506447725,
+    0.3701094589250498,
+    0.3540907095721142,
+    0.47689701642712806,
+    0.7689178480653931,
+    0.3647361157867173,
+    0.4029879622425526,
+    0.5858393573165657,
+    0.318007850292183,
+    0.6564118808322764,
+    0.43108313535014564,
+    0.20735751028498645,
+    0.1372884775415299
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/highlights/F13_s1_p67.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "seen on screenshot",
+    "unclear (a changed number also scored high)",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "unclear (a changed number also scored high)",
+    "not found: JP check",
+    "seen on screenshot",
+    "unclear (a changed number also scored high)",
+    "not found: JP check",
+    "unclear (a changed number also scored high)",
+    "seen on screenshot",
+    "not found: JP check",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "F14",
+   "pages": [
+    68
+   ],
+   "numbers": [
+    "4",
+    "2006",
+    "0.93",
+    "95%",
+    "0.83",
+    "1.04",
+    "18.9%",
+    "0.2695",
+    "0.2012",
+    "0.98",
+    "95%",
+    "0.66",
+    "1.45",
+    "52.3%",
+    "0.0985",
+    "0.8888"
+   ],
+   "not_on_cited_pages": [
+    "2006",
+    "0.93",
+    "95%",
+    "0.83",
+    "1.04",
+    "18.9%",
+    "0.2695",
+    "0.2012",
+    "0.98",
+    "95%",
+    "0.66",
+    "1.45",
+    "52.3%",
+    "0.0985",
+    "0.8888"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In Study 4 post-hoc meta-reanalysis after excluding Oldroyd 2006, random-effects risk ratio was 0.93 (95% CI 0.83 to 1.04; I² 18.9%, p=0.2695; overall p=0.2012) for all-cause mortality and 0.98 (95% C",
+   "tokens": [
+    "2006",
+    "0.93",
+    "95%",
+    "0.83",
+    "1.04",
+    "18.9%",
+    "0.2695",
+    "0.2012",
+    "0.98",
+    "0.66",
+    "1.45",
+    "52.3%",
+    "0.0985",
+    "0.8888"
+   ],
+   "found": [
+    0.019150584308949226,
+    0.9924033603855583,
+    0.7389224396078856,
+    0.9543578699036671,
+    0.9813847853113917,
+    0.8745754115542442,
+    0.9843017075984553,
+    0.7065193655222188,
+    0.9755781410999596,
+    0.723013007320181,
+    0.8439240262488692,
+    0.9507006862735488,
+    0.9818024736940992,
+    0.9815947825689808
+   ],
+   "control": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F14.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/highlights/F14_s1_p68.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot",
+    "seen on screenshot"
+   ]
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "F20",
+   "pages": [
+    5,
+    6,
+    13
+   ],
+   "numbers": [
+    "27",
+    "19",
+    "193",
+    "202",
+    "27",
+    "14",
+    "195",
+    "208",
+    "5",
+    "4",
+    "3",
+    "3"
+   ],
+   "not_on_cited_pages": [
+    "193",
+    "202",
+    "195",
+    "208"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Confusion matrices showed post-hoc prompting reduced Low-risk domains misclassified as Some concern from 27 to 19 for DeepSeek-R1 (correct Low-risk rising from 193 to 202) and from 27 to 14 for ChatGP",
+   "tokens": [
+    "193",
+    "202",
+    "195",
+    "208"
+   ],
+   "found": [
+    0.012569968518763084,
+    0.08733447773093998,
+    0.012286212434425833,
+    0.014914420141733003
+   ],
+   "control": [
+    0.011737566035066396,
+    0.013307943756290743,
+    0.013307943756290755,
+    0.019812971483639984
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/crops/F20.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/highlights/F20_merged_p5-6.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  }
+ ]
+}

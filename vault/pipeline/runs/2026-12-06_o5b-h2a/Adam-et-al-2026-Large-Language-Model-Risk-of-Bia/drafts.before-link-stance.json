@@ -1,0 +1,3639 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "dropped_links": [],
+   "r1": {},
+   "r1_writing_rules": {},
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F7": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The human rating distribution shows how heavily the exact-match benchmark favored the low-risk class.",
+     "E-F2": "The human rating distribution shows how heavily the exact-match benchmark favored the low-risk class.",
+     "E-F3": "The scarcity of higher-risk ratings limits what directional agreement can show about detecting them.",
+     "E-F4": "The scarcity of higher-risk ratings limits what directional agreement can show about detecting them."
+    },
+    "statement": "GPT-5-mini and Gemini-3 appraised 124-128 environmental health research reports per NavGuide domain against a human benchmark dominated by low risk (1,007 pairs: 924 low, 58 probably low, 25 probably high, 0 high).",
+    "quote": "The human RoB consensus rating was “low” for 924 paper-domain pairs, “probably low” for 58 pairs, and “probably high” for 25 pairs. No paper-domain pair was assessed as “high” RoB.",
+    "page": 4
+   },
+   "E-F8": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The first reviewer's exact agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F2": "The first reviewer's exact agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and matched the final human consensus (exact agreement 87.5%; Gwet AC2 0.975; Cohen's kappa 0.399; F1 score 0.449).",
+    "quote": "Human 1 1007 87.5 (85.4-89.5) 0.975 (0.969-0.981) 0.399 (0.286-0.513) 0.449 (0.394-0.650)",
+    "page": 4
+   },
+   "E-F9": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The second reviewer's exact agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F2": "The second reviewer's exact agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and matched the final human consensus (exact agreement 91.4%; Gwet AC2 0.984; Cohen's kappa 0.597; F1 score 0.527).",
+    "quote": "Human 2 1006 91.4 (89.6-93.1) 0.984 (0.980-0.989) 0.597 (0.497-0.696) 0.527 (0.475-0.754)",
+    "page": 4
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement between the human reviewers shows how reproducible the ratings were before consensus.",
+     "E-F2": "Exact agreement between the human reviewers shows how reproducible the ratings were before consensus."
+    },
+    "statement": "The human reviewers independently appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed with each other (exact agreement 81.2%; Gwet AC2 0.964; Cohen's kappa 0.138; F1 score 0.322).",
+    "quote": "Human 1-Human 2 1006 81.2 (78.8-83.6) 0.964 (0.957-0.971) 0.138 (0.044-0.232) 0.322 (0.269-0.457)",
+    "page": 4
+   },
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The first reviewer's directional agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F4": "The first reviewer's directional agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and agreed in direction with consensus (partial agreement 97.9%; Gwet AC2 0.978; Cohen's kappa 0.478; F1 score 0.739).",
+    "quote": "Human 1 1007 97.9 (96.8-98.7) 0.978 (0.969-0.988) 0.478 (0.287-0.668) 0.739 (0.632-0.830)",
+    "page": 4
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The second reviewer's directional agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F4": "The second reviewer's directional agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed in direction with consensus (partial agreement 98.6%; Gwet AC2 0.986; Cohen's kappa 0.643; F1 score 0.821).",
+    "quote": "Human 2 1006 98.6 (97.7-99.2) 0.986 (0.978-0.993) 0.643 (0.469-0.817) 0.821 (0.724-0.898)",
+    "page": 5
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "Directional agreement between the human reviewers gives context to GPT-5-mini's partial matches.",
+     "E-F4": "Directional agreement between the human reviewers gives context to Gemini-3's partial matches."
+    },
+    "statement": "The human reviewers independently appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed in direction (partial agreement 97.5%; Gwet AC2 0.974; Cohen's kappa 0.181; F1 score 0.590).",
+    "quote": "Human 1-Human 2 1006 97.5 (96.6-98.5) 0.974 (0.964-0.985) 0.181 (−0.008-0.370) 0.590 (0.494-0.683)",
+    "page": 5
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "The breakdown shows that most exact mismatches were stricter than human consensus.",
+     "E-F3": "The rating shifts show why a separate check of agreement in direction matters."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 1,003 environmental health paper-domain pairs with NavGuide and more often rated bias above than below human consensus (32.6% higher; 64.5% same; 2.9% lower).",
+    "quote": "In only 2.9% (29/1003) of assessments, GPT-5-mini assigned a less stringent rating; it was more stringent 32.6% (327/1003) of the time and the same 64.5% (647/1003) of the time.",
+    "page": 5
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement was highest in the low-risk class, which dominated the benchmark.",
+     "E-F3": "This isolates directional agreement in the low-risk class that dominated the benchmark."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 924 environmental health paper-domain pairs rated low risk by human consensus and matched that class more often in direction than exactly (93.6% partial; 66.2% exact).",
+    "quote": "For GPT-5-mini (Figure 1), exact match concordance was highest when human reviewers assigned a consensus rating of “low” RoB (612/924, 66.2% for exact match and 865/924, 93.6% for partial match).",
+    "page": 5
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "This isolates exact agreement for the less common probably low class.",
+     "E-F3": "This isolates directional agreement for the less common probably low class."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 58 environmental health paper-domain pairs rated probably low risk by human consensus and matched that class more often in direction than exactly (72.4% partial; 39.7% exact).",
+    "quote": "Performance was lower for “probably low” ratings (23/58, 39.7% for exact match and 42/58, 72.4% for partial match) and “probably high” ratings (12/25, 48% exact match and 15/25, 60% partial match).",
+    "page": 5
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "This isolates exact agreement for the small subgroup judged probably high risk.",
+     "E-F3": "This shows how often the model agreed in direction when humans judged the risk probably high."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 25 environmental health paper-domain pairs rated probably high risk by human consensus and matched that class more often in direction than exactly (60% partial; 48% exact).",
+    "quote": "Performance was lower for “probably low” ratings (23/58, 39.7% for exact match and 42/58, 72.4% for partial match) and “probably high” ratings (12/25, 48% exact match and 15/25, 60% partial match).",
+    "page": 5
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement across repeated runs shows how much the labels underlying the benchmark could vary.",
+     "E-F3": "Directional agreement across repeated runs shows how stable the broader risk judgments were."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs with NavGuide and agreed with itself more in direction than on exact labels across 5 runs (90% partial; 62% exact).",
+    "quote": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)",
+    "page": 6
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F2": "Exact agreement across repeated runs shows how much the labels underlying the benchmark could vary.",
+     "E-F4": "Directional agreement across repeated runs shows how stable the broader risk judgments were."
+    },
+    "statement": "Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs with NavGuide and agreed with itself more in direction than on exact labels across 5 runs (95% partial; 59% exact).",
+    "quote": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)",
+    "page": 6
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F1": "The majority vote puts the single-run exact-match result in context.",
+     "E-F3": "The majority vote puts the single-run directional agreement result in context.",
+     "E-F18": "The vote shows how repeated ratings matched consensus when combined, not just how often the runs agreed."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs, and the 5-run majority vote matched human consensus less often than at least one run did (exact 64% vs. 78%; partial 89% vs. 94%).",
+    "quote": "Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)",
+    "page": 6
+   },
+   "E-F21": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F2": "The majority vote puts the single-run exact-match result in context.",
+     "E-F4": "The majority vote puts the single-run directional agreement result in context.",
+     "E-F19": "The vote shows how repeated ratings matched consensus when combined, not just how often the runs agreed."
+    },
+    "statement": "Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs, and the 5-run majority vote matched human consensus less often than at least one run did (exact 54% vs. 75%; partial 96% vs. 97%).",
+    "quote": "Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)",
+    "page": 6
+   },
+   "E-F22": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Retrieval similarity shows how model-selected evidence compared with the human-selected inputs to exact rating.",
+     "E-F3": "Retrieval similarity shows how model-selected evidence compared with the human-selected inputs to directional rating.",
+     "E-F23": "Passage similarity characterizes the retrieval step that preceded exact rating from full text.",
+     "E-F24": "Passage similarity characterizes the retrieval step that preceded directional rating from full text."
+    },
+    "statement": "GPT-5-mini retrieved similar risk-of-bias passages to human reviewers from environmental health research reports after excluding 341 assessments without a passage from either side (median best-match cosine similarity 0.92).",
+    "quote": "Assessments in which the humans or the LLM selected no passage were excluded (n=341). The median best-match similarity across assessments was 0.92 for GPT-5-mini (domain-level medians ranged from 0.87 to 0.97).",
+    "page": 6
+   },
+   "E-F23": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement after model retrieval provides a comparison with exact agreement using human-selected passages."
+    },
+    "statement": "GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus (74.4% exact agreement; Cohen's kappa 0.204; Gwet AC2 0.917; F1 score 0.497).",
+    "quote": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497) and 92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961).",
+    "page": 6
+   },
+   "E-F24": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F3": "Partial agreement after model retrieval provides a comparison with rating from human-selected passages."
+    },
+    "statement": "GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus (92.4% partial agreement; Cohen's kappa 0.083; Gwet AC2 0.918; F1 score 0.961).",
+    "quote": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497) and 92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961).",
+    "page": 6
+   },
+   "E-F25": {
+    "id": "E-F25",
+    "type": "EVD",
+    "source_id": "F25",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Expert re-adjudication shows that an exact mismatch with the original consensus was not always a model error.",
+     "E-F3": "Expert re-adjudication shows that some directional disagreements favored the model over the original consensus."
+    },
+    "statement": "GPT-5-mini differed in risk direction from human consensus on 85 of 1,007 environmental health paper-domain pairs, and an unblinded expert more often matched the human rating exactly (47.0% human; 30.6% model; 22.4% between).",
+    "quote": "Overall 85/1007 (8.4) 40/85 (47.0) 26/85 (30.6) 19/85 (22.4) 47/85 (55.3) 38/85 (44.7)",
+    "page": 7
+   },
+   "E-F26": {
+    "id": "E-F26",
+    "type": "EVD",
+    "source_id": "F26",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Missing information helps explain why model labels did not always match human labels exactly.",
+     "E-F3": "The acceptable-agreement cases show that some exact mismatches still agreed in direction.",
+     "E-F14": "The qualitative tags point to missing information as one reason for the model's stricter ratings."
+    },
+    "statement": "GPT-5-mini's ratings on 1,007 environmental health paper-domain pairs showed acceptable agreement with humans in some nonexact cases, and missing information often explained conflicts (27% acceptable agreement; 40% of conflicts on average).",
+    "quote": "Additionally, approximately 27% (272/1007) of cases were classified as acceptable agreement, ranging from 8% (10/127) in domain 4 to 48% (61/127) in domain 1.",
+    "page": 7
+   },
+   "E-F27": {
+    "id": "E-F27",
+    "type": "EVD",
+    "source_id": "F27",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Estimated model charges add cost context to the exact-agreement result without measuring total workflow cost.",
+     "E-F3": "Estimated model charges add cost context to directional agreement without measuring total workflow cost."
+    },
+    "statement": "GPT-5-mini cost more than Gemini-3 Flash in the authors' estimates for appraising bias in environmental health research reports (0.25 vs. 0.011 US dollars per report).",
+    "quote": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.",
+    "page": 4
+   },
+   "E-F28": {
+    "id": "E-F28",
+    "type": "EVD",
+    "source_id": "F28",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F2": "Estimated model charges add cost context to the exact-agreement result without measuring total workflow cost.",
+     "E-F4": "Estimated model charges add cost context to directional agreement without measuring total workflow cost."
+    },
+    "statement": "Gemini-3 Flash cost less than GPT-5-mini in the authors' estimates for appraising bias in environmental health research reports (0.011 vs. 0.25 US dollars per report).",
+    "quote": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.",
+    "page": 4
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs assess risk of bias in environmental health research reports?",
+    "original_wording": "In this study, we aim to evaluate the performance of a large language model (LLM) when given the questions from the RoB tool and the relevant passages from the full-text papers in assessing RoB in observational studies of environmental exposures and health outcomes."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs reproduce expert risk-of-bias judgments for environmental health research reports?",
+    "original_wording": "In this study, we aim to focus on the RoB assessment step: how well can LLMs reproduce expert RoB judgments when given the same text passages from the full-text papers that human reviewers used in assessing RoB in observational studies of environmental exposures and health outcomes across 8 of the 9 domains of the NavGuide?"
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a supervised use for risk-of-bias judgments that are not reliably exact.",
+     "Q-Q2": "A mismatch with expert judgment can flag a case for human review.",
+     "E-F1": "Exact mismatches show where the model can flag a rating for human review.",
+     "E-F2": "Exact mismatches with another model show where it can flag a rating for human review.",
+     "E-F3": "Directional agreement distinguishes minor label differences from disagreements worth a closer look.",
+     "E-F4": "Directional agreement helps distinguish cases that warrant a closer look from minor label differences."
+    },
+    "statement": "LLMs can flag risk-of-bias judgments for humans to check.",
+    "quote": "LLMs can flag cases for human adjudication or consistency checking"
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F8",
+     "E-F9",
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim states a practical limit on using model judgments without oversight.",
+     "Q-Q2": "The claim says that models do not reproduce expert judgments reliably enough to replace a reviewer.",
+     "E-F1": "Incomplete exact agreement with expert consensus weighs against independent review.",
+     "E-F2": "Incomplete exact agreement with expert consensus weighs against independent review.",
+     "E-F3": "Directional matches do not establish that the model can reproduce the expert labels independently.",
+     "E-F4": "Directional matches do not establish that the model can reproduce the expert labels independently.",
+     "E-F8": "The first human reviewer's agreement provides a benchmark for the independent reviewer role.",
+     "E-F9": "The second human reviewer's agreement provides a benchmark for the independent reviewer role.",
+     "E-F18": "Exact labels varied across repeated runs, limiting their reliability without oversight.",
+     "E-F19": "Exact labels varied across repeated runs, limiting their reliability without oversight."
+    },
+    "statement": "LLMs are not reliable enough to act as independent second reviewers for risk of bias.",
+    "quote": "they are not ready for use as an independent second reviewer."
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F14",
+     "E-F25",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a use for stricter judgments without assuming that they are more accurate.",
+     "Q-Q2": "The claim explains how departures from expert ratings can help flag possibly lenient judgments.",
+     "E-F14": "The model rated risk higher than human consensus far more often than it rated it lower.",
+     "E-F25": "The expert sometimes sided with the model, so some flagged disagreements merited reconsideration.",
+     "E-F26": "The analysis shows that missing information often prompted stricter judgments than human reviewers made."
+    },
+    "statement": "Stricter LLM ratings can flag cases where human reviewers may have been too lenient.",
+    "quote": "However, because LLMs were stricter than humans, their assessments may play a role in flagging cases where humans may have been insufficiently strict."
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F25",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes a possible benefit of model judgments as input to human assessment.",
+     "Q-Q2": "The claim identifies a possible use for model explanations even when judgments diverge from experts.",
+     "E-F25": "Expert re-adjudication shows that reviewing model justifications can lead humans to reconsider their ratings.",
+     "E-F26": "Recurring differences in how missing information was treated suggest where consistency checks could help."
+    },
+    "statement": "Using LLM judgments and explanations may help human reviewers assess risk of bias more consistently.",
+    "quote": "Moreover, the thematic analysis suggests that incorporating LLM adjudications and justifications may improve human RoB assessment through improved consistency."
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F22",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim states whether access to full research reports meaningfully improves appraisal accuracy.",
+     "Q-Q2": "The claim addresses whether models match expert judgments better when they find their own evidence.",
+     "E-F1": "Exact agreement from human-selected passages provides a baseline for the full-text analysis.",
+     "E-F3": "Directional agreement from human-selected passages provides a baseline for the full-text analysis.",
+     "E-F22": "Models often retrieved similar passages when both sides found evidence, separating retrieval from rating performance.",
+     "E-F23": "Exact agreement after model retrieval shows how closely full-text appraisal matched expert labels.",
+     "E-F24": "Directional agreement after model retrieval shows how closely full-text appraisal matched the experts' risk direction."
+    },
+    "statement": "Giving LLMs full research reports instead of selected passages does not substantially improve risk-of-bias judgments.",
+    "quote": "The moderate performance on this specific task suggests that LLMs may not yet be ready to perform the broader task of completing the full RoB assessment independently, which is corroborated by the lack of significant improvement when the LLM was given the entire PDF."
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F20",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether combining repeated judgments improves appraisal accuracy.",
+     "Q-Q2": "The claim addresses whether a majority vote reproduces expert ratings better than a single run.",
+     "E-F20": "Voting across GPT-5-mini runs yielded little change from the single-run result.",
+     "E-F21": "The Gemini-3 vote was checked against human consensus and did not show a performance gain."
+    },
+    "statement": "Majority voting across runs of the same LLM does not improve risk-of-bias ratings.",
+    "quote": "In our analysis, using a majority vote strategy with the same LLM did not improve performance"
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "A single systematic review of observational PFAS studies limits generalization to other topics and study designs.",
+    "quote": "First, we only evaluated a single SR. We are thus unable to generalize our findings to other topics or study designs.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement may differ in other topics or study designs.",
+     "E-F2": "Exact agreement may differ in other topics or study designs.",
+     "E-F3": "Directional agreement may differ in other topics or study designs.",
+     "E-F4": "Directional agreement may differ in other topics or study designs.",
+     "E-F5": "The result comes from one review and may not transfer to other topics or study designs.",
+     "E-F6": "The result comes from one review and may not transfer to other topics or study designs.",
+     "E-F23": "Exact agreement after full-text retrieval may not transfer to other topics or study designs.",
+     "E-F24": "Directional agreement after full-text retrieval may not transfer to other topics or study designs."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Restricting the benchmark to open-access reports may have selected studies with different funding, designs, or methodological quality.",
+    "quote": "Second, the restriction to open-access publications introduces potential selection bias, insofar as open-access publications may differ systematically from non–open-access ones in terms of funding sources, study design, or methodological quality, all of which are factors relevant to RoB.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F2": "Exact agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F3": "Directional agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F4": "Directional agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F7": "The open-access restriction may have shifted the distribution of risk ratings in the benchmark."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The benchmark was dominated by low-risk ratings and included no high-risk ratings, limiting what agreement scores show about harder cases.",
+    "quote": "Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessments and no “high” assessments.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F15",
+     "E-F16",
+     "E-F17",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall exact agreement reflects mostly low-risk ratings and cannot establish performance on high-risk cases.",
+     "E-F2": "Overall exact agreement reflects mostly low-risk ratings and cannot establish performance on high-risk cases.",
+     "E-F3": "Overall directional agreement mostly reflects the low-risk side of the scale.",
+     "E-F4": "Overall directional agreement mostly reflects the low-risk side of the scale.",
+     "E-F7": "The rating distribution shows that the benchmark contained no high-risk cases.",
+     "E-F15": "Performance in the dominant low-risk class cannot establish performance on higher-risk cases.",
+     "E-F16": "The probably low subgroup was small, limiting what its agreement rates can establish.",
+     "E-F17": "The probably high subgroup was small and could not substitute for testing high-risk cases.",
+     "E-F23": "Full-text exact agreement still came from a benchmark dominated by low-risk ratings.",
+     "E-F24": "Full-text directional agreement still came from a benchmark dominated by low-risk ratings."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study could not rule out GPT-5-mini reproducing ratings from its training data.",
+    "quote": "However, for GPT-5-mini, there is no indication as to whether it is repeating from training data.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F5",
+     "E-F6",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Training-data overlap could contribute to exact matches without independent appraisal.",
+     "E-F3": "Training-data overlap could contribute to directional matches without independent appraisal.",
+     "E-F5": "Possible training-data overlap limits what the result can show about independent appraisal.",
+     "E-F6": "Possible training-data overlap limits what the result can show about independent appraisal.",
+     "E-F23": "Providing full text does not rule out training-data overlap as a source of exact matches.",
+     "E-F24": "Providing full text does not rule out training-data overlap as a source of directional matches."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Gemini-3 served as a sensitivity check rather than as a model in a formal head-to-head comparison.",
+    "quote": "Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models.",
+    "applies_to": [
+     "E-F2",
+     "E-F4",
+     "E-F19",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "E-F2": "The exact-match result does not establish a formal ranking between the models.",
+     "E-F4": "The directional agreement result does not establish a formal ranking between the models.",
+     "E-F19": "The repeatability result describes Gemini-3 without establishing its superiority to the other model.",
+     "E-F21": "The voting result describes Gemini-3 without establishing that it benefits more or less from voting."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Model-generated justifications were not validated as evidence of why the model assigned its ratings.",
+    "quote": "Moreover, it is important to note that LLM justifications are not validated indicators. Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes.",
+    "applies_to": [
+     "E-F25",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "E-F25": "An expert could find a justification persuasive without it revealing why the model chose that rating.",
+     "E-F26": "The tags identify possible explanations for rating differences, not verified causes."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings.",
+    "quote": "Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations.",
+    "applies_to": [
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F25": "The expert's decisions on directional disagreements cannot establish revised agreement across the full benchmark."
+    }
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "PICO Portal employees helped design and conduct the study, although authors outside the company performed the analyses.",
+    "quote": "Several of the authors of the report are employed by PICO Portal. They were involved in the design and conduct of the study, but all analyses (quantitative and qualitative) were performed by authors not employed by PICO Portal.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Outside analysis does not remove potential conflicts in how the exact-match benchmark was designed and run.",
+     "E-F2": "Outside analysis does not remove potential conflicts in how the exact-match benchmark was designed and run.",
+     "E-F3": "Outside analysis does not remove potential conflicts in how the directional benchmark was designed and run.",
+     "E-F4": "Outside analysis does not remove potential conflicts in how the directional benchmark was designed and run."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "E-F18",
+    "link": "E-F5",
+    "reason": "The supplied extraction does not state what F5 measured, so the relevance of repeatability cannot be verified."
+   },
+   {
+    "node": "E-F18",
+    "link": "E-F6",
+    "reason": "The supplied extraction does not state what F6 measured, so the relevance of repeatability cannot be verified."
+   },
+   {
+    "node": "E-F25",
+    "link": "E-F5",
+    "reason": "The supplied extraction does not state what F5 measured, so the relevance of re-adjudication cannot be verified."
+   },
+   {
+    "node": "E-F25",
+    "link": "E-F6",
+    "reason": "The supplied extraction does not state what F6 measured, so the relevance of re-adjudication cannot be verified."
+   },
+   {
+    "node": "E-F26",
+    "link": "E-F5",
+    "reason": "The supplied extraction does not state what F5 measured, so the relevance of discrepancy tagging cannot be verified."
+   },
+   {
+    "node": "C-C1a",
+    "link": "E-F5",
+    "reason": "The supplied extraction does not state how F5 bears on the use of model ratings to flag cases."
+   },
+   {
+    "node": "C-C1a",
+    "link": "E-F6",
+    "reason": "The supplied extraction does not state how F6 bears on the use of model ratings to flag cases."
+   },
+   {
+    "node": "C-C1b",
+    "link": "E-F5",
+    "reason": "The supplied extraction does not state how F5 bears on the model's fitness to act as a second reviewer."
+   },
+   {
+    "node": "C-C1b",
+    "link": "E-F6",
+    "reason": "The supplied extraction does not state how F6 bears on the model's fitness to act as a second reviewer."
+   }
+  ],
+  "writing_rules": {
+   "E-F7": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F8": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F9": {
+    "chars": 211,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F10": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F11": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F12": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 189,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F16": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F17": {
+    "chars": 203,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 192,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 190,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F20": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F21": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F22": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F23": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F24": {
+    "chars": 216,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F25": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F26": {
+    "chars": 240,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F27": {
+    "chars": 167,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F28": {
+    "chars": 167,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 100,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 57,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 85,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 117,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 82,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 134,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 138,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 83,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 98,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 124,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 119,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The human rating distribution shows how heavily the exact-match benchmark favored the low-risk class.",
+     "E-F2": "The human rating distribution shows how heavily the exact-match benchmark favored the low-risk class.",
+     "E-F3": "The scarcity of higher-risk ratings limits what directional agreement can show about detecting them.",
+     "E-F4": "The scarcity of higher-risk ratings limits what directional agreement can show about detecting them."
+    },
+    "statement": "GPT-5-mini and Gemini-3 appraised 124-128 environmental health research reports per NavGuide domain against a human benchmark dominated by low risk (1,007 pairs: 924 low, 58 probably low, 25 probably high, 0 high).",
+    "quote": "The human RoB consensus rating was “low” for 924 paper-domain pairs, “probably low” for 58 pairs, and “probably high” for 25 pairs. No paper-domain pair was assessed as “high” RoB.",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.799,
+     "numbers_in_source": 0.873
+    },
+    "score": 0.799,
+    "spread": 0.124
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "GPT-5-mini and Gemini-3 appraised 124-128 environmental health research reports per NavGuide domain",
+      "verdict": "supported",
+      "words": "The LLMs were able to assess RoB in most (124-128) of the citations across the 8 RoB domains as defined by the NavGuide."
+     },
+     {
+      "detail": "human benchmark dominated by low risk (1,007 pairs: 924 low, 58 probably low, 25 probably high, 0 high)",
+      "verdict": "supported",
+      "words": "The human RoB consensus rating was “low” for 924 paper-domain pairs, “probably low” for 58 pairs, and “probably high” for 25 pairs. No paper-domain pair was assessed as “high” RoB."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The first reviewer's exact agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F2": "The first reviewer's exact agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and matched the final human consensus (exact agreement 87.5%; Gwet AC2 0.975; Cohen's kappa 0.399; F1 score 0.449).",
+    "quote": "Human 1 1007 87.5 (85.4-89.5) 0.975 (0.969-0.981) 0.399 (0.286-0.513) 0.449 (0.394-0.650)",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 210,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.832,
+     "numbers_in_source": 0.957
+    },
+    "score": 0.832,
+    "spread": 0.167
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and matched final human consensus",
+      "verdict": "supported",
+      "words": "Human 1 1007"
+     },
+     {
+      "detail": "exact agreement 87.5%",
+      "verdict": "supported",
+      "words": "87.5 (85.4-89.5)"
+     },
+     {
+      "detail": "Gwet AC2 0.975",
+      "verdict": "supported",
+      "words": "0.975 (0.969-0.981)"
+     },
+     {
+      "detail": "Cohen's kappa 0.399",
+      "verdict": "supported",
+      "words": "0.399 (0.286-0.513)"
+     },
+     {
+      "detail": "F1 score 0.449",
+      "verdict": "supported",
+      "words": "0.449 (0.394-0.650)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The second reviewer's exact agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F2": "The second reviewer's exact agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and matched the final human consensus (exact agreement 91.4%; Gwet AC2 0.984; Cohen's kappa 0.597; F1 score 0.527).",
+    "quote": "Human 2 1006 91.4 (89.6-93.1) 0.984 (0.980-0.989) 0.597 (0.497-0.696) 0.527 (0.475-0.754)",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 211,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.84,
+     "numbers_in_source": 0.95
+    },
+    "score": 0.84,
+    "spread": 0.148
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and matched final human consensus",
+      "verdict": "supported",
+      "words": "Human 2 1006"
+     },
+     {
+      "detail": "exact agreement 91.4%",
+      "verdict": "supported",
+      "words": "91.4 (89.6-93.1)"
+     },
+     {
+      "detail": "Gwet AC2 0.984",
+      "verdict": "supported",
+      "words": "0.984 (0.980-0.989)"
+     },
+     {
+      "detail": "Cohen's kappa 0.597",
+      "verdict": "supported",
+      "words": "0.597 (0.497-0.696)"
+     },
+     {
+      "detail": "F1 score 0.527",
+      "verdict": "supported",
+      "words": "0.527 (0.475-0.754)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement between the human reviewers shows how reproducible the ratings were before consensus.",
+     "E-F2": "Exact agreement between the human reviewers shows how reproducible the ratings were before consensus."
+    },
+    "statement": "The human reviewers independently appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed with each other (exact agreement 81.2%; Gwet AC2 0.964; Cohen's kappa 0.138; F1 score 0.322).",
+    "quote": "Human 1-Human 2 1006 81.2 (78.8-83.6) 0.964 (0.957-0.971) 0.138 (0.044-0.232) 0.322 (0.269-0.457)",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.845,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.845,
+    "spread": 0.197
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "human reviewers independently appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed with each other",
+      "verdict": "supported",
+      "words": "Human 1-Human 2 1006"
+     },
+     {
+      "detail": "exact agreement 81.2%",
+      "verdict": "supported",
+      "words": "81.2 (78.8-83.6)"
+     },
+     {
+      "detail": "Gwet AC2 0.964",
+      "verdict": "supported",
+      "words": "0.964 (0.957-0.971)"
+     },
+     {
+      "detail": "Cohen's kappa 0.138",
+      "verdict": "supported",
+      "words": "0.138 (0.044-0.232)"
+     },
+     {
+      "detail": "F1 score 0.322",
+      "verdict": "supported",
+      "words": "0.322 (0.269-0.457)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The first reviewer's directional agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F4": "The first reviewer's directional agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and agreed in direction with consensus (partial agreement 97.9%; Gwet AC2 0.978; Cohen's kappa 0.478; F1 score 0.739).",
+    "quote": "Human 1 1007 97.9 (96.8-98.7) 0.978 (0.969-0.988) 0.478 (0.287-0.668) 0.739 (0.632-0.830)",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.864,
+     "numbers_in_source": 0.961
+    },
+    "score": 0.864,
+    "spread": 0.068
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and agreed in direction with consensus",
+      "verdict": "supported",
+      "words": "Human 1 1007"
+     },
+     {
+      "detail": "partial agreement 97.9%",
+      "verdict": "supported",
+      "words": "97.9 (96.8-98.7)"
+     },
+     {
+      "detail": "Gwet AC2 0.978",
+      "verdict": "supported",
+      "words": "0.978 (0.969-0.988)"
+     },
+     {
+      "detail": "Cohen's kappa 0.478",
+      "verdict": "supported",
+      "words": "0.478 (0.287-0.668)"
+     },
+     {
+      "detail": "F1 score 0.739",
+      "verdict": "supported",
+      "words": "0.739 (0.632-0.830)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The second reviewer's directional agreement with consensus gives GPT-5-mini a human benchmark.",
+     "E-F4": "The second reviewer's directional agreement with consensus gives Gemini-3 a human benchmark."
+    },
+    "statement": "The second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed in direction with consensus (partial agreement 98.6%; Gwet AC2 0.986; Cohen's kappa 0.643; F1 score 0.821).",
+    "quote": "Human 2 1006 98.6 (97.7-99.2) 0.986 (0.978-0.993) 0.643 (0.469-0.817) 0.821 (0.724-0.898)",
+    "page": 5,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.847,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.847,
+    "spread": 0.058
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed in direction with consensus",
+      "verdict": "supported",
+      "words": "Human 2 1006"
+     },
+     {
+      "detail": "partial agreement 98.6%",
+      "verdict": "supported",
+      "words": "98.6 (97.7-99.2)"
+     },
+     {
+      "detail": "Gwet AC2 0.986",
+      "verdict": "supported",
+      "words": "0.986 (0.978-0.993)"
+     },
+     {
+      "detail": "Cohen's kappa 0.643",
+      "verdict": "supported",
+      "words": "0.643 (0.469-0.817)"
+     },
+     {
+      "detail": "F1 score 0.821",
+      "verdict": "supported",
+      "words": "0.821 (0.724-0.898)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "Directional agreement between the human reviewers gives context to GPT-5-mini's partial matches.",
+     "E-F4": "Directional agreement between the human reviewers gives context to Gemini-3's partial matches."
+    },
+    "statement": "The human reviewers independently appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed in direction (partial agreement 97.5%; Gwet AC2 0.974; Cohen's kappa 0.181; F1 score 0.590).",
+    "quote": "Human 1-Human 2 1006 97.5 (96.6-98.5) 0.974 (0.964-0.985) 0.181 (−0.008-0.370) 0.590 (0.494-0.683)",
+    "page": 5,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.848,
+     "numbers_in_source": 0.962
+    },
+    "score": 0.848,
+    "spread": 0.18
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "human reviewers independently appraised 1,006 environmental health paper-domain pairs with NavGuide and agreed in direction",
+      "verdict": "supported",
+      "words": "Human 1-Human 2 1006"
+     },
+     {
+      "detail": "partial agreement 97.5%",
+      "verdict": "supported",
+      "words": "97.5 (96.6-98.5)"
+     },
+     {
+      "detail": "Gwet AC2 0.974",
+      "verdict": "supported",
+      "words": "0.974 (0.964-0.985)"
+     },
+     {
+      "detail": "Cohen's kappa 0.181",
+      "verdict": "supported",
+      "words": "0.181 (−0.008-0.370)"
+     },
+     {
+      "detail": "F1 score 0.590",
+      "verdict": "supported",
+      "words": "0.590 (0.494-0.683)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "The breakdown shows that most exact mismatches were stricter than human consensus.",
+     "E-F3": "The rating shifts show why a separate check of agreement in direction matters."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 1,003 environmental health paper-domain pairs with NavGuide and more often rated bias above than below human consensus (32.6% higher; 64.5% same; 2.9% lower).",
+    "quote": "In only 2.9% (29/1003) of assessments, GPT-5-mini assigned a less stringent rating; it was more stringent 32.6% (327/1003) of the time and the same 64.5% (647/1003) of the time.",
+    "page": 5,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 189,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.863,
+     "numbers_in_source": 0.945
+    },
+    "score": 0.863,
+    "spread": 0.098
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "GPT-5-mini zero-shot appraised 1,003 environmental health paper-domain pairs with NavGuide",
+      "verdict": "supported",
+      "words": "29/1003... GPT-5-mini"
+     },
+     {
+      "detail": "more often rated bias above than below human consensus (32.6% higher; 64.5% same; 2.9% lower)",
+      "verdict": "supported",
+      "words": "In only 2.9% (29/1003) of assessments, GPT-5-mini assigned a less stringent rating; it was more stringent 32.6% (327/1003) of the time and the same 64.5% (647/1003) of the time."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement was highest in the low-risk class, which dominated the benchmark.",
+     "E-F3": "This isolates directional agreement in the low-risk class that dominated the benchmark."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 924 environmental health paper-domain pairs rated low risk by human consensus and matched that class more often in direction than exactly (93.6% partial; 66.2% exact).",
+    "quote": "For GPT-5-mini (Figure 1), exact match concordance was highest when human reviewers assigned a consensus rating of “low” RoB (612/924, 66.2% for exact match and 865/924, 93.6% for partial match).",
+    "page": 5,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.763,
+     "numbers_in_source": 0.944
+    },
+    "score": 0.763,
+    "spread": 0.211
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "GPT-5-mini zero-shot appraised 924 environmental health paper-domain pairs rated low risk by human consensus",
+      "verdict": "supported",
+      "words": "For GPT-5-mini (Figure 1), exact match concordance was highest when human reviewers assigned a consensus rating of “low” RoB (612/924"
+     },
+     {
+      "detail": "matched that class more often in direction than exactly (93.6% partial; 66.2% exact)",
+      "verdict": "supported",
+      "words": "(612/924, 66.2% for exact match and 865/924, 93.6% for partial match)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "This isolates exact agreement for the less common probably low class.",
+     "E-F3": "This isolates directional agreement for the less common probably low class."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 58 environmental health paper-domain pairs rated probably low risk by human consensus and matched that class more often in direction than exactly (72.4% partial; 39.7% exact).",
+    "quote": "Performance was lower for “probably low” ratings (23/58, 39.7% for exact match and 42/58, 72.4% for partial match) and “probably high” ratings (12/25, 48% exact match and 15/25, 60% partial match).",
+    "page": 5,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.699,
+     "numbers_in_source": 0.906
+    },
+    "score": 0.699,
+    "spread": 0.287
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "GPT-5-mini zero-shot appraised 58 environmental health paper-domain pairs rated probably low risk by human consensus",
+      "verdict": "supported",
+      "words": "Performance was lower for “probably low” ratings (23/58"
+     },
+     {
+      "detail": "matched that class more often in direction than exactly (72.4% partial; 39.7% exact)",
+      "verdict": "supported",
+      "words": "(23/58, 39.7% for exact match and 42/58, 72.4% for partial match)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "This isolates exact agreement for the small subgroup judged probably high risk.",
+     "E-F3": "This shows how often the model agreed in direction when humans judged the risk probably high."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 25 environmental health paper-domain pairs rated probably high risk by human consensus and matched that class more often in direction than exactly (60% partial; 48% exact).",
+    "quote": "Performance was lower for “probably low” ratings (23/58, 39.7% for exact match and 42/58, 72.4% for partial match) and “probably high” ratings (12/25, 48% exact match and 15/25, 60% partial match).",
+    "page": 5,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 203,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.72,
+     "numbers_in_source": 0.913
+    },
+    "score": 0.72,
+    "spread": 0.214
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "GPT-5-mini zero-shot appraised 25 environmental health paper-domain pairs rated probably high risk by human consensus",
+      "verdict": "supported",
+      "words": "“probably high” ratings (12/25"
+     },
+     {
+      "detail": "matched that class more often in direction than exactly (60% partial; 48% exact)",
+      "verdict": "supported",
+      "words": "(12/25, 48% exact match and 15/25, 60% partial match)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement across repeated runs shows how much the labels underlying the benchmark could vary.",
+     "E-F3": "Directional agreement across repeated runs shows how stable the broader risk judgments were."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs with NavGuide and agreed with itself more in direction than on exact labels across 5 runs (90% partial; 62% exact).",
+    "quote": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 192,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.793,
+     "numbers_in_source": 0.885
+    },
+    "score": 0.793,
+    "spread": 0.213
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs with NavGuide across 5 runs",
+      "verdict": "supported",
+      "words": "Overall 632/1019 (62)... 917/1019 (90)"
+     },
+     {
+      "detail": "agreed with itself more in direction than on exact labels (90% partial; 62% exact)",
+      "verdict": "supported",
+      "words": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F2": "Exact agreement across repeated runs shows how much the labels underlying the benchmark could vary.",
+     "E-F4": "Directional agreement across repeated runs shows how stable the broader risk judgments were."
+    },
+    "statement": "Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs with NavGuide and agreed with itself more in direction than on exact labels across 5 runs (95% partial; 59% exact).",
+    "quote": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 190,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.807,
+     "numbers_in_source": 0.896
+    },
+    "score": 0.807,
+    "spread": 0.233
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs with NavGuide across 5 runs",
+      "verdict": "supported",
+      "words": "Overall... 602/1021 (59)... 971/1021 (95)"
+     },
+     {
+      "detail": "agreed with itself more in direction than on exact labels (95% partial; 59% exact)",
+      "verdict": "supported",
+      "words": "Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F1": "The majority vote puts the single-run exact-match result in context.",
+     "E-F3": "The majority vote puts the single-run directional agreement result in context.",
+     "E-F18": "The vote shows how repeated ratings matched consensus when combined, not just how often the runs agreed."
+    },
+    "statement": "GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs, and the 5-run majority vote matched human consensus less often than at least one run did (exact 64% vs. 78%; partial 89% vs. 94%).",
+    "quote": "Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.857,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.857,
+    "spread": 0.116
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs across 5 runs",
+      "verdict": "supported",
+      "words": "795/1019... 652/1019"
+     },
+     {
+      "detail": "5-run majority vote matched human consensus less often than at least one run did (exact 64% vs. 78%; partial 89% vs. 94%)",
+      "verdict": "supported",
+      "words": "Any LLM label=human consensus 795/1019 (78) 767/1021 (75) 958/1019 (94) 991/1021 (97); Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F2": "The majority vote puts the single-run exact-match result in context.",
+     "E-F4": "The majority vote puts the single-run directional agreement result in context.",
+     "E-F19": "The vote shows how repeated ratings matched consensus when combined, not just how often the runs agreed."
+    },
+    "statement": "Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs, and the 5-run majority vote matched human consensus less often than at least one run did (exact 54% vs. 75%; partial 96% vs. 97%).",
+    "quote": "Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.904,
+     "numbers_in_source": 0.949
+    },
+    "score": 0.904,
+    "spread": 0.079
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs across 5 runs",
+      "verdict": "supported",
+      "words": "767/1021... 552/1021"
+     },
+     {
+      "detail": "5-run majority vote matched human consensus less often than at least one run did (exact 54% vs. 75%; partial 96% vs. 97%)",
+      "verdict": "supported",
+      "words": "Any LLM label=human consensus 795/1019 (78) 767/1021 (75) 958/1019 (94) 991/1021 (97); Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F22": {
+   "node": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Retrieval similarity shows how model-selected evidence compared with the human-selected inputs to exact rating.",
+     "E-F3": "Retrieval similarity shows how model-selected evidence compared with the human-selected inputs to directional rating.",
+     "E-F23": "Passage similarity characterizes the retrieval step that preceded exact rating from full text.",
+     "E-F24": "Passage similarity characterizes the retrieval step that preceded directional rating from full text."
+    },
+    "statement": "GPT-5-mini retrieved similar risk-of-bias passages to human reviewers from environmental health research reports after excluding 341 assessments without a passage from either side (median best-match cosine similarity 0.92).",
+    "quote": "Assessments in which the humans or the LLM selected no passage were excluded (n=341). The median best-match similarity across assessments was 0.92 for GPT-5-mini (domain-level medians ranged from 0.87 to 0.97).",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.815,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.815,
+    "spread": 0.116
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F22",
+    "details": [
+     {
+      "detail": "GPT-5-mini retrieved similar risk-of-bias passages to human reviewers from environmental health research reports",
+      "verdict": "supported",
+      "words": "The median best-match similarity across assessments was 0.92 for GPT-5-mini"
+     },
+     {
+      "detail": "after excluding 341 assessments without a passage from either side",
+      "verdict": "supported",
+      "words": "Assessments in which the humans or the LLM selected no passage were excluded (n=341)."
+     },
+     {
+      "detail": "median best-match cosine similarity 0.92",
+      "verdict": "supported",
+      "words": "The median best-match similarity across assessments was 0.92 for GPT-5-mini (domain-level medians ranged from 0.87 to 0.97)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F23": {
+   "node": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement after model retrieval provides a comparison with exact agreement using human-selected passages."
+    },
+    "statement": "GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus (74.4% exact agreement; Cohen's kappa 0.204; Gwet AC2 0.917; F1 score 0.497).",
+    "quote": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497) and 92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961).",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.795,
+     "numbers_in_source": 0.878
+    },
+    "score": 0.795,
+    "spread": 0.242
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F23",
+    "details": [
+     {
+      "detail": "GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus",
+      "verdict": "supported",
+      "words": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches"
+     },
+     {
+      "detail": "74.4% exact agreement; Cohen's kappa 0.204; Gwet AC2 0.917; F1 score 0.497",
+      "verdict": "supported",
+      "words": "74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F24": {
+   "node": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F3": "Partial agreement after model retrieval provides a comparison with rating from human-selected passages."
+    },
+    "statement": "GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus (92.4% partial agreement; Cohen's kappa 0.083; Gwet AC2 0.918; F1 score 0.961).",
+    "quote": "When the LLMs assessed the RoB based on the passages they selected, the results were similar, with GPT-5-mini having a concordance of 74.4% (748/1006) for exact matches (κ=0.204, Gwet AC2=0.917, F1-score=0.497) and 92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961).",
+    "page": 6,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 216,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.774,
+     "numbers_in_source": 0.92
+    },
+    "score": 0.774,
+    "spread": 0.097
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F24",
+    "details": [
+     {
+      "detail": "GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus",
+      "verdict": "supported",
+      "words": "When the LLMs assessed the RoB based on the passages they selected... GPT-5-mini... 92.4% (930/1006) for partial matches"
+     },
+     {
+      "detail": "92.4% partial agreement; Cohen's kappa 0.083; Gwet AC2 0.918; F1 score 0.961",
+      "verdict": "supported",
+      "words": "92.4% (930/1006) for partial matches (κ=0.083, Gwet AC2=0.918, F1-score=0.961)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F25": {
+   "node": {
+    "id": "E-F25",
+    "type": "EVD",
+    "source_id": "F25",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Expert re-adjudication shows that an exact mismatch with the original consensus was not always a model error.",
+     "E-F3": "Expert re-adjudication shows that some directional disagreements favored the model over the original consensus."
+    },
+    "statement": "GPT-5-mini differed in risk direction from human consensus on 85 of 1,007 environmental health paper-domain pairs, and an unblinded expert more often matched the human rating exactly (47.0% human; 30.6% model; 22.4% between).",
+    "quote": "Overall 85/1007 (8.4) 40/85 (47.0) 26/85 (30.6) 19/85 (22.4) 47/85 (55.3) 38/85 (44.7)",
+    "page": 7,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.81,
+     "numbers_in_source": 0.878
+    },
+    "score": 0.81,
+    "spread": 0.21
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F25",
+    "details": [
+     {
+      "detail": "GPT-5-mini differed in risk direction from human consensus on 85 of 1,007 environmental health paper-domain pairs",
+      "verdict": "supported",
+      "words": "Overall 85/1007 (8.4)"
+     },
+     {
+      "detail": "an unblinded expert more often matched the human rating exactly (47.0% human; 30.6% model; 22.4% between)",
+      "verdict": "supported",
+      "words": "40/85 (47.0) 26/85 (30.6) 19/85 (22.4)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F26": {
+   "node": {
+    "id": "E-F26",
+    "type": "EVD",
+    "source_id": "F26",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F1": "Missing information helps explain why model labels did not always match human labels exactly.",
+     "E-F3": "The acceptable-agreement cases show that some exact mismatches still agreed in direction.",
+     "E-F14": "The qualitative tags point to missing information as one reason for the model's stricter ratings."
+    },
+    "statement": "GPT-5-mini's ratings on 1,007 environmental health paper-domain pairs showed acceptable agreement with humans in some nonexact cases, and missing information often explained conflicts (27% acceptable agreement; 40% of conflicts on average).",
+    "quote": "Additionally, approximately 27% (272/1007) of cases were classified as acceptable agreement, ranging from 8% (10/127) in domain 4 to 48% (61/127) in domain 1.",
+    "page": 7,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 240,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.855,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.855,
+    "spread": 0.039
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F26",
+    "details": [
+     {
+      "detail": "GPT-5-mini's ratings on 1,007 environmental health paper-domain pairs showed acceptable agreement with humans in some nonexact cases (27% acceptable agreement)",
+      "verdict": "supported",
+      "words": "Additionally, approximately 27% (272/1007) of cases were classified as acceptable agreement, ranging from 8% (10/127) in domain 4 to 48% (61/127) in domain 1."
+     },
+     {
+      "detail": "missing information often explained conflicts (40% of conflicts on average)",
+      "verdict": "supported",
+      "words": "Across domains, an average of 40% of conflicts were due to LLMs downgrading RoB for missing information."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F27": {
+   "node": {
+    "id": "E-F27",
+    "type": "EVD",
+    "source_id": "F27",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Estimated model charges add cost context to the exact-agreement result without measuring total workflow cost.",
+     "E-F3": "Estimated model charges add cost context to directional agreement without measuring total workflow cost."
+    },
+    "statement": "GPT-5-mini cost more than Gemini-3 Flash in the authors' estimates for appraising bias in environmental health research reports (0.25 vs. 0.011 US dollars per report).",
+    "quote": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 167,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.865,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.865,
+    "spread": 0.115
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F27",
+    "details": [
+     {
+      "detail": "GPT-5-mini cost more than Gemini-3 Flash in the authors' estimates for appraising bias in environmental health research reports (0.25 vs. 0.011 US dollars per report)",
+      "verdict": "supported",
+      "words": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F28": {
+   "node": {
+    "id": "E-F28",
+    "type": "EVD",
+    "source_id": "F28",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F2": "Estimated model charges add cost context to the exact-agreement result without measuring total workflow cost.",
+     "E-F4": "Estimated model charges add cost context to directional agreement without measuring total workflow cost."
+    },
+    "statement": "Gemini-3 Flash cost less than GPT-5-mini in the authors' estimates for appraising bias in environmental health research reports (0.011 vs. 0.25 US dollars per report).",
+    "quote": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash.",
+    "page": 4,
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 167,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.881,
+     "numbers_in_source": 0.965
+    },
+    "score": 0.881,
+    "spread": 0.172
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F28",
+    "details": [
+     {
+      "detail": "Gemini-3 Flash cost less than GPT-5-mini in the authors' estimates for appraising bias in environmental health research reports (0.011 vs. 0.25 US dollars per report)",
+      "verdict": "supported",
+      "words": "Based on these assumptions, the estimated LLM cost was approximately US $0.25 per paper using GPT-5-mini and US $0.011 per paper using Gemini-3 Flash."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs assess risk of bias in environmental health research reports?",
+    "original_wording": "In this study, we aim to evaluate the performance of a large language model (LLM) when given the questions from the RoB tool and the relevant passages from the full-text papers in assessing RoB in observational studies of environmental exposures and health outcomes.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How well can LLMs reproduce expert risk-of-bias judgments for environmental health research reports?",
+    "original_wording": "In this study, we aim to focus on the RoB assessment step: how well can LLMs reproduce expert RoB judgments when given the same text passages from the full-text papers that human reviewers used in assessing RoB in observational studies of environmental exposures and health outcomes across 8 of the 9 domains of the NavGuide?",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a supervised use for risk-of-bias judgments that are not reliably exact.",
+     "Q-Q2": "A mismatch with expert judgment can flag a case for human review.",
+     "E-F1": "Exact mismatches show where the model can flag a rating for human review.",
+     "E-F2": "Exact mismatches with another model show where it can flag a rating for human review.",
+     "E-F3": "Directional agreement distinguishes minor label differences from disagreements worth a closer look.",
+     "E-F4": "Directional agreement helps distinguish cases that warrant a closer look from minor label differences."
+    },
+    "statement": "LLMs can flag risk-of-bias judgments for humans to check.",
+    "quote": "LLMs can flag cases for human adjudication or consistency checking",
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: the claim is about a use (flagging cases), while the question asks how accurate LLMs are.",
+     "Q-Q2": "Loose match: flagging cases for review does not say how well LLMs reproduce expert judgments.",
+     "E-F1": "Loose match: the evidence measures agreement with consensus, not whether mismatches work as useful flags.",
+     "E-F2": "The reason says 'another model', but this evidence compares Gemini-3 with human consensus. The link is also loose, since agreement rates do not show flagging value.",
+     "E-F3": "Loose match: directional agreement does not show that reviewers can separate minor differences from real disagreements.",
+     "E-F4": "Loose match: directional agreement does not show that reviewers can separate minor differences from real disagreements."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 57,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "LLMs can flag risk-of-bias judgments for humans to check",
+      "verdict": "supported",
+      "words": "LLMs can flag cases for human adjudication or consistency checking"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F8",
+     "E-F9",
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim states a practical limit on using model judgments without oversight.",
+     "Q-Q2": "The claim says that models do not reproduce expert judgments reliably enough to replace a reviewer.",
+     "E-F1": "Incomplete exact agreement with expert consensus weighs against independent review.",
+     "E-F2": "Incomplete exact agreement with expert consensus weighs against independent review.",
+     "E-F3": "Directional matches do not establish that the model can reproduce the expert labels independently.",
+     "E-F4": "Directional matches do not establish that the model can reproduce the expert labels independently.",
+     "E-F8": "The first human reviewer's agreement provides a benchmark for the independent reviewer role.",
+     "E-F9": "The second human reviewer's agreement provides a benchmark for the independent reviewer role.",
+     "E-F18": "Exact labels varied across repeated runs, limiting their reliability without oversight.",
+     "E-F19": "Exact labels varied across repeated runs, limiting their reliability without oversight."
+    },
+    "statement": "LLMs are not reliable enough to act as independent second reviewers for risk of bias.",
+    "quote": "they are not ready for use as an independent second reviewer.",
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: the claim gives a practical limit on use, not a measure of accuracy.",
+     "E-F3": "The reason is weak: high directional agreement does not clearly weigh against the claim, and it argues only indirectly for it.",
+     "E-F4": "The reason is weak: high directional agreement does not clearly weigh against the claim, and it argues only indirectly for it.",
+     "E-F8": "This is the human reviewer's agreement with consensus, a benchmark. It says nothing about LLM reliability, so the link is loose.",
+     "E-F9": "This is the human reviewer's agreement with consensus, a benchmark. It says nothing about LLM reliability, so the link is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "LLMs are not reliable enough to act as independent second reviewers for risk of bias",
+      "verdict": "supported",
+      "words": "they are not ready for use as an independent second reviewer."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F14",
+     "E-F25",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies a use for stricter judgments without assuming that they are more accurate.",
+     "Q-Q2": "The claim explains how departures from expert ratings can help flag possibly lenient judgments.",
+     "E-F14": "The model rated risk higher than human consensus far more often than it rated it lower.",
+     "E-F25": "The expert sometimes sided with the model, so some flagged disagreements merited reconsideration.",
+     "E-F26": "The analysis shows that missing information often prompted stricter judgments than human reviewers made."
+    },
+    "statement": "Stricter LLM ratings can flag cases where human reviewers may have been too lenient.",
+    "quote": "However, because LLMs were stricter than humans, their assessments may play a role in flagging cases where humans may have been insufficiently strict.",
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: the claim concerns how to use stricter ratings, not how accurate LLMs are.",
+     "E-F26": "Loose match: missing information as a source of conflicts does not show that humans were too lenient."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Stricter LLM ratings can flag cases where human reviewers may have been too lenient",
+      "verdict": "supported",
+      "words": "However, because LLMs were stricter than humans, their assessments may play a role in flagging cases where humans may have been insufficiently strict."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F25",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes a possible benefit of model judgments as input to human assessment.",
+     "Q-Q2": "The claim identifies a possible use for model explanations even when judgments diverge from experts.",
+     "E-F25": "Expert re-adjudication shows that reviewing model justifications can lead humans to reconsider their ratings.",
+     "E-F26": "Recurring differences in how missing information was treated suggest where consistency checks could help."
+    },
+    "statement": "Using LLM judgments and explanations may help human reviewers assess risk of bias more consistently.",
+    "quote": "Moreover, the thematic analysis suggests that incorporating LLM adjudications and justifications may improve human RoB assessment through improved consistency.",
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: improving human consistency is a different matter from LLM accuracy.",
+     "Q-Q2": "Loose match: the claim is about explanations helping humans, not about reproducing expert judgments.",
+     "E-F25": "Loose match: the expert re-adjudicating disagreements does not show that human consistency improves.",
+     "E-F26": "Loose match: the tags show possible reasons for differences, not an improvement in consistency."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Using LLM judgments and explanations may help human reviewers assess risk of bias more consistently",
+      "verdict": "supported",
+      "words": "Moreover, the thematic analysis suggests that incorporating LLM adjudications and justifications may improve human RoB assessment through improved consistency."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F3",
+     "E-F22",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim states whether access to full research reports meaningfully improves appraisal accuracy.",
+     "Q-Q2": "The claim addresses whether models match expert judgments better when they find their own evidence.",
+     "E-F1": "Exact agreement from human-selected passages provides a baseline for the full-text analysis.",
+     "E-F3": "Directional agreement from human-selected passages provides a baseline for the full-text analysis.",
+     "E-F22": "Models often retrieved similar passages when both sides found evidence, separating retrieval from rating performance.",
+     "E-F23": "Exact agreement after model retrieval shows how closely full-text appraisal matched expert labels.",
+     "E-F24": "Directional agreement after model retrieval shows how closely full-text appraisal matched the experts' risk direction."
+    },
+    "statement": "Giving LLMs full research reports instead of selected passages does not substantially improve risk-of-bias judgments.",
+    "quote": "The moderate performance on this specific task suggests that LLMs may not yet be ready to perform the broader task of completing the full RoB assessment independently, which is corroborated by the lack of significant improvement when the LLM was given the entire PDF.",
+    "link_checked": true,
+    "link_doubts": {
+     "E-F22": "Loose match: retrieval similarity does not show whether full reports improve rating performance."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Giving LLMs full research reports instead of selected passages does not substantially improve risk-of-bias judgments",
+      "verdict": "supported",
+      "words": "which is corroborated by the lack of significant improvement when the LLM was given the entire PDF."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2"
+    ],
+    "supports": [
+     "E-F20",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses whether combining repeated judgments improves appraisal accuracy.",
+     "Q-Q2": "The claim addresses whether a majority vote reproduces expert ratings better than a single run.",
+     "E-F20": "Voting across GPT-5-mini runs yielded little change from the single-run result.",
+     "E-F21": "The Gemini-3 vote was checked against human consensus and did not show a performance gain."
+    },
+    "statement": "Majority voting across runs of the same LLM does not improve risk-of-bias ratings.",
+    "quote": "In our analysis, using a majority vote strategy with the same LLM did not improve performance",
+    "link_checked": true,
+    "link_doubts": {
+     "E-F20": "The evidence shows the majority vote doing worse than at least one run, which is not quite 'little change'. The link is acceptable but the reason is loose."
+    },
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 82,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "Majority voting across runs of the same LLM does not improve risk-of-bias ratings",
+      "verdict": "supported",
+      "words": "In our analysis, using a majority vote strategy with the same LLM did not improve performance"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "A single systematic review of observational PFAS studies limits generalization to other topics and study designs.",
+    "quote": "First, we only evaluated a single SR. We are thus unable to generalize our findings to other topics or study designs.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement may differ in other topics or study designs.",
+     "E-F2": "Exact agreement may differ in other topics or study designs.",
+     "E-F3": "Directional agreement may differ in other topics or study designs.",
+     "E-F4": "Directional agreement may differ in other topics or study designs.",
+     "E-F5": "The result comes from one review and may not transfer to other topics or study designs.",
+     "E-F6": "The result comes from one review and may not transfer to other topics or study designs.",
+     "E-F23": "Exact agreement after full-text retrieval may not transfer to other topics or study designs.",
+     "E-F24": "Directional agreement after full-text retrieval may not transfer to other topics or study designs."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "A single systematic review of observational PFAS studies limits generalization to other topics and study designs",
+      "verdict": "supported",
+      "words": "First, we only evaluated a single SR. We are thus unable to generalize our findings to other topics or study designs."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Restricting the benchmark to open-access reports may have selected studies with different funding, designs, or methodological quality.",
+    "quote": "Second, the restriction to open-access publications introduces potential selection bias, insofar as open-access publications may differ systematically from non–open-access ones in terms of funding sources, study design, or methodological quality, all of which are factors relevant to RoB.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F1": "Exact agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F2": "Exact agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F3": "Directional agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F4": "Directional agreement on open-access reports may not represent agreement on reports behind paywalls.",
+     "E-F7": "The open-access restriction may have shifted the distribution of risk ratings in the benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 134,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Restricting the benchmark to open-access reports may have selected studies with different funding, designs, or methodological quality",
+      "verdict": "supported",
+      "words": "Second, the restriction to open-access publications introduces potential selection bias, insofar as open-access publications may differ systematically from non–open-access ones in terms of funding sources, study design, or methodological quality, all of which are factors relevant to RoB."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The benchmark was dominated by low-risk ratings and included no high-risk ratings, limiting what agreement scores show about harder cases.",
+    "quote": "Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessments and no “high” assessments.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F15",
+     "E-F16",
+     "E-F17",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall exact agreement reflects mostly low-risk ratings and cannot establish performance on high-risk cases.",
+     "E-F2": "Overall exact agreement reflects mostly low-risk ratings and cannot establish performance on high-risk cases.",
+     "E-F3": "Overall directional agreement mostly reflects the low-risk side of the scale.",
+     "E-F4": "Overall directional agreement mostly reflects the low-risk side of the scale.",
+     "E-F7": "The rating distribution shows that the benchmark contained no high-risk cases.",
+     "E-F15": "Performance in the dominant low-risk class cannot establish performance on higher-risk cases.",
+     "E-F16": "The probably low subgroup was small, limiting what its agreement rates can establish.",
+     "E-F17": "The probably high subgroup was small and could not substitute for testing high-risk cases.",
+     "E-F23": "Full-text exact agreement still came from a benchmark dominated by low-risk ratings.",
+     "E-F24": "Full-text directional agreement still came from a benchmark dominated by low-risk ratings."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 138,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "The benchmark was dominated by low-risk ratings and included no high-risk ratings",
+      "verdict": "supported",
+      "words": "Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessments and no “high” assessments."
+     },
+     {
+      "detail": "limiting what agreement scores show about harder cases",
+      "verdict": "partly",
+      "words": "with few “probably low” or “probably high” assessments and no “high” assessments."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Replace 'harder cases' with 'higher-risk cases' or 'high-risk-of-bias studies' to match the extraction's focus on high-RoB studies rather than difficulty."
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study could not rule out GPT-5-mini reproducing ratings from its training data.",
+    "quote": "However, for GPT-5-mini, there is no indication as to whether it is repeating from training data.",
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F5",
+     "E-F6",
+     "E-F23",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "Training-data overlap could contribute to exact matches without independent appraisal.",
+     "E-F3": "Training-data overlap could contribute to directional matches without independent appraisal.",
+     "E-F5": "Possible training-data overlap limits what the result can show about independent appraisal.",
+     "E-F6": "Possible training-data overlap limits what the result can show about independent appraisal.",
+     "E-F23": "Providing full text does not rule out training-data overlap as a source of exact matches.",
+     "E-F24": "Providing full text does not rule out training-data overlap as a source of directional matches."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 83,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The study could not rule out GPT-5-mini reproducing ratings from its training data",
+      "verdict": "supported",
+      "words": "However, for GPT-5-mini, there is no indication as to whether it is repeating from training data."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Gemini-3 served as a sensitivity check rather than as a model in a formal head-to-head comparison.",
+    "quote": "Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models.",
+    "applies_to": [
+     "E-F2",
+     "E-F4",
+     "E-F19",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "E-F2": "The exact-match result does not establish a formal ranking between the models.",
+     "E-F4": "The directional agreement result does not establish a formal ranking between the models.",
+     "E-F19": "The repeatability result describes Gemini-3 without establishing its superiority to the other model.",
+     "E-F21": "The voting result describes Gemini-3 without establishing that it benefits more or less from voting."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Gemini-3 served as a sensitivity check rather than as a model in a formal head-to-head comparison",
+      "verdict": "supported",
+      "words": "Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Model-generated justifications were not validated as evidence of why the model assigned its ratings.",
+    "quote": "Moreover, it is important to note that LLM justifications are not validated indicators. Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes.",
+    "applies_to": [
+     "E-F25",
+     "E-F26"
+    ],
+    "link_reasons": {
+     "E-F25": "An expert could find a justification persuasive without it revealing why the model chose that rating.",
+     "E-F26": "The tags identify possible explanations for rating differences, not verified causes."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Model-generated justifications were not validated as evidence of why the model assigned its ratings",
+      "verdict": "supported",
+      "words": "Moreover, it is important to note that LLM justifications are not validated indicators. Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings.",
+    "quote": "Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations.",
+    "applies_to": [
+     "E-F25"
+    ],
+    "link_reasons": {
+     "E-F25": "The expert's decisions on directional disagreements cannot establish revised agreement across the full benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 124,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings",
+      "verdict": "supported",
+      "words": "Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "PICO Portal employees helped design and conduct the study, although authors outside the company performed the analyses.",
+    "quote": "Several of the authors of the report are employed by PICO Portal. They were involved in the design and conduct of the study, but all analyses (quantitative and qualitative) were performed by authors not employed by PICO Portal.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "Outside analysis does not remove potential conflicts in how the exact-match benchmark was designed and run.",
+     "E-F2": "Outside analysis does not remove potential conflicts in how the exact-match benchmark was designed and run.",
+     "E-F3": "Outside analysis does not remove potential conflicts in how the directional benchmark was designed and run.",
+     "E-F4": "Outside analysis does not remove potential conflicts in how the directional benchmark was designed and run."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 119,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "PICO Portal employees helped design and conduct the study, although authors outside the company performed the analyses",
+      "verdict": "supported",
+      "words": "Several of the authors of the report are employed by PICO Portal. They were involved in the design and conduct of the study, but all analyses (quantitative and qualitative) were performed by authors not employed by PICO Portal."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

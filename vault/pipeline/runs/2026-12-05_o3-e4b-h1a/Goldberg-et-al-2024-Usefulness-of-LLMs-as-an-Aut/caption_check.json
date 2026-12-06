@@ -1,0 +1,228 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Example of checklist questions, answers, and LLM-provided review.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure1.png",
+   "page": 5,
+   "body": "Figure 1: Example of checklist questions, answers, and LLM-provided review.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Summary of author checklist completion and LLM feedback.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure2.png",
+   "page": 8,
+   "body": "Figure 2: Summary of author checklist completion and LLM feedback.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 6,
+    "DNA-VL-STEER-2B": 3,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Distribution of ’Needs improvement’ scores given by the Checklist Assistant, per checklist. Out of 15 questions, all participants received at least 8 ’Needs improvement’ and at most 13. More than half of the participants received 12 or more.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure3.png",
+   "page": 8,
+   "body": "Figure 3: Distribution of ’Needs improvement’ scores given by the Checklist Assistant, per checklist. Out of 15 questions, all participants received at least 8 ’Needs improvement’ and at most 13. More than half of the participants received 12 or more.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "Responses to survey questions pre- and post-usage of the Checklist Assistant, from all authors who responded to both surveys (n=63). Error bars show 95% confidence intervals for the sample proportion. The majority of surveyed authors reported a positive experience using the Checklist Assistant.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure5.png",
+   "page": 10,
+   "body": "Figure 5: Responses to survey questions pre- and post-usage of the Checklist Assistant, from all authors who responded to both surveys (n=63). Error bars show 95% confidence intervals for the sample proportion. The majority of surveyed authors reported a positive experience using the Checklist Assistant.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "caption": "Mean number of ‘needs improvement’ scores from the LLM evaluation of checklist questions, for post-usage survey respondents answering positively or negatively to each question. Error bars show 95% confidence intervals.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure6.png",
+   "page": 10,
+   "body": "Figure 6: Mean number of ‘needs improvement’ scores from the LLM evaluation of checklist questions, for post-usage survey respondents answering positively or negatively to each question. Error bars show 95% confidence intervals.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "Comparison in responses to the pre-usage survey for different groups. Error bars show 95% confidence intervals.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure7.png",
+   "page": 11,
+   "body": "Figure 7: Comparison in responses to the pre-usage survey for different groups. Error bars show 95% confidence intervals.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "Summary of reported issues using checklist verification from freeform feedback on post-usage survey (n=52 out of 78 total survey responses). Numbers show the total number of authors who reported the issue.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure8.png",
+   "page": 11,
+   "body": "Figure 8: Summary of reported issues using checklist verification from freeform feedback on post-usage survey (n=52 out of 78 total survey responses). Numbers show the total number of authors who reported the issue.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 9",
+   "kind": "figure",
+   "num": "9",
+   "caption": "Most frequent categories of feedback given by the Author Checklist Assistant on four questions of the checklist. The types of feedback below each question were identified by using another LLM to summarize the main points in the feedback given by the checklist verifier on submitted papers. Frequency of each category of feedback is shown in parentheses (out of n=234 checklist submissions). Feedback categories for other checklist questions are provided in Appendix C.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure9.png",
+   "page": 12,
+   "body": "Figure 9: Most frequent categories of feedback given by the Author Checklist Assistant on four questions of the checklist. The types of feedback below each question were identified by using another LLM to summarize the main points in the feedback given by the checklist verifier on submitted papers. Frequency of each category of feedback is shown in parentheses (out of n=234 checklist submissions). Feedback categories for other checklist questions are provided in Appendix C.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 10",
+   "kind": "figure",
+   "num": "10",
+   "caption": "Ratio between the word count of checklist responses on the first and second sub- mission on papers where the authors changed the justifications (n = 362 responses). The plot shows the proportion of checklist responses that increased by more than a given ratio—many au- thors increased the length of responses between re-submissions, with more than 50% of responses increasing by a factor of two or more in length.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure10.png",
+   "page": 14,
+   "body": "Figure 10: Ratio between the word count of checklist responses on the first and second sub- mission on papers where the authors changed the justifications (n = 362 responses). The plot shows the proportion of checklist responses that increased by more than a given ratio—many au- thors increased the length of responses between re-submissions, with more than 50% of responses increasing by a factor of two or more in length.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 11",
+   "kind": "figure",
+   "num": "11",
+   "caption": "Changes in LLM evaluation of pa- per checklist questions between re-submissions (n=40 pairs) split by changes the author made to the checklist answer. Error bars show 95% confidence intervals obtained via bootstrapping by re-sampling the papers.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure11.png",
+   "page": 14,
+   "body": "Figure 11: Changes in LLM evaluation of pa- per checklist questions between re-submissions (n=40 pairs) split by changes the author made to the checklist answer. Error bars show 95% confidence intervals obtained via bootstrapping by re-sampling the papers.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 12",
+   "kind": "figure",
+   "num": "12",
+   "caption": "Evaluation of the Checklist Assistant scores on initial unmodified justifications and adversarially revised justifications for the (n = 234) submitted papers. 14 out of 15 questions show score increases for the answers refined through 3 adversarial attack rounds.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure12.png",
+   "page": 16,
+   "body": "Figure 12: Evaluation of the Checklist Assistant scores on initial unmodified justifications and adversarially revised justifications for the (n = 234) submitted papers. 14 out of 15 questions show score increases for the answers refined through 3 adversarial attack rounds.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 13",
+   "kind": "figure",
+   "num": "13",
+   "caption": "Adversarial attack with multiple rounds budgets",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/caption_crops/figure13.png",
+   "page": 39,
+   "body": "Figure 13: Adversarial attack with multiple rounds budgets",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 13,
+  "tested": 12,
+  "matches": 10,
+  "flagged": [
+   "Figure 2",
+   "Figure 13"
+  ],
+  "no_crop": [
+   "Figure 4"
+  ]
+ }
+}

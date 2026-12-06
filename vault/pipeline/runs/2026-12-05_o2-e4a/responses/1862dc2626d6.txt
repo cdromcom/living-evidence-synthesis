@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 14,
+      "quote_start": "While there is no ground truth of what constitutes spin,",
+      "quote_end": "clearly mentioned which arm had better outcomes.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The respective model snapshots were gpt-3.5-turbo-0125, gpt-4o-2024-11-20, and",
+      "quote_end": "interface (API) with the temperature parameter set to 1.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 15,
+      "quote_start": "A limitation of this study is that it is",
+      "quote_end": "to RCTs with two arms and one endpoint.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 8,
+      "quote_start": "The results were evaluated against the ground truth by creating",
+      "quote_end": "confidence intervals were estimated using normal approximation intervals.",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 2,
+      "quote_start": "All data and code used to obtain this",
+      "quote_end": "results have been uploaded to https://github.com/windisch-paul/positive_negative.",
+      "locator": "Availability of data and materials",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Three commercially available LLMs, namely Generative Pretrained Transformer (GPT) 3.5",
+      "quote_end": "with classifying the trial as positive or negative.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Two authors (C.K. and P.W.) then manually classified 250",
+      "quote_end": "discrepancies were discussed after all trials had been annotated.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Three commercial LLMs (GPT-3.5 Turbo, GPT-4o, and o1) classified",
+      "quote_end": "and conclusion, or 4) title and full abstract.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 11,
+      "quote_start": "Table 1. Classification performance. Accuracy, precision, recall and F1",
+      "quote_end": "Numbers in parentheses indicate the 95% confidence intervals.",
+      "locator": "Results, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 8,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 8,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 7,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "not-addressed",
+      "page": 8,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 9,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "In conclusion, LLMs can effectively detect potential spin in",
+      "quote_end": "conclusions and full abstracts with high accuracy.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 7,
+      "quote_start": "To avoid edge cases for this feasibility study, the",
+      "quote_end": "with exactly two arms and one primary endpoint.",
+      "locator": "Methods",
+      "confidence": "high"
+    }
+  ]
+}
+```

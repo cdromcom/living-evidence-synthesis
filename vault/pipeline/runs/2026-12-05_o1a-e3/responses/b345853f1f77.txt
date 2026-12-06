@@ -1,0 +1,86 @@
+> [!success] **Summary**
+> The authors ask how well large language models find errors scattered through research reports. They also ask whether checking for errors improves automated peer review.
+>
+> They planted errors in conference reports, compared audit workflows, trained compact detectors, and checked how automated reviews compared with human reviews.
+>
+> Deeper audits found more planted errors, and a shared report summary helped models check whether sections agreed. Error-aware reviews tracked human judgments more closely than the comparison systems did, but agreement remained limited.
+>
+> The main benchmark covers English reports in artificial intelligence and machine learning and uses synthetic errors. The check on reports discussed on PubPeer used an incomplete list of issues.
+
+### ❓ Questions
+- [[Q-Q1]] How well can large language models (LLMs) find scientific errors in research reports?
+- [[Q-Q3]] How well can LLMs review research reports, and does checking for errors improve their reviews?
+
+### 🔬 Methods
+- **Design.** The authors benchmarked detection of planted errors, tested transfer to PubPeer issues, compared automated reviews with human reviews, and tested whether the benchmark supports detector training.
+- **Tools.** PaperAudit-Dataset supplied reports with labeled edits, and PaperAudit-Review supplied the audit and review workflows (Sections 3 and 4, p. 4).
+- **Tools.** LlamaParse extracted text, figures, and tables from the source reports.
+- **Tools.** GPT-5 and O4-Mini both planted errors and ran detection; Gemini-2.5-Pro, Claude-Sonnet-4.5, and Grok-4 also served in both roles (Table 7, p. 15).
+- **Tools.** GPT-5.1 judged whether detector findings matched planted errors, with Gemini-2.5-Pro and Claude-Sonnet-4.5 used to test judge sensitivity (Table 6, p. 14).
+- **Tools.** GPT-5-2025-08-07 audited reports discussed on PubPeer without training on that transfer set (Section 5.1, p. 8).
+- **Tools.** Baseline-Review generated the initial review; DeepReview served as a separate automated comparator.
+- **Tools.** Llama3.2-3B, Qwen3-8B, and Qwen3-14B were compact detectors trained with supervised fine-tuning (SFT) and then reinforcement learning (RL) (Section 5.3, pp. 8–9; Table 5, p. 9).
+- **Sample.** The authors did not give the starting count or the count excluded by their length filter. They retained 220 oral research reports: 107 from ICLR, 67 from ICML, and 46 from NeurIPS (Section 3.1, pp. 2–3).
+- **Sample.** Separate evaluations used 50 reports discussed on PubPeer and 50 randomly sampled ICLR 2026 submissions for comparison with human reviews (Table 3, p. 7; Table 4, p. 9).
+- **Procedure.**
+  1. Parse each retained report into labeled sections with text, figures, and tables.
+  2. Replace verbatim text spans with model-generated edits across multiple sections, then filter out unusable edits.
+  3. Run Fast mode as a single scan of the full report.
+  4. Run Standard mode as a section audit guided by a shared report summary, called global memory.
+  5. Run Deep mode with planned checks, optional evidence retrieval, and specialist agents.
+  6. Match findings to planted errors by meaning, rather than requiring identical wording.
+  7. Refine baseline reviews using error and novelty reports as cues, but require direct manuscript evidence for any new critique.
+  8. Train compact detectors on labeled sections and test them on sections from a held-out conference.
+
+**Table 12, p. 21.** Error categories used to label synthetic edits.
+
+| Error Type | Description |
+| --- | --- |
+| Evidence Manipulation (EM) | Incorrect or misleading use of empirical evidence, including fabricated results, altered metrics, or unsupported performance claims that do not faithfully reflect the reported data. |
+| Method Logic Errors (ML) | Logical inconsistencies or invalid reasoning in method or algorithm descriptions, such as incorrect derivations, unjustified assumptions, or flawed step-to-step transitions. |
+| Experiment Protocol Flaws (EP) | Errors in experimental design or evaluation protocols, including invalid baselines, improper ablations, inconsistent evaluation settings, or misleading reporting of experimental procedures. |
+| Claim Distortion (CD) | Overstated, unsupported, or incorrect interpretations of experimental results, where conclusions do not logically follow from the presented evidence or fail under reasonable perturbations. |
+| Context Misalignment (CM) | Inconsistencies across different sections of a paper, such as mismatches between methods, experimental setups, and reported results, often requiring cross-section reasoning to detect. |
+| Reference Fabrication (RF) | Incorrect, misleading, or fabricated citations, including references that do not support the associated claims or formal arguments that misrepresent prior work. |
+| Ethical Omission (EO) | Omission or incomplete disclosure of ethical considerations, such as unreported computational resources, missing risk discussions, or incomplete experimental disclosures. |
+| Rhetoric Bias (RB) | Misleading rhetorical strategies that exaggerate novelty or effectiveness, including biased phrasing, unqualified superlatives, or claims of dominance without sufficient justification. |
+
+### 📊 Findings
+- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings that match planted errors. Macro-F1 averages the balance of coverage and precision across reports. Gemini-2.5-Pro led GPT-5 and Grok-4 on Fast detection Macro-F1: 41.4%, 40.6%, and 36.1%, respectively (Figure 5, p. 6). GPT-5 had the highest error coverage among the tested Fast detectors, at 51.4% (Section 5.1, p. 7).
+- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52, and 0.47, respectively (Figure 6, p. 7). Errors planted by GPT-5 averaged 0.62 coverage across detectors, compared with 0.43 for errors planted by either Gemini-2.5-Pro or Grok-4 (Figure 6, p. 7).
+- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted errors (Table 8, p. 16). Gemini-2.5-Pro covered 53.8%, 60.7%, and 70.3% of GPT-5’s planted errors (Table 8, p. 16). GPT-5 covered 67.7%, 69.6%, and 80.6% of its own planted errors (Table 8, p. 16). The full comparison is not yet confirmed by a human.
+- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 34.21% soft coverage, compared with 24.34% for the global scan and 21.71% for the section audit alone (Table 3, p. 7). The combined audit matched at least one issue on 46.00% of reports, compared with 36.00% and 34.00%, respectively (Table 3, p. 7). Its soft coverage was 42.86% for issues checkable from the manuscript text alone (Section 5.1, p. 8).
+- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measures agreement on which report ranks higher in comparable pairs. Against human rankings, Spearman correlation was 0.142 for PaperAudit-Review, 0.119 for Baseline, and 0.075 for DeepReview (Table 4, p. 9). Pairwise accuracy against the same rankings was 0.557, 0.545, and 0.529, respectively (Table 4, p. 9).
+- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also mentions. Weakness coverage was 0.591 for PaperAudit-Review, 0.568 for Baseline, and 0.482 for DeepReview (Table 4, p. 9). Strength coverage was 0.886, 0.876, and 0.844, respectively (Table 4, p. 9).
+- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-Mini-edited reports 6.07 (Table 9, p. 17). With the same workflow, GPT-5 scored those groups 6.93, 6.45, and 6.28, respectively (Table 9, p. 17). Baseline-Review and DeepReview also scored edited reports below originals, so that pattern was not unique to PaperAudit-Review. The full comparison is not yet confirmed by a human.
+- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings (Section 5.3, p. 9). On 1,209 held-out ICML sections, post-trained Qwen3-14B beat its base model at Detection@1, with F1 of 55.8% compared with 18.5% (Section 5.3, pp. 8–9; Table 5, p. 9). The post-trained model also beat its base at Detection@all, with F1 of 60.2% compared with 42.0% (Table 5, p. 9). The full comparison is not yet confirmed by a human.
+- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5.1, p. 7). The authors estimated USD 250–400 for detection and judging together at public prices, before provider discounts (Section 5.1, p. 7).
+- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors planted by O4-Mini (Table 8, p. 16). On GPT-5 edits, coverage without versus with memory was 51.4% versus 58.3% for Gemini-2.5-Pro and 61.2% versus 66.5% for GPT-5 (Table 8, p. 16). The full comparison is not yet confirmed by a human.
+- **Some planted error types were harder.** Secondary. In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared with 93.1% of reference fabrications (Table 8, p. 16).
+- **Readers could identify most highlighted edits.** Secondary. Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edits to 89.7% for GPT-5.1 edits (Table 2, p. 7). Readers saw the edited passage and its context, so this was not a blind search of a full report. The full comparison is not yet confirmed by a human.
+- **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-Sonnet-4.5 as judge (Table 6, p. 14). The same detectors occupied the top group under each judge, but their exact order changed. The full comparison is not yet confirmed by a human.
+- [[E-F13]] **Score drops varied by error type.** Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without one. On synthetic ICML reports, method logic errors had a lift of 1.52 compared with 1.25 for context misalignment (Table 10, p. 18). On real ICLR submissions, claim distortion had a lift of 1.88 compared with 1.65 for method logic errors (Table 10, p. 18). The full comparison is not yet confirmed by a human.
+- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 29.53%–30.67% at Detection@1 (Table 13, p. 22). The full comparison is not yet confirmed by a human.
+- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21). RL took 2, 4, and 7 hours on 8 H100 GPUs, respectively (Appendix C.4, p. 21).
+- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approximately 15 injected on average (Section 3.3, p. 4). On the NeurIPS subset, experiments contained 31.7% of edits compared with 19.1% in methods, and 22.7% involved cross-section consistency (Figure 4, p. 5).
+
+### 💡 Claim supported
+- [[C-C1a]] LLMs miss many scattered scientific errors in full reports, especially in a single pass.
+- [[C-C1b]] Structured, deeper checks found more planted errors in the tested comparisons.
+- [[C-C1c]] A shared report summary helped detectors spot inconsistencies across sections.
+- [[C-C1d]] Post-training improved compact detectors’ ability to find planted errors in held-out report sections.
+- [[C-C2a]] PaperAudit-Review generally gave lower scores than the automated comparators, including on unedited reports. Lower scores alone do not show that the reviews were more accurate.
+- [[C-C2b]] Score drops were more closely associated with some error types than others. The results do not show that PaperAudit-Review always separated original and edited reports better than the baselines.
+- [[C-C2c]] Error-aware reviews were closer to human reviews in ranking and content coverage, but agreement remained limited.
+- [[C-C3]] The post-trained compact Qwen detectors matched or surpassed the tested general-purpose models on F1 in the held-out section task.
+- [[C-C4]] The PubPeer results suggest that authors could use the tool as an extra check before submission. Deployment on ScienceOne shows integration, not whether authors catch more errors in practice.
+
+### 🚧 Caveats
+- [[V-V1]] **Narrow field and language scope.** The main benchmark does not establish performance outside English reports in artificial intelligence and machine learning. "PaperAudit-Bench currently focuses on English AI/ML papers." (p. 10)
+- [[V-V2]] **Incomplete error labels.** Neither the planted errors nor the PubPeer issue list covers every kind of real error. "Our PubPeer transfer study offers a complementary real-error reference point, although these annotations are not exhaustive." (p. 10)
+- [[V-V3]] **Fixed experimental settings.** Results could change with different prompts, models, or evaluation procedures. "Our experiments use fixed prompts, model settings, and evaluation protocols to ensure comparability." (p. 10)
+- [[V-V4]] **Embedded instructions remain a risk.** A report can try to steer the model, even when the workflow requires structured outputs and manuscript evidence. "structured JSON and evidence-anchor constraints mitigate but do not eliminate them." (p. 10)
+- [[V-V5]] **Unmatched does not mean wrong.** Precision against planted labels can count a valid new concern as unmatched. "unmatched findings are not necessarily false positives, as even high-quality papers may surface reasonable but non-injected issues" (p. 6)
+- [[V-V6]] **Generator effects may influence detection.** A detector may pick up traces of its own edits rather than recognize a scientific problem. "We also observe mild same-model detection bias, likely from stylistic artifacts." (p. 7)
+- [[V-V7]] **Human agreement remains limited.** Better agreement than the other automated systems does not make the reviews interchangeable with human reviews. "Although absolute alignment remains limited, the gains indicate a structural shift toward evidence-anchored critique rather than merely more verbose reviewing." (p. 8)
+- [[V-V8]] **Retrieval may expose source information.** Deep mode could indirectly retrieve information from the unedited reports, so its coverage need not reflect manuscript-only reasoning. "limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out." (p. 21)

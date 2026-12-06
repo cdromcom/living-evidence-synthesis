@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F3",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The Appendix E retrieval setup (five papers per target paper from ACL, EMNLP, and NAACL, 2019–2022), the table headers, and any rows above the crop needed to confirm the overall Clarity ranking.",
+      "reason": "The crop shows the full quoted spans and matching scores in the named rows, supports the rankings among the visible models, and explicitly reports higher Clarity and lower Relevance under RAG."
+    }
+  ]
+}

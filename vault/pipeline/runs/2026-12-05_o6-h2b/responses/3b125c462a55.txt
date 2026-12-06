@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "Column headers (including the optimized-prompt label), model and comparator identities, and the confidence level.",
+      "reason": "The full quoted row is visible and matches, and its first estimate of 0.24 with bounds of 0.02 to 0.47 supports the description of fair agreement."
+    }
+  ]
+}

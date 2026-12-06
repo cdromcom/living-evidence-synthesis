@@ -1,0 +1,260 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately Gemini rated risk of bias against human experts.",
+        "Q-Q2": "The benchmark compared Gemini with expert ratings across ROBIS domains and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Gemini 2.0 Flash assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy: 58% overall; 25%, 55%, 55%, 55% by domain in order).",
+      "quote": "Gemini 25 55 55 55 58",
+      "page": "2"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately ChatGPT rated risk of bias against human experts.",
+        "Q-Q2": "The benchmark compared ChatGPT with expert ratings across ROBIS domains and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "ChatGPT (GPT-4o) assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy: 38% overall; 15%, 50%, 25%, 25% by domain in order).",
+      "quote": "ChatGPT 15 50 25 25 38",
+      "page": "2"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately DeepSeek rated risk of bias against human experts.",
+        "Q-Q2": "The benchmark compared DeepSeek with expert ratings across ROBIS domains and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "DeepSeek V3 assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy: 10% overall; 25%, 55%, 10%, 15% by domain in order).",
+      "quote": "DeepSeek 25 55 10 15 10",
+      "page": "2"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately QWEN rated risk of bias against human experts.",
+        "Q-Q2": "The benchmark compared QWEN with expert ratings across ROBIS domains and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "QWEN 2.5 Max assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy: 0% overall; 20%, 15%, 25%, 35% by domain in order).",
+      "quote": "QWEN 20 15 25 35 0",
+      "page": "2"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely Gemini's overall risk-of-bias judgments matched expert ratings.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between Gemini and human experts on overall ROBIS ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Gemini 2.0 Flash assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS and showed limited agreement with human experts on overall risk of bias (Cohen's kappa = 0.297; Krippendorff's alpha = 0.308).",
+      "quote": "Gemini–Human experts 0.308 0.297",
+      "page": "3"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely ChatGPT's overall risk-of-bias judgments matched expert ratings.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between ChatGPT and human experts on overall ROBIS ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "ChatGPT (GPT-4o) rated overall risk of bias with ROBIS in 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. and showed low agreement with human experts (Cohen's kappa = 0.186; Krippendorff's alpha = 0.047).",
+      "quote": "ChatGPT–Human experts 0.047 0.186",
+      "page": "3"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely DeepSeek's overall risk-of-bias judgments matched expert ratings.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between DeepSeek and human experts on overall ROBIS ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "DeepSeek V3 rated overall risk of bias with ROBIS in 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. and showed low agreement with human experts (Cohen's kappa = 0.034; Krippendorff's alpha = -0.176).",
+      "quote": "DeepSeek–Human experts −0.176 0.034",
+      "page": "3"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely QWEN's overall risk-of-bias judgments matched expert ratings.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between QWEN and human experts on overall ROBIS ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "QWEN 2.5 Max rated overall risk of bias with ROBIS in 20 systematic reviews from Innocenti et al.'s rehabilitation journal sample and agreed with experts less than expected by chance (Cohen's kappa = -0.042; Krippendorff's alpha = -0.423).",
+      "quote": "QWEN–Human experts −0.423 −0.042",
+      "page": "3"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately Gemini appraised review methods against human experts.",
+        "Q-Q2": "The benchmark compared Gemini with expert ratings across critical AMSTAR 2 items and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Gemini 2.0 Flash appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy: 70% overall; 70%, 40%, 45%, 70%, 70%, 75%, 60% by critical item in table order).",
+      "quote": "Gemini 70 40 45 70 70 75 60 70",
+      "page": "3"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately QWEN appraised review methods against human experts.",
+        "Q-Q2": "The benchmark compared QWEN with expert ratings across critical AMSTAR 2 items and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "QWEN 2.5 Max appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy: 70% overall; 65%, 50%, 60%, 90%, 55%, 85%, 30% by critical item in table order).",
+      "quote": "QWEN 65 50 60 90 55 85 30 70",
+      "page": "3"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately ChatGPT appraised review methods against human experts.",
+        "Q-Q2": "The benchmark compared ChatGPT with expert ratings across critical AMSTAR 2 items and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "ChatGPT (GPT-4o) appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy: 58% overall; 75%, 40%, 65%, 70%, 55%, 45%, 65% by critical item in table order).",
+      "quote": "ChatGPT 75 40 65 70 55 45 65 58",
+      "page": "3"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how accurately DeepSeek appraised review methods against human experts.",
+        "Q-Q2": "The benchmark compared DeepSeek with expert ratings across critical AMSTAR 2 items and overall."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "DeepSeek V3 appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy: 30% overall; 65%, 50%, 45%, 75%, 75%, 80%, 80% by critical item in table order).",
+      "quote": "DeepSeek 65 50 45 75 75 80 80 30",
+      "page": "3"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely Gemini's overall confidence ratings matched expert judgments.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between Gemini and human experts on overall AMSTAR 2 ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Gemini 2.0 Flash rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed moderate agreement with human experts (Cohen's kappa = 0.560; Krippendorff's alpha = 0.566).",
+      "quote": "Gemini–Human experts 0.566 0.560",
+      "page": "4"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely QWEN's overall confidence ratings matched expert judgments.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between QWEN and human experts on overall AMSTAR 2 ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "QWEN 2.5 Max rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed the most agreement with human experts (Cohen's kappa = 0.605; Krippendorff's alpha = 0.597).",
+      "quote": "QWEN–Human experts 0.597 0.605",
+      "page": "4"
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely ChatGPT's overall confidence ratings matched expert judgments.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between ChatGPT and human experts on overall AMSTAR 2 ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "ChatGPT (GPT-4o) rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed moderate agreement with human experts (Cohen's kappa = 0.470; Krippendorff's alpha = 0.465).",
+      "quote": "ChatGPT–Human experts 0.465 0.470",
+      "page": "4"
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark measured how closely DeepSeek's overall confidence ratings matched expert judgments.",
+        "Q-Q2": "The benchmark reported chance-adjusted agreement between DeepSeek and human experts on overall AMSTAR 2 ratings."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "DeepSeek V3 rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed low agreement with human experts (Cohen's kappa = 0.169; Krippendorff's alpha = 0.060).",
+      "quote": "DeepSeek–Human experts 0.060 0.169",
+      "page": "4"
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "primary",
+      "link_reasons": {
+        "Q-Q1": "The benchmark compared how accurately the chatbots performed the two appraisal tasks against human experts.",
+        "Q-Q2": "The benchmark showed how agreement with expert overall ratings differed across the two appraisal tools."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports_EVD": [],
+      "statement": "Gemini, QWEN, ChatGPT and DeepSeek rated 20 health sciences systematic reviews per tool and agreed more with experts on AMSTAR 2 than on ROBIS (overall accuracy: 70% vs. 58%; 70% vs. 0%; 58% vs. 38%; 30% vs. 10%, respectively).",
+      "quote": "For the analysis of the AMSTAR 2 tool, the accuracy of the responses for each one of the LLM chatbots was shown to be higher than for ROBIS.",
+      "page": "2"
+    }
+  ],
+  "dropped_links": []
+}

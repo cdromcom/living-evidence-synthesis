@@ -1,0 +1,95 @@
+```json
+{"adjudications": [
+  {
+    "id": "F24",
+    "verdict": "A",
+    "fields": [
+      {
+        "field": "numbers[0].value",
+        "a": "4",
+        "b": "four",
+        "correct": "4 (four)",
+        "pdf_page": 9,
+        "table_or_figure": "none (running text)",
+        "row": "",
+        "column": "",
+        "span": "An analysis of the justifications provided by ChatGPT suggests four"
+      },
+      {
+        "field": "statement (third error type includes inconsistent randomization ratings)",
+        "a": "unfamiliarity with RoB 2.0 domain rules, including inconsistent randomization ratings across outcomes within the same trial",
+        "b": "applying RoB 2.0 procedures",
+        "correct": "A's reading is supported. The 'Third' paragraph on page 9 continues on page 10 with the inconsistent-randomization sentence.",
+        "pdf_page": 10,
+        "table_or_figure": "none (running text)",
+        "row": "",
+        "column": "",
+        "span": "Although bias due to randomization should be consistent across outcomes from the same trial, we identified instances in which ChatGPT rated the domain inconsistently across outcomes from the same trial."
+      }
+    ],
+    "reason": "The PDF says four major types of problems, so A's '4' and B's 'four' are the same value. The four types (low- vs high-risk traits, reasonable assumptions, unfamiliarity with recommended processes, random errors) match both readers. The AskYourPDF plugin and the model snapshot in A's PICO are not in this excerpt, so they could not be checked."
+  },
+  {
+    "id": "F28",
+    "verdict": "A",
+    "fields": [
+      {
+        "field": "numbers[total reviews].value",
+        "a": "34",
+        "b": "not given",
+        "correct": "34",
+        "pdf_page": 8,
+        "table_or_figure": "none (running text)",
+        "row": "",
+        "column": "",
+        "span": "We included 157 trials from 34 systematic reviews."
+      },
+      {
+        "field": "numbers[2022 / 2023 publication year]",
+        "a": "12 (35.9%); 22 (64.7%)",
+        "b": "not given",
+        "correct": "12 (35.9%); 22 (64.7%), exactly as printed. The printed 35.9% is arithmetically inconsistent with 12/34 = 35.3%, but the PDF is the authority.",
+        "pdf_page": 14,
+        "table_or_figure": "Table 1",
+        "row": "2022 / 2023",
+        "column": "unlabeled value column",
+        "span": "2022 12 (35.9%)"
+      },
+      {
+        "field": "numbers[median and IQR trials per review]",
+        "a": "3 [2 to 7]",
+        "b": "not given",
+        "correct": "3 [2 to 7]",
+        "pdf_page": 14,
+        "table_or_figure": "Table 1",
+        "row": "Number of trials included per systematic review, median [IQR]",
+        "column": "unlabeled value column",
+        "span": "Number of trials included per systematic review median [IQR] 3 [2 to 7]"
+      },
+      {
+        "field": "numbers[assignment to the intervention]",
+        "a": "24 (percentage not reported)",
+        "b": "24 (percentage not reported)",
+        "correct": "24. The percentage is blank in the PDF, so do not infer one.",
+        "pdf_page": 14,
+        "table_or_figure": "Table 1",
+        "row": "Assignment to the intervention",
+        "column": "unlabeled value column",
+        "span": "Assignment to the intervention 24 (%)"
+      },
+      {
+        "field": "numbers[*].column",
+        "a": "Value",
+        "b": "Unlabeled value column",
+        "correct": "No column header exists in Table 1. B's 'unlabeled' is the accurate description; 'Value' is A's own label.",
+        "pdf_page": 14,
+        "table_or_figure": "Table 1",
+        "row": "",
+        "column": "",
+        "span": "Table 1: Characteristics of included systematic reviews"
+      }
+    ],
+    "reason": "Every number A reports matches Table 1 and page 8, including the printed 35.9%. B reports no conflicting values and only differs on the column label, where B is right. B's outcome counts (179, 95, 108, 54, 64, 48) also match the PDF, and Table 1 says they come from multiple outcomes per review."
+  }
+]}
+```

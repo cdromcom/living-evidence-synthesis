@@ -1,0 +1,41 @@
+```json
+{
+  "id": "E-F17",
+  "numbers": [
+    {
+      "number": "2024",
+      "found_in": "nowhere",
+      "where": "NeurIPS 2024 does not appear in the finding, numbers list, or spans"
+    },
+    {
+      "number": "3",
+      "found_in": "numbers_list",
+      "where": "Numbers list (3 questions, page 39) and span ('first three questions')"
+    },
+    {
+      "number": "1, 2, and 3",
+      "found_in": "numbers_list",
+      "where": "Numbers list (1, 2, 3 rounds, Figure 13, page 39) and T ('one, two, or three rounds')"
+    }
+  ],
+  "fidelity_problems": [
+    "GPT-4 is not mentioned in the provided material (the finding names Checklist Assistant)",
+    "NeurIPS 2024 research reports is not supported by the provided material"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Checklist Assistant judging rewritten justifications scored the first 3 checklist questions higher with more rounds, but scores on risks stayed broadly stable (1, 2, and 3 rounds).",
+  "changes": [
+    {
+      "old": "GPT-4",
+      "new": "Checklist Assistant",
+      "reason": "replace unsupported model name with the scorer named in the finding"
+    },
+    {
+      "old": " for NeurIPS 2024 research reports",
+      "new": "",
+      "reason": "remove dataset/scope not supported by the provided material"
+    }
+  ],
+  "note": "Replaced the unsupported model name 'GPT-4' with 'Checklist Assistant' and removed 'for NeurIPS 2024 research reports', which does not appear in the provided finding or spans."
+}
+```

@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "yes",
+    "O": "no",
+    "T": "unsure"
+  },
+  "reason": "R gives a human-baseline median and IQR not shown in the passage or screenshot; O says 'Not reported' despite the passage specifying precision, recall, F1, and sentence_gap; T correctly identifies the papers as from 2024 and the evaluation dates as unreported, but the model citation years do not establish release dates."
+}

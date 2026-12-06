@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F23",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The table headers identifying the paraphrasers, datasets, and F1-macro metric are not visible.",
+      "reason": "The full highlighted BERT row matches the quote, and the three cited scores (80.83, 74.74, and 83.21) each exceed the corresponding score in the preceding group (64.59, 63.59, and 57.45)."
+    }
+  ]
+}

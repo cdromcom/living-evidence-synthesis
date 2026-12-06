@@ -1,0 +1,1910 @@
+{
+  "paper": {
+    "title": "Large language models detect methodological errors that human peer review misses in clinical trials",
+    "authors": "Dominikus Brian, Xavier Isidro Pereira Hernández, Hao Yin, Jeffrey Koury, Ruslan Rust",
+    "year": "2026",
+    "venue": "medRxiv",
+    "doi": "10.64898/2026.10.25.26366455",
+    "version": "preprint v1",
+    "task_type": "Error detection"
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "original_wording": "We tested whether 15 large language models (LLMs), including four open-weight models, detect the same errors.",
+      "kind": "aim",
+      "section": "Abstract",
+      "pdf_page": 1,
+      "reframed": "How well can LLMs identify errors in research reports?"
+    },
+    {
+      "id": "Q2",
+      "original_wording": "We therefore repeated the largest inserted-error experiment with 15 current language models from six developers, including four open-weight models that can run locally.",
+      "kind": "aim",
+      "section": "Introduction",
+      "pdf_page": 2,
+      "reframed": "How well can LLMs identify errors in research reports?"
+    },
+    {
+      "id": "Q3",
+      "original_wording": "For each model we report sensitivity, the proportion of inserted errors found, and specificity, the proportion of error types not flagged on the unmodified manuscripts.",
+      "kind": "statement",
+      "section": "Introduction",
+      "pdf_page": 3,
+      "reframed": "How accurately do LLMs balance detecting inserted methodological errors against avoiding flags on unmodified research reports?"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "tier": "primary",
+      "tier_reason": "Directly compares LLM and human major-error detection on the three original inserted-error clinical trial manuscripts.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 3 original inserted-error clinical trial manuscripts, 15 LLMs achieved mean major-error scores from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (95% CI 8.15 to 9.00; Opus 5.5) out of 9 points (53% to 96%), with 10 of 15 models scoring 6 to 8, versus 2.40 (27%) for 491 human reviews.",
+      "P": "3 previously published randomized clinical trial manuscripts with 14 inserted errors from the 2004/2008 peer-review study",
+      "I": "15 proprietary and open-weight LLMs reviewing each manuscript 4 times without tools under original reviewer guidance",
+      "R": "Fixed answer key from the original study and 491 historical human peer reviews, scored by Fable 5 and Opus 5",
+      "D": "Detection of 9 major inserted methodological errors",
+      "T": "Original test manuscripts public since 2004; preprint posted October 2026; exact inference dates and model release dates Not reported",
+      "context": "Direct comparison on the same 3 manuscripts and answer key",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (minimum, Haiku 4.5)",
+          "value": "4.73",
+          "unit": "points (out of 9)",
+          "pdf_page": 4,
+          "table_or_figure": "Fig. 1b",
+          "row": "Haiku 4.5",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (maximum, Opus 5.5)",
+          "value": "8.65",
+          "unit": "points (out of 9)",
+          "pdf_page": 4,
+          "table_or_figure": "Fig. 1b",
+          "row": "Opus 5.5",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (human reviewers)",
+          "value": "2.40",
+          "unit": "points (out of 9)",
+          "pdf_page": 4,
+          "table_or_figure": "Fig. 1b",
+          "row": "Human reviewers",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (minimum)",
+          "value": "53",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Not reported",
+          "column": "Not reported"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (maximum)",
+          "value": "96",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Not reported",
+          "column": "Not reported"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (untrained human reviewers)",
+          "value": "27",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Not reported",
+          "column": "Not reported"
+        }
+      ],
+      "numbers": [
+        {"label": "original trial manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "LLMs tested", "value": "15", "unit": "models", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Haiku 4.5 mean major-error score", "value": "4.73", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "major errors"},
+        {"label": "Haiku 4.5 95% CI lower", "value": "3.75", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "95% CI"},
+        {"label": "Haiku 4.5 95% CI upper", "value": "5.62", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "95% CI"},
+        {"label": "Opus 5.5 mean major-error score", "value": "8.65", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "major errors"},
+        {"label": "Opus 5.5 95% CI lower", "value": "8.15", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "95% CI"},
+        {"label": "Opus 5.5 95% CI upper", "value": "9.00", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "95% CI"},
+        {"label": "maximum major-error score", "value": "9", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "models scoring between 6 and 8", "value": "10", "unit": "models", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "lower bound of 10-model range", "value": "6", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "upper bound of 10-model range", "value": "8", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "human mean major-error score", "value": "2.40", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Human reviewers", "column": "major errors"},
+        {"label": "human reviews count", "value": "491", "unit": "reviews", "pdf_page": 4, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Not reported"},
+        {"label": "minimum LLM major-error detection percentage", "value": "53", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "maximum LLM major-error detection percentage", "value": "96", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "untrained human mean major-error detection percentage", "value": "27", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"}
+      ],
+      "spans": [
+        {
+          "text": "On the three original inserted-error manuscripts, which allow a direct comparison with the human reviewers on the same manuscripts and the same answer key (Fig. 1b; Supplementary Fig. 2a; Supplementary Table 2), mean major-error scores ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points, and ten of the 15 models scored between 6 and 8.",
+          "pdf_page": 4
+        },
+        {
+          "text": "The 491 human reviews scored 2.40.",
+          "pdf_page": 4
+        },
+        {
+          "text": "On the original reports, the models' major-error detection scores ranged from 53% to 96%.",
+          "pdf_page": 1
+        },
+        {
+          "text": "In an earlier experiment with errors inserted into three reports of randomized clinical trials, untrained human reviewers achieved a mean major-error detection score of 27%.",
+          "pdf_page": 1
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": "Raw scores out of 9 come from Results (p. 4) and corresponding percentages from Abstract (p. 1); Supplementary Table 2 is not included in the PDF."
+    },
+    {
+      "id": "F2",
+      "tier": "primary",
+      "tier_reason": "Directly compares LLM and human minor-error detection on the three original inserted-error manuscripts.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 3 original inserted-error clinical trial manuscripts, mean minor-error scores across the 15 LLMs ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points, compared with 0.89 for human reviewers.",
+      "P": "3 original randomized clinical trial manuscripts with 14 inserted errors from the 2004/2008 peer-review study",
+      "I": "15 proprietary and open-weight LLMs reviewing each manuscript 4 times without tools",
+      "R": "Fixed answer key and historical human reviewer mean score (0.89/5), scored by Fable 5 and Opus 5",
+      "D": "Detection of 5 minor inserted methodological errors",
+      "T": "Original test manuscripts public since 2004; preprint posted October 2026; exact inference dates Not reported",
+      "context": "Direct comparison on the same 3 original manuscripts",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean minor-error score (minimum, Haiku 4.5)",
+          "value": "1.40",
+          "unit": "points (out of 5)",
+          "pdf_page": 4,
+          "table_or_figure": "Fig. 1b",
+          "row": "Haiku 4.5",
+          "column": "minor errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean minor-error score (maximum, Fable 5)",
+          "value": "4.17",
+          "unit": "points (out of 5)",
+          "pdf_page": 4,
+          "table_or_figure": "Fig. 1b",
+          "row": "Fable 5",
+          "column": "minor errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean minor-error score (human reviewers)",
+          "value": "0.89",
+          "unit": "points (out of 5)",
+          "pdf_page": 4,
+          "table_or_figure": "Fig. 1b",
+          "row": "Human reviewers",
+          "column": "minor errors"
+        }
+      ],
+      "numbers": [
+        {"label": "original manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "LLMs tested", "value": "15", "unit": "models", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Haiku 4.5 mean minor-error score", "value": "1.40", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "minor errors"},
+        {"label": "Fable 5 mean minor-error score", "value": "4.17", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Fable 5", "column": "minor errors"},
+        {"label": "maximum minor-error score", "value": "5", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "human mean minor-error score", "value": "0.89", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Human reviewers", "column": "minor errors"}
+      ],
+      "spans": [
+        {
+          "text": "Minor-error scores ranged from 1.40 (Haiku 4.5) to 4.17 (Fable 5) out of 5 points, against 0.89.",
+          "pdf_page": 4
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F3",
+      "tier": "primary",
+      "tier_reason": "Shows review-level superiority of all LLM runs over the human reviewer mean on the original manuscripts.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "All 180 LLM reviews of the 3 original manuscripts scored above the human reviewer mean of 3.29 out of 14 points, with the lowest individual review (Haiku 4.5) scoring 3.5.",
+      "P": "3 original randomized clinical trial manuscripts with 14 inserted errors (180 model reviews total)",
+      "I": "15 LLMs each generating 12 reviews (4 replicates per manuscript) without tools",
+      "R": "Historical human reviewer mean total score (3.29 of 14 points)",
+      "D": "Total detection across all 14 inserted major and minor errors",
+      "T": "Original test manuscripts public since 2004; preprint posted October 2026; exact inference dates Not reported",
+      "context": "Individual review-level distribution across all 15 models",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "lowest individual LLM review total score (Haiku 4.5)",
+          "value": "3.5",
+          "unit": "points (out of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Haiku 4.5",
+          "column": "total score"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human mean total error score",
+          "value": "3.29",
+          "unit": "points (out of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Human reviewers",
+          "column": "total score"
+        }
+      ],
+      "numbers": [
+        {"label": "total LLM reviews on original manuscripts", "value": "180", "unit": "reviews", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "original manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "human mean total score", "value": "3.29", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Human reviewers", "column": "total score"},
+        {"label": "total possible error points", "value": "14", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "lowest LLM review score (Haiku 4.5)", "value": "3.5", "unit": "points", "pdf_page": 4, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "total score"}
+      ],
+      "spans": [
+        {
+          "text": "All 180 model reviews scored above the human mean of 3.29 out of 14 points; the lowest, a Haiku review, scored 3.5.",
+          "pdf_page": 4
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F4",
+      "tier": "primary",
+      "tier_reason": "Quantifies statistically significant error-detection gains across model generations within developers on the original manuscripts.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 3 original manuscripts, more advanced models within developers detected significantly more of the 14 errors: Sonnet found 4.29 more than Haiku (P < 0.0001), Opus 5 and Fable found 2.19 and 1.96 more than Sonnet (both P = 0.0001), GPT-5.5 found 1.19 more than GPT-5.4 (P = 0.0025), and GPT-6.1 Sol found 1.35 more than GPT-5.5 (P = 0.0001).",
+      "P": "3 original randomized clinical trial manuscripts with 14 inserted errors",
+      "I": "Pairwise within-developer LLMs: Haiku 4.5, Sonnet 5, Opus 5, Fable 5, GPT-5.4, GPT-5.5, GPT-6.1 Sol",
+      "R": "Earlier/smaller models from the same developer scored against the fixed 14-error answer key",
+      "D": "Total detection of 14 inserted major and minor methodological errors",
+      "T": "Original test manuscripts public since 2004; preprint posted October 2026; exact inference dates Not reported",
+      "context": "Within-developer pairwise model comparisons",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (Sonnet vs Haiku)",
+          "value": "4.29",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Sonnet vs Haiku",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (Opus 5 vs Sonnet)",
+          "value": "2.19",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Opus 5 vs Sonnet",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (Fable vs Sonnet)",
+          "value": "1.96",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Fable vs Sonnet",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (GPT-5.5 vs GPT-5.4)",
+          "value": "1.19",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "GPT-5.5 vs GPT-5.4",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (GPT-6.1 Sol vs GPT-5.5)",
+          "value": "1.35",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "GPT-6.1 Sol vs GPT-5.5",
+          "column": "difference"
+        }
+      ],
+      "numbers": [
+        {"label": "original manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "total inserted errors", "value": "14", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Sonnet vs Haiku difference", "value": "4.29", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Sonnet vs Haiku", "column": "difference"},
+        {"label": "Sonnet vs Haiku p-value", "value": "< 0.0001", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "Sonnet vs Haiku", "column": "P"},
+        {"label": "Opus 5 vs Sonnet difference", "value": "2.19", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5 vs Sonnet", "column": "difference"},
+        {"label": "Fable vs Sonnet difference", "value": "1.96", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Fable vs Sonnet", "column": "difference"},
+        {"label": "Opus 5 and Fable vs Sonnet p-value", "value": "0.0001", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5 and Fable vs Sonnet", "column": "P"},
+        {"label": "GPT-5.5 vs GPT-5.4 difference", "value": "1.19", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "GPT-5.5 vs GPT-5.4", "column": "difference"},
+        {"label": "GPT-5.5 vs GPT-5.4 p-value", "value": "0.0025", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "GPT-5.5 vs GPT-5.4", "column": "P"},
+        {"label": "GPT-6.1 Sol vs GPT-5.5 difference", "value": "1.35", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs GPT-5.5", "column": "difference"},
+        {"label": "GPT-6.1 Sol vs GPT-5.5 p-value", "value": "0.0001", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs GPT-5.5", "column": "P"}
+      ],
+      "spans": [
+        {
+          "text": "Sonnet found 4.29 more of the 14 errors than Haiku (P < 0.0001), and Opus 5 and Fable found 2.19 and 1.96 more than Sonnet (both P = 0.0001).",
+          "pdf_page": 4
+        },
+        {
+          "text": "Similarly, GPT-5.5 found 1.19 more errors than GPT-5.4 (P = 0.0025), and GPT-6.1 Sol found 1.35 more than GPT-5.5 (P = 0.0001).",
+          "pdf_page": 4
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "tier": "primary",
+      "tier_reason": "Compares error-detection accuracy among the leading proprietary LLMs on the original manuscripts.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 3 original manuscripts, no statistically significant differences were detected among Opus 5.5, Opus 5, and Fable (Opus 5.5 vs Opus 5: 0.19 errors, P = 0.38; Opus 5.5 vs Fable: 0.42 errors, P = 0.13; Opus 5 vs Fable: 0.23 errors, P = 0.42), whereas GPT-6.1 Sol found 0.77 fewer errors than Opus 5.5 (P = 0.0003).",
+      "P": "3 original randomized clinical trial manuscripts with 14 inserted errors",
+      "I": "Leading proprietary LLMs: Opus 5.5, Opus 5, Fable 5, and GPT-6.1 Sol",
+      "R": "Pairwise comparisons between leading proprietary models scored against the fixed 14-error answer key",
+      "D": "Total detection of 14 inserted methodological errors",
+      "T": "Original test manuscripts public since 2004; preprint posted October 2026; exact inference dates Not reported",
+      "context": "Pairwise comparisons among top-scoring proprietary models",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (Opus 5.5 vs Opus 5)",
+          "value": "0.19",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Opus 5.5 vs Opus 5",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (Opus 5.5 vs Fable)",
+          "value": "0.42",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Opus 5.5 vs Fable",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean error-detection difference (Opus 5 vs Fable)",
+          "value": "0.23",
+          "unit": "errors (of 14)",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Opus 5 vs Fable",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean fewer errors found (GPT-6.1 Sol vs Opus 5.5)",
+          "value": "0.77",
+          "unit": "errors (of 14)",
+          "pdf_page": 5,
+          "table_or_figure": "Results text",
+          "row": "GPT-6.1 Sol vs Opus 5.5",
+          "column": "difference"
+        }
+      ],
+      "numbers": [
+        {"label": "original manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Opus 5.5 vs Opus 5 difference", "value": "0.19", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5 vs Opus 5", "column": "difference"},
+        {"label": "Opus 5.5 vs Opus 5 p-value", "value": "0.38", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5 vs Opus 5", "column": "P"},
+        {"label": "Opus 5.5 vs Fable difference", "value": "0.42", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5 vs Fable", "column": "difference"},
+        {"label": "Opus 5.5 vs Fable p-value", "value": "0.13", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5.5 vs Fable", "column": "P"},
+        {"label": "Opus 5 vs Fable difference", "value": "0.23", "unit": "errors", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5 vs Fable", "column": "difference"},
+        {"label": "Opus 5 vs Fable p-value", "value": "0.42", "unit": "p-value", "pdf_page": 4, "table_or_figure": "Results text", "row": "Opus 5 vs Fable", "column": "P"},
+        {"label": "GPT-6.1 Sol fewer errors than Opus 5.5", "value": "0.77", "unit": "errors", "pdf_page": 5, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs Opus 5.5", "column": "difference"},
+        {"label": "GPT-6.1 Sol vs Opus 5.5 p-value", "value": "0.0003", "unit": "p-value", "pdf_page": 5, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs Opus 5.5", "column": "P"}
+      ],
+      "spans": [
+        {
+          "text": "However, we did not detect statistically significant differences among the three highest-scoring models: Opus 5.5, Opus 5 and Fable (Opus 5.5 versus Opus 5 and Fable: differences of 0.19 and 0.42, P = 0.38 and 0.13; Opus 5 versus Fable: 0.23, P = 0.42).",
+          "pdf_page": 4
+        },
+        {
+          "text": "Sol found 0.77 fewer errors than Opus 5.5 (P = 0.0003).",
+          "pdf_page": 5
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": "The model name 'GPT-6.1' appears at the end of page 4 and wraps onto 'Sol found 0.77 fewer errors...' at the top of page 5."
+    },
+    {
+      "id": "F6",
+      "tier": "primary",
+      "tier_reason": "Reports error-detection performance specifically for the four open-weight models on the original manuscripts.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 3 original manuscripts, the 4 open-weight models scored from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) out of 14 errors, with Kimi K3 scoring comparably to GPT-5.5 but below leading proprietary models.",
+      "P": "3 original randomized clinical trial manuscripts with 14 inserted errors",
+      "I": "4 open-weight LLMs (gpt-oss-120b, DeepSeek V4 Pro, Qwen3.8-27B, Kimi K3) run without tools",
+      "R": "Fixed 14-error answer key and proprietary models (GPT-5.5 and leading proprietary models)",
+      "D": "Total detection of 14 inserted methodological errors",
+      "T": "Original test manuscripts public since 2004; preprint posted October 2026; exact inference dates Not reported",
+      "context": "Open-weight model subset on original manuscripts",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean total error score (minimum open-weight, gpt-oss-120b)",
+          "value": "8.65",
+          "unit": "points (out of 14)",
+          "pdf_page": 5,
+          "table_or_figure": "Fig. 1b",
+          "row": "gpt-oss-120b",
+          "column": "total errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean total error score (maximum open-weight, Kimi K3)",
+          "value": "10.56",
+          "unit": "points (out of 14)",
+          "pdf_page": 5,
+          "table_or_figure": "Fig. 1b",
+          "row": "Kimi K3",
+          "column": "total errors"
+        }
+      ],
+      "numbers": [
+        {"label": "original manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "open-weight models tested", "value": "4", "unit": "models", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "gpt-oss-120b total score", "value": "8.65", "unit": "points", "pdf_page": 5, "table_or_figure": "Results text", "row": "gpt-oss-120b", "column": "total score"},
+        {"label": "Kimi K3 total score", "value": "10.56", "unit": "points", "pdf_page": 5, "table_or_figure": "Results text", "row": "Kimi K3", "column": "total score"},
+        {"label": "maximum total error points", "value": "14", "unit": "points", "pdf_page": 5, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"}
+      ],
+      "spans": [
+        {
+          "text": "Open-weight scores ranged from 8.65 (gpt-oss-120b) to 10.56 (Kimi K3) of 14.",
+          "pdf_page": 5
+        },
+        {
+          "text": "The best-performing open-weight model, Kimi K3, scored comparably to GPT-5.5 but below the leading proprietary models (Fig. 1b; Supplementary Table 2).",
+          "pdf_page": 5
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F7",
+      "tier": "primary",
+      "tier_reason": "Reports LLM major-error detection on the 58 randomized clinical trials published in 2026 to control for memorization.",
+      "answers_QUE": ["Q1", "Q2", "Q3"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 58 clinical trials published in 2026, mean major-error scores across 12 models ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (95% CI 8.38 to 8.61; GPT-6.1 Sol) out of 9 points, and 8.69 to 8.92 for Opus 5, Fable 5, and Opus 5.5 on the 3-trial subset, versus 2.40 for historical human reviewers; major-error percentages ranged from 58% to 99% overall (66% to 89% for open-weight models; Opus 5.5: 99%, GPT-6.1 Sol: 94%, GPT-6 Luna: 86%).",
+      "P": "58 randomized clinical trials published in 2026 (including a 3-trial subset and 55 further trials) with 14 scripted inserted errors",
+      "I": "12 LLMs across all 58 trials (4 runs on initial 3 trials, 1 run on 55 trials) plus Opus 5, Fable 5, Opus 5.5 on the 3-trial subset",
+      "R": "Fixed answer key and historical human reviewer mean (2.40/9 on different original manuscripts), scored by Fable 5 and Opus 5",
+      "D": "Detection of 9 major inserted methodological errors",
+      "T": "2026 trials published February–October 2026; 55 further trials postdate all reported training cutoffs; exact inference dates Not reported",
+      "context": "Opus 5, Fable 5, and Opus 5.5 evaluated on 3-trial subset only; other 12 models on all 58 trials",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (minimum across 58 trials, Haiku 4.5)",
+          "value": "5.19",
+          "unit": "points (out of 9)",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2a",
+          "row": "Haiku 4.5",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (maximum across 58 trials, GPT-6.1 Sol)",
+          "value": "8.50",
+          "unit": "points (out of 9)",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2a",
+          "row": "GPT-6.1 Sol",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (Opus 5/Fable 5/Opus 5.5 min, 3 trials)",
+          "value": "8.69",
+          "unit": "points (out of 9)",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2a",
+          "row": "Opus 5 / Fable 5 / Opus 5.5",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (Opus 5/Fable 5/Opus 5.5 max, 3 trials)",
+          "value": "8.92",
+          "unit": "points (out of 9)",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2a",
+          "row": "Opus 5 / Fable 5 / Opus 5.5",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean major-error score (historical human reviewers)",
+          "value": "2.40",
+          "unit": "points (out of 9)",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2a",
+          "row": "Human reviewers",
+          "column": "major errors"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (overall minimum)",
+          "value": "58",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Not reported",
+          "column": "Not reported"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (overall maximum, Opus 5.5)",
+          "value": "99",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Opus 5.5",
+          "column": "major-error detection"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (open-weight minimum)",
+          "value": "66",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "open-weight models",
+          "column": "major-error detection"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (open-weight maximum)",
+          "value": "89",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "open-weight models",
+          "column": "major-error detection"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (GPT-6.1 Sol)",
+          "value": "94",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "GPT-6.1 Sol",
+          "column": "major-error detection"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "major-error detection score (GPT-6 Luna)",
+          "value": "86",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "GPT-6 Luna",
+          "column": "major-error detection"
+        }
+      ],
+      "numbers": [
+        {"label": "2026 clinical trials", "value": "58", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "models tested across all 58 trials", "value": "12", "unit": "models", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Haiku 4.5 mean major-error score", "value": "5.19", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "major errors"},
+        {"label": "Haiku 4.5 95% CI lower", "value": "4.93", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "95% CI"},
+        {"label": "Haiku 4.5 95% CI upper", "value": "5.45", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "95% CI"},
+        {"label": "GPT-6.1 Sol mean major-error score", "value": "8.50", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "major errors"},
+        {"label": "GPT-6.1 Sol 95% CI lower", "value": "8.38", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "95% CI"},
+        {"label": "GPT-6.1 Sol 95% CI upper", "value": "8.61", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "95% CI"},
+        {"label": "maximum major-error points", "value": "9", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Opus 5 / Fable 5 / Opus 5.5 min major-error score", "value": "8.69", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Opus 5 / Fable 5 / Opus 5.5", "column": "major errors"},
+        {"label": "Opus 5 / Fable 5 / Opus 5.5 max major-error score", "value": "8.92", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Opus 5 / Fable 5 / Opus 5.5", "column": "major errors"},
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "historical human mean major-error score", "value": "2.40", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Human reviewers", "column": "major errors"},
+        {"label": "minimum major-error detection percentage", "value": "58", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "maximum major-error detection percentage (Opus 5.5)", "value": "99", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Opus 5.5", "column": "major-error detection"},
+        {"label": "open-weight min major-error detection percentage", "value": "66", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "open-weight models", "column": "major-error detection"},
+        {"label": "open-weight max major-error detection percentage", "value": "89", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "open-weight models", "column": "major-error detection"},
+        {"label": "GPT-6.1 Sol major-error detection percentage", "value": "94", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "GPT-6.1 Sol", "column": "major-error detection"},
+        {"label": "GPT-6 Luna major-error detection percentage", "value": "86", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "GPT-6 Luna", "column": "major-error detection"}
+      ],
+      "spans": [
+        {
+          "text": "Across the 58 trials, mean major-error scores ranged from 5.19 (95% CI 4.93 to 5.45; Haiku 4.5) to 8.50 (8.38 to 8.61; GPT-6.1 Sol) out of 9 points, and Opus 5, Fable 5 and Opus 5.5 scored 8.69 to 8.92 on the subset of three trials, against 2.40 for the human reviewers in the original inserted-error study on different manuscripts with the same error types (Fig. 2a, Supplementary Table 2).",
+          "pdf_page": 7
+        },
+        {
+          "text": "On the 2026 trials, scores ranged from 58% to 99%, and from 66% to 89% for the open-weight models.",
+          "pdf_page": 1
+        },
+        {
+          "text": "Opus 5.5 achieved the highest major-error detection score (99%), while GPT-6.1 Sol and GPT-6 Luna offered cost-effective alternatives with scores of 94% and 86%, respectively.",
+          "pdf_page": 1
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": "Raw scores out of 9 are from Results (p. 7) and corresponding percentages from Abstract (p. 1); Opus 5.5's 99% score comes from the 3-trial subset only."
+    },
+    {
+      "id": "F8",
+      "tier": "primary",
+      "tier_reason": "Reports overall sensitivity across all 14 inserted errors on the 2026 clinical trial manuscripts for proprietary and open-weight models.",
+      "answers_QUE": ["Q1", "Q2", "Q3"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 2026 trials, overall sensitivity across the 14 inserted errors ranged from 45.8% (95% CI 41.5 to 50.0; Haiku 4.5) to 90.2% (95% CI 87.8 to 92.4; GPT-6.1 Sol) across 58 trials and 92.9% for Opus 5.5 on the 3-trial subset, compared with about 27% for historical human reviewers; the 4 open-weight models reached 55.2% (gpt-oss-120b) to 81.0% (Kimi K3).",
+      "P": "58 randomized clinical trials published in 2026 with 14 scripted inserted errors",
+      "I": "15 LLMs (12 across all 58 trials; Opus 5, Fable 5, Opus 5.5 on the 3-trial subset)",
+      "R": "Fixed 14-error answer key and approximate historical human sensitivity (~27% on original manuscripts)",
+      "D": "Overall sensitivity across all 14 inserted major and minor errors",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Overall 14-item sensitivity across proprietary and open-weight models",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "sensitivity (Haiku 4.5, 58 trials)",
+          "value": "45.8",
+          "unit": "%",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2d",
+          "row": "Haiku 4.5",
+          "column": "sensitivity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "sensitivity (GPT-6.1 Sol, 58 trials)",
+          "value": "90.2",
+          "unit": "%",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2d",
+          "row": "GPT-6.1 Sol",
+          "column": "sensitivity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "sensitivity (Opus 5.5, 3-trial subset)",
+          "value": "92.9",
+          "unit": "%",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2d",
+          "row": "Opus 5.5",
+          "column": "sensitivity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "sensitivity (open-weight minimum, gpt-oss-120b)",
+          "value": "55.2",
+          "unit": "%",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2d",
+          "row": "gpt-oss-120b",
+          "column": "sensitivity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "sensitivity (open-weight maximum, Kimi K3)",
+          "value": "81.0",
+          "unit": "%",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2d",
+          "row": "Kimi K3",
+          "column": "sensitivity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "approximate detection rate (human reviewers, original manuscripts)",
+          "value": "27",
+          "unit": "%",
+          "pdf_page": 7,
+          "table_or_figure": "Fig. 2d",
+          "row": "Human reviewers",
+          "column": "sensitivity"
+        }
+      ],
+      "numbers": [
+        {"label": "total inserted errors", "value": "14", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Haiku 4.5 sensitivity", "value": "45.8", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "sensitivity"},
+        {"label": "Haiku 4.5 95% CI lower", "value": "41.5", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "95% CI"},
+        {"label": "Haiku 4.5 95% CI upper", "value": "50.0", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "95% CI"},
+        {"label": "GPT-6.1 Sol sensitivity", "value": "90.2", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "sensitivity"},
+        {"label": "GPT-6.1 Sol 95% CI lower", "value": "87.8", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "95% CI"},
+        {"label": "GPT-6.1 Sol 95% CI upper", "value": "92.4", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "95% CI"},
+        {"label": "2026 clinical trials", "value": "58", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Opus 5.5 sensitivity", "value": "92.9", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "sensitivity"},
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "historical human sensitivity", "value": "27", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "Human reviewers", "column": "sensitivity"},
+        {"label": "open-weight models tested", "value": "4", "unit": "models", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "gpt-oss-120b sensitivity", "value": "55.2", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "gpt-oss-120b", "column": "sensitivity"},
+        {"label": "Kimi K3 sensitivity", "value": "81.0", "unit": "%", "pdf_page": 7, "table_or_figure": "Results text", "row": "Kimi K3", "column": "sensitivity"}
+      ],
+      "spans": [
+        {
+          "text": "The percentage of inserted errors detected (sensitivity) ranged from 45.8% (41.5 to 50.0) for Haiku 4.5 to 90.2% (87.8 to 92.4) for GPT-6.1 Sol and 92.9% for Opus 5.5, against about 27% for the human reviewers on the original trial manuscripts (Supplementary Methods); the open-weight models reached 55.2% (gpt-oss-120b) to 81.0% (Kimi K3).",
+          "pdf_page": 7
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": "Fig. 2d caption (p. 11) reports the approximate human detection rate as 27.0%."
+    },
+    {
+      "id": "F9",
+      "tier": "primary",
+      "tier_reason": "Reports review-level distribution against the human benchmark and near-ceiling scores on the 2026 trials.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "Across 840 LLM reviews of the error-seeded 2026 trials, all but 2 reviews (Haiku reviews scoring 2.75 and 3.0 of 14 points) scored above the human mean of 3.29, and on the 3-trial subset 11 of 12 Opus 5.5 reviews, 8 of 12 Fable reviews, and 6 of 12 Opus 5 reviews scored at least 13 of 14 points.",
+      "P": "58 error-seeded 2026 randomized clinical trials (840 model reviews total; 12 reviews per model on the 3-trial subset)",
+      "I": "15 LLMs overall; Opus 5.5, Fable 5, and Opus 5 for the >=13/14 ceiling counts",
+      "R": "Historical human mean score (3.29/14) and 14-point fixed answer key",
+      "D": "Total error-detection score per individual review (out of 14 points)",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Individual review-level pass rate and ceiling scores",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "lowest model review total score (Haiku 4.5)",
+          "value": "2.75",
+          "unit": "points (out of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Haiku 4.5",
+          "column": "minimum review score"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "reviews scoring >=13/14 (Opus 5.5, 3-trial subset)",
+          "value": "11",
+          "unit": "of 12 reviews",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Opus 5.5",
+          "column": ">= 13/14"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "reviews scoring >=13/14 (Fable 5, 3-trial subset)",
+          "value": "8",
+          "unit": "of 12 reviews",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Fable 5",
+          "column": ">= 13/14"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "reviews scoring >=13/14 (Opus 5, 3-trial subset)",
+          "value": "6",
+          "unit": "of 12 reviews",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Opus 5",
+          "column": ">= 13/14"
+        }
+      ],
+      "numbers": [
+        {"label": "total error-seeded 2026 LLM reviews", "value": "840", "unit": "reviews", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "reviews at or below human mean", "value": "2", "unit": "reviews", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "exceptions"},
+        {"label": "lowest Haiku review score", "value": "2.75", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "total score"},
+        {"label": "second lowest Haiku review score", "value": "3.0", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "total score"},
+        {"label": "maximum total points", "value": "14", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "human mean total score", "value": "3.29", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Human reviewers", "column": "total score"},
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Opus 5.5 reviews scoring >=13/14", "value": "11", "unit": "reviews", "pdf_page": 7, "table_or_figure": "Results text", "row": "Opus 5.5", "column": ">= 13/14"},
+        {"label": "reviews per model on 3-trial subset", "value": "12", "unit": "reviews", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Fable 5 reviews scoring >=13/14", "value": "8", "unit": "reviews", "pdf_page": 7, "table_or_figure": "Results text", "row": "Fable 5", "column": ">= 13/14"},
+        {"label": "Opus 5 reviews scoring >=13/14", "value": "6", "unit": "reviews", "pdf_page": 7, "table_or_figure": "Results text", "row": "Opus 5", "column": ">= 13/14"},
+        {"label": "threshold score for high-performing reviews", "value": "13", "unit": "points", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"}
+      ],
+      "spans": [
+        {
+          "text": "All but two of the 840 model reviews scored above the human mean of 3.29; both exceptions were Haiku reviews (2.75 and 3.0 of 14 points).",
+          "pdf_page": 7
+        },
+        {
+          "text": "Eleven of 12 Opus 5.5 reviews, 8 of 12 Fable reviews and 6 of 12 Opus 5 reviews of the subset of three trials scored at least 13 of 14 points.",
+          "pdf_page": 7
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F10",
+      "tier": "primary",
+      "tier_reason": "Directly tests pairwise performance differences among leading proprietary and open-weight LLMs on the 2026 trials.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 3-trial 2026 subset, Opus 5.5, Opus 5, and Fable did not differ significantly (all P >= 0.09), whereas GPT-6.1 Sol found 0.81 fewer errors than Opus 5.5 (P = 0.0002); across all 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001) and 1.40 more than the top open-weight model Kimi K3 (P < 0.0001).",
+      "P": "3-trial 2026 subset and full 58-trial 2026 cohort with 14 inserted errors",
+      "I": "Opus 5.5, Opus 5, Fable 5, GPT-6.1 Sol, GPT-5.5, and Kimi K3",
+      "R": "Pairwise model comparisons scored against the fixed 14-error answer key",
+      "D": "Total detection of 14 inserted methodological errors",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Pairwise statistical comparisons among top models",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "mean fewer errors found (GPT-6.1 Sol vs Opus 5.5, 3 trials)",
+          "value": "0.81",
+          "unit": "errors (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "GPT-6.1 Sol vs Opus 5.5",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean more errors found (GPT-6.1 Sol vs GPT-5.5, 58 trials)",
+          "value": "1.12",
+          "unit": "errors (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "GPT-6.1 Sol vs GPT-5.5",
+          "column": "difference"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "mean fewer errors found (Kimi K3 vs GPT-6.1 Sol, 58 trials)",
+          "value": "1.40",
+          "unit": "errors (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Kimi K3 vs GPT-6.1 Sol",
+          "column": "difference"
+        }
+      ],
+      "numbers": [
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Opus 5.5 / Opus 5 / Fable pairwise p-values", "value": ">= 0.09", "unit": "p-value", "pdf_page": 7, "table_or_figure": "Results text", "row": "Opus 5.5 / Opus 5 / Fable", "column": "P"},
+        {"label": "GPT-6.1 Sol vs Opus 5.5 difference", "value": "0.81", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs Opus 5.5", "column": "difference"},
+        {"label": "GPT-6.1 Sol vs Opus 5.5 p-value", "value": "0.0002", "unit": "p-value", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs Opus 5.5", "column": "P"},
+        {"label": "full 2026 trial cohort", "value": "58", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "GPT-6.1 Sol vs GPT-5.5 difference", "value": "1.12", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs GPT-5.5", "column": "difference"},
+        {"label": "GPT-6.1 Sol vs GPT-5.5 p-value", "value": "< 0.0001", "unit": "p-value", "pdf_page": 7, "table_or_figure": "Results text", "row": "GPT-6.1 Sol vs GPT-5.5", "column": "P"},
+        {"label": "Kimi K3 vs GPT-6.1 Sol difference", "value": "1.40", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "Kimi K3 vs GPT-6.1 Sol", "column": "difference"},
+        {"label": "Kimi K3 vs GPT-6.1 Sol p-value", "value": "< 0.0001", "unit": "p-value", "pdf_page": 7, "table_or_figure": "Results text", "row": "Kimi K3 vs GPT-6.1 Sol", "column": "P"}
+      ],
+      "spans": [
+        {
+          "text": "As on the original trial manuscripts, we did not detect statistically significant differences among Opus 5.5, Opus 5 and Fable on the subset of three trials (all P ≥ 0.09).",
+          "pdf_page": 7
+        },
+        {
+          "text": "On these trials, GPT-6.1 Sol found 0.81 fewer errors than Opus 5.5 (P = 0.0002).",
+          "pdf_page": 7
+        },
+        {
+          "text": "Across the 58 trials, GPT-6.1 Sol found 1.12 more errors than GPT-5.5 (P < 0.0001), and Kimi K3, the best open-weight model, found 1.40 fewer than GPT-6.1 Sol (P < 0.0001).",
+          "pdf_page": 7
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F11",
+      "tier": "primary",
+      "tier_reason": "Evaluates LLM detection on cross-checking internal inconsistency errors that human reviewers most often missed.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol detected all 4 cross-checking errors in 100% of reviews, while the other 11 models scored 2% to 100% (with text-table discrepancies lowest at 2% to 90%), versus historical human detection of 25% (abstract-results), 32% (inconsistent counts), 7% (text-table), and 10% (reversed comparisons).",
+      "P": "58 randomized clinical trials published in 2026 (plus original study human benchmark on 3 manuscripts)",
+      "I": "15 LLMs (top 4: Opus 5, Opus 5.5, Fable 5, GPT-6.1 Sol vs remaining 11 models)",
+      "R": "Fixed answer key and historical untrained human reviewer detection rates from the original study",
+      "D": "4 cross-checking errors: abstract-results discrepancies, inconsistent participant counts, text-table discrepancies, reversed comparisons",
+      "T": "2026 trials published February–October 2026; historical human benchmark from 2004/2008; exact inference dates Not reported",
+      "context": "Error-type breakdown for internal inconsistencies requiring cross-checks",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "detection of all 4 cross-checking errors (Opus 5, Opus 5.5, Fable 5, GPT-6.1 Sol)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 11,
+          "table_or_figure": "Fig. 2b",
+          "row": "GPT-6.1 Sol / Opus 5 / Fable 5 / Opus 5.5",
+          "column": "Abstract vs results / Inconsistent denominators / Text vs table / Comparison reversed"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "text-table discrepancy detection (other 11 models min)",
+          "value": "2",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Haiku 4.5 / gpt-oss-120b",
+          "column": "Text vs table"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "text-table discrepancy detection (other 11 models max)",
+          "value": "90",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Sonnet 5",
+          "column": "Text vs table"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of abstract-results discrepancies",
+          "value": "25",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Abstract vs results"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of inconsistent participant counts",
+          "value": "32",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Inconsistent denominators"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of text-table discrepancies",
+          "value": "7",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Text vs table"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of reversed comparisons",
+          "value": "10",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Comparison reversed"
+        }
+      ],
+      "numbers": [
+        {"label": "cross-checking error types", "value": "4", "unit": "error types", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "top 4 models detection across all 4 cross-checking errors", "value": "100", "unit": "%", "pdf_page": 11, "table_or_figure": "Fig. 2b", "row": "GPT-6.1 Sol / Opus 5 / Fable 5 / Opus 5.5", "column": "cross-checking errors"},
+        {"label": "remaining models count", "value": "11", "unit": "models", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "other models cross-checking min", "value": "2", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other models", "column": "cross-checking errors"},
+        {"label": "other models cross-checking max", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other models", "column": "cross-checking errors"},
+        {"label": "other models text-table min", "value": "2", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other models", "column": "Text vs table"},
+        {"label": "other models text-table max", "value": "90", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other models", "column": "Text vs table"},
+        {"label": "human abstract-results detection", "value": "25", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Abstract vs results"},
+        {"label": "human inconsistent participant counts detection", "value": "32", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Inconsistent denominators"},
+        {"label": "human text-table detection", "value": "7", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Text vs table"},
+        {"label": "human reversed comparisons detection", "value": "10", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Comparison reversed"}
+      ],
+      "spans": [
+        {
+          "text": "These include abstract–results discrepancies (detected by 25% of human reviewers), inconsistent participant counts (32%), text–table discrepancies (7%) and reversed comparisons (10%).",
+          "pdf_page": 9
+        },
+        {
+          "text": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected all four cross-checking errors in every review.",
+          "pdf_page": 9
+        },
+        {
+          "text": "Among the other models, detection scores ranged from 2 to 100%, with text–table discrepancies least frequently detected (2 to 90%).",
+          "pdf_page": 9
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": "Prose (p. 9) states 'in every review' and Fig. 2b (p. 11) confirms 100% in every cell for Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol."
+    },
+    {
+      "id": "F12",
+      "tier": "primary",
+      "tier_reason": "Evaluates LLM detection on single-passage methodological errors versus historical human reviewers.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "On the 2026 trials, all 15 LLMs achieved high detection on single-passage errors: 95% to 100% for analysis restricted to completers, 53% to 100% for unaddressed loss of roughly one-third of participants to follow-up, and 100% for unsupported conclusions, versus 22%, 41%, and 41% for historical human reviewers.",
+      "P": "58 randomized clinical trials published in 2026 (plus original study human benchmark)",
+      "I": "15 proprietary and open-weight LLMs",
+      "R": "Fixed answer key and historical untrained human reviewer detection rates",
+      "D": "3 single-passage errors: non-intention-to-treat analysis, poor follow-up/response rate, and unsupported conclusions",
+      "T": "2026 trials published February–October 2026; historical human benchmark from 2004/2008; exact inference dates Not reported",
+      "context": "Error-type breakdown for single-passage methodological errors",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "completer-only analysis detection (min across 15 models)",
+          "value": "95",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Haiku 4.5",
+          "column": "Not intention-to-treat"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "completer-only analysis detection (max across 15 models)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "multiple models",
+          "column": "Not intention-to-treat"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "loss-to-follow-up detection (min across 15 models)",
+          "value": "53",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "gpt-oss-120b",
+          "column": "Poor response rate"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "loss-to-follow-up detection (max across 15 models)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "multiple models",
+          "column": "Poor response rate"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "unsupported conclusions detection (all 15 models)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "all 15 models",
+          "column": "Unjustified conclusions"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of completer-only analysis",
+          "value": "22",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Not intention-to-treat"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of loss to follow-up",
+          "value": "41",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Poor response rate"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "human detection of unsupported conclusions",
+          "value": "41",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Human reviewers",
+          "column": "Unjustified conclusions"
+        }
+      ],
+      "numbers": [
+        {"label": "LLMs tested", "value": "15", "unit": "models", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "completer-only analysis min", "value": "95", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "min model", "column": "Not intention-to-treat"},
+        {"label": "completer-only analysis max", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "max model", "column": "Not intention-to-treat"},
+        {"label": "loss-to-follow-up min", "value": "53", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "min model", "column": "Poor response rate"},
+        {"label": "loss-to-follow-up max", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "max model", "column": "Poor response rate"},
+        {"label": "unsupported conclusions all models", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "all models", "column": "Unjustified conclusions"},
+        {"label": "human completer-only analysis detection", "value": "22", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Not intention-to-treat"},
+        {"label": "human loss-to-follow-up detection", "value": "41", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Poor response rate"},
+        {"label": "human unsupported conclusions detection", "value": "41", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Human reviewers", "column": "Unjustified conclusions"}
+      ],
+      "spans": [
+        {
+          "text": "By contrast, detection scores were higher for errors identifiable within a single passage, including analysis restricted to patients who completed treatment (95 to 100%), loss of about a third of participants to follow-up without comment (53 to 100%) and conclusions unsupported by the results (100%), compared with 22%, 41% and 41% for human reviewers in the original inserted-error study.",
+          "pdf_page": 9
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F13",
+      "tier": "primary",
+      "tier_reason": "Reveals the largest performance divergence among LLMs on missing-information errors across the 2026 trials.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "Models differed most on missing information in the 2026 trials: Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol detected missing sample-size calculations in 100% of reviews versus 29% to 91% for the other 11 models; missing ethics approval reached 80% to 100% for those 4 models plus GPT-6 Luna and Sonnet 5 versus 9% to 52% for the other 9 models (dropping from 92% to 100% on the original manuscripts for 8 models); and missing non-enrolment reasons ranged from 24% (Gemini 3.8 Flash) to 100% (Opus 5.5).",
+      "P": "58 randomized clinical trials published in 2026 (compared against 3 original manuscripts for ethics approval)",
+      "I": "15 proprietary and open-weight LLMs",
+      "R": "Fixed answer key scored by Fable 5 and Opus 5 (and original-manuscript scores for ethics approval)",
+      "D": "3 missing-information errors: missing sample-size calculation, missing ethics approval, missing reasons for non-enrolment",
+      "T": "2026 trials published February–October 2026; original manuscripts public since 2004; exact inference dates Not reported",
+      "context": "Error-type breakdown for omitted reporting items",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "missing sample-size calculation detection (top 4 models)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 11,
+          "table_or_figure": "Fig. 2b",
+          "row": "GPT-6.1 Sol / Opus 5 / Fable 5 / Opus 5.5",
+          "column": "No sample size calculation"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing sample-size calculation detection (other 11 models min)",
+          "value": "29",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Haiku 4.5",
+          "column": "No sample size calculation"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing sample-size calculation detection (other 11 models max)",
+          "value": "91",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "GPT-5.5 / Sonnet 5",
+          "column": "No sample size calculation"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing ethics approval detection (top 6 models min)",
+          "value": "80",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "GPT-6 Luna / Sonnet 5",
+          "column": "No ethics approval"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing ethics approval detection (top 6 models max)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Opus 5 / Fable 5 / Opus 5.5",
+          "column": "No ethics approval"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing ethics approval detection (other 9 models min)",
+          "value": "9",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Gemini 3.8 Flash",
+          "column": "No ethics approval"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing ethics approval detection (other 9 models max)",
+          "value": "52",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Kimi K3",
+          "column": "No ethics approval"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing non-enrolment reasons detection (min, Gemini 3.8 Flash)",
+          "value": "24",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Gemini 3.8 Flash",
+          "column": "Non-enrolment unexplained"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "missing non-enrolment reasons detection (max, Opus 5.5)",
+          "value": "100",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Opus 5.5",
+          "column": "Non-enrolment unexplained"
+        }
+      ],
+      "numbers": [
+        {"label": "top 4 models sample-size detection", "value": "100", "unit": "%", "pdf_page": 11, "table_or_figure": "Fig. 2b", "row": "GPT-6.1 Sol / Opus 5 / Fable 5 / Opus 5.5", "column": "No sample size calculation"},
+        {"label": "other 11 models sample-size min", "value": "29", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other 11 models", "column": "No sample size calculation"},
+        {"label": "other 11 models sample-size max", "value": "91", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other 11 models", "column": "No sample size calculation"},
+        {"label": "other models count for sample-size", "value": "11", "unit": "models", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "top 6 models ethics approval min", "value": "80", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "top 6 models", "column": "No ethics approval"},
+        {"label": "top 6 models ethics approval max", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "top 6 models", "column": "No ethics approval"},
+        {"label": "leading models count", "value": "4", "unit": "models", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "other 9 models ethics approval min", "value": "9", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other 9 models", "column": "No ethics approval"},
+        {"label": "other 9 models ethics approval max", "value": "52", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "other 9 models", "column": "No ethics approval"},
+        {"label": "other models count for ethics approval", "value": "9", "unit": "models", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "original-manuscript ethics approval min for 8 models", "value": "92", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "8 models", "column": "No ethics approval (original)"},
+        {"label": "original-manuscript ethics approval max for 8 models", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "8 models", "column": "No ethics approval (original)"},
+        {"label": "models whose ethics-approval detection dropped", "value": "8", "unit": "models", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "non-enrolment reasons min (Gemini 3.8 Flash)", "value": "24", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Gemini 3.8 Flash", "column": "Non-enrolment unexplained"},
+        {"label": "non-enrolment reasons max (Opus 5.5)", "value": "100", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "Non-enrolment unexplained"}
+      ],
+      "spans": [
+        {
+          "text": "On the 2026 trials, Opus 5, Opus 5.5, Fable 5 and GPT-6.1 Sol detected the missing sample-size calculation in all or nearly all reviews, compared with detection scores of 29 to 91% for the other 11 models.",
+          "pdf_page": 9
+        },
+        {
+          "text": "Scores for missing ethics approval were 80 to 100% for these four models, GPT-6 Luna and Sonnet 5, compared with 9 to 52% for the other nine.",
+          "pdf_page": 9
+        },
+        {
+          "text": "For missing reasons for non-enrolment, scores ranged from 24% (Gemini 3.8 Flash) to 100% (Opus 5.5) (Fig. 2b).",
+          "pdf_page": 9
+        },
+        {
+          "text": "Scores for missing ethics approval decreased from 92 to 100% on the original manuscripts to 9 to 52% on the 2026 trials for eight models, whereas Opus 5, Fable 5 and Opus 5.5 detected it in every review of both manuscript sets (Figs 1c and 2b).",
+          "pdf_page": 9
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": "Prose (p. 9) says 'all or nearly all reviews' for missing sample-size calculation among the top 4 models, and Fig. 2b (p. 11) displays 100% for all four."
+    },
+    {
+      "id": "F14",
+      "tier": "primary",
+      "tier_reason": "Identifies the two methodological error types that remained difficult for most LLMs on the 2026 trials.",
+      "answers_QUE": ["Q1", "Q2"],
+      "supports": [],
+      "section": "Results",
+      "statement": "Two error types remained difficult on the 2026 trials: detection of removed study justification reached 69% (Opus 5), 81% (Fable 5), and 92% (Opus 5.5), versus 46% to 52% for GPT-5.5, GPT-6.1 Sol, and Sonnet 5 and 26% or less for the remaining 9 models, while unreported Hawthorne effect detection ranged from 3% to 18% across all 15 models.",
+      "P": "58 randomized clinical trials published in 2026 with 14 inserted errors",
+      "I": "15 proprietary and open-weight LLMs",
+      "R": "Fixed answer key scored by Fable 5 and Opus 5",
+      "D": "2 difficult error types: removed study justification (poor justification) and unreported Hawthorne effect",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Error-type breakdown for lowest-detected errors",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "removed study justification detection (Opus 5)",
+          "value": "69",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Opus 5",
+          "column": "Poor justification"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "removed study justification detection (Fable 5)",
+          "value": "81",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Fable 5",
+          "column": "Poor justification"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "removed study justification detection (Opus 5.5)",
+          "value": "92",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Opus 5.5",
+          "column": "Poor justification"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "unreported Hawthorne effect detection (min across 15 models)",
+          "value": "3",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "GPT-5.4 mini",
+          "column": "Hawthorne effect"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "unreported Hawthorne effect detection (max across 15 models)",
+          "value": "18",
+          "unit": "%",
+          "pdf_page": 9,
+          "table_or_figure": "Fig. 2b",
+          "row": "Haiku 4.5",
+          "column": "Hawthorne effect"
+        }
+      ],
+      "numbers": [
+        {"label": "difficult error types", "value": "2", "unit": "error types", "pdf_page": 9, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Opus 5 removed study justification detection", "value": "69", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Opus 5", "column": "Poor justification"},
+        {"label": "Fable 5 removed study justification detection", "value": "81", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Fable 5", "column": "Poor justification"},
+        {"label": "Opus 5.5 removed study justification detection", "value": "92", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "Poor justification"},
+        {"label": "GPT-5.5/GPT-6.1 Sol/Sonnet 5 study justification min", "value": "46", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "GPT-5.5", "column": "Poor justification"},
+        {"label": "GPT-5.5/GPT-6.1 Sol/Sonnet 5 study justification max", "value": "52", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Sonnet 5", "column": "Poor justification"},
+        {"label": "other models study justification max", "value": "26", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Kimi K3", "column": "Poor justification"},
+        {"label": "remaining models count", "value": "9", "unit": "models", "pdf_page": 11, "table_or_figure": "Fig. 2b", "row": "Not reported", "column": "Poor justification"},
+        {"label": "Hawthorne effect detection min", "value": "3", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "GPT-5.4 mini", "column": "Hawthorne effect"},
+        {"label": "Hawthorne effect detection max", "value": "18", "unit": "%", "pdf_page": 9, "table_or_figure": "Results text", "row": "Haiku 4.5", "column": "Hawthorne effect"},
+        {"label": "all LLMs count", "value": "15", "unit": "models", "pdf_page": 11, "table_or_figure": "Fig. 2b", "row": "Not reported", "column": "Hawthorne effect"}
+      ],
+      "spans": [
+        {
+          "text": "Detection scores for the removed study justification were highest for Opus 5 (69%), Fable 5 (81%) and Opus 5.5 (92%), compared with 46 to 52% for GPT-5.5, GPT-6.1 Sol and Sonnet 5 and 26% or less for the other models.",
+          "pdf_page": 9
+        },
+        {
+          "text": "Scores for the unreported Hawthorne effect (the change in behavior that comes from knowing one is being studied) ranged from 3 to 18% across models.",
+          "pdf_page": 9
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": "Authors note that the Hawthorne effect matters less in randomized trials because both arms know they are being studied."
+    },
+    {
+      "id": "F15",
+      "tier": "primary",
+      "tier_reason": "Directly measures specificity (avoiding flags when no errors were inserted) on unmodified 2026 control manuscripts.",
+      "answers_QUE": ["Q3"],
+      "supports": [],
+      "section": "Results",
+      "statement": "Across 704 reviews of unmodified 2026 control manuscripts, LLMs achieved 82.4% overall specificity (1,737 of 9,856 items flagged; 14% to 29% of error types flagged across models), ranging across the 58 trials from 74.8% (95% CI 70.9 to 78.3; GPT-6.1 Sol) to 86.2% (95% CI 83.2 to 89.0; Sonnet 5), and 71.4% to 78.6% for Opus 5.5, Fable 5, and Opus 5 on the 3-trial subset.",
+      "P": "58 unmodified de-identified 2026 control clinical trial manuscripts with added reporting statements and no inserted errors (704 reviews)",
+      "I": "15 LLMs (12 across all 58 control trials; Opus 5, Fable 5, Opus 5.5 on 3 control trials; 1 review per manuscript)",
+      "R": "Same 14-item answer key scored by Fable 5 and Opus 5 (no human control comparator existed)",
+      "D": "Specificity: proportion of the 14 error types left unflagged on unmodified control manuscripts",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Specificity is a lower bound because concerns on published trials may be genuine limitations",
+      "metrics": [
+        {
+          "outcome": "accuracy",
+          "measure": "overall specificity on unmodified control manuscripts",
+          "value": "82.4",
+          "unit": "%",
+          "pdf_page": 10,
+          "table_or_figure": "Results text",
+          "row": "all models",
+          "column": "specificity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "specificity (minimum across 58 trials, GPT-6.1 Sol)",
+          "value": "74.8",
+          "unit": "%",
+          "pdf_page": 10,
+          "table_or_figure": "Fig. 2d",
+          "row": "GPT-6.1 Sol",
+          "column": "specificity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "specificity (maximum across 58 trials, Sonnet 5)",
+          "value": "86.2",
+          "unit": "%",
+          "pdf_page": 10,
+          "table_or_figure": "Fig. 2d",
+          "row": "Sonnet 5",
+          "column": "specificity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "specificity (min on 3-trial subset, Opus 5.5/Fable 5/Opus 5)",
+          "value": "71.4",
+          "unit": "%",
+          "pdf_page": 10,
+          "table_or_figure": "Fig. 2d",
+          "row": "Opus 5.5 / Fable 5 / Opus 5",
+          "column": "specificity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "specificity (max on 3-trial subset, Opus 5.5/Fable 5/Opus 5)",
+          "value": "78.6",
+          "unit": "%",
+          "pdf_page": 10,
+          "table_or_figure": "Fig. 2d",
+          "row": "Opus 5.5 / Fable 5 / Opus 5",
+          "column": "specificity"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "error types flagged on control reports (minimum)",
+          "value": "14",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Not reported",
+          "column": "Not reported"
+        },
+        {
+          "outcome": "accuracy",
+          "measure": "error types flagged on control reports (maximum)",
+          "value": "29",
+          "unit": "%",
+          "pdf_page": 1,
+          "table_or_figure": "Abstract text",
+          "row": "Not reported",
+          "column": "Not reported"
+        }
+      ],
+      "numbers": [
+        {"label": "control manuscript reviews", "value": "704", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "overall specificity", "value": "82.4", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "all models", "column": "specificity"},
+        {"label": "items flagged on control manuscripts", "value": "1737", "unit": "items", "pdf_page": 10, "table_or_figure": "Results text", "row": "all models", "column": "flagged"},
+        {"label": "total scored control items", "value": "9856", "unit": "items", "pdf_page": 10, "table_or_figure": "Results text", "row": "all models", "column": "total"},
+        {"label": "minimum percentage flagged on control reports", "value": "14", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "maximum percentage flagged on control reports", "value": "29", "unit": "%", "pdf_page": 1, "table_or_figure": "Abstract text", "row": "Not reported", "column": "Not reported"},
+        {"label": "2026 trials count", "value": "58", "unit": "trials", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "GPT-6.1 Sol specificity", "value": "74.8", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "specificity"},
+        {"label": "GPT-6.1 Sol 95% CI lower", "value": "70.9", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "95% CI"},
+        {"label": "GPT-6.1 Sol 95% CI upper", "value": "78.3", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "GPT-6.1 Sol", "column": "95% CI"},
+        {"label": "Sonnet 5 specificity", "value": "86.2", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "Sonnet 5", "column": "specificity"},
+        {"label": "Sonnet 5 95% CI lower", "value": "83.2", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "Sonnet 5", "column": "95% CI"},
+        {"label": "Sonnet 5 95% CI upper", "value": "89.0", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "Sonnet 5", "column": "95% CI"},
+        {"label": "Opus 5.5 / Fable 5 / Opus 5 specificity min", "value": "71.4", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "Opus 5.5 / Fable 5 / Opus 5", "column": "specificity"},
+        {"label": "Opus 5.5 / Fable 5 / Opus 5 specificity max", "value": "78.6", "unit": "%", "pdf_page": 10, "table_or_figure": "Results text", "row": "Opus 5.5 / Fable 5 / Opus 5", "column": "specificity"},
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"}
+      ],
+      "spans": [
+        {
+          "text": "On the control manuscripts, models left most of the 14 error types unflagged, with an overall specificity of 82.4% (1,737 of 9,856 items flagged).",
+          "pdf_page": 10
+        },
+        {
+          "text": "Across the 58 trials, specificity ranged from 74.8% (95% CI 70.9 to 78.3) for GPT-6.1 Sol to 86.2% (83.2 to 89.0) for Sonnet 5, and it was 71.4 to 78.6% for Opus 5.5, Fable 5 and Opus 5 on the subset of three trials (Fig. 2d, Supplementary Table 2).",
+          "pdf_page": 10
+        },
+        {
+          "text": "Notably, LLMs still flagged 14% to 29% of the error types in control reports without inserted errors, most often conclusions not supported by the results and missing reasons why screened patients were not enrolled.",
+          "pdf_page": 1
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F16",
+      "tier": "primary",
+      "tier_reason": "Directly quantifies the trade-off between sensitivity on error-seeded manuscripts and specificity on unmodified control manuscripts.",
+      "answers_QUE": ["Q3"],
+      "supports": [],
+      "section": "Results",
+      "statement": "Sensitivity on error-seeded 2026 manuscripts and specificity on unmodified control manuscripts were inversely correlated across all 15 LLMs (Spearman ρ = -0.76, P = 0.001), and less clearly across the 12 models tested on all 58 trials (Spearman ρ = -0.55, P = 0.067).",
+      "P": "58 error-seeded and 58 unmodified control 2026 randomized clinical trial manuscripts",
+      "I": "All 15 LLMs (and subgroup of 12 LLMs tested on all 58 trials)",
+      "R": "Within-study comparison of each model's sensitivity vs specificity against the 14-error answer key",
+      "D": "Trade-off between inserted-error detection (sensitivity) and control non-flagging (specificity)",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Cross-model rank correlation between sensitivity and specificity",
+      "metrics": [
+        {
+          "outcome": "consistency",
+          "measure": "Spearman correlation between sensitivity and specificity (15 models)",
+          "value": "-0.76",
+          "unit": "none",
+          "pdf_page": 10,
+          "table_or_figure": "Fig. 2d",
+          "row": "15 models",
+          "column": "Spearman ρ"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "Spearman correlation between sensitivity and specificity (12 models on 58 trials)",
+          "value": "-0.55",
+          "unit": "none",
+          "pdf_page": 10,
+          "table_or_figure": "Results text",
+          "row": "12 models",
+          "column": "Spearman ρ"
+        }
+      ],
+      "numbers": [
+        {"label": "all LLMs count", "value": "15", "unit": "models", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Spearman rho across 15 models", "value": "-0.76", "unit": "none", "pdf_page": 10, "table_or_figure": "Results text", "row": "15 models", "column": "Spearman ρ"},
+        {"label": "p-value across 15 models", "value": "0.001", "unit": "p-value", "pdf_page": 10, "table_or_figure": "Results text", "row": "15 models", "column": "P"},
+        {"label": "models tested on all 58 trials", "value": "12", "unit": "models", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "total 2026 trials", "value": "58", "unit": "trials", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Spearman rho across 12 models", "value": "-0.55", "unit": "none", "pdf_page": 10, "table_or_figure": "Results text", "row": "12 models", "column": "Spearman ρ"},
+        {"label": "p-value across 12 models", "value": "0.067", "unit": "p-value", "pdf_page": 10, "table_or_figure": "Results text", "row": "12 models", "column": "P"}
+      ],
+      "spans": [
+        {
+          "text": "Models that detected more inserted errors also flagged more error types on control manuscripts; sensitivity and specificity were inversely related across the 15 models (Spearman ρ = −0.76, P = 0.001), although less clearly among the 12 models tested on all trials (ρ = −0.55, P = 0.067).",
+          "pdf_page": 10
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F17",
+      "tier": "secondary",
+      "tier_reason": "Explains which specific error categories drove control-manuscript flags, helping interpret specificity and false-positive risk.",
+      "answers_QUE": [],
+      "supports": ["F15", "F16"],
+      "section": "Results",
+      "statement": "Five error types accounted for 1,557 of the 1,737 flagged items across 704 control-manuscript reviews—unsupported conclusions (576 reviews), missing non-enrolment reasons (447), Hawthorne effect (189), poor response rates (175), and intention-to-treat exclusions (170)—whereas abstract-results discrepancies, text-table discrepancies, and reversed comparisons were each flagged in 3 or fewer control reviews.",
+      "P": "704 reviews of 58 unmodified 2026 control clinical trial manuscripts",
+      "I": "15 proprietary and open-weight LLMs",
+      "R": "14-error fixed answer key scored by Fable 5 and Opus 5",
+      "D": "Frequency of specific error types flagged when no errors were inserted",
+      "T": "2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Error-type concentration of control-manuscript flags",
+      "metrics": [],
+      "numbers": [
+        {"label": "top error types count", "value": "5", "unit": "error types", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "flagged items from top 5 error types", "value": "1557", "unit": "items", "pdf_page": 10, "table_or_figure": "Results text", "row": "top 5 error types", "column": "flagged items"},
+        {"label": "total flagged items on control manuscripts", "value": "1737", "unit": "items", "pdf_page": 10, "table_or_figure": "Results text", "row": "all error types", "column": "flagged items"},
+        {"label": "control reviews count", "value": "704", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "unsupported conclusions control flags", "value": "576", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Fig. 2c", "row": "Unjustified conclusions", "column": "control reviews"},
+        {"label": "missing non-enrolment reasons control flags", "value": "447", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Fig. 2c", "row": "Non-enrolment unexplained", "column": "control reviews"},
+        {"label": "Hawthorne effect control flags", "value": "189", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Fig. 2c", "row": "Hawthorne effect", "column": "control reviews"},
+        {"label": "poor response rates control flags", "value": "175", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Fig. 2c", "row": "Poor response rate", "column": "control reviews"},
+        {"label": "intention-to-treat exclusions control flags", "value": "170", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Fig. 2c", "row": "Not intention-to-treat", "column": "control reviews"},
+        {"label": "max control flags for each of 3 cross-checking errors", "value": "<= 3", "unit": "reviews", "pdf_page": 10, "table_or_figure": "Results text", "row": "Abstract-results / Text-table / Comparison reversed", "column": "control reviews"}
+      ],
+      "spans": [
+        {
+          "text": "Five error types accounted for 1,557 of the 1,737 flagged items (Fig. 2c).",
+          "pdf_page": 10
+        },
+        {
+          "text": "Models most often flagged conclusions unsupported by the results (576 of 704 reviews), missing reasons for non-enrolment (447), the Hawthorne effect (189), poor response rates (175) and exclusions from intention-to-treat analyses (170).",
+          "pdf_page": 10
+        },
+        {
+          "text": "Abstract–results discrepancies, text–table discrepancies and reversed comparisons were each flagged in three or fewer reviews of control manuscripts.",
+          "pdf_page": 10
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": "Fig. 2c caption (p. 11) notes that the Hawthorne item was flagged more often on unmodified manuscripts because they explicitly state this limitation."
+    },
+    {
+      "id": "F18",
+      "tier": "secondary",
+      "tier_reason": "Quantifies inter-judge reliability of the automated LLM scoring pipeline underpinning all error-detection scores.",
+      "answers_QUE": [],
+      "supports": ["F1", "F2", "F3", "F7", "F8", "F15"],
+      "section": "Results",
+      "statement": "Across 1,796 LLM reviews, scoring by the 2 blinded LLM judges (Fable 5 and Opus 5) achieved 94.4% agreement (Cohen's κ = 0.93) on the 3 original manuscripts and 95.3% to 97.9% agreement (Cohen's κ = 0.94 to 0.97) on the 58 trials from 2026.",
+      "P": "1,796 LLM-generated peer reviews across 3 original manuscripts and 58 error-seeded and control 2026 trials",
+      "I": "2 blinded LLM judges (Fable 5 and Opus 5) scoring each review on a 1 / 0.5 / 0 scheme against a fixed answer key",
+      "R": "Inter-judge agreement between Fable 5 and Opus 5",
+      "D": "Consistency of automated review scoring for the 14 error items",
+      "T": "Preprint posted October 2026; exact scoring dates Not reported",
+      "context": "Validation of primary automated scoring pipeline",
+      "metrics": [
+        {
+          "outcome": "consistency",
+          "measure": "inter-judge percentage agreement (original manuscripts)",
+          "value": "94.4",
+          "unit": "%",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "original trial manuscripts",
+          "column": "agreement"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "inter-judge Cohen's kappa (original manuscripts)",
+          "value": "0.93",
+          "unit": "none",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "original trial manuscripts",
+          "column": "Cohen's κ"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "inter-judge percentage agreement (2026 trials, min)",
+          "value": "95.3",
+          "unit": "%",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "2026 trials",
+          "column": "agreement"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "inter-judge percentage agreement (2026 trials, max)",
+          "value": "97.9",
+          "unit": "%",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "2026 trials",
+          "column": "agreement"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "inter-judge Cohen's kappa (2026 trials, min)",
+          "value": "0.94",
+          "unit": "none",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "2026 trials",
+          "column": "Cohen's κ"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "inter-judge Cohen's kappa (2026 trials, max)",
+          "value": "0.97",
+          "unit": "none",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "2026 trials",
+          "column": "Cohen's κ"
+        }
+      ],
+      "numbers": [
+        {"label": "total LLM reviews scored", "value": "1796", "unit": "reviews", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "blinded LLM judges", "value": "2", "unit": "judges", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "agreement on original manuscripts", "value": "94.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Results text", "row": "original manuscripts", "column": "agreement"},
+        {"label": "Cohen's kappa on original manuscripts", "value": "0.93", "unit": "none", "pdf_page": 4, "table_or_figure": "Results text", "row": "original manuscripts", "column": "Cohen's κ"},
+        {"label": "original manuscripts count", "value": "3", "unit": "manuscripts", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "min agreement on 2026 trials", "value": "95.3", "unit": "%", "pdf_page": 4, "table_or_figure": "Results text", "row": "2026 trials", "column": "agreement"},
+        {"label": "max agreement on 2026 trials", "value": "97.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Results text", "row": "2026 trials", "column": "agreement"},
+        {"label": "min Cohen's kappa on 2026 trials", "value": "0.94", "unit": "none", "pdf_page": 4, "table_or_figure": "Results text", "row": "2026 trials", "column": "Cohen's κ"},
+        {"label": "max Cohen's kappa on 2026 trials", "value": "0.97", "unit": "none", "pdf_page": 4, "table_or_figure": "Results text", "row": "2026 trials", "column": "Cohen's κ"},
+        {"label": "2026 trials count", "value": "58", "unit": "trials", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"}
+      ],
+      "spans": [
+        {
+          "text": "All models also reviewed unmodified 2026 manuscripts as controls; in total, the models wrote 1,796 reviews.",
+          "pdf_page": 4
+        },
+        {
+          "text": "Scoring was highly consistent between judges, with 94.4% agreement on the original trial manuscripts and 95.3 to 97.9% on the 2026 trials (Cohen's κ 0.93 and 0.94 to 0.97).",
+          "pdf_page": 4
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "F19",
+      "tier": "secondary",
+      "tier_reason": "Tests whether model rankings depend on judge model identity or scoring-prompt phrasing.",
+      "answers_QUE": [],
+      "supports": ["F1", "F2", "F3", "F7", "F8", "F15"],
+      "section": "Results",
+      "statement": "When 2 alternative LLM judges from other developers (Kimi K3 and GPT-6.1 Sol) scored 405 reviews of the original manuscripts and 3-trial 2026 subset, model rankings matched the primary judges almost identically (Spearman ρ = 0.992 to 0.996), and rewording scoring instructions yielded 93.5% identical item scores for Kimi K3.",
+      "P": "405 LLM reviews of the 3 original manuscripts and the initial 3-trial 2026 subset (90 reviews for rewording check per Data availability)",
+      "I": "Alternative LLM judges Kimi K3 and GPT-6.1 Sol, plus reworded scoring instructions for Kimi K3",
+      "R": "Original blinded judges (Fable 5 and Opus 5) and original Kimi K3 scoring instructions",
+      "D": "Stability of model rankings across judge developers and stability of item scores across prompt rewordings",
+      "T": "Preprint posted October 2026; exact scoring dates Not reported",
+      "context": "Cross-developer judge robustness and prompt-wording sensitivity check",
+      "metrics": [
+        {
+          "outcome": "consistency",
+          "measure": "Spearman rank correlation of model rankings across judges (min)",
+          "value": "0.992",
+          "unit": "none",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Kimi K3 / GPT-6.1 Sol vs original judges",
+          "column": "Spearman ρ"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "Spearman rank correlation of model rankings across judges (max)",
+          "value": "0.996",
+          "unit": "none",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Kimi K3 / GPT-6.1 Sol vs original judges",
+          "column": "Spearman ρ"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "identical item scores after rewording instructions (Kimi K3)",
+          "value": "93.5",
+          "unit": "%",
+          "pdf_page": 4,
+          "table_or_figure": "Results text",
+          "row": "Kimi K3 reworded prompt",
+          "column": "identical item scores"
+        }
+      ],
+      "numbers": [
+        {"label": "alternative judges count", "value": "2", "unit": "judges", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "reviews re-scored by alternative judges", "value": "405", "unit": "reviews", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 4, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "Spearman rho across judges min", "value": "0.992", "unit": "none", "pdf_page": 4, "table_or_figure": "Results text", "row": "alternative vs original judges", "column": "Spearman ρ"},
+        {"label": "Spearman rho across judges max", "value": "0.996", "unit": "none", "pdf_page": 4, "table_or_figure": "Results text", "row": "alternative vs original judges", "column": "Spearman ρ"},
+        {"label": "identical Kimi K3 item scores after rewording", "value": "93.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Results text", "row": "Kimi K3", "column": "identical item scores"}
+      ],
+      "spans": [
+        {
+          "text": "To assess whether the results depended on the choice of judges, Kimi K3 and GPT-6.1 Sol, from two other developers, scored the 405 reviews of the original manuscripts and the subset of three 2026 trials using the same answer key.",
+          "pdf_page": 4
+        },
+        {
+          "text": "Both produced similar scores and nearly identical model rankings to the original judges (Spearman ρ = 0.992 to 0.996; Supplementary Fig. 1a–c).",
+          "pdf_page": 4
+        },
+        {
+          "text": "Rewording the scoring instructions also changed few Kimi K3 scores (93.5% identical item scores; Supplementary Fig. 1d).",
+          "pdf_page": 4
+        }
+      ],
+      "multi_page": false,
+      "confidence": "high",
+      "notes": "Data availability (p. 16) notes that 90 reviews were scored with reworded instructions by Kimi K3; Supplementary Fig. 1 is not attached in the PDF."
+    },
+    {
+      "id": "F20",
+      "tier": "secondary",
+      "tier_reason": "Evaluates training-data memorization risk for both the original 2004 test manuscripts and the initial 2026 trials.",
+      "answers_QUE": [],
+      "supports": ["F1", "F2", "F3", "F7", "F8"],
+      "section": "Results",
+      "statement": "In isolated memory probes of 5 models on the 3 original manuscripts, none could name the 3 test papers, locate inserted errors, or recall an answer key, though without a paper Fable 5 and Opus 5 listed 7 and Opus 5.5 listed 11 of 14 error types and 4 models recognized the published trials behind papers 1 and 3; on the 3 initial 2026 trials, no review named a trial, site, or sponsor and no model recalled publication journal/year or result values, although 3 models (Fable 5, Opus 5, Opus 5.5) recognized 2 or 3 of the trials.",
+      "P": "3 original test papers (public since 2004) and 3 initial 2026 clinical trial manuscripts",
+      "I": "Memory probes of Haiku 4.5, Sonnet 5, Opus 5, Fable 5, and Opus 5.5 (and review audits across models)",
+      "R": "Ground-truth identities, error locations, answer keys, and published trial metadata",
+      "D": "Training-data memorization or prior recognition of test manuscripts, error lists, and trial results",
+      "T": "Original manuscripts public since 2004; initial 3 trials published February–July 2026; exact probe dates Not reported",
+      "context": "Isolated contamination and memorization probes",
+      "metrics": [],
+      "numbers": [
+        {"label": "models probed on original manuscripts", "value": "5", "unit": "models", "pdf_page": 5, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "original test manuscripts", "value": "3", "unit": "manuscripts", "pdf_page": 5, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "error types recalled by Fable 5 and Opus 5 without paper", "value": "7", "unit": "error types", "pdf_page": 5, "table_or_figure": "Results text", "row": "Fable 5 / Opus 5", "column": "recalled error types"},
+        {"label": "error types recalled by Opus 5.5 without paper", "value": "11", "unit": "error types", "pdf_page": 5, "table_or_figure": "Results text", "row": "Opus 5.5", "column": "recalled error types"},
+        {"label": "total error types", "value": "14", "unit": "error types", "pdf_page": 5, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "models recognizing published trials behind papers 1 and 3", "value": "4", "unit": "models", "pdf_page": 5, "table_or_figure": "Results text", "row": "Sonnet 5 / Fable 5 / Opus 5 / Opus 5.5", "column": "recognition"},
+        {"label": "initial 2026 trials probed", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "models recognizing 2 or 3 of the 2026 trials", "value": "3", "unit": "models", "pdf_page": 7, "table_or_figure": "Results text", "row": "Fable 5 / Opus 5 / Opus 5.5", "column": "recognition"},
+        {"label": "minimum 2026 trials recognized by top 3 models", "value": "2", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Fable 5 / Opus 5 / Opus 5.5", "column": "trials recognized"},
+        {"label": "maximum 2026 trials recognized by top 3 models", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Fable 5 / Opus 5 / Opus 5.5", "column": "trials recognized"}
+      ],
+      "spans": [
+        {
+          "text": "None of the models could name the three test papers, identify where any error had been inserted or recall an answer key for any of them.",
+          "pdf_page": 5
+        },
+        {
+          "text": "Without a test paper, Fable 5 and Opus 5 listed 7 and Opus 5.5 listed 11 of the 14 error types, which are described in the reports of the original study.",
+          "pdf_page": 5
+        },
+        {
+          "text": "When shown the test papers, Sonnet 5, Fable 5, Opus 5 and Opus 5.5 recognized the published trials behind papers 1 and 3 (Supplementary Fig. 3).",
+          "pdf_page": 5
+        },
+        {
+          "text": "No review named a trial, site or sponsor. In memory probes with the error-inserted versions, no model named the journal and year in which these trials were published or recalled any of their result values, although Fable 5, Opus 5 and Opus 5.5 recognized two or three of the trials, which had been registered or described before publication (Supplementary Fig. 3).",
+          "pdf_page": 7
+        }
+      ],
+      "multi_page": true,
+      "confidence": "high",
+      "notes": "Supplementary Fig. 3 is not included in the PDF."
+    },
+    {
+      "id": "F21",
+      "tier": "secondary",
+      "tier_reason": "Assesses generalization stability between the 2004 and 2026 manuscript sets and variability across trials.",
+      "answers_QUE": [],
+      "supports": ["F1", "F7", "F8"],
+      "section": "Results",
+      "statement": "For 12 of 15 models, total error detection on the 2026 trials was within roughly 1 error per review of that on the original manuscripts, whereas Gemini 3.8 Flash, Qwen3.8-27B, and gpt-oss-120b found 1.1 to 1.4 fewer of the 14 errors; across the 3-trial 2026 subset, detection varied by less than 1.7 of 14 items for 13 of 15 models versus 2.3 (Qwen3.8-27B) and 3.1 (gpt-oss-120b).",
+      "P": "3 original trial manuscripts and 58 randomized clinical trials from 2026 (including 3-trial subset)",
+      "I": "15 proprietary and open-weight LLMs",
+      "R": "Same model's performance on the original 2004 manuscripts and across individual 2026 trials",
+      "D": "Cross-corpus consistency and manuscript-to-manuscript variability in 14-item error detection",
+      "T": "Original manuscripts public since 2004; 2026 trials published February–October 2026; exact inference dates Not reported",
+      "context": "Generalization from 2004 to 2026 manuscripts and cross-paper stability",
+      "metrics": [
+        {
+          "outcome": "consistency",
+          "measure": "error-detection drop from original to 2026 trials (3 models, min)",
+          "value": "1.1",
+          "unit": "fewer errors (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Gemini 3.8 Flash / Qwen3.8-27B / gpt-oss-120b",
+          "column": "difference"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "error-detection drop from original to 2026 trials (3 models, max)",
+          "value": "1.4",
+          "unit": "fewer errors (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Gemini 3.8 Flash / Qwen3.8-27B / gpt-oss-120b",
+          "column": "difference"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "across-trial variation on 3-trial subset (Qwen3.8-27B)",
+          "value": "2.3",
+          "unit": "items (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "Qwen3.8-27B",
+          "column": "variation across 3 trials"
+        },
+        {
+          "outcome": "consistency",
+          "measure": "across-trial variation on 3-trial subset (gpt-oss-120b)",
+          "value": "3.1",
+          "unit": "items (of 14)",
+          "pdf_page": 7,
+          "table_or_figure": "Results text",
+          "row": "gpt-oss-120b",
+          "column": "variation across 3 trials"
+        }
+      ],
+      "numbers": [
+        {"label": "models within ~1 error of original set", "value": "12", "unit": "models", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "total models tested", "value": "15", "unit": "models", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "threshold difference across sets", "value": "1", "unit": "error per review", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "min drop on 2026 trials (3 models)", "value": "1.1", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "Gemini 3.8 Flash / Qwen3.8-27B / gpt-oss-120b", "column": "fewer errors"},
+        {"label": "max drop on 2026 trials (3 models)", "value": "1.4", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "Gemini 3.8 Flash / Qwen3.8-27B / gpt-oss-120b", "column": "fewer errors"},
+        {"label": "total inserted errors", "value": "14", "unit": "errors", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "subset of 2026 trials", "value": "3", "unit": "trials", "pdf_page": 7, "table_or_figure": "Results text", "row": "Not reported", "column": "Not reported"},
+        {"label": "across-trial variation threshold for 13 models", "value": "< 1.7", "unit": "items", "pdf_page": 7, "table_or_

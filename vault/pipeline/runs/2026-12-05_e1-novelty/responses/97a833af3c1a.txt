@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F8",
+  "numbers": [
+    {
+      "number": "500",
+      "found_in": "numbers_list",
+      "where": "Evaluation set size, printed page 9"
+    },
+    {
+      "number": "0.1613",
+      "found_in": "span",
+      "where": "Table 2, Paper Reviewer F1 Score, also in numbers_list and screenshot"
+    },
+    {
+      "number": "0.33",
+      "found_in": "span",
+      "where": "Table 2, Paper Reviewer Accuracy, also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "unsupported comparison to Novelty Reviewer"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Paper Reviewer rated novelty in 500 ICLR and NeurIPS machine learning research reports against reviewer consensus (F1 score = 0.1613; accuracy = 0.33).",
+  "changes": [
+    {
+      "old": ", matching reviewer consensus less closely than Novelty Reviewer",
+      "new": " against reviewer consensus",
+      "reason": "remove unsupported comparator and direction"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer, which does not appear anywhere in the finding, span, or screenshot."
+}
+```

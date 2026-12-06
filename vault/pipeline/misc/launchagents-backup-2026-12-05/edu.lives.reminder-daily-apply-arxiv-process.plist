@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>edu.lives.reminder-daily-apply-arxiv-process</string>
+<key>ProgramArguments</key><array><string>/usr/bin/osascript</string><string>-e</string><string>display notification "Daily reminder: apply the arXiv process (SRC-page seeds, no text caps, Haiku 5.5 title-and-abstract rerank) to the older runs and tabs. Details in TODO-JP.md section 0d. Tell Claude to remove this reminder when done." with title "LIVES reminder" sound name "Glass"</string></array>
+<key>StartCalendarInterval</key><dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+</dict></plist>

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the NovBench context, the local open-source model scope, or the GPU allocations by model.",
+      "reason": "The complete highlighted quote confirms that total inference time per model ranged from 5 to 70 hours depending on parameter size."
+    }
+  ]
+}

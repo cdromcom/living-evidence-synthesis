@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 19,
+      "quote_start": "Providing text snippets substantially accelerated the annotation process;",
+      "quote_end": "to examine the full text to answer the questions.",
+      "locator": "Discussion, Dataset annotation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "50 articles (25 protocol-results pairs) were double-annotated by",
+      "quote_end": "articles were annotated by a single annotator (XY).",
+      "locator": "Methods, Inter-annotator agreement",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 24,
+      "quote_start": "First, although the corpus contains 19,500 element-level judgments,",
+      "quote_end": "diversity of reporting patterns represented in the dataset.",
+      "locator": "Discussion, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 13,
+      "quote_start": "Final results are reported as mean scores with",
+      "quote_end": "estimated using bootstrap resampling with 10,000 iterations.",
+      "locator": "Methods, Evaluation of automated approach",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 26,
+      "quote_start": "The data and code used for all experiments",
+      "quote_end": "and analyses are publicly available at https://osf.io/kznx4/.",
+      "locator": "Data and code availability",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 15,
+      "quote_start": "The comparison of performance for a proprietary LLM",
+      "quote_end": "the majority class for all evaluation metrics.",
+      "locator": "Results, Element-level reporting assessment using LLMs, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 15,
+      "quote_start": "Inter-annotator agreement was assessed using 50 double-annotated articles",
+      "quote_end": "and a median of 0.821 (IQR=0.251).",
+      "locator": "Results, Inter-annotator agreement",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "All evaluations were conducted on the test split",
+      "quote_end": "pairs) to ensure consistency and avoid data leakage.",
+      "locator": "Methods, Evaluation of automated approach",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 17,
+      "quote_start": "To assess the contribution of prompting strategies, we",
+      "quote_end": "without CoT and an LLM-generated prompt template.",
+      "locator": "Results, Element-level reporting assessment using LLMs, Table 6",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "Final results are reported as mean scores with",
+      "quote_end": "estimated using bootstrap resampling with 10,000 iterations.",
+      "locator": "Methods, Evaluation of automated approach",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "Gwet’s AC1 adjusts for chance agreement and is",
+      "quote_end": "it remains more stable under label imbalance.",
+      "locator": "Methods, Inter-annotator agreement",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "All evaluations were conducted on the test split",
+      "quote_end": "pairs) to ensure consistency and avoid data leakage.",
+      "locator": "Methods, Evaluation of automated approach",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 2,
+      "quote_start": "Using the 200 articles included in SPIRIT-CONSORT-TM, two",
+      "quote_end": "pairs) were assessed by a single annotator.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "GPT-5 achieves higher scores than Qwen-2.5 (2.1 percentage",
+      "quote_end": "2 in accuracy, and 2.6 in Gwet’s AC1).",
+      "locator": "Results, Element-level reporting assessment using LLMs",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 25,
+      "quote_start": "LLM performance indicates that automating element-level reporting assessment",
+      "quote_end": "to achieve higher reliability and practical use.",
+      "locator": "Conclusions",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 6,
+      "quote_start": "In this study, we assess the completeness of",
+      "quote_end": "of RCT publications at the element level.",
+      "locator": "Introduction",
+      "confidence": "high"
+    }
+  ]
+}
+```

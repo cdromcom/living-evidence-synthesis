@@ -1,0 +1,1894 @@
+{
+ "run_id": "pilot-batch1-dryrun-2026-12-05",
+ "created_utc": "2026-12-05T07:27:26+00:00",
+ "status": "dry-run",
+ "screening": null,
+ "jp_review": "pending",
+ "mode": "batch",
+ "cap_usd": 12.0,
+ "max_papers": 5,
+ "overrun_factor": 1.5,
+ "max_span_miss": 0.25,
+ "spent_usd": 0.0,
+ "question": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports (including journal articles, conference proceedings, scholarly coursework, research proposals and ethics-review materials), across broad tasks such as peer review and narrower tasks such as error and limitation detection, critical appraisal, risk-of-bias assessment, reporting-guideline compliance, claim checking, novelty assessment, replicability prediction, ethics and style compliance, protocol and registration concordance, plagiarism and duplicate-publication detection, and distinguishing human-written from AI-generated scholarly writing? Evidence: empirical comparisons of AI judgments against human experts or another reference standard with quantitative results, plus time and cost where reported.",
+ "flag_medium": false,
+ "extract_effort": "high",
+ "models": {
+  "picost": "gemini-4-neon",
+  "recheck": "gpt-6.2-sol",
+  "adjudicate": "claude-sonnet-5-5"
+ },
+ "prompts": {
+  "picost": "pipeline/prompts/pirdot-v1.md",
+  "recheck": "pipeline/prompts/recheck-v3.md",
+  "adjudicate": "pipeline/prompts/adjudicate-v2.md"
+ },
+ "environment": {
+  "python": "3.14.3",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "packages": {
+   "anthropic": "0.96.0",
+   "openai": "2.29.0",
+   "pymupdf": "1.27.2.3"
+  },
+  "scripts_sha256": {
+   "lives_run.py": "41a2cb45f0c21796",
+   "llm_batch.py": "2c95a46df9245644",
+   "call_logger.py": "362c2bb5ad867505",
+   "pdf_pages.py": "86c870482ff350a7"
+  },
+  "prompts_sha256": {
+   "pirdot-v1.md": "bc6abb15e45f25f9",
+   "recheck-v3.md": "948fc33a0d71f967",
+   "adjudicate-v2.md": "e8b001bfc3b5e281"
+  }
+ },
+ "papers": {
+  "Wadden-et-al-2022-SciFact-Open-Towards-open-doma": {
+   "sha256": "c4301ce095d8816650f2c16e9187ed682875057be4122313d0e5c99d9d038649",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/Wadden et al. - 2022 - SciFact-Open Towards open-domain scientific claim verification.pdf",
+   "preflight": {
+    "pages": 17,
+    "chars_per_page": 3720,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 2,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 3,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 4,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 5,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 7,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 8,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 10,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 11,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 12,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 14,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 15,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 16,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 17,
+      "printed": "100",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": null,
+    "size_mb": 0.78
+   },
+   "source_pdf": "Wadden et al. - 2022 - SciFact-Open Towards open-domain scientific claim verification.pdf"
+  },
+  "Zhang-and-Abernethy-2024-Detecting-Reference-Err": {
+   "sha256": "675b3c9a541f8fcf8b3177c384b52d4a49ce01797ca29aa985ba3c7179db3746",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/seed-papers/Zhang and Abernethy - 2024 - Detecting Reference Errors in Scientific Literature with Large Language Models.pdf",
+   "preflight": {
+    "pages": 8,
+    "chars_per_page": 4116,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 2,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 3,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 4,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 5,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 7,
+      "printed": null,
+      "source": null
+     },
+     {
+      "pdf": 8,
+      "printed": null,
+      "source": null
+     }
+    ],
+    "printed_page_source": null,
+    "size_mb": 0.26
+   },
+   "source_pdf": "Zhang and Abernethy - 2024 - Detecting Reference Errors in Scientific Literature with Large Language Models.pdf"
+  },
+  "Wu-et-al-2024-Automated-novelty-evaluation": {
+   "sha256": "544b1c8649f14e76e11e273702f35e4b040a499c7ec81d925d944d39f7bf056c",
+   "stages": {},
+   "pdf": "~/living-synthesis/sysrev/dgraph/source/pdfs/seed-papers/Wu et al. - 2024 - Automated novelty evaluation.pdf",
+   "preflight": {
+    "pages": 18,
+    "chars_per_page": 4682,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "1",
+      "source": "label"
+     },
+     {
+      "pdf": 2,
+      "printed": "2",
+      "source": "label"
+     },
+     {
+      "pdf": 3,
+      "printed": "3",
+      "source": "label"
+     },
+     {
+      "pdf": 4,
+      "printed": "4",
+      "source": "label"
+     },
+     {
+      "pdf": 5,
+      "printed": "5",
+      "source": "label"
+     },
+     {
+      "pdf": 6,
+      "printed": "6",
+      "source": "label"
+     },
+     {
+      "pdf": 7,
+      "printed": "7",
+      "source": "label"
+     },
+     {
+      "pdf": 8,
+      "printed": "8",
+      "source": "label"
+     },
+     {
+      "pdf": 9,
+      "printed": "9",
+      "source": "label"
+     },
+     {
+      "pdf": 10,
+      "printed": "10",
+      "source": "label"
+     },
+     {
+      "pdf": 11,
+      "printed": "11",
+      "source": "label"
+     },
+     {
+      "pdf": 12,
+      "printed": "12",
+      "source": "label"
+     },
+     {
+      "pdf": 13,
+      "printed": "13",
+      "source": "label"
+     },
+     {
+      "pdf": 14,
+      "printed": "14",
+      "source": "label"
+     },
+     {
+      "pdf": 15,
+      "printed": "15",
+      "source": "label"
+     },
+     {
+      "pdf": 16,
+      "printed": "16",
+      "source": "label"
+     },
+     {
+      "pdf": 17,
+      "printed": "17",
+      "source": "label"
+     },
+     {
+      "pdf": 18,
+      "printed": "18",
+      "source": "label"
+     }
+    ],
+    "printed_page_source": "label",
+    "size_mb": 5.22
+   },
+   "source_pdf": "Wu et al. - 2024 - Automated novelty evaluation.pdf"
+  },
+  "Wahle-et-al-2022-How-Large-Language-Models-are-T": {
+   "sha256": "5151ee97e3d0036431dcb36bf71241df9080eb279f266b18ebe2c844db63034a",
+   "stages": {},
+   "supplements": [
+    {
+     "file": "Wahle et al. - 2022 - Supplementary - 1.pdf",
+     "pages": 300
+    }
+   ],
+   "main_pages": 12,
+   "supplement_sha256": [
+    "eca408e1195a0e95"
+   ],
+   "pdf": "~/living-synthesis/pipeline/runs/pilot-batch1-dryrun-2026-12-05/Wahle-et-al-2022-How-Large-Language-Models-are-T/combined.pdf",
+   "preflight": {
+    "pages": 312,
+    "chars_per_page": 2343,
+    "text_layer": true,
+    "page_map": [
+     {
+      "pdf": 1,
+      "printed": "952",
+      "source": "text"
+     },
+     {
+      "pdf": 2,
+      "printed": "953",
+      "source": "text"
+     },
+     {
+      "pdf": 3,
+      "printed": "954",
+      "source": "text"
+     },
+     {
+      "pdf": 4,
+      "printed": "955",
+      "source": "text"
+     },
+     {
+      "pdf": 5,
+      "printed": "956",
+      "source": "text"
+     },
+     {
+      "pdf": 6,
+      "printed": "957",
+      "source": "text"
+     },
+     {
+      "pdf": 7,
+      "printed": "958",
+      "source": "text"
+     },
+     {
+      "pdf": 8,
+      "printed": "959",
+      "source": "text"
+     },
+     {
+      "pdf": 9,
+      "printed": "960",
+      "source": "text"
+     },
+     {
+      "pdf": 10,
+      "printed": "961",
+      "source": "text"
+     },
+     {
+      "pdf": 11,
+      "printed": "962",
+      "source": "text"
+     },
+     {
+      "pdf": 12,
+      "printed": "963",
+      "source": "text"
+     },
+     {
+      "pdf": 13,
+      "printed": "-17",
+      "source": "offset"
+     },
+     {
+      "pdf": 14,
+      "printed": "-16",
+      "source": "offset"
+     },
+     {
+      "pdf": 15,
+      "printed": "-15",
+      "source": "offset"
+     },
+     {
+      "pdf": 16,
+      "printed": "-14",
+      "source": "offset"
+     },
+     {
+      "pdf": 17,
+      "printed": "-13",
+      "source": "offset"
+     },
+     {
+      "pdf": 18,
+      "printed": "-12",
+      "source": "offset"
+     },
+     {
+      "pdf": 19,
+      "printed": "-11",
+      "source": "offset"
+     },
+     {
+      "pdf": 20,
+      "printed": "-10",
+      "source": "offset"
+     },
+     {
+      "pdf": 21,
+      "printed": "-9",
+      "source": "offset"
+     },
+     {
+      "pdf": 22,
+      "printed": "-8",
+      "source": "offset"
+     },
+     {
+      "pdf": 23,
+      "printed": "-7",
+      "source": "offset"
+     },
+     {
+      "pdf": 24,
+      "printed": "-6",
+      "source": "offset"
+     },
+     {
+      "pdf": 25,
+      "printed": "-5",
+      "source": "offset"
+     },
+     {
+      "pdf": 26,
+      "printed": "-4",
+      "source": "offset"
+     },
+     {
+      "pdf": 27,
+      "printed": "-3",
+      "source": "offset"
+     },
+     {
+      "pdf": 28,
+      "printed": "-2",
+      "source": "offset"
+     },
+     {
+      "pdf": 29,
+      "printed": "-1",
+      "source": "offset"
+     },
+     {
+      "pdf": 30,
+      "printed": "0",
+      "source": "offset"
+     },
+     {
+      "pdf": 31,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 32,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 33,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 34,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 35,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 36,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 37,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 38,
+      "printed": "8",
+      "source": "offset"
+     },
+     {
+      "pdf": 39,
+      "printed": "2",
+      "source": "text"
+     },
+     {
+      "pdf": 40,
+      "printed": "10",
+      "source": "text"
+     },
+     {
+      "pdf": 41,
+      "printed": "11",
+      "source": "text"
+     },
+     {
+      "pdf": 42,
+      "printed": "12",
+      "source": "text"
+     },
+     {
+      "pdf": 43,
+      "printed": "13",
+      "source": "text"
+     },
+     {
+      "pdf": 44,
+      "printed": "14",
+      "source": "text"
+     },
+     {
+      "pdf": 45,
+      "printed": "15",
+      "source": "text"
+     },
+     {
+      "pdf": 46,
+      "printed": "16",
+      "source": "text"
+     },
+     {
+      "pdf": 47,
+      "printed": "17",
+      "source": "text"
+     },
+     {
+      "pdf": 48,
+      "printed": "18",
+      "source": "text"
+     },
+     {
+      "pdf": 49,
+      "printed": "19",
+      "source": "text"
+     },
+     {
+      "pdf": 50,
+      "printed": "20",
+      "source": "text"
+     },
+     {
+      "pdf": 51,
+      "printed": "21",
+      "source": "text"
+     },
+     {
+      "pdf": 52,
+      "printed": "22",
+      "source": "text"
+     },
+     {
+      "pdf": 53,
+      "printed": "23",
+      "source": "text"
+     },
+     {
+      "pdf": 54,
+      "printed": "24",
+      "source": "text"
+     },
+     {
+      "pdf": 55,
+      "printed": "25",
+      "source": "text"
+     },
+     {
+      "pdf": 56,
+      "printed": "26",
+      "source": "text"
+     },
+     {
+      "pdf": 57,
+      "printed": "27",
+      "source": "text"
+     },
+     {
+      "pdf": 58,
+      "printed": "28",
+      "source": "text"
+     },
+     {
+      "pdf": 59,
+      "printed": "29",
+      "source": "text"
+     },
+     {
+      "pdf": 60,
+      "printed": "30",
+      "source": "text"
+     },
+     {
+      "pdf": 61,
+      "printed": "31",
+      "source": "text"
+     },
+     {
+      "pdf": 62,
+      "printed": "32",
+      "source": "text"
+     },
+     {
+      "pdf": 63,
+      "printed": "33",
+      "source": "text"
+     },
+     {
+      "pdf": 64,
+      "printed": "34",
+      "source": "text"
+     },
+     {
+      "pdf": 65,
+      "printed": "35",
+      "source": "text"
+     },
+     {
+      "pdf": 66,
+      "printed": "36",
+      "source": "text"
+     },
+     {
+      "pdf": 67,
+      "printed": "37",
+      "source": "text"
+     },
+     {
+      "pdf": 68,
+      "printed": "38",
+      "source": "text"
+     },
+     {
+      "pdf": 69,
+      "printed": "39",
+      "source": "text"
+     },
+     {
+      "pdf": 70,
+      "printed": "40",
+      "source": "text"
+     },
+     {
+      "pdf": 71,
+      "printed": "41",
+      "source": "text"
+     },
+     {
+      "pdf": 72,
+      "printed": "42",
+      "source": "text"
+     },
+     {
+      "pdf": 73,
+      "printed": "43",
+      "source": "text"
+     },
+     {
+      "pdf": 74,
+      "printed": "44",
+      "source": "text"
+     },
+     {
+      "pdf": 75,
+      "printed": "45",
+      "source": "text"
+     },
+     {
+      "pdf": 76,
+      "printed": "46",
+      "source": "text"
+     },
+     {
+      "pdf": 77,
+      "printed": "47",
+      "source": "text"
+     },
+     {
+      "pdf": 78,
+      "printed": "48",
+      "source": "text"
+     },
+     {
+      "pdf": 79,
+      "printed": "49",
+      "source": "text"
+     },
+     {
+      "pdf": 80,
+      "printed": "50",
+      "source": "text"
+     },
+     {
+      "pdf": 81,
+      "printed": "51",
+      "source": "text"
+     },
+     {
+      "pdf": 82,
+      "printed": "52",
+      "source": "text"
+     },
+     {
+      "pdf": 83,
+      "printed": "53",
+      "source": "text"
+     },
+     {
+      "pdf": 84,
+      "printed": "54",
+      "source": "text"
+     },
+     {
+      "pdf": 85,
+      "printed": "55",
+      "source": "text"
+     },
+     {
+      "pdf": 86,
+      "printed": "56",
+      "source": "text"
+     },
+     {
+      "pdf": 87,
+      "printed": "57",
+      "source": "text"
+     },
+     {
+      "pdf": 88,
+      "printed": "58",
+      "source": "text"
+     },
+     {
+      "pdf": 89,
+      "printed": "59",
+      "source": "text"
+     },
+     {
+      "pdf": 90,
+      "printed": "60",
+      "source": "text"
+     },
+     {
+      "pdf": 91,
+      "printed": "61",
+      "source": "text"
+     },
+     {
+      "pdf": 92,
+      "printed": "62",
+      "source": "text"
+     },
+     {
+      "pdf": 93,
+      "printed": "63",
+      "source": "text"
+     },
+     {
+      "pdf": 94,
+      "printed": "64",
+      "source": "text"
+     },
+     {
+      "pdf": 95,
+      "printed": "65",
+      "source": "text"
+     },
+     {
+      "pdf": 96,
+      "printed": "66",
+      "source": "text"
+     },
+     {
+      "pdf": 97,
+      "printed": "67",
+      "source": "text"
+     },
+     {
+      "pdf": 98,
+      "printed": "68",
+      "source": "text"
+     },
+     {
+      "pdf": 99,
+      "printed": "69",
+      "source": "text"
+     },
+     {
+      "pdf": 100,
+      "printed": "70",
+      "source": "text"
+     },
+     {
+      "pdf": 101,
+      "printed": "71",
+      "source": "text"
+     },
+     {
+      "pdf": 102,
+      "printed": "72",
+      "source": "text"
+     },
+     {
+      "pdf": 103,
+      "printed": "73",
+      "source": "text"
+     },
+     {
+      "pdf": 104,
+      "printed": "74",
+      "source": "text"
+     },
+     {
+      "pdf": 105,
+      "printed": "75",
+      "source": "text"
+     },
+     {
+      "pdf": 106,
+      "printed": "76",
+      "source": "text"
+     },
+     {
+      "pdf": 107,
+      "printed": "77",
+      "source": "text"
+     },
+     {
+      "pdf": 108,
+      "printed": "78",
+      "source": "offset"
+     },
+     {
+      "pdf": 109,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 110,
+      "printed": "80",
+      "source": "text"
+     },
+     {
+      "pdf": 111,
+      "printed": "81",
+      "source": "text"
+     },
+     {
+      "pdf": 112,
+      "printed": "82",
+      "source": "text"
+     },
+     {
+      "pdf": 113,
+      "printed": "83",
+      "source": "text"
+     },
+     {
+      "pdf": 114,
+      "printed": "247",
+      "source": "text"
+     },
+     {
+      "pdf": 115,
+      "printed": "8",
+      "source": "text"
+     },
+     {
+      "pdf": 116,
+      "printed": "86",
+      "source": "text"
+     },
+     {
+      "pdf": 117,
+      "printed": "3",
+      "source": "text"
+     },
+     {
+      "pdf": 118,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 119,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 120,
+      "printed": "90",
+      "source": "text"
+     },
+     {
+      "pdf": 121,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 122,
+      "printed": "92",
+      "source": "text"
+     },
+     {
+      "pdf": 123,
+      "printed": "93",
+      "source": "text"
+     },
+     {
+      "pdf": 124,
+      "printed": "94",
+      "source": "text"
+     },
+     {
+      "pdf": 125,
+      "printed": "95",
+      "source": "text"
+     },
+     {
+      "pdf": 126,
+      "printed": "96",
+      "source": "text"
+     },
+     {
+      "pdf": 127,
+      "printed": "97",
+      "source": "text"
+     },
+     {
+      "pdf": 128,
+      "printed": "98",
+      "source": "text"
+     },
+     {
+      "pdf": 129,
+      "printed": "1",
+      "source": "text"
+     },
+     {
+      "pdf": 130,
+      "printed": "100",
+      "source": "text"
+     },
+     {
+      "pdf": 131,
+      "printed": "101",
+      "source": "text"
+     },
+     {
+      "pdf": 132,
+      "printed": "102",
+      "source": "text"
+     },
+     {
+      "pdf": 133,
+      "printed": "103",
+      "source": "text"
+     },
+     {
+      "pdf": 134,
+      "printed": "104",
+      "source": "text"
+     },
+     {
+      "pdf": 135,
+      "printed": "105",
+      "source": "text"
+     },
+     {
+      "pdf": 136,
+      "printed": "106",
+      "source": "text"
+     },
+     {
+      "pdf": 137,
+      "printed": "107",
+      "source": "text"
+     },
+     {
+      "pdf": 138,
+      "printed": "108",
+      "source": "text"
+     },
+     {
+      "pdf": 139,
+      "printed": "109",
+      "source": "text"
+     },
+     {
+      "pdf": 140,
+      "printed": "110",
+      "source": "text"
+     },
+     {
+      "pdf": 141,
+      "printed": "111",
+      "source": "text"
+     },
+     {
+      "pdf": 142,
+      "printed": "112",
+      "source": "text"
+     },
+     {
+      "pdf": 143,
+      "printed": "113",
+      "source": "text"
+     },
+     {
+      "pdf": 144,
+      "printed": "114",
+      "source": "text"
+     },
+     {
+      "pdf": 145,
+      "printed": "115",
+      "source": "text"
+     },
+     {
+      "pdf": 146,
+      "printed": "116",
+      "source": "offset"
+     },
+     {
+      "pdf": 147,
+      "printed": "4",
+      "source": "text"
+     },
+     {
+      "pdf": 148,
+      "printed": "118",
+      "source": "text"
+     },
+     {
+      "pdf": 149,
+      "printed": "119",
+      "source": "text"
+     },
+     {
+      "pdf": 150,
+      "printed": "120",
+      "source": "text"
+     },
+     {
+      "pdf": 151,
+      "printed": "121",
+      "source": "text"
+     },
+     {
+      "pdf": 152,
+      "printed": "122",
+      "source": "text"
+     },
+     {
+      "pdf": 153,
+      "printed": "123",
+      "source": "text"
+     },
+     {
+      "pdf": 154,
+      "printed": "124",
+      "source": "text"
+     },
+     {
+      "pdf": 155,
+      "printed": "125",
+      "source": "text"
+     },
+     {
+      "pdf": 156,
+      "printed": "126",
+      "source": "text"
+     },
+     {
+      "pdf": 157,
+      "printed": "127",
+      "source": "text"
+     },
+     {
+      "pdf": 158,
+      "printed": "128",
+      "source": "text"
+     },
+     {
+      "pdf": 159,
+      "printed": "129",
+      "source": "text"
+     },
+     {
+      "pdf": 160,
+      "printed": "130",
+      "source": "text"
+     },
+     {
+      "pdf": 161,
+      "printed": "131",
+      "source": "text"
+     },
+     {
+      "pdf": 162,
+      "printed": "132",
+      "source": "text"
+     },
+     {
+      "pdf": 163,
+      "printed": "900",
+      "source": "text"
+     },
+     {
+      "pdf": 164,
+      "printed": "134",
+      "source": "text"
+     },
+     {
+      "pdf": 165,
+      "printed": "135",
+      "source": "text"
+     },
+     {
+      "pdf": 166,
+      "printed": "136",
+      "source": "text"
+     },
+     {
+      "pdf": 167,
+      "printed": "137",
+      "source": "text"
+     },
+     {
+      "pdf": 168,
+      "printed": "𝟏𝟏",
+      "source": "text"
+     },
+     {
+      "pdf": 169,
+      "printed": "139",
+      "source": "text"
+     },
+     {
+      "pdf": 170,
+      "printed": "140",
+      "source": "text"
+     },
+     {
+      "pdf": 171,
+      "printed": "141",
+      "source": "text"
+     },
+     {
+      "pdf": 172,
+      "printed": "142",
+      "source": "offset"
+     },
+     {
+      "pdf": 173,
+      "printed": "5",
+      "source": "text"
+     },
+     {
+      "pdf": 174,
+      "printed": "144",
+      "source": "text"
+     },
+     {
+      "pdf": 175,
+      "printed": "145",
+      "source": "text"
+     },
+     {
+      "pdf": 176,
+      "printed": "146",
+      "source": "text"
+     },
+     {
+      "pdf": 177,
+      "printed": "147",
+      "source": "text"
+     },
+     {
+      "pdf": 178,
+      "printed": "148",
+      "source": "text"
+     },
+     {
+      "pdf": 179,
+      "printed": "149",
+      "source": "text"
+     },
+     {
+      "pdf": 180,
+      "printed": "150",
+      "source": "text"
+     },
+     {
+      "pdf": 181,
+      "printed": "151",
+      "source": "text"
+     },
+     {
+      "pdf": 182,
+      "printed": "152",
+      "source": "text"
+     },
+     {
+      "pdf": 183,
+      "printed": "153",
+      "source": "text"
+     },
+     {
+      "pdf": 184,
+      "printed": "154",
+      "source": "text"
+     },
+     {
+      "pdf": 185,
+      "printed": "155",
+      "source": "text"
+     },
+     {
+      "pdf": 186,
+      "printed": "156",
+      "source": "text"
+     },
+     {
+      "pdf": 187,
+      "printed": "78",
+      "source": "text"
+     },
+     {
+      "pdf": 188,
+      "printed": "158",
+      "source": "text"
+     },
+     {
+      "pdf": 189,
+      "printed": "159",
+      "source": "text"
+     },
+     {
+      "pdf": 190,
+      "printed": "160",
+      "source": "text"
+     },
+     {
+      "pdf": 191,
+      "printed": "161",
+      "source": "text"
+     },
+     {
+      "pdf": 192,
+      "printed": "162",
+      "source": "text"
+     },
+     {
+      "pdf": 193,
+      "printed": "163",
+      "source": "text"
+     },
+     {
+      "pdf": 194,
+      "printed": "164",
+      "source": "text"
+     },
+     {
+      "pdf": 195,
+      "printed": "165",
+      "source": "text"
+     },
+     {
+      "pdf": 196,
+      "printed": "166",
+      "source": "text"
+     },
+     {
+      "pdf": 197,
+      "printed": "167",
+      "source": "text"
+     },
+     {
+      "pdf": 198,
+      "printed": "168",
+      "source": "text"
+     },
+     {
+      "pdf": 199,
+      "printed": "169",
+      "source": "text"
+     },
+     {
+      "pdf": 200,
+      "printed": "170",
+      "source": "text"
+     },
+     {
+      "pdf": 201,
+      "printed": "171",
+      "source": "text"
+     },
+     {
+      "pdf": 202,
+      "printed": "172",
+      "source": "offset"
+     },
+     {
+      "pdf": 203,
+      "printed": "6",
+      "source": "text"
+     },
+     {
+      "pdf": 204,
+      "printed": "174",
+      "source": "text"
+     },
+     {
+      "pdf": 205,
+      "printed": "175",
+      "source": "text"
+     },
+     {
+      "pdf": 206,
+      "printed": "176",
+      "source": "text"
+     },
+     {
+      "pdf": 207,
+      "printed": "177",
+      "source": "text"
+     },
+     {
+      "pdf": 208,
+      "printed": "178",
+      "source": "text"
+     },
+     {
+      "pdf": 209,
+      "printed": "179",
+      "source": "text"
+     },
+     {
+      "pdf": 210,
+      "printed": "180",
+      "source": "text"
+     },
+     {
+      "pdf": 211,
+      "printed": "181",
+      "source": "text"
+     },
+     {
+      "pdf": 212,
+      "printed": "182",
+      "source": "text"
+     },
+     {
+      "pdf": 213,
+      "printed": "183",
+      "source": "text"
+     },
+     {
+      "pdf": 214,
+      "printed": "184",
+      "source": "text"
+     },
+     {
+      "pdf": 215,
+      "printed": "185",
+      "source": "text"
+     },
+     {
+      "pdf": 216,
+      "printed": "186",
+      "source": "text"
+     },
+     {
+      "pdf": 217,
+      "printed": "187",
+      "source": "text"
+     },
+     {
+      "pdf": 218,
+      "printed": "188",
+      "source": "text"
+     },
+     {
+      "pdf": 219,
+      "printed": "7",
+      "source": "text"
+     },
+     {
+      "pdf": 220,
+      "printed": "190",
+      "source": "text"
+     },
+     {
+      "pdf": 221,
+      "printed": "191",
+      "source": "text"
+     },
+     {
+      "pdf": 222,
+      "printed": "192",
+      "source": "text"
+     },
+     {
+      "pdf": 223,
+      "printed": "193",
+      "source": "text"
+     },
+     {
+      "pdf": 224,
+      "printed": "194",
+      "source": "text"
+     },
+     {
+      "pdf": 225,
+      "printed": "195",
+      "source": "text"
+     },
+     {
+      "pdf": 226,
+      "printed": "196",
+      "source": "text"
+     },
+     {
+      "pdf": 227,
+      "printed": "197",
+      "source": "text"
+     },
+     {
+      "pdf": 228,
+      "printed": "198",
+      "source": "text"
+     },
+     {
+      "pdf": 229,
+      "printed": "199",
+      "source": "text"
+     },
+     {
+      "pdf": 230,
+      "printed": "200",
+      "source": "text"
+     },
+     {
+      "pdf": 231,
+      "printed": "201",
+      "source": "text"
+     },
+     {
+      "pdf": 232,
+      "printed": "202",
+      "source": "text"
+     },
+     {
+      "pdf": 233,
+      "printed": "203",
+      "source": "text"
+     },
+     {
+      "pdf": 234,
+      "printed": "204",
+      "source": "text"
+     },
+     {
+      "pdf": 235,
+      "printed": "205",
+      "source": "text"
+     },
+     {
+      "pdf": 236,
+      "printed": "206",
+      "source": "text"
+     },
+     {
+      "pdf": 237,
+      "printed": "207",
+      "source": "text"
+     },
+     {
+      "pdf": 238,
+      "printed": "208",
+      "source": "text"
+     },
+     {
+      "pdf": 239,
+      "printed": "209",
+      "source": "text"
+     },
+     {
+      "pdf": 240,
+      "printed": "210",
+      "source": "text"
+     },
+     {
+      "pdf": 241,
+      "printed": "211",
+      "source": "text"
+     },
+     {
+      "pdf": 242,
+      "printed": "212",
+      "source": "offset"
+     },
+     {
+      "pdf": 243,
+      "printed": "213",
+      "source": "text"
+     },
+     {
+      "pdf": 244,
+      "printed": "214",
+      "source": "text"
+     },
+     {
+      "pdf": 245,
+      "printed": "215",
+      "source": "text"
+     },
+     {
+      "pdf": 246,
+      "printed": "216",
+      "source": "text"
+     },
+     {
+      "pdf": 247,
+      "printed": "217",
+      "source": "text"
+     },
+     {
+      "pdf": 248,
+      "printed": "218",
+      "source": "text"
+     },
+     {
+      "pdf": 249,
+      "printed": "219",
+      "source": "text"
+     },
+     {
+      "pdf": 250,
+      "printed": "220",
+      "source": "text"
+     },
+     {
+      "pdf": 251,
+      "printed": "221",
+      "source": "text"
+     },
+     {
+      "pdf": 252,
+      "printed": "222",
+      "source": "text"
+     },
+     {
+      "pdf": 253,
+      "printed": "223",
+      "source": "text"
+     },
+     {
+      "pdf": 254,
+      "printed": "224",
+      "source": "offset"
+     },
+     {
+      "pdf": 255,
+      "printed": "225",
+      "source": "text"
+     },
+     {
+      "pdf": 256,
+      "printed": "226",
+      "source": "text"
+     },
+     {
+      "pdf": 257,
+      "printed": "227",
+      "source": "text"
+     },
+     {
+      "pdf": 258,
+      "printed": "228",
+      "source": "text"
+     },
+     {
+      "pdf": 259,
+      "printed": "229",
+      "source": "text"
+     },
+     {
+      "pdf": 260,
+      "printed": "230",
+      "source": "offset"
+     },
+     {
+      "pdf": 261,
+      "printed": "231",
+      "source": "text"
+     },
+     {
+      "pdf": 262,
+      "printed": "232",
+      "source": "text"
+     },
+     {
+      "pdf": 263,
+      "printed": "233",
+      "source": "text"
+     },
+     {
+      "pdf": 264,
+      "printed": "234",
+      "source": "offset"
+     },
+     {
+      "pdf": 265,
+      "printed": "235",
+      "source": "text"
+     },
+     {
+      "pdf": 266,
+      "printed": "236",
+      "source": "text"
+     },
+     {
+      "pdf": 267,
+      "printed": "237",
+      "source": "text"
+     },
+     {
+      "pdf": 268,
+      "printed": "238",
+      "source": "text"
+     },
+     {
+      "pdf": 269,
+      "printed": "239",
+      "source": "text"
+     },
+     {
+      "pdf": 270,
+      "printed": "240",
+      "source": "text"
+     },
+     {
+      "pdf": 271,
+      "printed": "241",
+      "source": "text"
+     },
+     {
+      "pdf": 272,
+      "printed": "242",
+      "source": "text"
+     },
+     {
+      "pdf": 273,
+      "printed": "243",
+      "source": "text"
+     },
+     {
+      "pdf": 274,
+      "printed": "244",
+      "source": "text"
+     },
+     {
+      "pdf": 275,
+      "printed": "245",
+      "source": "text"
+     },
+     {
+      "pdf": 276,
+      "printed": "246",
+      "source": "text"
+     },
+     {
+      "pdf": 277,
+      "printed": "247",
+      "source": "text"
+     },
+     {
+      "pdf": 278,
+      "printed": "248",
+      "source": "text"
+     },
+     {
+      "pdf": 279,
+      "printed": "249",
+      "source": "text"
+     },
+     {
+      "pdf": 280,
+      "printed": "250",
+      "source": "text"
+     },
+     {
+      "pdf": 281,
+      "printed": "251",
+      "source": "text"
+     },
+     {
+      "pdf": 282,
+      "printed": "252",
+      "source": "text"
+     },
+     {
+      "pdf": 283,
+      "printed": "253",
+      "source": "text"
+     },
+     {
+      "pdf": 284,
+      "printed": "254",
+      "source": "text"
+     },
+     {
+      "pdf": 285,
+      "printed": "255",
+      "source": "text"
+     },
+     {
+      "pdf": 286,
+      "printed": "256",
+      "source": "text"
+     },
+     {
+      "pdf": 287,
+      "printed": "257",
+      "source": "text"
+     },
+     {
+      "pdf": 288,
+      "printed": "258",
+      "source": "text"
+     },
+     {
+      "pdf": 289,
+      "printed": "259",
+      "source": "text"
+     },
+     {
+      "pdf": 290,
+      "printed": "260",
+      "source": "text"
+     },
+     {
+      "pdf": 291,
+      "printed": "261",
+      "source": "text"
+     },
+     {
+      "pdf": 292,
+      "printed": "262",
+      "source": "text"
+     },
+     {
+      "pdf": 293,
+      "printed": "263",
+      "source": "text"
+     },
+     {
+      "pdf": 294,
+      "printed": "264",
+      "source": "text"
+     },
+     {
+      "pdf": 295,
+      "printed": "265",
+      "source": "text"
+     },
+     {
+      "pdf": 296,
+      "printed": "266",
+      "source": "text"
+     },
+     {
+      "pdf": 297,
+      "printed": "267",
+      "source": "text"
+     },
+     {
+      "pdf": 298,
+      "printed": "268",
+      "source": "text"
+     },
+     {
+      "pdf": 299,
+      "printed": "269",
+      "source": "text"
+     },
+     {
+      "pdf": 300,
+      "printed": "270",
+      "source": "text"
+     },
+     {
+      "pdf": 301,
+      "printed": "271",
+      "source": "text"
+     },
+     {
+      "pdf": 302,
+      "printed": "272",
+      "source": "text"
+     },
+     {
+      "pdf": 303,
+      "printed": "273",
+      "source": "text"
+     },
+     {
+      "pdf": 304,
+      "printed": "274",
+      "source": "text"
+     },
+     {
+      "pdf": 305,
+      "printed": "275",
+      "source": "text"
+     },
+     {
+      "pdf": 306,
+      "printed": "276",
+      "source": "text"
+     },
+     {
+      "pdf": 307,
+      "printed": "277",
+      "source": "text"
+     },
+     {
+      "pdf": 308,
+      "printed": "278",
+      "source": "text"
+     },
+     {
+      "pdf": 309,
+      "printed": "279",
+      "source": "text"
+     },
+     {
+      "pdf": 310,
+      "printed": "280",
+      "source": "text"
+     },
+     {
+      "pdf": 311,
+      "printed": "281",
+      "source": "text"
+     },
+     {
+      "pdf": 312,
+      "printed": "282",
+      "source": "text"
+     }
+    ],
+    "printed_page_source": "text",
+    "size_mb": 13.66
+   },
+   "source_pdf": "Wahle et al. - 2022 - How Large Language Models are Transforming Machine-Paraphrase Plagiarism.pdf"
+  }
+ },
+ "stage_log": {}
+}

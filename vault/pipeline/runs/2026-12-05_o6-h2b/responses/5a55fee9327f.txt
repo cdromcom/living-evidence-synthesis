@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "Fifth, the study evaluated final item-level classification agreement",
+      "quote_end": "the validity or coherence of the model’s stated reasoning.",
+      "locator": "Discussion, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "Third, study texts were truncated at 50,000 characters",
+      "quote_end": "dependent on information reported later in the study.",
+      "locator": "Discussion, Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "First, although the included studies were selected using",
+      "quote_end": "respect to generalizability beyond the included study contexts.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "We applied bootstrapping approach to estimate 95% CIs",
+      "quote_end": "All analyses were conducted using SAS version 9.4.",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "Sixth, given the stochastic (ie, probabilistic, nondeterministic) nature",
+      "quote_end": "and the reproducibility of assessments was not evaluated.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "We conducted a comparative diagnostic accuracy study evaluating",
+      "quote_end": "OpenAI, Anthropic, Google, xAI, Meta, and DeepSeek.",
+      "locator": "Abstract, Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "Two independent human reviewers with pharmacoepidemiology training evaluated",
+      "quote_end": "resolving disagreements to establish the reference standard.",
+      "locator": "Abstract, Methods",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Ten published RWE studies were selected as test",
+      "quote_end": "maximize methodological heterogeneity relevant to bias appraisal.",
+      "locator": "Methods, Selection of Real-World Evidence Studies",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "Lastly, because the study’s primary aim was to",
+      "quote_end": "varying the prompting architecture were not conducted.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "We applied bootstrapping approach to estimate 95% CIs",
+      "quote_end": "for accuracy, precision, recall and F1 measures.",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Furthermore, we evaluated interrater reliability between the 2",
+      "quote_end": "Agreement was quantified using Cohen’s kappa statistic.",
+      "locator": "Methods, Additional Analyses",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Outcomes and Statistical Analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Selection of Real-World Evidence Studies",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Selection of Real-World Evidence Studies",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "F1 scores ranged from 30.9% to 66.9%, reflecting",
+      "quote_end": "GROK-4 (65.5%), Gemini-3.1-pro-preview (65.4%), and Claude-Sonnet-4.6 (63.3%).",
+      "locator": "Results, Classification Performance",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 5,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "LLMs hold considerable promise for automating methodological appraisal",
+      "quote_end": "as decision-support tools rather than replacing expert review.",
+      "locator": "Abstract, Conclusions",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "To compare the performance of LLMs from 6",
+      "quote_end": "Appraisal of Potential Bias in Real-World Evidence Studies framework.",
+      "locator": "Abstract, Objective",
+      "confidence": "high"
+    }
+  ]
+}
+```

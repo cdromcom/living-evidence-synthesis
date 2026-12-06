@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F19",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The train/dev/test split, the overall corpus size, and the seed, co-cited, and distractor counts.",
+      "reason": "The highlighted quotes and numeric values match, but the crop omits the table headers needed to verify which claim label goes with each count and what the total of 741 counts."
+    }
+  ]
+}

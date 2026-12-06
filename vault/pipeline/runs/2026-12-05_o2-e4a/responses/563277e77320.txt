@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F8",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show that the document retrieval method was dense.",
+      "reason": "The crop shows both quoted spans, reports 68.6 for zero-shot GPT-4 on the SciFact test set, and states that the top 3 documents per claim were used as evidence."
+    }
+  ]
+}

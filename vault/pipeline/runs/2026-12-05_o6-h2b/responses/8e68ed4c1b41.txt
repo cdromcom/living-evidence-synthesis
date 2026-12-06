@@ -1,0 +1,544 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {"detail": "Model is ChatGPT (GPT-5)", "verdict": "supported", "words": "ChatGPT (GPT-5)"},
+        {"detail": "21 qualitative research reports on healthcare AI from Fazakarley et al.", "verdict": "supported", "words": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)"},
+        {"detail": "Appraised with CASP against human consensus", "verdict": "supported", "words": "agreement between ChatGPT (GPT-5) and the human reviewers ... for CASP items"},
+        {"detail": "Cohen's kappa = <0.00-0.46 and crude agreement = 23.8-100%", "verdict": "supported", "words": "ranging from none to moderate (<0.00-0.46) for CASP items; spanning from as low as 23.8% to as high as 100% across CASP items"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {"detail": "Model is ChatGPT (GPT-5)", "verdict": "supported", "words": "ChatGPT (GPT-5)"},
+        {"detail": "21 qualitative research reports on healthcare AI from Fazakarley et al.", "verdict": "supported", "words": "21 peer-reviewed qualitative studies (published 2020–2022) on stakeholder beliefs regarding AI in healthcare from Fazakarley et al. (2024)"},
+        {"detail": "Appraised with JBI against human consensus", "verdict": "supported", "words": "agreement between ChatGPT (GPT-5) and the human reviewers ... for JBI items"},
+        {"detail": "Cohen's kappa = <0.00-0.83 and crude agreement = 4.8-95.2%", "verdict": "supported", "words": "none to substantial (<0.00-0.83) for JBI items; from 4.8% to 95.2% across JBI items"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised statement of aims with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 1 (Statement of aims) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Cohen's kappa = 0.00 and crude agreement = 95.2%", "verdict": "supported", "words": "1 .00 95.2 .00 4.8"},
+        {"detail": "Agreement was 'near-perfect' before chance correction", "verdict": "partly", "words": "crude percent agreement of 95.2%"}
+      ],
+      "overall": "minor",
+      "fix": "Replace 'near-perfect before chance correction' with 'high before chance correction' or state 95.2% crude agreement directly, as 'near-perfect' is not in the extraction."
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised suitability of methodology with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 2 (Appropriate methodology) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Cohen's kappa = 0.20 and crude agreement = 76.2%", "verdict": "supported", "words": "2 .20 76.2 <.00 76.2"},
+        {"detail": "Showed 'limited agreement' with human consensus", "verdict": "partly", "words": "Cohen's kappa of .20 and crude percent agreement of 76.2%"}
+      ],
+      "overall": "minor",
+      "fix": "Specify 'limited agreement after chance correction' to distinguish kappa (0.20) from crude agreement (76.2%)."
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised research design with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 3 (Appropriate research design) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Lowest crude agreement on CASP", "verdict": "supported", "words": "while the lowest was seen for CASP item 3 (Appropriate research design, 23.8%)"},
+        {"detail": "Cohen's kappa = 0.03 and crude agreement = 23.8%", "verdict": "supported", "words": "3 .03 23.8 .83 95.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised recruitment with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 4 (Appropriate recruitment strategy) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Reached its highest chance-corrected agreement on CASP", "verdict": "supported", "words": "Cohen's kappa of .46 (the highest kappa among CASP items)"},
+        {"detail": "Cohen's kappa = 0.46 and crude agreement = 66.7%", "verdict": "supported", "words": "4 .46 66.7 .24 61.9"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised data collection with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 5 (Appropriate data collection) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Limited agreement after chance correction; Cohen's kappa = 0.25 and crude agreement = 81.0%", "verdict": "supported", "words": "5 .25 81.0 .19 71.4"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised researcher-participant relationships with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 6 (Researcher-participant relationship) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Rarely matched human consensus; Cohen's kappa = 0.06 and crude agreement = 28.6%", "verdict": "supported", "words": "6 .06 28.6 .37 61.9"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised ethics with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 7 (Ethics) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Moderate chance-corrected agreement; Cohen's kappa = 0.43 and crude agreement = 81.0%", "verdict": "supported", "words": "7 .43 81.0 .10 28.6"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised rigor of data analysis with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 8 (Rigorous data analysis) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Matched human consensus less often than not; Cohen's kappa = 0.05 and crude agreement = 42.9%", "verdict": "supported", "words": "8 .05 42.9 .81 95.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised statement of findings with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 9 (Statement of findings) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Did not agree beyond chance; Cohen's kappa < 0.00 and crude agreement = 81.0%", "verdict": "supported", "words": "9 <.00 81.0 .20 85.7"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised research value with CASP on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On CASP item 10 (Value of research) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Matched human consensus on every report (crude agreement = 100%)", "verdict": "supported", "words": "10 N/A 100 0 95.2"},
+        {"detail": "Cohen's kappa undefined because ratings did not vary", "verdict": "supported", "words": "Some interrater reliability measures could not be calculated due to homogeneous responses across studies."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked worldview-methodology fit with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 1 (Worldview-methodology congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Lowest crude agreement; Cohen's kappa = 0.00 and crude agreement = 4.8%", "verdict": "supported", "words": "1 .00 95.2 .00 4.8; JBI item 1 (Worldview-methodology congruity, 4.8%)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked aims/objective and method fit with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 2 (Objective and method congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Did not agree beyond chance; Cohen's kappa < 0.00 and crude agreement = 76.2%", "verdict": "supported", "words": "2 .20 76.2 <.00 76.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked design and data collection fit with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 3 (Design and data collection method congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Highest kappa against human consensus; Cohen's kappa = 0.83 and crude agreement = 95.2%", "verdict": "supported", "words": "3 .03 23.8 .83 95.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked design and analysis fit with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 4 (Design and analysis congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Limited agreement; Cohen's kappa = 0.24 and crude agreement = 61.9%", "verdict": "supported", "words": "4 .46 66.7 .24 61.9"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked methods and interpretations fit with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 5 (Method and interpretation of results congruity) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Cohen's kappa = 0.19 and crude agreement = 71.4%", "verdict": "supported", "words": "5 .25 81.0 .19 71.4"},
+        {"detail": "Showed 'limited agreement' with human consensus", "verdict": "partly", "words": "Cohen's kappa of .19 and crude percent agreement of 71.4%"}
+      ],
+      "overall": "minor",
+      "fix": "Specify 'limited agreement after chance correction' to distinguish kappa (0.19) from crude agreement (71.4%)."
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised researcher orientation with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 6 (Researcher orientation) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Matched human consensus more often than not; Cohen's kappa = 0.37 and crude agreement = 61.9%", "verdict": "supported", "words": "6 .06 28.6 .37 61.9"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised researcher's influence with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 7 (Influence of researcher on research) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Rarely matched human consensus; Cohen's kappa = 0.10 and crude agreement = 28.6%", "verdict": "supported", "words": "7 .43 81.0 .10 28.6"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked participant voices with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 8 (Participant voices represented) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Usually matched human consensus; Cohen's kappa = 0.81 and crude agreement = 95.2%", "verdict": "supported", "words": "8 .05 42.9 .81 95.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F21",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised ethical approval with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 9 (Ethical approval) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Limited agreement after chance correction; Cohen's kappa = 0.20 and crude agreement = 85.7%", "verdict": "supported", "words": "9 <.00 81.0 .20 85.7"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F22",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) checked whether conclusions followed from analysis with JBI on 21 healthcare AI reports from Fazakarley et al. vs. human consensus", "verdict": "supported", "words": "On JBI item 10 (Relationship of conclusion to analysis) across 21 qualitative studies, ChatGPT (GPT-5) and human reviewers"},
+        {"detail": "Did not agree beyond chance; Cohen's kappa = 0 and crude agreement = 95.2%", "verdict": "supported", "words": "10 N/A 100 0 95.2"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F23",
+      "details": [
+        {"detail": "ChatGPT 4o appraised 3 healthcare AI reports from Fazakarley et al. with CASP in pretesting", "verdict": "supported", "words": "critically appraise 3 studies via a human reviewer (HS); prompts provided to ChatGPT 4o in June 2025"},
+        {"detail": "Agreed with a human reviewer on most items in pretesting", "verdict": "supported", "words": "observations noted agreement on most CASP items"},
+        {"detail": "Needed full-text attachments because citations alone did not give access", "verdict": "supported", "words": "Articles must be attached for full appraisal; If citations are provided, the full study is not accessed"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F24",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP statement of aims across 21 reports", "verdict": "supported", "words": "Q1: Statement of aims"},
+        {"detail": "More yes ratings (21 vs. 20 yes; 0 vs. 1 no; 0 vs. 0 unclear)", "verdict": "supported", "words": "Q1: Statement of aims 20 (95.2) 1 (4.8) 0 (0) 21 (100) 0 (0) 0 (0)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F25",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP methodology across 21 reports", "verdict": "supported", "words": "Q2: Appropriate methodology"},
+        {"detail": "More yes ratings (19 vs. 16 yes; 0 vs. 2 no; 2 vs. 3 unclear)", "verdict": "supported", "words": "Q2: Appropriate methodology 16 (76.2) 2 (9.5) 3 (14.3) 19 (90.5) 0 (0) 2 (9.5)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F26",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP research design across 21 reports", "verdict": "supported", "words": "Q3: Appropriate research design"},
+        {"detail": "More yes ratings (17 vs. 1 yes; 0 vs. 1 no; 4 vs. 19 unclear)", "verdict": "supported", "words": "Q3: Appropriate research design 1 (4.8) 1 (4.8) 19 (90.5) 17 (81.0) 0 (0) 4 (19.0)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F27",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP recruitment across 21 reports", "verdict": "supported", "words": "Q4: Appropriate recruitment strategy"},
+        {"detail": "Fewer yes ratings (13 vs. 18 yes; 0 vs. 0 no; 8 vs. 3 unclear)", "verdict": "supported", "words": "Q4: Appropriate recruitment strategy 18 (85.7) 0 (0) 3 (14.3) 13 (61.9) 0 (0) 8 (38.1)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F28",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP data collection across 21 reports", "verdict": "supported", "words": "Q5: Appropriate data collection"},
+        {"detail": "More yes ratings (19 vs. 17 yes; 0 vs. 1 no; 2 vs. 3 unclear)", "verdict": "supported", "words": "Q5: Appropriate data collection 17 (81.0) 1 (4.8) 3 (14.3) 19 (90.5) 0 (0) 2 (9.5)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F29",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP researcher-participant ties across 21 reports", "verdict": "supported", "words": "Q6: Researcher-participant relationship"},
+        {"detail": "Fewer no ratings (1 vs. 2 yes; 5 vs. 18 no; 15 vs. 1 unclear)", "verdict": "supported", "words": "Q6: Researcher-participant relationship 2 (9.5) 18 (85.7) 1 (4.8) 1 (4.8) 5 (23.8) 15 (71.4)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F30",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP ethics across 21 reports", "verdict": "supported", "words": "Q7: Ethics"},
+        {"detail": "As many yes ratings and no 'no' ratings (17 vs. 17 yes; 0 vs. 3 no; 4 vs. 1 unclear)", "verdict": "supported", "words": "Q7: Ethics 17 (81.0) 3 (14.3) 1 (4.8) 17 (81.0) 0 (0) 4 (19.0)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F31",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP analysis rigor across 21 reports", "verdict": "supported", "words": "Q8: Rigorous data analysis"},
+        {"detail": "More yes ratings (14 vs. 9 yes; 0 vs. 5 no; 7 vs. 7 unclear)", "verdict": "supported", "words": "Q8: Rigorous data analysis 9 (42.9) 5 (23.8) 7 (33.3) 14 (66.7) 0 (0) 7 (33.3)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F32",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP statements of findings across 21 reports", "verdict": "supported", "words": "Q9: Statement of findings"},
+        {"detail": "Fewer yes ratings (18 vs. 20 yes; 0 vs. 1 no; 3 vs. 0 unclear)", "verdict": "supported", "words": "Q9: Statement of findings 20 (95.2) 1 (4.8) 0 (0) 18 (85.7) 0 (0) 3 (14.3)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F33",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on CASP research value across 21 reports", "verdict": "supported", "words": "Q10: Value of research"},
+        {"detail": "Matched on every report (both: 21 yes; 0 no; 0 unclear)", "verdict": "supported", "words": "Q10: Value of research 21 (100) 0 (0) 0 (0) 21 (100) 0 (0) 0 (0)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F34",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI worldview-method fit across 21 reports", "verdict": "supported", "words": "Q1: Worldview-methodology congruity"},
+        {"detail": "Fewer no ratings (9 vs. 0 yes; 1 vs. 21 no; 11 vs. 0 unclear)", "verdict": "supported", "words": "Q1: Worldview-methodology congruity 0 (0) 21 (100) 0 (0) 9 (42.9) 1 (4.8) 11 (52.4)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F35",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI objective-method fit across 21 reports", "verdict": "supported", "words": "Q2: Objective and method congruity"},
+        {"detail": "More yes ratings (20 vs. 17 yes; 0 vs. 3 no; 1 vs. 1 unclear)", "verdict": "supported", "words": "Q2: Objective and method congruity 17 (81.0) 3 (14.3) 1 (4.8) 20 (95.2) 0 (0) 1 (4.8)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F36",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI design-data collection fit across 21 reports", "verdict": "supported", "words": "Q3: Design and data collection method congruity"},
+        {"detail": "Fewer yes ratings (17 vs. 18 yes; 0 vs. 0 no; 4 vs. 3 unclear)", "verdict": "supported", "words": "Q3: Design and data collection method congruity 18 (85.7) 0 (0) 3 (14.3) 17 (81.0) 0 (0) 4 (19.0)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F37",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI design-analysis fit across 21 reports", "verdict": "supported", "words": "Q4: Design and analysis congruity"},
+        {"detail": "More yes ratings (19 vs. 11 yes; 0 vs. 5 no; 2 vs. 5 unclear)", "verdict": "supported", "words": "Q4: Design and analysis congruity 11 (52.4) 5 (23.8) 5 (23.8) 19 (90.5) 0 (0) 2 (9.5)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F38",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI method-interpretation fit across 21 reports", "verdict": "supported", "words": "Q5: Method and interpretation of results congruity"},
+        {"detail": "More yes ratings (20 vs. 14 yes; 0 vs. 2 no; 1 vs. 5 unclear)", "verdict": "supported", "words": "Q5: Method and interpretation of results congruity 14 (66.7) 2 (9.5) 5 (23.8) 20 (95.2) 0 (0) 1 (4.8)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F39",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI researcher orientation across 21 reports", "verdict": "supported", "words": "Q6: Researcher orientation"},
+        {"detail": "Used unclear more (3 vs. 5 yes; 10 vs. 16 no; 8 vs. 0 unclear)", "verdict": "supported", "words": "Q6: Researcher orientation 5 (23.8) 16 (76.2) 0 (0) 3 (14.3) 10 (47.6) 8 (38.1)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F40",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI researcher influence across 21 reports", "verdict": "supported", "words": "Q7: Influence of researcher on research"},
+        {"detail": "Fewer no ratings (6 vs. 3 yes; 4 vs. 18 no; 11 vs. 0 unclear)", "verdict": "supported", "words": "Q7: Influence of researcher on research 3 (14.3) 18 (85.7) 0 (0) 6 (28.6) 4 (19.0) 11 (52.4)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F41",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI participant voices across 21 reports", "verdict": "supported", "words": "Q8: Participant voices represented"},
+        {"detail": "As many yes ratings (18 vs. 18 yes; 2 vs. 3 no; 1 vs. 0 unclear)", "verdict": "supported", "words": "Q8: Participant voices represented 18 (85.7) 3 (14.3) 0 (0) 18 (85.7) 2 (9.5) 1 (4.8)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F42",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI ethics approval across 21 reports", "verdict": "supported", "words": "Q9: Ethical approval"},
+        {"detail": "More yes ratings (20 vs. 18 yes; 1 vs. 2 no; 0 vs. 1 unclear)", "verdict": "supported", "words": "Q9: Ethical approval 18 (85.7) 2 (9.5) 1 (4.8) 20 (95.2) 1 (4.8) 0 (0)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F43",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) vs. human reviewers on JBI conclusion-analysis fit across 21 reports", "verdict": "supported", "words": "Q10: Relationship of conclusion to analysis"},
+        {"detail": "Fewer yes ratings (20 vs. 21 yes; 0 vs. 0 no; 1 vs. 0 unclear)", "verdict": "supported", "words": "Q10: Relationship of conclusion to analysis 21 (100) 0 (0) 0 (0) 20 (95.2) 0 (0) 1 (4.8)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F44",
+      "details": [
+        {"detail": "ChatGPT (GPT-5) appraised qualitative AI-in-healthcare reports from Fazakarley et al. with full CASP and JBI notes", "verdict": "supported", "words": "Even when provided with the full explanatory notes from the CASP and JBI checklists, ChatGPT (GPT-5)"},
+        {"detail": "Still rated items inconsistently with human reviewers", "verdict": "supported", "words": "remained inconsistent"},
+        {"detail": "Changed few ratings from the baseline prompt", "verdict": "partly", "words": "with only minor changes observed in item-level outputs"}
+      ],
+      "overall": "minor",
+      "fix": "Say 'showed only minor changes in item-level outputs' rather than 'changed few ratings' to match the wording in the extraction."
+    },
+    {
+      "node": "E-F45",
+      "details": [
+        {"detail": "21 qualitative AI-in-healthcare reports from Fazakarley et al.", "verdict": "supported", "words": "The 21 articles included in this pilot study"},
+        {"detail": "Mostly open access (19 open vs. 2 restricted)", "verdict": "supported", "words": "19 open-access articles, and 2 articles with restricted access"},
+        {"detail": "Peaked in 2021 (4 in 2020, 13 in 2021, 4 in 2022)", "verdict": "supported", "words": "2020 4 19.0; 2021 13 61.9; 2022 4 19.0"},
+        {"detail": "Median 28 participants, range 12-475", "verdict": "supported", "words": "median number of participants of 28 (range: 12-475)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F46",
+      "details": [
+        {"detail": "21 qualitative AI-in-healthcare reports from Fazakarley et al.", "verdict": "supported", "words": "Across the 21 included studies"},
+        {"detail": "More studies in UK than any other separately listed country (6 vs. 2 each in Australia, India, Canada, Germany)", "verdict": "supported", "words": "United Kingdom 6 28.6; 2 (9.5%) each in Australia, India, Canada, and Germany"},
+        {"detail": "7 in other locations", "verdict": "supported", "words": "Othera 7 33.3"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F47",
+      "details": [
+        {"detail": "21 qualitative AI-in-healthcare reports from Fazakarley et al.", "verdict": "supported", "words": "Across the 21 included studies"},
+        {"detail": "Thematic analysis most common (9 vs. 4 content, 3 grounded theory, 2 nominal group, 3 other)", "verdict": "supported", "words": "Thematic analysis 9 42.9; content analysis (4, 19.0%), grounded theory analysis (3, 14.3%), nominal group technique (2, 9.5%), and other methods (3, 14.3%)"},
+        {"detail": "Semi-structured interviews most common (11 vs. 6 focus groups and 5 open-ended surveys)", "verdict": "supported", "words": "Semi-structured interviews 11 52.4; Focus groups 6 28.6; Survey (open-ended questions included) 5 23.8"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {"detail": "Can align closely with human reviewers on simpler reporting items in qualitative appraisal", "verdict": "supported", "words": "makes sound decisions when identifying simpler, descriptive components"},
+        {"detail": "Scope stated as 'LLMs' rather than ChatGPT (GPT-5)", "verdict": "partly", "words": "ChatGPT (GPT-5) makes sound decisions"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally note that this is based on ChatGPT (GPT-5) rather than LLMs generally, though the hedged verb 'can' keeps the claim acceptable."
+    },
+    {
+      "node": "C-C2a",
+      "details": [
+        {"detail": "Can diverge sharply from human reviewers on qualitative appraisal items that require interpretation", "verdict": "supported", "words": "performs poorly and inconsistently on interpretive, context-dependent checklist items; reflect challenges with applying nuanced, interpretive judgment"},
+        {"detail": "Scope stated as 'LLMs' rather than ChatGPT (GPT-5)", "verdict": "partly", "words": "ChatGPT (GPT-5) performs poorly and inconsistently"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally note that this finding is from ChatGPT (GPT-5), though 'can' keeps the generalization hedged."
+    },
+    {
+      "node": "C-C2b",
+      "details": [
+        {"detail": "A more detailed checklist prompt does not necessarily resolve appraisal disagreements with humans", "verdict": "supported", "words": "limitations are not solely prompt-dependent; Even when provided with the full explanatory notes from the CASP and JBI checklists, ChatGPT (GPT-5) remained inconsistent"},
+        {"detail": "Scope stated as 'LLM' rather than ChatGPT (GPT-5)", "verdict": "partly", "words": "ChatGPT (GPT-5) remained inconsistent"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally name ChatGPT (GPT-5), though 'does not necessarily' keeps the claim hedged."
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {"detail": "What a qualitative appraisal checklist emphasizes may shape how closely LLMs agree with human reviewers", "verdict": "supported", "words": "Tool-based differences between CASP ... and JBI ... shape AI alignment with human reviewers; These distinctions may help explain why agreement ranged from none to moderate for CASP, but from none to substantial for JBI."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {"detail": "LLMs are not yet reliable enough to replace human reviewers in qualitative quality appraisal", "verdict": "supported", "words": "Generative AI is too inconsistent to replace human quality appraisal in qualitative research; genAI may not be an appropriate standalone replacement for quality appraisal of qualitative research using existing qualitative checklists."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {"detail": "Rapid reviews as a first step for developing and validating LLM-compatible appraisal tools", "verdict": "partly", "words": "Therefore, we recommend exploring the development of validated quality appraisal tools for rapid reviews as a first step that prioritizes AI compatibility."}
+      ],
+      "overall": "minor",
+      "fix": "Preserve the recommendation framing (e.g., 'Rapid reviews are recommended as a starting point for exploring and validating LLM-compatible appraisal tools')."
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "Crude percent agreement does not distinguish observed agreement from agreement expected by chance", "verdict": "supported", "words": "This crude measure reflects the proportion of results that agree between the human reviewer and ChatGPT (GPT-5) but does not account for agreement due to chance."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "Main benchmark evaluated only ChatGPT (GPT-5), limiting generalization to other LLMs", "verdict": "supported", "words": "Only one LLM (ChatGPT, GPT-5) was evaluated in the main analysis; Future research should compare ChatGPT with other large language models to assess performance patterns."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "Authors did not evaluate the quality of the model's written reasons for its ratings", "verdict": "supported", "words": "we did not conduct a qualitative coding of the 1-sentence justifications generated by ChatGPT (GPT-5)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "Small sample from one review of AI in healthcare limits generalization to other topics", "verdict": "supported", "words": "small pilot study drawn from a single review topic (AI in healthcare); Additional testing and evaluation are needed to examine how such tools perform across a wider variety of review topics and contexts."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "Fixed response options on qualitative appraisal checklists may limit how models express context-dependent judgments", "verdict": "supported", "words": "The subjective nature and fixed response options of the CASP and JBI checklists, which were not designed to accommodate genAI, may constrain AI contextual judgment; Current quality appraisal frameworks were not designed to accommodate the application of genAI."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {"detail": "Uploading restricted or unpublished full texts to public AI tools can create privacy and ethics risks", "verdict": "supported", "words": "uploading non-open-access or unpublished full-text studies may compromise privacy and pose ethical risks."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The column header, SciFact training and dev-set evaluation setup, dev-set size of 300 claims, and use of gold rationales.",
+      "reason": "All four quoted rows and their values are visible, and RoBERTa-large's final-column score of 75.7 exceeds 71.7, 69.2, and 62.9."
+    }
+  ]
+}

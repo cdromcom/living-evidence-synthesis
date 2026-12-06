@@ -1,0 +1,25 @@
+{"groups": [
+{"title": "Main corpus", "rows": [
+{"label": "Initial sample", "number": "37,899 submissions", "details": "ICLR and NeurIPS submissions with 102,021 official reviews, 2022 to 2025 (Table 1, p. 4).", "sub": false},
+{"label": "Screened out", "number": "Not reported", "details": "The paper describes no exclusions of submissions or reviews.", "sub": false},
+{"label": "Final sample", "number": "Not reported", "details": "The paper gives only the training and test subsets used for the model (Section 5.1, p. 9).", "sub": false},
+{"label": "Training split", "number": "25,951 papers", "details": "Used to fine-tune the model (Section 5.1, p. 9).", "sub": true},
+{"label": "Held-out evaluation set", "number": "500 papers", "details": "Covers all novelty categories (Section 5.1, p. 9).", "sub": true}
+]},
+{"title": "Unseen venue (MIDL 2026)", "rows": [
+{"label": "Initial sample", "number": "255 submissions", "details": "All publicly available MIDL 2026 submissions, collected through the OpenReview API (Section 5.2, p. 10).", "sub": false},
+{"label": "Screened out", "number": "Not reported", "details": "The paper describes no exclusions.", "sub": false},
+{"label": "Final sample", "number": "255 submissions", "details": "Evaluated with their official reviews; the number of reviews is not reported (Section 5.2, p. 10).", "sub": false}
+]},
+{"title": "Human validation", "rows": [
+{"label": "Initial sample", "number": "500 papers", "details": "A separate set of papers, distinct from the 500 papers used for the embedding check (Section 3.4, p. 5).", "sub": false},
+{"label": "Screened out", "number": "Not reported", "details": "The paper describes no exclusions.", "sub": false},
+{"label": "Final sample", "number": "500 papers", "details": "An expert read the reviews of each paper and gave a novelty score (Section 3.4, p. 5).", "sub": false},
+{"label": "Expert raters", "number": "1 expert", "details": "The paper refers to a single expert (Section 3.4, p. 5).", "sub": true}
+]},
+{"title": "Plagiarism use case", "rows": [
+{"label": "Initial sample", "number": "10 papers", "details": "Randomly selected from papers published in 2023 (Section 5.3, p. 11).", "sub": false},
+{"label": "Screened out", "number": "Not reported", "details": "The paper describes no exclusions.", "sub": false},
+{"label": "Final sample", "number": "10 papers", "details": "Each paper was paraphrased and then assessed by every model (Section 5.3, p. 11).", "sub": false}
+]}
+]}

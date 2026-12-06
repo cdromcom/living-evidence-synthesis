@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The table headers and the Claude-Sonnet-4.5 Standard row, including its Overall (48.4%) and CS* (56.5%) baselines, are outside the crop.",
+      "reason": "The highlighted text supports the reported decline, and the visible Gemini-2.5-Pro and GPT-5 rows show it, but the cropped table prevents verification of the Claude-Sonnet-4.5 baseline values and the column labels."
+    }
+  ]
+}

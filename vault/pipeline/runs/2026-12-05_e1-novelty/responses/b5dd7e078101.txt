@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F2",
+  "numbers": [
+    {
+      "number": "500",
+      "found_in": "span",
+      "where": "Span on p. 9 ('500-paper evaluation set'), Numbers list, and screenshot"
+    },
+    {
+      "number": "0.3012",
+      "found_in": "span",
+      "where": "Span on p. 11 (Table 2, F1 Score), Numbers list, and screenshot"
+    },
+    {
+      "number": "0.60",
+      "found_in": "span",
+      "where": "Span on p. 11 (Table 2, Accuracy), Numbers list, and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison claiming the model beat all baselines and trailed the version with retrieval"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Bespoke Novelty Reviewer without retrieval rated novelty in 500 ICLR and NeurIPS machine learning research reports (F1 score = 0.3012; accuracy = 0.60).",
+  "changes": [
+    {
+      "old": ", beating all baselines but trailing the version with retrieval",
+      "new": "",
+      "reason": "neither baseline results nor retrieval-augmented results appear in the provided material"
+    }
+  ],
+  "note": "Removed the unsupported comparative claim against baselines and the retrieval-augmented version; all numbers match the source."
+}
+```

@@ -1,0 +1,414 @@
+{
+  "nodes": [
+    {
+      "id": "E-F27",
+      "type": "EVD",
+      "source_id": "F27",
+      "tier": "secondary",
+      "statement": "Bespoke Novelty Reviewer rated research reports as not novel or of limited novelty more often than baseline LLMs, which favored moderate or high novelty; its ratings more closely matched the peer-review label distribution.",
+      "quote": "In contrast, the Novelty Reviewer demonstrates greater sensitivity to low-novelty cases (−1 and 0), producing a distribution that closely aligns with the empirical class proportions observed in peer-review annotations.",
+      "page": 10,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18"],
+      "link_reasons": {
+        "E-F1": "The plotted ratings show how Novelty Reviewer's use of low labels compares with peer review.",
+        "E-F2": "The plotted ratings show how Novelty Reviewer's use of low labels compares with peer review.",
+        "E-F3": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F4": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F5": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F6": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F7": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F8": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F9": "The distribution comparison shows that the baseline tends to assign higher novelty ratings.",
+        "E-F10": "The distribution comparison adds context on rating tendencies without identifying the evaluation set.",
+        "E-F11": "The distribution comparison adds context on rating tendencies without identifying the evaluation set.",
+        "E-F12": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set.",
+        "E-F13": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set.",
+        "E-F14": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set.",
+        "E-F15": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set.",
+        "E-F16": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set.",
+        "E-F17": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set.",
+        "E-F18": "The distribution comparison adds context on baseline rating tendencies without identifying the evaluation set."
+      }
+    },
+    {
+      "id": "E-F28",
+      "type": "EVD",
+      "source_id": "F28",
+      "tier": "secondary",
+      "statement": "Llama-3.1-8B-Instruct summarized novelty reviews for 500 ICLR and NeurIPS research reports, preserving reviewer content against the closest original review sentences (mean cosine similarity: 0.78; entailment–contradiction score: 0.79).",
+      "quote": "The mean cosine similarity of these matches is 0.78. An entailment–contradiction (E–C) score from a natural language inference model reaches 0.79.",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18"],
+      "link_reasons": {
+        "E-F1": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F2": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F3": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F4": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F5": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F6": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F7": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F8": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F9": "The sentence comparison checks how well the reference-building process preserves reviewer comments.",
+        "E-F10": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F11": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F12": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F13": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F14": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F15": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F16": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F17": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue.",
+        "E-F18": "The dataset check tests whether aggregation preserves reviewer comments, not whether it does so at the unseen venue."
+      }
+    },
+    {
+      "id": "E-F29",
+      "type": "EVD",
+      "source_id": "F29",
+      "tier": "secondary",
+      "statement": "Llama-3.1-8B-Instruct aggregated official reviews of 500 ICLR and NeurIPS research reports into reference novelty ratings that matched a human expert reading the same reviews (exact agreement: 83%).",
+      "quote": "The expert’s score matched the LLM-assigned score in 83% of cases.",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18"],
+      "link_reasons": {
+        "E-F1": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F2": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F3": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F4": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F5": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F6": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F7": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F8": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F9": "An expert reading the same reviews provides a check on the model-aggregated reference ratings.",
+        "E-F10": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F11": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F12": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F13": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F14": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F15": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F16": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F17": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue.",
+        "E-F18": "The expert check tests the rating aggregation method on the source dataset, not at the unseen venue."
+      }
+    },
+    {
+      "id": "E-F30",
+      "type": "EVD",
+      "source_id": "F30",
+      "tier": "secondary",
+      "statement": "Peer reviewers who provided the novelty reference ratings for 37,899 ICLR and NeurIPS research reports agreed outright more often than they split or formed a majority (18,727 unanimous; 12,477 majority; 6,695 tied).",
+      "quote": "1. Consensus (18,727 papers): all reviewers agree on novelty.",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9"],
+      "link_reasons": {
+        "E-F1": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F2": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F3": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F4": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F5": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F6": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F7": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F8": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty.",
+        "E-F9": "Reviewer agreement shows how often the reference ratings reflect a shared view of novelty."
+      }
+    },
+    {
+      "id": "E-F31",
+      "type": "EVD",
+      "source_id": "F31",
+      "tier": "tertiary",
+      "statement": "The Novelty Reviewer Dataset contained 37,899 submissions and 102,021 official reviews from ICLR and NeurIPS in 2022-2025, with more submissions from ICLR (22,969 vs. 14,930) and more in 2025 than in 2022 (15,934 vs. 4,963).",
+      "quote": "It covers 37,899 submissions and 102,021 official reviews from ICLR and NeurIPS, 2022–2025.",
+      "page": 4,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F32",
+      "type": "EVD",
+      "source_id": "F32",
+      "tier": "tertiary",
+      "statement": "Among 37,899 ICLR and NeurIPS research reports, two reviews per report were more common than any other count (6,778 with one; 10,294 with two; 9,986 with three; 9,563 with four; 1,229 with five; 43 with six; 6 with seven).",
+      "quote": "Fig. 1. Distribution of the number of reviews per paper in the dataset.",
+      "page": 5,
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can LLMs evaluate the novelty of research reports?",
+      "original_wording": "Furthermore, we analyze different LLMs’ abilities to assess originality and detect potential conceptual plagiarism."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can LLMs detect conceptual plagiarism in research reports?",
+      "original_wording": "Furthermore, we analyze different LLMs’ abilities to assess originality and detect potential conceptual plagiarism."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How well can LLMs evaluate the novelty of research reports?",
+      "original_wording": "This paper addresses these challenges by introducing a reviewer-oriented framework for originality assessment, designed to generate human-like evaluative commentary that is explicitly grounded in systematic comparisons to relevant prior work."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Novelty Reviewer assigns novelty ratings in proportions close to those of peer reviewers.",
+      "quote": "produces calibrated, interpretable assessments",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F27"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses how closely the model's rating distribution matches peer reviewers' judgments.",
+        "Q-Q3": "The claim describes how the reviewer-oriented system aligns with peer reviewers' rating patterns.",
+        "E-F27": "The plotted rating distribution tracks the proportions in the peer-review annotations."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Novelty Reviewer produces novelty assessments that readers can interpret.",
+      "quote": "produces calibrated, interpretable assessments",
+      "answers_QUE": ["Q-Q3"],
+      "supports": [],
+      "link_reasons": {
+        "Q-Q3": "Interpretability addresses the aim of producing useful evaluative commentary on novelty."
+      }
+    },
+    {
+      "id": "C-C1c",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Novelty Reviewer outperforms baseline models at assessing the novelty of research reports.",
+      "quote": "outperforms strong baselines",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2", "E-F10", "E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The claim summarizes how the system's novelty assessments compare with those of other models.",
+        "Q-Q3": "The claim describes the reviewer-oriented system's performance against competing models.",
+        "E-F1": "This result contributes benchmark evidence for the system's advantage over the baselines.",
+        "E-F2": "This result contributes benchmark evidence for the system's advantage over the baselines.",
+        "E-F10": "This result contributes evidence of the system's advantage at the unseen venue.",
+        "E-F11": "This result contributes evidence of the system's advantage at the unseen venue."
+      }
+    },
+    {
+      "id": "C-C1d",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Novelty Reviewer detects conceptual plagiarism in research reports.",
+      "quote": "detects conceptual plagiarism",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F19"],
+      "link_reasons": {
+        "Q-Q2": "The claim directly addresses whether the model detects conceptual plagiarism.",
+        "E-F19": "This finding reports the model's performance on the conceptual plagiarism task."
+      }
+    },
+    {
+      "id": "C-C1e",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Novelty Reviewer assesses novelty at a venue it does not see during training.",
+      "quote": "generalizes to an unseen venue",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F10", "E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses whether the model can assess novelty outside its training venues.",
+        "Q-Q3": "The claim describes how the reviewer-oriented system transfers to another venue.",
+        "E-F10": "This finding tests novelty assessment on submissions from a venue absent from training.",
+        "E-F11": "This finding tests novelty assessment on submissions from a venue absent from training."
+      }
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Novelty Reviewer outperforms baseline models at novelty assessment with or without retrieval.",
+      "quote": "The proposed Novelty Reviewer achieves the strongest performance across all evaluation dimensions in both configurations",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9"],
+      "link_reasons": {
+        "Q-Q1": "The claim summarizes how the model ranks against alternatives on novelty assessment.",
+        "Q-Q3": "The claim compares both versions of the reviewer-oriented system with competing models.",
+        "E-F1": "This finding gives a benchmark result for one version of Novelty Reviewer.",
+        "E-F2": "This finding gives a benchmark result for the other version of Novelty Reviewer.",
+        "E-F3": "This baseline result provides a comparison for the system's benchmark performance.",
+        "E-F4": "This baseline result provides a comparison for the system's benchmark performance.",
+        "E-F5": "This baseline result provides a comparison for the system's benchmark performance.",
+        "E-F6": "This baseline result provides a comparison for the system's benchmark performance.",
+        "E-F7": "This baseline result provides a comparison for the system's benchmark performance.",
+        "E-F8": "This baseline result provides a comparison for the system's benchmark performance.",
+        "E-F9": "This baseline result provides a comparison for the system's benchmark performance."
+      }
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Novelty Reviewer assesses novelty better when it retrieves relevant prior work.",
+      "quote": "with the full retrieval-augmented variant yielding the best overall results.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies which version performs better at assessing novelty.",
+        "Q-Q3": "The claim addresses whether using prior work improves the system's novelty assessments.",
+        "E-F1": "This finding contributes the benchmark result for the comparison between versions.",
+        "E-F2": "This finding contributes the benchmark result for the comparison between versions."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Novelty Reviewer outperforms baseline models at novelty assessment at an unseen medical imaging venue.",
+      "quote": "Across all evaluation dimensions, the Novelty Reviewer consistently outperforms all baselines, despite never having been trained on this venue’s data.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18"],
+      "link_reasons": {
+        "Q-Q1": "The claim compares novelty assessment performance outside the model's training venues.",
+        "Q-Q3": "The claim shows how the reviewer-oriented system compares with alternatives at an unseen venue.",
+        "E-F10": "This finding gives a Novelty Reviewer result at the unseen venue.",
+        "E-F11": "This finding gives a Novelty Reviewer result at the unseen venue.",
+        "E-F12": "This finding gives a baseline result at the unseen venue.",
+        "E-F13": "This finding gives a baseline result at the unseen venue.",
+        "E-F14": "This finding gives a baseline result at the unseen venue.",
+        "E-F15": "This finding gives a baseline result at the unseen venue.",
+        "E-F16": "This finding gives a baseline result at the unseen venue.",
+        "E-F17": "This finding gives a baseline result at the unseen venue.",
+        "E-F18": "This finding gives a baseline result at the unseen venue."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Baseline LLMs tend to overrate novelty compared with peer reviewers.",
+      "quote": "All baseline models exhibit an obvious bias toward assigning moderate or high novelty scores (1 or 2). This bias indicates a frequent overestimation of originality by current LLMs.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F27"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies the direction in which baseline novelty ratings tend to diverge from peer review.",
+        "Q-Q3": "The claim describes a rating tendency that the reviewer-oriented system is compared against.",
+        "E-F27": "The plotted distributions show that baseline models favor moderate or high ratings."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The retrieval pipeline depends on the coverage and quality of Semantic Scholar.",
+      "quote": "The retrieval pipeline currently depends on the coverage and quality of external scholarly",
+      "applies_to": ["E-F1", "E-F10", "E-F19"],
+      "link_reasons": {
+        "E-F1": "The retrieval-assisted benchmark result depends on the prior work the database makes available.",
+        "E-F10": "At the unseen venue, retrieval still depends on the database's coverage and quality.",
+        "E-F19": "The database can limit which source works are available for conceptual plagiarism checks."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Training only on NeurIPS and ICLR data limits the model's suitability for research outside artificial intelligence and machine learning.",
+      "quote": "Additionally, our data comes from NeurIPS and ICLR. This makes the model more suitable for AI and ML research themes.",
+      "applies_to": ["E-F1", "E-F2", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The benchmark result may not transfer to fields outside those represented in training.",
+        "E-F2": "The benchmark result may not transfer to fields outside those represented in training.",
+        "E-F10": "Testing at one unseen venue does not establish transfer beyond machine learning topics.",
+        "E-F11": "Testing at one unseen venue does not establish transfer beyond machine learning topics."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The reference labels capture peer reviewers' opinions rather than objective novelty.",
+      "quote": "The dataset inherits the subjectivity of peer review as ECNA labels encode reviewer opinion, not ground-truth novelty.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18", "E-F28", "E-F29", "E-F30"],
+      "link_reasons": {
+        "E-F1": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F2": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F3": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F4": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F5": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F6": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F7": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F8": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F9": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F10": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F11": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F12": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F13": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F14": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F15": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F16": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F17": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F18": "Performance against the reference ratings measures alignment with reviewer opinion, not objective novelty.",
+        "E-F28": "Preserving the content of review sentences does not establish that their judgments are objectively correct.",
+        "E-F29": "The expert and the model both rated novelty from reviewer opinions rather than independent ground truth.",
+        "E-F30": "Even unanimous reviewer agreement does not establish objective novelty."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The dataset covers only English-language machine learning venues.",
+      "quote": "Finally, the dataset covers only English-language machine learning venues.",
+      "applies_to": ["E-F1", "E-F2", "E-F31"],
+      "link_reasons": {
+        "E-F1": "The result does not establish performance for other languages or fields.",
+        "E-F2": "The result does not establish performance for other languages or fields.",
+        "E-F31": "The corpus is large but represents only English-language machine learning venues."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The skew toward moderate novelty makes it harder to distinguish the novelty categories.",
+      "quote": "We note that absolute F1 scores remain moderate because of the difficulty of the underlying 4-class task under a label distribution skewed toward moderate novelty.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15", "E-F16", "E-F17", "E-F18"],
+      "link_reasons": {
+        "E-F1": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F2": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F3": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F4": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F5": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F6": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F7": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F8": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F9": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F10": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F11": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F12": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F13": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F14": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F15": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F16": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F17": "The label imbalance helps explain why absolute classification performance remains modest.",
+        "E-F18": "The label imbalance helps explain why absolute classification performance remains modest."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C1b",
+      "link": "Q-Q1",
+      "reason": "Interpretability alone does not establish how well the model judges novelty."
+    }
+  ]
+}

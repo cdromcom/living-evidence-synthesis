@@ -1,0 +1,72 @@
+run 2026-12-05_o1b-m3: 2 paper(s), mode batch, cap $16.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Abdalla-et-al-2023-A-Benchmark: 70 supports, 19 refutes; unlinked EVDs proposed: {'E-F17': {'clm': None, 'stance': '', 'why': 'No claim covers which features tell human from machine text.'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'No claim covers which cues the models use for authorship.'}, 'E-F19': {'clm': None, 'stance': '', 'why': 'No claim covers abstract features like grammar and cohesion.'}, 'E-F20': {'clm': 'C-C3a', 'stance': 'supports', 'why': 'Zero-shot ChatGPT prompting scores poorly, below tuned models.'}, 'E-F21': {'clm': 'C-C3a', 'stance': 'refutes', 'why': 'Unknown answers scored wrong make the low accuracy partly artificial.'}, 'E-F22': {'clm': 'C-C3a', 'stance': 'supports', 'why': 'Zero-shot prompting does badly on generated reports.'}, 'E-F23': {'clm': 'C-C3a', 'stance': 'supports', 'why': 'Few-shot prompting still fails on most generated sets.'}, 'E-F24': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Good on the test set, near zero on GPT-3 reports.'}, 'E-F25': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'GPT-3 examples raise accuracy on co-created reports.'}, 'E-F26': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Without ChatGPT examples, co-created accuracy is lowest.'}, 'E-F27': {'clm': 'C-C1', 'stance': 'supports', 'why': 'High on the test set, very low on GPT-3 reports.'}, 'E-F28': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'GPT-3 training examples improve GPT-3 and co-created accuracy.'}, 'E-F29': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Dropping ChatGPT examples leaves co-created accuracy near zero.'}, 'E-F30': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Good on the test set, weak on GPT-3 reports.'}, 'E-F31': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'GPT-3 examples raise co-created and GPT-3 accuracy.'}, 'E-F32': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Without ChatGPT examples, co-created accuracy drops.'}, 'E-F33': {'clm': 'C-C1', 'stance': 'supports', 'why': 'High on the test set, drops sharply on GPT-3 reports.'}, 'E-F34': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'GPT-3 examples lift co-created and GPT-3 accuracy.'}, 'E-F35': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Without ChatGPT examples, co-created accuracy is very low.'}, 'E-F36': {'clm': None, 'stance': '', 'why': 'Feature-grouping method detail; no claim covers it.'}, 'E-F38': {'clm': None, 'stance': '', 'why': 'Dataset size description; no claim covers it.'}, 'E-F39': {'clm': None, 'stance': '', 'why': 'No claim covers readability of the generated reports.'}, 'E-F40': {'clm': None, 'stance': '', 'why': 'Section lengths of generated reports; no claim covers it.'}}
+Wahle-et-al-2022-How-Large-Lan: 26 supports, 7 refutes; unlinked EVDs proposed: {'E-F2': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Machine paraphrases resemble human ones, so they look convincing'}, 'E-F3': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Control baseline humans catch, contrasting with failure on GPT-3'}, 'E-F4': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Human accuracy drops as models get stronger'}, 'E-F5': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Human accuracy drops as models get stronger'}, 'E-F8': {'clm': 'C-C1', 'stance': 'refutes', 'why': 'Originals rated above machine paraphrases, a limit on convincingness'}, 'E-F9': {'clm': None, 'stance': '', 'why': 'SpinnerChief is not a language model; no claim covers it'}, 'E-F10': {'clm': 'C-C1', 'stance': 'supports', 'why': 'BERT paraphrases rated fairly coherent by humans'}, 'E-F12': {'clm': None, 'stance': '', 'why': 'Human detection of SpinnerChief by source; no claim covers it'}, 'E-F14': {'clm': None, 'stance': '', 'why': 'Word2vec detector on SpinnerChief; no claim covers it'}, 'E-F15': {'clm': None, 'stance': '', 'why': 'Fine-tuned BERT on SpinnerChief by source; no matching claim'}, 'E-F16': {'clm': None, 'stance': '', 'why': 'RoBERTa on SpinnerChief by source; no matching claim'}, 'E-F17': {'clm': None, 'stance': '', 'why': 'Detector comparison on SpinnerChief; no matching claim'}, 'E-F18': {'clm': 'C-C5', 'stance': 'supports', 'why': 'T5 detects well, at least matching humans on SpinnerChief'}, 'E-F19': {'clm': 'C-C5', 'stance': 'supports', 'why': 'GPT-3 detects well, at least matching humans on SpinnerChief'}, 'E-F20': {'clm': None, 'stance': '', 'why': 'Human detection of BERT text by source; no claim covers it'}, 'E-F22': {'clm': None, 'stance': '', 'why': 'Word2vec classifier on BERT text; no matching claim'}, 'E-F23': {'clm': None, 'stance': '', 'why': 'BERT detecting BERT versus SpinnerChief; no matching claim'}, 'E-F24': {'clm': None, 'stance': '', 'why': 'RoBERTa on BERT text by source; no matching claim'}, 'E-F25': {'clm': None, 'stance': '', 'why': 'Longformer on BERT versus SpinnerChief text; no matching claim'}, 'E-F26': {'clm': 'C-C5', 'stance': 'supports', 'why': 'T5 detects BERT paraphrases better than humans'}, 'E-F27': {'clm': 'C-C5', 'stance': 'supports', 'why': 'GPT-3 beats all detectors and humans on BERT paraphrases'}, 'E-F36': {'clm': None, 'stance': '', 'why': 'Chance baseline for setup; no claim covers it'}, 'E-F37': {'clm': None, 'stance': '', 'why': 'Data quality filtering; no claim covers it'}, 'E-F38': {'clm': None, 'stance': '', 'why': 'Rating time detail; no claim covers it'}, 'E-F39': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Consistent human judgments make the human detection finding credible'}, 'E-F40': {'clm': None, 'stance': '', 'why': 'Rater agreement on quality; no claim covers it'}, 'E-F41': {'clm': None, 'stance': '', 'why': 'Agreement across education groups; no claim covers it'}, 'E-F42': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Models produced a large paraphrase dataset, showing ease of automation'}, 'E-F43': {'clm': None, 'stance': '', 'why': 'Rater demographics; no claim covers it'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 10:57:49, ended 10:57:49, 0 s; {'Abdalla-': (16, 7), 'Wahle-et': (12, 17)}
+37 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/link_review.tsv
+27 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/content_verification.html
+stage qs: 8 request(s), batch; worst case $2.41; spent so far $3.46 of $16.00
+stage qs: gemini-4-neon split into 2 batches (size limit)
+fetch_batch: ReadError, retry 1
+stage qs: done, actual $1.507 (worst case $2.41); total spent $4.96 of $16.00
+stage qs_adjudicate: 2 request(s), batch; worst case $0.23; spent so far $4.96 of $16.00
+stage qs_adjudicate: done, actual $0.109 (worst case $0.23); total spent $5.07 of $16.00
+quality signals: {'Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin': {'signals': 58, 'disagreed': 5, 'no_majority': 0}, 'Wahle-et-al-2022-How-Large-Language-Models-are-T': {'signals': 58, 'disagreed': 11, 'no_majority': 0}}
+stage verify_sonnet: 232 request(s), standard; worst case $10.31; spent so far $5.07 of $16.00
+stage verify_sonnet: done, actual $1.343 (worst case $10.31); total spent $6.41 of $16.00
+verify: 869 items; {'CLM fail': 4, 'CLM pass': 15, 'CLM split': 3, 'CVT fail': 7, 'CVT pass': 20, 'CVT split': 1, 'PIRDOT fail': 122, 'PIRDOT pass': 358, 'PIRDOT split': 24, 'QUALITY fail': 46, 'QUALITY pass': 126, 'QUALITY split': 18, 'QUE fail': 1, 'QUE pass': 22, 'QUE split': 1, 'QUOTE pass': 101}
+verify_images: 240 of 349 screenshots scored by Liquid d1.2-ultra
+Abdalla-et-al-2023-A-Ben: 87 checks in 56 s; 90 network requests (101 from cache); paper found by doi; DOI 10.3390/info14100522
+Wahle-et-al-2022-How-Lar: 68 checks in 92 s; 110 network requests (74 from cache); paper found by doi; DOI 10.18653/v1/2022.emnlp-main.62
+Abdalla-et-al-2023-A-Ben: 62 signals exported for abdallaBenchmarkDatasetDistinguish2023
+Wahle-et-al-2022-How-Lar: 62 signals exported for wahleHowLargeLanguage2022
+quality signals workbook: saved /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/qs_gsheet/LIVES - Appraisals - 2026-12-05 - Batch 04 - Quality appraisal, TRIPOD-LLM and Quality signals (Pangram included) (o1b m3).xlsx. Next (Claude): create the Drive folders, upload the screenshot shards (drive_upload_plan.py, run id 2026-12-05_o1b-m3-qs), rebuild with --link-map, upload the sheet to 03 - AI-assisted Appraisals/date/batch.
+run finished: status awaiting_spot_check_a; spent $6.41 of $16.00
+# Timing report for 2026-12-05_o1b-m3
+
+2 paper(s). Minutes unless stated.
+
+## Extract and rate (pipeline stages, whole batch)
+
+| Stage | Mode | Minutes | Papers in the stage | Share per paper |
+| --- | --- | --- | --- | --- |
+| picost | batch | 22.9 | 2 | 11.4 |
+| quote_check | standard | 0.9 | 2 | 0.4 |
+| recheck | batch | 8.0 | 2 | 4.0 |
+| adjudicate | batch | 2.0 | 2 | 1.0 |
+| checks_vision | standard | 0.7 | 2 | 0.3 |
+| checks_opus | standard | 0.7 | 2 | 0.3 |
+| draft_r0 | batch | 7.9 | 2 | 4.0 |
+| draft_check | batch | 4.5 | 2 | 2.2 |
+| draft_rework | standard | 0.5 | 2 | 0.2 |
+| question_tier | batch | 1.0 | 2 | 0.5 |
+| link_reasons | batch | 2.0 | 2 | 1.0 |
+| qs | two raters and an adjudicator | 9.2 | 2 | 4.6 |
+| qs_adjudicate | batch | 4.7 | 2 | 2.4 |
+| verify_sonnet | standard | 2.2 | 2 | 1.1 |
+| **Total of stage times** |  | **67.2** |  | **33.6** |
+
+A batch stage covers all its papers at once, so the share per paper is the stage time divided by the papers in that stage. A stage log that was merged from a resumed run lists stages of several sessions.
+
+## Publish (SRC page, review sheet, screenshots)
+
+### Per paper
+
+| Paper | Step | Started (UTC) | Minutes |
+| --- | --- | --- | --- |
+| (none recorded) |  |  |  |
+
+### Per batch (the whole run)
+
+| Step | Minutes |
+| --- | --- |
+| (none recorded) |  |
+
+Publish total (SRC batch, sheet and screenshot steps, whole run): 0.0 minutes. Per-paper rows for src_write and src_judge show the same shared wait for every paper in the batch, so they are not added up.
+

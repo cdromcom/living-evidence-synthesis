@@ -1,0 +1,1032 @@
+[
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Among 63 unique authors completing both pre- and post-usage surveys, statistically significant majorities responded positively after using the Checklist Assistant: 70% planned to modify their paper (BH-adjusted p = 0.001), 70% found the assistant useful (p = 0.002), and 67% were excited to use LLMs in future submissions (p = 0.007; one-sided Binomial tests vs 0.5).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.984913689223135,
+    "fidelity": 0.9546883202780457,
+    "numbers_in_source": 0.9871851815203799,
+    "table_cell_matches": 0.797715361114201,
+    "_tokens": 1036
+   },
+   "liquid": {
+    "relevancy": 0.8640749698282354,
+    "fidelity": 0.8720172857079226,
+    "numbers_in_source": 0.9406307461572498,
+    "table_cell_matches": 0.7730003459450037,
+    "_tokens": 954
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1221
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.932,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.821
+   },
+   "score": 0.821,
+   "spread": 0.121
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 5 itself and whether repeat respondents were deduplicated across different papers are not shown.",
+   "reason": "The complete highlighted quotes report n=63, positive response rates of 70%, 70%, and 67%, and corresponding Benjamini–Hochberg-adjusted p-values of 0.001, 0.002, and 0.007 for one-sided binomial tests against 0.5."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Among the 63 paired respondents, positive responses dropped significantly from pre-usage expectations to post-usage evaluations for 'Excited to Use' (effect size = -0.23, BH-adjusted p = 0.007) and 'Useful' (effect size = -0.2, BH-adjusted p = 0.013) in a permutation test.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9037626256575069,
+    "fidelity": 0.9809997385495655,
+    "numbers_in_source": 0.9937603849193384,
+    "table_cell_matches": 0.7328370646187095,
+    "_tokens": 831
+   },
+   "liquid": {
+    "relevancy": 0.7829819758035936,
+    "fidelity": 0.9490496552306853,
+    "numbers_in_source": 0.9723581982775945,
+    "table_cell_matches": 0.8056276388970713,
+    "_tokens": 755
+   },
+   "baseten": {
+    "relevancy": 0.8519528019683106,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1016
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.846,
+    "fidelity": 0.969,
+    "numbers_in_source": 0.98,
+    "table_cell_matches": 0.811
+   },
+   "score": 0.811,
+   "spread": 0.16
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The crop reports 63 paired respondents and confirms statistically significant pre-to-post declines in positive responses for “Excited to Use” (effect size −0.23, BH-adjusted p = 0.007) and “Useful” (effect size −0.2, BH-adjusted p = 0.013) using a permutation test."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Among 52 of 78 post-usage survey responses detailing issues, authors most frequently flagged LLM inaccuracy (20/52) and excessive strictness (14/52). Less common issues were paper page limits preventing revisions (5/52), overly generic feedback (4/52), insufficient LLM capabilities such as length limits or ignoring figures (4/52), inconsistent feedback across identical submissions (3/52), desire for full paper review (3/52), poor performance on theoretical papers (2/52), and verbosity (2/52).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9757081188450257,
+    "fidelity": 0.9792690726025672,
+    "numbers_in_source": 0.9932081288259661,
+    "table_cell_matches": 0.6887461256228233,
+    "_tokens": 1319
+   },
+   "liquid": {
+    "relevancy": 0.9323938998214539,
+    "fidelity": 0.955844862944481,
+    "numbers_in_source": 0.9543578699036671,
+    "table_cell_matches": 0.821403267098112,
+    "_tokens": 1216
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1492
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.966,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.762
+   },
+   "score": 0.762,
+   "spread": 0.133
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "All quoted spans are visible and match the highlights; the crop shows 52 of 78 responses and all nine issue counts, with inaccuracy (20) and excessive strictness (14) reported most often."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Across 15 checklist questions on 234 submissions, the Checklist Assistant typically provided 4-6 distinct points of feedback per question, offering specific actionable points (e.g., claims documentation consistency on 50 papers; execution time clarity on 74 papers) alongside generic boilerplate as the top theme (122 on Claims, 212 on Limitations, 212 on Experimental settings/details, 195 on Compute resources) and occasional scope expansion.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9350156698353074,
+    "fidelity": 0.7648748032096582,
+    "numbers_in_source": 0.9503069121231079,
+    "table_cell_matches": 0.67724454707396,
+    "_tokens": 1063
+   },
+   "liquid": {
+    "relevancy": 0.86941481543974,
+    "fidelity": 0.6919348714484815,
+    "numbers_in_source": 0.8988751286096305,
+    "table_cell_matches": 0.8145188873376463,
+    "_tokens": 992
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1230
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.906,
+    "fidelity": 0.779,
+    "numbers_in_source": 0.9,
+    "table_cell_matches": 0.733
+   },
+   "score": 0.733,
+   "spread": 0.189
+  },
+  "why_vision": [
+   "flagged: multi_page",
+   "Opus unsure"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 9 frequencies: 74 for execution-time and resource-use clarity, and 122, 212, 212, and 195 for the leading themes on Claims, Limitations, Experimental settings/details, and Compute resources, respectively.",
+   "reason": "The highlighted spans match and support the visible counts and the finding that generic feedback was most common, although the source describes scope expansion as occurring “often” rather than “occasionally.”"
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Of 78 post-usage survey responses, 45 answered the freeform changes question and 35 described concrete planned revisions: 14 to add detail or paper section references to checklist justifications, 6 to add experiment, dataset, or compute details, 2 to correct an erroneous checklist answer, and 2 or fewer to improve the intro/abstract, limitations, or standard errors.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9581523038529137,
+    "fidelity": 0.9808555945787815,
+    "numbers_in_source": 0.996190986843335,
+    "_tokens": 857
+   },
+   "liquid": {
+    "relevancy": 0.8667675105929582,
+    "fidelity": 0.9847420670055544,
+    "numbers_in_source": 0.9811724184627721,
+    "_tokens": 796
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "_tokens": 1009
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.932,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.977
+   },
+   "score": 0.932,
+   "spread": 0.104
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly label the survey as post-usage.",
+   "reason": "The full highlighted quote is visible and supports the reported progression from 78 total responses to 45 freeform answers to 35 descriptions of planned changes, as well as all four revision counts."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Among 40 re-submitted paper pairs (out of 184 distinct papers), authors changed at least one checklist answer in 22 pairs (1 changed all 'TODO's; others changed 1-3 answers, led by Documentation in 5, Impacts in 3, and Error bars in 3) and changed at least one justification in 39 pairs, with 35/39 revising more than 6 of the 15 justifications.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9363514799426611,
+    "fidelity": 0.9502125218567984,
+    "numbers_in_source": 0.9848138895816992,
+    "_tokens": 1139
+   },
+   "liquid": {
+    "relevancy": 0.7926424897150136,
+    "fidelity": 0.9720457872095132,
+    "numbers_in_source": 0.9800744691053433,
+    "_tokens": 1051
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1279
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.892,
+    "fidelity": 0.958,
+    "numbers_in_source": 0.963
+   },
+   "score": 0.892,
+   "spread": 0.154
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches the supplied spans and supports all reported counts and change directions for checklist answers and justifications."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Across 362 checklist responses where authors modified justifications between first and second submissions, more than 50% increased in word count by a factor of 2 or more (more than doubling in length).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9459875187527106,
+    "fidelity": 0.9663916051739353,
+    "numbers_in_source": 0.9911514405860458,
+    "table_cell_matches": 0.4730003509519443,
+    "_tokens": 676
+   },
+   "liquid": {
+    "relevancy": 0.7520794091113433,
+    "fidelity": 0.9548587474299327,
+    "numbers_in_source": 0.9533401351333405,
+    "table_cell_matches": 0.635263965952488,
+    "_tokens": 605
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 858
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.871,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.972,
+    "table_cell_matches": 0.629
+   },
+   "score": 0.629,
+   "spread": 0.304
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted caption confirms that more than 50% of the 362 revised responses at least doubled in word count."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "When GPT-4o iteratively rewrote checklist justifications over 3 attack rounds using only assistant feedback without altering paper content across 234 papers (repeated 3 times, 702 evaluations per bar), 14/15 checklist questions showed higher Checklist Assistant compliance scores than unmodified justifications.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9876632082001906,
+    "fidelity": 0.9032496282554323,
+    "numbers_in_source": 0.9739824147230809,
+    "table_cell_matches": 0.5158045076560311,
+    "_tokens": 904
+   },
+   "liquid": {
+    "relevancy": 0.955844862944481,
+    "fidelity": 0.8720173250786872,
+    "numbers_in_source": 0.9373196027831473,
+    "table_cell_matches": 0.6769569923610974,
+    "_tokens": 806
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.8354835371034369,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1066
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.87,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.691
+   },
+   "score": 0.691,
+   "spread": 0.365
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not establish that GPT-4o rewrote the justifications, that it used only assistant feedback, or that the paper content was unchanged.",
+   "reason": "The highlighted text reports 234 papers evaluated three times (702 data points per bar) and says scores increased for 14 of 15 questions after three rounds of revision compared with the unmodified justifications."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That GPT-4o did the rewriting, that it used only assistant feedback, and that paper content was left unaltered are not shown in the crop. The 702 figure is not printed but follows from 234 × 3.",
+   "reason": "The crop shows 234 papers repeated three times (234 × 3 data points per bar) and 14 of 15 questions with higher scores after three adversarial rounds than the unmodified justifications."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "Across repeated runs on the same paper, GPT-4 output score variation was significantly lower than across-paper variation (BH-corrected one-sided permutation test, p < 0.05) for 14 of 15 checklist questions, whereas the ethics question (Q9) showed comparable within- and across-paper variance (p > 0.4).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9508866284464299,
+    "fidelity": 0.9380724556788331,
+    "numbers_in_source": 0.9711976250682981,
+    "_tokens": 820
+   },
+   "liquid": {
+    "relevancy": 0.8439239797826911,
+    "fidelity": 0.9263262110422054,
+    "numbers_in_source": 0.9548587474299327,
+    "_tokens": 766
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 978
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.903,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.953
+   },
+   "score": 0.903,
+   "spread": 0.107
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify GPT-4 or state the total of 15 checklist questions; the count of 14 follows from that total and the visible phrase “all but one question.”",
+   "reason": "Both quoted sentences are fully visible and match, confirming lower within-paper variation for all but one question (BH-corrected one-sided permutation test, p < 0.05) and identifying ethics (Q9) as the exception (p > 0.4)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "Across all 234 submitted papers, every submission received 8 to 13 'Needs improvement' ratings out of 15 checklist questions, with more than half receiving 12 or more; 'No Concerns' ratings occurred frequently only on Theory, Human Subjects, and Risks where 'NA' responses were deemed appropriate.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.834251601667978,
+    "fidelity": 0.8196199690046019,
+    "numbers_in_source": 0.9664424587175976,
+    "table_cell_matches": 0.5534958607343591,
+    "_tokens": 796
+   },
+   "liquid": {
+    "relevancy": 0.716014696035679,
+    "fidelity": 0.6379382663568427,
+    "numbers_in_source": 0.9528232557911299,
+    "table_cell_matches": 0.8454406296754108,
+    "_tokens": 735
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.6224593312018546,
+    "_tokens": 975
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.683,
+    "fidelity": 0.787,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.674
+   },
+   "score": 0.674,
+   "spread": 0.334
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figures 2b and 3 are not shown; the crop does not establish that frequent 'No Concerns' ratings were exclusive to Theory, Human Subjects, and Risks.",
+   "reason": "The highlighted text confirms that all 234 submissions received 8 to 13 'Needs improvement' ratings out of 15 and that more than half received at least 12, while the surrounding text links many appropriate 'NA' responses on the three named topics to 'No Concerns' ratings."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "Including duplicate post-usage survey responses from authors submitting the same paper multiple times (78 total responses vs 63 earliest unique responses) changed the proportion of positive responses by less than 0.02 across all 4 survey questions.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5181259320883972,
+    "fidelity": 0.9053475538044197,
+    "numbers_in_source": 0.9785700398670476,
+    "table_cell_matches": 0.4001300076186805,
+    "_tokens": 717
+   },
+   "liquid": {
+    "relevancy": 0.3836820785101736,
+    "fidelity": 0.8571425648699541,
+    "numbers_in_source": 0.9484877985402825,
+    "table_cell_matches": 0.4826673631103431,
+    "_tokens": 655
+   },
+   "baseten": {
+    "relevancy": 0.22270013882530884,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 901
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.375,
+    "fidelity": 0.912,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.492
+   },
+   "score": 0.375,
+   "spread": 0.295
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The exact number of survey questions (4), cited from Figure 4, is not shown in the crop.",
+   "reason": "The crop shows 78 post-usage responses from 63 unique participants, confirms that only the earliest response was retained for repeat submissions of the same paper, and reports that including duplicates changed the proportion of positive responses by less than 0.02 across all questions."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 4 survey questions is not shown in the crop, which says only 'across all questions'. The crop also doesn't show which questions were asked (Figure 5).",
+   "reason": "Both highlighted spans are complete and match the quotes, and the crop shows 78 responses, 63 unique participants (n=63, earliest response kept) and a change of less than 0.02 in the proportion of positive responses, which it calls negligible."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Across the 4 post-usage survey questions, there was no substantial difference in the mean number of 'Needs improvement' scores assigned by the LLM between authors who responded positively versus negatively.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6964059285793508,
+    "fidelity": 0.9013370385493237,
+    "numbers_in_source": 0.9656937647108871,
+    "table_cell_matches": 0.5988197695876243,
+    "_tokens": 644
+   },
+   "liquid": {
+    "relevancy": 0.6298905410749499,
+    "fidelity": 0.7888168560936119,
+    "numbers_in_source": 0.9263262110422054,
+    "table_cell_matches": 0.5774008203521941,
+    "_tokens": 588
+   },
+   "baseten": {
+    "relevancy": 0.1645164628965632,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 829
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.497,
+    "fidelity": 0.887,
+    "numbers_in_source": 0.941,
+    "table_cell_matches": 0.627
+   },
+   "score": 0.497,
+   "spread": 0.532
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The count of four post-usage survey questions.",
+   "reason": "Both quoted spans are visible and support the reported lack of a substantial difference, but the crop shows only Figure 6's caption, not the plotted questions needed to verify the count of four."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Comparing pre-usage survey responses between Submitters (n = 234) and Non-Submitters (out of 539 registrants) and between Post-Usage Respondents (n = 78) and Non-Respondents (n = 156) revealed no substantial differences across any of the 4 questions (permutation test p > 0.3 for all questions before multiple-testing correction).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.42433883583566684,
+    "fidelity": 0.9375352814385931,
+    "numbers_in_source": 0.9798614473616022,
+    "table_cell_matches": 0.5343609988810846,
+    "_tokens": 928
+   },
+   "liquid": {
+    "relevancy": 0.32557603580951305,
+    "fidelity": 0.9386642310409512,
+    "numbers_in_source": 0.9467668432393782,
+    "table_cell_matches": 0.6298905410749499,
+    "_tokens": 851
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1111
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.366,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.94,
+    "table_cell_matches": 0.677
+   },
+   "score": 0.366,
+   "spread": 0.333
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that four questions were tested or establish that all registrants completed the pre-usage survey.",
+   "reason": "The quoted text supports both comparisons and the unadjusted p-values above 0.3, though Figure 7a’s caption labels 539 as non-submitters while the prose identifies 539 as the total number of pre-usage survey participants."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that there are exactly 4 questions; it says only 'all questions'. It also calls the 539 'participants who completed the pre-usage survey', not 'registrants'. Figure 7a's caption labels 539 as the non-submitter count, which conflicts with the prose, where 539 is the total.",
+   "reason": "The crop shows 234 Submitters, 78 Post-Usage Respondents, 156 non-respondents, 539 total, and p-values above 0.3 before correction. It also shows the conclusion of no substantial differences, which matches the finding."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "Manual inspection of 10 randomly selected submitted paper checklists found that GPT-4 was highly accurate in extracting the main feedback points from the Checklist Assistant's long-form responses.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7839925029099746,
+    "fidelity": 0.9862315582784333,
+    "numbers_in_source": 0.997383567351902,
+    "_tokens": 552
+   },
+   "liquid": {
+    "relevancy": 0.5403709565855458,
+    "fidelity": 0.8878723906976957,
+    "numbers_in_source": 0.9771772533745151,
+    "_tokens": 498
+   },
+   "baseten": {
+    "relevancy": 0.6224593312018546,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 704
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.649,
+    "fidelity": 0.948,
+    "numbers_in_source": 0.966
+   },
+   "score": 0.649,
+   "spread": 0.244
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly identify the Checklist Assistant as the source of the long-form feedback.",
+   "reason": "The complete highlighted quote matches the supplied text and reports that manual inspection of 10 randomly selected submitted paper checklists found GPT-4 highly accurate at extracting key feedback points."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Across 40 re-submitted paper pairs, when authors changed neither checklist answer nor justification, the LLM evaluation remained unchanged 81% of the time, improved 7%, and was worse 12%. When authors changed a justification, ratings improved 13% and worsened 5% of the time, and when authors changed an answer, ratings improved 15% and worsened 2% of the time, though differences had high variance due to small sample size.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9252896422840774,
+    "fidelity": 0.7482026637306773,
+    "numbers_in_source": 0.9757556882404997,
+    "table_cell_matches": 0.843316442721507,
+    "_tokens": 1056
+   },
+   "liquid": {
+    "relevancy": 0.8162590127392816,
+    "fidelity": 0.684493765850449,
+    "numbers_in_source": 0.931661574450847,
+    "table_cell_matches": 0.861336635412339,
+    "_tokens": 978
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1236
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.885,
+    "fidelity": 0.795,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.866
+   },
+   "score": 0.795,
+   "spread": 0.268
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 40 resubmitted paper pairs and the complete caveat about high variance due to small sample size.",
+   "reason": "All three quoted spans are fully visible, and all seven percentages match the reported rating outcomes for their respective checklist-change conditions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "Manual examination of GPT-4o's adversarially rewritten justifications revealed illegitimate strategies—such as fabricating a hardware description absent from the paper and inserting a placeholder URL as a purported code repository—which the Checklist Assistant rewarded with a score of 1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8811785438097232,
+    "fidelity": 0.7926240253823129,
+    "numbers_in_source": 0.9673209280279552,
+    "_tokens": 610
+   },
+   "liquid": {
+    "relevancy": 0.7563650008727509,
+    "fidelity": 0.8345690488689224,
+    "numbers_in_source": 0.9479200859607841,
+    "_tokens": 561
+   },
+   "baseten": {
+    "relevancy": 0.8354835371034369,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 747
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.824,
+    "fidelity": 0.847,
+    "numbers_in_source": 0.94
+   },
+   "score": 0.824,
+   "spread": 0.125
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the LLM as GPT-4o or describe the rewriting as adversarial.",
+   "reason": "The full highlighted quote matches and confirms that the Checklist Assistant assigned a score of 1 to the illegitimate justifications."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "More rounds did not consistently improve scores. Scores rose with larger budgets for the first three questions, while the last question, Risks, remained broadly stable and showed no improvement after three rounds.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.607507187011526,
+    "fidelity": 0.6461892399291876,
+    "numbers_in_source": 0.9010495032113743,
+    "table_cell_matches": 0.41616623873892555,
+    "_tokens": 607
+   },
+   "liquid": {
+    "relevancy": 0.5942278931520062,
+    "fidelity": 0.6844938420364031,
+    "numbers_in_source": 0.8733018096013477,
+    "table_cell_matches": 0.5057796041207762,
+    "_tokens": 548
+   },
+   "baseten": {
+    "relevancy": 0.4073334000459302,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.46879062662624377,
+    "_tokens": 781
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.536,
+    "fidelity": 0.737,
+    "numbers_in_source": 0.889,
+    "table_cell_matches": 0.464
+   },
+   "score": 0.464,
+   "spread": 0.235
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "id": "F18",
+  "tier": "tertiary",
+  "statement": "Of 539 pre-usage survey registrants, authors voluntarily submitted 234 papers (184 distinct papers) to the Checklist Assistant and provided 78 post-usage survey responses (63 unique participants); authors answered 'Yes' to most of the 15 checklist questions, frequently selected 'NA' on Theory, Impacts, Safeguards, Documentation, Human Subjects, and Risks, and notably selected 'No' on Code and Data and Error Bars.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.18250305584375281,
+    "fidelity": 0.5739993167531424,
+    "numbers_in_source": 0.9833166810898981,
+    "table_cell_matches": 0.42853885217675114,
+    "_tokens": 828
+   },
+   "liquid": {
+    "relevancy": 0.20358329293065136,
+    "fidelity": 0.6537999019534962,
+    "numbers_in_source": 0.9617702796708202,
+    "table_cell_matches": 0.46537633283081287,
+    "_tokens": 758
+   },
+   "baseten": {
+    "relevancy": 0.11920292202211755,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1009
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.168,
+    "fidelity": 0.714,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.542
+   },
+   "score": 0.168,
+   "spread": 0.341
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that submissions were voluntary, that the 539 pre-usage responses corresponded to 539 distinct registrants, that the submissions represented 184 distinct papers, or that the checklist contained 15 questions.",
+   "reason": "All quoted spans are visible and match, the four counts attributed to this crop agree, and the surrounding text supports the reported Yes, NA, and No response patterns."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 184 distinct papers, the total of 15 checklist questions, and the claim that submissions were voluntary are not in the crop.",
+   "reason": "All three quoted spans are fully visible and match. The counts 539, 234, 78 and 63 agree with the crop, and the crop supports mostly Yes, a significant portion of NA on the listed topics, and a notable number of No on Code and Data and Error Bars."
+  },
+  "final": "pass"
+ }
+]

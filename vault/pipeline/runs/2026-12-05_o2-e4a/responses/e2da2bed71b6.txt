@@ -1,0 +1,375 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Full MuSciClaims benchmark: claim–figure pairs from physics, chemistry, and biology.",
+      "I": "Zero-shot vision-language models prompted to return only a decision (D), using a claim, figure, and caption.",
+      "R": "MuSciClaims reference labels: SUPPORT, NEUTRAL, and CONTRADICT.",
+      "D": "Whether the supplied evidence supports, is neutral toward, or contradicts the claim.",
+      "T": "Not reported",
+      "context": "Results; decision-only rows of Table 1 on PDF page 6.",
+      "statement": "InternVL3 led the decision-only setting at 0.70 macro F1, followed by Sonnet at 0.64 and Qwen2.5 at 0.63.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.70","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"InternVL3 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.64","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Sonnet D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.63","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Qwen2.5 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.58","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"DeepSeek D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.51","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"4o D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.45","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Llama-3.2 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.43","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"4o-mini D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.43","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Phi-4 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.43","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Molmo D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.33","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Llava-Next D","column":"OVERALL / F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"InternVL3 achieves best performance when prompted to just give the answer","pdf_page":6}
+      ],
+      "notes": "The Results prose gives Sonnet's reasoning-then-decision score when discussing decision-only results. The extraction uses the Sonnet D row. DeepSeek's overall F1 is transcribed as printed even though it is inconsistent with its displayed class-level F1 scores."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Full MuSciClaims benchmark across physics, chemistry, and biology.",
+      "I": "o3 and o4-mini in the reasoning-then-decision (R→D) setting, using a claim, figure, and caption.",
+      "R": "MuSciClaims reference labels: SUPPORT, NEUTRAL, and CONTRADICT.",
+      "D": "The relationship between the claim and the supplied figure and caption.",
+      "T": "Not reported",
+      "context": "Results; overall columns of Table 1 on PDF page 6.",
+      "statement": "o3 and o4-mini tied for the highest reported overall macro F1 and macro recall, both at 0.72. o4-mini had higher macro precision: 0.75 versus 0.73 for o3.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall macro precision","value":"0.73","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"o3 R→D","column":"OVERALL / P"},
+        {"outcome":"accuracy","measure":"Overall macro recall","value":"0.72","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"o3 R→D","column":"OVERALL / R"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.72","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"o3 R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro precision","value":"0.75","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"o4-mini R→D","column":"OVERALL / P"},
+        {"outcome":"accuracy","measure":"Overall macro recall","value":"0.72","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"o4-mini R→D","column":"OVERALL / R"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.72","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"o4-mini R→D","column":"OVERALL / F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"o3 and o4-mini are the best overall, using their inbuilt reasoning capabilities.","pdf_page":6}
+      ],
+      "notes": "Table 1 does not report decision-only rows for o3 or o4-mini."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Full MuSciClaims benchmark, with chemistry results available separately.",
+      "I": "Decision-only (D) versus reasoning-then-decision (R→D) zero-shot prompts for models evaluated under both conditions.",
+      "R": "MuSciClaims reference labels: SUPPORT, NEUTRAL, and CONTRADICT.",
+      "D": "Whether the figure and caption support, are neutral toward, or contradict the claim.",
+      "T": "Not reported",
+      "context": "Results on PDF pages 6–7; chemistry breakdown in Table 8 on PDF page 18.",
+      "statement": "Reasoning before deciding modestly improved overall macro F1 for 4o-mini, 4o, and Sonnet. Of the open-source models with both results, only Llava-Next improved; the rest declined. On chemistry claims alone, Sonnet improved, while 4o was unchanged at the reported precision.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.47","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"4o-mini R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.55","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"4o R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.66","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Sonnet R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.43","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"4o-mini D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.51","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"4o D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.64","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Sonnet D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.43","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Phi-4 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.34","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Phi-4 R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.33","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Llava-Next D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.38","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Llava-Next R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.45","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Llama-3.2 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.35","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Llama-3.2 R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.43","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Molmo D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.39","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Molmo R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.70","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"InternVL3 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.55","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"InternVL3 R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.63","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Qwen2.5 D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.50","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"Qwen2.5 R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (D)","value":"0.58","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"DeepSeek D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1 (R→D)","value":"0.44","unit":"proportion","pdf_page":6,"table_or_figure":"Table 1","row":"DeepSeek R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1 (D)","value":"0.49","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"4o-mini D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1 (R→D)","value":"0.51","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"4o-mini R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1 (D)","value":"0.57","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"4o D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1 (R→D)","value":"0.57","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"4o R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1 (D)","value":"0.61","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"Sonnet D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1 (R→D)","value":"0.66","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"Sonnet R→D","column":"OVERALL / F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Reasoning before judging helps models slightly.","pdf_page":6},
+        {"text":"for closed-source models and Llava-Next, but the gains are rather small.","pdf_page":6}
+      ],
+      "notes": "Table values take precedence over the prose's approximate gain range. No within-model prompting effect can be estimated for o3 or o4-mini because the D condition is absent. DeepSeek D's printed overall F1 does not match the displayed class-level F1 scores."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "MuSciClaims claim–figure pairs grouped by physics, chemistry, and biology.",
+      "I": "Zero-shot vision-language claim verification under D or R→D prompting; the extracted rows are the leading models by domain.",
+      "R": "MuSciClaims reference labels within each scientific domain.",
+      "D": "Whether the supplied evidence supports, is neutral toward, or contradicts the claim.",
+      "T": "Not reported",
+      "context": "Domain comparison in Results on PDF page 7 and Table 6 on PDF page 16.",
+      "statement": "The highest physics macro F1 was 0.57, tied between o4-mini R→D and InternVL3 D; o3 R→D scored 0.54. The best chemistry result was 0.72 for InternVL3 D, and the best biology result was 0.77 for both o3 and o4-mini R→D.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Physics macro F1","value":"0.57","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"o4-mini R→D","column":"PHYSICS / F"},
+        {"outcome":"accuracy","measure":"Physics macro F1","value":"0.57","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"InternVL3 D","column":"PHYSICS / F"},
+        {"outcome":"accuracy","measure":"Physics macro F1","value":"0.54","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"o3 R→D","column":"PHYSICS / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1","value":"0.72","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"InternVL3 D","column":"CHEMISTRY / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1","value":"0.71","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"o3 R→D","column":"CHEMISTRY / F"},
+        {"outcome":"accuracy","measure":"Chemistry macro F1","value":"0.71","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"o4-mini R→D","column":"CHEMISTRY / F"},
+        {"outcome":"accuracy","measure":"Biology macro F1","value":"0.77","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"o3 R→D","column":"BIOLOGY / F"},
+        {"outcome":"accuracy","measure":"Biology macro F1","value":"0.77","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"o4-mini R→D","column":"BIOLOGY / F"},
+        {"outcome":"accuracy","measure":"Biology macro F1","value":"0.74","unit":"proportion","pdf_page":16,"table_or_figure":"Table 6","row":"InternVL3 D","column":"BIOLOGY / F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Table 6 presents model performance for different domains","pdf_page":7}
+      ],
+      "notes": "The prose says chemistry is best on average, but Table 6 does not report an across-model average by domain. The extracted values are the displayed model-level scores."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "CONTRADICT-labeled MuSciClaims items, separated by physics, chemistry, and biology.",
+      "I": "InternVL3 D, o3 R→D, and o4-mini R→D.",
+      "R": "MuSciClaims reference CONTRADICT labels.",
+      "D": "Detection of claims contradicted by the supplied evidence.",
+      "T": "Not reported",
+      "context": "Appendix E.1; class-level results in Tables 7–9 on PDF pages 17–19.",
+      "statement": "All three models recalled fewer contradictions in physics than in either chemistry or biology. Physics CONTRADICT recall was 0.38 for InternVL3 and 0.34 each for o3 and o4-mini.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Physics CONTRADICT recall","value":"0.38","unit":"proportion","pdf_page":17,"table_or_figure":"Table 7","row":"InternVL3 D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Physics CONTRADICT recall","value":"0.34","unit":"proportion","pdf_page":17,"table_or_figure":"Table 7","row":"o3 R→D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Physics CONTRADICT recall","value":"0.34","unit":"proportion","pdf_page":17,"table_or_figure":"Table 7","row":"o4-mini R→D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Chemistry CONTRADICT recall","value":"0.66","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"InternVL3 D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Chemistry CONTRADICT recall","value":"0.61","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"o3 R→D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Chemistry CONTRADICT recall","value":"0.56","unit":"proportion","pdf_page":18,"table_or_figure":"Table 8","row":"o4-mini R→D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Biology CONTRADICT recall","value":"0.71","unit":"proportion","pdf_page":19,"table_or_figure":"Table 9","row":"InternVL3 D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Biology CONTRADICT recall","value":"0.69","unit":"proportion","pdf_page":19,"table_or_figure":"Table 9","row":"o3 R→D","column":"CONTRADICT / R"},
+        {"outcome":"accuracy","measure":"Biology CONTRADICT recall","value":"0.64","unit":"proportion","pdf_page":19,"table_or_figure":"Table 9","row":"o4-mini R→D","column":"CONTRADICT / R"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"We also present per-label metrics for model performance in each domain","pdf_page":14},
+        {"text":"CONTRADICT","pdf_page":17}
+      ],
+      "notes": "Values are from the CONTRADICT recall column, not the adjacent precision or F1 columns."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Biology subset of MuSciClaims.",
+      "I": "4o-mini, 4o, Sonnet, and InternVL3 prompted either to reason and decide (R→D) or to identify relevant panels before reasoning and deciding (I→R→D).",
+      "R": "MuSciClaims claim verification labels.",
+      "D": "Correct classification of the claim relative to the figure and caption.",
+      "T": "Not reported",
+      "context": "Evidence Localization diagnostic, Table 2 on PDF page 7.",
+      "statement": "Asking models to identify the relevant panels first reduced claim verification F1 for 4o-mini and 4o, and left Sonnet and InternVL3 unchanged at the reported precision.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.46","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"4o-mini R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.40","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"4o-mini I→R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.56","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"4o R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.47","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"4o I→R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.70","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"Sonnet R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.70","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"Sonnet I→R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.58","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"InternVL3 R→D","column":"F"},
+        {"outcome":"accuracy","measure":"Claim verification F1","value":"0.58","unit":"proportion","pdf_page":7,"table_or_figure":"Table 2","row":"InternVL3 I→R→D","column":"F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Model performance on claim verification worsens when also prompted to localize to the relevant panels","pdf_page":7}
+      ],
+      "notes": "The caption describes an overall worsening; the table shows a decline for two models and unchanged F1 for the other two. These are verification scores, not panel identification scores."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Randomly sampled subset of the MuSciClaims biology diagnostic data, described as class-balanced.",
+      "I": "4o-mini, GPT-4o, Sonnet, and InternVL3 given either the correct panel identifiers as text or only the relevant panels as visual input, compared with full-figure reasoning and model-generated localization.",
+      "R": "MuSciClaims reference claim labels and reference panel annotations.",
+      "D": "Claim verification when the location of the relevant visual evidence is supplied.",
+      "T": "Not reported",
+      "context": "Evidence Localization diagnostic, Figure 2 on PDF page 7 and accompanying discussion on PDF pages 7–8.",
+      "statement": "Providing the relevant panels as the visual input improved weighted F1 over full-figure reasoning for all models shown. Textual hints were less consistent: GPT-4o did worse with a textual hint than with full-figure reasoning, and Sonnet did better with a textual hint than with the visual hint.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Localization-hint experiment sample size","value":"101","unit":"data points","pdf_page":7,"table_or_figure":"Not applicable; Section 6 prose accompanying Figure 2","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"Better localization can improve performance.","pdf_page":7},
+        {"text":"(n=101) of class-balanced data points.","pdf_page":7},
+        {"text":"However, when given the relevant panels as a textual hint (TH→R→D), they fare much better.","pdf_page":8}
+      ],
+      "notes": "Exact weighted F1 values: Not reported. Figure 2 gives unlabeled bar heights, so only visible comparisons are extracted. The prose describes a general improvement with textual and then visual hints; the figure shows the model-specific exceptions noted above."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Basic visual questions about scientific figures in the MuSciClaims biology diagnostic subset.",
+      "I": "Short answers from 4o-mini, GPT-4o, Sonnet, and InternVL3.",
+      "R": "Annotated answers scored by exact match.",
+      "D": "Whether the model correctly reads a basic piece of information from the relevant figure.",
+      "T": "Not reported",
+      "context": "Basic Visual Understanding diagnostic, Figure 3 on PDF page 8.",
+      "statement": "Sonnet had the highest exact-match accuracy at 78.65%, followed by InternVL3 at 68.41%, GPT-4o at 54.90%, and 4o-mini at 42.27%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"QA Exact Match accuracy","value":"78.65","unit":"%","pdf_page":8,"table_or_figure":"Figure 3","row":"Sonnet","column":"QA (EM) Accuracy"},
+        {"outcome":"accuracy","measure":"QA Exact Match accuracy","value":"68.41","unit":"%","pdf_page":8,"table_or_figure":"Figure 3","row":"Intern-VL","column":"QA (EM) Accuracy"},
+        {"outcome":"accuracy","measure":"QA Exact Match accuracy","value":"54.90","unit":"%","pdf_page":8,"table_or_figure":"Figure 3","row":"GPT-4o","column":"QA (EM) Accuracy"},
+        {"outcome":"accuracy","measure":"QA Exact Match accuracy","value":"42.27","unit":"%","pdf_page":8,"table_or_figure":"Figure 3","row":"4o-mini","column":"QA (EM) Accuracy"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"QA (EM) Accuracy","pdf_page":8},
+        {"text":"78.65%","pdf_page":8}
+      ],
+      "notes": "The plotted data labels give more precise values than the prose."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Original and perturbed claim pairs in the MuSciClaims biology diagnostic subset.",
+      "I": "Predictions from 4o-mini, 4o, Sonnet, and InternVL under D or R→D prompting.",
+      "R": "Paired supported and refuted claims and their annotated perturbation categories.",
+      "D": "Whether the model's predicted label changes between the supported and perturbed version of a claim.",
+      "T": "Not reported",
+      "context": "Epistemic Sensitivity diagnostic, Table 5 on PDF page 8.",
+      "statement": "InternVL with decision-only prompting had the highest reported sensitivity in every category: 67% for observation changes, 72% for inference changes, 50% for changes to both, and 65% in the None column. All other model–prompt combinations registered 0% when both the observation and inference changed.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"67","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"72","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"50","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"65","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"60","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL R→D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"39","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL R→D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL R→D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"35","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"InternVL R→D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"13","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"13","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"12","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"20","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini R→D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"28","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini R→D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini R→D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"22","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o-mini R→D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"13","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"30","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"23","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"7","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o R→D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"26","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o R→D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o R→D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"27","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"4o R→D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"47","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"50","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"45","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet D","column":"None"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"47","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet R→D","column":"Obs"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"54","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet R→D","column":"Inf"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"0","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet R→D","column":"Both"},
+        {"outcome":"consistency","measure":"Prediction-change sensitivity","value":"52","unit":"%","pdf_page":8,"table_or_figure":"Table 5","row":"Sonnet R→D","column":"None"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"We calculate sensitivity as the percentage of times models change predictions across the supported and refuted version of the same claim.","pdf_page":8}
+      ],
+      "notes": "The task setup on PDF page 5 describes the desired SUPPORT-to-CONTRADICT change. The Results on PDF page 8 define the tabulated measure as prediction change, so these values are not reported as the rate of getting both labels right. None is retained as printed."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "MuSciClaims biology evaluation items; in-context examples were drawn from separate Cell papers.",
+      "I": "Decision-only 4o-mini, GPT-4o, and Sonnet with different numbers of randomly selected in-context examples.",
+      "R": "MuSciClaims reference labels: SUPPORT, NEUTRAL, and CONTRADICT.",
+      "D": "Correct three-class verification of biology claims from the figure and caption.",
+      "T": "Not reported",
+      "context": "Appendix E.2 on PDF pages 14 and 16; Table 11 on PDF page 20.",
+      "statement": "Every tested few-shot setting improved each model's overall macro F1 relative to its zero-shot baseline. A single example gave the best result for 4o-mini and GPT-4o, and tied with five examples for Sonnet.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.42","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"4o-mini, k=0","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.45","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"4o-mini, k=1","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.44","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"4o-mini, k=3","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.43","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"4o-mini, k=5","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.52","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"GPT-4o, k=0","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.60","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"GPT-4o, k=1","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.57","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"GPT-4o, k=3","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.56","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"GPT-4o, k=5","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.68","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"Sonnet, k=0","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.71","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"Sonnet, k=1","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.69","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"Sonnet, k=3","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall macro F1","value":"0.71","unit":"proportion","pdf_page":20,"table_or_figure":"Table 11","row":"Sonnet, k=5","column":"OVERALL / F"}
+      ],
+      "numbers": [
+        {"label":"Pool of claims created for few-shot prompting","value":"45","unit":"claims","pdf_page":14,"table_or_figure":"Not applicable; Appendix E.2 prose","row":"Not applicable","column":"Not applicable"}
+      ],
+      "spans": [
+        {"text":"we create 45 claims from Cell papers","pdf_page":14},
+        {"text":"few-shot examples (k) are selected randomly from these created claims.","pdf_page":16},
+        {"text":"k denotes the number of few-shot examples provided as part of the prompt.","pdf_page":20}
+      ],
+      "notes": "The prose describes diminishing benefits as more examples are added. The table shows that this pattern is not monotonic for Sonnet."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "MuSciClaims biology subset evaluated as a two-class problem.",
+      "I": "4o-mini, 4o, and Sonnet under D, R→D, and I→R→D prompting.",
+      "R": "SUPPORT versus NONSUPPORT, formed by merging the reference NEUTRAL and CONTRADICT classes.",
+      "D": "Whether the supplied evidence supports the claim, without distinguishing contradictory from neutral evidence.",
+      "T": "Not reported",
+      "context": "Appendix E.3 on PDF page 16; Table 10 on PDF page 19.",
+      "statement": "For each model, reasoning before deciding yielded the highest reported two-class overall F1. Sonnet had the best score at 0.71, and prompting for panel identification first reduced F1 for all models relative to R→D.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.47","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"4o-mini D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.51","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"4o-mini R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.37","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"4o-mini I→R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.50","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"4o D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.56","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"4o R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.45","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"4o I→R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.70","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"Sonnet D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.71","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"Sonnet R→D","column":"OVERALL / F"},
+        {"outcome":"accuracy","measure":"Overall F1 (two-class, as reported)","value":"0.68","unit":"proportion","pdf_page":19,"table_or_figure":"Table 10","row":"Sonnet I→R→D","column":"OVERALL / F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"problem by merging CONTRADICT and NEUTRAL classes to NONSUPPORT class.","pdf_page":16},
+        {"text":"as a two class problem.","pdf_page":19}
+      ],
+      "notes": "Table 10 labels the metric OVERALL F, not macro F1. The overall values are not consistently the unweighted mean of the two class F1 scores, so the published values are retained without calling them macro averages."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "MuSciClaims biology claim–figure pairs separated into single-panel and multi-panel figures.",
+      "I": "4o-mini, 4o, and Sonnet evaluated under D, R→D, and I→R→D prompting.",
+      "R": "MuSciClaims reference labels: SUPPORT, NEUTRAL, and CONTRADICT.",
+      "D": "Correct claim verification for single-panel versus multi-panel figures.",
+      "T": "Not reported",
+      "context": "Appendix E.4, discussion on PDF page 17 and Table 12 on PDF page 20.",
+      "statement": "Multi-panel items had higher F1 in all reported model–prompt comparisons except Sonnet with I→R→D, where single-panel F1 was 0.70 and multi-panel F1 was 0.68.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.41","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o-mini D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.47","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o-mini D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.46","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o-mini R→D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.48","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o-mini R→D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.40","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o-mini I→R→D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.41","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o-mini I→R→D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.52","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.53","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.56","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o R→D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.59","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o R→D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.47","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o I→R→D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.50","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"4o I→R→D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.68","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"Sonnet D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.69","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"Sonnet D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.70","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"Sonnet R→D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.72","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"Sonnet R→D","column":"Multi-Panel / F"},
+        {"outcome":"accuracy","measure":"Single-panel F1","value":"0.70","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"Sonnet I→R→D","column":"Single-Panel / F"},
+        {"outcome":"accuracy","measure":"Multi-panel F1","value":"0.68","unit":"proportion","pdf_page":20,"table_or_figure":"Table 12","row":"Sonnet I→R→D","column":"Multi-Panel / F"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"results show models doing better on average for multi-panel setting compared to single-panel setting.","pdf_page":17},
+        {"text":"when broken down by complexity of visual aggregation for claims","pdf_page":20}
+      ],
+      "notes": "Table 12 compares groups of existing figures. It is not the Figure 2 experiment that crops the same figures to show only the relevant panels."
+    }
+  ]
+}

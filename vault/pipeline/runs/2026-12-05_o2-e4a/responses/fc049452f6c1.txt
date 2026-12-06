@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F11",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The confusion matrix counts and percentages, the 250-trial oncology RCT sample, the full input label (title plus full abstract), and the 95% confidence level.",
+      "reason": "The crop shows both quoted spans and matches all four GPT-4o metrics and interval bounds, but it shows only the Figure 1 caption, not the confusion matrix needed to verify the reported counts and percentages."
+    }
+  ]
+}

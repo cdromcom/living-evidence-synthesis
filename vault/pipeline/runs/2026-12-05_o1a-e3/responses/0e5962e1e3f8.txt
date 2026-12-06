@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT 5 located inserted errors in 713 ICML 2025 machine learning paper-error pairs more often than DeepSeek Reasoner v3.1 in the top 10, but rarely ranked the error first (top-10 accuracy: 0.391 vs. 0.352; GPT 5 top-1 accuracy: 0.090).",
+      "quote": "Over the whole benchmark, GPT 5 has the best performance, achieving an identification accuracy of 39.1% at k = 10.",
+      "page": 13
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT 5 ranked above DeepSeek Reasoner v3.1 for locating inserted errors across ranks 1-10 in 713 ICML 2025 machine learning paper-error pairs after excluding same-model tests (adjusted log-odds scores: 2.10 vs. 1.90).",
+      "quote": "GPT 5 2.10 [1.93, 2.29] 1",
+      "page": 15
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT 5 beat DeepSeek Reasoner v3.1 at locating inserted errors in ICML 2025 machine learning reports, on both 448 Gemini 2.5 Pro and 265 GPT 5 insertions (top-10 accuracy: 0.440 vs. 0.393 and 0.309 vs. 0.283, respectively).",
+      "quote": "GPT 5 0.103 0.219 0.339 0.440",
+      "page": 14
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT 5 nearly tied Grok 4 for the top spot but led it in the top 10 when locating inserted errors in 713 ICML 2025 machine learning paper-error pairs (adjusted log-odds: 0.83 vs. 0.82 at top 1; 2.76 vs. 1.98 at top 10).",
+      "quote": "GPT 5 0.83(±0.24) 1.73(±0.17) 2.33(±0.14) 2.76(±0.14)",
+      "page": 15
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT 5 beat DeepSeek Reasoner v3.1 at locating inserted errors in the top 10 but lost in the top 3 on 115 paper-error pairs from 100 computer science research reports outside machine learning (accuracy: 46.3% vs. 27.8%; 17.9% vs. 23.5%).",
+      "quote": "GPT 5 17.9% 46.3%",
+      "page": 36
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "The extraction does not provide this question."},
+    {"node": "E-F1", "link": "Q-Q2", "reason": "The extraction does not provide this question."},
+    {"node": "E-F1", "link": "Q-Q3", "reason": "The extraction does not provide this question."},
+    {"node": "E-F2", "link": "Q-Q1", "reason": "The extraction does not provide this question."},
+    {"node": "E-F2", "link": "Q-Q2", "reason": "The extraction does not provide this question."},
+    {"node": "E-F2", "link": "Q-Q3", "reason": "The extraction does not provide this question."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "The extraction does not provide this question."},
+    {"node": "E-F3", "link": "Q-Q3", "reason": "The extraction does not provide this question."},
+    {"node": "E-F4", "link": "Q-Q2", "reason": "The extraction does not provide this question."},
+    {"node": "E-F4", "link": "Q-Q3", "reason": "The extraction does not provide this question."},
+    {"node": "E-F11", "link": "Q-Q1", "reason": "The extraction does not provide this question."},
+    {"node": "E-F11", "link": "Q-Q3", "reason": "The extraction does not provide this question."}
+  ]
+}

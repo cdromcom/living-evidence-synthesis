@@ -1,0 +1,401 @@
+{
+ "checked_findings": 52,
+ "flagged": [
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "F11",
+   "pages": [
+    7,
+    19
+   ],
+   "numbers": [
+    "2026",
+    "14",
+    "45.8%",
+    "95%",
+    "41.5",
+    "50.0",
+    "4.5",
+    "90.2%",
+    "95%",
+    "87.8",
+    "92.4",
+    "92.9%",
+    "5.5",
+    "55.2%",
+    "81.0%",
+    "27%",
+    "838",
+    "840",
+    "3.29",
+    "2.75",
+    "3.0",
+    "14",
+    "11",
+    "12",
+    "5.5",
+    "8",
+    "12",
+    "6",
+    "12",
+    "5",
+    "13",
+    "14"
+   ],
+   "not_on_cited_pages": [
+    "838"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On the 2026 trials, overall sensitivity across all 14 inserted errors ranged from 45.8% (95% CI 41.5 to 50.0; Haiku 4.5) to 90.2% (95% CI 87.8 to 92.4; GPT-6.1 Sol) and 92.9% (Opus 5.5), with open-wei",
+   "tokens": [
+    "838"
+   ],
+   "found": [
+    null
+   ],
+   "control": [
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F11.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F11_s1_p7.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F11_s2_p7.png"
+   ],
+   "result": [
+    "no screenshot"
+   ]
+  },
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "F15",
+   "pages": [
+    9
+   ],
+   "numbers": [
+    "2026",
+    "5",
+    "5.5",
+    "5",
+    "29",
+    "91%",
+    "11",
+    "80",
+    "100%",
+    "5",
+    "9",
+    "52%",
+    "92",
+    "100%",
+    "8",
+    "24%",
+    "3.8",
+    "100%",
+    "5.5",
+    "69%",
+    "5",
+    "81%",
+    "5",
+    "92%",
+    "5.5",
+    "46",
+    "52%",
+    "5",
+    "26%",
+    "3",
+    "18%"
+   ],
+   "not_on_cited_pages": [
+    "8"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "On the 2026 trials, detection of missing information varied widely: missing sample-size calculation was detected in all or nearly all reviews by Opus 5, Opus 5.5, Fable 5, and GPT-6.1 Sol versus 29 to",
+   "tokens": [
+    "8"
+   ],
+   "found": [
+    0.29108953664325177
+   ],
+   "control": [
+    0.28634168872738497
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F15.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F15_s1_p9.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F15_s2_p9.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "F18",
+   "pages": [
+    10
+   ],
+   "numbers": [
+    "1,557",
+    "1,737",
+    "576",
+    "704",
+    "447",
+    "189",
+    "175",
+    "170",
+    "3"
+   ],
+   "not_on_cited_pages": [
+    "3"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "1,557",
+    "1,737"
+   ],
+   "statement": "Five error types accounted for 1,557 of 1,737 flagged items on unmodified control manuscripts: unsupported conclusions (576 of 704 reviews), missing reasons for non-enrolment (447), Hawthorne effect (",
+   "tokens": [
+    "3"
+   ],
+   "found": [
+    0.22903457138747052
+   ],
+   "control": [
+    0.2269996540549964
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F18.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F18_s1_p10.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F18_s2_p10.png"
+   ],
+   "result": [
+    "too short to check by image"
+   ]
+  },
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "F20",
+   "pages": [
+    10,
+    12
+   ],
+   "numbers": [
+    "12",
+    "10,000",
+    "6,000",
+    "110,000",
+    "0.005",
+    "2.24",
+    "5.5",
+    "0.001",
+    "0.17",
+    "5.5",
+    "3",
+    "11.2",
+    "10.0",
+    "14",
+    "0.03",
+    "12.1",
+    "0.10",
+    "5",
+    "5",
+    "5.5",
+    "12.6",
+    "13.0",
+    "0.79",
+    "2.24"
+   ],
+   "not_on_cited_pages": [
+    "0.17",
+    "0.03",
+    "0.10"
+   ],
+   "old_flag": true,
+   "old_gaps": [
+    "10,000",
+    "110,000",
+    "14",
+    "6,000"
+   ],
+   "statement": "Among 12 models with recorded token counts (reading ~10,000 input tokens and generating 6,000 to 110,000 output tokens), estimated review cost ranged from $0.005 (gpt-oss-120b) to $2.24 (Opus 5.5), an",
+   "tokens": [
+    "0.17",
+    "0.03",
+    "0.10"
+   ],
+   "found": [
+    0.023877042690598288,
+    0.013460589748968662,
+    0.019479018449121244
+   ],
+   "control": [
+    0.025548085783811507,
+    0.06067359815024145,
+    0.005275226353484185
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/crops/F20.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F20_s1_p12.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Brian-et-al-2026-Large-language-models-detect-me/highlights/F20_s2_p12.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+   "id": "F1",
+   "pages": [
+    6,
+    7
+   ],
+   "numbers": [
+    "46",
+    "2025",
+    "8",
+    "41.4%",
+    "40.6%",
+    "51.4%",
+    "36.1%",
+    "35.1%",
+    "33.9%",
+    "32.4%",
+    "31.7%",
+    "27.6%",
+    "23.6%",
+    "18.7%"
+   ],
+   "not_on_cited_pages": [
+    "2025"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "In Fast-mode error detection on 46 NeurIPS 2025 papers corrupted by 8 synthesis models, Gemini-2.5-Pro (41.4%) and GPT-5 (40.6%, with the highest Error Coverage at 51.4%) achieve the highest Macro-F1,",
+   "tokens": [
+    "2025"
+   ],
+   "found": [
+    0.050950327711103506
+   ],
+   "control": [
+    null
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/crops/F1.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro/highlights/F1_merged_p6-7.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+   "id": "F13",
+   "pages": [
+    15,
+    34,
+    35
+   ],
+   "numbers": [
+    "5",
+    "361",
+    "1.68",
+    "1.19",
+    "2.31",
+    "1.67",
+    "181",
+    "2.17",
+    "1.81",
+    "2.68",
+    "4",
+    "1.51",
+    "1.42",
+    "97",
+    "6.59",
+    "3.13",
+    "9.77",
+    "5.58"
+   ],
+   "not_on_cited_pages": [
+    "361",
+    "181"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "Across the three largest error categories, GPT 5 ranks 1st in all three: Errors in Assumption (n=361, β_j=1.68 [1.19, 2.31]; DeepSeek Reasoner v3.1 2nd at 1.67), Errors in Algorithm/Proof (n=181, β_j=",
+   "tokens": [
+    "361",
+    "181"
+   ],
+   "found": [
+    0.010773313768275566,
+    0.3281195321579135
+   ],
+   "control": [
+    0.005460361394273044,
+    0.0063219920550650795
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F13.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/highlights/F13_merged_p34-35.png"
+   ],
+   "result": [
+    "not found: JP check",
+    "not found: JP check"
+   ]
+  },
+  {
+   "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+   "id": "F14",
+   "pages": [
+    7,
+    9
+   ],
+   "numbers": [
+    "623",
+    "2025",
+    "2.5",
+    "4025",
+    "1287",
+    "32%",
+    "448",
+    "72%",
+    "5",
+    "9154",
+    "468",
+    "5%",
+    "265",
+    "43%",
+    "5",
+    "19%",
+    "2.5",
+    "39%"
+   ],
+   "not_on_cited_pages": [
+    "2025"
+   ],
+   "old_flag": false,
+   "old_gaps": [],
+   "statement": "From 623 ICML 2025 papers, Gemini 2.5 Pro generated 4025 errors and retained 1287 (32%) across 448 papers (72%) after filtering and PDF compilation, whereas GPT 5 generated 9154 errors and retained on",
+   "tokens": [
+    "2025"
+   ],
+   "found": [
+    0.023609098745597905
+   ],
+   "control": [
+    0.02084883848151257
+   ],
+   "images": [
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F14.png",
+    "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/highlights/F14_merged_p7-9.png"
+   ],
+   "result": [
+    "not found: JP check"
+   ]
+  }
+ ]
+}

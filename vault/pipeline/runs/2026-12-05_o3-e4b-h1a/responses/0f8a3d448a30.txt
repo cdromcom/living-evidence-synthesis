@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "AutoReporter assessed all revised manuscripts to have 100% PRISMA",
+      "quote_end": "the edits made to address item-specific reporting deficiencies.",
+      "locator": "Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "In consultation with the primary or supervising author of",
+      "quote_end": "the edits made to address item-specific reporting deficiencies.",
+      "locator": "Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "We evaluated two general-purpose (gpt-4o, gpt-4o-mini)",
+      "quote_end": "LLMs via the OpenAI API with default parameters.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "Notably, zero-shot prompting was non-inferior to few-shot for both",
+      "quote_end": "generalist (Figure 1D) or reasoning (Figure 1E) LLMs.",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 3,
+      "quote_start": "We evaluated two general-purpose (gpt-4o, gpt-4o-mini)",
+      "quote_end": "LLMs via the OpenAI API with default parameters.",
+      "locator": "Methods, LLM and Prompt Method Design",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "Table 1. Classification and operative metrics of the zero-shot,",
+      "quote_end": "using the CONSORT Test and SPIRIT Test dataset splits.",
+      "locator": "Results, Table 1",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "BenchReport is a novel benchmark dataset that aggregates 10,710",
+      "quote_end": "(Supplementary Table 1, Supplementary Figure 1).",
+      "locator": "Methods, Datasets",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 11,
+      "quote_start": "A) Diagram of study workflow for initial evaluation of",
+      "quote_end": "the CONSORT Train, Validation, and Test dataset splits.",
+      "locator": "Results, Figure 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "On the CONSORT Validate set (n=20), we evaluated eight",
+      "quote_end": "and reasoning (gpt-o3-mini) LLMs (Supplementary Table 2).",
+      "locator": "Results",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "CONSORT Accuracy 84.630 (81.392 - 87.868)",
+      "quote_end": "90.090 (87.204 - 92.976) N.R.",
+      "locator": "Results, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 5,
+      "quote_start": "AutoReporter achieved over 90% accuracy in 8 of 10",
+      "quote_end": "90.0%, and macro recall of 91.9% (Figure 3).",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Differences between prompt methods and LLMs were compared using",
+      "quote_end": "conducted using Python 3.8.9 and scipy 1.11.3.",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Evaluation of AutoReporter on the CONSORT Validate (n=20) and",
+      "quote_end": "generalizability on hold-out data (Supplementary Figure 3).",
+      "locator": "Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": 4,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "The o3-mini LLM also performed comparably to the o1",
+      "quote_end": "at substantially lower cost (US$0.68 vs. US$5.72).",
+      "locator": "Results",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 15,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Results, Figure 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "In this study aimed to design AutoReporter, an LLM-based",
+      "quote_end": "reporting guidelines, clinical domains, and article types.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 4,
+      "quote_start": "Through iterative testing of prompt engineering and RAG methods",
+      "quote_end": "and zero- or few-shot reporting examples (Figure 1A).",
+      "locator": "Results",
+      "confidence": "high"
+    }
+  ]
+}
+```

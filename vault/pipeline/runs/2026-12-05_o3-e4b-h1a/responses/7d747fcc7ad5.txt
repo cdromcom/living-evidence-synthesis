@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The 300 test claims, the top-k setting of 3 abstracts, and the corpus size of 5,183 abstracts.",
+      "reason": "The highlighted rows match the reported scores, and the text confirms VERISCI’s 28% relative gain on Abstract Label+Rationale, while the Label-Only scores slightly favor Zero-shot FEVER."
+    }
+  ]
+}

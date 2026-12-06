@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 13,
+      "quote_start": "While the corpus is appropriate for identifying text related",
+      "quote_end": "each item was reported as recommended in the guidelines.",
+      "locator": "Strengths and Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "After this iteration, each pair of articles in the",
+      "quote_end": "remaining 70 pairs was annotated by a single annotator.",
+      "locator": "Methods, Data annotation and curation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 13,
+      "quote_start": "Finally, the NLP models were only evaluated on our",
+      "quote_end": "external validation is needed to assess their generalizability.",
+      "locator": "Strengths and Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 10,
+      "quote_start": "We report the evaluation metrics as mean average of",
+      "quote_end": "provide 95% confidence intervals based on bootstrap sampling.",
+      "locator": "Technical Validation, Sentence-level prediction model",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 13,
+      "quote_start": "Code used for training and evaluating the models is",
+      "quote_end": "file containing the parameters used in the experiments.",
+      "locator": "Code Availability",
+      "confidence": "high"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "In addition to applying the baseline PURE model, we",
+      "quote_end": "provide clues to the presence of specific terms.",
+      "locator": "Technical Validation, Term-level prediction model",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "Annotation was performed by four experts (CJV, XY, AWB,",
+      "quote_end": "in assessing RCT protocols and results publications.",
+      "locator": "Methods, Data annotation and curation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "Training, validation, and test sets were selected randomly (70",
+      "quote_end": "10 pairs for validation, and 20 for test).",
+      "locator": "Data Records",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Prepending section headers to inputs and adding relative position",
+      "quote_end": "improvement in recall with some drop in precision.",
+      "locator": "Technical Validation, Term-level prediction model",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 10,
+      "quote_start": "We report the evaluation metrics as mean average of",
+      "quote_end": "provide 95% confidence intervals based on bootstrap sampling.",
+      "locator": "Technical Validation, Sentence-level prediction model, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "At the article and sentence levels, IAA was calculated",
+      "quote_end": "which accommodates binary (article) and multi-label (sentence) cases.",
+      "locator": "Technical Validation, Inter-annotator agreement (IAA), Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Training, validation, and test sets were selected randomly (70",
+      "quote_end": "10 pairs for validation, and 20 for test).",
+      "locator": "Data Records",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "not-justified",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Prepending section headers to inputs and adding relative position",
+      "quote_end": "improvement in recall with some drop in precision.",
+      "locator": "Technical Validation, Term-level prediction model, Table 4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "Our baseline models show reasonable performance, although there",
+      "quote_end": "reasonable performance, although there is room for improvement.",
+      "locator": "Strengths and Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 8,
+      "quote_start": "In this section, we validate the corpus by reporting",
+      "quote_end": "model performance using both established and novel metrics.",
+      "locator": "Technical Validation",
+      "confidence": "high"
+    }
+  ]
+}
+```

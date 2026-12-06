@@ -1,0 +1,75 @@
+run 2026-12-05_o4-h1b: 5 paper(s), mode batch, cap $23.0
+question tiers: every paper of this run has an entry already
+link reasons: every node of this run already has them
+link_stance2: using the saved answers (no new call)
+Jiang-et-al-2024-CONSORT-TM-Te: 35 supports, 8 refutes; unlinked EVDs proposed: {'E-F5': {'clm': 'C-C3', 'stance': 'refutes', 'why': 'Adding position to headers gave mixed results, no clear gain'}, 'E-F6': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Relative position with headers beats baseline, a small gain'}, 'E-F13': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Strong scores for objectives and registration support it'}, 'E-F16': {'clm': 'C-C4a', 'stance': 'supports', 'why': 'BioGPT does no better than classifiers across items'}, 'E-F17': {'clm': 'C-C4b', 'stance': 'refutes', 'why': 'Prompted GPT-4 beat the fine-tuned model on some rare items'}, 'E-F29': {'clm': None, 'stance': '', 'why': 'Dataset description, no claim covers it'}, 'E-F30': {'clm': None, 'stance': '', 'why': 'Example quality is not covered by any claim about gains'}, 'E-F31': {'clm': None, 'stance': '', 'why': 'Error types are not covered by any claim'}, 'E-F32': {'clm': None, 'stance': '', 'why': 'Item confusion pattern is not covered by any claim'}}
+Jiang-et-al-2025-SPIRIT-CONSOR: 40 supports, 2 refutes; unlinked EVDs proposed: {'E-F11': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Rising expert agreement on article labels shows reliable annotation'}, 'E-F12': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Rising agreement on sentence labels shows reliable annotation'}, 'E-F13': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Experts agreed on term spans, more so with overlap matching'}, 'E-F14': {'clm': 'C-C3b', 'stance': 'supports', 'why': 'Sentence-level errors on rare and similar items show room to improve'}, 'E-F16': {'clm': None, 'stance': '', 'why': 'Describes data split and span cap; no claim covers it'}, 'E-F17': {'clm': None, 'stance': '', 'why': 'Describes how trials were sampled; no claim covers it'}, 'E-F19': {'clm': 'C-C1', 'stance': 'supports', 'why': 'Item frequencies show what annotations reveal about reports'}}
+Jiang-et-al-2026-SPIRIT-CONSOR: 38 supports, 2 refutes; unlinked EVDs proposed: {'E-F7': {'clm': 'C-C6', 'stance': 'supports', 'why': 'Performance varies by question type, so reliability needs work'}, 'E-F8': {'clm': 'C-C6', 'stance': 'supports', 'why': 'Uneven scores across guidelines show reliability gaps'}, 'E-F10': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'A model-written prompt still gave reasonable performance'}, 'E-F11': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'One example kept or improved reasonable performance'}, 'E-F12': {'clm': 'C-C2a', 'stance': 'supports', 'why': 'Similar-example one-shot still performed reasonably well'}, 'E-F14': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Expert snippets beat automated ones, so retrieval quality matters'}, 'E-F15': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Best scores came with expert-quality retrieved snippets'}, 'E-F16': {'clm': 'C-C3', 'stance': 'supports', 'why': 'Strong scores again depend on high-quality snippets'}, 'E-F17': {'clm': 'C-C2a', 'stance': 'refutes', 'why': 'More examples hurt, qualifying the claim about worked examples'}, 'E-F19': {'clm': 'C-C6', 'stance': 'supports', 'why': 'Large gap between question groups shows reliability limits'}, 'E-F24': {'clm': 'C-C6', 'stance': 'supports', 'why': 'Struggles with contextual questions show need for more reliability'}, 'E-F25': {'clm': 'C-C2b', 'stance': 'supports', 'why': 'Cheaper Qwen makes smaller open models a practical alternative'}, 'E-F27': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Detail-level coding reveals very uneven reporting by item'}, 'E-F28': {'clm': 'C-C1a', 'stance': 'supports', 'why': 'Shows the detailed question set maps to individual checklist items'}}
+Kataoka-et-al-2025-Large-langu: 21 supports, 4 refutes; unlinked EVDs proposed: {'E-F9': {'clm': None, 'stance': '', 'why': 'Prompt order effect is not covered by any claim'}, 'E-F10': {'clm': None, 'stance': '', 'why': 'Thinking budget effect is not covered by any claim'}, 'E-F11': {'clm': None, 'stance': '', 'why': 'Reasoning effort and output completeness not covered by any claim'}, 'E-F12': {'clm': None, 'stance': '', 'why': 'Processing speed needs a new claim about efficiency'}, 'E-F13': {'clm': None, 'stance': '', 'why': 'API cost needs a new claim about efficiency'}, 'E-F14': {'clm': None, 'stance': '', 'why': 'Processing speed needs a new claim about efficiency'}, 'E-F15': {'clm': None, 'stance': '', 'why': 'API cost needs a new claim about efficiency'}, 'E-F16': {'clm': None, 'stance': '', 'why': 'License effect on performance is not covered by any claim'}, 'E-F17': {'clm': None, 'stance': '', 'why': 'License prevalence in datasets is not covered by any claim'}, 'E-F18': {'clm': None, 'stance': '', 'why': 'Human-rated abstract vs main body adherence fits no claim'}}
+Spiero-et-al-2026-Using-large-: 23 supports, 1 refutes; unlinked EVDs proposed: {'E-F4': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Worse than random shows some LLMs are not reliable enough.'}, 'E-F5': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Worse than random shows some LLMs are not reliable enough.'}, 'E-F8': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Top automatic quote matching shows LLMs can retrieve fitting quotes.'}, 'E-F9': {'clm': 'C-C2', 'stance': 'refutes', 'why': 'Few quotes matched, so this model backs up judgments poorly.'}, 'E-F10': {'clm': 'C-C2', 'stance': 'refutes', 'why': 'Quote matching was uneven and sometimes absent for this model.'}, 'E-F11': {'clm': 'C-C2', 'stance': 'refutes', 'why': 'Under half the quotes matched, so quote support is weak here.'}, 'E-F13': {'clm': 'C-C2', 'stance': 'supports', 'why': 'Misses were trimming or valid alternatives, so quotes are often fine.'}, 'E-F14': {'clm': 'C-C4', 'stance': 'supports', 'why': 'Weaker models missed reported items, so they cannot be trusted alone.'}, 'E-F20': {'clm': None, 'stance': '', 'why': 'Describes dataset size limits; no claim covers this limitation.'}}
+link_check_opus: using the saved answers (no new call)
+{}
+link_auto: Opus 5.5 removed 0, kept 0, kept as weak 0; stance changed on 0
+link_check_opus_new: using the saved answers (no new call)
+link_check_new: started 12:36:16, ended 12:36:16, 0 s; {'Jiang-et': (14, 0), 'Kataoka-': (0, 10), 'Spiero-e': (8, 1)}
+126 link(s), 0 flagged by the models: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/link_review.tsv
+125 node(s) to verify: /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/content_verification.tsv and /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/content_verification.html
+stage verify_sonnet: 394 request(s), batch; worst case $8.35; spent so far $11.93 of $23.00
+366 of 394 requests finished; the rest get 5 more minutes
+stage verify_sonnet: done, actual $1.009 (worst case $8.35); total spent $12.94 of $23.00
+verify: 1623 items; {'CLM fail': 8, 'CLM pass': 33, 'CLM split': 7, 'CVT fail': 14, 'CVT pass': 54, 'CVT split': 4, 'PIRDOT fail': 209, 'PIRDOT pass': 434, 'PIRDOT split': 71, 'QUALITY fail': 86, 'QUALITY pass': 364, 'QUALITY split': 61, 'QUE fail': 4, 'QUE pass': 36, 'QUE split': 5, 'QUOTE fail': 16, 'QUOTE pass': 211, 'QUOTE split': 6}
+verify_images: 779 of 844 screenshots scored by Liquid d1.2-ultra
+Jiang-et-al-2024-CONSORT: 23 checks in 7 s; 7 network requests (28 from cache); paper found by doi; DOI 10.1038/s41598-024-72130-7
+Jiang-et-al-2025-SPIRIT-: 32 checks in 6 s; 11 network requests (42 from cache); paper found by doi; DOI 10.1038/s41597-025-04629-1
+Jiang-et-al-2026-SPIRIT-: 58 checks in 10 s; 17 network requests (48 from cache); paper found by doi; DOI 10.1038/s41746-026-03318-6
+Kataoka-et-al-2025-Large: 27 checks in 14 s; 13 network requests (43 from cache); paper found by doi; DOI 10.1016/j.ijmedinf.2026.106561
+Spiero-et-al-2026-Using-: 71 checks in 9 s; 15 network requests (97 from cache); paper found by doi; DOI 10.1016/j.jclinepi.2026.112320
+Jiang-et-al-2024-CONSORT: 62 signals exported for jiangTextClassificationModels2024
+Jiang-et-al-2025-SPIRIT-: 62 signals exported for jiangSPIRITCONSORTTMCorpusAssessing2025
+Jiang-et-al-2026-SPIRIT-: 62 signals exported for jiangSPIRITCONSORTELMElementLevelAnnotated2026
+Kataoka-et-al-2025-Large: 62 signals exported for kataokaLargeLanguageModels2025
+Spiero-et-al-2026-Using-: 62 signals exported for spieroUsingLargeLanguage2026
+quality signals workbook: saved /Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/qs_gsheet/LIVES - Appraisals - 2026-12-05 - Batch 07 - Quality appraisal, TRIPOD-LLM and Quality signals (Pangram included) (o4 h1b).xlsx. Next (Claude): create the Drive folders, upload the screenshot shards (drive_upload_plan.py, run id 2026-12-05_o4-h1b-qs), rebuild with --link-map, upload the sheet to 03 - AI-assisted Appraisals/date/batch.
+run finished: status awaiting_spot_check_a; spent $12.94 of $23.00
+# Timing report for 2026-12-05_o4-h1b
+
+5 paper(s). Minutes unless stated.
+
+## Extract and rate (pipeline stages, whole batch)
+
+| Stage | Mode | Minutes | Papers in the stage | Share per paper |
+| --- | --- | --- | --- | --- |
+| picost | batch | 11.3 | 5 | 2.3 |
+| quote_check | standard | 1.8 | 5 | 0.3 |
+| recheck | batch | 6.3 | 5 | 1.3 |
+| adjudicate | batch | 1.4 | 2 | 0.7 |
+| checks_vision | standard | 1.0 | 5 | 0.2 |
+| checks_opus | standard | 0.8 | 5 | 0.2 |
+| draft_r0 | batch | 2.9 | 5 | 0.6 |
+| draft_check | batch | 5.8 | 5 | 1.2 |
+| draft_rework | standard | 1.6 | 5 | 0.3 |
+| question_tier | batch | 1.1 | 5 | 0.2 |
+| link_reasons | batch | 1.7 | 5 | 0.3 |
+| qs | two raters and an adjudicator | 18.0 | 5 | 3.6 |
+| qs_adjudicate | batch | 3.9 | 5 | 0.8 |
+| verify_sonnet | batch | 4.4 | 5 | 0.9 |
+| **Total of stage times** |  | **62.0** |  | **12.8** |
+
+A batch stage covers all its papers at once, so the share per paper is the stage time divided by the papers in that stage. A stage log that was merged from a resumed run lists stages of several sessions.
+
+## Publish (SRC page, review sheet, screenshots)
+
+### Per paper
+
+| Paper | Step | Started (UTC) | Minutes |
+| --- | --- | --- | --- |
+| (none recorded) |  |  |  |
+
+### Per batch (the whole run)
+
+| Step | Minutes |
+| --- | --- |
+| (none recorded) |  |
+
+Publish total (SRC batch, sheet and screenshot steps, whole run): 0.0 minutes. Per-paper rows for src_write and src_judge show the same shared wait for every paper in the batch, so they are not added up.
+

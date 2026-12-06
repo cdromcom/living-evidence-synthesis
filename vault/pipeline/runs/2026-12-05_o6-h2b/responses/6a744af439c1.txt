@@ -1,0 +1,130 @@
+{
+  "ratings": [
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 5,
+      "quote_start": "However, when LLMs rated “Some concerns” or “High bias”",
+      "quote_end": "Domain 5 improved interobserver reliability markedly.",
+      "locator": "Results, Sensitivity analysis",
+      "reason": "The primary agreement analysis accounts for clustering, but substituting the reference ratings for model ratings mechanically increases Domain 5 agreement and does not establish that retrieving protocols would produce the same improvement."
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from",
+      "quote_end": "the gold standard reference for accuracy parameters.",
+      "locator": "Methods, Data sources and selection criteria",
+      "reason": "Published expert ratings are a relevant reference for the stated validation objective, and the study compares four models against the same reference within each corpus."
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "Stuart–Maxwell rejected equality of category proportions for all models",
+      "quote_end": "‘Some concerns/High’ relative to the gold standard.",
+      "locator": "Results, Secondary outcomes",
+      "reason": "The raw and adjusted p-values are reported only as less than 0.001, without exact values for individual tests."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "None of the evaluated LLMs were sufficiently reliable",
+      "quote_end": "RoB 2 rule-in and rule-out performance remained modest.",
+      "locator": "Summary, Interpretation",
+      "reason": "The warning against autonomous use is supported, but saying the best models approximated human performance goes beyond the direct comparison, which measured agreement with published human ratings rather than human performance on the same trials."
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Across all models, low-risk judgements predominated, although",
+      "quote_end": "although the absolute distribution varied (eTable 3).",
+      "locator": "Results, Study selection and characteristics",
+      "reason": "The paper reports the trial and assessment counts and points to eTable 3 for the distribution of ratings."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The full RoB extraction dataset was independently checked",
+      "quote_end": "meta-analyses and no discrepancies were found.",
+      "locator": "Methods, Data sources and selection criteria",
+      "reason": "The paper describes independent verification of the reference data and direct PDF upload for most models, but does not specify how the inputs for DeepSeek v3 were prepared."
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "A sensitivity analysis tested whether missing protocol information",
+      "quote_end": "and the overall Domain 6 judgement recalculated.",
+      "locator": "Methods, Statistics",
+      "reason": "The paper describes how unavailable protocols were handled in a sensitivity analysis and notes rating imbalance, but does not quantify protocol missingness in the main report."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Given the models’ tendency to overclassify risk of bias",
+      "quote_end": "for human review or serving as a second assessor.",
+      "locator": "Discussion",
+      "reason": "The paper links the models’ tendency to overflag and their limited ability to distinguish high- and low-risk trials to concrete downstream roles in supervised triage and second assessment."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "We did not audit the internal assessment procedures",
+      "quote_end": "meta-analyses and no discrepancies were found.",
+      "locator": "Methods, Data sources and selection criteria",
+      "reason": "The paper defines the subjective rating categories and verifies their extraction, but it does not establish how the source reviewers handled disagreements or adjudicated their judgments."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Cochrane Risk of Bias 1.0 tool (RoB 1)",
+      "quote_end": "each RoB tool are specified in eTable 2.",
+      "locator": "Methods, Assessment procedures",
+      "reason": "The paper identifies the two Cochrane rating frameworks and their categories and directs readers to the domain definitions and standardized prompt."
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "not-reported",
+      "page": 3,
+      "quote_start": "We did not audit the internal assessment procedures",
+      "quote_end": "the internal assessment procedures of each review.",
+      "locator": "Methods, Data sources and selection criteria",
+      "reason": "Neither the number of human annotators who produced the reference judgments nor their inter-annotator agreement is reported; the second-author check verified extraction, not independent annotation."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from",
+      "quote_end": "the gold standard reference for accuracy parameters.",
+      "locator": "Methods, Data sources and selection criteria",
+      "reason": "The paper identifies the reference annotators broadly as human experts but does not describe their qualifications, training, or assessment experience."
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "For RoB 2 analysis, two reviews were from",
+      "quote_end": "reviews were published between 2023 and 2024.",
+      "locator": "Results, Study selection and characteristics",
+      "reason": "The paper summarizes source-review specialties and publication years but provides limited characteristics of the individual trial reports that formed the evaluation dataset."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 3,
+      "quote_start": "The evaluated LLMs were ChatGPT o3 (OpenAI, May",
+      "quote_end": "interface used and access dates are listed in eTable 1.",
+      "locator": "Methods, Large language models evaluated",
+      "reason": "The paper identifies model builds and points to access dates, but does not state whether any model changed during data collection or how such changes were checked or handled."
+    }
+  ]
+}

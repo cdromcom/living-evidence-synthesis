@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT, trailing o1 but beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score: 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%; pooled items vs. PubMedBERT: 90.1% vs. 92.1%).",
+      "quote": "Macro F1 79.237 (75.533 - 82.940) 74.430 (71.627 - 77.233) 89.305 (85.331 - 93.280) 87.342 (84.434 - 90.251) 85.8",
+      "page": 12
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence, beating o1, GPT-4o, GPT-4o-mini and PubMedBERT (F1 score: 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively).",
+      "quote": "Macro F1 85.124 (83.263 - 86.985) 81.117 (78.690 - 83.544) 89.155 (86.648 - 91.662) 91.077 (89.033 - 93.121) 81.0",
+      "page": 13
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport and largely agreed with human raters (weighted accuracy: 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews).",
+      "quote": "AutoReporter achieved over 90% accuracy in 8 of 10 reviews and substantial agreement with human raters (Cohen’s κ>0.6) in 9 of 10 reviews (Table 2), with an overall weighted mean accuracy of 91.8%, macro precision of 90.0%, and macro recall of 91.9% (Figure 3).",
+      "page": 5
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport, with agreement against human ratings varying by review (Cohen's kappa: 0.590-0.957; F1 score: 0.791-0.978).",
+      "quote": "Cohen's Kappa 0.878 (0.819 - 0.936) 0.626 (0.401 - 0.852) 0.741 (0.706 - 0.775) 0.812 (0.756 - 0.868) 0.731 (0.684 - 0.779) 0.861 (0.842 - 0.880) 0.883 (0.813 - 0.953) 0.590 (0.546 - 0.633) 0.957 (0.930 - 0.984) 0.773 (0.702 - 0.843)",
+      "page": 14
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "AutoReporter used o3-mini zero-shot to check 10 systematic reviews for PRISMA adherence and rated all revised reports higher than its own initial mean (100% after revision vs. 73.10% before).",
+      "quote": "AutoReporter assessed all revised manuscripts to have 100% PRISMA adherence, confirming that the tool can effectively detect the edits made to address item-specific reporting deficiencies.",
+      "page": 5
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F4", "link": "Q-Q1", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F4", "link": "Q-Q2", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F6", "link": "Q-Q1", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F6", "link": "Q-Q2", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F8", "link": "Q-Q1", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F8", "link": "Q-Q2", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F9", "link": "Q-Q1", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F9", "link": "Q-Q2", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F11", "link": "Q-Q1", "reason": "The extraction lists the question ID but provides no question node or intervening claim."},
+    {"node": "E-F11", "link": "Q-Q2", "reason": "The extraction lists the question ID but provides no question node or intervening claim."}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop omits the column headers, the NovBench label, and the other model rows needed to independently verify the overall Correctness and Coverage rankings.",
+      "reason": "All three quoted rows are visible, the reported scores match their table entries, and the eight visible rows support the stated rankings among specialized models."
+    }
+  ]
+}

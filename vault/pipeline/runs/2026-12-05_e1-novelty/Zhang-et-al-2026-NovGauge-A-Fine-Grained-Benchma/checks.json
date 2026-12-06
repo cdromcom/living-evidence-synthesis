@@ -1,0 +1,1111 @@
+[
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 18 LLMs on full-paper pairwise novelty judgment, the average model retains only 26% of its raw F1 after faithfulness filtering, only 5 of 54 model-dimension cells retain at least half of their raw F1, and 72.5% of non-hallucinated correct-positive predictions are flagged as mismatched.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9931342164189353,
+    "fidelity": 0.9778636845891616,
+    "numbers_in_source": 0.9955364303286078,
+    "table_cell_matches": 0.6943480100135354,
+    "_tokens": 911
+   },
+   "liquid": {
+    "relevancy": 0.8988750644761276,
+    "fidelity": 0.9735742005671556,
+    "numbers_in_source": 0.9859914311082849,
+    "table_cell_matches": 0.7606000926486189,
+    "_tokens": 836
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1094
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.744
+   },
+   "score": 0.744,
+   "spread": 0.094
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 18 LLMs, the full-paper pairwise novelty judgment setup, and the underlying figure panels.",
+   "reason": "All three highlighted quotes are complete and match the supplied text, confirming 26% average F1 retention, 5 of 54 cells retaining at least half their raw F1, and a 72.5% mismatch rate among non-hallucinated correct-positive predictions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On full-paper pairwise judgment, GPT-5.5 leads all 18 models in Verified F1 across all three dimensions with 71.5% on task (84.8% raw F1, 0.0% hallucination, 15.7% mismatch), 61.0% on problem (69.4% raw F1, 0.0% hallucination, 12.1% mismatch), and 43.1% on method (78.7% raw F1, 0.0% hallucination, 45.3% mismatch), ahead of runner-up GPT-5.4-mini (52.1%, 37.3%, 29.2% Verified F1), while Kimi-K2.6 leads raw F1 on task (87.6%, 19.9% VF1) and Gemini 3.1 Flash-Lite leads raw F1 on problem (89.2%, 22.9% VF1) and method (81.9%, 15.5% VF1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9903200383137046,
+    "fidelity": 0.8525196538466195,
+    "numbers_in_source": 0.9204207964045443,
+    "table_cell_matches": 0.9361248386595844,
+    "_tokens": 2213
+   },
+   "liquid": {
+    "relevancy": 0.9009573285492414,
+    "fidelity": 0.8329668448243026,
+    "numbers_in_source": 0.9030013126019737,
+    "table_cell_matches": 0.8393015465638931,
+    "_tokens": 2112
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9740426428022031,
+    "_tokens": 2364
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.963,
+    "fidelity": 0.881,
+    "numbers_in_source": 0.921,
+    "table_cell_matches": 0.916
+   },
+   "score": 0.881,
+   "spread": 0.135
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full-paper pairwise judgment setup, the column headers, and the full set of 18 models; rankings across all 18 cannot be confirmed from this crop alone.",
+   "reason": "All quoted rows and values are visible and match, and the seven visible rows support the stated Verified F1 and raw F1 comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Specialised peer-review models underperform general-purpose models, reaching at most 15.9% Verified F1: DeepReviewer-14B achieves 15.9% (task), 15.7% (problem), and 9.7% (method) Verified F1, while CycleReviewer-8B achieves 2.4%, 2.9%, and 0.5% Verified F1 with hallucination rates up to 39.0% on method.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9856873287448591,
+    "fidelity": 0.3007564090489436,
+    "numbers_in_source": 0.8992380926683496,
+    "table_cell_matches": 0.9001909005044888,
+    "_tokens": 1226
+   },
+   "liquid": {
+    "relevancy": 0.8038110840607992,
+    "fidelity": 0.4197809687892542,
+    "numbers_in_source": 0.9294203076091025,
+    "table_cell_matches": 0.8640748869618364,
+    "_tokens": 1174
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.7772998611746911,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9525741268224334,
+    "_tokens": 1443
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.925,
+    "fidelity": 0.499,
+    "numbers_in_source": 0.929,
+    "table_cell_matches": 0.906
+   },
+   "score": 0.499,
+   "spread": 0.477
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "General-purpose model scores and the table's column headers.",
+   "reason": "The highlighted passage and both model rows match the supplied quotes and values, supporting the 15.9% Verified F1 ceiling for the two specialised models."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Whether these models underperform general-purpose models (the comparator rows are not in the crop). The task/problem/method grouping of the column blocks. The metric each column reports.",
+   "reason": "The crop has no table header, so it cannot confirm that the shaded column is Verified F1, that the blocks are task/problem/method, or that 39.0 is a hallucination rate (the 84.2/83.0/92.0 column could be that metric instead); the highlighted text does support the 15.9% ceiling."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Method-level novelty is the least faithful dimension for nearly all models: GLM-5.1 has a 27.2% hallucination rate on method versus 0.0% on task, and even GPT-5.5 retains 84% of its raw F1 on task compared with only 55% on method.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9881208978556603,
+    "fidelity": 0.9155027459301035,
+    "numbers_in_source": 0.9971477533447978,
+    "table_cell_matches": 0.6837332360573448,
+    "_tokens": 909
+   },
+   "liquid": {
+    "relevancy": 0.8923938078141637,
+    "fidelity": 0.5802190312107459,
+    "numbers_in_source": 0.9697609827973729,
+    "table_cell_matches": 0.534623667169187,
+    "_tokens": 837
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1090
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.796,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.679
+   },
+   "score": 0.679,
+   "spread": 0.335
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The per-model results needed to verify that method-level novelty is least faithful for nearly all models.",
+   "reason": "Both quoted sentences are fully visible and match, showing higher hallucination on method than on task for GLM-5.1 (27.2% vs. 0.0%) and lower F1 retention on method than on task for GPT-5.5 (55% vs. 84%)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Across 18 LLMs, models act as conservative similarity judges, achieving 90–97% negative accuracy (92% task, 97% problem, 90% method) versus only 47–59% positive accuracy (59% task, 51% problem, 47% method); within the survey subset positive accuracy is 44–59% versus 90–97% for negatives, and all 61 pairs missed by all 18 LLMs are false negatives.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9856483196297716,
+    "fidelity": 0.884325230270462,
+    "numbers_in_source": 0.9556787334315272,
+    "table_cell_matches": 0.692603406689665,
+    "_tokens": 1126
+   },
+   "liquid": {
+    "relevancy": 0.8439240262488692,
+    "fidelity": 0.7477436410050247,
+    "numbers_in_source": 0.9704316482717815,
+    "table_cell_matches": 0.7411462613828107,
+    "_tokens": 1013
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1305
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.935,
+    "fidelity": 0.87,
+    "numbers_in_source": 0.931,
+    "table_cell_matches": 0.75
+   },
+   "score": 0.75,
+   "spread": 0.229
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 5's individual task, problem, and method accuracy values are not shown.",
+   "reason": "All three quoted spans are visible and match, and the crop confirms higher accuracy on negatives than on positives and that all 61 pairs missed by all 18 LLMs were false negatives."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Averaged across 18 LLMs, false-positive overlap predictions are substantially less faithful than true positives: Hallucination Rate rises from 6.4% on true positives to 24.9% on false positives, Mismatch Rate rises from 72.5% to 85.1%, and only 11% of false positives survive the full cascade compared with 26% of true positives.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9820928133921332,
+    "fidelity": 0.9846402413411871,
+    "numbers_in_source": 0.9907850416152766,
+    "table_cell_matches": 0.67045974774147,
+    "_tokens": 955
+   },
+   "liquid": {
+    "relevancy": 0.8654269475643757,
+    "fidelity": 0.9135825025804057,
+    "numbers_in_source": 0.9735742096431584,
+    "table_cell_matches": 0.6537999818025018,
+    "_tokens": 877
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1143
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.961,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.677
+   },
+   "score": 0.677,
+   "spread": 0.117
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the rates were averaged across 18 LLMs.",
+   "reason": "The full highlighted quote matches and confirms that false positives have higher hallucination and mismatch rates and lower cascade survival than true positives."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Providing fuller paper context (from abstract to full paper) increases raw F1 for 13 of 18 models (mean gain 3.9 points) but decreases Verified F1 for 16 of 18 models (mean loss 5.0 points), with only GPT-5.5 (45.2% to 58.5% Verified F1) and GPT-5.4-mini (34.4% to 39.5%) maintaining or improving Verified F1.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9149727276721488,
+    "fidelity": 0.9591197098440348,
+    "numbers_in_source": 0.9887521412477349,
+    "table_cell_matches": 0.9544859500720863,
+    "_tokens": 1266
+   },
+   "liquid": {
+    "relevancy": 0.6271915359128059,
+    "fidelity": 0.8127661695592121,
+    "numbers_in_source": 0.967295737951592,
+    "table_cell_matches": 0.8901534902387225,
+    "_tokens": 1177
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1438
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.833,
+    "fidelity": 0.908,
+    "numbers_in_source": 0.941,
+    "table_cell_matches": 0.904
+   },
+   "score": 0.833,
+   "spread": 0.331
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers identifying the abstract and full-paper columns and the continuation of the sentence naming the two models as the only exceptions.",
+   "reason": "The quoted text and both quoted rows are visible and match, supporting the reported raw F1 gains, Verified F1 losses, and increases for the two named models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Longer paper inputs degrade faithfulness primarily through reasoning mismatch rather than fabrication: Mismatch Rate rises from 63.6% on abstracts to 72.6% on full papers, whereas Hallucination Rate rises from 0.5% on abstracts to 6.3% on full papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.943777420028421,
+    "fidelity": 0.7579688427286357,
+    "numbers_in_source": 0.9944456626654127,
+    "_tokens": 724
+   },
+   "liquid": {
+    "relevancy": 0.8934987962820832,
+    "fidelity": 0.7321769877004985,
+    "numbers_in_source": 0.9766559183312838,
+    "_tokens": 658
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 870
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.917,
+    "fidelity": 0.812,
+    "numbers_in_source": 0.968
+   },
+   "score": 0.812,
+   "spread": 0.214
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches, all four rates are correct, and mismatch rises more in percentage points than hallucination (9.0 versus 5.8) while remaining much more common."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On 85 multi-paper similarity grouping instances across 12 frontier models, panel-mean Verified F1 drops to 17% (task), 8% (problem), and 7% (method)—retaining only 38–62% of pairwise Verified F1—with GPT-5.5 leading all three dimensions at 41.7%, 25.2%, and 16.7% Verified F1 (ahead of runner-ups GPT-5.4-mini at 28.9% task and 14.6% problem, and Gemini 3.1 Flash-Lite at 10.1% method).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9907227305374965,
+    "fidelity": 0.8534583098402371,
+    "numbers_in_source": 0.937391761057877,
+    "table_cell_matches": 0.8274288442026587,
+    "_tokens": 1350
+   },
+   "liquid": {
+    "relevancy": 0.8127660621905531,
+    "fidelity": 0.9089088819510373,
+    "numbers_in_source": 0.9638396496032552,
+    "table_cell_matches": 0.8280859546236765,
+    "_tokens": 1294
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1536
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.929,
+    "fidelity": 0.889,
+    "numbers_in_source": 0.945,
+    "table_cell_matches": 0.796
+   },
+   "score": 0.796,
+   "spread": 0.178
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers and GPT-5.5 row are cropped out, so the full 12-model count is not directly visible; the underlying pairwise scores are also not shown.",
+   "reason": "The highlighted text gives the panel means, retention range, and GPT-5.5’s leading scores, while Table 4’s caption confirms 85 instances and the visible rows support the stated runner-up scores."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "In multi-paper grouping, hallucination rates are lower than in pairwise evaluation (panel means 0.0% task, 3.0% problem, 5.6% method) as models cite shorter evidence spans (34 words vs. 53 words pairwise), but mismatch remains the dominant failure with panel means of 75% (task), 87% (problem), and 86% (method).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9662704092783866,
+    "fidelity": 0.9744038354717088,
+    "numbers_in_source": 0.9945844591892797,
+    "_tokens": 910
+   },
+   "liquid": {
+    "relevancy": 0.7647843965728519,
+    "fidelity": 0.9687273038947559,
+    "numbers_in_source": 0.9665564068411081,
+    "_tokens": 854
+   },
+   "baseten": {
+    "relevancy": 0.9399133498259924,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 1071
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.89,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.967
+   },
+   "score": 0.89,
+   "spread": 0.201
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not explicitly label the percentage triplets as task, problem, and method.",
+   "reason": "The full highlighted quote contains all reported values and confirms that grouping has lower hallucination rates and shorter evidence spans than pairwise evaluation, while mismatch remains the main failure."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "In a human validation study on 100 stratified non-hallucinated positive outputs, the LLM mismatch judge agrees with human labels in 87.0% of cases (95% Wilson CI: 79.0–92.2%, Cohen's κ = 0.74) and detects unsupported reasoning with 78.8% precision, 95.3% recall, and 86.3% F1, with only 2 of 48 judge-supported cases marked unsupported by humans.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8998274375253428,
+    "fidelity": 0.876529240975595,
+    "numbers_in_source": 0.9448025040772091,
+    "table_cell_matches": 0.5619333038695852,
+    "_tokens": 1088
+   },
+   "liquid": {
+    "relevancy": 0.8001394930214191,
+    "fidelity": 0.9496057429756803,
+    "numbers_in_source": 0.9714106744207243,
+    "table_cell_matches": 0.7520794748882967,
+    "_tokens": 1031
+   },
+   "baseten": {
+    "relevancy": 0.9324533088603709,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.5621765008857981,
+    "_tokens": 1287
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.877,
+    "fidelity": 0.93,
+    "numbers_in_source": 0.952,
+    "table_cell_matches": 0.625
+   },
+   "score": 0.625,
+   "spread": 0.19
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 and the restriction to stratified, non-hallucinated positive outputs.",
+   "reason": "The full quoted span is visible, and the crop confirms the reported agreement, confidence interval, kappa, unsupported-reasoning metrics, and that humans marked only 2 of 48 judge-supported cases as unsupported."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "When judging GPT-family models, the GPT-5.2 self-judge agrees with the third-party Gemini-3.1-Pro judge within ±2 percentage points Verified F1 on task and problem, but inflates method-dimension Verified F1 by 20.6 percentage points for GPT-5.5 (63.7% vs. 43.1%) and 7.3 percentage points for GPT-5.4-mini (36.5% vs. 29.2%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8696470256697209,
+    "fidelity": 0.847881430034813,
+    "numbers_in_source": 0.9725100792365718,
+    "table_cell_matches": 0.8050534613654521,
+    "_tokens": 1139
+   },
+   "liquid": {
+    "relevancy": 0.8807794482542798,
+    "fidelity": 0.9720457967953804,
+    "numbers_in_source": 0.9884618760751626,
+    "table_cell_matches": 0.8179863558632687,
+    "_tokens": 1104
+   },
+   "baseten": {
+    "relevancy": 0.8807970779778823,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1323
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.877,
+    "fidelity": 0.917,
+    "numbers_in_source": 0.951,
+    "table_cell_matches": 0.776
+   },
+   "score": 0.776,
+   "spread": 0.124
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The individual GPT-5.5 task and problem rows are outside the crop; the highlighted text states the agreement bound.",
+   "reason": "The highlighted text confirms agreement within ±2 percentage points on task and problem, and the two method rows show that GPT-5.2 scores GPT-5.5 and GPT-5.4-mini higher than Gemini-3.1-Pro by 20.6 and 7.3 percentage points, respectively."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Across three mismatch judges (GPT-5.2, Gemini-3.1-Pro, DeepSeek-V4-Pro) evaluated on Claude Sonnet 4.6 outputs (1,128–1,237 records per input setting), pairwise agreement is 79–83% (κ = 0.52–0.62) and three-way agreement is 66–76%; on 60 contested records, GPT-5.2 reaches 80% accuracy against human labels versus 55% for majority vote, 43% for Gemini-3.1-Pro, and 32% for DeepSeek-V4-Pro.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.876094578356534,
+    "fidelity": 0.95079792238319,
+    "numbers_in_source": 0.9875266805450865,
+    "table_cell_matches": 0.469360879841972,
+    "_tokens": 1265
+   },
+   "liquid": {
+    "relevancy": 0.6769570695080709,
+    "fidelity": 0.9437774486750002,
+    "numbers_in_source": 0.9732751735277575,
+    "table_cell_matches": 0.7770314500803063,
+    "_tokens": 1174
+   },
+   "baseten": {
+    "relevancy": 0.8670357598021706,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.5312093733737563,
+    "_tokens": 1472
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.807,
+    "fidelity": 0.929,
+    "numbers_in_source": 0.943,
+    "table_cell_matches": 0.593
+   },
+   "score": 0.593,
+   "spread": 0.308
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify Claude Sonnet 4.6 as the source of the outputs or explicitly state that the contested-record accuracies were measured against human labels.",
+   "reason": "Both highlighted quotes are complete and match the supplied text, and the reported figures support the agreement ranges and GPT-5.2's higher accuracy on the contested records."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the judged outputs come from Claude Sonnet 4.6, that the three models are the mismatch judges, and that the 80%/55%/43%/32% accuracies are measured against human labels are not shown in this crop.",
+   "reason": "Both highlighted passages are complete and match the quotes, every number (1128–1237, 79–83%, κ 0.52–0.62, 66–76%, 60 records, 80/55/43/32%) appears with the same value, and GPT-5.2 is correctly shown as the most accurate on the contested records."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "In a label consistency audit of 30 stratified benchmark items independently re-examined by 3 PhD-level annotators (90 reviews total), overall agreement with original annotations is 93.3% (96.7% task, 90.0% problem, 93.3% method).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.4655531022187766,
+    "fidelity": 0.8164561164407956,
+    "numbers_in_source": 0.8715798262555393,
+    "table_cell_matches": 0.7287177625989,
+    "_tokens": 869
+   },
+   "liquid": {
+    "relevancy": 0.627191618399411,
+    "fidelity": 0.9009573285492414,
+    "numbers_in_source": 0.944991690854386,
+    "table_cell_matches": 0.734437685603518,
+    "_tokens": 799
+   },
+   "baseten": {
+    "relevancy": 0.5621765008857981,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1056
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.552,
+    "fidelity": 0.888,
+    "numbers_in_source": 0.926,
+    "table_cell_matches": 0.754
+   },
+   "score": 0.552,
+   "spread": 0.162
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted text and Table 5 confirm that three annotators independently reviewed 30 items sampled equally across the three dimensions, yielding 90 reviews and agreement with the original annotations of 93.3% overall, 96.7% for task, 90.0% for problem, and 93.3% for method."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Table 5 column headers are cut off at the top of the crop. The columns are read as reviews, disagreements and agreement, which fits the caption and the arithmetic (29/30 = 96.7%, 27/30 = 90.0%, 28/30 = 93.3%, 84/90 = 93.3%). The original annotations are not shown, only the caption's statement that agreement is computed against them.",
+   "reason": "The highlighted sentences match the quote, the Task, Problem, Method and Overall rows show 96.7%, 90.0%, 93.3% and 93.3%, and the text confirms 30 items, 10 per dimension, three PhD-level annotators and 90 reviews."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Two additional specialised peer-review models were excluded from quantitative tables due to output failure: DeepReviewer-7B produced 0 parseable JSON outputs (50 manually inspected outputs emitted review prose), and LLaMA-OpenReviewer-8B predicted is_similar=false for 647 of 649 positive-pair instances while copying the prompt template verbatim into evidence fields.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8410344423667133,
+    "fidelity": 0.7073142860503321,
+    "numbers_in_source": 0.7661118720038538,
+    "_tokens": 883
+   },
+   "liquid": {
+    "relevancy": 0.6769569923610974,
+    "fidelity": 0.935250939446071,
+    "numbers_in_source": 0.9700981429252943,
+    "_tokens": 839
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 1065
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.741,
+    "fidelity": 0.87,
+    "numbers_in_source": 0.88
+   },
+   "score": 0.741,
+   "spread": 0.26
+  },
+  "why_vision": [
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The DeepReviewer-7B quote, its zero parseable JSON outputs and 50 manually inspected outputs, and the exclusion of both models from the quantitative tables.",
+   "reason": "The highlighted span matches the second quote and shows 647 of 649 positive-pair instances labeled is_similar=false, along with schema copying, but the first quoted span is absent."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "Across 3 independent inference runs at temperature 0.6 on full-paper pairwise judgment, cross-sample standard deviations of raw F1 and Verified F1 across the 18 models are typically 0.5–3.0 percentage points.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8417862773900635,
+    "fidelity": 0.8990094773391458,
+    "numbers_in_source": 0.9454301043973737,
+    "table_cell_matches": 0.19818265506573066,
+    "_tokens": 737
+   },
+   "liquid": {
+    "relevancy": 0.6298905410749499,
+    "fidelity": 0.8988750965428836,
+    "numbers_in_source": 0.9507007028077077,
+    "table_cell_matches": 0.4197810547128066,
+    "_tokens": 699
+   },
+   "baseten": {
+    "relevancy": 0.7549149868676283,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 934
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.742,
+    "fidelity": 0.923,
+    "numbers_in_source": 0.94,
+    "table_cell_matches": 0.404
+   },
+   "score": 0.404,
+   "spread": 0.394
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The second quoted span, the 0.5–3.0 percentage-point range, the 18-model count, and the full-paper pairwise judgment results for raw F1 and Verified F1.",
+   "reason": "The highlighted text matches the first quoted span and confirms three runs at temperature 0.6, but the second span is absent, so the claimed range and characterization of the variability cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "Although ICLR 2026 accounts for 189 of 236 ICLR pairs (80%), model rankings remain stable after removing 2026, with Spearman correlations of 0.87–0.98 between full-ICLR and pre-2026 rankings across input settings and metrics.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7908887315176563,
+    "fidelity": 0.9432428993212423,
+    "numbers_in_source": 0.9339686921578964,
+    "table_cell_matches": 0.5568644151858005,
+    "_tokens": 852
+   },
+   "liquid": {
+    "relevancy": 0.6406039704595591,
+    "fidelity": 0.9654170786496598,
+    "numbers_in_source": 0.9680192655977977,
+    "table_cell_matches": 0.4913310764516838,
+    "_tokens": 752
+   },
+   "baseten": {
+    "relevancy": 0.5312093733737563,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 1033
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.654,
+    "fidelity": 0.961,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.576
+   },
+   "score": 0.576,
+   "spread": 0.26
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Tables 6 and 8 and their individual entries are not shown.",
+   "reason": "Both highlighted spans are complete and match the supplied quotes, showing that ICLR 2026 accounts for 189 of 236 pairs (80%) and that Spearman correlations of 0.87–0.98 indicate stable rankings after removing 2026."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show Table 8 itself, nor the start of the sentence that says what the pre-2026 ranking is compared with (the 'full-ICLR' ranking). It also does not show that the 236 pairs are ICLR pairs, though the surrounding text implies it.",
+   "reason": "Both highlighted spans are complete and match the quotes. The values 189 of 236 (80%) and 0.87–0.98 are stated in the text, and the crop supports the conclusion that rankings are stable after removing 2026."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Between pairwise and multi-paper grouping among the 12 frontier models, the top 4 models (GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro, Gemini 3.1 Flash-Lite) hold identical ranks, whereas mid-pack models shift substantially: GLM-5.1 drops 6 ranks (5th to 11th), Claude Opus 4.7 falls to 12th (Verified F1 = 2.6%), and both DeepSeek-V4 variants rise 4 ranks.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9146454834857478,
+    "fidelity": 0.8650939147012965,
+    "numbers_in_source": 0.8912532833323955,
+    "table_cell_matches": 0.5043889348935312,
+    "_tokens": 1014
+   },
+   "liquid": {
+    "relevancy": 0.6352639659524878,
+    "fidelity": 0.9153904042941989,
+    "numbers_in_source": 0.9665564182445922,
+    "table_cell_matches": 0.7041167507819428,
+    "_tokens": 987
+   },
+   "baseten": {
+    "relevancy": 0.8670357598021706,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1202
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.806,
+    "fidelity": 0.904,
+    "numbers_in_source": 0.917,
+    "table_cell_matches": 0.669
+   },
+   "score": 0.669,
+   "spread": 0.294
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 12 models, the explicit labels for both evaluations, and the individual ranks of the top four are not shown; Claude Opus 4.7 is described as last rather than explicitly ranked 12th.",
+   "reason": "The full highlighted quote matches and confirms that the same four models occupy the top four positions, GLM-5.1 drops from 5th to 11th, Claude Opus 4.7 falls to last with 2.6% VF1, and both DeepSeek-V4 variants rise four ranks."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "NovGauge contains 619 paper pairs (463 positive: 236 ICLR, 227 survey; 156 negative from surveys) yielding 875 dimension-specific pairwise instances (649 positive, 226 negative) and 50 multi-paper sets yielding 85 grouping instances (44 task, 13 problem, 28 method); across 679 deduplicated papers, 86.6% are Computer Science and 73.0% are Method papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.26109498540390724,
+    "fidelity": 0.773635669579034,
+    "numbers_in_source": 0.9152641512685088,
+    "table_cell_matches": 0.6242615460169721,
+    "_tokens": 1235
+   },
+   "liquid": {
+    "relevancy": 0.31053466243862377,
+    "fidelity": 0.9386642513514931,
+    "numbers_in_source": 0.966928067665841,
+    "table_cell_matches": 0.7730002840433254,
+    "_tokens": 1112
+   },
+   "baseten": {
+    "relevancy": 0.37754066879814546,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1429
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.316,
+    "fidelity": 0.884,
+    "numbers_in_source": 0.941,
+    "table_cell_matches": 0.717
+   },
+   "score": 0.316,
+   "spread": 0.166
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The breakdown of positive pairs into 236 ICLR and 227 survey pairs, and the total of 679 deduplicated papers.",
+   "reason": "All three highlighted spans are complete and match the supplied quotes, and the visible counts, label breakdowns, and percentages agree with the finding."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the 236 ICLR / 227 survey split of the 463 positives, the claim that all 156 negatives come from surveys (the table row is cut off at the top), the 679 deduplicated papers total, or the name NovGauge.",
+   "reason": "All three highlighted spans are complete and match the quotes, and 619/463/156, 875/649/226, 85 (44/13/28) across 50 sets, 73.0% Method and 86.6% Computer Science all appear with the same values."
+  },
+  "final": "pass"
+ }
+]

@@ -1,0 +1,231 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "GPT-4o with zero-shot prompting.",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations.",
+      "T": "EMNLP 2023 corpus; testing dates not reported.",
+      "context": "The model receives only the extracted novelty descriptions from the paper introduction.",
+      "statement": "Zero-shot GPT-4o achieved the highest Relevance in Table 2. Its Clarity score was 0.6595.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6983", "unit": "1–5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Rel."},
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.2332", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Cov."},
+        {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.6979", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / DistAcc"},
+        {"outcome": "accuracy", "measure": "Clarity", "value": "0.6595", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Zero Shot / Clarity"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "3.6983   0.2332     0.6595   0.6979", "pdf_page": 6},
+        {"text": "However, the maximum aver-\nage score attained is only 3.6983", "pdf_page": 7}
+      ],
+      "notes": "DistAcc measures agreement with the human sentiment distribution, not the factual correctness of individual comments."
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "GPT-4o with few-shot prompting.",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations.",
+      "T": "EMNLP 2023 corpus; testing dates not reported.",
+      "context": "The model receives the extracted novelty descriptions together with analogous demonstrations selected from the dataset.",
+      "statement": "Compared with zero-shot GPT-4o, few-shot GPT-4o had higher Coverage and DistAcc but lower Relevance and Clarity. Its few-shot Clarity score was 0.6587.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.5609", "unit": "1–5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Rel."},
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.2391", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Cov."},
+        {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.7091", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / DistAcc"},
+        {"outcome": "accuracy", "measure": "Clarity", "value": "0.6587", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Few Shot / Clarity"}
+      ],
+      "numbers": [
+        {"label": "Few-shot demonstrations", "value": "2", "unit": "examples per prompt", "pdf_page": 16, "table_or_figure": "Not applicable (Appendix E prose)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "3.5609 0.2391            0.6587    0.7091", "pdf_page": 6},
+        {"text": "along with two analogous examples selected from\nour dataset as demonstrations.", "pdf_page": 16}
+      ],
+      "notes": "Values are from the main benchmark table, Table 2."
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "Gemini-2.5-flash with retrieval-augmented generation (RAG).",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations.",
+      "T": "EMNLP 2023 corpus; retrieval corpus from 2019–2022; testing dates not reported.",
+      "context": "The model receives the extracted novelty descriptions and retrieved titles and abstracts. Retrieval uses the target paper's abstract as the query.",
+      "statement": "Under RAG, Gemini-2.5-flash led the general models in Relevance, Coverage, and Clarity, but not in DistAcc. Its DistAcc was 0.5923.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.5089", "unit": "1–5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Rel."},
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.2270", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Cov."},
+        {"outcome": "accuracy", "measure": "Clarity", "value": "0.6682", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / Clarity"},
+        {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.5923", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Gemini-2.5-flash", "column": "RAG / DistAcc"}
+      ],
+      "numbers": [
+        {"label": "Retrieval corpus publication years", "value": "2019–2022", "unit": "years", "pdf_page": 16, "table_or_figure": "Not applicable (Appendix E prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Retrieved titles and abstracts", "value": "5", "unit": "papers per query", "pdf_page": 16, "table_or_figure": "Not applicable (Appendix E prose)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "3.5089   0.2270     0.6682   0.5923", "pdf_page": 6},
+        {"text": "ultimately yielding the 5 most relevant titles and\nabstracts per paper to serve as the RAG content.", "pdf_page": 16}
+      ],
+      "notes": "The ranking is among general models, not among all models in Table 2."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench.",
+      "I": "Reviewer2, a peer-review-fine-tuned model, evaluated under zero-shot and RAG prompting.",
+      "R": "Author-stated novelty descriptions for Relevance and keyword grounding; processed human peer-review comments for Coverage and DistAcc.",
+      "D": "Quality of generated textual novelty evaluations, with instruction following examined as a possible source of poor performance.",
+      "T": "EMNLP 2023 corpus; testing dates not reported.",
+      "context": "Section 5.2 discusses Reviewer2's instruction-following failures. Figure 3 shows an example in which the model degenerates into repeating a character.",
+      "statement": "Reviewer2 scored lower with RAG than with zero-shot prompting on all four Table 2 metrics.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "1.8377", "unit": "nominal 1–5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / Rel."},
+        {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.4517", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / DistAcc"},
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "0.1556", "unit": "nominal 1–5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Rel."},
+        {"outcome": "accuracy", "measure": "Correctness (DistAcc)", "value": "0.0709", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / DistAcc"},
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.0000", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Cov."},
+        {"outcome": "accuracy", "measure": "Clarity", "value": "0.0184", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "RAG / Clarity"},
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.0408", "unit": "proportion", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / Cov."},
+        {"outcome": "accuracy", "measure": "Clarity", "value": "0.4496", "unit": "0–1 score", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Reviewer2", "column": "Zero Shot / Clarity"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "1.8377   0.0408     0.4496   0.4517", "pdf_page": 6},
+        {"text": "0.1556   0.0000     0.0184   0.0709", "pdf_page": 6},
+        {"text": "issue with instruction following", "pdf_page": 7}
+      ],
+      "notes": "The final requested metric label is truncated to 'C', so all Coverage, Clarity, and Correctness cells are supplied for the two identified modes. The RAG Relevance value is copied from Table 2 even though it is below the nominal scale floor stated in the prose on PDF page 6."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Human novelty evaluations for EMNLP 2023 papers in NovBench.",
+      "I": "The Table 2 Human baseline: novelty evaluations derived from actual peer-review reports.",
+      "R": "Author-stated novelty descriptions extracted from paper introductions.",
+      "D": "Relevance: semantic alignment of human novelty evaluations with the paper's stated novelty descriptions.",
+      "T": "EMNLP 2023 corpus; scoring dates not reported.",
+      "context": "The same human baseline is displayed under all prompting modes; it is not a separate human prompting experiment.",
+      "statement": "The human baseline had a Relevance score of 2.7899. The paper notes that human reviewers need not restate the claims in the introduction to make a novelty judgment.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "2.7899", "unit": "1–5 scale", "pdf_page": 6, "table_or_figure": "Table 2", "row": "Human", "column": "Zero Shot / Rel.; Few Shot / Rel.; RAG / Rel."}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text": "Human refers to the performance of\nhuman reviewers on our evaluation metrics.", "pdf_page": 6},
+        {"text": "rely on their domain knowledge and experience to\nmake high-level judgments", "pdf_page": 7}
+      ],
+      "notes": "Coverage, Clarity, and DistAcc are marked not applicable for the Human row. The Relevance score measures alignment with the introduction, not overall reviewer quality."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "The resource-paper subset of NovBench; methodological papers are the comparison group.",
+      "I": "SEA-S and GPT-4o novelty evaluations. The prompting mode is not reported in the paper-type tables.",
+      "R": "Extracted author novelty descriptions for Relevance and processed peer-review novelty evaluations for Coverage.",
+      "D": "Relevance and Coverage of generated novelty evaluations by paper type.",
+      "T": "EMNLP 2023 corpus; analysis dates not reported.",
+      "context": "Appendix H.2 uses GPT-4o to classify papers as methodological or resource papers from their titles and abstracts, then reports benchmark scores by type.",
+      "statement": "On resource papers, SEA-S had higher Coverage and GPT-4o had higher Relevance. For both models, both measures were higher on resource papers than on methodological papers.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.3025", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "Cov."},
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.6402", "unit": "1–5 scale", "pdf_page": 19, "table_or_figure": "Table 7", "row": "SEA-S", "column": "Rel."},
+        {"outcome": "accuracy", "measure": "Coverage", "value": "0.2668", "unit": "proportion", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "Cov."},
+        {"outcome": "accuracy", "measure": "Relevance (AvgIMS)", "value": "3.7266", "unit": "1–5 scale", "pdf_page": 19, "table_or_figure": "Table 7", "row": "GPT-4o", "column": "Rel."}
+      ],
+      "numbers": [
+        {"label": "Methodological-paper Coverage", "value": "0.2445", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "Cov."},
+        {"label": "Methodological-paper Relevance", "value": "3.6270", "unit": "1–5 scale", "pdf_page": 20, "table_or_figure": "Table 6", "row": "SEA-S", "column": "Rel."},
+        {"label": "Methodological-paper Coverage", "value": "0.2233", "unit": "proportion", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "Cov."},
+        {"label": "Methodological-paper Relevance", "value": "3.6899", "unit": "1–5 scale", "pdf_page": 20, "table_or_figure": "Table 6", "row": "GPT-4o", "column": "Rel."}
+      ],
+      "spans": [
+        {"text": "Table 7: Results on resource papers.", "pdf_page": 19},
+        {"text": "Table 6: Results on methodological papers.", "pdf_page": 20}
+      ],
+      "notes": "The prose describes better performance on resource papers. The tables support that comparison for these two models on Relevance and Coverage, but not for every reported metric."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Introduction sentences from COLING 2020 papers sourced from NLPeer.",
+      "I": "GPT-5 using the context prompt for sentence-level binary classification.",
+      "R": "Manual sentence labels from two experienced journal and conference reviewers using surrounding context.",
+      "D": "Whether an introduction sentence describes the current paper's own novelty or original contribution.",
+      "T": "COLING 2020 corpus; annotation and testing dates not reported.",
+      "context": "Appendix A benchmarks novelty-description extraction on the manually annotated COLING subset before applying the selected model to EMNLP.",
+      "statement": "The annotators achieved Cohen's κ of 0.831. Context-prompted GPT-5 achieved Accuracy of 0.89 and Macro F1 of 0.84 and was selected for automatic novelty-description extraction.",
+      "metrics": [
+        {"outcome": "consistency", "measure": "Cohen's κ", "value": "0.831", "unit": "kappa", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix A prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.89", "unit": "proportion", "pdf_page": 14, "table_or_figure": "Appendix A prose; Figure 9 on PDF page 18", "row": "gpt-5", "column": "context-prompt / Accuracy"},
+        {"outcome": "accuracy", "measure": "Macro F1", "value": "0.84", "unit": "F1", "pdf_page": 14, "table_or_figure": "Appendix A prose; Figure 9 on PDF page 18", "row": "gpt-5", "column": "context-prompt / F1-score"}
+      ],
+      "numbers": [
+        {"label": "Annotated COLING papers", "value": "87", "unit": "papers", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix A prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Annotated introduction sentences", "value": "2,300", "unit": "sentences", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix A prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Sentences labeled as novelty descriptions", "value": "533", "unit": "sentences", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix A prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Human annotators", "value": "2", "unit": "reviewers", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix A prose)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "inter-rater agreement of 0.831.", "pdf_page": 14},
+        {"text": "with GPT-5 achieving the highest Accuracy (0.89)\nand Macro F1 score (0.84).", "pdf_page": 14}
+      ],
+      "notes": "Cohen's κ is agreement between human annotators, not agreement between GPT-5 and the annotators."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "Novelty-related peer-review comments and randomly sampled non-novelty evaluation instances from the peer-review aspect resource of Lu et al.",
+      "I": "Zero-shot GPT-4o-mini and GPT-5 for binary novelty-evaluation extraction.",
+      "R": "Novelty versus non-novelty labels from the peer-review aspect-identification resource.",
+      "D": "Whether a peer-review sentence evaluates the novelty of a paper.",
+      "T": "Test-sample dates not reported; the selected model was applied to EMNLP 2023 reviews.",
+      "context": "Appendix B compares zero-shot and RAG extraction. GPT-4o-mini was chosen for extraction on cost-effectiveness grounds after tying GPT-5 under zero-shot prompting.",
+      "statement": "Zero-shot GPT-4o-mini and GPT-5 each attained Accuracy of 0.93 and Macro F1 of 0.93.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.93", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18", "row": "GPT-4o-mini", "column": "Zero-shot / Accuracy"},
+        {"outcome": "accuracy", "measure": "Macro F1", "value": "0.93", "unit": "F1", "pdf_page": 15, "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18", "row": "GPT-4o-mini", "column": "Zero-shot / F1 Score"},
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.93", "unit": "proportion", "pdf_page": 15, "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18", "row": "GPT-5", "column": "Zero-shot / Accuracy"},
+        {"outcome": "accuracy", "measure": "Macro F1", "value": "0.93", "unit": "F1", "pdf_page": 15, "table_or_figure": "Appendix B prose; Figure 10 on PDF page 18", "row": "GPT-5", "column": "Zero-shot / F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Novelty-related evaluation instances", "value": "493", "unit": "comments", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix B prose)", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Sampled non-novelty evaluation instances", "value": "500", "unit": "instances", "pdf_page": 14, "table_or_figure": "Not applicable (Appendix B prose)", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "indicate that GPT-4o-mini and GPT-5 achieved the\nbest performance under the zero-shot prompting\nstrategy", "pdf_page": 15},
+        {"text": "(0.93) and Macro F1 score (0.93).", "pdf_page": 15}
+      ],
+      "notes": "These scores are for extracting novelty evaluations from existing review text, not for generating or assessing the quality of a new review. The paper gives a qualitative cost rationale but reports no numerical cost here."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "EMNLP 2023 papers in NovBench, with a separate manually annotated COLING 2020 subset used to select the novelty-description extractor.",
+      "I": "An LLM receives novelty descriptions extracted from the paper introduction and generates a sentiment-structured novelty assessment.",
+      "R": "Human-written novelty comments extracted from peer-review reports, then deduplicated and grouped by sentiment.",
+      "D": "Textual assessment of a paper's research novelty.",
+      "T": "COLING 2020 for extractor selection and EMNLP 2023 for the full benchmark; experimental dates not reported.",
+      "context": "Sections 3.1.3–3.2 describe sentiment structuring, dataset statistics, and the evaluation protocol. The human review comments provide a reference, not part of the task input.",
+      "statement": "NovBench pairs author-stated novelty claims with independent human reviewer assessments. The task is to generate a novelty assessment from the author-stated descriptions, with output organized by sentiment.",
+      "metrics": [],
+      "numbers": [
+        {"label": "Full benchmark size", "value": "1,684", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "#Paper"},
+        {"label": "Average novelty descriptions", "value": "5.3", "unit": "sentences per paper", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "Avg. Nov Desc"},
+        {"label": "Average novelty evaluations", "value": "7.7", "unit": "evaluations per paper", "pdf_page": 4, "table_or_figure": "Table 1", "row": "NovBench", "column": "Avg. Nov Eval"},
+        {"label": "Manually annotated extractor-selection subset size", "value": "87", "unit": "papers", "pdf_page": 4, "table_or_figure": "Table 1", "row": "COLING 2020", "column": "#Paper"},
+        {"label": "Average novelty descriptions in the extractor-selection subset", "value": "6.1", "unit": "sentences per paper", "pdf_page": 4, "table_or_figure": "Table 1", "row": "COLING 2020", "column": "Avg. Nov Desc"}
+      ],
+      "spans": [
+        {"text": "both author-stated nov-\nelty claims and independent human evaluations", "pdf_page": 4},
+        {"text": "The output format mandates a structured\noutput based on sentiment polarity.", "pdf_page": 4}
+      ],
+      "notes": "Performance metrics: Not reported for this methods finding. Table 1 reports dataset statistics rather than model performance. The request does not identify a narrower non-metric claim."
+    }
+  ]
+}

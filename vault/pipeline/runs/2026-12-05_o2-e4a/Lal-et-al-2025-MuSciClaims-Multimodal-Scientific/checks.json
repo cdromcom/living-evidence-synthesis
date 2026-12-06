@@ -1,0 +1,1088 @@
+[
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On all 1,515 MuSciClaims items in the direct decision (D) setting, InternVL3 achieves the highest overall macro F1 (0.70), followed by Sonnet (0.64), Qwen2.5 (0.63), DeepSeek (0.58), and 4o (0.51), while Llama-3.2 (0.45), 4o-mini (0.43), Phi-4 (0.43), Molmo (0.43), and Llava-Next (0.33) score lower.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.989342573193958,
+    "fidelity": 0.9175076665025296,
+    "numbers_in_source": 0.9730796028906981,
+    "table_cell_matches": 0.8527396642505701,
+    "_tokens": 1532
+   },
+   "liquid": {
+    "relevancy": 0.9431609156332198,
+    "fidelity": 0.9098614678986585,
+    "numbers_in_source": 0.9697609931423565,
+    "table_cell_matches": 0.9323938775841122,
+    "_tokens": 1397
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9525741268224334,
+    "_tokens": 1721
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.975,
+    "fidelity": 0.931,
+    "numbers_in_source": 0.965,
+    "table_cell_matches": 0.913
+   },
+   "score": 0.913,
+   "spread": 0.1
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The dataset size (1,515 items) and the direct-decision rows for 4o and 4o-mini.",
+   "reason": "The quoted spans and visible scores match and support the stated ordering among the visible models, but the top of Table 1 is cut off, so the 4o and 4o-mini scores cannot be checked."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Across all 1,515 MuSciClaims items in the reasoning-then-decision (R→D) setting, o3 and o4-mini tie for the highest overall performance at 0.72 macro F1 (o3: precision 0.73, recall 0.72; o4-mini: precision 0.75, recall 0.72).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9932861561348615,
+    "fidelity": 0.9706288290852217,
+    "numbers_in_source": 0.9931920203494151,
+    "table_cell_matches": 0.986645555670837,
+    "_tokens": 1079
+   },
+   "liquid": {
+    "relevancy": 0.9386642107304031,
+    "fidelity": 0.9117396950757221,
+    "numbers_in_source": 0.9582209996467599,
+    "table_cell_matches": 0.9750212030306975,
+    "_tokens": 990
+   },
+   "baseten": {
+    "relevancy": 0.9875683491468141,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1281
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.947,
+    "numbers_in_source": 0.952,
+    "table_cell_matches": 0.926
+   },
+   "score": 0.926,
+   "spread": 0.169
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The dataset size of 1,515 items is not shown in this crop.",
+   "reason": "The highlighted text confirms the tie for highest macro F1 at 0.72, and both R→D rows match the reported overall precision, recall, and F1 values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "VLMs exhibit strong bias toward SUPPORT, attaining high SUPPORT recall (0.70 to 0.93) and low precision (0.37 to 0.62) in D for 9 of 10 models (DeepSeek recall 0.43), alongside low CONTRADICT recall and high precision (D recall 0.00 for Llava-Next to 0.64 for InternVL3; o3 R→D recall 0.61, precision 0.82; o4-mini R→D recall 0.57, precision 0.88).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9837451014468618,
+    "fidelity": 0.7096501116679456,
+    "numbers_in_source": 0.7887693035136287,
+    "table_cell_matches": 0.4933628166424314,
+    "_tokens": 1507
+   },
+   "liquid": {
+    "relevancy": 0.915390431616886,
+    "fidelity": 0.8585522510574407,
+    "numbers_in_source": 0.971729967271456,
+    "table_cell_matches": 0.8329668939069349,
+    "_tokens": 1412
+   },
+   "baseten": {
+    "relevancy": 0.9968273171575148,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1712
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.816,
+    "numbers_in_source": 0.895,
+    "table_cell_matches": 0.694
+   },
+   "score": 0.694,
+   "spread": 0.34
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "",
+   "reason": "Table 1 supports the SUPPORT bias, but only 8 of the 9 models with D rows have SUPPORT recall of 0.70–0.93, not 9 of 10; DeepSeek is the sole exception at 0.43."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "fail",
+   "unseen": "Nothing material. The manual-analysis text on the right does not bear on the numbers.",
+   "reason": "The quoted sentences and the 4o D row match, and the direction is right, but 'in D for 9 of 10 models' is wrong: o3 and o4-mini have no D rows, so 8 of the 9 models with D rows (all but DeepSeek, 0.43) have SUPPORT recall of 0.70–0.93; counting o3 (R→D precision 0.67) also breaks the stated 0.37–0.62 precision range, so the finding should be restated as '8 of 9 models with D rows'."
+  },
+  "final": "fail"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F4",
+  "tier": "secondary",
+  "statement": "Prompting VLMs to reason before judging (R→D vs. D) improves overall macro F1 by 0.02 to 0.04 for closed-source models (4o-mini 0.43 to 0.47, 4o 0.51 to 0.55, Sonnet 0.64 to 0.66) and by 0.05 for Llava-Next (0.33 to 0.38), but drops F1 by 0.04 to 0.15 for the other 6 open-source models (Molmo 0.43 to 0.39, Phi-4 0.43 to 0.34, Llama-3.2 0.45 to 0.35, Qwen2.5 0.63 to 0.50, DeepSeek 0.58 to 0.44, InternVL3 0.70 to 0.55).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8928487074979713,
+    "fidelity": 0.5869125013252432,
+    "numbers_in_source": 0.8874636351110742,
+    "table_cell_matches": 0.7109794083105759,
+    "_tokens": 2129
+   },
+   "liquid": {
+    "relevancy": 0.8361588106327521,
+    "fidelity": 0.9180379301353274,
+    "numbers_in_source": 0.9853381964203409,
+    "table_cell_matches": 0.8967540724352945,
+    "_tokens": 2005
+   },
+   "baseten": {
+    "error": "HTTPSConnectionPool(host='inference.baseten.co', port=443): Max retries exceeded with url: /v1/systemone (Caused by NewConnectionError(\"HTTPSConnection(host='inference.baseten.co', port=443): Failed to establish a new connection: [Errno 61] Connection refused\"))",
+    "_tokens": 0
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.865,
+    "fidelity": 0.752,
+    "numbers_in_source": 0.936,
+    "table_cell_matches": 0.804
+   },
+   "score": 0.752,
+   "spread": 0.331
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The quoted InternVL3 R→D row and the Table 1 model-level D and R→D macro-F1 values and exact changes.",
+   "reason": "Both highlighted prose quotes match and support the general direction of the finding, but Table 1 is outside the crop, so the third quoted span and the exact model-level comparisons cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Across domains (288 Physics, 309 Chemistry, and 918 Biology items), models perform worst on Physics (best F1 0.57 by o4-mini R→D and InternVL3 D; o3 R→D 0.54; Sonnet R→D 0.51), better on Chemistry (best F1 0.72 by InternVL3 D; o3 and o4-mini R→D 0.71; Sonnet R→D 0.66), and highest overall on Biology (0.77 by o3 and o4-mini R→D; InternVL3 D 0.74; Sonnet R→D 0.70).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9878455266354411,
+    "fidelity": 0.6916653755832814,
+    "numbers_in_source": 0.9022323728523908,
+    "table_cell_matches": 0.8728220709816811,
+    "_tokens": 1626
+   },
+   "liquid": {
+    "relevancy": 0.951239679982872,
+    "fidelity": 0.9144907569919662,
+    "numbers_in_source": 0.9538516878205946,
+    "table_cell_matches": 0.8956788822858928,
+    "_tokens": 1484
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1805
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.819,
+    "numbers_in_source": 0.934,
+    "table_cell_matches": 0.9
+   },
+   "score": 0.819,
+   "spread": 0.223
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Domain subset sizes, o3 and Sonnet results, and the table's domain and metric headers.",
+   "reason": "The highlighted quote supports the stated direction and both highlighted rows contain the cited values, but the cropped-out headers prevent independent verification of the domain-specific F1 columns."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F6",
+  "tier": "tertiary",
+  "statement": "Per-domain class results show CONTRADICT recall is lowest in Physics (peaking at 0.38 for InternVL3 D and 0.34 for o3 and o4-mini R→D), higher in Chemistry (peaking at 0.66 for InternVL3 D, 0.61 for o3 R→D, and 0.56 for o4-mini R→D), and highest in Biology (peaking at 0.71 for InternVL3 D, 0.69 for o3 R→D, and 0.64 for o4-mini R→D).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9468044087295255,
+    "fidelity": 0.7301495294629347,
+    "numbers_in_source": 0.9408768123375036,
+    "table_cell_matches": 0.5936782933690636,
+    "_tokens": 1469
+   },
+   "liquid": {
+    "relevancy": 0.8923938078141637,
+    "fidelity": 0.8542881659897162,
+    "numbers_in_source": 0.9455894929648566,
+    "table_cell_matches": 0.837736361321957,
+    "_tokens": 1333
+   },
+   "baseten": {
+    "relevancy": 0.8519528019683106,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1691
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.897,
+    "fidelity": 0.849,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.743
+   },
+   "score": 0.743,
+   "spread": 0.244
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the domain or column headers, the o3 and o4-mini R→D rows, or the other model rows needed to confirm the domain-wide peaks.",
+   "reason": "All three highlighted InternVL3 D rows match the quoted spans, and the values at the cited column position increase from 0.38 to 0.66 to 0.71."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On the 918-item Biology subset, prompting VLMs to identify relevant panels before reasoning (I→R→D) reduces claim verification F1 compared to full-figure reasoning (R→D) for 4o-mini (0.46 to 0.40) and 4o (0.56 to 0.47), while leaving Sonnet (0.70 vs. 0.70) and InternVL3 (0.58 vs. 0.58) unchanged.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9383084874418468,
+    "fidelity": 0.9204853866245863,
+    "numbers_in_source": 0.9892266487812283,
+    "table_cell_matches": 0.7731392630849556,
+    "_tokens": 1221
+   },
+   "liquid": {
+    "relevancy": 0.8720172857079226,
+    "fidelity": 0.9720457776236427,
+    "numbers_in_source": 0.9851702546606453,
+    "table_cell_matches": 0.8423953622701124,
+    "_tokens": 1127
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1415
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.93,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.96,
+    "table_cell_matches": 0.811
+   },
+   "score": 0.811,
+   "spread": 0.108
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The Biology subset size (918) and the Table 2 rows for Sonnet and InternVL3.",
+   "reason": "The visible rows confirm the F1 decreases for 4o-mini and 4o, but Table 2 is cut off before the Sonnet and InternVL3 rows, so the reported ties cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On explicit Evidence Localization over the Biology subset, Sonnet achieves the highest panel-identification F1 at 0.70 (precision 0.62, recall 0.80), followed by 4o at 0.61 (precision 0.53, recall 0.70), InternVL3 at 0.55 (precision 0.46, recall 0.68), and 4o-mini at 0.50 (precision 0.37, recall 0.77).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9838664546454954,
+    "fidelity": 0.9443595925636541,
+    "numbers_in_source": 0.9959743321910336,
+    "table_cell_matches": 0.8390873332941884,
+    "_tokens": 1298
+   },
+   "liquid": {
+    "relevancy": 0.8923938078141637,
+    "fidelity": 0.9263262110422054,
+    "numbers_in_source": 0.9738699805647778,
+    "table_cell_matches": 0.7982844897168427,
+    "_tokens": 1202
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1490
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.954,
+    "table_cell_matches": 0.824
+   },
+   "score": 0.824,
+   "spread": 0.103
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The InternVL3 row in Table 3, including precision 0.46, recall 0.68, and F1 0.55.",
+   "reason": "The quoted spans and all three visible rows match, but Table 3 is cut off before the InternVL3 row, so its scores and the full four-model ranking cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "On a randomly sampled class-balanced subset of 101 Biology items, supplying gold panel names as textual hints (TH→R→D) raises weighted F1 above both R→D and I→R→D across all 4 models (4o-mini, GPT-4o, Sonnet, InternVL3), and supplying only the cropped relevant panel (VH→R→D) yields further gains for 4o-mini, GPT-4o, and InternVL3 while remaining visually slightly below TH→R→D for Sonnet.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7921817809603116,
+    "fidelity": 0.4462335837680881,
+    "numbers_in_source": 0.904342595916542,
+    "table_cell_matches": 0.4496644940411573,
+    "_tokens": 791
+   },
+   "liquid": {
+    "relevancy": 0.4884423360391291,
+    "fidelity": 0.43676198558162,
+    "numbers_in_source": 0.8912787497148874,
+    "table_cell_matches": 0.5745776480239246,
+    "_tokens": 722
+   },
+   "baseten": {
+    "relevancy": 0.7549149868676283,
+    "fidelity": 0.5621765008857981,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.5312093733737563,
+    "_tokens": 976
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.679,
+    "fidelity": 0.482,
+    "numbers_in_source": 0.871,
+    "table_cell_matches": 0.518
+   },
+   "score": 0.482,
+   "spread": 0.304
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Biology designation, the four-model count and roster from Figure 2, and the model-specific weighted F1 comparisons, including Sonnet’s slight decline with VH→R→D relative to TH→R→D.",
+   "reason": "The crop shows both quoted spans in full, confirms n=101, and supports the general direction of improvement with textual hints and then with relevant-panel-only input."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the Biology restriction, the 'weighted F1' metric, the TH→R→D, VH→R→D and I→R→D rows for any model, or any Sonnet and InternVL3 results. It therefore cannot confirm the 'all 4 models' claim, the per-model gains, or the Sonnet exception (VH slightly below TH). The visible table (columns F+C, C, F; 4o-mini and 4o only) is not the evidence for those details.",
+   "reason": "Both quoted spans are fully visible and match, n=101 and 'class-balanced' are confirmed, and the text supports the general direction (TH much better than baseline, VH better still); the per-model details are outside the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On the Basic Visual Understanding diagnostic over Biology figures, Sonnet achieves the highest Exact Match QA accuracy at 78.65%, followed by InternVL3 at 68.41%, GPT-4o at 54.90%, and 4o-mini at 42.27%.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.982283270535665,
+    "fidelity": 0.8911202037719796,
+    "numbers_in_source": 0.9920197438712308,
+    "table_cell_matches": 0.8618478114126416,
+    "_tokens": 839
+   },
+   "liquid": {
+    "relevancy": 0.9098614678986585,
+    "fidelity": 0.9117396950757221,
+    "numbers_in_source": 0.9694201617545114,
+    "table_cell_matches": 0.8542881659897162,
+    "_tokens": 793
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1032
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.918,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.838
+   },
+   "score": 0.838,
+   "spread": 0.072
+  },
+  "why_vision": [
+   "flagged: number_not_in_pdf_text"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "Figure 3’s plot, the four exact-match accuracy values, the full model ranking, and the Biology subset label",
+   "reason": "The crop shows both quoted spans and identifies Sonnet as the best performer at approximately 78%, but it omits the Figure 3 plot needed to verify the exact values and the order of the remaining models."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On Cross-Modal Aggregation over Biology claims, 4o-mini scores higher with caption alone (C) than with figure plus caption (F+C) in both D (F+C 0.42 vs. C 0.46, F 0.38) and R→D (0.46 vs. 0.50, 0.45), while 4o (D: 0.52 vs. 0.50, 0.45; R→D: 0.56 vs. 0.44, 0.51), Sonnet (D: 0.68 vs. 0.58, 0.60; R→D: 0.70 vs. 0.51, 0.64), and InternVL3 (D: 0.74 vs. 0.64, 0.68; R→D: 0.58 vs. 0.47, 0.47) achieve most of their multimodal F1 from a single modality.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9831066328096354,
+    "fidelity": 0.9374290824393672,
+    "numbers_in_source": 0.9792084839468924,
+    "table_cell_matches": 0.9453375800376336,
+    "_tokens": 2349
+   },
+   "liquid": {
+    "relevancy": 0.8513865779601923,
+    "fidelity": 0.8264340198766287,
+    "numbers_in_source": 0.975852047628136,
+    "table_cell_matches": 0.877089498367494,
+    "_tokens": 2204
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9669140216112958,
+    "_tokens": 2560
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.942,
+    "fidelity": 0.872,
+    "numbers_in_source": 0.96,
+    "table_cell_matches": 0.93
+   },
+   "score": 0.872,
+   "spread": 0.141
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Biology-only scope and the definitions of D and R→D are not shown.",
+   "reason": "The highlighted text and all reported scores match Table 4, whose caption identifies the modality conditions; caption alone beats F+C for 4o-mini in both settings, and the best single-modality score is within 0.11 of F+C for every other model and setting."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On Epistemic Sensitivity over Biology (original, perturbed) pairs, InternVL3 D is most sensitive (Obs 67%, Inf 72%, Both 50%, None 65%), followed by Sonnet (D: 47%, 50%, 0%, 45%; R→D: 47%, 54%, 0%, 52%), whereas InternVL3 R→D (60%, 39%, 0%, 35%), 4o (D: 13%, 30%, 0%, 23%; R→D: 7%, 26%, 0%, 27%), and 4o-mini (D: 13%, 13%, 0%, 12%; R→D: 20%, 28%, 0%, 22%) show low sensitivity, with 7 of 8 setups at 0% when both observation and inference are perturbed.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9850014631776653,
+    "fidelity": 0.9089490615580781,
+    "numbers_in_source": 0.991012787715324,
+    "table_cell_matches": 0.8715813206539275,
+    "_tokens": 2583
+   },
+   "liquid": {
+    "relevancy": 0.870721626875994,
+    "fidelity": 0.8978195100129135,
+    "numbers_in_source": 0.9676594574531513,
+    "table_cell_matches": 0.9089089111584988,
+    "_tokens": 2531
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.7057850278370112,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 2817
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.946,
+    "fidelity": 0.838,
+    "numbers_in_source": 0.925,
+    "table_cell_matches": 0.898
+   },
+   "score": 0.838,
+   "spread": 0.203
+  },
+  "why_vision": [
+   "flagged: span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The Sonnet, 4o, and 4o-mini rows and the column headers are outside the crop, so the full model ranking and the seven-of-eight count cannot be verified.",
+   "reason": "The visible prose quote and both InternVL rows match and show the lowest sensitivity when both components are perturbed, but the cropped-off rows prevent verification of the full quote, numbers, and comparison."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "In a second-round manual verification on a subset of perturbed claims, all 3 annotators achieved 100% agreement that every perturbed claim contradicts its corresponding supported claim.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.28358856558856455,
+    "fidelity": 0.9524179194870689,
+    "numbers_in_source": 0.9811243884078612,
+    "_tokens": 529
+   },
+   "liquid": {
+    "relevancy": 0.2500822452124025,
+    "fidelity": 0.899921025547098,
+    "numbers_in_source": 0.9577557927100392,
+    "_tokens": 470
+   },
+   "baseten": {
+    "relevancy": 0.24508501313237172,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 673
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.26,
+    "fidelity": 0.941,
+    "numbers_in_source": 0.954
+   },
+   "score": 0.26,
+   "spread": 0.071
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The highlighted sentence spans both columns and confirms that all three annotators agreed (100%) that every perturbed claim in the reviewed subset contradicted its corresponding supported claim."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The size of the annotated subset is not shown in the crop, and the statement does not give it.",
+   "reason": "The highlight starts with 'We' at the bottom of the left column and continues at the top of the right column, giving the full quote. It states that all three annotators agreed (100% agreement) that every perturbed claim contradicts its supported claim. The surrounding text confirms this was a second round of manual annotation on a subset of the data."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "In a qualitative error analysis of 100 randomly sampled o3 (R→D) errors on MuSciClaims, 27% were attributed to lack of domain expertise, 23% to visual understanding, 23% to visual perception, 17% to cross-modal aggregation, and 10% to other errors.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7196986714951952,
+    "fidelity": 0.40784115437221063,
+    "numbers_in_source": 0.838640791889132,
+    "_tokens": 873
+   },
+   "liquid": {
+    "relevancy": 0.7136581670934629,
+    "fidelity": 0.86941481543974,
+    "numbers_in_source": 0.9461812043890735,
+    "_tokens": 789
+   },
+   "baseten": {
+    "relevancy": 0.5926665999540697,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 1021
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.675,
+    "fidelity": 0.741,
+    "numbers_in_source": 0.893
+   },
+   "score": 0.675,
+   "spread": 0.539
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Visual Perception (23%)",
+   "reason": "The quoted spans, sample count, and four visible category shares match, but the crop omits the Visual Perception entry, so its 23% share cannot be verified."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Providing few-shot examples from 45 held-out Cell claims improves Biology D-setting F1 over zero-shot (k=0) for all 3 tested models, peaking at k=1 for 4o-mini (0.42 to 0.45; k=3 0.44, k=5 0.43) and GPT-4o (0.52 to 0.60; k=3 0.57, k=5 0.56), and at k=1 and k=5 for Sonnet (0.68 to 0.71; k=3 0.69, k=5 0.71).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9225859379530118,
+    "fidelity": 0.6335163292707412,
+    "numbers_in_source": 0.9131818905960979,
+    "table_cell_matches": 0.6129779864760199,
+    "_tokens": 1792
+   },
+   "liquid": {
+    "relevancy": 0.7299040527472771,
+    "fidelity": 0.9707615560458098,
+    "numbers_in_source": 0.9887225973282716,
+    "table_cell_matches": 0.9320286514659214,
+    "_tokens": 1664
+   },
+   "baseten": {
+    "relevancy": 0.8175744761936437,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1983
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.823,
+    "fidelity": 0.84,
+    "numbers_in_source": 0.936,
+    "table_cell_matches": 0.774
+   },
+   "score": 0.774,
+   "spread": 0.337
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The 45-claim pool, the table's column headers, and the other model and shot-count rows.",
+   "reason": "The highlighted prose supports a general few-shot improvement, but the crop shows only GPT-4o's k=1 row without column headers, so it cannot verify the reported F1 scores or model-specific peaks."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "On Biology claims reformulated as a 2-class task (SUPPORT vs. NONSUPPORT), overall macro F1 remains close to 3-class scores for 4o-mini (D 0.47, R→D 0.51, I→R→D 0.37), 4o (D 0.50, R→D 0.56, I→R→D 0.45), and Sonnet (D 0.70, R→D 0.71, I→R→D 0.68), with NONSUPPORT precision 0.89 to 0.97 and recall 0.18 to 0.58.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9509393788324476,
+    "fidelity": 0.7874833823220528,
+    "numbers_in_source": 0.9516102937102502,
+    "table_cell_matches": 0.840338196331451,
+    "_tokens": 1663
+   },
+   "liquid": {
+    "relevancy": 0.9089089111584988,
+    "fidelity": 0.6352640476916852,
+    "numbers_in_source": 0.9030013435014896,
+    "table_cell_matches": 0.870721626875994,
+    "_tokens": 1545
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.7981867777396212,
+    "_tokens": 1885
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.928,
+    "fidelity": 0.768,
+    "numbers_in_source": 0.891,
+    "table_cell_matches": 0.836
+   },
+   "score": 0.768,
+   "spread": 0.246
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The other model and setting rows, the table headers, the full NONSUPPORT precision and recall ranges, and the three-class macro F1 scores.",
+   "reason": "The highlighted quote and Sonnet R→D row match, including the visible 0.71, but the quote compares class-level precision and recall and does not establish that two-class macro F1 remains close to three-class macro F1."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "On Biology claims, 4o-mini (D 0.41 vs. 0.47; R→D 0.46 vs. 0.48; I→R→D 0.40 vs. 0.41), 4o (D 0.52 vs. 0.53; R→D 0.56 vs. 0.59; I→R→D 0.47 vs. 0.50), and Sonnet (D 0.68 vs. 0.69; R→D 0.70 vs. 0.72) achieve higher overall F1 on multi-panel than single-panel figures, with Sonnet I→R→D as the sole exception (0.70 single-panel vs. 0.68 multi-panel).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9595029742472295,
+    "fidelity": 0.8773657033903015,
+    "numbers_in_source": 0.9773426876752276,
+    "table_cell_matches": 0.821420875406435,
+    "_tokens": 2045
+   },
+   "liquid": {
+    "relevancy": 0.7730002840433254,
+    "fidelity": 0.9443876885101722,
+    "numbers_in_source": 0.9630251496010663,
+    "table_cell_matches": 0.8694147753882666,
+    "_tokens": 1902
+   },
+   "baseten": {
+    "relevancy": 0.8175744761936437,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 2264
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.85,
+    "fidelity": 0.925,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.861
+   },
+   "score": 0.85,
+   "spread": 0.187
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Table 12's column headers and all rows other than Sonnet R→D, including the Sonnet I→R→D exception.",
+   "reason": "Both quoted spans are visible and match, and the prose supports the average multi-panel advantage, but the cropped table does not show enough to verify the full set of F1 comparisons or the sole exception."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Total closed-source API costs across all experiments were approximately 400 USD for OpenAI models and 160 USD for Claude, while open-source experiments required approximately 40 total GPU hours on 4 A6000 GPUs (48 GB each).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.929380652017793,
+    "fidelity": 0.9911897488048527,
+    "numbers_in_source": 0.996539943824531,
+    "_tokens": 727
+   },
+   "liquid": {
+    "relevancy": 0.7689179107475311,
+    "fidelity": 0.8843731882883168,
+    "numbers_in_source": 0.975852047628136,
+    "_tokens": 650
+   },
+   "baseten": {
+    "relevancy": 0.9046505351008906,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 882
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.868,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.982
+   },
+   "score": 0.868,
+   "spread": 0.16
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full quote is visible and confirms that OpenAI cost more than Claude (about $400 versus $160) and that the open-source experiments used about 40 total GPU hours on four A6000 GPUs with 48 GB each."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "MuSciClaims contains 1,515 (claim, figure) pairs equally balanced across 3 classes (505 SUPPORT, 505 CONTRADICT, and 505 NEUTRAL), with 918 pairs from biology, 309 from chemistry, and 288 from physics.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5347719662399613,
+    "fidelity": 0.9138133218198532,
+    "numbers_in_source": 0.9577289527303133,
+    "_tokens": 740
+   },
+   "liquid": {
+    "relevancy": 0.310534586908536,
+    "fidelity": 0.8901534902387225,
+    "numbers_in_source": 0.9352509608089142,
+    "_tokens": 657
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 890
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.448,
+    "fidelity": 0.929,
+    "numbers_in_source": 0.947
+   },
+   "score": 0.448,
+   "spread": 0.224
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o2-e4a/Lal-et-al-2025-MuSciClaims-Multimodal-Scientific/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "Both quoted spans are visible and match, and the crop confirms the total and subject counts and establishes 505 NEUTRAL pairs by stating that the 1,515 pairs are evenly split across three classes."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not state the NEUTRAL count of 505 directly; it follows from 1515 data points split equally across 3 classes. The crop also does not use the term '(claim, figure) pairs', though it describes each claim being paired with a figure.",
+   "reason": "Both highlighted spans are fully visible and match the quotes, and the crop shows 505 SUPPORT, 505 CONTRADICT, 1515 total, and 918/309/288 for biology/chemistry/physics (summing to 1515). The equal three-way split implies 505 NEUTRAL."
+  },
+  "final": "pass"
+ }
+]

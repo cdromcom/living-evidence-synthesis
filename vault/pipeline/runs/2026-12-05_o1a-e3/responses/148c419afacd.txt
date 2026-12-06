@@ -1,0 +1,338 @@
+{
+  "nodes": [
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "secondary",
+      "statement": "GPT 5 inserted errors into machine learning research reports that LLMs found harder to identify than errors inserted by Gemini 2.5 Pro at every candidate cutoff (log-odds: -0.48, -0.55, -0.41 and -0.49 vs. 0.0).",
+      "quote": "GPT 5 -0.48(±0.19) -0.55(±0.14) -0.41(±0.11) -0.49(±0.11)",
+      "page": 15,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "The model that inserted an error affected how often it was found.",
+        "E-F2": "Differences in error difficulty matter when comparing the detection models.",
+        "E-F3": "The regression quantified the difficulty gap between the two sets of inserted errors.",
+        "E-F4": "The difficulty gap persisted at every tested candidate cutoff."
+      }
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "secondary",
+      "statement": "With a cap of 10, GPT 5 and DeepSeek Reasoner v3.1 flagged more passages per machine learning research report than Claude Sonnet 4.5, Grok 4 and Gemini 2.5 Pro (medians: 9 and 9 vs. 5, 4-5 and 4).",
+      "quote": "This is especially evident in the median counts: DeepSeek Reasoner v3.1 and GPT 5 typically produce 9 error spans, whereas Claude Sonnet 4.5 and Grok 4 produce around 5, and Gemini 2.5 Pro produces only 4.",
+      "page": 16,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F4"],
+      "link_reasons": {
+        "E-F1": "Models had different numbers of chances to flag the inserted error under the same cap.",
+        "E-F4": "Shorter candidate lists help explain why some models stopped gaining at higher cutoffs."
+      }
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "secondary",
+      "statement": "GPT 5 inserted more errors that human raters judged scientifically valid than Gemini 2.5 Pro did in the same 59 ICML research reports (validity: 57 of 59, 97% vs. 53 of 59, 90%).",
+      "quote": "We find that 53/59 (90%) of the Gemini 2.5 Pro-inserted errors and 57/59 (97%) of the GPT 5-inserted errors are judged to be valid scientific errors.",
+      "page": 12,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "Human raters confirmed that most inserted errors were valid targets for detection.",
+        "E-F2": "The detection models were compared on a benchmark whose inserted errors were mostly valid in the human audit.",
+        "E-F3": "The validity audit showed that the two insertion models produced different shares of valid errors.",
+        "E-F4": "The audit checked whether the target errors counted at each candidate cutoff were scientifically valid."
+      }
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "statement": "Human raters independently reviewing 29 ICML research reports agreed less on whether a model found the error than on whether it was valid (253 of 285 vs. 100%; identification Krippendorff's alpha: 0.73).",
+      "quote": "We obtain α = 0.73 with a 95% confidence interval of [0.62, 0.80], indicating substantial inter-annotator agreement.",
+      "page": 12,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F9"],
+      "link_reasons": {
+        "E-F1": "Human raters sometimes disagreed about whether an LLM had found the inserted error.",
+        "E-F2": "The rater study showed uncertainty in the judgments used to check the model comparisons.",
+        "E-F9": "Only cases on which both raters agreed became reference labels for the automated scorer."
+      }
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "statement": "The bespoke scorer used Levenshtein similarity or an LLM judge to match flagged passages to inserted errors in machine learning research reports and agreed with human consensus (253 judgments; Krippendorff's alpha: 0.93, 95% CI 0.89-0.96).",
+      "quote": "To quantify overall agreement, we compute Krippendorff’s alpha between the automated metric and human annotators, obtaining α = 0.93 with a 95% confidence interval of [0.89, 0.96].",
+      "page": 13,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "The human comparison checked the scorer used to count successful detections.",
+        "E-F2": "Agreement with humans supported the scoring rule used to compare detection models.",
+        "E-F3": "The human comparison checked the scoring rule used for errors from both insertion models.",
+        "E-F4": "The human comparison checked how the scorer decided whether returned passages matched the inserted error."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "Against human labels on 19 peer-reviewed research reports, the bespoke scorer beat either component alone at judging whether an error was found (F1 score for identified errors: 0.78 vs. 0.73 for Levenshtein and 0.63 for the LLM judge).",
+      "quote": "Identified 0.68 0.90 0.78 42",
+      "page": 32,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F9"],
+      "link_reasons": {
+        "E-F9": "A separate pilot showed that combining the two scoring methods improved the F1 score for identified errors."
+      }
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "statement": "Gemini 2.5 Pro and GPT 5 inserted errors into 100 non-ML computer science research reports, and more of Gemini 2.5 Pro's errors made it through filtering and PDF compilation (241 of 742, 32% vs. 113 of 1735, 7%).",
+      "quote": "Similar to the main benchmark, we observe substantial filtering of GPT 5-inserted errors, with only 7% retained, whereas Gemini 2.5 Pro-inserted errors are preserved at a higher rate (32%).",
+      "page": 36,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F11"],
+      "link_reasons": {
+        "E-F11": "The retention gap shows how filtering shaped the errors used to test detection outside machine learning."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "tertiary",
+      "statement": "GPT 5 led its peers at finding errors in ICML research reports across the largest categories (log-odds scores: assumptions 1.68, 361 errors; algorithms and proofs 2.17, 181; analyses 6.59, 97).",
+      "quote": "GPT 5 6.59 [3.13, 9.77] 1",
+      "page": 35,
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports_EVD": ["E-F2"],
+      "link_reasons": {
+        "Q-Q1": "The subgroup analysis compared how well LLMs found different kinds of scientific errors.",
+        "Q-Q3": "The subgroup rankings show which model led at finding and localizing errors by type.",
+        "E-F2": "The overall leader also ranked first in each of the largest error categories."
+      }
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "tertiary",
+      "statement": "Gemini 2.5 Pro and GPT 5 generated errors for 623 ICML research reports, but more of Gemini 2.5 Pro's errors survived filtering and PDF compilation (1287 of 4025, 32% vs. 468 of 9154, 5%).",
+      "quote": "PDF Compilation 448 (72%) 1287 (32%) 265 (43%) 468 (5%)",
+      "page": 7,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The detection rates reflect the errors that survived filtering, not all generated errors.",
+        "E-F5": "Unequal retention offers a possible explanation for the difference in difficulty between insertion models."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can LLMs detect errors that undermine key claims in research reports?",
+      "original_wording": "In this work, we introduce Fault Localization Across Writing in Science (FLAWS), an automated benchmark consisting of 713 paper-error pairs designed to evaluate how effectively LLMs detect errors that undermine key claims in research papers."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can LLMs rank passages by how likely they are to contain a major error?",
+      "original_wording": "To accomplish this vision, we build our benchmark and evaluation metrics to assess LLMs’ abilities to identify the text containing errors, and also ask LLMs to rank the output texts according to the chances of containing a major error."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How well can LLMs pinpoint where errors occur in research reports?",
+      "original_wording": "We evaluate five leading LLMs on our benchmark and provide a ranking of their ability to identify and localize errors in scientific papers, as shown in Table 1."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Frontier LLMs miss most errors that undermine research claims even when they can flag several passages.",
+      "quote": "Current frontier LLMs have an accuracy of no more than 39.1% in identifying the errors presented in FLAWS when allowed to output 10 error text candidates.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes how often the tested models miss claim-undermining errors.",
+        "Q-Q3": "The claim shows that allowing several guesses still leaves most error locations unflagged.",
+        "E-F1": "The best detection rate remained below half even at the largest tested candidate cutoff."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Frontier LLMs differ in how accurately they find errors that undermine research claims.",
+      "quote": "For immediate deployment in peer review workflows, we recommend leveraging GPT 5 as the primary error identification LLM, since it demonstrates the strongest performance overall.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2", "E-F4"],
+      "link_reasons": {
+        "Q-Q1": "The claim shows that detection accuracy depends on which model does the checking.",
+        "Q-Q3": "The claim distinguishes models by how well their flagged passages pinpoint the error.",
+        "E-F1": "The benchmark recorded different detection rates for the tested models.",
+        "E-F2": "The overall model ranking showed a clear leader on the benchmark.",
+        "E-F4": "The comparison across candidate cutoffs showed how model performance varied with list length."
+      }
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Some LLMs find more research errors when human reviewers can check longer lists of flagged passages.",
+      "quote": "When sufficient manual review capacity is available, GPT 5 and DeepSeek Reasoner v3.1 may be preferable, as their performance scales with larger k.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F4", "E-F6"],
+      "link_reasons": {
+        "Q-Q2": "The claim shows that useful matches can occur farther down some models' ranked lists.",
+        "Q-Q3": "The claim explains why checking more passages can help reviewers locate the error.",
+        "E-F4": "Detection improved for some models as more ranked candidates were considered.",
+        "E-F6": "The models that benefited from larger cutoffs also tended to return longer candidate lists."
+      }
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "An LLM that does better with longer lists can lose its advantage when reviewers check fewer passages.",
+      "quote": "When manual effort is limited, Grok 4 is preferred over DeepSeek Reasoner v3.1.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F4"],
+      "link_reasons": {
+        "Q-Q2": "The claim shows why a model's performance near the top of its list matters when review time is limited.",
+        "Q-Q3": "The claim shows that the better model for pinpointing errors can depend on how many passages get checked.",
+        "E-F4": "The cutoff comparison showed why a model that benefits from longer lists need not lead when fewer passages are checked."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Automated scoring that combines text matching with an LLM judge can agree closely with human raters.",
+      "quote": "This indicates strong agreement, demonstrating that our automated evaluation metric reliably reflects inter-annotator human judgment in identifying errors.",
+      "answers_QUE": ["Q-Q2"],
+      "supports": ["E-F8", "E-F9", "E-F10"],
+      "link_reasons": {
+        "Q-Q2": "The claim supports the scoring method used to check whether ranked passages contain the target error.",
+        "E-F8": "Independent human ratings established which cases had a consensus label.",
+        "E-F9": "The combined scorer agreed closely with the human consensus labels.",
+        "E-F10": "The pilot showed that combining the methods improved the F1 score for identified errors."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "LLMs appear to struggle to find scientific errors in computer science outside machine learning too.",
+      "quote": "Nevertheless, the results suggest that the observed trends are not specific to machine learning papers.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The claim extends the detection result beyond the machine learning reports in the main benchmark.",
+        "Q-Q3": "The extension suggests that pinpointing the target error remains difficult outside machine learning.",
+        "E-F11": "The preliminary extension found low detection performance on non-ML computer science reports."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Some inserted errors cannot be identified from the research report alone, even though the benchmark requires this.",
+      "quote": "In our manual annotations (Section 5.1), we found that 1 out of 58 errors (1.7%) was invalid, as it could not be directly identified from the contents of the paper alone, a criterion explicitly imposed during error generation.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F7"],
+      "link_reasons": {
+        "E-F1": "A missed target can reflect an invalid insertion rather than a detection failure.",
+        "E-F2": "Model rankings may count misses on errors that cannot be verified from the report.",
+        "E-F3": "An invalid insertion can look like a particularly difficult error.",
+        "E-F4": "A longer candidate list cannot make an error verifiable from the report alone.",
+        "E-F7": "The audit illustrates that scientific validity is not guaranteed by the insertion pipeline."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "A fixed benchmark can enter newer models' training data, so future scores may reflect prior exposure.",
+      "quote": "Over time, it may become outdated as newer generations of LLMs are released and the risk of data contamination increases when models are trained on more recent data (Deng et al., 2024; Sainz et al., 2023).",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "E-F1": "Prior exposure could inflate future detection scores.",
+        "E-F2": "Different exposure across models could change future rankings.",
+        "E-F3": "Prior exposure could change how difficult each set of inserted errors appears.",
+        "E-F4": "Prior exposure could change where the target appears in a model's candidate list."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Extensive filtering of generated errors makes the benchmark resource-intensive to build and update.",
+      "quote": "However, this process remains resource-intensive and requires extensive filtering: only about 5% of GPT 5-generated errors survive the multi-step filtering process (see Section 3.2.2 for details).",
+      "applies_to": ["E-F14"],
+      "link_reasons": {
+        "E-F14": "Low retention means the pipeline must generate many more errors than it can use."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The main benchmark draws only on ICML 2025 reports, so evidence about other fields is limited.",
+      "quote": "Currently, the main FLAWS dataset consists only of papers from ICML 2025, which are primarily focused on AI and machine learning.",
+      "applies_to": ["E-F1", "E-F2", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Detection rates from a single conference may not carry over to other fields.",
+        "E-F2": "A ranking based on machine learning reports may not hold in other fields.",
+        "E-F11": "The non-ML extension provides only preliminary evidence beyond the main benchmark's field."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "Unequal filtering may explain the difficulty gap attributed to the models that inserted the errors.",
+      "quote": "These differences may result from either a genuine systematic difference in the error generated by Gemini 2.5 Pro and GPT 5, or Gemini 2.5 Pro filtering out fewer easy errors than GPT 5 during the multi-step filtration during insertion.",
+      "applies_to": ["E-F3", "E-F5"],
+      "link_reasons": {
+        "E-F3": "The comparison cannot separate differences in error generation from differences in filtering.",
+        "E-F5": "The insertion-model coefficient may partly reflect which errors survived filtering."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The study counts missed errors without examining which reasoning failures caused the misses.",
+      "quote": "Such studies could uncover specific failure modes that are not explicitly addressed in our current work.",
+      "applies_to": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "E-F1": "The detection rates do not show why models missed particular errors.",
+        "E-F2": "The model ranking does not explain which reasoning failures account for performance differences."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C5",
+      "link": "E-F12",
+      "reason": "Filtering rates and human agreement do not measure how well LLMs detect errors outside machine learning."
+    }
+  ]
+}

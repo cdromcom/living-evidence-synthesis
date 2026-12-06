@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "SpinnerChief and dataset column headers, the few-shot setting, and the caption defining ** as p < 0.05.",
+      "reason": "The T5 11B row shows 82.92**, 83.45**, and 79.92**, but the crop omits the headers and caption needed to verify the dataset assignments and significance threshold."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "findings": [
+    {
+      "id": "F7",
+      "found": true,
+      "P": "The full Tsuge et al. rehabilitation dataset: 120 systematic reviews, including Creative Commons-licensed and non-licensed articles.",
+      "I": "Qwen3-Max given the manuscript and the PRISMA 2020 checklist in Markdown.",
+      "R": "Human item-level PRISMA 2020 adherence annotations.",
+      "D": "Whether each PRISMA 2020 reporting item is satisfied.",
+      "T": "Not reported",
+      "context": "Results, item-level error profile. The false-negative proportion is FN divided by TP + FN, among items annotated Yes by humans.",
+      "statement": "The five highest false-negative proportions were 86.2% for main 24c, 60.4% for main 27, 53.2% for main 7, 42.9% for abstract item 11, and 20.0% for main 24b. The lowest non-zero proportion in Table 4a was 0.8% for main 18.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "FN proportion", "value": "86.2", "unit": "%", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 24c (Registration and protocol – amendments)", "column": "FN Proportion"},
+        {"outcome": "accuracy", "measure": "FN proportion", "value": "60.4", "unit": "%", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 27 (Availability of data)", "column": "FN Proportion"},
+        {"outcome": "accuracy", "measure": "FN proportion", "value": "53.2", "unit": "%", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 7 (Search strategy)", "column": "FN Proportion"},
+        {"outcome": "accuracy", "measure": "FN proportion", "value": "42.9", "unit": "%", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "abstract item 11 (Funding)", "column": "FN Proportion"},
+        {"outcome": "accuracy", "measure": "FN proportion", "value": "20.0", "unit": "%", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 24b (Registration and protocol – access)", "column": "FN Proportion"},
+        {"outcome": "accuracy", "measure": "Lowest non-zero FN proportion", "value": "0.8", "unit": "%", "pdf_page": 13, "table_or_figure": "Table 4a", "row": "main 18 (Risk-of-bias in studies)", "column": "FN Proportion"}
+      ],
+      "numbers": [
+        {"label": "Reviews in the item-level analysis", "value": "120", "unit": "SRs", "pdf_page": 9, "table_or_figure": "Table 4a", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Human-positive cases", "value": "58", "unit": "cases", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 24c", "column": "Total Positive"},
+        {"label": "Human-positive cases", "value": "91", "unit": "cases", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 27", "column": "Total Positive"},
+        {"label": "Human-positive cases", "value": "62", "unit": "cases", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 7", "column": "Total Positive"},
+        {"label": "Human-positive cases", "value": "7", "unit": "cases", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "abstract item 11", "column": "Total Positive"},
+        {"label": "Human-positive cases", "value": "15", "unit": "cases", "pdf_page": 11, "table_or_figure": "Table 4a", "row": "main 24b", "column": "Total Positive"},
+        {"label": "Human-positive cases", "value": "118", "unit": "cases", "pdf_page": 13, "table_or_figure": "Table 4a", "row": "main 18", "column": "Total Positive"}
+      ],
+      "spans": [
+        {"text": "main 24c       8         50              58        86.2%", "pdf_page": 11},
+        {"text": "main 27       36         55              91        60.4%", "pdf_page": 11},
+        {"text": "main 7        29         33              62        53.2%", "pdf_page": 11},
+        {"text": "abstract       4          3               7        42.9%", "pdf_page": 11},
+        {"text": "main 24b      12          3              15        20.0%", "pdf_page": 11},
+        {"text": "main 18                117                 1             118           0.8%", "pdf_page": 13},
+        {"text": "Items with at least one false negative case, sorted by FN rate (descending).", "pdf_page": 13}
+      ],
+      "notes": "The prose on original PDF page 9 gives the same item IDs and percentages but describes the items differently. The item meanings here follow Table 4a."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "The full Tsuge et al. rehabilitation dataset: 120 systematic reviews.",
+      "I": "Qwen3-Max given the manuscript and the PRISMA 2020 checklist in Markdown.",
+      "R": "Human item-level PRISMA 2020 adherence annotations.",
+      "D": "Whether each PRISMA 2020 reporting item is satisfied.",
+      "T": "Not reported",
+      "context": "Results, item-level error profile. The false-positive proportion is FP divided by TN + FP, among items annotated No by humans.",
+      "statement": "Fourteen items tied at the maximum false-positive proportion of 100.0%, including main 13c, main 10b, and main 10a. The lowest non-zero proportion was 0.9% for abstract item 11 (Funding).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Maximum FP proportion (14 items tied)", "value": "100.0", "unit": "%", "pdf_page": 13, "table_or_figure": "Table 4b", "row": "main 10a and main 10b, among the tied rows", "column": "FP Proportion"},
+        {"outcome": "accuracy", "measure": "FP proportion (tied maximum)", "value": "100.0", "unit": "%", "pdf_page": 14, "table_or_figure": "Table 4b", "row": "main 13c (Synthesis methods – tabulation/visualization)", "column": "FP Proportion"},
+        {"outcome": "accuracy", "measure": "Lowest non-zero FP proportion", "value": "0.9", "unit": "%", "pdf_page": 18, "table_or_figure": "Table 4b", "row": "abstract item 11 (Funding)", "column": "FP Proportion"}
+      ],
+      "numbers": [
+        {"label": "Reviews in the item-level analysis", "value": "120", "unit": "SRs", "pdf_page": 13, "table_or_figure": "Table 4b", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Items tied at the maximum FP proportion", "value": "14", "unit": "items", "pdf_page": 9, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Human-negative cases", "value": "68", "unit": "cases", "pdf_page": 13, "table_or_figure": "Table 4b", "row": "main 10a", "column": "Total Negative"},
+        {"label": "Human-negative cases", "value": "75", "unit": "cases", "pdf_page": 13, "table_or_figure": "Table 4b", "row": "main 10b", "column": "Total Negative"},
+        {"label": "Human-negative cases", "value": "92", "unit": "cases", "pdf_page": 14, "table_or_figure": "Table 4b", "row": "main 13c", "column": "Total Negative"},
+        {"label": "False positives", "value": "1", "unit": "case", "pdf_page": 18, "table_or_figure": "Table 4b", "row": "abstract item 11", "column": "FP"},
+        {"label": "Human-negative cases", "value": "113", "unit": "cases", "pdf_page": 18, "table_or_figure": "Table 4b", "row": "abstract item 11", "column": "Total Negative"}
+      ],
+      "spans": [
+        {"text": "Fourteen items showed 100% FP proportions.", "pdf_page": 9},
+        {"text": "main 10a                 0                68              68         100.0%", "pdf_page": 13},
+        {"text": "main 10b                 0                75              75         100.0%", "pdf_page": 13},
+        {"text": "main 13c                0        92        92       100.0%", "pdf_page": 14},
+        {"text": "abstract       0         6         6       100.0%\nitem 10", "pdf_page": 15},
+        {"text": "abstract                 112                 1              113         0.9%\nitem 11\n(Funding)", "pdf_page": 18}
+      ],
+      "notes": "The tied rows are main 5, 10a, 10b, 12, and 13a on original PDF page 13; main 13c, 13d, 17, 19, 20b, 23b, 23c, and 23d on page 14; and abstract item 10 on page 15. Table 4b includes only items with at least one false positive, so 0.9% is the lowest non-zero rate, not necessarily the lowest rate overall."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Five randomly sampled systematic reviews from the Suda et al. emergency medicine dataset.",
+      "I": "Claude Opus 4.1 with checklist-first and manuscript-first prompt arrangements.",
+      "R": "Human item-level PRISMA 2020 adherence annotations.",
+      "D": "Whether each PRISMA 2020 reporting item is satisfied.",
+      "T": "Not reported",
+      "context": "Results, parameter optimization. The order of the two arrangements in the prose determines which values belong to each.",
+      "statement": "Checklist-first gave 80.4% accuracy, 91.7% sensitivity, and 50.0% specificity. Manuscript-first gave 79.6% accuracy, 88.1% sensitivity, and 56.9% specificity.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Overall accuracy (checklist-first)", "value": "80.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Overall accuracy (manuscript-first)", "value": "79.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Sensitivity (checklist-first)", "value": "91.7", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Sensitivity (manuscript-first)", "value": "88.1", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Specificity (checklist-first)", "value": "50.0", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Specificity (manuscript-first)", "value": "56.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "numbers": [
+        {"label": "Reviews in parameter optimization", "value": "5", "unit": "SRs", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "checklist-first versus manuscript-first. Reversing the order produced minimal\nchange in overall accuracy (80.4% vs 79.6%), sensitivity (91.7% vs 88.1%), and\nspecificity (50.0% vs 56.9%).", "pdf_page": 4},
+        {"text": "We therefore standardized all subsequent experi-\nments to supply manuscript text immediately before the checklist.", "pdf_page": 4}
+      ],
+      "notes": "The authors used manuscript-first for subsequent experiments."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Five randomly sampled systematic reviews from the Suda et al. emergency medicine dataset.",
+      "I": "Claude Opus 4.1 evaluated at four thinking-token budgets.",
+      "R": "Human item-level PRISMA 2020 adherence annotations.",
+      "D": "Whether each PRISMA 2020 reporting item is satisfied.",
+      "T": "Not reported",
+      "context": "Results, parameter optimization. Values are reported in prose.",
+      "statement": "The 28,000-token setting had the highest reported accuracy (82.9%) and specificity (87.1%), with 91.9% sensitivity. The 24,000-token setting had the highest reported sensitivity (95.0%).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy (24,000 tokens)", "value": "79.0", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Specificity (24,000 tokens)", "value": "81.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Sensitivity (24,000 tokens)", "value": "95.0", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Accuracy (28,000 tokens)", "value": "82.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Specificity (28,000 tokens)", "value": "87.1", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Sensitivity (28,000 tokens)", "value": "91.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Accuracy (30,000 tokens)", "value": "76.1", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Specificity (30,000 tokens)", "value": "82.9", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Sensitivity (30,000 tokens)", "value": "87.6", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Accuracy (31,000 tokens)", "value": "80.5", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Specificity (31,000 tokens)", "value": "83.4", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"outcome": "accuracy", "measure": "Sensitivity (31,000 tokens)", "value": "93.8", "unit": "%", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "numbers": [
+        {"label": "Reviews in parameter optimization", "value": "5", "unit": "SRs", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"},
+        {"label": "Selected Claude thinking-token budget", "value": "28000", "unit": "tokens", "pdf_page": 4, "table_or_figure": "Not applicable", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "At\n24 000 tokens, accuracy was 79.0% with specificity 81.4% and sensitivity 95.0%.\nAt 28 000 tokens, accuracy was 82.9% with specificity 87.1% and sensitivity\n91.9%.", "pdf_page": 4},
+        {"text": "At 30 000 tokens, accuracy was 76.1% with specificity 82.9% and sensi-\ntivity 87.6%. At 31 000 tokens, accuracy was 80.5% with specificity 83.4% and\nsensitivity 93.8%.", "pdf_page": 4},
+        {"text": "Based on these results, we fixed Claude’s thinking\nbudget at 28 000 tokens for all manuscript evaluations with both Opus 4.1 and\nSonnet 4.5.", "pdf_page": 4}
+      ],
+      "notes": "The percentages are transcribed as reported. The budget was tested on Claude Opus 4.1 and then applied to both Claude models."
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "Ten systematic reviews from the Suda et al. emergency medicine dataset, distinct from the parameter-optimization sample.",
+      "I": "Ten LLMs given the manuscript and the PRISMA 2020 checklist in Markdown.",
+      "R": "Not reported",
+      "D": "PRISMA 2020 reporting adherence was the evaluation task; the measured outcome here was runtime.",
+      "T": "Mean processing time per systematic review.",
+      "context": "Results, model comparison; Table 2.",
+      "statement": "Mean processing time ranged from 31.7 seconds per review for GPT-4o to 282.4 seconds for GPT-5.",
+      "metrics": [
+        {"outcome": "time", "measure": "Mean time per SR", "value": "282.4", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "31.7", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "82.0", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Gemini 2.5 Pro", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "101.3", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Claude Opus 4.1", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "183.6", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Claude Sonnet 4.5", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "45.0", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "GPT-OSS-120B", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "46.7", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Qwen3-235B", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "47.8", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Qwen3-Max", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "103.0", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Grok-4", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "36.2", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Grok-4-fast", "column": "Mean time per SR (sec)"}
+      ],
+      "numbers": [
+        {"label": "Reviews evaluated", "value": "10", "unit": "SRs", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Processing time per SR varied, ranging from 31.71 s (GPT-\n4o) to 282.4 s (GPT-5).", "pdf_page": 5},
+        {"text": "GPT-5                                  282.4                 0.179\n      GPT-4o                                  31.7                 0.047\n      Gemini 2.5 Pro                          82.0                 0.048", "pdf_page": 8},
+        {"text": "Grok-4-fast                             36.2                 0.005", "pdf_page": 8}
+      ],
+      "notes": "For GPT-4o, the prose on original PDF page 5 gives 31.71 seconds; Table 2 on page 8 gives 31.7 seconds. The table value is extracted."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Ten systematic reviews from the Suda et al. emergency medicine dataset, distinct from the parameter-optimization sample.",
+      "I": "Ten LLMs given the manuscript and the PRISMA 2020 checklist in Markdown.",
+      "R": "Not reported",
+      "D": "PRISMA 2020 reporting adherence was the evaluation task; the measured outcome here was API cost.",
+      "T": "Not reported",
+      "context": "Results, model comparison; Table 2.",
+      "statement": "Mean API cost ranged from 0.002 USD per review for GPT-OSS-120B to 0.598 USD for Claude Opus 4.1.",
+      "metrics": [
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.179", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "GPT-5", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.047", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "GPT-4o", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.048", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Gemini 2.5 Pro", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.598", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Claude Opus 4.1", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.178", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Claude Sonnet 4.5", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.002", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "GPT-OSS-120B", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.004", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Qwen3-235B", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.030", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Qwen3-Max", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.106", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Grok-4", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.005", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Grok-4-fast", "column": "Cost per SR (USD)"}
+      ],
+      "numbers": [
+        {"label": "Reviews evaluated", "value": "10", "unit": "SRs", "pdf_page": 8, "table_or_figure": "Table 2", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Mean API cost per review ranged from $0.002 (GPT-\nOSS-120B) to $0.60 (Claude Opus 4.1)", "pdf_page": 5},
+        {"text": "GPT-5                                  282.4                 0.179\n      GPT-4o                                  31.7                 0.047\n      Gemini 2.5 Pro                          82.0                 0.048", "pdf_page": 8},
+        {"text": "Claude Opus 4.1                        101.3                 0.598\n      Claude Sonnet 4.5                      183.6                 0.178\n      GPT-OSS-120B                            45.0                 0.002", "pdf_page": 8}
+      ],
+      "notes": "The prose on original PDF page 5 rounds the Claude Opus 4.1 cost to 0.60 USD. The more precise Table 2 value, 0.598 USD, is extracted."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Ten randomly selected systematic reviews from the Tsuge et al. rehabilitation dataset.",
+      "I": "Twelve LLMs given the manuscript and the PRISMA 2020 checklist in Markdown using the optimized parameters.",
+      "R": "Not reported",
+      "D": "PRISMA 2020 reporting adherence was the evaluation task; the measured outcome here was runtime.",
+      "T": "Mean processing time per systematic review.",
+      "context": "Results, rehabilitation validation; Table 3 begins on original PDF page 8 and continues on page 9.",
+      "statement": "Mean processing time ranged from 27.0 seconds per review for Grok-4 Fast to 207.8 seconds for Claude Sonnet 4.5.",
+      "metrics": [
+        {"outcome": "time", "measure": "Mean time per SR", "value": "185.4", "unit": "seconds", "pdf_page": 8, "table_or_figure": "Table 3", "row": "GPT-5", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "140.4", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "GPT-5.1", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "31.8", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "GPT-4o", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "76.4", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Gemini 2.5 Pro", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "113.0", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Gemini 3 Pro", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "122.4", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Claude Opus 4.1", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "207.8", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Claude Sonnet 4.5", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "42.8", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "GPT-OSS-120B", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "53.7", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Qwen3-235B", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "56.1", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Qwen3-Max", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "117.8", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Grok-4", "column": "Mean time per SR (sec)"},
+        {"outcome": "time", "measure": "Mean time per SR", "value": "27.0", "unit": "seconds", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Grok-4 Fast", "column": "Mean time per SR (sec)"}
+      ],
+      "numbers": [
+        {"label": "Reviews evaluated", "value": "10", "unit": "SRs", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "Processing time per SR varied, ranging from 27.0 s (Grok-4 Fast) to 207.8 s\n(Claude Sonnet 4.5).", "pdf_page": 8},
+        {"text": "GPT-5                                  185.4                 0.181", "pdf_page": 8},
+        {"text": "GPT-5.1                                 140.4                 0.159\n     GPT-4o                                   31.8                 0.043\n     Gemini 2.5 Pro                           76.4                 0.045", "pdf_page": 9},
+        {"text": "Grok-4 Fast                              27.0                 0.005", "pdf_page": 9}
+      ],
+      "notes": "Table 3 is the validation table. Its GPT-5 row is on page 8, below Table 2; all other validation rows are on page 9."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Ten randomly selected systematic reviews from the Tsuge et al. rehabilitation dataset.",
+      "I": "Twelve LLMs given the manuscript and the PRISMA 2020 checklist in Markdown using the optimized parameters.",
+      "R": "Not reported",
+      "D": "PRISMA 2020 reporting adherence was the evaluation task; the measured outcome here was API cost.",
+      "T": "Not reported",
+      "context": "Results, rehabilitation validation; Table 3. The table note describes cost as total API spend per review, derived from provider invoices.",
+      "statement": "Mean API cost ranged from 0.002 USD per review for GPT-OSS-120B to 0.562 USD for Claude Opus 4.1.",
+      "metrics": [
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.181", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 3", "row": "GPT-5", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.159", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "GPT-5.1", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.043", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "GPT-4o", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.045", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Gemini 2.5 Pro", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.054", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Gemini 3 Pro", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.562", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Claude Opus 4.1", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.163", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Claude Sonnet 4.5", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.002", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "GPT-OSS-120B", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.003", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Qwen3-235B", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.027", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Qwen3-Max", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.111", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Grok-4", "column": "Cost per SR (USD)"},
+        {"outcome": "cost", "measure": "Mean API cost per SR", "value": "0.005", "unit": "USD", "pdf_page": 9, "table_or_figure": "Table 3", "row": "Grok-4 Fast", "column": "Cost per SR (USD)"}
+      ],
+      "numbers": [
+        {"label": "Reviews evaluated", "value": "10", "unit": "SRs", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Not applicable", "column": "Not applicable"}
+      ],
+      "spans": [
+        {"text": "GPT-5                                  185.4                 0.181", "pdf_page": 8},
+        {"text": "GPT-5.1                                 140.4                 0.159\n     GPT-4o                                   31.8                 0.043", "pdf_page": 9},
+        {"text": "Claude Opus 4.1                         122.4                 0.562\n     Claude Sonnet 4.5                       207.8                 0.163\n     GPT-OSS-120B                             42.8                 0.002", "pdf_page": 9},
+        {"text": "Cost reflects total API spend per systematic review (USD, per\n1M-token pricing converted directly from provider invoices).", "pdf_page": 9}
+      ],
+      "notes": "The GPT-5 value comes from Table 3 on original PDF page 8, not from the model-comparison table on the same page."
+    }
+  ]
+}

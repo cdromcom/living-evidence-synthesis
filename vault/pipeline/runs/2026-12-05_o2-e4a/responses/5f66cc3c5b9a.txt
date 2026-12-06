@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The total of 32 configurations, the model names for the highlighted rows, the metric headers, and the remaining rows needed to verify the extrema across all configurations.",
+      "reason": "Both highlighted rows match the quoted spans, and the Basic row has the higher value in both reported metric positions: 0.853 versus 0.698 and 0.808 versus 0.644."
+    }
+  ]
+}

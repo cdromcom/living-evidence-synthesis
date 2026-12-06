@@ -1,0 +1,472 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Novelty Reviewer (full framework), with retrieval augmentation.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "With retrieval, Novelty Reviewer achieved 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3231 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.62", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.3777", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.3187", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.3231", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "500-paper evaluation set, which covers all novelty categories.", "pdf_page": 9},
+        {"text": "Novelty Reviewer (full framework) 0.62 0.3777 0.3187 0.3231", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Novelty Reviewer (w/o retrieval), the fine-tuned model without retrieval augmentation.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Without retrieval, Novelty Reviewer achieved 0.60 accuracy, 0.3125 precision, 0.3066 recall, and 0.3012 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.60", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.3125", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.3066", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.3012", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "500-paper evaluation set, which covers all novelty categories.", "pdf_page": 9},
+        {"text": "Novelty Reviewer (w/o retrieval) 0.60 0.3125 0.3066 0.3012", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "GPT-OSS-20B.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "GPT-OSS-20B achieved 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.53", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2053", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2950", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.2268", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "GPT-OSS-20B 0.53 0.2053 0.2950 0.2268", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Llama-3.1-8B-Instruct.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Llama-3.1-8B-Instruct achieved 0.15 accuracy, 0.1621 precision, 0.2797 recall, and 0.0894 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.15", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.1621", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2797", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0894", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Llama-3.1-8B-Instruct 0.15 0.1621 0.2797 0.0894", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Mistral-7B-Instruct-v0.1.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Mistral-7B-Instruct-v0.1 achieved 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.07", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.1537", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2574", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0389", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Mistral-7B-Instruct-v0.1 0.07 0.1537 0.2574 0.0389", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Qwen2.5-14B-Instruct-1M.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Qwen2.5-14B-Instruct-1M achieved 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.05", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2620", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2516", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0261", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Qwen2.5-14B-Instruct-1M 0.05 0.2620 0.2516 0.0261", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "SciLlama.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "SciLlama achieved 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.06", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2121", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2531", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0294", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "SciLlama 0.06 0.2121 0.2531 0.0294", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "Paper Reviewer.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "Paper Reviewer achieved 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.33", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.1720", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2893", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.1613", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Paper Reviewer 0.33 0.1720 0.2893 0.1613", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Held-out Novelty Benchmark evaluation set of 500 ICLR and NeurIPS papers, covering all novelty categories.",
+      "I": "OpenReviewer.",
+      "R": "Expert-Consensus Novelty Alignments (ECNA), derived by aggregating official peer-review judgments.",
+      "D": "Four-class manuscript novelty.",
+      "T": "Source submissions span 2022–2025; evaluation dates are not reported.",
+      "context": "Results; Table 2, Novelty Benchmark.",
+      "statement": "OpenReviewer achieved 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.08", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.1991", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2026", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0850", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation set size", "value": "500", "unit": "papers", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Source dataset years", "value": "2022–2025", "unit": "calendar years", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "OpenReviewer 0.08 0.1991 0.2026 0.0850", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Novelty Reviewer (full framework), with retrieval augmentation.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "With retrieval, Novelty Reviewer achieved 0.76 accuracy, 0.3033 precision, 0.2721 recall, and 0.2902 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.76", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.3033", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2721", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.2902", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (full framework)", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "We collect all 255 publicly available submissions\nfrom MIDL 2026 via the OpenReview API and extract all associated official reviews\nfollowing the same procedure.", "pdf_page": 10},
+        {"text": "Novelty Reviewer (full framework) 0.76 0.3033 0.2721 0.2902", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Novelty Reviewer (w/o retrieval), the fine-tuned model without retrieval augmentation.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Without retrieval, Novelty Reviewer achieved 0.73 accuracy, 0.2921 precision, 0.2552 recall, and 0.2801 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.73", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2921", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2552", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.2801", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Novelty Reviewer (w/o retrieval)", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Novelty Reviewer (w/o retrieval) 0.73 0.2921 0.2552 0.2801", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "GPT-OSS-20B.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "GPT-OSS-20B achieved 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.61", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2384", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2417", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.2479", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "GPT-OSS-20B", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "GPT-OSS-20B 0.61 0.2384 0.2417 0.2479", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Llama-3.1-8B-Instruct.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Llama-3.1-8B-Instruct achieved 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.22", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.1815", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2268", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.1176", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Llama-3.1-8B-Instruct", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Llama-3.1-8B-Instruct 0.22 0.1815 0.2268 0.1176", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Mistral-7B-Instruct-v0.1.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Mistral-7B-Instruct-v0.1 achieved 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.11", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.1692", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2143", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0621", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Mistral-7B-Instruct-v0.1", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Mistral-7B-Instruct-v0.1 0.11 0.1692 0.2143 0.0621", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Qwen2.5-14B-Instruct-1M.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Qwen2.5-14B-Instruct-1M achieved 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.09", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2718", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2331", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0413", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Qwen2.5-14B-Instruct-1M", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Qwen2.5-14B-Instruct-1M 0.09 0.2718 0.2331 0.0413", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "SciLlama.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "SciLlama achieved 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.10", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2264", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2299", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0482", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "SciLlama", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "SciLlama 0.10 0.2264 0.2299 0.0482", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "Paper Reviewer.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "Paper Reviewer achieved 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.41", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2017", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.2476", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.1891", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "Paper Reviewer", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "Paper Reviewer 0.41 0.2017 0.2476 0.1891", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "All 255 publicly available MIDL 2026 submissions collected through OpenReview.",
+      "I": "OpenReviewer.",
+      "R": "Novelty labels derived from official MIDL peer reviews using the same procedure as for the Novelty Benchmark.",
+      "D": "Four-class manuscript novelty.",
+      "T": "MIDL 2026 submission cohort; evaluation dates are not reported.",
+      "context": "Results; generalization to an unseen venue; Table 2, MIDL 2026.",
+      "statement": "OpenReviewer achieved 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1.",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.14", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.2146", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.1984", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1 Score", "value": "0.0938", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 2", "row": "OpenReviewer", "column": "F1 Score"}
+      ],
+      "numbers": [
+        {"label": "Evaluation cohort size", "value": "255", "unit": "submissions", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "MIDL cohort year", "value": "2026", "unit": "calendar year", "pdf_page": 10, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [{"text": "OpenReviewer 0.14 0.2146 0.1984 0.0938", "pdf_page": 11}],
+      "notes": ""
+    },
+    {
+      "id": "F30",
+      "found": false,
+      "P": "Not reported",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Not reported",
+      "T": "Not reported",
+      "context": "Novelty Reviewer Dataset, PDF page 5.",
+      "statement": "No specific finding can be identified from the supplied description.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [],
+      "notes": "not found: The description gives no metric or claim to distinguish this finding. Checked PDF pages 4–6; PDF page 5 contains the review-count distribution, aggregation rules, and quality validation."
+    },
+    {
+      "id": "F31",
+      "found": false,
+      "P": "Not reported",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Not reported",
+      "T": "Not reported",
+      "context": "Novelty Reviewer Dataset, PDF page 4.",
+      "statement": "No specific finding can be identified from the supplied description.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [],
+      "notes": "not found: The description gives no metric or claim to distinguish this finding. Checked PDF pages 3–5; PDF page 4 covers anonymization, intended uses, dataset counts, and novelty-text extraction."
+    },
+    {
+      "id": "F32",
+      "found": false,
+      "P": "Not reported",
+      "I": "Not reported",
+      "R": "Not reported",
+      "D": "Not reported",
+      "T": "Not reported",
+      "context": "Novelty Reviewer Dataset, PDF page 5.",
+      "statement": "No specific finding can be identified from the supplied description.",
+      "metrics": [],
+      "numbers": [],
+      "spans": [],
+      "notes": "not found: No metric or claim is specified, and the section and PDF page are the same as for F30. Checking PDF pages 4–6 did not establish which passage was intended."
+    }
+  ]
+}

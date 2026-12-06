@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F30",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": "not applicable",
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not explicitly state that the samples were manually inspected or that they were training samples.",
+      "reason": "The highlighted text supports the finding that GPT-4 generated coherent sentences and largely preserved meaning when rephrasing, whereas EDA and UMLS-EDA did not, with '[mental process]' shown as a UMLS-EDA insertion."
+    }
+  ]
+}

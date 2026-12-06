@@ -1,0 +1,3960 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used a standard RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching most human ratings (F1 score 0.641; accuracy 0.836; 95% CI 0.788-0.875).",
+     "quote": "Overall 0.836 (0.788-0.875) 0.707 0.869 0.586 0.919 0.641 0.539",
+     "page": "7"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used a standard RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching most human ratings (F1 score 0.692; accuracy 0.857; 95% CI 0.811-0.893).",
+     "quote": "Overall 0.857 (0.811-0.893) 0.776 0.878 0.625 0.938 0.692 0.607",
+     "page": "7"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used a post-hoc RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching human ratings more often than before (F1 score 0.689; accuracy 0.868; 95% CI 0.823-0.903).",
+     "quote": "Overall 0.868 (0.823-0.903) 0.707 0.910 0.672 0.922 0.689 0.606",
+     "page": "8"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human binary ratings more often, but missed more at-risk ratings (F1 score 0.737; accuracy 0.893; sensitivity 0.724).",
+     "quote": "Overall 0.893 (0.851-0.924) 0.724 0.937 0.750 0.929 0.737 0.670",
+     "page": "8"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used standard RoB-2 prompts to assign bias to three levels in 56 clinical trials from systematic reviews and matched most human ratings (Cohen's kappa 0.531; low-risk F1 score 0.894; accuracy 0.829).",
+     "quote": "LLM-1 0.829 Low risk 0.919 0.869 0.894 0.531 0.535 0.556 (0.470-0.632)",
+     "page": "7"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used standard RoB-2 prompts to assign bias to three levels in 56 clinical trials from systematic reviews and matched most human ratings (Cohen's kappa 0.563; low-risk F1 score 0.907; accuracy 0.839).",
+     "quote": "LLM-2 0.839 Low risk 0.938 0.878 0.907 0.563 0.570 0.632 (0.556-0.697)",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.585; low-risk F1 score 0.916; accuracy 0.857).",
+     "quote": "LLM-1 0.857 Low risk 0.922 0.910 0.916 0.585 0.586 0.622 (0.545-0.689)",
+     "page": "8"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.624; low-risk F1 score 0.933; accuracy 0.875).",
+     "quote": "LLM-2 0.875 Low risk 0.929 0.937 0.933 0.624 0.625 0.689 (0.622-0.746)",
+     "page": "8"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 and ChatGPT-5 classified bias as low or at risk with RoB-2 in clinical trials from systematic reviews and agreed more with each other after prompt changes (Cohen's kappa 0.547 before vs. 0.601 after).",
+     "quote": "For binary classification, pooled Kappa improved from 0.547 (moderate agreement) in preliminary analysis to 0.601 (substantial agreement) post-hoc, indicating moderate-to-high consistency between LLMs.",
+     "page": "8"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 and ChatGPT-5 assessed bias with RoB-2 in 56 clinical trials from systematic reviews and typically finished faster than human raters (most runs within 60 seconds; mean savings 954.4 vs. 956.1 seconds per trial, respectively).",
+     "quote": "As shown in Figure 4(A), the vast majority of LLMs’ processing times fell within 60 seconds, saving approximately 16 minutes on average compared to manual assessment (Figure 4(B)).",
+     "page": "9"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Reanalysis of three clinical systematic reviews excluded six randomized trials that language models repeatedly flagged as high risk and neither reversed nor substantially changed the original pooled findings.",
+     "quote": "The post-hoc meta-reanalysis revealed that excluding RCTs identified as high-risk by the LLMs neither reversed nor substantially altered the original findings.",
+     "page": "10"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 202,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 211,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 206,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 212,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 237,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q1",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q3",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q5",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q2",
+     "reason": "The extraction supplied no wording for this question."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q4",
+     "reason": "The extraction supplied no wording for this question."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used a standard RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching most human ratings (F1 score 0.641; accuracy 0.836; 95% CI 0.788-0.875).",
+     "quote": "Overall 0.836 (0.788-0.875) 0.707 0.869 0.586 0.919 0.641 0.539",
+     "page": "7"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used a standard RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching most human ratings (F1 score 0.692; accuracy 0.857; 95% CI 0.811-0.893).",
+     "quote": "Overall 0.857 (0.811-0.893) 0.776 0.878 0.625 0.938 0.692 0.607",
+     "page": "7"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used a post-hoc RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching human ratings more often than before (F1 score 0.689; accuracy 0.868; 95% CI 0.823-0.903).",
+     "quote": "Overall 0.868 (0.823-0.903) 0.707 0.910 0.672 0.922 0.689 0.606",
+     "page": "8"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human binary ratings more often, but missed more at-risk ratings (F1 score 0.737; accuracy 0.893; sensitivity 0.724).",
+     "quote": "Overall 0.893 (0.851-0.924) 0.724 0.937 0.750 0.929 0.737 0.670",
+     "page": "8"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used standard RoB-2 prompts to assign bias to three levels in 56 clinical trials from systematic reviews and matched most human ratings (Cohen's kappa 0.531; low-risk F1 score 0.894; accuracy 0.829).",
+     "quote": "LLM-1 0.829 Low risk 0.919 0.869 0.894 0.531 0.535 0.556 (0.470-0.632)",
+     "page": "7"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used standard RoB-2 prompts to assign bias to three levels in 56 clinical trials from systematic reviews and matched most human ratings (Cohen's kappa 0.563; low-risk F1 score 0.907; accuracy 0.839).",
+     "quote": "LLM-2 0.839 Low risk 0.938 0.878 0.907 0.563 0.570 0.632 (0.556-0.697)",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.585; low-risk F1 score 0.916; accuracy 0.857).",
+     "quote": "LLM-1 0.857 Low risk 0.922 0.910 0.916 0.585 0.586 0.622 (0.545-0.689)",
+     "page": "8"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.624; low-risk F1 score 0.933; accuracy 0.875).",
+     "quote": "LLM-2 0.875 Low risk 0.929 0.937 0.933 0.624 0.625 0.689 (0.622-0.746)",
+     "page": "8"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 and ChatGPT-5 classified bias as low or at risk with RoB-2 in clinical trials from systematic reviews and agreed more with each other after prompt changes (Cohen's kappa 0.547 before vs. 0.601 after).",
+     "quote": "For binary classification, pooled Kappa improved from 0.547 (moderate agreement) in preliminary analysis to 0.601 (substantial agreement) post-hoc, indicating moderate-to-high consistency between LLMs.",
+     "page": "8"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "DeepSeek-R1 and ChatGPT-5 assessed bias with RoB-2 in 56 clinical trials from systematic reviews and typically finished faster than human raters (most runs within 60 seconds; mean savings 954.4 vs. 956.1 seconds per trial, respectively).",
+     "quote": "As shown in Figure 4(A), the vast majority of LLMs’ processing times fell within 60 seconds, saving approximately 16 minutes on average compared to manual assessment (Figure 4(B)).",
+     "page": "9"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Reanalysis of three clinical systematic reviews excluded six randomized trials that language models repeatedly flagged as high risk and neither reversed nor substantially changed the original pooled findings.",
+     "quote": "The post-hoc meta-reanalysis revealed that excluding RCTs identified as high-risk by the LLMs neither reversed nor substantially altered the original findings.",
+     "page": "10"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 202,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 211,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 206,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F9": {
+     "chars": 212,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 237,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "After Study 1 dropped breast cancer exercise trials flagged by DeepSeek-R1, neither pooled heart function outcome differed from control (mean differences and 95% confidence intervals: 0.81, -0.53 to 2.15; 0.46, -1.15 to 2.07).",
+    "quote": "Figure S12. Meta-reanalysis in Study 1. (A) Meta-reanalysis for left ventricular ejection fraction (LVEF) in Study 1. (B) Meta-reanalysis of global longitudinal strain (GLS) in Study 1.",
+    "page": "66",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The breast cancer exercise reanalysis shows how excluding flagged trials affected the pooled evidence."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "After Study 2 dropped trials the models flagged in older adults, neither exercise nor multidomain programs showed a clear benefit over controls for cognition, and dementia and mild cognitive impairment estimates also crossed the null.",
+    "quote": "Figure S13. Meta-reanalysis in Study 2. (A) Meta-reanalysis of Long-Term Exercise Interventions on Global Cognitive Function in Study 2.",
+    "page": "67",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The older adult reanalysis shows that all pooled intervals included no effect after flagged trials were excluded."
+    }
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "After Study 4 dropped a diabetes prevention trial flagged only by DeepSeek-R1, lifestyle programs showed no clear mortality benefit over controls (risk ratios and 95% confidence intervals: all-cause 0.93, 0.83-1.04; cardiac 0.98, 0.66-1.45).",
+    "quote": "Figure S14. Meta-reanalysis in Study 4. (A) Meta-reanalysis of intensive lifestyle interventions on all-cause mortality in Study 4. (B) Meta-reanalysis of the effect of intensive lifestyle interventions and cardiovascular mortality in Study 4.",
+    "page": "68",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The lifestyle intervention reanalysis shows what happened to pooled mortality estimates after a flagged trial was excluded."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 and matched human ratings more accurately with revised prompts in domain 2 alone (accuracy: 0.857 vs. 0.696 and 0.821 vs. 0.643).",
+    "quote": "Domain 2 0.857 (0.743-0.926) 0.700 0.944 0.875 0.850 0.778 0.684",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The domain breakdown identifies where revised prompts improved on DeepSeek-R1's preliminary binary accuracy.",
+     "E-F2": "The domain breakdown identifies where revised prompts improved on ChatGPT-5's preliminary binary accuracy.",
+     "E-F3": "DeepSeek-R1's binary accuracy gains were confined to the domain on deviations from intended interventions.",
+     "E-F4": "ChatGPT-5's binary accuracy gains were confined to the domain on deviations from intended interventions."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts and varied by domain in matching human ratings (accuracy: 0.750-0.929 vs. 0.821-0.946).",
+    "quote": "Domain 4 0.946 (0.854-0.982) 0.571 1.000 1.000 0.942 0.727 0.734",
+    "page": "7",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The range shows how much DeepSeek-R1's post-hoc binary accuracy varied by domain.",
+     "E-F4": "The range shows how much ChatGPT-5's post-hoc binary accuracy varied by domain."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised clinical trials with RoB-2 and matched human ratings best in review 3, but did worse in review 5 after prompt revision (accuracy: 0.933 and 0.967 in review 3; 0.900 to 0.860 and 0.880 to 0.840 in review 5).",
+    "quote": "Study 5 0.840 (0.715-0.917) 0.250 0.952 0.500 0.870 0.333 0.273",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "DeepSeek-R1's preliminary binary accuracy was higher than its revised accuracy in one review.",
+     "E-F2": "ChatGPT-5's preliminary binary accuracy was higher than its revised accuracy in one review.",
+     "E-F3": "DeepSeek-R1's post-hoc binary accuracy peaked in one review but fell in another.",
+     "E-F4": "ChatGPT-5's post-hoc binary accuracy peaked in one review but fell in another."
+    }
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts and matched humans best for low risk (F1 score: low risk 0.916 vs. 0.933; some concern 0.648 vs. 0.667; high risk 0.571 vs. 0.500).",
+    "quote": "High risk 0.800 0.444 0.571",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F5": "DeepSeek-R1's high-risk detection did not improve over the preliminary ternary run.",
+     "E-F6": "ChatGPT-5's high-risk detection did not improve over the preliminary ternary run.",
+     "E-F7": "DeepSeek-R1's class scores show that its overall ternary performance masked weaker high-risk judgments.",
+     "E-F8": "ChatGPT-5's class scores show that its overall ternary performance masked weaker high-risk judgments."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 and agreed more after prompt revision only in domain 2, but less in review 5 (Cohen's kappa: 0.267 to 0.578 in domain 2; 0.735 to 0.390 in review 5).",
+    "quote": "Domain 2 0.578 0.000 Moderate 34 6 4 12",
+    "page": "56",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F9": "The subgroup results show where inter-model agreement improved and where it declined after the prompt revision."
+    }
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 and matched more human low-risk ratings after prompt revision, but no more high-risk ratings (correct low: 193 to 202 and 195 to 208; correct high: 5 to 4 and 3 to 3).",
+    "quote": "As illustrated in Figure 2, confusion matrices and risk distribution visualizations demonstrate that post-hoc analysis effectively reduced the number of “Some concerns” and “High risk” ratings, aligning LLM evaluation distributions closer to reference standards.",
+    "page": "5",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The confusion matrix records DeepSeek-R1's preliminary low-risk matches, which also count in binary scoring.",
+     "E-F2": "The confusion matrix records ChatGPT-5's preliminary low-risk matches, which also count in binary scoring.",
+     "E-F3": "DeepSeek-R1's revised prompts produced more correct low-risk calls, which also count in binary scoring.",
+     "E-F4": "ChatGPT-5's revised prompts produced more correct low-risk calls, which also count in binary scoring.",
+     "E-F5": "The preliminary confusion matrix shows how often DeepSeek-R1 exactly matched the human low- and high-risk classes.",
+     "E-F6": "The preliminary confusion matrix shows how often ChatGPT-5 exactly matched the human low- and high-risk classes.",
+     "E-F7": "DeepSeek-R1 matched more low-risk labels but fewer high-risk labels after prompt revision.",
+     "E-F8": "ChatGPT-5 matched more low-risk labels but no more high-risk labels after prompt revision."
+    }
+   },
+   "E-F21": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 faster than manual reviewers (time per trial: 14.8-112.9 seconds and 8.6-99.3 seconds vs. 5-30 minutes).",
+    "quote": "42 ThailandDPP 2019 112.9s 22.8s 23min",
+    "page": "62",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F10": "The ranges show that even the slowest recorded model run took less time than the fastest manual appraisal."
+    }
+   },
+   "E-F22": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "tertiary",
+    "statement": "Across 56 clinical trials from five systematic reviews, only Study 3 reported how closely independent human risk-of-bias raters agreed with each other (Cohen's kappa = 0.91).",
+    "quote": "for risk-of-bias ratings between the independent reviewers was 0.91, indicating a high level of agreement",
+    "page": "49",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs judge risk of bias in clinical trial reports?",
+    "original_wording": "To this end, we systematically evaluated the accuracy, consistency, and efficiency of two representative LLMs in conducting Cochrane Risk of Bias 2 (RoB-2) assessments, through a head-to-head comparison integrated with a two-phase analytical design that introduced post-hoc chain-of-thought prompt optimization to mirror the human adjudication process."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Do pooled findings hold up after excluding trials LLMs flag as high risk?",
+    "original_wording": "A subsequent meta-reanalysis further traced the downstream impact of LLM-flagged high-risk-of-bias judgments on the robustness of pooled evidence."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How quickly can LLMs judge risk of bias in clinical trial reports compared with human reviewers?",
+    "original_wording": "We implement a dual phase analytical design with post-hoc chain-of-thought prompt optimization to compare LLMs’ diagnostic accuracy, inter-model consistency, and time efficiency against manual expert evaluations."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How do pooled effect estimates change when trials flagged by LLMs are excluded?",
+    "original_wording": "Crucially, we further assess the downstream impact of LLM-based bias assessment by conducting a meta-reanalysis after excluding high-risk RCTs."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How closely can LLMs match human reviewers' risk-of-bias judgments?",
+    "original_wording": "We hypothesized that appropriately configured LLMs would achieve diagnostic accuracy comparable to manual evaluation while substantially reducing processing time and improving the standardization of assessment across studies."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs with reasoning prompts can accurately distinguish low-risk trial domains from those with bias concerns.",
+    "quote": "achieved high accuracy rates, in binary classification: LLM-1 accuracy was 86.8%, and LLM-2 accuracy was 89.3%.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses accuracy when low-risk domains are separated from all domains with concerns.",
+     "Q-Q5": "Binary accuracy measures how often the models match the human reference labels.",
+     "E-F3": "DeepSeek-R1 often matched the human binary ratings with the revised prompts.",
+     "E-F4": "ChatGPT-5 often matched the human binary ratings with the revised prompts."
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs with reasoning prompts can achieve high overall accuracy across trial risk-of-bias categories.",
+    "quote": "In Ternary classification: LLM-1 accuracy was 85.7%, and LLM-2 accuracy was 87.5%.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses overall accuracy when models must distinguish all risk categories.",
+     "Q-Q5": "The accuracy reflects exact matches to the human risk categories.",
+     "E-F7": "DeepSeek-R1 often matched the human ternary ratings with the revised prompts.",
+     "E-F8": "ChatGPT-5 often matched the human ternary ratings with the revised prompts."
+    }
+   },
+   "C-C2a": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Different LLMs can reach moderate to high agreement when judging trial risk of bias.",
+    "quote": "Additionally, the models exhibited moderate-to-high consistency in both inter-group and intra-group evaluations, indicating stable and collaborative assessment performance by LLMs.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F9": "The inter-model comparison measures how closely the models' binary judgments agreed."
+    }
+   },
+   "C-C2b": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs can reach moderate to high agreement with human reviewers on trial risk of bias.",
+    "quote": "Additionally, the models exhibited moderate-to-high consistency in both inter-group and intra-group evaluations, indicating stable and collaborative assessment performance by LLMs.",
+    "answers_QUE": [
+     "Q-Q1"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Agreement with human reference ratings is one measure of appraisal accuracy.",
+     "E-F7": "DeepSeek-R1's ternary ratings show agreement with the human reference.",
+     "E-F8": "ChatGPT-5's ternary ratings show agreement with the human reference."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs can complete trial risk-of-bias assessments substantially faster than manual reviewers.",
+    "quote": "From an efficiency perspective, LLMs reduced the evaluation time per RCT by approximately 16 minutes.",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim directly compares model processing time with manual appraisal time.",
+     "E-F10": "The average time per trial was shorter for model processing than for manual evaluation.",
+     "E-F21": "The per-trial ranges show a clear separation between model and manual assessment times."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Excluding trials flagged by LLMs can help test whether pooled findings hold up.",
+    "quote": "These reanalysis robustly validate the clinical relevance of the LLM-based assessment framework, demonstrating that LLM-assisted screening can reliably strengthen the evidence base for clinical practice without compromising analytical integrity.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F11",
+     "E-F12",
+     "E-F13",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim describes using exclusions to check whether the pooled evidence is robust.",
+     "Q-Q4": "The sensitivity check compares pooled estimates before and after flagged trials are dropped.",
+     "E-F11": "The meta-reanalysis tested how pooled findings responded to excluding flagged trials.",
+     "E-F12": "The breast cancer exercise reanalysis shows pooled heart function estimates after flagged trials were removed.",
+     "E-F13": "The older adult reanalysis shows pooled cognition and incidence estimates after flagged trials were removed.",
+     "E-F14": "The lifestyle intervention reanalysis shows pooled mortality estimates after a flagged trial was removed."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "LLMs can assist with trial risk-of-bias appraisal but should not replace human reviewers.",
+    "quote": "However, current limitations mean that LLMs should be deployed as efficient adjunct tools rather than fully autonomous raters. When integrated as a second reviewer or triage instrument, LLMs can substantially enhance the validity, consistency, and scalability of evidence synthesis, while human expertise remains essential for nuanced judgment and oversight.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F10",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim distinguishes useful appraisal accuracy from the reliability needed for autonomous use.",
+     "Q-Q5": "The claim explains why matching many human ratings does not justify replacing human reviewers.",
+     "E-F3": "DeepSeek-R1's binary performance shows that it can carry out an initial risk appraisal.",
+     "E-F4": "ChatGPT-5's binary performance shows that it can carry out an initial risk appraisal.",
+     "E-F7": "DeepSeek-R1's ternary results show useful but imperfect agreement with human ratings.",
+     "E-F8": "ChatGPT-5's ternary results show useful but imperfect agreement with human ratings.",
+     "E-F10": "Shorter processing times make the models practical as appraisal aids.",
+     "E-F18": "Weak performance on high-risk ratings shows why human oversight remains necessary."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Both models struggled to distinguish some concern from high risk, even with post-hoc prompt refinement.",
+    "quote": "However, both models showed limited ability to reliably distinguish “Some concerns” from “High risk” judgments, and performance depended on post-hoc chain-of-thought prompt optimization.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F15",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F3": "DeepSeek-R1's binary accuracy does not test whether it can separate some concern from high risk.",
+     "E-F4": "ChatGPT-5's binary accuracy does not test whether it can separate some concern from high risk.",
+     "E-F7": "DeepSeek-R1's overall ternary accuracy hides difficulty distinguishing the two elevated risk categories.",
+     "E-F8": "ChatGPT-5's overall ternary accuracy hides difficulty distinguishing the two elevated risk categories.",
+     "E-F15": "Improved binary accuracy in this domain does not establish better separation of the two elevated risk categories.",
+     "E-F18": "The uneven class scores show that strong low-risk performance does not extend to high risk."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.",
+    "quote": "Secondly, the scope of evaluated tools is narrow, encompassing solely the widely-used ROB-2. Future validation should extend to LLM performance utilizing alternative tools (e.g., ROBINS-I, NOS, GRADE).",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The preliminary binary result covers only RoB-2 appraisals.",
+     "E-F2": "The preliminary binary result covers only RoB-2 appraisals.",
+     "E-F3": "The revised binary result does not establish accuracy with other appraisal tools.",
+     "E-F4": "The revised binary result does not establish accuracy with other appraisal tools.",
+     "E-F5": "The preliminary ternary result covers only RoB-2 appraisals.",
+     "E-F6": "The preliminary ternary result covers only RoB-2 appraisals.",
+     "E-F7": "The revised ternary result does not establish accuracy with other appraisal tools.",
+     "E-F8": "The revised ternary result does not establish accuracy with other appraisal tools."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.",
+    "quote": "Thirdly, the rapid iterative development cycle inherent to LLMs introduces inherent version-specific variability. This inevitably undermines long-term reproducibility and consistency in model outputs, impacting their perceived trustworthiness.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "A later DeepSeek-R1 version may not reproduce the preliminary binary result.",
+     "E-F2": "A later ChatGPT-5 version may not reproduce the preliminary binary result.",
+     "E-F3": "A later DeepSeek-R1 version may not reproduce the revised binary result.",
+     "E-F4": "A later ChatGPT-5 version may not reproduce the revised binary result.",
+     "E-F5": "A later DeepSeek-R1 version may not reproduce the preliminary ternary result.",
+     "E-F6": "A later ChatGPT-5 version may not reproduce the preliminary ternary result.",
+     "E-F7": "A later DeepSeek-R1 version may not reproduce the revised ternary result.",
+     "E-F8": "A later ChatGPT-5 version may not reproduce the revised ternary result.",
+     "E-F9": "Inter-model agreement may change when either model version changes."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Possible misreporting in trial reports means the human reference ratings may be imperfect.",
+    "quote": "Fourthly, the limited sample size of studies assessed, coupled with potential misreporting rates within primary studies themselves, means the reported LLM accuracy may be contingent upon imperfect reference standards.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The preliminary binary score measures matches to potentially imperfect human ratings.",
+     "E-F2": "The preliminary binary score measures matches to potentially imperfect human ratings.",
+     "E-F3": "The revised binary score still depends on the quality of the reference ratings.",
+     "E-F4": "The revised binary score still depends on the quality of the reference ratings.",
+     "E-F5": "The preliminary ternary score measures matches to potentially imperfect human ratings.",
+     "E-F6": "The preliminary ternary score measures matches to potentially imperfect human ratings.",
+     "E-F7": "The revised ternary score still depends on the quality of the reference ratings.",
+     "E-F8": "The revised ternary score still depends on the quality of the reference ratings."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.",
+    "quote": "Fifthly, persistent challenges in data ingestion exist as LLMs may incompletely parse complex scholarly format, potentially generating erroneous assessments in some instances.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "Parsing failures may contribute to errors in the preliminary binary ratings.",
+     "E-F2": "Parsing failures may contribute to errors in the preliminary binary ratings.",
+     "E-F3": "Revised prompts do not rule out binary errors caused by incomplete parsing.",
+     "E-F4": "Revised prompts do not rule out binary errors caused by incomplete parsing.",
+     "E-F5": "Parsing failures may contribute to errors in the preliminary ternary ratings.",
+     "E-F6": "Parsing failures may contribute to errors in the preliminary ternary ratings.",
+     "E-F7": "Revised prompts do not rule out ternary errors caused by incomplete parsing.",
+     "E-F8": "Revised prompts do not rule out ternary errors caused by incomplete parsing."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Training exposure to the published trials or reviews may have inflated agreement with human ratings.",
+    "quote": "Sixth, since LLMs may incorporate previously published studies in their training datasets, there exists a risk that evaluation outcomes have been assimilated during training. This could result in generated outputs that excessively align with human assessments, potentially existing a data leakage bias.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "Prior exposure may have made the preliminary binary ratings match the human reference more often.",
+     "E-F2": "Prior exposure may have made the preliminary binary ratings match the human reference more often.",
+     "E-F3": "The revised binary accuracy may partly reflect prior exposure rather than fresh appraisal.",
+     "E-F4": "The revised binary accuracy may partly reflect prior exposure rather than fresh appraisal.",
+     "E-F5": "Prior exposure may have made the preliminary ternary ratings match the human reference more often.",
+     "E-F6": "Prior exposure may have made the preliminary ternary ratings match the human reference more often.",
+     "E-F7": "The revised ternary accuracy may partly reflect prior exposure rather than fresh appraisal.",
+     "E-F8": "The revised ternary accuracy may partly reflect prior exposure rather than fresh appraisal."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.",
+    "quote": "Finally, LLMs currently lack the tacit clinical knowledge necessary to judge the adequacy of control interventions or the clinical significance of protocol deviations, making them prone to misclassify intricate scenarios. These fundamental challenges underscore that LLM-based assessment must be supervised by domain experts.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F15",
+     "E-F17",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F3": "Strong binary accuracy does not establish that DeepSeek-R1 can judge clinically complex cases.",
+     "E-F4": "Strong binary accuracy does not establish that ChatGPT-5 can judge clinically complex cases.",
+     "E-F7": "DeepSeek-R1's ternary ratings cannot replace clinical judgment in difficult cases.",
+     "E-F8": "ChatGPT-5's ternary ratings cannot replace clinical judgment in difficult cases.",
+     "E-F15": "Better scores on protocol deviations do not establish that the models know which deviations matter clinically.",
+     "E-F17": "The review-level results do not establish reliable appraisal across different clinical contexts.",
+     "E-F18": "Low-risk classification scores do not establish that the models can judge nuanced high-risk cases."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C1a",
+    "link": "Q-Q3",
+    "reason": "Binary accuracy does not answer the timing question."
+   },
+   {
+    "node": "C-C1b",
+    "link": "Q-Q3",
+    "reason": "Ternary accuracy does not answer the timing question."
+   },
+   {
+    "node": "C-C2a",
+    "link": "Q-Q1",
+    "reason": "Agreement between models does not establish accuracy against human ratings."
+   },
+   {
+    "node": "C-C2a",
+    "link": "Q-Q3",
+    "reason": "Agreement between models does not measure assessment speed."
+   },
+   {
+    "node": "C-C2b",
+    "link": "Q-Q3",
+    "reason": "Agreement with human ratings does not measure assessment speed."
+   },
+   {
+    "node": "C-C3",
+    "link": "Q-Q1",
+    "reason": "Faster processing does not establish appraisal accuracy."
+   },
+   {
+    "node": "C-C3",
+    "link": "Q-Q5",
+    "reason": "Timing does not show how closely the ratings match."
+   },
+   {
+    "node": "C-C5",
+    "link": "Q-Q3",
+    "reason": "The recommendation to retain human oversight does not itself quantify assessment speed."
+   }
+  ],
+  "writing_rules": {
+   "E-F12": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-1.04",
+     "-1.45"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F15": {
+    "chars": 195,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F16": {
+    "chars": 169,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.929",
+     "-0.946"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 242,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F20": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F21": {
+    "chars": 170,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-112.9",
+     "-30",
+     "-99.3"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F22": {
+    "chars": 174,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 69,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 73,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 96,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 79,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 67,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 108,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 99,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2a": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2b": {
+    "chars": 85,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 79,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 95,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 90,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "DeepSeek-R1 used a standard RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching most human ratings (F1 score 0.641; accuracy 0.836; 95% CI 0.788-0.875).",
+    "quote": "Overall 0.836 (0.788-0.875) 0.707 0.869 0.586 0.919 0.641 0.539",
+    "page": "7"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 204,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.779,
+     "numbers_in_source": 0.966
+    },
+    "score": 0.779,
+    "spread": 0.273
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 used a standard RoB-2 prompt",
+      "verdict": "supported",
+      "words": "DeepSeek-R1 (LLM-1), temperature 0, standard RoB-2 prompt"
+     },
+     {
+      "detail": "classify bias as low or at risk in 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "56 RCTs from five systematic reviews; Binary Cochrane RoB-2 risk of bias (Low risk vs At-risk: Some concern or High risk)"
+     },
+     {
+      "detail": "matching most human ratings",
+      "verdict": "supported",
+      "words": "Original human RoB-2 domain assessments; LLM-1 achieved an accuracy of 83.6%"
+     },
+     {
+      "detail": "F1 score 0.641; accuracy 0.836; 95% CI 0.788-0.875",
+      "verdict": "supported",
+      "words": "Overall 0.836 (0.788-0.875) 0.707 0.869 0.586 0.919 0.641 0.539"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "ChatGPT-5 used a standard RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching most human ratings (F1 score 0.692; accuracy 0.857; 95% CI 0.811-0.893).",
+    "quote": "Overall 0.857 (0.811-0.893) 0.776 0.878 0.625 0.938 0.692 0.607",
+    "page": "7"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 202,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.725,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.725,
+    "spread": 0.207
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "ChatGPT-5 used a standard RoB-2 prompt",
+      "verdict": "supported",
+      "words": "ChatGPT-5 (LLM-2), temperature 0, standard RoB-2 prompt"
+     },
+     {
+      "detail": "classify bias as low or at risk in 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "56 RCTs from five systematic reviews; Binary Cochrane RoB-2 risk of bias (Low risk vs At-risk: Some concern or High risk)"
+     },
+     {
+      "detail": "matching most human ratings",
+      "verdict": "supported",
+      "words": "Original human RoB-2 domain assessments; LLM-2 reached 85.7%"
+     },
+     {
+      "detail": "F1 score 0.692; accuracy 0.857; 95% CI 0.811-0.893",
+      "verdict": "supported",
+      "words": "Overall 0.857 (0.811-0.893) 0.776 0.878 0.625 0.938 0.692 0.607"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "DeepSeek-R1 used a post-hoc RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching human ratings more often than before (F1 score 0.689; accuracy 0.868; 95% CI 0.823-0.903).",
+    "quote": "Overall 0.868 (0.823-0.903) 0.707 0.910 0.672 0.922 0.689 0.606",
+    "page": "8"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 222,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.847,
+     "numbers_in_source": 0.962
+    },
+    "score": 0.847,
+    "spread": 0.054
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 used a post-hoc RoB-2 prompt",
+      "verdict": "supported",
+      "words": "DeepSeek-R1 (LLM-1), temperature 0, post-hoc chain-of-thought RoB-2 prompt"
+     },
+     {
+      "detail": "classify bias as low or at risk in 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "56 RCTs from five systematic reviews; Binary Cochrane RoB-2 risk of bias (Low risk vs At-risk)"
+     },
+     {
+      "detail": "matching human ratings more often than before",
+      "verdict": "supported",
+      "words": "After post-hoc analysis, accuracy increased to 86.8% (95% CI: 82.3%–90.3%) for LLM-1"
+     },
+     {
+      "detail": "F1 score 0.689; accuracy 0.868; 95% CI 0.823-0.903",
+      "verdict": "supported",
+      "words": "Overall 0.868 (0.823-0.903) 0.707 0.910 0.672 0.922 0.689 0.606"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human binary ratings more often, but missed more at-risk ratings (F1 score 0.737; accuracy 0.893; sensitivity 0.724).",
+    "quote": "Overall 0.893 (0.851-0.924) 0.724 0.937 0.750 0.929 0.737 0.670",
+    "page": "8"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.769,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.769,
+    "spread": 0.194
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "ChatGPT-5 (LLM-2), temperature 0, post-hoc chain-of-thought RoB-2 prompt; 56 RCTs from five systematic reviews"
+     },
+     {
+      "detail": "matched human binary ratings more often",
+      "verdict": "supported",
+      "words": "After post-hoc analysis, accuracy increased to ... 89.3% (95% CI: 85.1%–92.4%) for LLM-2"
+     },
+     {
+      "detail": "missed more at-risk ratings",
+      "verdict": "supported",
+      "words": "Compared with preliminary analysis, ... sensitivity fell (0.776 to 0.724)"
+     },
+     {
+      "detail": "F1 score 0.737; accuracy 0.893; sensitivity 0.724",
+      "verdict": "supported",
+      "words": "Overall 0.893 (0.851-0.924) 0.724 0.937 0.750 0.929 0.737 0.670"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "DeepSeek-R1 used standard RoB-2 prompts to assign bias to three levels in 56 clinical trials from systematic reviews and matched most human ratings (Cohen's kappa 0.531; low-risk F1 score 0.894; accuracy 0.829).",
+    "quote": "LLM-1 0.829 Low risk 0.919 0.869 0.894 0.531 0.535 0.556 (0.470-0.632)",
+    "page": "7"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 211,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.872,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.872,
+    "spread": 0.17
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 used standard RoB-2 prompts",
+      "verdict": "supported",
+      "words": "DeepSeek-R1 (LLM-1), temperature 0, standard RoB-2 prompt"
+     },
+     {
+      "detail": "assign bias to three levels in 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "56 RCTs from five systematic reviews; Ternary Cochrane RoB-2 risk of bias (Low risk, Some concern, High risk)"
+     },
+     {
+      "detail": "matched most human ratings",
+      "verdict": "supported",
+      "words": "Original human RoB-2 domain assessments; overall accuracy of 0.829"
+     },
+     {
+      "detail": "Cohen's kappa 0.531; low-risk F1 score 0.894; accuracy 0.829",
+      "verdict": "supported",
+      "words": "LLM-1 0.829 Low risk 0.919 0.869 0.894 0.531 0.535 0.556 (0.470-0.632)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "ChatGPT-5 used standard RoB-2 prompts to assign bias to three levels in 56 clinical trials from systematic reviews and matched most human ratings (Cohen's kappa 0.563; low-risk F1 score 0.907; accuracy 0.839).",
+    "quote": "LLM-2 0.839 Low risk 0.938 0.878 0.907 0.563 0.570 0.632 (0.556-0.697)",
+    "page": "7"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.831,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.831,
+    "spread": 0.097
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "ChatGPT-5 used standard RoB-2 prompts",
+      "verdict": "supported",
+      "words": "ChatGPT-5 (LLM-2), temperature 0, standard RoB-2 prompt"
+     },
+     {
+      "detail": "assign bias to three levels in 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "56 RCTs from five systematic reviews; Ternary Cochrane RoB-2 risk of bias (Low risk, Some concern, High risk)"
+     },
+     {
+      "detail": "matched most human ratings",
+      "verdict": "supported",
+      "words": "Original human RoB-2 domain assessments; overall accuracy of 0.839"
+     },
+     {
+      "detail": "Cohen's kappa 0.563; low-risk F1 score 0.907; accuracy 0.839",
+      "verdict": "supported",
+      "words": "LLM-2 0.839 Low risk 0.938 0.878 0.907 0.563 0.570 0.632 (0.556-0.697)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "DeepSeek-R1 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.585; low-risk F1 score 0.916; accuracy 0.857).",
+    "quote": "LLM-1 0.857 Low risk 0.922 0.910 0.916 0.585 0.586 0.622 (0.545-0.689)",
+    "page": "8"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.748,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.748,
+    "spread": 0.198
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "DeepSeek-R1 (LLM-1), temperature 0, post-hoc chain-of-thought RoB-2 prompt; 56 RCTs from five systematic reviews"
+     },
+     {
+      "detail": "matched human bias ratings on three levels more often",
+      "verdict": "supported",
+      "words": "Under the Ternary classification model, LLM evaluation accuracy improved in post-hoc analysis (LLM-1: 82.9% → 85.7%"
+     },
+     {
+      "detail": "Cohen's kappa 0.585; low-risk F1 score 0.916; accuracy 0.857",
+      "verdict": "supported",
+      "words": "LLM-1 0.857 Low risk 0.922 0.910 0.916 0.585 0.586 0.622 (0.545-0.689)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.624; low-risk F1 score 0.933; accuracy 0.875).",
+    "quote": "LLM-2 0.875 Low risk 0.929 0.937 0.933 0.624 0.625 0.689 (0.622-0.746)",
+    "page": "8"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 206,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.771,
+     "numbers_in_source": 0.912
+    },
+    "score": 0.771,
+    "spread": 0.185
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "ChatGPT-5 (LLM-2), temperature 0, post-hoc chain-of-thought RoB-2 prompt; 56 RCTs from five systematic reviews"
+     },
+     {
+      "detail": "matched human bias ratings on three levels more often",
+      "verdict": "supported",
+      "words": "improved in ternary classification to an accuracy of 0.875"
+     },
+     {
+      "detail": "Cohen's kappa 0.624; low-risk F1 score 0.933; accuracy 0.875",
+      "verdict": "supported",
+      "words": "LLM-2 0.875 Low risk 0.929 0.937 0.933 0.624 0.625 0.689 (0.622-0.746)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "DeepSeek-R1 and ChatGPT-5 classified bias as low or at risk with RoB-2 in clinical trials from systematic reviews and agreed more with each other after prompt changes (Cohen's kappa 0.547 before vs. 0.601 after).",
+    "quote": "For binary classification, pooled Kappa improved from 0.547 (moderate agreement) in preliminary analysis to 0.601 (substantial agreement) post-hoc, indicating moderate-to-high consistency between LLMs.",
+    "page": "8"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 212,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.843,
+     "numbers_in_source": 0.926
+    },
+    "score": 0.843,
+    "spread": 0.106
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 classified bias as low or at risk with RoB-2 in clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "DeepSeek-R1 (LLM-1) vs ChatGPT-5 (LLM-2); 56 RCTs from five systematic reviews; Binary Cochrane RoB-2 risk of bias"
+     },
+     {
+      "detail": "agreed more with each other after prompt changes",
+      "verdict": "supported",
+      "words": "For binary classification, pooled Kappa improved from 0.547 (moderate agreement) in preliminary analysis to 0.601 (substantial agreement) post-hoc"
+     },
+     {
+      "detail": "Cohen's kappa 0.547 before vs. 0.601 after",
+      "verdict": "supported",
+      "words": "Overall 0.547 0.000 Moderate; Overall 0.601 0.000 Substantial"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "DeepSeek-R1 and ChatGPT-5 assessed bias with RoB-2 in 56 clinical trials from systematic reviews and typically finished faster than human raters (most runs within 60 seconds; mean savings 954.4 vs. 956.1 seconds per trial, respectively).",
+    "quote": "As shown in Figure 4(A), the vast majority of LLMs’ processing times fell within 60 seconds, saving approximately 16 minutes on average compared to manual assessment (Figure 4(B)).",
+    "page": "9"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 237,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.868,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.868,
+    "spread": 0.103
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 assessed bias with RoB-2 in 56 clinical trials from systematic reviews",
+      "verdict": "supported",
+      "words": "DeepSeek-R1 (LLM-1) and ChatGPT-5 (LLM-2); 56 RCTs from five systematic reviews; five-domain Cochrane RoB-2 assessment"
+     },
+     {
+      "detail": "typically finished faster than human raters",
+      "verdict": "supported",
+      "words": "saving approximately 16 minutes on average compared to manual assessment"
+     },
+     {
+      "detail": "most runs within 60 seconds",
+      "verdict": "supported",
+      "words": "the vast majority of LLMs’ processing times fell within 60 seconds"
+     },
+     {
+      "detail": "mean savings 954.4 vs. 956.1 seconds per trial, respectively",
+      "verdict": "supported",
+      "words": "saving an average of 954.4 seconds per RCT for DeepSeek-R1 and 956.1 seconds per RCT for ChatGPT-5"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Reanalysis of three clinical systematic reviews excluded six randomized trials that language models repeatedly flagged as high risk and neither reversed nor substantially changed the original pooled findings.",
+    "quote": "The post-hoc meta-reanalysis revealed that excluding RCTs identified as high-risk by the LLMs neither reversed nor substantially altered the original findings.",
+    "page": "10"
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.877,
+     "numbers_in_source": 0.954
+    },
+    "score": 0.877,
+    "spread": 0.085
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "Reanalysis of three clinical systematic reviews excluded six randomized trials",
+      "verdict": "supported",
+      "words": "Six high-risk RCTs from three original systematic reviews and meta-analyses (Table S11 in Appendix 1) were excluded from the analysis."
+     },
+     {
+      "detail": "that language models repeatedly flagged as high risk",
+      "verdict": "partly",
+      "words": "Exclusion of RCTs persistently rated overall High risk across preliminary and post-hoc LLM RoB-2 assessments; notes: Table S11 lists 6 persistently high-risk RCTs for LLM-1 ... but only 3 for LLM-2"
+     },
+     {
+      "detail": "neither reversed nor substantially changed the original pooled findings",
+      "verdict": "supported",
+      "words": "The post-hoc meta-reanalysis revealed that excluding RCTs identified as high-risk by the LLMs neither reversed nor substantially altered the original findings."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that all six trials were persistently flagged as high risk by DeepSeek-R1 (with three also persistently flagged by ChatGPT-5) rather than implying both models flagged all six."
+   },
+   "status": "pass with notes"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "statement": "After Study 1 dropped breast cancer exercise trials flagged by DeepSeek-R1, neither pooled heart function outcome differed from control (mean differences and 95% confidence intervals: 0.81, -0.53 to 2.15; 0.46, -1.15 to 2.07).",
+    "quote": "Figure S12. Meta-reanalysis in Study 1. (A) Meta-reanalysis for left ventricular ejection fraction (LVEF) in Study 1. (B) Meta-reanalysis of global longitudinal strain (GLS) in Study 1.",
+    "page": "66",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The breast cancer exercise reanalysis shows how excluding flagged trials affected the pooled evidence."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.829,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.829,
+    "spread": 0.279
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "After Study 1 dropped breast cancer exercise trials flagged by DeepSeek-R1",
+      "verdict": "supported",
+      "words": "Breast cancer exercise RCTs remaining in Study 1 (Zhang et al. 2025) after excluding three high-risk trials; excluding RCTs persistently rated High risk by LLM-1 (DeepSeek-R1)"
+     },
+     {
+      "detail": "neither pooled heart function outcome differed from control",
+      "verdict": "supported",
+      "words": "left ventricular ejection fraction (LVEF); global longitudinal strain (GLS); 95% CIs -0.53 to 2.15 and -1.15 to 2.07 both cross 0"
+     },
+     {
+      "detail": "mean differences and 95% confidence intervals: 0.81, -0.53 to 2.15; 0.46, -1.15 to 2.07",
+      "verdict": "supported",
+      "words": "random-effects pooled mean difference was 0.81 (95% CI -0.53 to 2.15...) for LVEF and 0.46 (95% CI -1.15 to 2.07...) for GLS"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "After Study 2 dropped trials the models flagged in older adults, neither exercise nor multidomain programs showed a clear benefit over controls for cognition, and dementia and mild cognitive impairment estimates also crossed the null.",
+    "quote": "Figure S13. Meta-reanalysis in Study 2. (A) Meta-reanalysis of Long-Term Exercise Interventions on Global Cognitive Function in Study 2.",
+    "page": "67",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The older adult reanalysis shows that all pooled intervals included no effect after flagged trials were excluded."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.87,
+     "numbers_in_source": 0.802
+    },
+    "score": 0.802,
+    "spread": 0.312
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "After Study 2 dropped trials the models flagged in older adults",
+      "verdict": "supported",
+      "words": "RCTs remaining in the reanalysis of Study 2, the review of long-term exercise and multidomain interventions in older adults; Reanalysis after exclusion of LLM-flagged high-risk trials"
+     },
+     {
+      "detail": "neither exercise nor multidomain programs showed a clear benefit over controls for cognition",
+      "verdict": "supported",
+      "words": "0.00 [-0.39; 0.39]; 0.06 [-0.06; 0.18]; After exclusion, all four random-effects confidence intervals crossed the null."
+     },
+     {
+      "detail": "dementia and mild cognitive impairment estimates also crossed the null",
+      "verdict": "supported",
+      "words": "Dementia incidence: 0.85 [0.44; 1.61]; Mild cognitive impairment incidence: 0.87 [0.28; 2.69]; all four random-effects confidence intervals crossed the null."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "After Study 4 dropped a diabetes prevention trial flagged only by DeepSeek-R1, lifestyle programs showed no clear mortality benefit over controls (risk ratios and 95% confidence intervals: all-cause 0.93, 0.83-1.04; cardiac 0.98, 0.66-1.45).",
+    "quote": "Figure S14. Meta-reanalysis in Study 4. (A) Meta-reanalysis of intensive lifestyle interventions on all-cause mortality in Study 4. (B) Meta-reanalysis of the effect of intensive lifestyle interventions and cardiovascular mortality in Study 4.",
+    "page": "68",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F11": "The lifestyle intervention reanalysis shows what happened to pooled mortality estimates after a flagged trial was excluded."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-1.04",
+     "-1.45"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.724,
+     "numbers_in_source": 0.933
+    },
+    "score": 0.724,
+    "spread": 0.158
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "After Study 4 dropped a diabetes prevention trial flagged only by DeepSeek-R1",
+      "verdict": "partly",
+      "words": "Lifestyle intervention RCTs in prediabetes/type 2 diabetes remaining in Study 4... excluding Oldroyd 2006 (persistently rated High risk by LLM-1 only) — extraction does not specifically label Oldroyd 2006 a 'diabetes prevention trial'"
+     },
+     {
+      "detail": "lifestyle programs showed no clear mortality benefit over controls",
+      "verdict": "supported",
+      "words": "overall p=0.2012 for all-cause mortality and overall p=0.8888 for cardiovascular mortality; both 95% CIs cross 1"
+     },
+     {
+      "detail": "risk ratios and 95% confidence intervals: all-cause 0.93, 0.83-1.04",
+      "verdict": "supported",
+      "words": "random-effects risk ratio was 0.93 (95% CI 0.83 to 1.04...) for all-cause mortality"
+     },
+     {
+      "detail": "cardiac 0.98, 0.66-1.45",
+      "verdict": "partly",
+      "words": "0.98 (95% CI 0.66 to 1.45...) for cardiovascular mortality — 'cardiac' is narrower than 'cardiovascular'"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Change 'a diabetes prevention trial' to 'a lifestyle intervention trial in prediabetes/type 2 diabetes' and 'cardiac' to 'cardiovascular'."
+   },
+   "status": "needs JP review"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 and matched human ratings more accurately with revised prompts in domain 2 alone (accuracy: 0.857 vs. 0.696 and 0.821 vs. 0.643).",
+    "quote": "Domain 2 0.857 (0.743-0.926) 0.700 0.944 0.875 0.850 0.778 0.684",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "The domain breakdown identifies where revised prompts improved on DeepSeek-R1's preliminary binary accuracy.",
+     "E-F2": "The domain breakdown identifies where revised prompts improved on ChatGPT-5's preliminary binary accuracy.",
+     "E-F3": "DeepSeek-R1's binary accuracy gains were confined to the domain on deviations from intended interventions.",
+     "E-F4": "ChatGPT-5's binary accuracy gains were confined to the domain on deviations from intended interventions."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 195,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.879,
+     "numbers_in_source": 0.92
+    },
+    "score": 0.879,
+    "spread": 0.06
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2",
+      "verdict": "supported",
+      "words": "56 RCTs evaluated on RoB-2 Domain 2; DeepSeek-R1 and ChatGPT-5"
+     },
+     {
+      "detail": "matched human ratings more accurately with revised prompts in domain 2 alone",
+      "verdict": "supported",
+      "words": "Post-hoc chain-of-thought prompting drove all binary accuracy gains exclusively in Domain 2; Domains 1, 3, 4, and 5 were identical between Tables 1 and 2"
+     },
+     {
+      "detail": "accuracy: 0.857 vs. 0.696 and 0.821 vs. 0.643",
+      "verdict": "supported",
+      "words": "Domain 2 0.696; Domain 2 0.857; Domain 2 0.643; Domain 2 0.821"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts and varied by domain in matching human ratings (accuracy: 0.750-0.929 vs. 0.821-0.946).",
+    "quote": "Domain 4 0.946 (0.854-0.982) 0.571 1.000 1.000 0.942 0.727 0.734",
+    "page": "7",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F3": "The range shows how much DeepSeek-R1's post-hoc binary accuracy varied by domain.",
+     "E-F4": "The range shows how much ChatGPT-5's post-hoc binary accuracy varied by domain."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 169,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.929",
+     "-0.946"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.658,
+     "numbers_in_source": 0.829
+    },
+    "score": 0.658,
+    "spread": 0.353
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts",
+      "verdict": "supported",
+      "words": "56 RCTs evaluated separately on each of the five Cochrane RoB-2 domains; DeepSeek-R1 (LLM-1) and ChatGPT-5 (LLM-2) with post-hoc chain-of-thought RoB-2 prompts"
+     },
+     {
+      "detail": "varied by domain in matching human ratings",
+      "verdict": "supported",
+      "words": "Across individual RoB-2 domains post-hoc, DeepSeek-R1 ranged from lowest accuracy in Domain 3... to highest in Domain 5... and Domain 4..., whereas ChatGPT-5 ranged from Domain 2... to Domain 4"
+     },
+     {
+      "detail": "accuracy: 0.750-0.929 vs. 0.821-0.946",
+      "verdict": "supported",
+      "words": "Domain 3 0.750; Domain 5 0.929; Domain 2 0.821; Domain 4 0.946"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised clinical trials with RoB-2 and matched human ratings best in review 3, but did worse in review 5 after prompt revision (accuracy: 0.933 and 0.967 in review 3; 0.900 to 0.860 and 0.880 to 0.840 in review 5).",
+    "quote": "Study 5 0.840 (0.715-0.917) 0.250 0.952 0.500 0.870 0.333 0.273",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "E-F1": "DeepSeek-R1's preliminary binary accuracy was higher than its revised accuracy in one review.",
+     "E-F2": "ChatGPT-5's preliminary binary accuracy was higher than its revised accuracy in one review.",
+     "E-F3": "DeepSeek-R1's post-hoc binary accuracy peaked in one review but fell in another.",
+     "E-F4": "ChatGPT-5's post-hoc binary accuracy peaked in one review but fell in another."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 242,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.807,
+     "numbers_in_source": 0.951
+    },
+    "score": 0.807,
+    "spread": 0.042
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised clinical trials with RoB-2",
+      "verdict": "supported",
+      "words": "Subgroups of RCTs within each of the five source systematic reviews; DeepSeek-R1 (LLM-1) and ChatGPT-5 (LLM-2)"
+     },
+     {
+      "detail": "matched human ratings best in review 3",
+      "verdict": "supported",
+      "words": "post-hoc binary accuracy peaked in Study 3"
+     },
+     {
+      "detail": "did worse in review 5 after prompt revision",
+      "verdict": "supported",
+      "words": "declined in Study 5 compared with preliminary analysis for both DeepSeek-R1 ... and ChatGPT-5"
+     },
+     {
+      "detail": "accuracy: 0.933 and 0.967 in review 3; 0.900 to 0.860 and 0.880 to 0.840 in review 5",
+      "verdict": "supported",
+      "words": "Study 3 0.933; Study 3 0.967; Study 5 0.900; Study 5 0.860; Study 5 0.880; Study 5 0.840"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts and matched humans best for low risk (F1 score: low risk 0.916 vs. 0.933; some concern 0.648 vs. 0.667; high risk 0.571 vs. 0.500).",
+    "quote": "High risk 0.800 0.444 0.571",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F5": "DeepSeek-R1's high-risk detection did not improve over the preliminary ternary run.",
+     "E-F6": "ChatGPT-5's high-risk detection did not improve over the preliminary ternary run.",
+     "E-F7": "DeepSeek-R1's class scores show that its overall ternary performance masked weaker high-risk judgments.",
+     "E-F8": "ChatGPT-5's class scores show that its overall ternary performance masked weaker high-risk judgments."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 213,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.677,
+     "numbers_in_source": 0.926
+    },
+    "score": 0.677,
+    "spread": 0.341
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts",
+      "verdict": "supported",
+      "words": "56 RCTs from five systematic reviews; DeepSeek-R1 (LLM-1) and ChatGPT-5 (LLM-2) with post-hoc chain-of-thought RoB-2 prompts"
+     },
+     {
+      "detail": "matched humans best for low risk",
+      "verdict": "supported",
+      "words": "both models accurately identified Low-risk domains ... but showed weaker performance for Some concern ... and low recall for High risk"
+     },
+     {
+      "detail": "F1 score: low risk 0.916 vs. 0.933; some concern 0.648 vs. 0.667; high risk 0.571 vs. 0.500",
+      "verdict": "supported",
+      "words": "Low risk ... 0.916; Some concern ... 0.648; High risk ... 0.571; Low risk ... 0.933; Some concern ... 0.667; High risk ... 0.500"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 and agreed more after prompt revision only in domain 2, but less in review 5 (Cohen's kappa: 0.267 to 0.578 in domain 2; 0.735 to 0.390 in review 5).",
+    "quote": "Domain 2 0.578 0.000 Moderate 34 6 4 12",
+    "page": "56",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F9": "The subgroup results show where inter-model agreement improved and where it declined after the prompt revision."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.745,
+     "numbers_in_source": 0.912
+    },
+    "score": 0.745,
+    "spread": 0.28
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2",
+      "verdict": "supported",
+      "words": "56 RCTs stratified by RoB-2 domain and by source systematic review; DeepSeek-R1 (LLM-1) vs ChatGPT-5 (LLM-2)"
+     },
+     {
+      "detail": "agreed more after prompt revision only in domain 2, but less in review 5",
+      "verdict": "supported",
+      "words": "improved in Domain 2 ... while remaining unchanged in Domains 1, 3, 4, and 5; Study 5 ... down from 0.735 preliminary"
+     },
+     {
+      "detail": "Cohen's kappa: 0.267 to 0.578 in domain 2; 0.735 to 0.390 in review 5",
+      "verdict": "supported",
+      "words": "Domain 2 0.267; Domain 2 0.578; Study 5 preliminary 0.735; Study 5 0.390"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 and matched more human low-risk ratings after prompt revision, but no more high-risk ratings (correct low: 193 to 202 and 195 to 208; correct high: 5 to 4 and 3 to 3).",
+    "quote": "As illustrated in Figure 2, confusion matrices and risk distribution visualizations demonstrate that post-hoc analysis effectively reduced the number of “Some concerns” and “High risk” ratings, aligning LLM evaluation distributions closer to reference standards.",
+    "page": "5",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The confusion matrix records DeepSeek-R1's preliminary low-risk matches, which also count in binary scoring.",
+     "E-F2": "The confusion matrix records ChatGPT-5's preliminary low-risk matches, which also count in binary scoring.",
+     "E-F3": "DeepSeek-R1's revised prompts produced more correct low-risk calls, which also count in binary scoring.",
+     "E-F4": "ChatGPT-5's revised prompts produced more correct low-risk calls, which also count in binary scoring.",
+     "E-F5": "The preliminary confusion matrix shows how often DeepSeek-R1 exactly matched the human low- and high-risk classes.",
+     "E-F6": "The preliminary confusion matrix shows how often ChatGPT-5 exactly matched the human low- and high-risk classes.",
+     "E-F7": "DeepSeek-R1 matched more low-risk labels but fewer high-risk labels after prompt revision.",
+     "E-F8": "ChatGPT-5 matched more low-risk labels but no more high-risk labels after prompt revision."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.799,
+     "numbers_in_source": 0.938
+    },
+    "score": 0.799,
+    "spread": 0.087
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2",
+      "verdict": "supported",
+      "words": "56 RCTs evaluated across five RoB-2 domains; DeepSeek-R1 (LLM-1) and ChatGPT-5 (LLM-2)"
+     },
+     {
+      "detail": "matched more human low-risk ratings after prompt revision, but no more high-risk ratings",
+      "verdict": "supported",
+      "words": "correct Low-risk rising from 193 to 202 ... and from 195 to 208, while High-risk true positives were 5 vs 4 for DeepSeek-R1 and 3 vs 3 for ChatGPT-5"
+     },
+     {
+      "detail": "correct low: 193 to 202 and 195 to 208; correct high: 5 to 4 and 3 to 3",
+      "verdict": "supported",
+      "words": "193 to 202; 195 to 208; 5 vs 4; 3 vs 3"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "secondary",
+    "statement": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 faster than manual reviewers (time per trial: 14.8-112.9 seconds and 8.6-99.3 seconds vs. 5-30 minutes).",
+    "quote": "42 ThailandDPP 2019 112.9s 22.8s 23min",
+    "page": "62",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F10": "The ranges show that even the slowest recorded model run took less time than the fastest manual appraisal."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 170,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-112.9",
+     "-30",
+     "-99.3"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.899,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.899,
+    "spread": 0.054
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 faster than manual reviewers",
+      "verdict": "supported",
+      "words": "56 individual RCTs; DeepSeek-R1 (LLM-1) and ChatGPT-5 (LLM-2) per-RCT processing times; Two medically trained human investigators' averaged manual RoB-2 evaluation time"
+     },
+     {
+      "detail": "time per trial: 14.8-112.9 seconds and 8.6-99.3 seconds vs. 5-30 minutes",
+      "verdict": "supported",
+      "words": "8 Foulkes 2023 ... 5min; 23 Zotcheva 2022 ... 30min; 12 Ma 2018 14.8s; 42 ThailandDPP 2019 112.9s; 56 Agrawal 2024 ... 8.6s; 37 DaQingDPOS 2021 ... 99.3s"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F22": {
+   "node": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "tertiary",
+    "statement": "Across 56 clinical trials from five systematic reviews, only Study 3 reported how closely independent human risk-of-bias raters agreed with each other (Cohen's kappa = 0.91).",
+    "quote": "for risk-of-bias ratings between the independent reviewers was 0.91, indicating a high level of agreement",
+    "page": "49",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 174,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.821,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.821,
+    "spread": 0.138
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F22",
+    "details": [
+     {
+      "detail": "Across 56 clinical trials from five systematic reviews",
+      "verdict": "supported",
+      "words": "The five included systematic reviews and meta-analyses comprised 56 RCTs"
+     },
+     {
+      "detail": "only Study 3 reported how closely independent human risk-of-bias raters agreed with each other",
+      "verdict": "supported",
+      "words": "only Study 3 reported original human inter-rater reliability"
+     },
+     {
+      "detail": "Cohen's kappa = 0.91",
+      "verdict": "supported",
+      "words": "for risk-of-bias ratings between the independent reviewers was 0.91, indicating a high level of agreement"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs evaluate research reports' methodological rigor?",
+    "original_wording": "To this end, we systematically evaluated the accuracy, consistency, and efficiency of two representative LLMs in conducting Cochrane Risk of Bias 2 (RoB-2) assessments, through a head-to-head comparison integrated with a two-phase analytical design that introduced post-hoc chain-of-thought prompt optimization to mirror the human adjudication process."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 69,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Do pooled findings hold up after excluding trials LLMs flag as high risk?",
+    "original_wording": "A subsequent meta-reanalysis further traced the downstream impact of LLM-flagged high-risk-of-bias judgments on the robustness of pooled evidence."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 73,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How quickly can LLMs evaluate research reports' risk of bias?",
+    "original_wording": "We implement a dual phase analytical design with post-hoc chain-of-thought prompt optimization to compare LLMs’ diagnostic accuracy, inter-model consistency, and time efficiency against manual expert evaluations."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 96,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How do pooled effect estimates change when trials flagged by LLMs are excluded?",
+    "original_wording": "Crucially, we further assess the downstream impact of LLM-based bias assessment by conducting a meta-reanalysis after excluding high-risk RCTs."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 79,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How closely can LLMs match human reviewers' risk-of-bias judgments?",
+    "original_wording": "We hypothesized that appropriately configured LLMs would achieve diagnostic accuracy comparable to manual evaluation while substantially reducing processing time and improving the standardization of assessment across studies."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 67,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs with reasoning prompts can accurately distinguish low-risk trial domains from those with bias concerns.",
+    "quote": "achieved high accuracy rates, in binary classification: LLM-1 accuracy was 86.8%, and LLM-2 accuracy was 89.3%.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses accuracy when low-risk domains are separated from all domains with concerns.",
+     "Q-Q5": "Binary accuracy measures how often the models match the human reference labels.",
+     "E-F3": "DeepSeek-R1 often matched the human binary ratings with the revised prompts.",
+     "E-F4": "ChatGPT-5 often matched the human binary ratings with the revised prompts."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 108,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "LLMs with reasoning prompts",
+      "verdict": "supported",
+      "words": "chain-of-thought-enhanced prompts"
+     },
+     {
+      "detail": "can accurately distinguish low-risk trial domains from those with bias concerns",
+      "verdict": "supported",
+      "words": "achieved high accuracy rates, in binary classification: LLM-1 accuracy was 86.8%, and LLM-2 accuracy was 89.3%."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "LLMs with reasoning prompts can achieve high overall accuracy across trial risk-of-bias categories.",
+    "quote": "In Ternary classification: LLM-1 accuracy was 85.7%, and LLM-2 accuracy was 87.5%.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim addresses overall accuracy when models must distinguish all risk categories.",
+     "Q-Q5": "The accuracy reflects exact matches to the human risk categories.",
+     "E-F7": "DeepSeek-R1 often matched the human ternary ratings with the revised prompts.",
+     "E-F8": "ChatGPT-5 often matched the human ternary ratings with the revised prompts."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "LLMs with reasoning prompts",
+      "verdict": "supported",
+      "words": "chain-of-thought-enhanced prompts"
+     },
+     {
+      "detail": "can achieve high overall accuracy across trial risk-of-bias categories",
+      "verdict": "supported",
+      "words": "achieved high accuracy rates... In Ternary classification: LLM-1 accuracy was 85.7%, and LLM-2 accuracy was 87.5%."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2a": {
+   "node": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Different LLMs can reach moderate to high agreement when judging trial risk of bias.",
+    "quote": "Additionally, the models exhibited moderate-to-high consistency in both inter-group and intra-group evaluations, indicating stable and collaborative assessment performance by LLMs.",
+    "answers_QUE": [],
+    "supports": [
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F9": "The inter-model comparison measures how closely the models' binary judgments agreed."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2a",
+    "details": [
+     {
+      "detail": "Different LLMs can reach moderate to high agreement when judging trial risk of bias",
+      "verdict": "supported",
+      "words": "the models exhibited moderate-to-high consistency in both inter-group and intra-group evaluations, indicating stable and collaborative assessment performance by LLMs."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2b": {
+   "node": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "LLMs can reach moderate to high agreement with human reviewers on trial risk of bias.",
+    "quote": "Additionally, the models exhibited moderate-to-high consistency in both inter-group and intra-group evaluations, indicating stable and collaborative assessment performance by LLMs.",
+    "answers_QUE": [
+     "Q-Q1"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "Q-Q1": "Agreement with human reference ratings is one measure of appraisal accuracy.",
+     "E-F7": "DeepSeek-R1's ternary ratings show agreement with the human reference.",
+     "E-F8": "ChatGPT-5's ternary ratings show agreement with the human reference."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: the claim is about agreement with human reviewers, which fits Q-Q5 better than an accuracy question, and the quoted sentence is about consistency between models."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 85,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2b",
+    "details": [
+     {
+      "detail": "LLMs can reach moderate to high agreement with human reviewers on trial risk of bias",
+      "verdict": "supported",
+      "words": "moderate-to-high inter-model and human-alignment consistency; the models exhibited moderate-to-high consistency in both inter-group and intra-group evaluations"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "LLMs can complete trial risk-of-bias assessments substantially faster than manual reviewers.",
+    "quote": "From an efficiency perspective, LLMs reduced the evaluation time per RCT by approximately 16 minutes.",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim directly compares model processing time with manual appraisal time.",
+     "E-F10": "The average time per trial was shorter for model processing than for manual evaluation.",
+     "E-F21": "The per-trial ranges show a clear separation between model and manual assessment times."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "LLMs can complete trial risk-of-bias assessments substantially faster than manual reviewers",
+      "verdict": "supported",
+      "words": "From an efficiency perspective, LLMs reduced the evaluation time per RCT by approximately 16 minutes."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Excluding trials flagged by LLMs can help test whether pooled findings hold up.",
+    "quote": "These reanalysis robustly validate the clinical relevance of the LLM-based assessment framework, demonstrating that LLM-assisted screening can reliably strengthen the evidence base for clinical practice without compromising analytical integrity.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F11",
+     "E-F12",
+     "E-F13",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim describes using exclusions to check whether the pooled evidence is robust.",
+     "Q-Q4": "The sensitivity check compares pooled estimates before and after flagged trials are dropped.",
+     "E-F11": "The meta-reanalysis tested how pooled findings responded to excluding flagged trials.",
+     "E-F12": "The breast cancer exercise reanalysis shows pooled heart function estimates after flagged trials were removed.",
+     "E-F13": "The older adult reanalysis shows pooled cognition and incidence estimates after flagged trials were removed.",
+     "E-F14": "The lifestyle intervention reanalysis shows pooled mortality estimates after a flagged trial was removed."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q2": "Loose match: the claim only says exclusion can test robustness and does not state whether the pooled findings held.",
+     "Q-Q4": "Loose match: the claim does not say how estimates changed, and the reanalysis evidence gives post-exclusion estimates only.",
+     "E-F12": "Loose match: it reports the post-exclusion estimates but no comparison with the original pooled estimates.",
+     "E-F13": "Loose match: it reports the post-exclusion estimates but no comparison with the original pooled estimates.",
+     "E-F14": "Loose match: it reports the post-exclusion estimates but no comparison with the original pooled estimates."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 79,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Excluding trials flagged by LLMs",
+      "verdict": "partly",
+      "words": "Excluding LLM-identified high-risk RCTs — omits 'high-risk' qualifier"
+     },
+     {
+      "detail": "can help test whether pooled findings hold up",
+      "verdict": "supported",
+      "words": "These reanalysis robustly validate the clinical relevance of the LLM-based assessment framework, demonstrating that LLM-assisted screening can reliably strengthen the evidence base for clinical practice without compromising analytical integrity."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'trials flagged as high risk by LLMs' rather than just 'trials flagged by LLMs'."
+   },
+   "status": "pass with notes"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "LLMs can assist with trial risk-of-bias appraisal but should not replace human reviewers.",
+    "quote": "However, current limitations mean that LLMs should be deployed as efficient adjunct tools rather than fully autonomous raters. When integrated as a second reviewer or triage instrument, LLMs can substantially enhance the validity, consistency, and scalability of evidence synthesis, while human expertise remains essential for nuanced judgment and oversight.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F10",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim distinguishes useful appraisal accuracy from the reliability needed for autonomous use.",
+     "Q-Q5": "The claim explains why matching many human ratings does not justify replacing human reviewers.",
+     "E-F3": "DeepSeek-R1's binary performance shows that it can carry out an initial risk appraisal.",
+     "E-F4": "ChatGPT-5's binary performance shows that it can carry out an initial risk appraisal.",
+     "E-F7": "DeepSeek-R1's ternary results show useful but imperfect agreement with human ratings.",
+     "E-F8": "ChatGPT-5's ternary results show useful but imperfect agreement with human ratings.",
+     "E-F10": "Shorter processing times make the models practical as appraisal aids.",
+     "E-F18": "Weak performance on high-risk ratings shows why human oversight remains necessary."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "Loose match: the claim is a recommendation on how to deploy LLMs, not a finding about how accurate they are.",
+     "Q-Q5": "Loose match: the claim is a recommendation on how to deploy LLMs, not a finding about how closely they match humans.",
+     "E-F10": "Loose match: processing speed does not bear on whether LLMs should replace human reviewers."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "LLMs can assist with trial risk-of-bias appraisal",
+      "verdict": "supported",
+      "words": "LLMs should be deployed as efficient adjunct tools... When integrated as a second reviewer or triage instrument"
+     },
+     {
+      "detail": "should not replace human reviewers",
+      "verdict": "supported",
+      "words": "rather than fully autonomous raters... while human expertise remains essential for nuanced judgment and oversight."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Both models struggled to distinguish some concern from high risk, even with post-hoc prompt refinement.",
+    "quote": "However, both models showed limited ability to reliably distinguish “Some concerns” from “High risk” judgments, and performance depended on post-hoc chain-of-thought prompt optimization.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F15",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F3": "DeepSeek-R1's binary accuracy does not test whether it can separate some concern from high risk.",
+     "E-F4": "ChatGPT-5's binary accuracy does not test whether it can separate some concern from high risk.",
+     "E-F7": "DeepSeek-R1's overall ternary accuracy hides difficulty distinguishing the two elevated risk categories.",
+     "E-F8": "ChatGPT-5's overall ternary accuracy hides difficulty distinguishing the two elevated risk categories.",
+     "E-F15": "Improved binary accuracy in this domain does not establish better separation of the two elevated risk categories.",
+     "E-F18": "The uneven class scores show that strong low-risk performance does not extend to high risk."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Both models struggled to distinguish some concern from high risk",
+      "verdict": "supported",
+      "words": "both models showed limited ability to reliably distinguish “Some concerns” from “High risk” judgments"
+     },
+     {
+      "detail": "even with post-hoc prompt refinement",
+      "verdict": "partly",
+      "words": "and performance depended on post-hoc chain-of-thought prompt optimization — V1 states two linked limitations (difficulty separating Some concerns from High risk, and dependence of overall performance on post-hoc prompt optimization), whereas the node folds the second into a qualifier on the first"
+     }
+    ],
+    "overall": "minor",
+    "fix": "State both parts cleanly: 'Both models struggled to distinguish some concern from high risk, and their performance depended on post-hoc chain-of-thought prompt refinement.'"
+   },
+   "status": "pass with notes"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.",
+    "quote": "Secondly, the scope of evaluated tools is narrow, encompassing solely the widely-used ROB-2. Future validation should extend to LLM performance utilizing alternative tools (e.g., ROBINS-I, NOS, GRADE).",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The preliminary binary result covers only RoB-2 appraisals.",
+     "E-F2": "The preliminary binary result covers only RoB-2 appraisals.",
+     "E-F3": "The revised binary result does not establish accuracy with other appraisal tools.",
+     "E-F4": "The revised binary result does not establish accuracy with other appraisal tools.",
+     "E-F5": "The preliminary ternary result covers only RoB-2 appraisals.",
+     "E-F6": "The preliminary ternary result covers only RoB-2 appraisals.",
+     "E-F7": "The revised ternary result does not establish accuracy with other appraisal tools.",
+     "E-F8": "The revised ternary result does not establish accuracy with other appraisal tools."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The study used only Cochrane RoB-2",
+      "verdict": "supported",
+      "words": "the scope of evaluated tools is narrow, encompassing solely the widely-used ROB-2."
+     },
+     {
+      "detail": "performance with other appraisal tools remains untested",
+      "verdict": "supported",
+      "words": "Future validation should extend to LLM performance utilizing alternative tools (e.g., ROBINS-I, NOS, GRADE)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.",
+    "quote": "Thirdly, the rapid iterative development cycle inherent to LLMs introduces inherent version-specific variability. This inevitably undermines long-term reproducibility and consistency in model outputs, impacting their perceived trustworthiness.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "E-F1": "A later DeepSeek-R1 version may not reproduce the preliminary binary result.",
+     "E-F2": "A later ChatGPT-5 version may not reproduce the preliminary binary result.",
+     "E-F3": "A later DeepSeek-R1 version may not reproduce the revised binary result.",
+     "E-F4": "A later ChatGPT-5 version may not reproduce the revised binary result.",
+     "E-F5": "A later DeepSeek-R1 version may not reproduce the preliminary ternary result.",
+     "E-F6": "A later ChatGPT-5 version may not reproduce the preliminary ternary result.",
+     "E-F7": "A later DeepSeek-R1 version may not reproduce the revised ternary result.",
+     "E-F8": "A later ChatGPT-5 version may not reproduce the revised ternary result.",
+     "E-F9": "Inter-model agreement may change when either model version changes."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Rapid model updates make it uncertain whether later versions will reproduce the observed ratings",
+      "verdict": "supported",
+      "words": "the rapid iterative development cycle inherent to LLMs introduces inherent version-specific variability. This inevitably undermines long-term reproducibility and consistency in model outputs"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Possible misreporting in trial reports means the human reference ratings may be imperfect.",
+    "quote": "Fourthly, the limited sample size of studies assessed, coupled with potential misreporting rates within primary studies themselves, means the reported LLM accuracy may be contingent upon imperfect reference standards.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "The preliminary binary score measures matches to potentially imperfect human ratings.",
+     "E-F2": "The preliminary binary score measures matches to potentially imperfect human ratings.",
+     "E-F3": "The revised binary score still depends on the quality of the reference ratings.",
+     "E-F4": "The revised binary score still depends on the quality of the reference ratings.",
+     "E-F5": "The preliminary ternary score measures matches to potentially imperfect human ratings.",
+     "E-F6": "The preliminary ternary score measures matches to potentially imperfect human ratings.",
+     "E-F7": "The revised ternary score still depends on the quality of the reference ratings.",
+     "E-F8": "The revised ternary score still depends on the quality of the reference ratings."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Possible misreporting in trial reports",
+      "verdict": "supported",
+      "words": "potential misreporting rates within primary studies themselves"
+     },
+     {
+      "detail": "means the human reference ratings may be imperfect",
+      "verdict": "supported",
+      "words": "means the reported LLM accuracy may be contingent upon imperfect reference standards."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.",
+    "quote": "Fifthly, persistent challenges in data ingestion exist as LLMs may incompletely parse complex scholarly format, potentially generating erroneous assessments in some instances.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "Parsing failures may contribute to errors in the preliminary binary ratings.",
+     "E-F2": "Parsing failures may contribute to errors in the preliminary binary ratings.",
+     "E-F3": "Revised prompts do not rule out binary errors caused by incomplete parsing.",
+     "E-F4": "Revised prompts do not rule out binary errors caused by incomplete parsing.",
+     "E-F5": "Parsing failures may contribute to errors in the preliminary ternary ratings.",
+     "E-F6": "Parsing failures may contribute to errors in the preliminary ternary ratings.",
+     "E-F7": "Revised prompts do not rule out ternary errors caused by incomplete parsing.",
+     "E-F8": "Revised prompts do not rule out ternary errors caused by incomplete parsing."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments",
+      "verdict": "supported",
+      "words": "LLMs may incompletely parse complex scholarly format, potentially generating erroneous assessments in some instances."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "Training exposure to the published trials or reviews may have inflated agreement with human ratings.",
+    "quote": "Sixth, since LLMs may incorporate previously published studies in their training datasets, there exists a risk that evaluation outcomes have been assimilated during training. This could result in generated outputs that excessively align with human assessments, potentially existing a data leakage bias.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F1": "Prior exposure may have made the preliminary binary ratings match the human reference more often.",
+     "E-F2": "Prior exposure may have made the preliminary binary ratings match the human reference more often.",
+     "E-F3": "The revised binary accuracy may partly reflect prior exposure rather than fresh appraisal.",
+     "E-F4": "The revised binary accuracy may partly reflect prior exposure rather than fresh appraisal.",
+     "E-F5": "Prior exposure may have made the preliminary ternary ratings match the human reference more often.",
+     "E-F6": "Prior exposure may have made the preliminary ternary ratings match the human reference more often.",
+     "E-F7": "The revised ternary accuracy may partly reflect prior exposure rather than fresh appraisal.",
+     "E-F8": "The revised ternary accuracy may partly reflect prior exposure rather than fresh appraisal."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Training exposure to the published trials or reviews may have inflated agreement with human ratings",
+      "verdict": "supported",
+      "words": "since LLMs may incorporate previously published studies in their training datasets, there exists a risk that evaluation outcomes have been assimilated during training. This could result in generated outputs that excessively align with human assessments, potentially existing a data leakage bias."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.",
+    "quote": "Finally, LLMs currently lack the tacit clinical knowledge necessary to judge the adequacy of control interventions or the clinical significance of protocol deviations, making them prone to misclassify intricate scenarios. These fundamental challenges underscore that LLM-based assessment must be supervised by domain experts.",
+    "applies_to": [
+     "E-F3",
+     "E-F4",
+     "E-F7",
+     "E-F8",
+     "E-F15",
+     "E-F17",
+     "E-F18"
+    ],
+    "link_reasons": {
+     "E-F3": "Strong binary accuracy does not establish that DeepSeek-R1 can judge clinically complex cases.",
+     "E-F4": "Strong binary accuracy does not establish that ChatGPT-5 can judge clinically complex cases.",
+     "E-F7": "DeepSeek-R1's ternary ratings cannot replace clinical judgment in difficult cases.",
+     "E-F8": "ChatGPT-5's ternary ratings cannot replace clinical judgment in difficult cases.",
+     "E-F15": "Better scores on protocol deviations do not establish that the models know which deviations matter clinically.",
+     "E-F17": "The review-level results do not establish reliable appraisal across different clinical contexts.",
+     "E-F18": "Low-risk classification scores do not establish that the models can judge nuanced high-risk cases."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Models lack the clinical judgment",
+      "verdict": "supported",
+      "words": "LLMs currently lack the tacit clinical knowledge"
+     },
+     {
+      "detail": "to tell when inadequate controls or protocol deviations matter",
+      "verdict": "partly",
+      "words": "necessary to judge the adequacy of control interventions or the clinical significance of protocol deviations — 'tell when inadequate controls... matter' slightly shifts 'judge the adequacy of control interventions'"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Change 'to tell when inadequate controls or protocol deviations matter' to 'to judge the adequacy of control interventions or the clinical significance of protocol deviations'."
+   },
+   "status": "pass with notes"
+  }
+ }
+}

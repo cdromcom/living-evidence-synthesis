@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "After post-hoc analysis, accuracy increased to 86.8%",
+      "quote_end": "for LLM-2 (Figure 3(C) and (D)).",
+      "locator": "Results, Section 3.3",
+      "reason": "The paper reports 95% confidence intervals for binary accuracy and ICC, but not for ternary accuracy, inter-model kappa, or mean time savings."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 9,
+      "quote_start": "As shown in Figure 4(A), the vast majority",
+      "quote_end": "minutes on average compared to manual assessment (Figure 4(B)).",
+      "locator": "Results, Section 3.6",
+      "reason": "The paper quantifies the mean time difference, reports model performance before and after prompt revision, and provides pooled effect estimates in the supplementary forest plots."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Excluding LLM identified high risk RCTs in meta",
+      "quote_end": "strengthened evidence robustness without altering effect directions.",
+      "locator": "Abstract, Results",
+      "reason": "The abstract and conclusion appropriately retain human oversight, but they overstate the sensitivity analysis: unchanged effect directions show stability under the tested exclusions, not that LLM screening improved the evidence."
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Therefore, in this study, we specifically focused on automating",
+      "quote_end": "integral and foundational step for rigorous meta-analysis in evidence-based medicine.",
+      "locator": "Introduction, final paragraph",
+      "reason": "The paper identifies randomized trials as the target and systematic review and meta-analysis as the setting, and the conclusion specifies a second-reviewer or triage role with human oversight."
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "not-reported",
+      "page": 5,
+      "quote_start": "Full-text articles of all RCTs were",
+      "quote_end": "all RCTs were obtained for LLM analysis.",
+      "locator": "Results, Section 3.1",
+      "reason": "Obtaining the full texts describes data collection, but the paper does not describe how the documents were prepared for model input or checked for extraction quality."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "In the post-hoc phase, we embedded a",
+      "quote_end": "domain-level judgment, and determine the overall Risk of Bias.",
+      "locator": "Methods, Section 2.4",
+      "reason": "The paper identifies the released models and describes how they were adapted through revised prompts, which are reproduced in the appendix, as well as reporting the temperature setting."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "To enhance model interpretability, performance, and statistical power,",
+      "quote_end": "classification model comparing Low risk versus At-risk (Some Concern and High risk).",
+      "locator": "Methods, Section 2.6; see also Appendix 1, S2–S3",
+      "reason": "The appendix specifies tabular domain and overall labels with supporting evidence and reasons, and the methods explain how those labels were used in ternary and binary comparisons."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "The LLM judgments were directly compared against",
+      "quote_end": "original systematic reviews and meta-analyses) to populate confusion matrices.",
+      "locator": "Methods, Section 2.5",
+      "reason": "The paper explains how subjective RoB-2 judgments served as reference labels and summarizes some source-review adjudication procedures, but does not document a uniform adjudication process across all reference judgments."
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "not-applicable",
+      "page": 5,
+      "quote_start": "Manual RoB-2 assessments from the original publications",
+      "quote_end": "the original publications served as the reference standard.",
+      "locator": "Results, Section 3.1",
+      "reason": "The evaluation reused published labels rather than commissioning new reference annotations, so agreement reported for one source review is not inter-annotator agreement for a labeling exercise in this study."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-applicable",
+      "page": 9,
+      "quote_start": "Two medically trained investigators, WXY and PL",
+      "quote_end": "systematic reviews and meta-analyses and recorded the time taken for evaluation.",
+      "locator": "Results, Section 3.6; see also Section 3.1",
+      "reason": "The medically trained investigators supplied timing data, not new reference annotations; the reference judgments were taken from the original reviews."
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": 11,
+      "quote_start": "Thirdly, the rapid iterative development cycle inherent to LLMs",
+      "quote_end": "reproducibility and consistency in model outputs, impacting their perceived trustworthiness.",
+      "locator": "Discussion, Section 4.3",
+      "reason": "The paper discusses version variability as a general limitation but does not state whether either deployed model changed during the study or how version drift was monitored or handled."
+    }
+  ]
+}

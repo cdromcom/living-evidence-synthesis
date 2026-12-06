@@ -1,0 +1,893 @@
+{"paper": {"title": "An automated approach to improve clinical trial registration and to identify outcome changes on ClinicalTrials.gov", "authors": "Xiangji Ying, Kiran Ninan, Jean-Pierre Oberste, Colby J. Vorland, Tianjing Li, Andrew W. Brown, Joe D. Menke, Riaz Qureshi, Nicholas J. DeVito, Matthew J. Page, Joanne E. McKenzie, Ian J. Saldanha, Sirui Zhang, Nancy J. Butcher, Martin Offringa, Jamie Cummins, Halil Kilicoglu, Evan Mayo-Wilson", "year": "2026", "venue": "npj Digital Medicine", "doi": "10.1038/s41746-026-03045-y", "version": "published", "task_type": "Reporting-guideline adherence and misreporting"},
+ "questions": [
+  {"id": "Q1", "original_wording": "We developed a large language model (LLM)-based approach to evaluate outcome definitions and changes on ClinicalTrials.gov.", "kind": "aim", "section": "Abstract", "pdf_page": 3, "reframed": "How accurately can an LLM-based automated approach evaluate clinical trial outcome definitions and identify outcome changes on ClinicalTrials.gov?"},
+  {"id": "Q2", "original_wording": "In this study, we developed and evaluated an automated approach to determine whether outcomes on ClinicalTrials.gov are defined completely and to identify changes between registration versions.", "kind": "aim", "section": "Introduction", "pdf_page": 5, "reframed": "How accurately can LLMs evaluate whether clinical trial outcomes on ClinicalTrials.gov are defined completely?"},
+  {"id": "Q3", "original_wording": "In this study, we developed and evaluated an automated approach to determine whether outcomes on ClinicalTrials.gov are defined completely and to identify changes between registration versions.", "kind": "aim", "section": "Introduction", "pdf_page": 5, "reframed": "How accurately can LLMs identify changes in clinical trial outcome definitions and priorities between prospective and latest registration versions on ClinicalTrials.gov?"},
+  {"id": "Q4", "original_wording": "We also explored whether model performance varied across trials subject to different regulatory requirements and levels of quality control.", "kind": "aim", "section": "Introduction", "pdf_page": 5, "reframed": "Does LLM performance in evaluating clinical trial outcomes vary across trials with different regulatory requirements and levels of quality control?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly evaluates overall accuracy of the LLM approach for identifying incomplete outcome definitions in prospective registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "Across 538 outcomes in prospective registrations of 75 RCTs (87.2% incomplete), the LLM ensemble identified incomplete outcome definitions with sensitivity 0.91 (95% CI: 0.87–0.94), specificity 0.88 (0.79–0.97), PPV 0.98 (0.97–1.00), NPV 0.58 (0.45–0.69), F1 score 0.94 (0.92–0.96), and C-statistic 0.90 (0.85–0.94).",
+   "P": "538 outcomes from prospective ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompts",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Overall incompleteness of registered clinical trial outcome definition (any of four elements not defined)",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Prospective registrations; excludes time point from overall completeness classification",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.91", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall (Incomplete: 87.2%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.88", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall (Incomplete: 87.2%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.98", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall (Incomplete: 87.2%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.58", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall (Incomplete: 87.2%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 Score", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall (Incomplete: 87.2%) - F1 Score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall (Incomplete: 87.2%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Prospective outcomes evaluated", "value": "538", "unit": "outcomes", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of incomplete outcomes", "value": "87.2", "unit": "%", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall", "column": "header"},
+    {"label": "Sensitivity", "value": "0.91", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.87", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.88", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.79", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.97", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.98", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.97", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.58", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.45", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.69", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI lower", "value": "0.92", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI upper", "value": "0.96", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.85", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Overall - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Sensitivity for identifying incomplete outcomes in prospective registrations was 0.91 (95% confidence interval [CI]: 0.87, 0.94) and specificity was 0.88 (95% CI: 0.79, 0.97) (Figure 1).", "pdf_page": 9},
+    {"text": "Overall (Incomplete: 87.2%) Sensitivity 0.91 (0.87, 0.94) Specificity 0.88 (0.79, 0.97) PPV 0.98 (0.97, 1.00) NPV 0.58 (0.45, 0.69) F1 Score 0.94 (0.92, 0.96) C-statistic 0.90 (0.85, 0.94)", "pdf_page": 38}
+   ], "multi_page": true, "confidence": "high", "notes": "Figure 1 appears on page 38 (after Figure 2 on page 37) and shows 2x2 counts: 426 TP, 7 FP, 43 FN, 62 TN."},
+
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly evaluates accuracy for identifying incomplete specific measurement definitions in prospective registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For specific measurement in prospective registrations (538 outcomes of 75 RCTs; 31.2% not defined), the automated approach achieved sensitivity 0.69 (95% CI: 0.62–0.77), specificity 0.95 (0.93–0.97), PPV 0.87 (0.81–0.92), NPV 0.87 (0.83–0.91), F1 score 0.77 (0.71–0.82), and C-statistic 0.82 (0.78–0.86).",
+   "P": "538 outcomes from prospective ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 using three few-shot prompts",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Incompleteness (not defined) of the specific measurement outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Prospective registrations",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.69", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement (Not Defined: 31.2%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.95", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement (Not Defined: 31.2%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.87", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement (Not Defined: 31.2%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.87", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement (Not Defined: 31.2%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 Score", "value": "0.77", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement (Not Defined: 31.2%) - F1 Score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.82", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement (Not Defined: 31.2%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Prospective outcomes evaluated", "value": "538", "unit": "outcomes", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Specific measurement not defined prevalence", "value": "31.2", "unit": "%", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement", "column": "header"},
+    {"label": "Sensitivity", "value": "0.69", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.62", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.77", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.95", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.93", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.97", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.87", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.81", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.92", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.87", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.83", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.91", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score", "value": "0.77", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI lower", "value": "0.71", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI upper", "value": "0.82", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.82", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.78", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.86", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Measurement - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Specific Measurement (Not Defined: 31.2%) Sensitivity 0.69 (0.62, 0.77) Specificity 0.95 (0.93, 0.97) PPV 0.87 (0.81, 0.92) NPV 0.87 (0.83, 0.91) F1 Score 0.77 (0.71, 0.82) C-statistic 0.82 (0.78, 0.86)", "pdf_page": 38},
+    {"text": "Not defined 114 17 Defined 54 353", "pdf_page": 38}
+   ], "multi_page": false, "confidence": "high", "notes": "2x2 counts in Figure 1 are 114 TP, 17 FP, 54 FN, 353 TN."},
+
+  {"id": "F3", "tier": "primary", "tier_reason": "Directly evaluates accuracy for identifying incomplete specific metric definitions in prospective registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For specific metric in prospective registrations (538 outcomes of 75 RCTs; 15.1% not defined), the automated approach achieved sensitivity 0.44 (95% CI: 0.32–0.55), specificity 1.00 (1.00–1.00), PPV 1.00 (1.00–1.00), NPV 0.91 (0.88–0.94), F1 score 0.62 (0.49–0.71), and C-statistic 0.72 (0.66–0.77).",
+   "P": "538 outcomes from prospective ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompt",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Incompleteness (not defined) of the specific metric outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Prospective registrations",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.44", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric (Not Defined: 15.1%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric (Not Defined: 15.1%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric (Not Defined: 15.1%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.91", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric (Not Defined: 15.1%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 Score", "value": "0.62", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric (Not Defined: 15.1%) - F1 Score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.72", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric (Not Defined: 15.1%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Prospective outcomes evaluated", "value": "538", "unit": "outcomes", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Specific metric not defined prevalence", "value": "15.1", "unit": "%", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric", "column": "header"},
+    {"label": "Sensitivity", "value": "0.44", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.32", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.55", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.91", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.88", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score", "value": "0.62", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI lower", "value": "0.49", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI upper", "value": "0.71", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.72", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.66", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.77", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Specific Metric - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Specific Metric (Not Defined: 15.1%) Sensitivity 0.44 (0.32, 0.55) Specificity 1.00 (1.00, 1.00) PPV 1.00 (1.00, 1.00) NPV 0.91 (0.88, 0.94) F1 Score 0.62 (0.49, 0.71) C-statistic 0.72 (0.66, 0.77)", "pdf_page": 38},
+    {"text": "Not defined 34 1 Defined 47 456", "pdf_page": 38}
+   ], "multi_page": false, "confidence": "high", "notes": "2x2 counts in Figure 1 are 34 TP, 1 FP, 47 FN, 456 TN (34/35 = 0.971 PPV, though Figure 1 prints 1.00 (1.00, 1.00))."},
+
+  {"id": "F4", "tier": "primary", "tier_reason": "Directly evaluates accuracy for identifying incomplete cutoff definitions in prospective registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For cutoff in prospective registrations (538 outcomes of 75 RCTs; 3.2% not defined), the automated approach achieved sensitivity 0.24 (95% CI: 0.00–0.50), specificity 1.00 (0.99–1.00), PPV 0.67 (0.00–1.00), NPV 0.98 (0.96–0.99), F1 score 0.35 (0.14–0.62), and C-statistic 0.62 (0.50–0.75).",
+   "P": "538 outcomes from prospective ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompt",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Incompleteness (not defined) of the cutoff outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Prospective registrations; Not applicable counted as defined",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.24", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff (Not Defined: 3.2%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff (Not Defined: 3.2%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.67", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff (Not Defined: 3.2%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.98", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff (Not Defined: 3.2%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 Score", "value": "0.35", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff (Not Defined: 3.2%) - F1 Score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.62", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff (Not Defined: 3.2%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Prospective outcomes evaluated", "value": "538", "unit": "outcomes", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Cutoff not defined prevalence", "value": "3.2", "unit": "%", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff", "column": "header"},
+    {"label": "Sensitivity", "value": "0.24", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.50", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.99", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.67", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.98", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.96", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score", "value": "0.35", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI lower", "value": "0.14", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI upper", "value": "0.62", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.62", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.50", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.75", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Cutoff - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Cutoff (Not Defined: 3.2%) Sensitivity 0.24 (0.00, 0.50) Specificity 1.00 (0.99, 1.00) PPV 0.67 (0.00, 1.00) NPV 0.98 (0.96, 0.99) F1 Score 0.35 (0.14, 0.62) C-statistic 0.62 (0.50, 0.75)", "pdf_page": 38},
+    {"text": "Not defined 4 0 Defined 13 521", "pdf_page": 38}
+   ], "multi_page": false, "confidence": "medium", "notes": "Internal discrepancy in Figure 1: the 2x2 table shows 4 TP and 0 FP (which implies PPV = 1.00), yet the estimate column prints PPV 0.67 (0.00, 1.00)."},
+
+  {"id": "F5", "tier": "primary", "tier_reason": "Directly evaluates accuracy for identifying incomplete variable type definitions in prospective registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For variable type in prospective registrations (538 outcomes of 75 RCTs; 78.1% not defined), the automated approach achieved sensitivity 0.90 (95% CI: 0.87–0.94), specificity 0.90 (0.82–0.97), PPV 0.97 (0.95–0.99), NPV 0.73 (0.61–0.83), F1 score 0.94 (0.91–0.96), and C-statistic 0.90 (0.86–0.94).",
+   "P": "538 outcomes from prospective ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompt",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Incompleteness (not defined) of the variable type outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Prospective registrations",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type (Not Defined: 78.1%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type (Not Defined: 78.1%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.97", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type (Not Defined: 78.1%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.73", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type (Not Defined: 78.1%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 Score", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type (Not Defined: 78.1%) - F1 Score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type (Not Defined: 78.1%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Prospective outcomes evaluated", "value": "538", "unit": "outcomes", "pdf_page": 35, "table_or_figure": "Figure 1 legend", "row": "title", "column": "prose"},
+    {"label": "Variable type not defined prevalence", "value": "78.1", "unit": "%", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type", "column": "header"},
+    {"label": "Sensitivity", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.87", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.82", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.97", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.97", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.95", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.73", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.61", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.83", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI lower", "value": "0.91", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "F1 Score 95% CI upper", "value": "0.96", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - F1 Score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.90", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.86", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 38, "table_or_figure": "Figure 1", "row": "Variable Type - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Variable Type (Not Defined: 78.1%) Sensitivity 0.90 (0.87, 0.94) Specificity 0.90 (0.82, 0.97) PPV 0.97 (0.95, 0.99) NPV 0.73 (0.61, 0.83) F1 Score 0.94 (0.91, 0.96) C-statistic 0.90 (0.86, 0.94)", "pdf_page": 38},
+    {"text": "Not defined 380 12 Defined 40 106", "pdf_page": 38}
+   ], "multi_page": false, "confidence": "high", "notes": "2x2 counts in Figure 1 are 380 TP, 12 FP, 40 FN, 106 TN."},
+
+  {"id": "F6", "tier": "primary", "tier_reason": "Directly evaluates overall accuracy for identifying incomplete outcome definitions in latest registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "In the latest registrations (607 outcomes of 75 RCTs), sensitivity for identifying incomplete outcomes was 0.67 (95% CI: 0.54–0.80) and specificity was 0.94 (95% CI: 0.91–0.96).",
+   "P": "607 outcomes from latest ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompts",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Overall incompleteness of registered clinical trial outcome definition in latest registrations",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Latest registrations with posted results",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.67", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.94", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Latest outcomes evaluated", "value": "607", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity", "value": "0.67", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.54", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.80", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specificity", "value": "0.94", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specificity 95% CI lower", "value": "0.91", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specificity 95% CI upper", "value": "0.96", "unit": "proportion", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "In the latest registrations, sensitivity for identifying incomplete outcomes was lower (0.67, 95% CI: 0.54, 0.80) whereas specificity was higher (0.94, 95% CI: 0.91, 0.96) (Supplementary Figure 2).", "pdf_page": 9}
+   ], "multi_page": false, "confidence": "high", "notes": "Supplementary Figure 2 is referenced in the prose but not included in the attached PDF."},
+
+  {"id": "F7", "tier": "primary", "tier_reason": "Directly evaluates LLM agreement with human raters in defining individual outcome elements in prospective registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For defining outcome elements in prospective registrations (538 outcomes of 75 RCTs), percent agreement with human raters in Figure 2 Panel A was 86.3% (95% CI: 83.0–89.0) for specific measurement, 87.7% (84.7–90.4) for specific metric, 95.0% (92.8–96.7) for cutoff, and 90.3% (87.5–92.7) for variable type.",
+   "P": "538 outcomes from prospective ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompts",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Definition of four individual outcome elements (specific measurement, specific metric, cutoff, variable type)",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Prospective registrations; time point excluded because compared directly without prior definition",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent agreement (Specific measurement)", "value": "86.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "A. Element definition (prospective)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Specific metric)", "value": "87.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "A. Element definition (prospective)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Cutoff)", "value": "95.0", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "A. Element definition (prospective)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Variable type)", "value": "90.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "A. Element definition (prospective)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Prospective outcomes evaluated", "value": "538", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specific measurement agreement", "value": "86.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "A. Element definition (prospective)"},
+    {"label": "Specific measurement 95% CI lower", "value": "83.0", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "A. Element definition (prospective)"},
+    {"label": "Specific measurement 95% CI upper", "value": "89.0", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "A. Element definition (prospective)"},
+    {"label": "Specific metric agreement", "value": "87.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "A. Element definition (prospective)"},
+    {"label": "Specific metric 95% CI lower", "value": "84.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "A. Element definition (prospective)"},
+    {"label": "Specific metric 95% CI upper", "value": "90.4", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "A. Element definition (prospective)"},
+    {"label": "Cutoff agreement", "value": "95.0", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "A. Element definition (prospective)"},
+    {"label": "Cutoff 95% CI lower", "value": "92.8", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "A. Element definition (prospective)"},
+    {"label": "Cutoff 95% CI upper", "value": "96.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "A. Element definition (prospective)"},
+    {"label": "Variable type agreement", "value": "90.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "A. Element definition (prospective)"},
+    {"label": "Variable type 95% CI lower", "value": "87.5", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "A. Element definition (prospective)"},
+    {"label": "Variable type 95% CI upper", "value": "92.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "A. Element definition (prospective)"}
+   ],
+   "spans": [
+    {"text": "Percent agreement between our approach and human raters exceeded 85% for every element (Figure 2).", "pdf_page": 9},
+    {"text": "A. Element definition (prospective) Specific measurement 86.3 [83.0–89.0] Specific metric 87.7 [84.7–90.4] Cutoff 95.0 [92.8–96.7] Variable type 90.3 [87.5–92.7]", "pdf_page": 37}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-vs-figure disagreement: prose on page 9 states highest agreement for cutoff was 95.6% (prospective) and lowest for specific measurement was 86.5% (prospective), whereas Figure 2 Panel A (page 37) shows 95.0% and 86.3% respectively; figure values are reported."},
+
+  {"id": "F8", "tier": "primary", "tier_reason": "Directly evaluates LLM agreement with human raters in defining individual outcome elements in latest registrations.", "answers_QUE": ["Q1", "Q2"], "supports": [], "section": "Results",
+   "statement": "For defining outcome elements in latest registrations (607 outcomes of 75 RCTs), percent agreement with human raters in Figure 2 Panel B was 86.5% (95% CI: 83.5–89.1) for specific measurement, 90.3% (87.6–92.5) for specific metric, 95.6% (93.6–97.1) for cutoff, and 93.1% (90.8–95.0) for variable type.",
+   "P": "607 outcomes from latest ClinicalTrials.gov registrations of 75 completed Phase III or Not Applicable RCTs",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with few-shot chain-of-thought prompts",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov text alongside GPT-4o output",
+   "D": "Definition of four individual outcome elements (specific measurement, specific metric, cutoff, variable type)",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Latest registrations with posted results; time point excluded",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent agreement (Specific measurement)", "value": "86.5", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "B. Element definition (latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Specific metric)", "value": "90.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "B. Element definition (latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Cutoff)", "value": "95.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "B. Element definition (latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Variable type)", "value": "93.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "B. Element definition (latest)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "75", "unit": "trials", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Latest outcomes evaluated", "value": "607", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specific measurement agreement", "value": "86.5", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "B. Element definition (latest)"},
+    {"label": "Specific measurement 95% CI lower", "value": "83.5", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "B. Element definition (latest)"},
+    {"label": "Specific measurement 95% CI upper", "value": "89.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "B. Element definition (latest)"},
+    {"label": "Specific metric agreement", "value": "90.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "B. Element definition (latest)"},
+    {"label": "Specific metric 95% CI lower", "value": "87.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "B. Element definition (latest)"},
+    {"label": "Specific metric 95% CI upper", "value": "92.5", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "B. Element definition (latest)"},
+    {"label": "Cutoff agreement", "value": "95.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "B. Element definition (latest)"},
+    {"label": "Cutoff 95% CI lower", "value": "93.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "B. Element definition (latest)"},
+    {"label": "Cutoff 95% CI upper", "value": "97.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "B. Element definition (latest)"},
+    {"label": "Variable type agreement", "value": "93.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "B. Element definition (latest)"},
+    {"label": "Variable type 95% CI lower", "value": "90.8", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "B. Element definition (latest)"},
+    {"label": "Variable type 95% CI upper", "value": "95.0", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "B. Element definition (latest)"}
+   ],
+   "spans": [
+    {"text": "Patterns across elements were similar for prospective and latest registrations, with the highest agreement for cutoff (95.6% and 93.9%, respectively) and the lowest agreement for specific measurement (86.5% and 88.3%. respectively).", "pdf_page": 9},
+    {"text": "B. Element definition (latest) Specific measurement 86.5 [83.5–89.1] Specific metric 90.3 [87.6–92.5] Cutoff 95.6 [93.6–97.1] Variable type 93.1 [90.8–95.0]", "pdf_page": 37}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-vs-figure disagreement: prose on page 9 reports 93.9% for cutoff and 88.3% for specific measurement in latest registrations, whereas Figure 2 Panel B (page 37) shows 95.6% and 86.5% respectively; figure values are reported."},
+
+  {"id": "F9", "tier": "primary", "tier_reason": "Directly evaluates accuracy in matching outcomes and identifying missing and added outcomes between registration versions.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "Across 150 validation RCTs (2,292 outcomes), GPT-4o correctly matched 99.0% (821/829) of outcome pairs and correctly identified 96.1% (195/203) of missing outcomes and 97.9% (422/431) of added outcomes.",
+   "P": "2,292 outcomes (1,032 prospective, 1,260 latest) from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "GPT-4o-2024-11-20 (temperature 0, top_p 1) with few-shot prompt plus Python Jaccard and Cosine similarity scores",
+   "R": "Adjudicated duplicate human matching of prospective and latest ClinicalTrials.gov outcomes",
+   "D": "One-to-one outcome matching, missing outcomes, and added outcomes between registration versions",
+   "T": "Registrations through January 27, 2024; validation run January 2025; GPT-4o-2024-11-20",
+   "context": "Matching task performed exclusively by GPT-4o without three-model consensus",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Matched outcomes correctly identified", "value": "99.0", "unit": "%", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "accuracy", "measure": "Missing outcomes correctly identified", "value": "96.1", "unit": "%", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "accuracy", "measure": "Added outcomes correctly identified", "value": "97.9", "unit": "%", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "Validation RCTs", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"},
+    {"label": "Total outcomes", "value": "2,292", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Matched outcomes correctly identified", "value": "99.0", "unit": "%", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Correctly matched outcome pairs", "value": "821", "unit": "pairs", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Human-matched outcome pairs", "value": "829", "unit": "pairs", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Missing outcomes correctly identified", "value": "96.1", "unit": "%", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Missing outcomes correctly identified count", "value": "195", "unit": "outcomes", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Total missing outcomes", "value": "203", "unit": "outcomes", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Added outcomes correctly identified", "value": "97.9", "unit": "%", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Added outcomes correctly identified count", "value": "422", "unit": "outcomes", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Total added outcomes", "value": "431", "unit": "outcomes", "pdf_page": 10, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "Our automated approach correctly matched 99.0% (821/829) of outcomes, and it correctly identified 96.1% (195/203) and 97.9% (422/431) of missing and added outcomes, respectively.", "pdf_page": 10}
+   ], "multi_page": false, "confidence": "high", "notes": "Methods (page 26) specify matching was run exclusively with GPT-4o."},
+
+  {"id": "F10", "tier": "primary", "tier_reason": "Directly evaluates overall binary accuracy for detecting any outcome change between prospective and latest registrations.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "Across 821 LLM-matched outcome pairs from 150 RCTs (83.9% with any change), the automated approach detected any outcome change with sensitivity 0.97 (95% CI: 0.95–0.99), specificity 0.71 (0.50–0.88), PPV 0.95 (0.89–0.98), NPV 0.83 (0.71–0.93), F1 score 0.96 (0.93–0.98), and C-statistic 0.84 (0.74–0.93).",
+   "P": "821 LLM-matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 plus Python comparisons for fixed categories",
+   "R": "Adjudicated duplicate human ratings of outcome changes between prospective and latest ClinicalTrials.gov versions",
+   "D": "Binary presence of any change (definition or completeness) across five outcome elements",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Evaluated on 821 outcome pairs correctly matched by GPT-4o (689 with any change)",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall (Any change: 83.9%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.71", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall (Any change: 83.9%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall (Any change: 83.9%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.83", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall (Any change: 83.9%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 score", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall (Any change: 83.9%) - F1 score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall (Any change: 83.9%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Outcome pairs evaluated", "value": "821", "unit": "pairs", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of any change", "value": "83.9", "unit": "%", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall", "column": "header"},
+    {"label": "Sensitivity", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.71", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.50", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.88", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.83", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.71", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 score", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI lower", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI upper", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.74", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Overall - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Our automated approach identified outcomes that changed with high sensitivity (0.97 [0.95, 0.99]) and PPV (0.95 [0.89, 0.98]) (Figure 3).", "pdf_page": 11},
+    {"text": "Overall (Any change: 83.9%) Sensitivity 0.97 (0.95, 0.99) Specificity 0.71 (0.50, 0.88) PPV 0.95 (0.89, 0.98) NPV 0.83 (0.71, 0.93) F1 score 0.96 (0.93, 0.98) C-statistic 0.84 (0.74, 0.93)", "pdf_page": 39}
+   ], "multi_page": true, "confidence": "high", "notes": "2x2 counts in Figure 3 are 670 TP, 38 FP, 19 FN, 94 TN (total 821 pairs; 689 actually changed vs 696 in Table 1 due to excluding 8 unmatched pairs)."},
+
+  {"id": "F11", "tier": "primary", "tier_reason": "Directly evaluates binary accuracy for detecting changes in specific measurement between registration versions.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "For specific measurement changes across 821 matched outcome pairs from 150 RCTs (19.7% changed), the automated approach achieved sensitivity 0.72 (95% CI: 0.62–0.81), specificity 0.96 (0.95–0.98), PPV 0.82 (0.76–0.88), NPV 0.93 (0.90–0.96), F1 score 0.77 (0.70–0.82), and C-statistic 0.84 (0.79–0.88).",
+   "P": "821 LLM-matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with zero-shot comparison prompt",
+   "R": "Adjudicated duplicate human ratings of specific measurement changes",
+   "D": "Binary presence of any change in the specific measurement outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Matched outcome pairs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.72", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement (Any change: 19.7%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement (Any change: 19.7%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.82", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement (Any change: 19.7%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement (Any change: 19.7%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 score", "value": "0.77", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement (Any change: 19.7%) - F1 score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement (Any change: 19.7%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Outcome pairs evaluated", "value": "821", "unit": "pairs", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of specific measurement change", "value": "19.7", "unit": "%", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement", "column": "header"},
+    {"label": "Sensitivity", "value": "0.72", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.62", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.81", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.82", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.76", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.88", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.90", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 score", "value": "0.77", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI lower", "value": "0.70", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI upper", "value": "0.82", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.79", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.88", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Measurement - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Specific Measurement (Any change: 19.7%) Sensitivity 0.72 (0.62, 0.81) Specificity 0.96 (0.95, 0.98) PPV 0.82 (0.76, 0.88) NPV 0.93 (0.90, 0.96) F1 score 0.77 (0.70, 0.82) C-statistic 0.84 (0.79, 0.88)", "pdf_page": 39},
+    {"text": "Changed 116 25 Not changed 46 634", "pdf_page": 39}
+   ], "multi_page": false, "confidence": "high", "notes": "2x2 counts in Figure 3 are 116 TP, 25 FP, 46 FN, 634 TN."},
+
+  {"id": "F12", "tier": "primary", "tier_reason": "Directly evaluates binary accuracy for detecting changes in specific metric between registration versions.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "For specific metric changes across 821 matched outcome pairs from 150 RCTs (22.5% changed), the automated approach achieved sensitivity 0.75 (95% CI: 0.66–0.84), specificity 0.95 (0.93–0.97), PPV 0.81 (0.73–0.88), NPV 0.93 (0.90–0.96), F1 score 0.78 (0.70–0.85), and C-statistic 0.85 (0.80–0.89).",
+   "P": "821 LLM-matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 for defining plus Python string comparison",
+   "R": "Adjudicated duplicate human ratings of specific metric changes",
+   "D": "Binary presence of any change in the specific metric outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Matched outcome pairs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.75", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric (Any change: 22.5%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric (Any change: 22.5%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.81", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric (Any change: 22.5%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric (Any change: 22.5%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 score", "value": "0.78", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric (Any change: 22.5%) - F1 score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.85", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric (Any change: 22.5%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Outcome pairs evaluated", "value": "821", "unit": "pairs", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of specific metric change", "value": "22.5", "unit": "%", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric", "column": "header"},
+    {"label": "Sensitivity", "value": "0.75", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.66", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.81", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.73", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.88", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.90", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 score", "value": "0.78", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI lower", "value": "0.70", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI upper", "value": "0.85", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.85", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.80", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Specific Metric - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "Specific Metric (Any change: 22.5%) Sensitivity 0.75 (0.66, 0.84) Specificity 0.95 (0.93, 0.97) PPV 0.81 (0.73, 0.88) NPV 0.93 (0.90, 0.96) F1 score 0.78 (0.70, 0.85) C-statistic 0.85 (0.80, 0.89)", "pdf_page": 39},
+    {"text": "Changed 139 32 Not changed 46 604", "pdf_page": 39}
+   ], "multi_page": false, "confidence": "high", "notes": "2x2 counts in Figure 3 are 139 TP, 32 FP, 46 FN, 604 TN."},
+
+  {"id": "F13", "tier": "primary", "tier_reason": "Directly evaluates binary accuracy for detecting changes in cutoff between registration versions.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "For cutoff changes across 821 matched outcome pairs from 150 RCTs (9.7% changed), the automated approach achieved sensitivity 0.69 (95% CI: 0.49–0.86), specificity 0.99 (0.98–1.00), PPV 0.89 (0.80–0.96), NPV 0.97 (0.94–0.99), F1 score 0.77 (0.63–0.89), and C-statistic 0.84 (0.74–0.93).",
+   "P": "821 LLM-matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 with zero-shot comparison prompt",
+   "R": "Adjudicated duplicate human ratings of cutoff changes",
+   "D": "Binary presence of any change in the cutoff outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Matched outcome pairs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.69", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff (Any change: 9.7%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff (Any change: 9.7%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff (Any change: 9.7%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff (Any change: 9.7%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 score", "value": "0.77", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff (Any change: 9.7%) - F1 score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff (Any change: 9.7%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Outcome pairs evaluated", "value": "821", "unit": "pairs", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of cutoff change", "value": "9.7", "unit": "%", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff", "column": "header"},
+    {"label": "Sensitivity", "value": "0.69", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.49", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.86", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.80", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.94", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 score", "value": "0.77", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI lower", "value": "0.63", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI upper", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.84", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.74", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Cutoff - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "It accurately identified the absence of changes for specific measurement, metric, and cutoff, with high specificity (range 0.95 to 0.99) and NPV (range 0.93 to 0.95).", "pdf_page": 11},
+    {"text": "Cutoff (Any change: 9.7%) Sensitivity 0.69 (0.49, 0.86) Specificity 0.99 (0.98, 1.00) PPV 0.89 (0.80, 0.96) NPV 0.97 (0.94, 0.99) F1 score 0.77 (0.63, 0.89) C-statistic 0.84 (0.74, 0.93)", "pdf_page": 39}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-vs-figure disagreement: prose on page 11 states NPV ranged from 0.93 to 0.95 across specific measurement, metric, and cutoff, whereas Figure 3 (page 39) shows NPV = 0.97 for cutoff; figure value is reported. 2x2 counts are 55 TP, 7 FP, 25 FN, 734 TN."},
+
+  {"id": "F14", "tier": "primary", "tier_reason": "Directly evaluates binary accuracy for detecting changes in variable type between registration versions.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "For variable type changes across 821 matched outcome pairs from 150 RCTs (66.9% changed), the automated approach achieved sensitivity 0.94 (95% CI: 0.91–0.97), specificity 0.76 (0.64–0.87), PPV 0.89 (0.82–0.94), NPV 0.86 (0.77–0.93), F1 score 0.91 (0.87–0.94), and C-statistic 0.85 (0.78–0.91).",
+   "P": "821 LLM-matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 for defining plus Python string comparison",
+   "R": "Adjudicated duplicate human ratings of variable type changes",
+   "D": "Binary presence of any change in the variable type outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Matched outcome pairs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.94", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type (Any change: 66.9%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.76", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type (Any change: 66.9%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type (Any change: 66.9%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.86", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type (Any change: 66.9%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 score", "value": "0.91", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type (Any change: 66.9%) - F1 score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.85", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type (Any change: 66.9%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Outcome pairs evaluated", "value": "821", "unit": "pairs", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of variable type change", "value": "66.9", "unit": "%", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type", "column": "header"},
+    {"label": "Sensitivity", "value": "0.94", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.91", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.76", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.64", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "0.87", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.89", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.82", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.86", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.77", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "0.93", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 score", "value": "0.91", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI lower", "value": "0.87", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI upper", "value": "0.94", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.85", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.78", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.91", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Variable Type - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "For variable type, it detected changes with high sensitivity (0.94 [0.91, 0.97]) and PPV (0.89 [0.82, 0.94]).", "pdf_page": 11},
+    {"text": "Variable Type (Any change: 66.9%) Sensitivity 0.94 (0.91, 0.97) Specificity 0.76 (0.64, 0.87) PPV 0.89 (0.82, 0.94) NPV 0.86 (0.77, 0.93) F1 score 0.91 (0.87, 0.94) C-statistic 0.85 (0.78, 0.91)", "pdf_page": 39}
+   ], "multi_page": true, "confidence": "high", "notes": "2x2 counts in Figure 3 are 516 TP, 65 FP, 33 FN, 207 TN."},
+
+  {"id": "F15", "tier": "primary", "tier_reason": "Directly evaluates binary accuracy for detecting changes in time point between registration versions.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "For timepoint changes across 821 matched outcome pairs from 150 RCTs (38.6% changed), direct LLM comparison achieved sensitivity 0.98 (95% CI: 0.95–1.00), specificity 0.98 (0.96–1.00), PPV 0.97 (0.94–0.99), NPV 0.99 (0.97–1.00), F1 score 0.97 (0.96–0.99), and C-statistic 0.98 (0.97–0.99).",
+   "P": "821 LLM-matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 using direct comparison prompt",
+   "R": "Adjudicated duplicate human ratings of time point changes",
+   "D": "Binary presence of any change in the time point outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Matched outcome pairs; time points compared directly without first being defined",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint (Any change: 38.6%) - Sensitivity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "Specificity", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint (Any change: 38.6%) - Specificity", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "PPV", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint (Any change: 38.6%) - PPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "NPV", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint (Any change: 38.6%) - NPV", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "F1 score", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint (Any change: 38.6%) - F1 score", "column": "Estimate (95% CI)"},
+    {"outcome": "accuracy", "measure": "C-statistic", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint (Any change: 38.6%) - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Outcome pairs evaluated", "value": "821", "unit": "pairs", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Prevalence of timepoint change", "value": "38.6", "unit": "%", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint", "column": "header"},
+    {"label": "Sensitivity", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI lower", "value": "0.95", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Sensitivity 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - Sensitivity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI lower", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "Specificity 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - Specificity", "column": "Estimate (95% CI)"},
+    {"label": "PPV", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI lower", "value": "0.94", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - PPV", "column": "Estimate (95% CI)"},
+    {"label": "PPV 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - PPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI lower", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - NPV", "column": "Estimate (95% CI)"},
+    {"label": "NPV 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - NPV", "column": "Estimate (95% CI)"},
+    {"label": "F1 score", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI lower", "value": "0.96", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "F1 score 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - F1 score", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic", "value": "0.98", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI lower", "value": "0.97", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - C-statistic", "column": "Estimate (95% CI)"},
+    {"label": "C-statistic 95% CI upper", "value": "0.99", "unit": "proportion", "pdf_page": 39, "table_or_figure": "Figure 3", "row": "Timepoint - C-statistic", "column": "Estimate (95% CI)"}
+   ],
+   "spans": [
+    {"text": "For time point, it performed well in identifying both changes and no changes.", "pdf_page": 11},
+    {"text": "Timepoint (Any change: 38.6%) Sensitivity 0.98 (0.95, 1.00) Specificity 0.98 (0.96, 1.00) PPV 0.97 (0.94, 0.99) NPV 0.99 (0.97, 1.00) F1 score 0.97 (0.96, 0.99) C-statistic 0.98 (0.97, 0.99)", "pdf_page": 39}
+   ], "multi_page": true, "confidence": "high", "notes": "2x2 counts in Figure 3 are 310 TP, 9 FP, 7 FN, 495 TN."},
+
+  {"id": "F16", "tier": "primary", "tier_reason": "Directly evaluates multi-category classification agreement for types of outcome element changes.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "For classifying change types (no change, more complete, less complete, change in definition) across 150 RCTs, Figure 2 Panel C percent agreement with human raters was 88.6% (95% CI: 86.4–90.7) for specific measurement, 88.1% (85.8–90.3) for specific metric, 94.2% (92.6–95.8) for cutoff, 87.7% (85.5–90.0) for variable type, and 97.2% (96.1–98.3) for timepoint, while Gwet's AC ranged from 0.86 to 0.97.",
+   "P": "821 matched outcome pairs from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 plus Python comparisons",
+   "R": "Adjudicated duplicate human ratings of four-category element change status",
+   "D": "Four-category change status (no change, more complete, less complete, change in definition) per outcome element",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Evaluated across five individual outcome elements",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Percent agreement (Specific measurement change)", "value": "88.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "C. Element change (prospective vs latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Specific metric change)", "value": "88.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "C. Element change (prospective vs latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Cutoff change)", "value": "94.2", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "C. Element change (prospective vs latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Variable type change)", "value": "87.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "C. Element change (prospective vs latest)"},
+    {"outcome": "consistency", "measure": "Percent agreement (Timepoint change)", "value": "97.2", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Timepoint", "column": "C. Element change (prospective vs latest)"},
+    {"outcome": "consistency", "measure": "Gwet's AC range across elements", "value": "0.86 to 0.97", "unit": "none", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 35, "table_or_figure": "Figure 3 legend", "row": "title", "column": "prose"},
+    {"label": "Specific measurement agreement", "value": "88.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Specific measurement 95% CI lower", "value": "86.4", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Specific measurement 95% CI upper", "value": "90.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific measurement", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Specific metric agreement", "value": "88.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Specific metric 95% CI lower", "value": "85.8", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Specific metric 95% CI upper", "value": "90.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Specific metric", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Cutoff agreement", "value": "94.2", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Cutoff 95% CI lower", "value": "92.6", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Cutoff 95% CI upper", "value": "95.8", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Cutoff", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Variable type agreement", "value": "87.7", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Variable type 95% CI lower", "value": "85.5", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Variable type 95% CI upper", "value": "90.0", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Variable type", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Timepoint agreement", "value": "97.2", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Timepoint", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Timepoint 95% CI lower", "value": "96.1", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Timepoint", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Timepoint 95% CI upper", "value": "98.3", "unit": "%", "pdf_page": 37, "table_or_figure": "Figure 2", "row": "Timepoint", "column": "C. Element change (prospective vs latest)"},
+    {"label": "Gwet's AC range lower", "value": "0.86", "unit": "none", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Gwet's AC range upper", "value": "0.97", "unit": "none", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Gwet's AC range", "value": "0.86 to 0.97", "unit": "none", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "For classifying types of changes (i.e. no change, more complete, less complete, change in definition), percent agreement ranged from 88.1% to 97.2% for individual elements (Figure 2; Supplementary Figure 3) and Gwet’s AC values from 0.86 to 0.97 (Supplementary Figure 4).", "pdf_page": 11},
+    {"text": "C. Element change (prospective vs latest) Specific measurement 88.6 [86.4–90.7] Specific metric 88.1 [85.8–90.3] Cutoff 94.2 [92.6–95.8] Variable type 87.7 [85.5–90.0] Timepoint 97.2 [96.1–98.3]", "pdf_page": 37}
+   ], "multi_page": true, "confidence": "high", "notes": "Text-vs-figure disagreement: prose on page 11 states percent agreement ranged from 88.1% to 97.2%, whereas Figure 2 Panel C (page 37) shows variable type was 87.7% (range 87.7% to 97.2%); figure values are reported. Supplementary Figures 3 and 4 are not included in the PDF."},
+
+  {"id": "F17", "tier": "primary", "tier_reason": "Directly evaluates accuracy of the automated pipeline in identifying outcome priority changes.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "Across 150 validation RCTs, the automated approach correctly identified 100% of outcomes with a priority change and 99.2% of outcomes without a priority change.",
+   "P": "Matched outcomes from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "GPT-4o-2024-11-20 outcome matching combined with Python comparison of ClinicalTrials.gov priority headings",
+   "R": "Adjudicated duplicate human ratings of outcome priority changes",
+   "D": "Change in outcome priority category (e.g., primary to secondary) between registration versions",
+   "T": "Registrations through January 27, 2024; validation run January 2025; GPT-4o-2024-11-20",
+   "context": "Priority comparison uses fixed ClinicalTrials.gov headings via Python after LLM matching",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity (priority change identified)", "value": "100", "unit": "%", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "accuracy", "measure": "Specificity (no priority change identified)", "value": "99.2", "unit": "%", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"},
+    {"label": "Outcomes with priority change correctly identified", "value": "100", "unit": "%", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Outcomes without priority change correctly identified", "value": "99.2", "unit": "%", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "The automated approach correctly identified 100% of outcomes with a priority change and 99.2% of outcomes without a priority change.", "pdf_page": 11}
+   ], "multi_page": false, "confidence": "high", "notes": "Exact counts of outcomes with and without priority changes are not reported."},
+
+  {"id": "F18", "tier": "primary", "tier_reason": "Directly evaluates accuracy in detecting changes in definition versus changes in completeness only.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results",
+   "statement": "Across 150 validation RCTs, the automated approach achieved sensitivity 0.99 (95% CI: 0.97–1.00) for detecting outcomes with at least one element that changed in definition and 0.95 (95% CI: 0.91–0.98) for detecting outcomes with changes in completeness only.",
+   "P": "Matched outcomes from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 plus Python comparisons",
+   "R": "Adjudicated duplicate human ratings of change type (definition change vs completeness-only change)",
+   "D": "Substantive change in outcome definition versus change in completeness only",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Additional analysis; all accuracy indices (e.g., PPV, NPV) were as good or better for definition changes than completeness changes",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Sensitivity (change in definition)", "value": "0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "accuracy", "measure": "Sensitivity (change in completeness only)", "value": "0.95", "unit": "proportion", "pdf_page": 12, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"},
+    {"label": "Sensitivity for change in definition", "value": "0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity for change in definition 95% CI lower", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity for change in definition 95% CI upper", "value": "1.00", "unit": "proportion", "pdf_page": 11, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity for change in completeness only", "value": "0.95", "unit": "proportion", "pdf_page": 12, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity for change in completeness only 95% CI lower", "value": "0.91", "unit": "proportion", "pdf_page": 12, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sensitivity for change in completeness only 95% CI upper", "value": "0.98", "unit": "proportion", "pdf_page": 12, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "For example, sensitivity was 0.99 (95% CI: 0.97–1.00) for detecting outcomes with at least one element that", "pdf_page": 11},
+    {"text": "changed in definition, and 0.95 (95% CI: 0.91–0.98) for detecting outcomes with changes in completeness only.", "pdf_page": 12}
+   ], "multi_page": true, "confidence": "high", "notes": "Full accuracy indices in Supplementary Table 6 are not included in the attached PDF."},
+
+  {"id": "F19", "tier": "primary", "tier_reason": "Directly answers the prespecified subgroup question on whether performance varies by regulatory requirements and quality control.", "answers_QUE": ["Q4"], "supports": [], "section": "Results",
+   "statement": "Across prespecified subgroups of 150 validation RCTs (50 ACTs, 50 NIH-funded trials, and 50 other trials; older vs newer trials using a July 1, 2018 cutoff), the authors found no evidence of heterogeneity, with high and consistent percent agreement and Gwet's AC over time and across trial types.",
+   "P": "150 completed RCTs stratified into 50 ACTs, 50 NIH-funded trials, and 50 other trials on ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31 plus Python comparisons",
+   "R": "Adjudicated duplicate human ratings of outcome changes across prespecified trial subgroups",
+   "D": "Heterogeneity in accuracy of identifying outcome changes across trial regulatory types and registration era",
+   "T": "Registrations before vs on/after July 1, 2018 through January 27, 2024; validation run January 2025",
+   "context": "Prespecified subgroup analysis; exact subgroup estimates in Supplementary Table 4 not in PDF",
+   "metrics": [],
+   "numbers": [
+    {"label": "Total validation RCTs", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"},
+    {"label": "Applicable clinical trials", "value": "50", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Applicable clinical trials"},
+    {"label": "NIH-funded trials", "value": "50", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "NIH-funded trials"},
+    {"label": "Other trials", "value": "50", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Other trials"}
+   ],
+   "spans": [
+    {"text": "We did not find evidence of heterogeneity across prespecified subgroups. For identifying outcome changes, both percent agreement and Gwet’s AC were generally high and consistent over time and across ACTs, NIH-funded trials, and other trials (Supplementary Table 4).", "pdf_page": 11}
+   ], "multi_page": false, "confidence": "medium", "notes": "Qualitative summary only in main text; Supplementary Table 4 with subgroup numerical values is not included in the attached PDF."},
+
+  {"id": "F20", "tier": "secondary", "tier_reason": "Reports inter-rater agreement between human raters, establishing reliability of the reference standard.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14", "F15", "F16", "F17", "F18", "F19"], "section": "Results",
+   "statement": "Percentage agreement between independent duplicate human raters was 97.8% for outcome matching, 95.0% for identifying any change, and ranged from 80.2% to 96.2% for changes in specific outcome elements.",
+   "P": "2,292 outcomes from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Independent duplicate human raters with expertise in medicine and epidemiology",
+   "R": "Second independent human rater (inter-rater comparison before adjudication)",
+   "D": "Outcome matching, binary presence of any change, and changes in specific outcome elements",
+   "T": "Registrations through January 27, 2024; human rating conducted following January 2025 validation run",
+   "context": "Human raters reviewed ClinicalTrials.gov text alongside GPT-4o output",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Human inter-rater percent agreement (matching)", "value": "97.8", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "consistency", "measure": "Human inter-rater percent agreement (any change)", "value": "95.0", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "consistency", "measure": "Human inter-rater percent agreement (specific elements range)", "value": "80.2% to 96.2%", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "Human agreement for matching", "value": "97.8", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Human agreement for any change", "value": "95.0", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Human agreement for specific elements lower bound", "value": "80.2", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Human agreement for specific elements upper bound", "value": "96.2", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Human agreement for specific elements range", "value": "80.2% to 96.2%", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "Percentage agreement between human raters was 97.8% for matching, 95.0% for any change, and 80.2% to 96.2% for changes in specific elements (Supplementary Table 3).", "pdf_page": 7}
+   ], "multi_page": false, "confidence": "high", "notes": "Supplementary Table 3 with element-by-element human agreement is not included in the attached PDF."},
+
+  {"id": "F21", "tier": "secondary", "tier_reason": "Reports token usage and monetary API cost per trial across the three evaluated models, qualifying scalability.", "answers_QUE": [], "supports": ["F1", "F6", "F7", "F8", "F9", "F10", "F16", "F17", "F18"], "section": "Results",
+   "statement": "To complete all defining, matching, and comparing tasks, average input length was 90,907 tokens with average GPT-4o output of 7,329 tokens, yielding estimated costs per trial of $0.13 for o3-mini, $0.30 for GPT-4o, and $1.80 for o1.",
+   "P": "150 validation RCTs from ClinicalTrials.gov (prospective and latest registrations)",
+   "I": "o3-mini-2025-01-31, GPT-4o-2024-11-20, and o1-2024-12-05 running the full outcome-checking prompt pipeline",
+   "R": "Cross-model cost comparison among o3-mini, GPT-4o, and o1",
+   "D": "Token consumption and API cost per clinical trial across all tasks",
+   "T": "Validation run January 2025; API prices current at analysis time; models dated Nov 2024–Jan 2025",
+   "context": "Includes defining, matching, and comparing outcomes; output tokens reported for GPT-4o only",
+   "metrics": [
+    {"outcome": "cost", "measure": "Average input length", "value": "90,907", "unit": "tokens", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "cost", "measure": "Average output length (GPT-4o)", "value": "7,329", "unit": "tokens", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "cost", "measure": "Estimated cost per trial (o3-mini)", "value": "0.13", "unit": "USD", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "cost", "measure": "Estimated cost per trial (GPT-4o)", "value": "0.30", "unit": "USD", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "cost", "measure": "Estimated cost per trial (o1)", "value": "1.80", "unit": "USD", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "Average input length", "value": "90,907", "unit": "tokens", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Average output length for GPT-4o", "value": "7,329", "unit": "tokens", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Estimated cost per trial for o3-mini", "value": "0.13", "unit": "USD", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Estimated cost per trial for GPT-4o", "value": "0.30", "unit": "USD", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Estimated cost per trial for o1", "value": "1.80", "unit": "USD", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "To complete all tasks—including defining outcomes, matching outcomes, and comparing outcomes—the average input length was 90,907 tokens, with an average output for GPT-4o of 7,329 tokens. Estimated costs were $0.13, $0.30, and $1.80 per trial for o3 mini, GPT-4o, and o1, respectively.", "pdf_page": 9}
+   ], "multi_page": false, "confidence": "high", "notes": "Running all three models in consensus would sum their per-trial costs (~$2.23/trial if matching were included across all, though matching used GPT-4o only)."},
+
+  {"id": "F22", "tier": "secondary", "tier_reason": "Reports processing speed of GPT-4o compared with human review time per trial.", "answers_QUE": [], "supports": ["F1", "F6", "F7", "F8", "F9", "F10", "F16", "F17", "F18"], "section": "Results",
+   "statement": "On average, GPT-4o completed matching, defining, and comparing outcomes in 96 seconds per trial, whereas humans took approximately 27 minutes per trial to evaluate GPT's response.",
+   "P": "150 validation RCTs from ClinicalTrials.gov",
+   "I": "GPT-4o-2024-11-20 running the full outcome matching, defining, and comparing workflow",
+   "R": "Human raters evaluating GPT-4o's responses per trial",
+   "D": "Average processing duration per clinical trial",
+   "T": "Validation run January 2025; GPT-4o-2024-11-20",
+   "context": "Processing times for o1 and o3-mini not reported; human time is for verifying GPT output rather than de novo rating",
+   "metrics": [
+    {"outcome": "time", "measure": "Average GPT-4o runtime per trial", "value": "96", "unit": "seconds", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"outcome": "time", "measure": "Approximate human evaluation time per trial", "value": "27", "unit": "minutes", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "Average GPT-4o runtime per trial", "value": "96", "unit": "seconds", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Approximate human evaluation time per trial", "value": "27", "unit": "minutes", "pdf_page": 9, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "On average, GPT-4o completed the entire process (i.e., matching, defining, comparing) in 96 seconds per trial, and it took humans approximately 27 minutes per trial to evaluate GPT’s response.", "pdf_page": 9}
+   ], "multi_page": false, "confidence": "high", "notes": "Unclear whether 27 minutes is per single rater or summed across two duplicate raters."},
+
+  {"id": "F23", "tier": "secondary", "tier_reason": "Quantifies a technical failure rate from LLM token limits in the initial validation sample.", "answers_QUE": [], "supports": ["F1", "F6", "F7", "F8", "F9", "F10", "F16", "F17", "F18"], "section": "Results",
+   "statement": "Due to GPT-4o-2024-11-20 token limits (128,000 max context tokens; 16,384 max output tokens), 1 of the initial 150 validation trials (1% of eligible studies in the sample), which had 45 outcomes, could not be processed and was replaced by another randomly selected trial.",
+   "P": "Initial random sample of 150 validation RCTs from ClinicalTrials.gov",
+   "I": "GPT-4o-2024-11-20 processing all outcomes from both registration versions in a single model call",
+   "R": "Successful completion of outcome extraction and comparison",
+   "D": "Processing failure due to input/output token limits",
+   "T": "Validation run January 2025; GPT-4o-2024-11-20",
+   "context": "Single-call trial-level processing design",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Trial processing failure rate", "value": "1", "unit": "%", "pdf_page": 15, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "Max context tokens", "value": "128,000", "unit": "tokens", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Max output tokens", "value": "16,384", "unit": "tokens", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Unprocessable trials", "value": "1", "unit": "trials", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Initial validation sample size", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Outcomes in unprocessable trial", "value": "45", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Sample proportion affected", "value": "1", "unit": "%", "pdf_page": 15, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "Because of input and output token limits in GPT models (GPT-4o-2024-11-20: Max context 128,000 tokens; Max output tokens 16,384 tokens), we were unable to process one trial in the initial set of 150 validation trials, which included 45 outcomes.", "pdf_page": 7},
+    {"text": "This problem affected 1% of eligible studies in our sample, and relatively few studies registered on ClinicalTrials.gov might encounter similar errors.", "pdf_page": 15}
+   ], "multi_page": true, "confidence": "high", "notes": "1/150 = 0.67%, reported as 1% in Discussion (page 15)."},
+
+  {"id": "F24", "tier": "secondary", "tier_reason": "Reports post hoc comparisons across outcome priorities, individual models versus consensus, and prompt ablations.", "answers_QUE": [], "supports": ["F10", "F11", "F12", "F13", "F14", "F15", "F16", "F18"], "section": "Results",
+   "statement": "In post hoc analyses across 150 RCTs, accuracy was similar across primary, secondary, and other outcomes, differences among GPT-4o, o1, and o3-mini were small with the best two-of-three consensus performing slightly better than individual models, and omitting full examples from prompts lowered performance.",
+   "P": "Matched outcomes from 150 completed Phase III or Not Applicable RCTs on ClinicalTrials.gov",
+   "I": "Individual GPT-4o-2024-11-20, o1-2024-12-05, o3-mini-2025-01-31, two-of-three consensus, and prompts without full examples",
+   "R": "Adjudicated duplicate human ratings of outcome change status; cross-model and prompt-condition comparisons",
+   "D": "Sensitivity of outcome change classification to outcome priority, model choice, ensemble voting, and few-shot examples",
+   "T": "Registrations through January 27, 2024; validation run January 2025; models dated Nov 2024–Jan 2025",
+   "context": "Post hoc analyses; exact numerical results in Supplementary Table 5 and Supplementary Figures 3–4 not in PDF",
+   "metrics": [],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"}
+   ],
+   "spans": [
+    {"text": "In post hoc analyses, the automated approach performed similarly across primary, secondary, and other outcomes (Supplementary Table 5). Differences among GPT-4o, o1, and o3 mini were small (Supplementary Figures 3 and 4). The “best two of three” approach performed slightly better than the individual models. Performance declined when full examples were omitted from the prompts.", "pdf_page": 11}
+   ], "multi_page": false, "confidence": "medium", "notes": "Only qualitative narrative is provided in the PDF; Supplementary Table 5 and Supplementary Figures 3–4 are not attached."},
+
+  {"id": "F25", "tier": "secondary", "tier_reason": "Assesses whether within-trial clustering of outcomes affected the primary outcome-level accuracy estimates.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F10", "F11", "F12", "F13", "F14", "F15", "F16"], "section": "Results",
+   "statement": "In post hoc sensitivity analyses across 150 RCTs, associations between number of outcomes per trial and accuracy were absent or weak (most Spearman's Rho < 0.3), and outcome-level versus trial-cluster average accuracies did not differ meaningfully.",
+   "P": "150 validation RCTs (and 75-trial subset for definitions) from ClinicalTrials.gov",
+   "I": "Two-of-three consensus of GPT-4o-2024-11-20, o1-2024-12-05, and o3-mini-2025-01-31",
+   "R": "Trial-level (cluster-weighted) versus outcome-level accuracy estimands",
+   "D": "Sensitivity of accuracy point estimates to clustering of outcomes within trials",
+   "T": "Registrations through January 27, 2024; validation run January 2025",
+   "context": "Post hoc sensitivity analysis; Supplementary Tables 7 and 8 not included in PDF",
+   "metrics": [
+    {"outcome": "consistency", "measure": "Spearman's Rho (outcomes per trial vs accuracy)", "value": "< 0.3", "unit": "none", "pdf_page": 12, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "numbers": [
+    {"label": "RCTs evaluated", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"},
+    {"label": "Spearman's Rho threshold", "value": "< 0.3", "unit": "none", "pdf_page": 12, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "We observed either no or weak associations between number of outcomes per trial and accuracy (most Spearman’s Rho < 0.3; Supplementary Tables 7 and 8). Moreover, the average accuracy across outcomes and the average accuracy across clusters were not meaningfully different (Supplementary Tables 7 and 8).", "pdf_page": 12}
+   ], "multi_page": false, "confidence": "medium", "notes": "Supplementary Tables 7 and 8 are referenced but not included in the attached PDF."},
+
+  {"id": "F26", "tier": "tertiary", "tier_reason": "Descriptive corpus statistics of the 150-trial validation set and human-rated prevalence of outcome changes.", "answers_QUE": [], "supports": [], "section": "Results",
+   "statement": "Among 150 validation RCTs (2,292 outcomes: 1,032 prospective, 1,260 latest), human raters identified 1,658 matched outcomes (829 pairs) and 634 unmatched outcomes; 19.7% (203) of prospective outcomes were missing, and among 1,260 latest outcomes 34.2% (431) were added, 55.2% (696) differed, and 10.6% were unchanged, with more complete most common for specific measurement (12.8%), specific metric (13.9%), and variable type (66.3%), and change in definition most common for cutoff (7.5%) and time point (34.2%).",
+   "P": "150 completed Phase III or Not Applicable RCTs (2,292 outcomes) sampled from 4,574 eligible ClinicalTrials.gov trials",
+   "I": "Not applicable (human reference-standard descriptive epidemiology of validation sample)",
+   "R": "Adjudicated duplicate human ratings of ClinicalTrials.gov registrations",
+   "D": "Prevalence of outcome matching, missingness, additions, and element-level changes",
+   "T": "Prospective vs latest registrations as of January 27, 2024",
+   "context": "50 ACTs, 50 NIH-funded trials, 50 other trials; 70.0% Not Applicable phase, 30.0% Phase III",
+   "metrics": [],
+   "numbers": [
+    {"label": "Validation RCTs", "value": "150", "unit": "trials", "pdf_page": 7, "table_or_figure": "Table 1", "row": "Trials (N)", "column": "Total"},
+    {"label": "Total outcomes", "value": "2,292", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Prospective outcomes", "value": "1,032", "unit": "outcomes", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Outcomes in prospective registrations (N)", "column": "Total"},
+    {"label": "Latest outcomes", "value": "1,260", "unit": "outcomes", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Outcomes in latest registrations (N)", "column": "Total"},
+    {"label": "Matched outcomes", "value": "1,658", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Matched outcome pairs", "value": "829", "unit": "pairs", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Unmatched outcomes", "value": "634", "unit": "outcomes", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Missing prospective outcomes (%)", "value": "19.7", "unit": "%", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Missing", "column": "Total"},
+    {"label": "Missing prospective outcomes (N)", "value": "203", "unit": "outcomes", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Missing", "column": "Total"},
+    {"label": "Added latest outcomes (%)", "value": "34.2", "unit": "%", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Added", "column": "Total"},
+    {"label": "Added latest outcomes (N)", "value": "431", "unit": "outcomes", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Added", "column": "Total"},
+    {"label": "Latest outcomes differed (%)", "value": "55.2", "unit": "%", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Change in definition or completeness (latest)", "column": "Total"},
+    {"label": "Latest outcomes differed (N)", "value": "696", "unit": "outcomes", "pdf_page": 8, "table_or_figure": "Table 1", "row": "Change in definition or completeness (latest)", "column": "Total"},
+    {"label": "Latest outcomes unchanged (%)", "value": "10.6", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specific measurement more complete", "value": "12.8", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Specific metric more complete", "value": "13.9", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Variable type more complete", "value": "66.3", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Cutoff change in definition", "value": "7.5", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"},
+    {"label": "Time point change in definition", "value": "34.2", "unit": "%", "pdf_page": 7, "table_or_figure": "None (prose)", "row": "prose", "column": "prose"}
+   ],
+   "spans": [
+    {"text": "From 150 included trials, we identified 2,292 outcomes, including 1,032 in prospective registrations and 1,260 in latest registrations (Table 1). Human raters identified 1,658 matched outcomes (i.e., 829 pairs) and 634 unmatched outcomes in either of the two versions; 19.7% of prospectively registered outcomes were missing from the latest registration.", "pdf_page": 7},
+    {"text": "Of the outcomes in the latest registrations (n = 1,260), 34.2% were added, 55.2% differed, and 10.6% were unchanged compared with prospective registrations.", "pdf_page": 7},
+    {"text": "The most frequent type of change was more complete for specific measurement (12.8%), specific metric (13.9%), and variable type (66.3%), whereas change in definition was most common for cutoff (7.5%) and time point (34.2%) (Supplementary Table 1).", "pdf_page": 7}
+   ], "multi_page": true, "confidence": "high", "notes": "Table 1 spans pages 7–8 and breaks down counts across ACTs, NIH-funded trials, and Other trials."},
+
+  {"id": "F27", "tier": "tertiary", "tier_reason": "Descriptive corpus statistics of human-rated outcome definition completeness in the 75-trial subset.", "answers_QUE": [], "supports": [], "section": "Results",
+   "statement": "In the 75-trial subset (538 prospective outcomes, 607 latest

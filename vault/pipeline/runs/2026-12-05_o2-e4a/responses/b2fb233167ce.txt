@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The sample size of 250 oncology RCTs, the 95% confidence level, the full Methods + conclusion row label, and the four confusion-matrix counts and percentages.",
+      "reason": "The visible GPT-4o row matches all four metric values and interval bounds, but the crop shows only the figure caption, not the confusion matrix needed to verify the counts and percentages."
+    }
+  ]
+}

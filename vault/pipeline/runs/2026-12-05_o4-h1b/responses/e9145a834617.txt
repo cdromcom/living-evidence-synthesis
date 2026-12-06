@@ -1,0 +1,45 @@
+```json
+{
+  "id": "E-F14",
+  "numbers": [
+    {
+      "number": "40",
+      "found_in": "nowhere",
+      "where": "only in finding.P (40 RCT articles), not in span, numbers_list, or screenshot"
+    },
+    {
+      "number": "0.895",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, F1), and screenshot"
+    },
+    {
+      "number": "0.879",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, Gwet's AC1), and screenshot"
+    },
+    {
+      "number": "2.10",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, Time), and screenshot"
+    },
+    {
+      "number": "1.75",
+      "found_in": "span",
+      "where": "span, numbers_list (Table 7, Cost), and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison to automated snippets and unsupported directional claim (agreed better)"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-5 checking 40 SPIRIT-CONSORT-TM trial reports with one random example and expert snippets agreed with experts (F1 score 0.895; Gwet's AC1 0.879; 2.10 minutes and $1.75 per report).",
+  "changes": [
+    {
+      "old": "agreed better with experts given expert snippets than automated snippets",
+      "new": "and expert snippets agreed with experts",
+      "reason": "removed unsupported comparison to automated snippets and directional claim"
+    }
+  ],
+  "note": "Removed the unsupported comparison against automated snippets since the finding only reports absolute performance with expert-annotated snippets."
+}
+```

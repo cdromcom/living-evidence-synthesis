@@ -1,0 +1,351 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {"detail": "Model: Gemini 2.0 Flash", "verdict": "supported", "words": "Free web version of Gemini (2.0 Flash)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool and comparator: ROBIS against human experts", "verdict": "supported", "words": "Manual ROBIS assessments by human experts"},
+        {"detail": "Accuracy: 58% overall; 25%, 55%, 55%, 55% by domain in order", "verdict": "supported", "words": "Gemini 25 55 55 55 58"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {"detail": "Model: ChatGPT (GPT-4o)", "verdict": "supported", "words": "Free web version of ChatGPT (GPT-4o)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool and comparator: ROBIS against human experts", "verdict": "supported", "words": "Manual ROBIS assessments by human experts"},
+        {"detail": "Accuracy: 38% overall; 15%, 50%, 25%, 25% by domain in order", "verdict": "supported", "words": "ChatGPT 15 50 25 25 38"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {"detail": "Model: DeepSeek V3", "verdict": "supported", "words": "Free web version of DeepSeek (V3)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool and comparator: ROBIS against human experts", "verdict": "supported", "words": "Manual ROBIS assessments by human experts"},
+        {"detail": "Accuracy: 10% overall; 25%, 55%, 10%, 15% by domain in order", "verdict": "supported", "words": "DeepSeek 25 55 10 15 10"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {"detail": "Model: QWEN 2.5 Max", "verdict": "supported", "words": "Free web version of QWEN (2.5 Max)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool and comparator: ROBIS against human experts", "verdict": "supported", "words": "Manual ROBIS assessments by human experts"},
+        {"detail": "Accuracy: 0% overall; 20%, 15%, 25%, 35% by domain in order", "verdict": "supported", "words": "QWEN 20 15 25 35 0"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {"detail": "Model: Gemini 2.0 Flash", "verdict": "supported", "words": "Free web version of Gemini (2.0 Flash)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool, target, and comparator: ROBIS overall risk of bias against human experts", "verdict": "supported", "words": "Overall risk of bias in systematic reviews using ROBIS; Gemini–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.297; Krippendorff's alpha = 0.308", "verdict": "supported", "words": "Gemini–Human experts 0.308 0.297"},
+        {"detail": "Qualifier: 'limited agreement' (verbal label not explicitly in extraction, though consistent with the reported values)", "verdict": "partly", "words": "Gemini–Human experts 0.308 0.297"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally omit the interpretive label 'limited' and report the agreement metrics neutrally (e.g., 'showed agreement with human experts of Cohen's kappa = 0.297 and Krippendorff's alpha = 0.308')."
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {"detail": "Model: ChatGPT (GPT-4o)", "verdict": "supported", "words": "Free web version of ChatGPT (GPT-4o)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool, target, and comparator: ROBIS overall risk of bias against human experts", "verdict": "supported", "words": "Overall risk of bias in systematic reviews using ROBIS; ChatGPT–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.186; Krippendorff's alpha = 0.047", "verdict": "supported", "words": "ChatGPT–Human experts 0.047 0.186"},
+        {"detail": "Qualifier: 'low agreement' (verbal label not explicitly in extraction, though consistent with the reported values)", "verdict": "partly", "words": "ChatGPT–Human experts 0.047 0.186"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally omit the interpretive label 'low' and report the agreement metrics neutrally."
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {"detail": "Model: DeepSeek V3", "verdict": "supported", "words": "Free web version of DeepSeek (V3)"},
+        {"detail": "Sample: 20 systematic reviews from rehabilitation journals sampled from Innocenti et al.", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool, target, and comparator: ROBIS overall risk of bias against human experts", "verdict": "supported", "words": "Overall risk of bias in systematic reviews using ROBIS; DeepSeek–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.034; Krippendorff's alpha = -0.176", "verdict": "supported", "words": "DeepSeek–Human experts −0.176 0.034"},
+        {"detail": "Qualifier: 'low agreement' (verbal label not in extraction and glosses over the negative Krippendorff's alpha of -0.176)", "verdict": "partly", "words": "DeepSeek–Human experts −0.176 0.034"}
+      ],
+      "overall": "minor",
+      "fix": "Replace 'showed low agreement' with a neutral phrasing or note that Krippendorff's alpha was negative (-0.176) while Cohen's kappa was near zero (0.034)."
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {"detail": "Model: QWEN 2.5 Max", "verdict": "supported", "words": "Free web version of QWEN (2.5 Max)"},
+        {"detail": "Sample: 20 systematic reviews from Innocenti et al.'s rehabilitation journal sample", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022) rehabilitation journals meta-research dataset"},
+        {"detail": "Tool, target, and comparator: ROBIS overall risk of bias against human experts", "verdict": "supported", "words": "Overall risk of bias in systematic reviews using ROBIS; QWEN–Human experts"},
+        {"detail": "Direction and metrics: agreed less than expected by chance (Cohen's kappa = -0.042; Krippendorff's alpha = -0.423)", "verdict": "supported", "words": "QWEN–Human experts −0.423 −0.042"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {"detail": "Model: Gemini 2.0 Flash", "verdict": "supported", "words": "Free web version of Gemini (2.0 Flash)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool and comparator: AMSTAR 2 against human experts", "verdict": "supported", "words": "Manual AMSTAR 2 assessments by human experts"},
+        {"detail": "Accuracy: 70% overall; 70%, 40%, 45%, 70%, 70%, 75%, 60% by critical item in table order", "verdict": "supported", "words": "Gemini 70 40 45 70 70 75 60 70"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {"detail": "Model: QWEN 2.5 Max", "verdict": "supported", "words": "Free web version of QWEN (2.5 Max)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool and comparator: AMSTAR 2 against human experts", "verdict": "supported", "words": "Manual AMSTAR 2 assessments by human experts"},
+        {"detail": "Accuracy: 70% overall; 65%, 50%, 60%, 90%, 55%, 85%, 30% by critical item in table order", "verdict": "supported", "words": "QWEN 65 50 60 90 55 85 30 70"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {"detail": "Model: ChatGPT (GPT-4o)", "verdict": "supported", "words": "Free web version of ChatGPT (GPT-4o)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool and comparator: AMSTAR 2 against human experts", "verdict": "supported", "words": "Manual AMSTAR 2 assessments by human experts"},
+        {"detail": "Accuracy: 58% overall; 75%, 40%, 65%, 70%, 55%, 45%, 65% by critical item in table order", "verdict": "supported", "words": "ChatGPT 75 40 65 70 55 45 65 58"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {"detail": "Model: DeepSeek V3", "verdict": "supported", "words": "Free web version of DeepSeek (V3)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool and comparator: AMSTAR 2 against human experts", "verdict": "supported", "words": "Manual AMSTAR 2 assessments by human experts"},
+        {"detail": "Accuracy: 30% overall; 65%, 50%, 45%, 75%, 75%, 80%, 80% by critical item in table order", "verdict": "supported", "words": "DeepSeek 65 50 45 75 75 80 80 30"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {"detail": "Model: Gemini 2.0 Flash", "verdict": "supported", "words": "Free web version of Gemini (2.0 Flash)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool, target, and comparator: AMSTAR 2 overall confidence against human experts", "verdict": "supported", "words": "Overall confidence in systematic review results using AMSTAR 2; Gemini–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.560; Krippendorff's alpha = 0.566", "verdict": "supported", "words": "Gemini–Human experts 0.566 0.560"},
+        {"detail": "Qualifier: 'moderate agreement' (verbal label not explicitly in extraction, though consistent with the reported values)", "verdict": "partly", "words": "Gemini–Human experts 0.566 0.560"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally omit the interpretive label 'moderate' and report the agreement metrics neutrally."
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {"detail": "Model: QWEN 2.5 Max", "verdict": "supported", "words": "Free web version of QWEN (2.5 Max)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool, target, and comparator: AMSTAR 2 overall confidence against human experts", "verdict": "supported", "words": "Overall confidence in systematic review results using AMSTAR 2; QWEN–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.605; Krippendorff's alpha = 0.597", "verdict": "supported", "words": "QWEN–Human experts 0.597 0.605"},
+        {"detail": "Ranking: 'showed the most agreement with human experts' (supported by Table 4 comparison across the four chatbots, though the node omits 'among the four chatbots tested')", "verdict": "partly", "words": "Table 4 shows QWEN achieved the highest interrater reliability on AMSTAR 2"}
+      ],
+      "overall": "minor",
+      "fix": "Specify 'showed the most agreement with human experts among the four chatbots tested'."
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {"detail": "Model: ChatGPT (GPT-4o)", "verdict": "supported", "words": "Free web version of ChatGPT (GPT-4o)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool, target, and comparator: AMSTAR 2 overall confidence against human experts", "verdict": "supported", "words": "Overall confidence in systematic review results using AMSTAR 2; ChatGPT–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.470; Krippendorff's alpha = 0.465", "verdict": "supported", "words": "ChatGPT–Human experts 0.465 0.470"},
+        {"detail": "Qualifier: 'moderate agreement' (verbal label not explicitly in extraction, though consistent with the reported values)", "verdict": "partly", "words": "ChatGPT–Human experts 0.465 0.470"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally omit the interpretive label 'moderate' and report the agreement metrics neutrally."
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {"detail": "Model: DeepSeek V3", "verdict": "supported", "words": "Free web version of DeepSeek (V3)"},
+        {"detail": "Sample: 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Tool, target, and comparator: AMSTAR 2 overall confidence against human experts", "verdict": "supported", "words": "Overall confidence in systematic review results using AMSTAR 2; DeepSeek–Human experts"},
+        {"detail": "Metrics: Cohen's kappa = 0.169; Krippendorff's alpha = 0.060", "verdict": "supported", "words": "DeepSeek–Human experts 0.060 0.169"},
+        {"detail": "Qualifier: 'low agreement' (verbal label not explicitly in extraction, though consistent with the reported values)", "verdict": "partly", "words": "DeepSeek–Human experts 0.060 0.169"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally omit the interpretive label 'low' and report the agreement metrics neutrally."
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {"detail": "Models: Gemini, QWEN, ChatGPT and DeepSeek", "verdict": "supported", "words": "ChatGPT (GPT-4o), Gemini (2.0 Flash), DeepSeek (V3), and QWEN (2.5 Max)"},
+        {"detail": "Sample: 20 health sciences systematic reviews per tool", "verdict": "supported", "words": "Two random samples of 20 health sciences systematic reviews each"},
+        {"detail": "Direction: agreed more with experts on AMSTAR 2 than on ROBIS", "verdict": "supported", "words": "For the analysis of the AMSTAR 2 tool, the accuracy of the responses for each one of the LLM chatbots was shown to be higher than for ROBIS."},
+        {"detail": "Overall accuracy pairs: 70% vs. 58%; 70% vs. 0%; 58% vs. 38%; 30% vs. 10%, respectively", "verdict": "supported", "words": "Gemini 70% vs 58%, QWEN 70% vs 0%, ChatGPT 58% vs 38%, and DeepSeek 30% vs 10%"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {"detail": "Models: GPT-4o, Gemini 2.0 Flash, DeepSeek V3, and QWEN 2.5 Max", "verdict": "supported", "words": "Free web versions of ChatGPT (GPT-4o), Gemini (2.0 Flash), DeepSeek (V3), and QWEN (2.5 Max)"},
+        {"detail": "Sample and tool: 20 health sciences systematic reviews from Innocenti et al. with ROBIS", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Innocenti et al. (2022)"},
+        {"detail": "Direction: some rated bias lower than experts", "verdict": "supported", "words": "some LLM chatbots underestimated the overall risk of bias"},
+        {"detail": "Detail: QWEN 2.5 Max used an invalid label (moderate: 90%)", "verdict": "supported", "words": "(moderate, in 90% of the answers for ROBIS); moderate is not even a valid ROBIS category (high, low, unclear)"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {"detail": "Models: GPT-4o, Gemini 2.0 Flash, DeepSeek V3, and QWEN 2.5 Max", "verdict": "supported", "words": "Free web versions of ChatGPT (GPT-4o), Gemini (2.0 Flash), DeepSeek (V3), and QWEN (2.5 Max)"},
+        {"detail": "Sample and tool: 20 health sciences systematic reviews from Minozzi, Matthias, and Bojcic et al. with AMSTAR 2", "verdict": "supported", "words": "20 health sciences systematic reviews randomly selected from Minozzi et al. (2022), Matthias et al. (2020), and Bojcic et al. (2024)"},
+        {"detail": "Error patterns: some rated confidence higher than experts or gave nearly fixed ratings", "verdict": "supported", "words": "some LLM chatbots overestimate the overall confidence of the results or exhibit an almost fixed answer"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1a",
+      "details": [
+        {"detail": "A chatbot can lead its peers in both accuracy and agreement with experts on review risk of bias", "verdict": "supported", "words": "In our analysis, Gemini showed the best agreement with human experts, among the 4 LLM chatbots tested, for both ROBIS and AMSTAR 2.; Gemini 58% overall accuracy and alpha 0.308 / kappa 0.297"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1b",
+      "details": [
+        {"detail": "A chatbot can tie for best accuracy without leading in reliability on review confidence ratings", "verdict": "supported", "words": "note: in Tables 2 and 4, QWEN tied Gemini on AMSTAR 2 accuracy and exceeded Gemini on AMSTAR 2 interrater reliability"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2a",
+      "details": [
+        {"detail": "A chatbot can rank just below the leader on both accuracy and expert agreement for review risk of bias", "verdict": "supported", "words": "the second best LLM chatbots were ChatGPT and QWEN, for ROBIS and AMSTAR 2, respectively.; ChatGPT 38% accuracy and alpha 0.047 / kappa 0.186"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2b",
+      "details": [
+        {"detail": "Interrater reliability can distinguish chatbots with equal accuracy on review confidence ratings", "verdict": "supported", "words": "Table 2 shows QWEN tied for first on AMSTAR 2 accuracy and Table 4 shows QWEN ranked first on AMSTAR 2 interrater reliability"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3a",
+      "details": [
+        {"detail": "Some chatbots judge systematic reviews to be at lower risk of bias than human experts do", "verdict": "supported", "words": "some of the LLM chatbots, in comparison with the assessments carried out by human experts, underestimated the risk of bias"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3b",
+      "details": [
+        {"detail": "Some chatbots rate confidence in systematic review results higher than human experts do", "verdict": "supported", "words": "in comparison with the assessments carried out by human experts... overestimated the confidence of the results in published SRs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {"detail": "Some chatbots may favor middle ratings over more definite judgments when appraising systematic reviews", "verdict": "supported", "words": "it is possible that the overrepresentation of moderate categories among the answers of several LLM chatbots might indicate a bias to avoid absolute classifications."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5a",
+      "details": [
+        {"detail": "Automated appraisal could make systematic review evaluations more cost-effective", "verdict": "supported", "words": "The automated analysis of tools such as ROBIS and AMSTAR 2 has a potential for more cost-effective and efficient evaluations of published SRs and MAs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C5b",
+      "details": [
+        {"detail": "Automated appraisal could make systematic review evaluations more efficient", "verdict": "supported", "words": "The automated analysis of tools such as ROBIS and AMSTAR 2 has a potential for more cost-effective and efficient evaluations of published SRs and MAs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C6",
+      "details": [
+        {"detail": "Errors in chatbot appraisals limit their broad use in health sciences research", "verdict": "supported", "words": "Common errors in LLMs outputs are a major barrier to a broad use in health sciences research, as the tools employed for scientific activities should have a high accuracy."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C7",
+      "details": [
+        {"detail": "Head-to-head comparisons of chatbots for systematic review appraisal are still in their early stages", "verdict": "supported", "words": "This is one of the first studies comparing the performance of several LLM chatbots for the automated analyses of ROBIS and AMSTAR 2."}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {"detail": "Small sample of 20 systematic reviews per appraisal tool limits generalizability", "verdict": "supported", "words": "Limitations of the current study include the homogenous nature and relatively small sample size of the included studies"},
+        {"detail": "Completeness of source caveat V1: omits sample homogeneity and use of free versions only", "verdict": "partly", "words": "the homogenous nature and relatively small sample size of the included studies,27,28 in addition to the use of the free versions of the selected LLM chatbots."}
+      ],
+      "overall": "minor",
+      "fix": "Optionally mention that the sample was also homogenous and that only free versions of the chatbots were evaluated."
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {"detail": "The study did not repeat prompts to test whether chatbots gave the same ratings across runs", "verdict": "supported", "words": "Another key use for future studies is to examine the test–retest reliability of the outputs generated by LLMs"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {"detail": "Limited access to model training details makes it hard to explain why chatbots gave erroneous ratings", "verdict": "supported", "words": "An identification of the causes of confabulations is hampered by the “Black Box” phenomenon,41 as the information of their training is not transparent and publicly available.40"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {"detail": "The benchmark did not test whether its findings extend to other review types, such as omics reviews", "verdict": "supported", "words": "for other types of SRs and MAs, such as those synthesizing results from omics studies, which have other challenges."},
+        {"detail": "Completeness of source caveat V4: omits that other LLMs (including domain-specific epidemiological models) were not tested", "verdict": "partly", "words": "Future studies will be needed to test other LLMs, including those designed specifically for epidemiological research,39 for other types of SRs and MAs"}
+      ],
+      "overall": "minor",
+      "fix": "Optionally mention that other LLMs (including domain-specific models for epidemiological research) were also not tested."
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {"detail": "The study did not report precision or F1 scores for the appraisal scales with multiple rating categories", "verdict": "supported", "words": "As the results for ROBIS and AMSTAR 2 involve several categories, we did not use analyses traditionally based on dichotomic responses, such as precision or F1 scores.29"}
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

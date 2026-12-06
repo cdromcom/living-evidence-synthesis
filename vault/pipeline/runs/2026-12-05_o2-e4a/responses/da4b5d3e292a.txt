@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The 45-claim pool, the table's column headers, and the other model and shot-count rows.",
+      "reason": "The highlighted prose supports a general few-shot improvement, but the crop shows only GPT-4o's k=1 row without column headers, so it cannot verify the reported F1 scores or model-specific peaks."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "nodes": [
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "secondary",
+      "statement": "On MuSciClaims, zero-shot reasoning before judging improved claim verification over direct judgments for closed-source models and Llava-Next but hurt the other open-source models (F1 score gains: 0.02-0.04 and 0.05; losses: 0.04-0.15).",
+      "quote": "Results show that reasoning leads to improvements (∼0.02-0.04) for closed-source models and Llava-Next, but the gains are rather small.",
+      "page": "6",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "E-F1": "The comparison shows how asking for reasoning changed the scores obtained with direct judgments.",
+        "E-F2": "The comparison shows that reasoning prompts helped some models but hurt others."
+      }
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "tertiary",
+      "statement": "InternVL3, o3, and o4-mini zero-shot checking MuSciClaims detected fewer contradicted claims in physics than in chemistry or biology (physics: 0.38, 0.34, 0.34; chemistry: 0.66, 0.61, 0.56; biology: 0.71, 0.69, 0.64).",
+      "quote": "InternVL3 D 0.55 0.69 0.61 0.59 0.68 0.63 0.63 0.38 0.47 0.59 0.58 0.57",
+      "page": "17",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "statement": "4o-mini, GPT-4o, Sonnet, and InternVL3 checked 101 MuSciClaims biology items with higher F1 scores using correct panel names than without hints; cropping to the right panel helped more except for Sonnet, whose score dipped slightly.",
+      "quote": "However, when given the relevant panels as a textual hint (TH→R→D), they fare much better. They improve even further when only given the relevant panel(s) of the figure (VH→R→D) as input, thus removing panel localization errors.",
+      "page": "8",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F8"],
+      "link_reasons": {
+        "E-F7": "Giving models the correct panel shows how much better they can judge claims when they need not locate the evidence.",
+        "E-F8": "Comparing panel names and crops with unhinted judgments tests the benefit of pointing models to the right evidence."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "Three graduate-student raters checked a subset of edited MuSciClaims labels and all agreed that the edited claims contradicted the original supported claims (agreement: 100%).",
+      "quote": "We find that all three annotators agree that all perturbed claims are indeed contradictions of the corresponding supported claims (100% agreement).",
+      "page": "4",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F5"],
+      "link_reasons": {
+        "E-F1": "Raters agreed on the checked contradictions, supporting part of the reference standard for direct judgments.",
+        "E-F2": "The human check supports the contradiction labels used to score the reasoning models.",
+        "E-F5": "The human check supports the contradiction labels used in the disciplinary breakdown."
+      }
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "o3's 100 sampled errors from zero-shot MuSciClaims verification were most often due to lack of domain expertise (27% vs. 23% each for visual understanding and perception, 17% for combining figure and caption information, and 10% other).",
+      "quote": "1. Domain Expertise (27%) - Models lack domain expertise, knowledge of related work and common practices of representing data specific to the scientific field.",
+      "page": "17",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2"],
+      "link_reasons": {
+        "E-F2": "Manual review of errors explains how o3 reached some of the wrong judgments counted in the benchmark."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "4o-mini, GPT-4o, and Sonnet judged MuSciClaims biology claims better with one example than zero, and Sonnet tied its best with five (F1 scores: 0.45 vs. 0.42; 0.60 vs. 0.52; 0.71 vs. 0.68).",
+      "quote": "We find that performance improves for all models when they are provided any number of in-context examples. However, the benefits go down as the number of examples goes up.",
+      "page": "16",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The few-shot comparison shows how examples changed scores relative to direct judgments without examples.",
+        "E-F5": "The biology comparison shows how the scores in that field changed when prompts included examples."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "statement": "4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored similarly after merging neutral and contradict into nonsupport (binary F1 score: 0.37-0.71; Sonnet after reasoning: 0.68 support, 0.72 nonsupport).",
+      "quote": "R→D 0.53 0.95 0.68 0.96 0.58 0.72 0.82 0.70 0.71",
+      "page": "19",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F3"],
+      "link_reasons": {
+        "E-F1": "Merging the labels tests whether simplifying the task changes overall verification scores.",
+        "E-F3": "The binary task tests whether models still miss nonsupport when they no longer have to distinguish neutral from contradict."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "statement": "4o-mini, 4o, and Sonnet generally judged MuSciClaims biology claims better with multi-panel than single-panel figures, except when Sonnet identified panels before reasoning (F1 score: 0.68 vs. 0.70).",
+      "quote": "However, results show models doing better on average for multi-panel setting compared to single-panel setting.",
+      "page": "17",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F7"],
+      "link_reasons": {
+        "E-F1": "The split shows how claim verification scores differed between single-panel and multi-panel figures.",
+        "E-F7": "The comparison tests whether having more panels to search corresponded to worse claim verification."
+      }
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "statement": "Across MuSciClaims runs, OpenAI models cost more in API fees than Claude, while open-source models were tracked in compute time (about 400 USD vs. 160 USD; about 40 GPU hours).",
+      "quote": "The total cost for OpenAI was ∼ 400 USD and ∼ 160 USD for Claude. The open-source experiments were conducted on 4 A6000 GPUs, each having 48 GB. The total GPU hours for all the experiments was ∼40.",
+      "page": "14",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "E-F1": "The totals give cost and compute context for the benchmark without isolating the cost of direct judgments.",
+        "E-F2": "The OpenAI total includes reasoning models but does not isolate their costs."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "statement": "MuSciClaims included 1,515 claim and figure pairs from Cell, JACS, and Nature Physics research reports, with equal class sizes but more biology than chemistry or physics (505 per class; 918 vs. 309 vs. 288).",
+      "quote": "Therefore, MUSCICLAIMS contains 1515 data points balanced equally across 3 class labels. Out of this, 918 data points are from biology, 309 from chemistry and 288 from physics.",
+      "page": "5",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can vision-language models check whether scientific figures and captions support a claim?",
+      "original_wording": "To remedy this gap, we introduce a new benchmark MUSCICLAIMS accompanied by diagnostics tasks."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "Where do vision-language models go wrong when checking scientific claims against figures?",
+      "original_wording": "We also introduce a suite of diagnostic tasks that help understand model failures."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How accurately can vision-language models check claims against figures in physics, chemistry, and biology research reports?",
+      "original_wording": "We benchmark a suite of visual language models (VLMs) on MUSCICLAIMS."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How well can vision-language models interpret scientific figures as evidence for a claim?",
+      "original_wording": "Specifically, we design tasks that help uncover errors across aspects of basic visual understanding, evidence localization, cross-modal aggregation, and epistemic sensitivity."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Most vision-language models struggle to verify scientific claims against figures without task-specific training.",
+      "quote": "We find that most VLMs are poor at this task out-of-the-box",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F1", "E-F2"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes how accurately models check claims against figures without task-specific training.",
+        "Q-Q3": "The conclusion draws on verification results across physics, chemistry, and biology.",
+        "E-F1": "Direct judgment scores show how well the models verify claims out of the box.",
+        "E-F2": "Reasoning model scores add evidence about what models can do without task-specific training."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Asking vision-language models to reason before verifying scientific claims yields at best modest gains.",
+      "quote": "chain-of-thought only helps slightly.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F4"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes how reasoning before judgment changes claim verification accuracy.",
+        "Q-Q3": "The prompting comparison uses claim verification results pooled across the disciplines.",
+        "E-F4": "Reasoning prompts yielded small gains for some models and lower scores for others."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence.",
+      "quote": "Particularly, they are significantly worse at understanding that given evidence contradicts (or is not related to) the claim.",
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "supports": ["E-F3", "E-F6", "E-F16"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies which relationships between figures and claims are harder for models to recognize.",
+        "Q-Q3": "The claim identifies a class of judgments that models struggle with across the disciplines.",
+        "E-F3": "Class-level results compare recognition of support with recognition of contradiction and neutral evidence.",
+        "E-F6": "The results show that models miss contradicted claims across fields, especially in physics.",
+        "E-F16": "Models still miss many unsupported biology claims after neutral and contradict are merged."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Vision-language models often miss the figure panel they need to verify a scientific claim.",
+      "quote": "EVIDENCELOCALIZATION shows that models are bad at identifying the right panel of data, a critical flaw in their claim verification capabilities.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F7", "E-F8", "E-F9"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies failure to locate the right figure panel as a source of verification errors.",
+        "Q-Q4": "Finding the relevant panel is part of interpreting a figure as evidence for a claim.",
+        "E-F7": "The panel identification results test whether models can find the evidence they need.",
+        "E-F8": "The localization diagnostic tests how panel selection affects claim verification.",
+        "E-F9": "Models judged claims better when given the correct panel names than when left to find the panels themselves."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "Vision-language models struggle to combine figures and captions when verifying scientific claims.",
+      "quote": "CROSS-MODALAGGREGATION indicates that models do not effectively use both visual and textual information for their judgments.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F11", "E-F14"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies difficulty combining figures and captions as a source of wrong judgments.",
+        "Q-Q4": "The claim describes how models handle figure evidence that needs to be read alongside the caption.",
+        "E-F11": "The diagnostic tests whether models use both visual and written evidence in their judgments.",
+        "E-F14": "The error review found judgments that went wrong because the model gave too much weight to the figure or caption."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Vision-language models can misread basic features of figures used to support scientific claims.",
+      "quote": "Diagnostics also reveal that they do not understand some obvious characteristics of the associated figures.",
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "supports": ["E-F10", "E-F12", "E-F14"],
+      "link_reasons": {
+        "Q-Q2": "Misreading basic figure features can lead to a wrong verification judgment.",
+        "Q-Q4": "The claim describes a weakness in reading the visual evidence itself.",
+        "E-F10": "The visual diagnostic checks whether models understand basic features of scientific figures.",
+        "E-F12": "The diagnostic probes whether model judgments respond appropriately to features of the figure.",
+        "E-F14": "The error review found failures to perceive or understand visual information."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The model comparison covers only 12 vision-language models.",
+      "quote": "However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes.",
+      "applies_to": ["E-F1", "E-F2", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "The direct judgment results may not generalize to architectures and sizes outside the tested set.",
+        "E-F2": "The reasoning model results do not establish how untested models would perform.",
+        "E-F4": "The mix of gains and losses with reasoning prompts may differ for untested models.",
+        "E-F5": "The disciplinary comparisons cover only the models tested."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The study did not test models trained specifically for claim verification.",
+      "quote": "Due to the difficulty of creating data that VLMs have not already seen (published after their cutoff dates), we are unable to train models for this task.",
+      "applies_to": ["E-F1", "E-F2", "E-F15"],
+      "link_reasons": {
+        "E-F1": "Direct judgment scores do not show what models trained specifically for the task could achieve.",
+        "E-F2": "The reasoning model scores do not show whether task-specific training would improve judgments.",
+        "E-F15": "The comparison tests examples in prompts rather than examples used to train a model for the task."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Models received figure captions but no other text from the research reports.",
+      "quote": "But our dataset is limited to using captions as the textual part of the input to models. While these captions are descriptive, models might benefit from using extra context, such as that extracted from the Methods sections of papers.",
+      "applies_to": ["E-F1", "E-F2", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Direct judgment scores do not show how models would perform with access to the full report.",
+        "E-F2": "Reasoning models could not draw on methods or other details outside the captions.",
+        "E-F11": "The diagnostic tests how models combine figures and captions, not figures and full research reports."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields.",
+      "quote": "In this work, we perform some qualitative evaluation of weaknesses in the reasoning produced by VLMs. However, we are unable to do so at scale. Such evaluation requires experts with incredibly specific domain expertise.",
+      "applies_to": ["E-F4", "E-F14"],
+      "link_reasons": {
+        "E-F4": "Changes in verification scores are not backed by a large-scale assessment of the reasoning itself.",
+        "E-F14": "The sampled error categories were not checked in a large-scale review of model reasoning."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The benchmark used only English-language research reports.",
+      "quote": "Our work only investigates English-language documents and this limits the generalizability of our findings to other languages, although most scientific articles are disseminated in English.",
+      "applies_to": ["E-F1", "E-F2", "E-F5"],
+      "link_reasons": {
+        "E-F1": "Direct judgment scores do not establish accuracy on reports written in other languages.",
+        "E-F2": "The reasoning model results do not show how well those models handle non-English claims and captions.",
+        "E-F5": "The disciplinary breakdown does not show whether the same pattern holds in other languages."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "High API costs kept o3 and o4-mini out of the full diagnostic suite.",
+      "quote": "Due to high cost of the recently released o3 and o4-mini models, we are unable to analyze it across the full spectrum of our diagnostics.",
+      "applies_to": ["E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F7": "The panel identification results do not establish how the omitted models locate evidence.",
+        "E-F8": "The localization diagnostic cannot be assumed to apply to models that did not complete the suite.",
+        "E-F9": "The panel hint experiment does not show whether o3 or o4-mini would benefit from the same hints.",
+        "E-F10": "The diagnostic does not establish whether the omitted models share the same visual weaknesses.",
+        "E-F11": "The diagnostic does not show whether the omitted models combine figures and captions in the same way.",
+        "E-F12": "The diagnostic results do not establish how the omitted models would respond under the same conditions."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "Graduate students with limited domain knowledge created the contradicted claims used as reference labels.",
+      "quote": "Our annotators are graduate students who are experts at reading figures but have limited domain knowledge.",
+      "applies_to": ["E-F1", "E-F2", "E-F13", "E-F19"],
+      "link_reasons": {
+        "E-F1": "Direct judgments were scored against contradiction labels created by raters with limited domain knowledge.",
+        "E-F2": "Reasoning models were scored against edited claims that were not created by specialists in each field.",
+        "E-F13": "Agreement among graduate students does not establish that specialists would agree.",
+        "E-F19": "The class balance describes the dataset but does not establish the scientific validity of its edited contradictions."
+      }
+    }
+  ],
+  "dropped_links": []
+}

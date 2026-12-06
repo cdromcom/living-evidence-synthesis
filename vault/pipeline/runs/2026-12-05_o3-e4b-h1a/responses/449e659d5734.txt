@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F1",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The SCIFACT dev-set designation and size (300 claims), the use of gold abstracts, and the RoBERTa-large model configuration.",
+      "reason": "All four quoted rows are visible and match, and SCIFACT alone has the highest F1 in the reported F1 column (72.1)."
+    }
+  ]
+}

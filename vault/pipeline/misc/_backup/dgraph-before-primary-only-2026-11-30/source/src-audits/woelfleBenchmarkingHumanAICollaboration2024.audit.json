@@ -1,0 +1,3283 @@
+{
+ "status": "test, not validated",
+ "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+ "citekey_resolution": {
+  "citekey": "woelfleBenchmarkingHumanAICollaboration2024",
+  "how": "vault-doi",
+  "doi": "10.1016/j.jclinepi.2024.111533",
+  "evidence": "DOI equals the doi of the source page",
+  "meta": {
+   "doi": "10.1016/j.jclinepi.2024.111533",
+   "arxiv_id": null,
+   "first_author": "woelfle",
+   "title": "Benchmarking Human–AI collaboration for common evidence appraisal tools",
+   "year": "2024"
+  }
+ },
+ "run_id": "2026-11-27_batch02",
+ "paper_folder": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/Woelfle et al. - 2024 - Benchmarking Human–AI collaboration for common evidence appraisal tools.pdf",
+  "sha256": "0a95c3ae70deb9baa5bb62a4c405ca94c82886367f2f00d73b101a820e5f54d6"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "saved_answer": true
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {}
+ },
+ "cost": {
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "usd_batch_price": 0.0,
+  "judge_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-11-29T09:44:19+00:00",
+ "summary": {
+  "flags_for_human_examination": 9,
+  "numbers": {
+   "found_in_paper": 144
+  },
+  "quotes": {
+   "located": 9
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 38,
+    "status": "checked",
+    "matched": 12,
+    "cells": 12
+   }
+  ],
+  "style_flags": 2,
+  "cited_numbers": {
+   "ok": 36,
+   "uncited": 6,
+   "not_on_cited_page": 1
+  },
+  "copied_tables": 1,
+  "summary_words": 111,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 3
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,', '2.2', '3'] has no table, figure or page citation",
+   "context": "**Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,', '2.2'] has no table, figure or page citation",
+   "context": "**GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,', '2.2', '3'] has no table, figure or page citation",
+   "context": "**GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,', '2.2', '3'] has no table, figure or page citation",
+   "context": "**Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['15'] not printed in ['Table 2, p. 5']",
+   "context": "Usable ratings varied by model; the second rater’s individual PRISMA and AMSTAR ratings were missing for 15 reviews (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['96', '89', '2', '3,', '7'] has no table, figure or page citation",
+   "context": "On PRISMA reporting, the first rater with Claude-2 matched consensus on 96% of retained items, versus 89% for the rater overall (Tables 2 and 3, pp. 5 and 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['86', '75', '2', '3,', '7'] has no table, figure or page citation",
+   "context": "The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, versus 75% for the rater overall (Tables 2 and 3, pp. 5 and 7)."
+  },
+  {
+   "kind": "judge",
+   "what": "the Neon judge was not run (offline regeneration from a saved answer)"
+  },
+  {
+   "kind": "quote",
+   "what": "S-19 (tripod-1): quality-signal quote not located in the PDF text",
+   "quote": "Benchmarking Human–AI collaboration for common evidence appraisal tools ... Benchmarking Human–AI collaboration for comm"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C1c",
+    "C-C2",
+    "C-C3",
+    "C-C4a",
+    "C-C4b",
+    "C-C4c",
+    "C-C5",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F17",
+    "E-F18",
+    "E-F19",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q4",
+    "Q-Q5",
+    "Q-Q6",
+    "Q-Q7",
+    "Q-Q8",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8",
+    "V-V9"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2)."
+   },
+   {
+    "number": "2,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- **Claude-3-Opus:** Anthropic model that assessed page images, including figures and tables (Section 2.2, pp. 2–3)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- **Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- **GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3)."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- **GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- **Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+   },
+   {
+    "number": "112",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     7,
+     8
+    ],
+    "context": "- **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Se"
+   },
+   {
+    "number": "56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     7,
+     8
+    ],
+    "context": "- **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Se"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Se"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     11
+    ],
+    "context": "- **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Se"
+   },
+   {
+    "number": "63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7,
+     9
+    ],
+    "context": "- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7,
+     8
+    ],
+    "context": "- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for"
+   },
+   {
+    "number": "0.40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for"
+   },
+   {
+    "number": "0.51",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for"
+   },
+   {
+    "number": "0.81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F1]] **Models trailed humans on reporting checks.** Primary evidence. On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for"
+   },
+   {
+    "number": "53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% "
+   },
+   {
+    "number": "74",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% "
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% "
+   },
+   {
+    "number": "0.27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% "
+   },
+   {
+    "number": "0.56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% "
+   },
+   {
+    "number": "0.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F2]] **Models trailed humans on review methods.** Primary evidence. On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7,
+     11
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "0.01",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "0.12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F3]] **Models struggled most with trial pragmatism.** Primary evidence. On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, ver"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7,
+     9
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     8,
+     9
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     9
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5
+    ],
+    "context": "- [[E-F4]] **Claude led on average, not everywhere.** Primary evidence. Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agree"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F5]] **Stricter model agreement improved reporting ratings.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRISMA reporting agr"
+   },
+   {
+    "number": "88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F5]] **Stricter model agreement improved reporting ratings.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRISMA reporting agr"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F5]] **Stricter model agreement improved reporting ratings.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRISMA reporting agr"
+   },
+   {
+    "number": "74",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F5]] **Stricter model agreement improved reporting ratings.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRISMA reporting agr"
+   },
+   {
+    "number": "74",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F6]] **Stricter agreement sent most methods items back.** Primary evidence. Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F6]] **Stricter agreement sent most methods items back.** Primary evidence. Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     6,
+     7,
+     11
+    ],
+    "context": "- [[E-F6]] **Stricter agreement sent most methods items back.** Primary evidence. Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement"
+   },
+   {
+    "number": "84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F6]] **Stricter agreement sent most methods items back.** Primary evidence. Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     11
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8,
+     11
+    ],
+    "context": "- [[E-F7]] **Unanimity left few pragmatism ratings to use.** Primary evidence. Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism a"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "3,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "35",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **Human and model agreement filtered reporting items.** Primary evidence, not yet confirmed by a human. On PRISMA reporting, the first rater with Claude-2 matc"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F9]] **Two methods pairings illustrate the trade-off.** Primary evidence. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ra"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "86",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "3,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F10]] **Most trial pragmatism ratings still needed review.** Primary evidence. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, v"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ra"
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ra"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     9,
+     11
+    ],
+    "context": "- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ra"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ra"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "context": "- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ra"
+   },
+   {
+    "number": "73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F11]] **Both humans matched consensus least on pragmatism.** Secondary evidence. The first and second raters matched PRISMA reporting consensus on 89% and 90% of ra"
+   },
+   {
+    "number": "91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     8,
+     9
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "0.84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "0.29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F12]] **Humans agreed least with each other on pragmatism.** Secondary evidence. Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMST"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "0.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "0.84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F13]] **Repeatability varied across models on reporting.** Secondary evidence. For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22"
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "0.44",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F14]] **Claude repeated methods ratings most consistently.** Secondary evidence. For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x2"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "0.29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "0.04",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- [[E-F15]] **Repeatable pragmatism ratings could still miss consensus.** Secondary evidence. On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.6"
+   },
+   {
+    "number": "1.15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "0.012",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F16]] **Model costs and response times differed.** Secondary evidence. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     11
+    ],
+    "context": "- [[E-F17]] **Some models could not rate every report.** Secondary evidence. Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the com"
+   },
+   {
+    "number": "99",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F18]] **Quotes closely matched source wording overall.** Secondary evidence. Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models s"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     10,
+     11
+    ],
+    "context": "- [[E-F18]] **Quotes closely matched source wording overall.** Secondary evidence. Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models s"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     10,
+     11
+    ],
+    "context": "- [[E-F18]] **Quotes closely matched source wording overall.** Secondary evidence. Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models s"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F18]] **Quotes closely matched source wording overall.** Secondary evidence. Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models s"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F18]] **Quotes closely matched source wording overall.** Secondary evidence. Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models s"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "averaging their performance nevertheless gives a broad overview",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "if the context of the nondeferred items needs to be read and understood anyway",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "only prospective replication of these results with new human consensus datasets would eliminate the risk",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "contains mostly pragmatic trials and few explanatory ones",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "meaning the current results might only partly apply to them",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "include ﬂowcharts and sometimes tables are also presented as images",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "the presented datasets contain ratings from only two human experts",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "This means the efﬁciency and potential time savings cannot be quantiﬁed.",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "their performance is worse in more complex situations.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 111,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 38,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 3,
+    "printed_page": "3",
+    "cells": 12,
+    "matched": 12,
+    "by_result": {
+     "match_after_repair": 1,
+     "exact": 6,
+     "match_in_merged_cell": 5
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   },
+   {
+    "rule": "paragraph_over_3_sentences",
+    "line": 2,
+    "detail": "How closely do language models match expert judgments about systematic review re"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "ok",
+    "numbers": [
+     "2,"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 2.1, p. 2"
+    ],
+    "sentence": "**PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,",
+     "2.2",
+     "3"
+    ],
+    "sentence": "**Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,",
+     "2.2"
+    ],
+    "sentence": "**GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,",
+     "2.2",
+     "3"
+    ],
+    "sentence": "**GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,",
+     "2.2",
+     "3"
+    ],
+    "sentence": "**Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "112",
+     "56"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 2.1, p. 2"
+    ],
+    "sentence": "**Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Sect"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "15"
+    ],
+    "missing": [
+     "15"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Usable ratings varied by model; the second rater’s individual PRISMA and AMSTAR ratings were missing for 15 reviews (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "63",
+     "70",
+     "89"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for the first human rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.40",
+     "0.51",
+     "0.81"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "PRISMA kappa against consensus was 0.40–0.51 for models versus 0.81 for that rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "53",
+     "74",
+     "89"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% for the first human rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.27",
+     "0.56",
+     "0.80"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "AMSTAR kappa against consensus was 0.27–0.56 for models versus 0.80 for that rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "38",
+     "55",
+     "75"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, versus 75% for the first human rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.01",
+     "0.12",
+     "0.57"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "PRECIS-2 weighted kappa against consensus was 0.01–0.12 for models versus 0.57 for that rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "63",
+     "57",
+     "59"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1.2, p. 6"
+    ],
+    "sentence": "Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agreement with consensus versus 57%–59% for the other models (Section 3.1.2, "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "55",
+     "45"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On PRECIS-2 trial pragmatism, GPT-3.5 matched consensus more often than Claude-3-Opus, 55% versus 45% (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "75",
+     "88"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Requiring nine matching ratings instead of five raised retained PRISMA reporting agreement with consensus from 75% to 88% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "4",
+     "74"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "The share of PRISMA items deferred rose from 4% to 74% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "74",
+     "89"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement with consensus from 74% to 89% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "6",
+     "84"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "The share of AMSTAR items deferred rose from 6% to 84% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "64",
+     "79"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism agreement with consensus from 64% to 79% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "18",
+     "88"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "The table shows PRECIS-2 deferral rising from 18% to 88% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "29"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1.3, p. 7"
+    ],
+    "sentence": "The results prose instead gives 29% as the lower figure (Section 3.1.3, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "96",
+     "89",
+     "2",
+     "3,",
+     "7"
+    ],
+    "sentence": "On PRISMA reporting, the first rater with Claude-2 matched consensus on 96% of retained items, versus 89% for the rater overall (Tables 2 and 3, pp. 5 and 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "35",
+     "25",
+     "89"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "The Claude-2 pair deferred 35% of PRISMA items, versus 25% with GPT-4, whose retained ratings matched consensus 89% of the time (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "95",
+     "96"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ratings and GPT-3.5 on 96% (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "30",
+     "52"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Claude-3-Opus deferred 30% of AMSTAR items, compared with 52% for GPT-3.5 (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "95"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1.4, p. 8"
+    ],
+    "sentence": "The results prose gives 95% as the upper figure for retained AMSTAR agreement (Section 3.1.4, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "86",
+     "75",
+     "2",
+     "3,",
+     "7"
+    ],
+    "sentence": "The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, versus 75% for the rater overall (Tables 2 and 3, pp. 5 and 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "71",
+     "76"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "This pair deferred 71% of trial pragmatism ratings, versus 76% with GPT-4 (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "89",
+     "90",
+     "89"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1.1, p. 5"
+    ],
+    "sentence": "The first and second raters matched PRISMA reporting consensus on 89% and 90% of ratings, respectively, and both reached 89% on AMSTAR methods (Section 3.1.1, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "75",
+     "73"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1.1, p. 5"
+    ],
+    "sentence": "On PRECIS-2 trial pragmatism, they matched consensus on 75% and 73%, respectively (Section 3.1.1, pp. 5–6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "91",
+     "88",
+     "57"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMSTAR methods ratings, and 57% of PRECIS-2 trial pragmatism ratings (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.84",
+     "0.77",
+     "0.29"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "The corresponding kappas were 0.84, 0.77, and 0.29, with weighting for trial pragmatism (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.90",
+     "0.46",
+     "0.84"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22B, versus 0.84 between humans (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.91",
+     "0.44",
+     "0.77"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x22B, versus 0.77 between humans (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.62",
+     "0.29"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.62, versus 0.29 between humans (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.04",
+     "0.57"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Yet its weighted kappa against PRECIS-2 consensus was 0.04, versus 0.57 for the first human rater (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1.15",
+     "0.012"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 3"
+    ],
+    "sentence": "Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "2",
+     "10"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 3"
+    ],
+    "sentence": "GPT-4 took about 2 minutes per report, versus about 10 seconds for GPT-3.5 (Table 1, p. 3)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 8"
+    ],
+    "sentence": "Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the combined PRISMA and AMSTAR tasks (Section 3.3, p. 8)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "13"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 8"
+    ],
+    "sentence": "Claude-3-Opus, GPT-3.5, and Mixtral-8x22B needed repeat prompts for up to 13% of publications (Section 3.3, p. 8)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "99"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 8"
+    ],
+    "sentence": "Median quote similarity to the original full text was 99% (Section 3.3, p. 8)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "14",
+     "7",
+     "10"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 8"
+    ],
+    "sentence": "Models supplied a median of 14 quotes per PRISMA report, 7 per AMSTAR report, and 10 per PRECIS-2 report (Section 3.3, p. 8)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": null,
+   "run": false
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus",
+    "label": "QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus",
+    "prose": "How closely do appraisals by large language models (LLMs) match human consensus?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus",
+    "label": "QUE Q-Q2 - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus",
+    "prose": "Which appraisal tasks might require less work for a second reviewer when the first reviewer works with an LLM?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "label": "QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "prose": "How accurately can LLMs judge whether systematic reviews meet reporting guidelines?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor",
+    "prose": "How accurately can LLMs judge the rigor of systematic review methods?"
+   },
+   "Q-Q5": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs judge how closely clinical trial designs reflect routine care",
+    "label": "QUE Q-Q5 - How accurately can LLMs judge how closely clinical trial designs reflect routine care",
+    "prose": "How accurately can LLMs judge how closely clinical trial designs reflect routine care?"
+   },
+   "Q-Q6": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How does LLM accuracy change as evidence appraisal tasks get harder",
+    "label": "QUE Q-Q6 - How does LLM accuracy change as evidence appraisal tasks get harder",
+    "prose": "How does LLM accuracy change across appraisal tasks of increasing difficulty?"
+   },
+   "Q-Q7": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal",
+    "label": "QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal",
+    "prose": "Does requiring multiple model ratings to agree improve appraisal accuracy?"
+   },
+   "Q-Q8": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters",
+    "label": "QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters",
+    "prose": "Could pairing a human with an LLM make appraisal more efficient than using two human raters?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models trailed humans on reporting checks",
+    "label": "EVD E-F1 - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B checked 112 pediatric surgery systematic reviews against PRISMA and agreed less with expert consensus than human rater 1 did (Cohen's kappa 0.40-0.51 vs. 0.81).",
+    "headline": "Models trailed humans on reporting checks",
+    "level": "Primary evidence",
+    "result": "On PRISMA reporting, standalone models matched consensus on 63%–70% of ratings, versus 89% for the first human rater (Table 2, p. 5). PRISMA kappa against consensus was 0.40–0.51 for models versus 0.81 for that rater (Table 2, p. 5)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models trailed humans on review methods",
+    "label": "EVD E-F2 - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B appraised 112 pediatric surgery systematic reviews with AMSTAR and agreed less with expert consensus than human rater 1 did (Cohen's kappa 0.27-0.56 vs. 0.80).",
+    "headline": "Models trailed humans on review methods",
+    "level": "Primary evidence",
+    "result": "On AMSTAR review methods, standalone models matched consensus on 53%–74% of ratings, versus 89% for the first human rater (Table 2, p. 5). AMSTAR kappa against consensus was 0.27–0.56 for models versus 0.80 for that rater (Table 2, p. 5)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models struggled most with trial pragmatism",
+    "label": "EVD E-F3 - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B rated 56 randomized trials from PragMeta with PRECIS-2 and agreed less with consensus than human rater 1 did (weighted Cohen's kappa 0.01-0.12 vs. 0.57).",
+    "headline": "Models struggled most with trial pragmatism",
+    "level": "Primary evidence",
+    "result": "On PRECIS-2 trial pragmatism, standalone models matched consensus on 38%–55% of ratings, versus 75% for the first human rater (Table 2, p. 5). PRECIS-2 weighted kappa against consensus was 0.01–0.12 for models versus 0.57 for that rater (Table 2, p. 5)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Claude led on average, not everywhere",
+    "label": "EVD E-F4 - Claude 3 Opus led Claude 2, GPT-4, Mixtral-8x22B and GPT 3.5 on PRISMA, AMSTAR and PRECIS-2 across 112 pediatric surgery systematic reviews and 56 PragMeta trials (mean accuracy 63% vs. 57-59%; mean Cohen's kappa 0.40 vs. 0.24-0.31).",
+    "headline": "Claude led on average, not everywhere",
+    "level": "Primary evidence",
+    "result": "Across PRISMA reporting, AMSTAR methods, and PRECIS-2 pragmatism, Claude-3-Opus averaged 63% agreement with consensus versus 57%–59% for the other models (Section 3.1.2, p. 6). On PRECIS-2 trial pragmatism, GPT-3.5 matched consensus more often than Claude-3-Opus, 55% versus 45% (Table 2, p. 5)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings",
+    "label": "EVD E-F5 - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa 0.77 vs. 0.59; deferred 74% vs. 4%).",
+    "headline": "Stricter model agreement improved reporting ratings",
+    "level": "Primary evidence",
+    "result": "Requiring nine matching ratings instead of five raised retained PRISMA reporting agreement with consensus from 75% to 88% (Table 3, p. 7). The share of PRISMA items deferred rose from 4% to 74% (Table 3, p. 7)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back",
+    "label": "EVD E-F6 - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on AMSTAR for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa 0.82 vs. 0.56; deferred 84% vs. 6%).",
+    "headline": "Stricter agreement sent most methods items back",
+    "level": "Primary evidence",
+    "result": "Requiring nine matching ratings instead of five raised retained AMSTAR methods agreement with consensus from 74% to 89% (Table 3, p. 7). The share of AMSTAR items deferred rose from 6% to 84% (Table 3, p. 7)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use",
+    "label": "EVD E-F7 - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRECIS-2 for 56 randomized trials from PragMeta when all 9 ratings matched vs. 5 (weighted Cohen's kappa 0.49 vs. 0.11; deferred 88% vs. 18%).",
+    "headline": "Unanimity left few pragmatism ratings to use",
+    "level": "Primary evidence",
+    "result": "Requiring nine matching ratings instead of five raised retained PRECIS-2 trial pragmatism agreement with consensus from 64% to 79% (Table 3, p. 7). The table shows PRECIS-2 deferral rising from 18% to 88% (Table 3, p. 7). The results prose instead gives 29% as the lower figure (Section 3.1.3, p. 7)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Human and model agreement filtered reporting items",
+    "label": "EVD E-F8 - Claude 2 and human rater 1 checked 112 pediatric surgery systematic reviews against PRISMA, beating the rater alone on items where they agreed (Cohen's kappa 0.92; accuracy 96%; deferred to a second rater 35%).",
+    "headline": "Human and model agreement filtered reporting items",
+    "level": "Primary evidence, not yet confirmed by a human",
+    "result": "On PRISMA reporting, the first rater with Claude-2 matched consensus on 96% of retained items, versus 89% for the rater overall (Tables 2 and 3, pp. 5 and 7). The Claude-2 pair deferred 35% of PRISMA items, versus 25% with GPT-4, whose retained ratings matched consensus 89% of the time (Table 3, p. 7)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Two methods pairings illustrate the trade-off",
+    "label": "EVD E-F9 - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater alone on items where they agreed (Cohen's kappa 0.92; accuracy 95%; deferred to a second rater 30%).",
+    "headline": "Two methods pairings illustrate the trade-off",
+    "level": "Primary evidence",
+    "result": "With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ratings and GPT-3.5 on 96% (Table 3, p. 7). Claude-3-Opus deferred 30% of AMSTAR items, compared with 52% for GPT-3.5 (Table 3, p. 7). The results prose gives 95% as the upper figure for retained AMSTAR agreement (Section 3.1.4, p. 8)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Most trial pragmatism ratings still needed review",
+    "label": "EVD E-F10 - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2 ratings of 56 randomized trials from PragMeta (1 of 10 human–AI pairs).",
+    "headline": "Most trial pragmatism ratings still needed review",
+    "level": "Primary evidence",
+    "result": "The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, versus 75% for the rater overall (Tables 2 and 3, pp. 5 and 7). This pair deferred 71% of trial pragmatism ratings, versus 76% with GPT-4 (Table 3, p. 7). The authors found that only the second rater with GPT-3.5 significantly exceeded its human rater’s overall PRECIS-2 accuracy (Section 3.1.4, p. 8)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Both humans matched consensus least on pragmatism",
+    "label": "EVD E-F11 - Two human raters appraising 112 pediatric surgery systematic reviews and 56 PragMeta trials matched consensus less often on PRECIS-2 than on PRISMA or AMSTAR (accuracy 75% and 73% vs. 89% and 90% for PRISMA and 89% each for AMSTAR).",
+    "headline": "Both humans matched consensus least on pragmatism",
+    "level": "Secondary evidence",
+    "result": "The first and second raters matched PRISMA reporting consensus on 89% and 90% of ratings, respectively, and both reached 89% on AMSTAR methods (Section 3.1.1, p. 5). On PRECIS-2 trial pragmatism, they matched consensus on 75% and 73%, respectively (Section 3.1.1, pp. 5–6)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Humans agreed least with each other on pragmatism",
+    "label": "EVD E-F12 - Human raters appraising 97 systematic reviews and 56 trials agreed less with each other on PRECIS-2 than on AMSTAR or PRISMA (Cohen's kappa 0.29 weighted vs. 0.77 and 0.84).",
+    "headline": "Humans agreed least with each other on pragmatism",
+    "level": "Secondary evidence",
+    "result": "Human raters agreed with each other on 91% of PRISMA reporting ratings, 88% of AMSTAR methods ratings, and 57% of PRECIS-2 trial pragmatism ratings (Table 2, p. 5). The corresponding kappas were 0.84, 0.77, and 0.29, with weighting for trial pragmatism (Table 2, p. 5)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Repeatability varied across models on reporting",
+    "label": "EVD E-F13 - Across repeat PRISMA runs on 112 pediatric surgery systematic reviews, GPT 3.5, GPT-4, and Claude 2 agreed about as well as humans, but Claude 3 Opus and Mixtral-8x22B agreed less (Cohen's kappa 0.90, 0.80, 0.83, 0.68, 0.46 vs. 0.84).",
+    "headline": "Repeatability varied across models on reporting",
+    "level": "Secondary evidence",
+    "result": "For PRISMA reporting, repeat-run kappa was 0.90 for GPT-3.5 and 0.46 for Mixtral-8x22B, versus 0.84 between humans (Table 2, p. 5). Claude-2 and GPT-4 were closer to human agreement than Claude-3-Opus was on PRISMA reporting (Section 3.2, p. 8)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Claude repeated methods ratings most consistently",
+    "label": "EVD E-F14 - On repeat AMSTAR runs for 112 pediatric surgery reviews, Claude 2 agreed more than humans, GPT-4 and GPT 3.5 about as much, and Claude 3 Opus and Mixtral-8x22B less (Cohen's kappa 0.91, 0.79, 0.79, 0.68, 0.44 vs. 0.77).",
+    "headline": "Claude repeated methods ratings most consistently",
+    "level": "Secondary evidence",
+    "result": "For AMSTAR methods, repeat-run kappa was 0.91 for Claude-2 and 0.44 for Mixtral-8x22B, versus 0.77 between humans (Table 2, p. 5). GPT-4 and GPT-3.5 were closer to human agreement than Claude-3-Opus was on AMSTAR methods (Section 3.2, p. 8)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Repeatable pragmatism ratings could still miss consensus",
+    "label": "EVD E-F15 - On repeat PRECIS-2 runs for 56 PragMeta trials, GPT 3.5, Claude 2, Claude 3 Opus, and GPT-4 agreed more than humans, and Mixtral-8x22B agreed about as much (weighted Cohen's kappa 0.62, 0.71, 0.65, 0.68, 0.40 vs. 0.29).",
+    "headline": "Repeatable pragmatism ratings could still miss consensus",
+    "level": "Secondary evidence",
+    "result": "On PRECIS-2 trial pragmatism, GPT-3.5 had a repeat-run weighted kappa of 0.62, versus 0.29 between humans (Table 2, p. 5). Yet its weighted kappa against PRECIS-2 consensus was 0.04, versus 0.57 for the first human rater (Table 2, p. 5)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model costs and response times differed",
+    "label": "EVD E-F16 - GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 pediatric surgery systematic reviews and 56 PragMeta trials (median API cost $1.15 vs. $0.012 per report; response time 2 minutes vs. about 10 seconds).",
+    "headline": "Model costs and response times differed",
+    "level": "Secondary evidence",
+    "result": "Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3). GPT-4 took about 2 minutes per report, versus about 10 seconds for GPT-3.5 (Table 1, p. 3)."
+   },
+   "E-F17": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Some models could not rate every report",
+    "label": "EVD E-F17 - Claude 2 processed all 112 pediatric surgery reviews and 56 PragMeta trials, but Claude 3 Opus, GPT-4, GPT 3.5, and Mixtral-8x22B had persistent failures (1-3.6% on affected tasks; up to 13% needed repeat prompts for some models).",
+    "headline": "Some models could not rate every report",
+    "level": "Secondary evidence",
+    "result": "Claude-2 processed all reports, whereas GPT-4 could not process 3 lengthy reports for the combined PRISMA and AMSTAR tasks (Section 3.3, p. 8). Claude-3-Opus, GPT-3.5, and Mixtral-8x22B needed repeat prompts for up to 13% of publications (Section 3.3, p. 8)."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Quotes closely matched source wording overall",
+    "label": "EVD E-F18 - LLMs appraising 112 systematic reviews and 56 RCTs quoted text close to the original (99% median similarity; median quotes per report 14 for PRISMA, 7 for AMSTAR, and 10 for PRECIS-2).",
+    "headline": "Quotes closely matched source wording overall",
+    "level": "Secondary evidence",
+    "result": "Median quote similarity to the original full text was 99% (Section 3.3, p. 8). Models supplied a median of 14 quotes per PRISMA report, 7 per AMSTAR report, and 10 per PRECIS-2 report (Section 3.3, p. 8). Some models quoted the instructions instead of the research report."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Results looked similar by report or item",
+    "label": "EVD E-F19 - Across appraisal approaches on 112 pediatric surgery systematic reviews and 56 PragMeta trials, median agreement with human consensus and the share of judgments deferred, calculated by report or item, were similar to pooled results.",
+    "headline": "Results looked similar by report or item",
+    "level": "Secondary evidence",
+    "result": "Median agreement with consensus by report or item was similar to pooled agreement. The same held for the share of ratings deferred."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs alone appraise reporting quality less accurately than human raters",
+    "label": "CLM C-C1a - LLMs alone appraise reporting quality less accurately than human raters.",
+    "prose": "LLMs alone appraise reporting quality less accurately than human raters."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs alone appraise review methodology less accurately than human raters",
+    "label": "CLM C-C1b - LLMs alone appraise review methodology less accurately than human raters.",
+    "prose": "LLMs alone appraise review methodology less accurately than human raters."
+   },
+   "C-C1c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs alone are too inaccurate to appraise trial pragmatism",
+    "label": "CLM C-C1c - LLMs alone are too inaccurate to appraise trial pragmatism.",
+    "prose": "LLMs alone are too inaccurate to appraise trial pragmatism."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models",
+    "label": "CLM C-C2 - Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models.",
+    "prose": "Newer and larger LLMs do not always appraise evidence more accurately than older or smaller models."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Combined LLM ratings match human accuracy only when most items are deferred to humans",
+    "label": "CLM C-C3 - Combined LLM ratings match human accuracy only when most items are deferred to humans.",
+    "prose": "Combined LLM ratings match human accuracy only when most items are deferred to humans."
+   },
+   "C-C4a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for reporting appraisal",
+    "label": "CLM C-C4a - A human-LLM pair can reduce second-rater workload for reporting appraisal.",
+    "prose": "A human-LLM pair can reduce second-rater workload for reporting appraisal."
+   },
+   "C-C4b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair can reduce second-rater workload for methodological appraisal",
+    "label": "CLM C-C4b - A human-LLM pair can reduce second-rater workload for methodological appraisal.",
+    "prose": "A human-LLM pair can reduce second-rater workload for methodological appraisal."
+   },
+   "C-C4c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A human-LLM pair does not reduce workload for trial pragmatism appraisal",
+    "label": "CLM C-C4c - A human-LLM pair does not reduce workload for trial pragmatism appraisal.",
+    "prose": "A human-LLM pair does not reduce workload for trial pragmatism appraisal."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Page-image input gives LLMs only a modest advantage in evidence appraisal",
+    "label": "CLM C-C5 - Page-image input gives LLMs only a modest advantage in evidence appraisal.",
+    "prose": "Page-image input gives LLMs only a modest advantage in evidence appraisal."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prompts differed by model",
+    "label": "CVT V-V1 - Different prompts make it hard to compare the models directly.",
+    "quote": "\"averaging their performance nevertheless gives a broad overview\" (p. 6)",
+    "headline": "Prompts differed by model",
+    "prose": "The rankings do not isolate model capability from prompt design. The authors write that “averaging” provides only a broad view:"
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Fewer ratings may not mean less reading",
+    "label": "CVT V-V2 - Workload savings may be small if the second rater still needs to read items not assigned to them to understand the items they must assess.",
+    "quote": "\"if the context of the nondeferred items needs to be read and understood anyway\" (p. 9)",
+    "headline": "Fewer ratings may not mean less reading",
+    "prose": "A second rater may still need the full report to judge the deferred items."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Public ratings could have entered training data",
+    "label": "CVT V-V3 - Because the consensus ratings were public, the authors could not rule out their presence in training data without retesting on new datasets.",
+    "quote": "\"only prospective replication of these results with new human consensus datasets would eliminate the risk\" (p. 9)",
+    "headline": "Public ratings could have entered training data",
+    "prose": "The study cannot rule out prior exposure to the benchmark answers."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The trial sample favored pragmatic designs",
+    "label": "CVT V-V4 - The PRECIS-2 dataset contained mostly pragmatic trials, and the smaller models' advantage might not hold in a more balanced sample.",
+    "quote": "\"contains mostly pragmatic trials and few explanatory ones\" (p. 9)",
+    "headline": "The trial sample favored pragmatic designs",
+    "prose": "The ranking of smaller models may change in a more balanced sample."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The reporting and methods tools have changed",
+    "label": "CVT V-V5 - Results from older versions of the tools may only partly apply to PRISMA 2020 and AMSTAR-2.",
+    "quote": "\"meaning the current results might only partly apply to them\" (p. 9)",
+    "headline": "The reporting and methods tools have changed",
+    "prose": "Results from the older checklists may not carry over to the updated versions."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Most models could not see images",
+    "label": "CVT V-V6 - Only Claude 3 Opus could process images, so the other models could miss evidence in flowcharts or tables presented as images.",
+    "quote": "\"include ﬂowcharts and sometimes tables are also presented as images\" (p. 9)",
+    "headline": "Most models could not see images",
+    "prose": "Text-only inputs could omit evidence from diagrams or tables."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Consensus was not ground truth",
+    "label": "CVT V-V7 - The reference standard was consensus between only two experts per dataset, not a definitive ground truth.",
+    "quote": "\"the presented datasets contain ratings from only two human experts\" (p. 9)",
+    "headline": "Consensus was not ground truth",
+    "prose": "An individual human rating helped form the reference against which it was judged."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The study did not time human work",
+    "label": "CVT V-V8 - Without measurements of the time humans spent appraising items and reaching consensus, the study could not quantify time savings.",
+    "quote": "\"This means the efﬁciency and potential time savings cannot be quantiﬁed.\" (p. 10)",
+    "headline": "The study did not time human work",
+    "prose": "The share of ratings deferred cannot tell readers how much time the workflow would save."
+   },
+   "V-V9": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The results apply to the tested setup",
+    "label": "CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.",
+    "quote": "\"their performance is worse in more complex situations.\" (p. 9)",
+    "headline": "The results apply to the tested setup",
+    "prose": "Other prompts or models tuned for a specific tool could yield different results."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "woelfleBenchmarkingHumanAICollaboration2024-src-table1-p3.png",
+    "pdf_page": 3,
+    "bbox": [
+     41.8,
+     58.6,
+     555.9,
+     210.5
+    ],
+    "caption": "Table 1. LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1429,
+     423
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "woelfleBenchmarkingHumanAICollaboration2024-src-table2-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     41.8,
+     348.4,
+     555.9,
+     725.7
+    ],
+    "caption": "Table 2. Comparison of agreement between human consensus and (1) individual human rater 1; and (2) individual LLMs (Claude-3-Opus, Claude-2, GPT-4, GPT-3.5, Mixtral-8x22B) and their reliability",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1429,
+     1049
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "woelfleBenchmarkingHumanAICollaboration2024-src-table3-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     41.8,
+     248.1,
+     555.9,
+     737.5
+    ],
+    "caption": "Table 3. Comparison of agreement between human consensus and (3) combined LLMs (consistent in 5 to 9 of 9 LLM ratings), (4) human-AI collaboration for each of the 3 tools. The conﬁdence intervals of bold cells are not overlapping with those of the human rater alone (compare Table 1)",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1429,
+     1360
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-19",
+     "signal": "tripod-1",
+     "quote": "Benchmarking Human–AI collaboration for common evidence appraisal tools ... Benchmarking Human–AI collaboration for comm"
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "woelfleBenchmarkingHumanAICollaboration2024-src-table1-p3.png",
+    "found": true
+   },
+   {
+    "embed": "woelfleBenchmarkingHumanAICollaboration2024-src-table2-p5.png",
+    "found": true
+   },
+   {
+    "embed": "woelfleBenchmarkingHumanAICollaboration2024-src-table3-p7.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 0.0,
+  "src_local": 3.9,
+  "src_paper": 3.9
+ }
+}

@@ -1,0 +1,41 @@
+```json
+{
+  "id": "E-F3",
+  "numbers": [
+    {
+      "number": "21",
+      "found_in": "numbers_list",
+      "where": "Table 2, row Q1: Statement of aims, column Total (pdf_page 5)"
+    },
+    {
+      "number": "0.00",
+      "found_in": "span",
+      "where": "Table 4, row 1, column CASP kappa (printed as .00 in span, numbers_list, and screenshot)"
+    },
+    {
+      "number": "95.2%",
+      "found_in": "span",
+      "where": "Table 4, row 1, column CASP Crude agreement (%) (printed as 95.2 in span, numbers_list, and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported interpretive phrase 'near-perfect before chance correction'",
+    "'research reports' is less specific than the finding's 'qualitative studies'"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "ChatGPT (GPT-5) appraised how 21 healthcare AI qualitative studies from Fazakarley et al. stated their aims with CASP; for agreement with human consensus, Cohen's kappa was 0.00 and crude agreement was 95.2%.",
+  "changes": [
+    {
+      "old": "research reports",
+      "new": "qualitative studies",
+      "reason": "match finding scope of qualitative studies"
+    },
+    {
+      "old": "agreement with human consensus was near-perfect before chance correction (Cohen's kappa = 0.00; crude agreement = 95.2%)",
+      "new": "for agreement with human consensus, Cohen's kappa was 0.00 and crude agreement was 95.2%",
+      "reason": "remove unsupported characterization 'near-perfect before chance correction'"
+    }
+  ],
+  "note": "Removed the unsupported characterization 'near-perfect before chance correction' and tightened 'research reports' to 'qualitative studies' to match the finding."
+}
+```

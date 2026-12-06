@@ -1,0 +1,2381 @@
+{
+ "status": "test, not validated",
+ "citekey": "sarolAssessingCitationIntegrity2024",
+ "citekey_resolution": {
+  "citekey": "sarolAssessingCitationIntegrity2024",
+  "how": "vault-doi",
+  "doi": "10.1093/bioinformatics/btae420",
+  "evidence": "DOI equals the doi of the source page",
+  "meta": {
+   "doi": "10.1093/bioinformatics/btae420",
+   "arxiv_id": null,
+   "first_author": "sarol",
+   "title": "Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+   "year": "2024"
+  }
+ },
+ "run_id": "2026-11-27_batch02",
+ "paper_folder": "Sarol-et-al-2024-Assessing-citation-integrity",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/Sarol et al. - 2024 - Assessing citation integrity.pdf",
+  "sha256": "c0596d5cb246dffe8a947cff01c0c31223fb8fdff44bbf0976cfec91669ecee1"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "726a61368cafcb4f1adf5425780b40a528c5ee112e9c57c6ad0d7963847e5992",
+  "saved_answer": true
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {}
+ },
+ "cost": {
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "usd_batch_price": 0.0,
+  "judge_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-11-29T09:44:28+00:00",
+ "summary": {
+  "flags_for_human_examination": 31,
+  "numbers": {
+   "found_in_paper": 111
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 36,
+    "status": "checked",
+    "matched": 9,
+    "cells": 9
+   }
+  ],
+  "style_flags": 1,
+  "cited_numbers": {
+   "ok": 9,
+   "not_on_cited_page": 26,
+   "uncited": 3
+  },
+  "copied_tables": 1,
+  "summary_words": 110,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 4
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "number(s) ['3,063'] not printed in ['Table 1, p. 5']",
+   "context": "The final corpus contained 3,063 annotated citation instances (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.6', '4,'] has no table, figure or page citation",
+   "context": "**Metrics, continued.** F1 balances precision and recall; micro-F1 pools decisions across citations, while macro-F1 gives each class equal weight (Section 2.6, p. 5; Tabl"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.94', '0.93'] not printed in ['Table 2, p. 5']",
+   "context": "For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.97'] not printed in ['Table 2, p. 5']",
+   "context": "Both had 0.90 recall, but the rule had higher precision: 1.00 versus 0.97 (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.94'] not printed in ['Table 2, p. 5']",
+   "context": "The citance-only rule scored higher at 0.94 F1 (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['20', '0.55', '0.54', '0.53'] not printed in ['Table 3, p. 6']",
+   "context": "At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotated context and 0.53 with the citance (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.33', '0.31', '0.32'] not printed in ['Table 3, p. 6']",
+   "context": "Mean reciprocal rank rewards placing the first relevant result higher; scores were 0.33, 0.31, and 0.32, respectively (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['20', '0.59', '0.52', '0.56', '0.43'] not printed in ['Table 4, p. 6']",
+   "context": "Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56 and 0.43 with title and abstract (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.38', '0.43', '0.20', '0.42'] not printed in ['Table 4, p. 6']",
+   "context": "F1 rose from 0.38 to 0.43 for not accurate and from 0.20 to 0.42 for irrelevant (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.69'] not printed in ['Table 4, p. 6']",
+   "context": "F1 for accurate citations stayed at 0.69 (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.58', '0.50', '0.56', '0.48'] not printed in ['Table 4, p. 6']",
+   "context": "With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with ten (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.58', '0.50', '0.59', '0.52', '20'] not printed in ['Table 4, p. 6']",
+   "context": "Adding annotated evidence during training yielded 0.58 micro-F1 and 0.50 macro-F1, below 0.59 and 0.52 with the top 20 alone (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.43', '0.41', '0.43', '0.43', '20'] not printed in ['Table 4, p. 6']",
+   "context": "For not accurate, these setups scored 0.43, 0.41, and 0.43, respectively, versus 0.43 with the top 20 alone (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4,'] has no table, figure or page citation",
+   "context": "[[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.65', '0.45', '0.59', '0.52'] not printed in ['Table 4, p. 6']",
+   "context": "With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.80', '0.69', '0.48', '0.42'] not printed in ['Table 4, p. 6']",
+   "context": "GPT-4 beat MultiVerS for accurate and irrelevant citations, scoring 0.80 versus 0.69 and 0.48 versus 0.42 F1, respectively (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.09', '0.43'] not printed in ['Table 4, p. 6']",
+   "context": "For not accurate, GPT-4 scored 0.09 F1 versus 0.43 for MultiVerS (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.57', '0.38', '0.59', '0.52'] not printed in ['Table 4, p. 6']",
+   "context": "GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.05', '0.43'] not printed in ['Table 4, p. 6']",
+   "context": "Its not accurate F1 was 0.05 versus 0.43 for MultiVerS (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.59', '0.73', '0.52', '0.75'] not printed in ['Table 4, p. 6']",
+   "context": "Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from 0.52 to 0.75 macro-F1 compared with automatic retrieval (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.75', '0.78'] not printed in ['Table 4, p. 6']",
+   "context": "Adding human-selected citation context raised the scores further to 0.75 micro-F1 and 0.78 macro-F1 (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.57', '0.96'] not printed in ['Table 4, p. 6']",
+   "context": "Even with both human inputs, F1 was 0.57 for not accurate versus 0.96 for irrelevant (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['1,863', '60.82', '1,200', '39.18'] not printed in ['Table 1, p. 5']",
+   "context": "Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18% (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['648', '552'] not printed in ['Table 1, p. 5']",
+   "context": "Minor errors outnumbered major errors: 648 versus 552 (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['417', '111', '82', '38'] not printed in ['Table 1, p. 5']",
+   "context": "Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['243,', '217', '92'] not printed in ['Table 1, p. 5']",
+   "context": "Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['21.16', '18.02'] not printed in ['Table 1, p. 5']",
+   "context": "Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.37', '0.4', '0.095', '3.1'] has no table, figure or page citation",
+   "context": "The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.53', '20'] not printed in ['Table 3, p. 6']",
+   "context": "[[V-V6]] **The retriever missed annotated evidence.** The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with cit"
+  },
+  {
+   "kind": "judge",
+   "what": "the Neon judge was not run (offline regeneration from a saved answer)"
+  },
+  {
+   "kind": "quote",
+   "what": "S-39 (tripod-8b): quality-signal quote not located in the PDF text",
+   "quote": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and ci"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7
+    ],
+    "context": "- **GPT-3.5-turbo-0613:** A large language model (LLM) prompted with examples to classify citation accuracy (Section 2.5.4, p. 4)."
+   },
+   {
+    "number": "0613",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **GPT-3.5-turbo-0613:** A large language model (LLM) prompted with examples to classify citation accuracy (Section 2.5.4, p. 4)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "context": "- **GPT-4:** An LLM tested with the same example-based approach to citation accuracy (Section 2.5.4, p. 4)."
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5
+    ],
+    "context": "- **Sample.** The authors selected 100 highly cited reference articles from the PubMed Central Open Access Subset (Section 2.1, p. 2)."
+   },
+   {
+    "number": "3,063",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5
+    ],
+    "context": "- **Sample, continued.** They excluded citations whose evidence appeared in tables, figures, or supplementary material. The final corpus contained 3,063 annotated citatio"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **The citation sentence beat the trained selector** (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Ta"
+   },
+   {
+    "number": "0.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **The citation sentence beat the trained selector** (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Ta"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **The citation sentence beat the trained selector** (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Ta"
+   },
+   {
+    "number": "1.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     8,
+     9
+    ],
+    "context": "- [[E-F1]] **The citation sentence beat the trained selector** (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Ta"
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F1]] **The citation sentence beat the trained selector** (primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Ta"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7
+    ],
+    "context": "- [[E-F2]] **Prompting did not improve context selection** (primary). With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Secti"
+   },
+   {
+    "number": "0.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **Prompting did not improve context selection** (primary). With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Secti"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F2]] **Prompting did not improve context selection** (primary). With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Secti"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "0.54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "0.53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "0.31",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "0.32",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Longer queries retrieved slightly more evidence** (primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotate"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Retrieved evidence raised MultiVerS scores numerically** (primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56"
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.48",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.41",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F5]] **Other evidence setups did not improve MultiVerS** (primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.48",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.09",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F7]] **The smaller prompted model rarely detected errors** (primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVer"
+   },
+   {
+    "number": "0.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "0.96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F8]] **Human-selected evidence improved classification more than context** (secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from"
+   },
+   {
+    "number": "63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F9]] **Finding annotated evidence went with more correct predictions** (secondary). MultiVerS correctly classified 63% of citations when retrieval found at least on"
+   },
+   {
+    "number": "51",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F9]] **Finding annotated evidence went with more correct predictions** (secondary). MultiVerS correctly classified 63% of citations when retrieval found at least on"
+   },
+   {
+    "number": "0.96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **Annotators agreed more on context than accuracy** (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance,"
+   },
+   {
+    "number": "0.20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **Annotators agreed more on context than accuracy** (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance,"
+   },
+   {
+    "number": "0.37",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **Annotators agreed more on context than accuracy** (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance,"
+   },
+   {
+    "number": "0.18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F10]] **Annotators agreed more on context than accuracy** (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance,"
+   },
+   {
+    "number": "0.31",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **Annotators agreed more on context than accuracy** (secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance,"
+   },
+   {
+    "number": "1,863",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
+   },
+   {
+    "number": "60.82",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
+   },
+   {
+    "number": "1,200",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
+   },
+   {
+    "number": "39.18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5
+    ],
+    "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
+   },
+   {
+    "number": "648",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
+   },
+   {
+    "number": "552",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F11]] **Accurate citations outnumbered errors in the sample** (secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18"
+   },
+   {
+    "number": "417",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "111",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "82",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "243,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "217",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F12]] **Ambiguous citation style was the most common error** (tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications,"
+   },
+   {
+    "number": "3,063",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5
+    ],
+    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
+   },
+   {
+    "number": "3,791",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
+   },
+   {
+    "number": "3,420",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
+   },
+   {
+    "number": "27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9
+    ],
+    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
+   },
+   {
+    "number": "22",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F13]] **Annotators marked more evidence than context sentences** (tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context"
+   },
+   {
+    "number": "21.16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. "
+   },
+   {
+    "number": "18.02",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. "
+   },
+   {
+    "number": "0.0085",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F14]] **Minor errors were more frequent than major errors** (tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. "
+   },
+   {
+    "number": "0.37",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
+   },
+   {
+    "number": "0.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
+   },
+   {
+    "number": "0.095",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
+   },
+   {
+    "number": "0.54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F15]] **Reviews had slightly fewer errors than original reports** (tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research"
+   },
+   {
+    "number": "0.53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[V-V6]] **The retriever missed annotated evidence.** The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with c"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[V-V6]] **The retriever missed annotated evidence.** The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with c"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "context": "- Classification precision and recall beyond the reported recall for accurate citations with GPT-4 (Section 3.3.3, p. 6)."
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "We did not consider whether or not a citation is significant for the citing article",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "We focused on a three-way classification, whereas our annotation consists of fine-grained labels.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "However, we only experimented with slight variations on a manual prompt",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "further improvements might be possible by training a dense retriever using the annotated evidence sentences.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 110,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 36,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 5,
+    "printed_page": "5",
+    "cells": 9,
+    "matched": 9,
+    "by_result": {
+     "exact": 9
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "heading_missing",
+    "detail": "### ❓ Questions"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "ok",
+    "numbers": [
+     "100"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 2.1, p. 2"
+    ],
+    "sentence": "**Sample.** The authors selected 100 highly cited reference articles from the PubMed Central Open Access Subset (Section 2.1, p. 2)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3,063"
+    ],
+    "missing": [
+     "3,063"
+    ],
+    "cited": [
+     "Table 1, p. 5"
+    ],
+    "sentence": "The final corpus contained 3,063 annotated citation instances (Table 1, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.6",
+     "4,"
+    ],
+    "sentence": "**Metrics, continued.** F1 balances precision and recall; micro-F1 pools decisions across citations, while macro-F1 gives each class equal weight (Section 2.6, p. 5; Tabl"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.94",
+     "0.93"
+    ],
+    "missing": [
+     "0.94",
+     "0.93"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "1.00",
+     "0.97"
+    ],
+    "missing": [
+     "0.90",
+     "0.97"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Both had 0.90 recall, but the rule had higher precision: 1.00 versus 0.97 (Table 2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.89"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2, p. 6"
+    ],
+    "sentence": "With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Section 4.2, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.94"
+    ],
+    "missing": [
+     "0.94"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "The citance-only rule scored higher at 0.94 F1 (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "20",
+     "0.55",
+     "0.54",
+     "0.53"
+    ],
+    "missing": [
+     "20",
+     "0.55",
+     "0.54",
+     "0.53"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotated context and 0.53 with the citance (Table 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.33",
+     "0.31",
+     "0.32"
+    ],
+    "missing": [
+     "0.33",
+     "0.31",
+     "0.32"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "Mean reciprocal rank rewards placing the first relevant result higher; scores were 0.33, 0.31, and 0.32, respectively (Table 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "20",
+     "0.59",
+     "0.52",
+     "0.56",
+     "0.43"
+    ],
+    "missing": [
+     "20",
+     "0.59",
+     "0.52",
+     "0.56",
+     "0.43"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56 and 0.43 with title and abstract (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.38",
+     "0.43",
+     "0.20",
+     "0.42"
+    ],
+    "missing": [
+     "0.38",
+     "0.43",
+     "0.20",
+     "0.42"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "F1 rose from 0.38 to 0.43 for not accurate and from 0.20 to 0.42 for irrelevant (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.69"
+    ],
+    "missing": [
+     "0.69"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "F1 for accurate citations stayed at 0.69 (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.58",
+     "0.50",
+     "0.56",
+     "0.48"
+    ],
+    "missing": [
+     "0.58",
+     "0.50",
+     "0.56",
+     "0.48"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with ten (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.58",
+     "0.50",
+     "0.59",
+     "0.52",
+     "20"
+    ],
+    "missing": [
+     "0.58",
+     "0.50",
+     "0.59",
+     "0.52",
+     "20"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Adding annotated evidence during training yielded 0.58 micro-F1 and 0.50 macro-F1, below 0.59 and 0.52 with the top 20 alone (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.43",
+     "0.41",
+     "0.43",
+     "0.43",
+     "20"
+    ],
+    "missing": [
+     "0.43",
+     "0.41",
+     "0.43",
+     "0.43",
+     "20"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "For not accurate, these setups scored 0.43, 0.41, and 0.43, respectively, versus 0.43 with the top 20 alone (Table 4, p. 6)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4,"
+    ],
+    "sentence": "[[E-F6]] **GPT-4 scored higher overall but missed errors** (primary; Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.65",
+     "0.45",
+     "0.59",
+     "0.52"
+    ],
+    "missing": [
+     "0.65",
+     "0.45",
+     "0.59",
+     "0.52"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.80",
+     "0.69",
+     "0.48",
+     "0.42"
+    ],
+    "missing": [
+     "0.80",
+     "0.69",
+     "0.48",
+     "0.42"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "GPT-4 beat MultiVerS for accurate and irrelevant citations, scoring 0.80 versus 0.69 and 0.48 versus 0.42 F1, respectively (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.09",
+     "0.43"
+    ],
+    "missing": [
+     "0.09",
+     "0.43"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "For not accurate, GPT-4 scored 0.09 F1 versus 0.43 for MultiVerS (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.57",
+     "0.38",
+     "0.59",
+     "0.52"
+    ],
+    "missing": [
+     "0.57",
+     "0.38",
+     "0.59",
+     "0.52"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.05",
+     "0.43"
+    ],
+    "missing": [
+     "0.05",
+     "0.43"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Its not accurate F1 was 0.05 versus 0.43 for MultiVerS (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.59",
+     "0.73",
+     "0.52",
+     "0.75"
+    ],
+    "missing": [
+     "0.59",
+     "0.73",
+     "0.52",
+     "0.75"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from 0.52 to 0.75 macro-F1 compared with automatic retrieval (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.75",
+     "0.78"
+    ],
+    "missing": [
+     "0.75",
+     "0.78"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Adding human-selected citation context raised the scores further to 0.75 micro-F1 and 0.78 macro-F1 (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.57",
+     "0.96"
+    ],
+    "missing": [
+     "0.57",
+     "0.96"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Even with both human inputs, F1 was 0.57 for not accurate versus 0.96 for irrelevant (Table 4, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "63",
+     "51"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2, p. 7"
+    ],
+    "sentence": "MultiVerS correctly classified 63% of citations when retrieval found at least one human-marked evidence sentence, versus 51% when it found none (Section 4.2, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.96"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.2, p. 5"
+    ],
+    "sentence": "For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance, was 0.96 across the first two phases (Section 3.2, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.20",
+     "0.37",
+     "0.18",
+     "0.31"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.2, p. 5"
+    ],
+    "sentence": "From phase one to phase two, kappa rose from 0.20 to 0.37 for evidence selection and from 0.18 to 0.31 for accuracy labels (Section 3.2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1,863",
+     "60.82",
+     "1,200",
+     "39.18"
+    ],
+    "missing": [
+     "1,863",
+     "60.82",
+     "1,200",
+     "39.18"
+    ],
+    "cited": [
+     "Table 1, p. 5"
+    ],
+    "sentence": "Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18% (Table 1, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "648",
+     "552"
+    ],
+    "missing": [
+     "648",
+     "552"
+    ],
+    "cited": [
+     "Table 1, p. 5"
+    ],
+    "sentence": "Minor errors outnumbered major errors: 648 versus 552 (Table 1, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "417",
+     "111",
+     "82",
+     "38"
+    ],
+    "missing": [
+     "417",
+     "111",
+     "82",
+     "38"
+    ],
+    "cited": [
+     "Table 1, p. 5"
+    ],
+    "sentence": "Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "243,",
+     "217",
+     "92"
+    ],
+    "missing": [
+     "243,",
+     "217",
+     "92"
+    ],
+    "cited": [
+     "Table 1, p. 5"
+    ],
+    "sentence": "Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3,063",
+     "3,791",
+     "3,420"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1, p. 5"
+    ],
+    "sentence": "Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context sentences (Section 3.1, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "27",
+     "22"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1, p. 5"
+    ],
+    "sentence": "The median reference article had 27 citation instances and 22 citing articles (Section 3.1, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "21.16",
+     "18.02"
+    ],
+    "missing": [
+     "21.16",
+     "18.02"
+    ],
+    "cited": [
+     "Table 1, p. 5"
+    ],
+    "sentence": "Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.0085"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1, p. 5"
+    ],
+    "sentence": "The difference in frequency per reference article was statistically significant by Student’s t-test, with p = 0.0085 (Section 3.1, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.37",
+     "0.4",
+     "0.095",
+     "3.1"
+    ],
+    "sentence": "The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.52",
+     "0.54"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1, p. 5"
+    ],
+    "sentence": "Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.53",
+     "20"
+    ],
+    "missing": [
+     "0.53",
+     "20"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "[[V-V6]] **The retriever missed annotated evidence.** The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with cit"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": null,
+   "run": false
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale",
+    "label": "QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports",
+    "prose": "How well can natural language processing (NLP) models detect citation errors in biomedical research reports?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale",
+    "label": "QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale",
+    "prose": "Can these models check inaccurate citations at a scale that would be hard to manage by hand?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale",
+    "label": "QUE Q-Q3 - How well can NLP models screen research reports for citation errors",
+    "prose": "How well can an automated system screen research reports for citation errors?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The citation sentence beat the trained selector",
+    "label": "EVD E-F1 - Fine-tuned PubMedBERT identified citation contexts in PMC-OA biomedical research reports but scored slightly below the baseline that selected only the citation sentence (F1 score 0.93 vs. 0.94).",
+    "headline": "The citation sentence beat the trained selector",
+    "level": null,
+    "result": "(primary). For context selection, the citance rule scored 0.94 F1 versus 0.93 for fine-tuned PubMedBERT (Table 2, p. 5). Both had 0.90 recall, but the rule had higher precision: 1.00 versus 0.97 (Table 2, p. 5)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Prompting did not improve context selection",
+    "label": "EVD E-F2 - GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored below the baseline that selected only the citation sentence (F1 score 0.89 vs. 0.94).",
+    "headline": "Prompting did not improve context selection",
+    "level": null,
+    "result": "(primary). With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Section 4.2, p. 6). The citance-only rule scored higher at 0.94 F1 (Table 2, p. 5)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Longer queries retrieved slightly more evidence",
+    "label": "EVD E-F3 - BM25 with MonoT5 retrieved evidence in PMC-OA biomedical research reports, with full-context queries ahead of annotated context and citance alone (recall at 20 0.55 vs. 0.54 vs. 0.53; mean reciprocal rank 0.33 vs. 0.31 vs. 0.32).",
+    "headline": "Longer queries retrieved slightly more evidence",
+    "level": null,
+    "result": "(primary). At 20 results, BM25 with MonoT5 reached 0.55 recall with full context, versus 0.54 with annotated context and 0.53 with the citance (Table 3, p. 6). Mean reciprocal rank rewards placing the first relevant result higher; scores were 0.33, 0.31, and 0.32, respectively (Table 3, p. 6). The automatic check lacked the column headers; the supplied table text identifies them."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Retrieved evidence raised MultiVerS scores numerically",
+    "label": "EVD E-F4 - MultiVerS checked biomedical citations from a corpus of 3063; 20 retrieved sentences did not significantly beat title and abstract (F1 score 0.59 vs. 0.56; accurate 0.69 vs. 0.69; not accurate 0.43 vs. 0.38; irrelevant 0.42 vs. 0.20).",
+    "headline": "Retrieved evidence raised MultiVerS scores numerically",
+    "level": null,
+    "result": "(primary). Using the top 20 sentences, MultiVerS scored 0.59 micro-F1 and 0.52 macro-F1, versus 0.56 and 0.43 with title and abstract (Table 4, p. 6). F1 rose from 0.38 to 0.43 for not accurate and from 0.20 to 0.42 for irrelevant (Table 4, p. 6). F1 for accurate citations stayed at 0.69 (Table 4, p. 6). The difference from the baseline was not statistically significant."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Other evidence setups did not improve MultiVerS",
+    "label": "EVD E-F5 - MultiVerS checked biomedical citations against human labels with top 5, top 10 or top 20 plus training annotations (F1 score overall, accurate, not accurate, irrelevant 0.58, 0.69, 0.43, 0.37; 0.56, 0.67, 0.41, 0.36; 0.58, 0.69, 0.43, 0.38).",
+    "headline": "Other evidence setups did not improve MultiVerS",
+    "level": null,
+    "result": "(primary). With five sentences, MultiVerS scored 0.58 micro-F1 and 0.50 macro-F1, versus 0.56 and 0.48 with ten (Table 4, p. 6). Adding annotated evidence during training yielded 0.58 micro-F1 and 0.50 macro-F1, below 0.59 and 0.52 with the top 20 alone (Table 4, p. 6). For not accurate, these setups scored 0.43, 0.41, and 0.43, respectively, versus 0.43 with the top 20 alone (Table 4, p. 6)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4 scored higher overall but missed errors",
+    "label": "EVD E-F6 - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring higher overall than MultiVerS (F1 score 0.65 overall; 0.80 accurate; 0.09 not accurate; 0.48 irrelevant).",
+    "headline": "GPT-4 scored higher overall but missed errors",
+    "level": null,
+    "result": "(primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6). GPT-4 beat MultiVerS for accurate and irrelevant citations, scoring 0.80 versus 0.69 and 0.48 versus 0.42 F1, respectively (Table 4, p. 6). For not accurate, GPT-4 scored 0.09 F1 versus 0.43 for MultiVerS (Table 4, p. 6). The overall difference was statistically significant against both the title-and-abstract baseline and the best MultiVerS setup."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The smaller prompted model rarely detected errors",
+    "label": "EVD E-F7 - GPT-3.5-turbo-0613 used 4-shot prompting to check biomedical citations from a corpus of 3063 and did not differ significantly from MultiVerS (F1 score 0.57 overall; 0.73 accurate; 0.05 not accurate; 0.34 irrelevant).",
+    "headline": "The smaller prompted model rarely detected errors",
+    "level": null,
+    "result": "(primary). GPT-3.5-turbo scored 0.57 micro-F1 and 0.38 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6). Its not accurate F1 was 0.05 versus 0.43 for MultiVerS (Table 4, p. 6). The overall differences from MultiVerS were not statistically significant."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Human-selected evidence improved classification more than context",
+    "label": "EVD E-F8 - MultiVerS checked biomedical citations better with gold evidence than top-20 retrieval, and improved with added gold context (F1 score, overall 0.75 to 0.78; accurate 0.79 to 0.80; not accurate 0.52 to 0.57; irrelevant 0.93 to 0.96).",
+    "headline": "Human-selected evidence improved classification more than context",
+    "level": null,
+    "result": "(secondary). Human-selected evidence raised MultiVerS from 0.59 to 0.73 micro-F1 and from 0.52 to 0.75 macro-F1 compared with automatic retrieval (Table 4, p. 6). Adding human-selected citation context raised the scores further to 0.75 micro-F1 and 0.78 macro-F1 (Table 4, p. 6). Even with both human inputs, F1 was 0.57 for not accurate versus 0.96 for irrelevant (Table 4, p. 6)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Finding annotated evidence went with more correct predictions",
+    "label": "EVD E-F9 - MultiVerS checked biomedical citations more accurately when its top-20 retriever found at least one human-annotated evidence sentence than when it found none (accuracy 63% vs. 51%).",
+    "headline": "Finding annotated evidence went with more correct predictions",
+    "level": null,
+    "result": "(secondary). MultiVerS correctly classified 63% of citations when retrieval found at least one human-marked evidence sentence, versus 51% when it found none (Section 4.2, p. 7). The comparison groups came from the same pipeline, so the result does not establish a causal effect."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Annotators agreed more on context than accuracy",
+    "label": "EVD E-F10 - Human raters, the screening benchmark, agreed more on citation context than on evidence or accuracy for 30 biomedical research reports (Cohen's kappa context 0.96; evidence 0.20 to 0.37; accuracy 0.18 to 0.31 from phase one to two).",
+    "headline": "Annotators agreed more on context than accuracy",
+    "level": null,
+    "result": "(secondary). For citation context, average pairwise Cohen’s kappa, which measures agreement beyond chance, was 0.96 across the first two phases (Section 3.2, p. 5). From phase one to phase two, kappa rose from 0.20 to 0.37 for evidence selection and from 0.18 to 0.31 for accuracy labels (Section 3.2, p. 5)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Accurate citations outnumbered errors in the sample",
+    "label": "EVD E-F11 - Human raters, the screening benchmark, found fewer errors than accurate citations among 3063 biomedical citations in PubMed Central Open Access (1200 errors, 39.18% vs. 1863 accurate, 60.82%; 552 major, 18.02%; 648 minor, 21.16%).",
+    "headline": "Accurate citations outnumbered errors in the sample",
+    "level": null,
+    "result": "(secondary). Annotators judged 1,863 citations accurate, or 60.82%, versus 1,200 with errors, or 39.18% (Table 1, p. 5). Minor errors outnumbered major errors: 648 versus 552 (Table 1, p. 5)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Ambiguous citation style was the most common error",
+    "label": "EVD E-F12 - Human raters classified major and minor errors across 3063 PubMed Central Open Access biomedical citations (major 92 contradict, 243 not substantiate, 217 irrelevant; minor 38 misquote, 111 oversimplify, 82 indirect, 417 etiquette).",
+    "headline": "Ambiguous citation style was the most common error",
+    "level": null,
+    "result": "(tertiary). Among minor errors, annotators recorded 417 ambiguous-style cases, 111 oversimplifications, 82 indirect citations, and 38 misquotes (Table 1, p. 5). Among major errors, insufficient support was most common at 243, versus 217 irrelevant citations and 92 contradictions (Table 1, p. 5)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Annotators marked more evidence than context sentences",
+    "label": "EVD E-F13 - Raters counted more evidence than context sentences for 3063 citations to 100 biomedical research reports in PubMed Central Open Access (3791 vs. 3420; 1.24 vs. 1.12 per citation; medians per report 27 citations and 22 citing reports).",
+    "headline": "Annotators marked more evidence than context sentences",
+    "level": null,
+    "result": "(tertiary). Across 3,063 citations, annotators marked 3,791 evidence sentences versus 3,420 context sentences (Section 3.1, p. 5). The median reference article had 27 citation instances and 22 citing articles (Section 3.1, p. 5)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minor errors were more frequent than major errors",
+    "label": "EVD E-F14 - In citations to 100 biomedical research reports in PubMed Central Open Access, minor and major citation errors differed significantly in frequency per report (Student's t-test, p = 0.0085).",
+    "headline": "Minor errors were more frequent than major errors",
+    "level": null,
+    "result": "(tertiary). Minor errors accounted for 21.16% of citations, versus 18.02% for major errors (Table 1, p. 5). The difference in frequency per reference article was statistically significant by Student’s t-test, with p = 0.0085 (Section 3.1, p. 5)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Reviews had slightly fewer errors than original reports",
+    "label": "EVD E-F15 - Biomedical reviews in PubMed Central Open Access had a slightly lower citation error rate than original research reports, but not significantly so (mean error rate 0.37 vs. 0.4, p = 0.095; mean error types 0.52 vs. 0.54, both 0-4).",
+    "headline": "Reviews had slightly fewer errors than original reports",
+    "level": null,
+    "result": "(tertiary). The mean error rate for citations to reviews was 0.37 versus 0.4 for original research, a nonsignificant difference (p = 0.095; Section 3.1, p. 5). Reviews averaged 0.52 error types per reference article versus 0.54 for original research (Section 3.1, p. 5)."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Giving NLP models precisely selected citation context improves citation accuracy classification",
+    "label": "CLM C-C3 - Giving NLP models precisely selected citation context improves citation accuracy classification.",
+    "prose": "Giving NLP models precisely selected citation context improves citation accuracy classification."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Current NLP models are not accurate enough for routine citation screening",
+    "label": "CLM C-C4 - Current NLP models are not accurate enough for routine citation screening.",
+    "prose": "Current NLP models are not accurate enough for routine citation screening."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Limited agreement on the benchmark",
+    "label": "CVT V-V1 - Annotators without topic-specific expertise achieved only fair agreement on which sentences counted as evidence and whether citations were accurate.",
+    "quote": "\"Our annotation yielded fair inter-annotator agreement for evidence sentence annotation and citation accuracy classification.\" (p. 7)",
+    "headline": "Limited agreement on the benchmark",
+    "prose": "Annotators lacked topic-specific expertise and reached only fair agreement on evidence selection and citation accuracy."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Citation importance was not assessed",
+    "label": "CVT V-V2 - The study did not distinguish citations that mattered to the citing report from those included in passing.",
+    "quote": "\"We did not consider whether or not a citation is significant for the citing article\" (p. 7)",
+    "headline": "Citation importance was not assessed",
+    "prose": "The study did not separate citations central to the citing report from those mentioned in passing."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Some evidence sources were excluded",
+    "label": "CVT V-V3 - The study excluded citations whose relevant evidence appeared in tables, figures, or supplementary material.",
+    "quote": "\"We excluded cases in which the relevant evidence was in tables/figures or in Supplementary Material\" (p. 7)",
+    "headline": "Some evidence sources were excluded",
+    "prose": "The results do not cover citations that require checking a table, figure, or supplement."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The model labels were broad",
+    "label": "CVT V-V4 - The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors.",
+    "quote": "\"We focused on a three-way classification, whereas our annotation consists of fine-grained labels.\" (p. 7)",
+    "headline": "The model labels were broad",
+    "prose": "The evaluation did not test whether models could distinguish specific errors such as misquotes and contradictions."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The prompting comparison was narrow",
+    "label": "CVT V-V5 - GPT-3.5-turbo and GPT-4 were tested with only the top five retrieved sentences and slight variations on one hand-written prompt.",
+    "quote": "\"However, we only experimented with slight variations on a manual prompt\" (p. 7)",
+    "headline": "The prompting comparison was narrow",
+    "prose": "The prompted models received only the five highest-ranked evidence sentences (Section 3.3.3, p. 5)."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The retriever missed annotated evidence",
+    "label": "CVT V-V6 - The sentence retriever was not trained on the annotated evidence and missed nearly half of those sentences even when returning its top 20 results.",
+    "quote": "\"further improvements might be possible by training a dense retriever using the annotated evidence sentences.\" (p. 7)",
+    "headline": "The retriever missed annotated evidence",
+    "prose": "The retriever was not trained on the study’s evidence annotations and found only 0.53 of them at 20 results with citance queries (Table 3, p. 6)."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "sarolAssessingCitationIntegrity2024-src-table1-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     50.4,
+     576.0,
+     305.7,
+     757.2
+    ],
+    "caption": "Table 1. Distribution of citation accuracy labels.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     710,
+     504
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "sarolAssessingCitationIntegrity2024-src-table2-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     311.7,
+     688.1,
+     567.0,
+     750.4
+    ],
+    "caption": "Table 2. Model performance for citation context classification.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     710,
+     174
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "sarolAssessingCitationIntegrity2024-src-table3-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     45.0,
+     47.7,
+     300.3,
+     164.7
+    ],
+    "caption": "Table 3. Recall@k and MRR for evidence sentence retrieval using BM25 þ MonoT5 reranker.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     710,
+     326
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "sarolAssessingCitationIntegrity2024-src-table4-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     45.0,
+     169.3,
+     300.3,
+     529.3
+    ],
+    "caption": "Table 4. Citation accuracy classification with citance as context and various evidence sentence retrieval strategies.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     710,
+     1001
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-39",
+     "signal": "tripod-8b",
+     "quote": "We calculated average pairwise inter-annotator agreement using Cohen’s κ for citation context, evidence sentence, and ci"
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "sarolAssessingCitationIntegrity2024-src-table1-p5.png",
+    "found": true
+   },
+   {
+    "embed": "sarolAssessingCitationIntegrity2024-src-table2-p5.png",
+    "found": true
+   },
+   {
+    "embed": "sarolAssessingCitationIntegrity2024-src-table3-p6.png",
+    "found": true
+   },
+   {
+    "embed": "sarolAssessingCitationIntegrity2024-src-table4-p6.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 0.0,
+  "src_local": 3.9,
+  "src_paper": 3.9
+ }
+}

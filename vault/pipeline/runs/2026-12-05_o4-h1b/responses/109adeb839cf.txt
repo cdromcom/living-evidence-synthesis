@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "unsure",
+    "O": "unsure",
+    "T": "no"
+  },
+  "reason": "R misclassifies baseline PubMedBERT [A] as a reference standard rather than a comparator; D correctly gives 34 sentence-level items but the passage does not specify the CONSORT 2010 edition; O matches all five values but the table labels 0.71 as F without specifying micro-averaging; T gives two unsupported 2021 dates, although the April 1, 2024 posting date is stated."
+}

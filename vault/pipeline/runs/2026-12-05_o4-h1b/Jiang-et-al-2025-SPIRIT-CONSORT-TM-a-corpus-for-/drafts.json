@@ -1,0 +1,4599 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT checked sentences from PubMed Central trial protocols and results reports for SPIRIT and CONSORT items against expert labels (F1 score: 0.742 overall).",
+     "quote": "All-items Micro 0.756 [0.748-0.763] 0.729 [0.723-0.737] 0.742 [0.741-0.744]",
+     "page": "10"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT checked sentences from PubMed Central trial protocols for SPIRIT items against expert labels (F1 score: 0.748).",
+     "quote": "SPIRIT-only Micro 0.759 [0.748-0.769] 0.738 [0.733-0.746] 0.748 [0.745-0.751]",
+     "page": "10"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT checked sentences from PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score: 0.748 vs. 0.71).",
+     "quote": "Sentence-level performance on the CONSORT checklist is higher than performance reported in prior work34; micro-F1 (0.748 vs. 0.71) and macro-F1 (0.701 vs. 0.67).",
+     "page": "10"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT and a structured abstract rule checked whole trial protocols and results reports from PubMed Central for SPIRIT and CONSORT items against expert labels (F1 score: 0.865 overall).",
+     "quote": "All-items Micro 0.887 [0.880-0.892] 0.845 [0.842-0.847] 0.865 [0.862-0.867]",
+     "page": "10"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score: 0.894).",
+     "quote": "SPIRIT-only Micro 0.917 [0.910-0.923] 0.871 [0.864-0.876] 0.894 [0.890-0.898]",
+     "page": "10"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT and a structured abstract rule checked whole PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score: 0.921 vs. 0.90).",
+     "quote": "CONSORT-only Micro 0.924 [0.917-0.931] 0.918 [0.914-0.923] 0.921 [0.916-0.925]",
+     "page": "10"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Baseline PURE with PubMedBERT extracted checklist terms from all test sentences in PubMed Central trial protocols and results reports, scored against expert annotations (F1 score: 0.462 for exact matches; 0.553 allowing overlap).",
+     "quote": "Baseline (PURE) 0.572 [0.550-0.589] 0.390 [0.356-0.432] 0.462 [0.441-0.489] 0.692 [0.676-0.707] 0.463 [0.421-0.511] 0.553 [0.524-0.584]",
+     "page": "12"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PURE with PubMedBERT improved on baseline PURE at extracting expert-marked checklist terms across all test sentences in PubMed Central trial protocols and results reports (F1 score: 0.545 for exact matches; 0.663 allowing overlap).",
+     "quote": "Our model 0.554 [0.544-0.570] 0.537 [0.530-0.542] 0.545 [0.539-0.552] 0.683 [0.669-0.699] 0.644 [0.637-0.650] 0.663 [0.655-0.669]",
+     "page": "12"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Baseline PURE with PubMedBERT extracted checklist terms from PubMed Central trial protocols and results reports, scoring only sentences with expert-marked terms (F1 score: 0.505 for exact matches; 0.604 allowing overlap).",
+     "quote": "Baseline (PURE) 0.722 [0.697-0.745] 0.390 [0.356-0.432] 0.505 [0.479-0.540] 0.878 [0.861-0.892] 0.463 [0.421-0.511] 0.604 [0.569-0.643]",
+     "page": "13"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PURE with PubMedBERT improved on baseline PURE at extracting checklist terms in PubMed Central trial protocols and results reports when scored only on sentences with expert-marked terms (F1 score: 0.613 exact; 0.746 allowing overlap).",
+     "quote": "Our model 0.714 [0.699-0.728] 0.537 [0.531-0.542] 0.613 [0.604-0.622] 0.886 [0.881-0.889] 0.644 [0.637-0.650] 0.746 [0.741-0.750]",
+     "page": "13"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 162,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 122,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 186,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 189,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 149,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 239,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 221,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 242,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F4",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q2",
+     "reason": "The extraction names this question but does not provide its wording."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q4",
+     "reason": "The extraction names this question but does not provide its wording."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT checked sentences from PubMed Central trial protocols and results reports for SPIRIT and CONSORT items against expert labels (F1 score: 0.742 overall).",
+     "quote": "All-items Micro 0.756 [0.748-0.763] 0.729 [0.723-0.737] 0.742 [0.741-0.744]",
+     "page": "10"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT checked sentences from PubMed Central trial protocols for SPIRIT items against expert labels (F1 score: 0.748).",
+     "quote": "SPIRIT-only Micro 0.759 [0.748-0.769] 0.738 [0.733-0.746] 0.748 [0.745-0.751]",
+     "page": "10"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT checked sentences from PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score: 0.748 vs. 0.71).",
+     "quote": "Sentence-level performance on the CONSORT checklist is higher than performance reported in prior work34; micro-F1 (0.748 vs. 0.71) and macro-F1 (0.701 vs. 0.67).",
+     "page": "10"
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "type": "EVD",
+     "source_id": "F4",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT and a structured abstract rule checked whole trial protocols and results reports from PubMed Central for SPIRIT and CONSORT items against expert labels (F1 score: 0.865 overall).",
+     "quote": "All-items Micro 0.887 [0.880-0.892] 0.845 [0.842-0.847] 0.865 [0.862-0.867]",
+     "page": "10"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score: 0.894).",
+     "quote": "SPIRIT-only Micro 0.917 [0.910-0.923] 0.871 [0.864-0.876] 0.894 [0.890-0.898]",
+     "page": "10"
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "PubMedBERT and a structured abstract rule checked whole PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score: 0.921 vs. 0.90).",
+     "quote": "CONSORT-only Micro 0.924 [0.917-0.931] 0.918 [0.914-0.923] 0.921 [0.916-0.925]",
+     "page": "10"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Baseline PURE with PubMedBERT extracted checklist terms from all test sentences in PubMed Central trial protocols and results reports, scored against expert annotations (F1 score: 0.462 for exact matches; 0.553 allowing overlap).",
+     "quote": "Baseline (PURE) 0.572 [0.550-0.589] 0.390 [0.356-0.432] 0.462 [0.441-0.489] 0.692 [0.676-0.707] 0.463 [0.421-0.511] 0.553 [0.524-0.584]",
+     "page": "12"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PURE with PubMedBERT improved on baseline PURE at extracting expert-marked checklist terms across all test sentences in PubMed Central trial protocols and results reports (F1 score: 0.545 for exact matches; 0.663 allowing overlap).",
+     "quote": "Our model 0.554 [0.544-0.570] 0.537 [0.530-0.542] 0.545 [0.539-0.552] 0.683 [0.669-0.699] 0.644 [0.637-0.650] 0.663 [0.655-0.669]",
+     "page": "12"
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Baseline PURE with PubMedBERT extracted checklist terms from PubMed Central trial protocols and results reports, scoring only sentences with expert-marked terms (F1 score: 0.505 for exact matches; 0.604 allowing overlap).",
+     "quote": "Baseline (PURE) 0.722 [0.697-0.745] 0.390 [0.356-0.432] 0.505 [0.479-0.540] 0.878 [0.861-0.892] 0.463 [0.421-0.511] 0.604 [0.569-0.643]",
+     "page": "13"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Bespoke PURE with PubMedBERT improved on baseline PURE at extracting checklist terms in PubMed Central trial protocols and results reports when scored only on sentences with expert-marked terms (F1 score: 0.613 exact; 0.746 allowing overlap).",
+     "quote": "Our model 0.714 [0.699-0.728] 0.537 [0.531-0.542] 0.613 [0.604-0.622] 0.886 [0.881-0.889] 0.644 [0.637-0.650] 0.746 [0.741-0.750]",
+     "page": "13"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 162,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F2": {
+     "chars": 122,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 186,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F4": {
+     "chars": 189,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F5": {
+     "chars": 149,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SPIRIT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F6": {
+     "chars": 208,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 239,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 221,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F10": {
+     "chars": 242,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [
+      "PURE"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F4": "Expert agreement provides context for evaluating article-level predictions against human labels.",
+     "E-F5": "Expert agreement provides context for evaluating article-level predictions against human labels.",
+     "E-F6": "Expert agreement provides context for evaluating article-level predictions against human labels."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "statement": "Human experts who supplied article-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central agreed more at each annotation stage (Krippendorff's alpha with binary distance: 0.682, 0.756, 0.773).",
+    "quote": "Article-level Krippendorff’s α (binary distance) 0.682 0.756 0.773",
+    "page": "9"
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model.",
+     "E-F2": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model.",
+     "E-F3": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "statement": "Human experts who supplied sentence-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central agreed more at each annotation stage (Krippendorff's alpha with MASI distance: 0.566, 0.619, 0.662).",
+    "quote": "Sentence-level Krippendorff’s α (MASI distance) 0.566 0.619 0.662",
+    "page": "9"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F7": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+     "E-F8": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+     "E-F9": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+     "E-F10": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Experts who supplied reference spans in 60 PubMed Central trial publications agreed more at each stage and more on overlapping than exact matches (F1 scores, exact vs. overlap: 0.300 vs. 0.500; 0.548 vs. 0.741; 0.599 vs. 0.760).",
+    "quote": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760",
+    "page": "9"
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+     "E-F2": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+     "E-F3": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+     "E-F4": "Article-level predictions used the sentence classifier that struggled with rare and similar labels.",
+     "E-F5": "Article-level predictions used the sentence classifier that struggled with rare and similar labels.",
+     "E-F6": "Article-level predictions used the sentence classifier that struggled with rare and similar labels."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "statement": "PubMedBERT, tested against expert sentence labels in the PubMed Central trial corpus, struggled with rare items such as post-trial care and often confused participant eligibility with center or interventionist eligibility.",
+    "quote": "Analyzing the model predictions, we observe that the model does not perform well on infrequently reported items (e.g., 30_Post_trial_care), consistent with our prior work14,34, and often confuses labels that are similar (e.g., 10a_Participants_inclusion and 10b_Center_interventionist_inclusion).",
+    "page": "10"
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F7": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+     "E-F8": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+     "E-F9": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+     "E-F10": "The item-level analysis shows which kinds of spans the overall extraction scores can hide."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Baseline and enhanced PURE, tested against expert spans in PubMed Central trial reports, did well on standard terms such as registry numbers but scored lower on some long or easily confused terms, with large exact vs. overlap gaps for long spans.",
+    "quote": "Items such as 1a_Title_Randomized, 1g_Title_Acronym, 3a_Registry_Number, and 17c_Masking_Type perform well in both strict and lenient evaluations due to their more standardized mentions, which share similar linguistic and contextual patterns.",
+    "page": "12"
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F7": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+     "E-F8": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+     "E-F9": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+     "E-F10": "The exclusions and length cap show which expert annotations the extraction score could represent."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "In the PubMed Central trial corpus, PURE training and testing left out disjoint expert spans, and the candidate length cap covered most term annotations (128 disjoint annotations, 3%; about 95% covered by a 10-token cap).",
+    "quote": "We fixed maximum span length L to 10 tokens, as this covered about 95% of the term annotations.",
+    "page": "11"
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The authors excluded PubMed Central trial records without a ClinicalTrials.gov identifier, sampled 500 articles per year, and screened until they found 100 eligible parallel-group trial protocol and main results pairs.",
+    "quote": "We then randomly selected 500 articles from each year, yielding 6000 citations.",
+    "page": "3"
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Experts labeled checklist items as present or absent in 200 PubMed Central trial publications and found a smaller share of the SPIRIT items in protocols than of the CONSORT items in results reports (61.8% vs. 75.6% of items assessed).",
+    "quote": "On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers.",
+    "page": "8"
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "In the PubMed Central trial corpus, reports included items such as eligibility and registry numbers far more often than consent provisions, code sharing, or consent materials (more than 97% vs. fewer than 4% of relevant reports).",
+    "quote": "The least frequently reported items were related to consent provisions (26b_Consent_Provisions), code sharing (31e_Sharing_Code), and consent materials (32_Informed_Consent_Materials) reported in fewer than 4% of relevant articles.",
+    "page": "8"
+   },
+   "E-F20": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Experts assigned SPIRIT and CONSORT labels to more than half the sentences in the PubMed Central trial corpus (26,613 of 52,294 sentences; 58.5% after excluding section headers; 30,960 annotations).",
+    "quote": "26,613 sentences (58.5%, excluding section headers) were annotated with checklist items. Each annotated sentence was annotated with an average of 1.16 items.",
+    "page": "8"
+   },
+   "E-F21": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Experts marked 4,231 term spans across 22 checklist items in the PubMed Central trial corpus, finding registry numbers in more than 90% of reports but trial framework and center terms in fewer than 10% of titles.",
+    "quote": "Annotations 4,231 21.16 (7.37) 20.50 (10.00)",
+    "page": "7"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can experts annotate clinical trial reports for reporting checklist items?",
+    "original_wording": "In this study, we report a corpus of 200 RCT publications, named SPIRIT-CONSORT-TM, annotated for transparency."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can language models tell which reporting checklist items a research report includes?",
+    "original_wording": "We also trained natural language processing (NLP) models that automatically identify these items in publications."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How much detail can expert annotations capture about what clinical trial reports include?",
+    "original_wording": "In this work, we aim to address some of these limitations by expert annotation of a larger corpus that not only focuses on results publications but also protocols of clinical trials and includes a larger and more granular set of checklist items than considered before."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can language models identify reporting checklist items at different levels of detail?",
+    "original_wording": "We trained and validated strong baseline models based on state-of-the-art neural network architectures for article, sentence, and term level recognition of RCT characteristics."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "Q-Q1": "The claim describes what experts can capture when they annotate trial reporting.",
+     "Q-Q3": "The claim answers how finely experts can annotate checklist items in trial publications.",
+     "E-F18": "The article labels show that experts can document checklist item presence across paired trial publications.",
+     "E-F20": "The sentence annotations show that experts can locate checklist items within trial publications.",
+     "E-F21": "The term annotations show that experts can mark the specific words that express checklist items."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "Expert annotations can capture trial reporting checklist items at several levels of detail.",
+    "quote": "We curated an expert-annotated corpus of 200 publications (100 trials) and more than 26K sentences with 83 checklist items related to SPIRIT and CONSORT reporting guidelines, making SPIRIT-CONSORT-TM the largest and most fine-grained publicly available corpus of its kind.",
+    "supports": [
+     "E-F18",
+     "E-F20",
+     "E-F21"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "link_reasons": {
+     "Q-Q2": "The claim summarizes how well baseline models detect whether reports include checklist items.",
+     "Q-Q4": "The claim summarizes benchmark performance across levels of detail.",
+     "E-F1": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+     "E-F2": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+     "E-F3": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+     "E-F4": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+     "E-F5": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+     "E-F6": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+     "E-F7": "The term extraction result shows how well the baseline finds specific mentions of checklist items.",
+     "E-F8": "The term extraction result shows how well the baseline finds specific mentions of checklist items.",
+     "E-F9": "The term extraction result shows how well a tested model finds specific mentions of checklist items.",
+     "E-F10": "The term extraction result shows how well a tested model finds specific mentions of checklist items."
+    },
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "statement": "Baseline language models identify trial reporting checklist items reasonably well, but still make errors.",
+    "quote": "Our baseline models show reasonable performance, although there is room for improvement.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "C-C3a": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q2": "The claim interprets accuracy for detecting checklist item presence in whole reports.",
+     "Q-Q4": "The claim characterizes performance at the whole-report level.",
+     "E-F4": "The article-level benchmark result informs whether checklist detection may be useful in practice.",
+     "E-F5": "The article-level benchmark result informs whether checklist detection may be useful in practice.",
+     "E-F6": "The article-level benchmark result informs whether checklist detection may be useful in practice."
+    },
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "statement": "Language models may be useful for detecting reporting checklist items in whole trial publications.",
+    "quote": "While the performance, especially at the article level, seems reasonable for practical use",
+    "supports": [
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ]
+   },
+   "C-C3b": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q4": "The claim identifies sentence-level recognition as an area that still needs improvement.",
+     "E-F1": "The sentence-level result shows how well the model locates checklist items against expert labels.",
+     "E-F2": "The sentence-level result shows how well the model locates checklist items against expert labels.",
+     "E-F3": "The sentence-level result shows how well the model locates checklist items against expert labels."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Language models still need improvement in finding the sentences that report trial checklist items.",
+    "quote": "there is room for improving the model for the sentence-level predictions.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ]
+   },
+   "C-C4a": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q4": "The claim identifies exact text boundaries as a difficulty in term-level checklist recognition.",
+     "E-F7": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F8": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F9": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F10": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F15": "Longer terms showed larger gaps between exact and overlapping matches."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Term extraction models struggle to find the exact boundaries of text that reports checklist items.",
+    "quote": "",
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F15"
+    ]
+   },
+   "C-C4b": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q4": "The claim identifies document context as a way to improve term-level recognition.",
+     "E-F7": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+     "E-F8": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+     "E-F9": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+     "E-F10": "The extraction benchmark provides a comparison for testing the benefit of section context."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Section headings and sentence positions help models extract checklist terms from trial publications.",
+    "quote": "",
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "C-C4c": {
+    "id": "C-C4c",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q4": "The claim describes a possible way to improve term-level checklist recognition.",
+     "E-F7": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+     "E-F8": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+     "E-F9": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+     "E-F10": "Evaluation on all or only positive sentences informs whether screening sentences first might help."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Screening sentences for checklist items before extracting terms may improve term extraction.",
+    "quote": "Precision increases significantly in positive sentence only evaluation compared to all sentences evaluation, indicating that sentence-level classification before applying the term extraction model would improve performance.",
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "PubMed Central trial publications may not represent all randomized trial publications.",
+    "quote": "All included publications were available in PubMed Central, which may not be representative of all RCT publications, although we aimed to include RCT publications on a broad range of topics.",
+    "link_reasons": {
+     "E-F1": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F2": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F3": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F4": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F5": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F6": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F7": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F8": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F9": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F10": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F18": "The article-level reporting rates may not represent trial publications outside PubMed Central.",
+     "E-F19": "The most and least common checklist items may differ outside PubMed Central.",
+     "E-F20": "The pattern of sentence annotations may not represent trial publications outside PubMed Central.",
+     "E-F21": "The pattern of term annotations may not represent trial publications outside PubMed Central."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.",
+    "quote": "Some checklist items are reported infrequently and thus not well-represented in the corpus; NLP models can be expected to underperform on such labels.",
+    "link_reasons": {
+     "E-F1": "The sentence-level score may hide weak performance on labels with few examples.",
+     "E-F2": "The sentence-level score may hide weak performance on labels with few examples.",
+     "E-F3": "The sentence-level score may hide weak performance on labels with few examples.",
+     "E-F4": "The article-level score may hide weak performance on labels with few examples.",
+     "E-F5": "The article-level score may hide weak performance on labels with few examples.",
+     "E-F6": "The article-level score may hide weak performance on labels with few examples.",
+     "E-F14": "The shortage of examples helps explain why the classifier struggled with rarely reported items."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F14"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.",
+    "quote": "While the corpus is appropriate for identifying text related to SPIRIT or CONSORT items, we did not annotate whether each item was reported as recommended in the guidelines.",
+    "link_reasons": {
+     "E-F1": "Finding a relevant sentence does not show that it reports the item adequately.",
+     "E-F2": "Finding a relevant sentence does not show that it reports the item adequately.",
+     "E-F3": "Finding a relevant sentence does not show that it reports the item adequately.",
+     "E-F4": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+     "E-F5": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+     "E-F6": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+     "E-F7": "Extracting a text span does not establish that the checklist item was reported adequately.",
+     "E-F8": "Extracting a text span does not establish that the checklist item was reported adequately.",
+     "E-F9": "Extracting a text span does not establish that the checklist item was reported adequately.",
+     "E-F10": "Extracting a text span does not establish that the checklist item was reported adequately."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.",
+    "quote": "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly; future work might consider other types of trials for which SPIRIT and CONSORT extensions are available.",
+    "link_reasons": {
+     "E-F1": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F2": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F3": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F4": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F5": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F6": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F7": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F8": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F9": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F10": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F18": "The reporting rates describe parallel-group effectiveness trials, not trial designs outside that scope."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The authors tested the models only on their own curated test set, without external validation.",
+    "quote": "Finally, the NLP models were only evaluated on our curated test set, and further external validation is needed to assess their generalizability.",
+    "link_reasons": {
+     "E-F1": "The sentence-level result has not been checked on an external test set.",
+     "E-F2": "The sentence-level result has not been checked on an external test set.",
+     "E-F3": "The sentence-level result has not been checked on an external test set.",
+     "E-F4": "The article-level result has not been checked on an external test set.",
+     "E-F5": "The article-level result has not been checked on an external test set.",
+     "E-F6": "The article-level result has not been checked on an external test set.",
+     "E-F7": "The term extraction result has not been checked on an external test set.",
+     "E-F8": "The term extraction result has not been checked on an external test set.",
+     "E-F9": "The term extraction result has not been checked on an external test set.",
+     "E-F10": "The term extraction result has not been checked on an external test set."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The term extraction benchmark excluded annotations whose words did not form a continuous span.",
+    "quote": "We excluded term mentions with disjoint spans from training and evaluation, as they are incompatible with a span prediction formulation for NER.",
+    "link_reasons": {
+     "E-F7": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F8": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F9": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F10": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F16": "The disjoint spans counted in the corpus were outside the scope of model training and evaluation."
+    },
+    "applies_to": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F16"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "After the initial double annotation, only one expert labeled each remaining protocol and results pair.",
+    "quote": "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator.",
+    "link_reasons": {
+     "E-F1": "Some reference sentence labels came from a single expert without a duplicate check.",
+     "E-F2": "Some reference sentence labels came from a single expert without a duplicate check.",
+     "E-F3": "Some reference sentence labels came from a single expert without a duplicate check.",
+     "E-F4": "Some reference article labels came from a single expert without a duplicate check.",
+     "E-F5": "Some reference article labels came from a single expert without a duplicate check.",
+     "E-F6": "Some reference article labels came from a single expert without a duplicate check.",
+     "E-F7": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F8": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F9": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F10": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F18": "The article-level totals include labels that a second expert did not check.",
+     "E-F19": "The reported item frequencies include labels that a second expert did not check.",
+     "E-F20": "The sentence-level totals include labels that a second expert did not check.",
+     "E-F21": "The term-level totals include spans that a second expert did not check."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21"
+    ]
+   },
+   "V-V8": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The annotations omitted some broad, subjective, or rarely reported guideline items.",
+    "quote": "SPIRIT: 2b (Information from the World Health Organization Trial Registration Data Set) and 3 (Protocol version) are almost never reported in published protocols. 6a and 6b (Background and rationale) are broad and subjective, so we did not believe they could be assessed reliably.",
+    "link_reasons": {
+     "E-F1": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F2": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F3": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F4": "The article benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F5": "The article benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F6": "The article benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F18": "The reporting rates refer to items the authors annotated, not to the full guidelines."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F18"
+    ]
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C1",
+    "link": "E-F11",
+    "reason": "Article-level agreement measures consistency, not the level of detail captured."
+   },
+   {
+    "node": "C-C1",
+    "link": "E-F12",
+    "reason": "Sentence-level agreement measures consistency, not the level of detail captured."
+   },
+   {
+    "node": "C-C1",
+    "link": "E-F13",
+    "reason": "Term-level agreement measures consistency, not the level of detail captured."
+   },
+   {
+    "node": "C-C3b",
+    "link": "Q-Q2",
+    "reason": "Locating a sentence is not the same task as judging whether a whole report includes an item."
+   },
+   {
+    "node": "C-C4a",
+    "link": "Q-Q2",
+    "reason": "Exact span boundaries are not needed to tell whether a report includes an item."
+   },
+   {
+    "node": "C-C4b",
+    "link": "Q-Q2",
+    "reason": "The benefit of section context was reported for term extraction, not for report-level detection."
+   },
+   {
+    "node": "C-C4c",
+    "link": "Q-Q2",
+    "reason": "The proposed screening step targets term extraction rather than report-level detection."
+   }
+  ],
+  "writing_rules": {
+   "E-F11": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F12": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "MASI",
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 228,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 222,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 246,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 221,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 218,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F19": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F20": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F21": {
+    "chars": 212,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 83,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 99,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 100,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 105,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "C-C3a": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3b": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4a": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": false,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "C-C4b": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": false,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "C-C4c": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 86,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 114,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 121,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 127,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V8": {
+    "chars": 83,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "PubMedBERT checked sentences from PubMed Central trial protocols and results reports for SPIRIT and CONSORT items against expert labels (F1 score: 0.742 overall).",
+    "quote": "All-items Micro 0.756 [0.748-0.763] 0.729 [0.723-0.737] 0.742 [0.741-0.744]",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 162,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.861,
+     "numbers_in_source": 0.885
+    },
+    "score": 0.861,
+    "spread": 0.2
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Model: PubMedBERT",
+      "verdict": "supported",
+      "words": "PubMedBERT multi-label sentence classifier"
+     },
+     {
+      "detail": "Data and task: sentences from PubMed Central trial protocols and results reports checked for SPIRIT and CONSORT items against expert labels",
+      "verdict": "supported",
+      "words": "SPIRIT-CONSORT-TM test set of 20 paired parallel-group RCT protocols and results publications (40 articles) from PubMed Central; Expert-annotated ground-truth sentence-level checklist labels"
+     },
+     {
+      "detail": "Metric: F1 score 0.742 overall",
+      "verdict": "partly",
+      "words": "All-items Micro 0.756 [0.748-0.763] 0.729 [0.723-0.737] 0.742 [0.741-0.744]"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.742 is micro-averaged F1 (macro-averaged F1 was 0.645)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "PubMedBERT checked sentences from PubMed Central trial protocols for SPIRIT items against expert labels (F1 score: 0.748).",
+    "quote": "SPIRIT-only Micro 0.759 [0.748-0.769] 0.738 [0.733-0.746] 0.748 [0.745-0.751]",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 122,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.924,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.924,
+    "spread": 0.105
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "Model: PubMedBERT",
+      "verdict": "supported",
+      "words": "PubMedBERT multi-label sentence classifier"
+     },
+     {
+      "detail": "Data and task: sentences from PubMed Central trial protocols checked for SPIRIT items against expert labels",
+      "verdict": "supported",
+      "words": "20 test-set parallel-group RCT protocol publications from PubMed Central; Expert-annotated ground-truth sentence-level SPIRIT checklist labels"
+     },
+     {
+      "detail": "Metric: F1 score 0.748",
+      "verdict": "partly",
+      "words": "SPIRIT-only Micro 0.759 [0.748-0.769] 0.738 [0.733-0.746] 0.748 [0.745-0.751]"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.748 is micro-averaged F1 (macro-averaged F1 was 0.668)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "PubMedBERT checked sentences from PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score: 0.748 vs. 0.71).",
+    "quote": "Sentence-level performance on the CONSORT checklist is higher than performance reported in prior work34; micro-F1 (0.748 vs. 0.71) and macro-F1 (0.701 vs. 0.67).",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 186,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.918,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.918,
+    "spread": 0.105
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Model: PubMedBERT",
+      "verdict": "supported",
+      "words": "PubMedBERT multi-label sentence classifier"
+     },
+     {
+      "detail": "Data and task: sentences from PubMed Central trial results reports checked for CONSORT items against expert labels",
+      "verdict": "supported",
+      "words": "20 test-set parallel-group RCT results publications from PubMed Central; Expert-annotated sentence-level CONSORT labels"
+     },
+     {
+      "detail": "Comparator and direction: scored above the prior CONSORT-TM benchmark",
+      "verdict": "supported",
+      "words": "Sentence-level performance on the CONSORT checklist is higher than performance reported in prior work34"
+     },
+     {
+      "detail": "Metric: F1 score 0.748 vs. 0.71",
+      "verdict": "partly",
+      "words": "micro-F1 (0.748 vs. 0.71) and macro-F1 (0.701 vs. 0.67)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.748 vs. 0.71 is micro-averaged F1 (macro-averaged F1 was 0.701 vs. 0.67)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "PubMedBERT and a structured abstract rule checked whole trial protocols and results reports from PubMed Central for SPIRIT and CONSORT items against expert labels (F1 score: 0.865 overall).",
+    "quote": "All-items Micro 0.887 [0.880-0.892] 0.845 [0.842-0.847] 0.865 [0.862-0.867]",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 189,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.835,
+     "numbers_in_source": 0.847
+    },
+    "score": 0.835,
+    "spread": 0.22
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Model: PubMedBERT and a structured abstract rule",
+      "verdict": "supported",
+      "words": "PubMedBERT sentence classifier aggregated to article level ... plus rule-based detector for 2_Abstract_structured"
+     },
+     {
+      "detail": "Data and task: whole trial protocols and results reports from PubMed Central checked for SPIRIT and CONSORT items against expert labels",
+      "verdict": "supported",
+      "words": "SPIRIT-CONSORT-TM test set of 20 paired parallel-group RCT protocols and results publications (40 articles) from PubMed Central; Expert-annotated ground-truth article-level checklist labels"
+     },
+     {
+      "detail": "Metric: F1 score 0.865 overall",
+      "verdict": "partly",
+      "words": "All-items Micro 0.887 [0.880-0.892] 0.845 [0.842-0.847] 0.865 [0.862-0.867]"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.865 is micro-averaged F1 (macro-averaged F1 was 0.761)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score: 0.894).",
+    "quote": "SPIRIT-only Micro 0.917 [0.910-0.923] 0.871 [0.864-0.876] 0.894 [0.890-0.898]",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 149,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.885,
+     "numbers_in_source": 0.916
+    },
+    "score": 0.885,
+    "spread": 0.089
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "Model: PubMedBERT and a structured abstract rule",
+      "verdict": "supported",
+      "words": "PubMedBERT sentence classifier aggregated to article level plus rule-based structured abstract detector"
+     },
+     {
+      "detail": "Data and task: whole trial protocols from PubMed Central checked for SPIRIT items against expert labels",
+      "verdict": "supported",
+      "words": "20 test-set parallel-group RCT protocol publications from PubMed Central; Expert-annotated ground-truth article-level SPIRIT checklist labels"
+     },
+     {
+      "detail": "Metric: F1 score 0.894",
+      "verdict": "partly",
+      "words": "SPIRIT-only Micro 0.917 [0.910-0.923] 0.871 [0.864-0.876] 0.894 [0.890-0.898]"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.894 is micro-averaged F1 (macro-averaged F1 was 0.810)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "PubMedBERT and a structured abstract rule checked whole PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score: 0.921 vs. 0.90).",
+    "quote": "CONSORT-only Micro 0.924 [0.917-0.931] 0.918 [0.914-0.923] 0.921 [0.916-0.925]",
+    "page": "10",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.871,
+     "numbers_in_source": 0.926
+    },
+    "score": 0.871,
+    "spread": 0.164
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "Model: PubMedBERT and a structured abstract rule",
+      "verdict": "supported",
+      "words": "PubMedBERT sentence classifier aggregated to article level plus rule-based structured abstract detector"
+     },
+     {
+      "detail": "Data and task: whole PubMed Central trial results reports checked for CONSORT items against expert labels",
+      "verdict": "supported",
+      "words": "20 test-set parallel-group RCT results publications from PubMed Central; Expert-annotated article-level CONSORT labels"
+     },
+     {
+      "detail": "Comparator and direction: scored above the prior CONSORT-TM benchmark",
+      "verdict": "supported",
+      "words": "For CONSORT, article-level performance is also higher compared to that reported in prior work (0.90 micro-F1 and 0.84 macro-F1)34."
+     },
+     {
+      "detail": "Metric: F1 score 0.921 vs. 0.90",
+      "verdict": "partly",
+      "words": "CONSORT-only Micro 0.924 [0.917-0.931] 0.918 [0.914-0.923] 0.921 [0.916-0.925]; (0.90 micro-F1 and 0.84 macro-F1)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that 0.921 vs. 0.90 is micro-averaged F1 (macro-averaged F1 was 0.858 vs. 0.84)."
+   },
+   "status": "content verified by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Baseline PURE with PubMedBERT extracted checklist terms from all test sentences in PubMed Central trial protocols and results reports, scored against expert annotations (F1 score: 0.462 for exact matches; 0.553 allowing overlap).",
+    "quote": "Baseline (PURE) 0.572 [0.550-0.589] 0.390 [0.356-0.432] 0.462 [0.441-0.489] 0.692 [0.676-0.707] 0.463 [0.421-0.511] 0.553 [0.524-0.584]",
+    "page": "12",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.877,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.877,
+    "spread": 0.115
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "Model: Baseline PURE with PubMedBERT",
+      "verdict": "supported",
+      "words": "Baseline PURE span-prediction NER model with PubMedBERT token encoder"
+     },
+     {
+      "detail": "Data and task: extracted checklist terms from all test sentences in PubMed Central trial protocols and results reports, scored against expert annotations",
+      "verdict": "supported",
+      "words": "All sentences from 20 test-set RCT protocol-results pairs (40 articles) in SPIRIT-CONSORT-TM; Expert-annotated ground-truth term-level spans"
+     },
+     {
+      "detail": "Metric: F1 score 0.462 for exact matches; 0.553 allowing overlap",
+      "verdict": "supported",
+      "words": "Baseline (PURE) 0.572 [0.550-0.589] 0.390 [0.356-0.432] 0.462 [0.441-0.489] 0.692 [0.676-0.707] 0.463 [0.421-0.511] 0.553 [0.524-0.584]"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Bespoke PURE with PubMedBERT improved on baseline PURE at extracting expert-marked checklist terms across all test sentences in PubMed Central trial protocols and results reports (F1 score: 0.545 for exact matches; 0.663 allowing overlap).",
+    "quote": "Our model 0.554 [0.544-0.570] 0.537 [0.530-0.542] 0.545 [0.539-0.552] 0.683 [0.669-0.699] 0.644 [0.637-0.650] 0.663 [0.655-0.669]",
+    "page": "12",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 239,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.701,
+     "numbers_in_source": 0.948
+    },
+    "score": 0.701,
+    "spread": 0.341
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Model: Bespoke PURE with PubMedBERT",
+      "verdict": "supported",
+      "words": "Enhanced PURE span-prediction NER model with PubMedBERT encoder, prepended top-level section header, and relative sentence position embedding"
+     },
+     {
+      "detail": "Comparator and direction: improved on baseline PURE",
+      "verdict": "supported",
+      "words": "Improves over baseline PURE by 8.3 percentage points (strict F1) and 11.0 percentage points (lenient F1)"
+     },
+     {
+      "detail": "Data and task: extracting expert-marked checklist terms across all test sentences in PubMed Central trial protocols and results reports",
+      "verdict": "supported",
+      "words": "All sentences from 20 test-set RCT protocol-results pairs (40 articles) in SPIRIT-CONSORT-TM; Expert-annotated ground-truth term-level spans"
+     },
+     {
+      "detail": "Metric: F1 score 0.545 for exact matches; 0.663 allowing overlap",
+      "verdict": "supported",
+      "words": "Our model 0.554 [0.544-0.570] 0.537 [0.530-0.542] 0.545 [0.539-0.552] 0.683 [0.669-0.699] 0.644 [0.637-0.650] 0.663 [0.655-0.669]"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Baseline PURE with PubMedBERT extracted checklist terms from PubMed Central trial protocols and results reports, scoring only sentences with expert-marked terms (F1 score: 0.505 for exact matches; 0.604 allowing overlap).",
+    "quote": "Baseline (PURE) 0.722 [0.697-0.745] 0.390 [0.356-0.432] 0.505 [0.479-0.540] 0.878 [0.861-0.892] 0.463 [0.421-0.511] 0.604 [0.569-0.643]",
+    "page": "13",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 221,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.867,
+     "numbers_in_source": 0.926
+    },
+    "score": 0.867,
+    "spread": 0.113
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "Model: Baseline PURE with PubMedBERT",
+      "verdict": "supported",
+      "words": "Baseline PURE span-prediction NER model with PubMedBERT token encoder"
+     },
+     {
+      "detail": "Data and task: PubMed Central trial protocols and results reports, scoring only sentences with expert-marked terms",
+      "verdict": "supported",
+      "words": "With samples from sentences including term annotations only"
+     },
+     {
+      "detail": "Metric: F1 score 0.505 for exact matches; 0.604 allowing overlap",
+      "verdict": "supported",
+      "words": "Baseline (PURE) 0.722 [0.697-0.745] 0.390 [0.356-0.432] 0.505 [0.479-0.540] 0.878 [0.861-0.892] 0.463 [0.421-0.511] 0.604 [0.569-0.643]"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Bespoke PURE with PubMedBERT improved on baseline PURE at extracting checklist terms in PubMed Central trial protocols and results reports when scored only on sentences with expert-marked terms (F1 score: 0.613 exact; 0.746 allowing overlap).",
+    "quote": "Our model 0.714 [0.699-0.728] 0.537 [0.531-0.542] 0.613 [0.604-0.622] 0.886 [0.881-0.889] 0.644 [0.637-0.650] 0.746 [0.741-0.750]",
+    "page": "13",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 242,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.758,
+     "numbers_in_source": 0.95
+    },
+    "score": 0.758,
+    "spread": 0.207
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "Model: Bespoke PURE with PubMedBERT",
+      "verdict": "supported",
+      "words": "Enhanced PURE span-prediction NER model with PubMedBERT encoder"
+     },
+     {
+      "detail": "Comparator and direction: improved on baseline PURE",
+      "verdict": "supported",
+      "words": "Our model 0.714 ... 0.613 ... 0.746 (vs. Baseline PURE 0.505 strict F1 and 0.604 lenient F1)"
+     },
+     {
+      "detail": "Data and task: PubMed Central trial protocols and results reports scored only on sentences with expert-marked terms",
+      "verdict": "supported",
+      "words": "With samples from sentences including term annotations only"
+     },
+     {
+      "detail": "Metric: F1 score 0.613 exact; 0.746 allowing overlap",
+      "verdict": "supported",
+      "words": "Our model 0.714 [0.699-0.728] 0.537 [0.531-0.542] 0.613 [0.604-0.622] 0.886 [0.881-0.889] 0.644 [0.637-0.650] 0.746 [0.741-0.750]"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F4": "Expert agreement provides context for evaluating article-level predictions against human labels.",
+     "E-F5": "Expert agreement provides context for evaluating article-level predictions against human labels.",
+     "E-F6": "Expert agreement provides context for evaluating article-level predictions against human labels."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "statement": "Human experts who supplied article-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central agreed more at each annotation stage (Krippendorff's alpha with binary distance: 0.682, 0.756, 0.773).",
+    "quote": "Article-level Krippendorff’s α (binary distance) 0.682 0.756 0.773",
+    "page": "9",
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1",
+     "stance": "supports",
+     "why": "Rising expert agreement on article labels shows reliable annotation"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 225,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.839,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.839,
+    "spread": 0.114
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "Annotators and data: Human experts who supplied article-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central",
+      "verdict": "supported",
+      "words": "30 trials (60 publications) are included in IAA calculation; Duplicate human expert annotations"
+     },
+     {
+      "detail": "Direction: agreed more at each annotation stage",
+      "verdict": "supported",
+      "words": "improved from 0.682 in stage 1 ... to 0.756 in stage 2 ... and 0.773 in stage 3"
+     },
+     {
+      "detail": "Metric and values: Krippendorff's alpha with binary distance: 0.682, 0.756, 0.773",
+      "verdict": "supported",
+      "words": "Article-level Krippendorff’s α (binary distance) 0.682 0.756 0.773"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model.",
+     "E-F2": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model.",
+     "E-F3": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "statement": "Human experts who supplied sentence-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central agreed more at each annotation stage (Krippendorff's alpha with MASI distance: 0.566, 0.619, 0.662).",
+    "quote": "Sentence-level Krippendorff’s α (MASI distance) 0.566 0.619 0.662",
+    "page": "9",
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1",
+     "stance": "supports",
+     "why": "Rising agreement on sentence labels shows reliable annotation"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "MASI",
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.819,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.819,
+    "spread": 0.177
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "Annotators and data: Human experts who supplied sentence-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central",
+      "verdict": "supported",
+      "words": "Across 30 double-annotated trials (60 publications), sentence-level human inter-annotator agreement"
+     },
+     {
+      "detail": "Direction: agreed more at each annotation stage",
+      "verdict": "supported",
+      "words": "improved from 0.566 in stage 1 ... to 0.619 in stage 2 ... and 0.662 in stage 3"
+     },
+     {
+      "detail": "Metric and values: Krippendorff's alpha with MASI distance: 0.566, 0.619, 0.662",
+      "verdict": "supported",
+      "words": "Sentence-level Krippendorff’s α (MASI distance) 0.566 0.619 0.662"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F7": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+     "E-F8": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+     "E-F9": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+     "E-F10": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Experts who supplied reference spans in 60 PubMed Central trial publications agreed more at each stage and more on overlapping than exact matches (F1 scores, exact vs. overlap: 0.300 vs. 0.500; 0.548 vs. 0.741; 0.599 vs. 0.760).",
+    "quote": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760",
+    "page": "9",
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1",
+     "stance": "supports",
+     "why": "Experts agreed on term spans, more so with overlap matching"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 228,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.91,
+     "numbers_in_source": 0.95
+    },
+    "score": 0.91,
+    "spread": 0.073
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "Annotators and data: Experts who supplied reference spans in 60 PubMed Central trial publications",
+      "verdict": "supported",
+      "words": "Across 30 double-annotated trials (60 publications), term-level human inter-annotator agreement"
+     },
+     {
+      "detail": "Direction: agreed more at each stage and more on overlapping than exact matches",
+      "verdict": "supported",
+      "words": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760"
+     },
+     {
+      "detail": "Metric and values: F1 scores, exact vs. overlap: 0.300 vs. 0.500; 0.548 vs. 0.741; 0.599 vs. 0.760",
+      "verdict": "supported",
+      "words": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+     "E-F2": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+     "E-F3": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+     "E-F4": "Article-level predictions used the sentence classifier that struggled with rare and similar labels.",
+     "E-F5": "Article-level predictions used the sentence classifier that struggled with rare and similar labels.",
+     "E-F6": "Article-level predictions used the sentence classifier that struggled with rare and similar labels."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "statement": "PubMedBERT, tested against expert sentence labels in the PubMed Central trial corpus, struggled with rare items such as post-trial care and often confused participant eligibility with center or interventionist eligibility.",
+    "quote": "Analyzing the model predictions, we observe that the model does not perform well on infrequently reported items (e.g., 30_Post_trial_care), consistent with our prior work14,34, and often confuses labels that are similar (e.g., 10a_Participants_inclusion and 10b_Center_interventionist_inclusion).",
+    "page": "10",
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3b",
+     "stance": "supports",
+     "why": "Sentence-level errors on rare and similar items show room to improve"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 222,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.821,
+     "numbers_in_source": 0.807
+    },
+    "score": 0.807,
+    "spread": 0.147
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "Model and test: PubMedBERT tested against expert sentence labels in the PubMed Central trial corpus",
+      "verdict": "supported",
+      "words": "PubMedBERT multi-label sentence classification model; Expert-annotated ground-truth sentence-level checklist labels"
+     },
+     {
+      "detail": "Finding 1: struggled with rare items such as post-trial care",
+      "verdict": "supported",
+      "words": "does not perform well on infrequently reported items (e.g., 30_Post_trial_care)"
+     },
+     {
+      "detail": "Finding 2: often confused participant eligibility with center or interventionist eligibility",
+      "verdict": "supported",
+      "words": "often confuses labels that are similar (e.g., 10a_Participants_inclusion and 10b_Center_interventionist_inclusion)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F7": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+     "E-F8": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+     "E-F9": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+     "E-F10": "The item-level analysis shows which kinds of spans the overall extraction scores can hide."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "Baseline and enhanced PURE, tested against expert spans in PubMed Central trial reports, did well on standard terms such as registry numbers but scored lower on some long or easily confused terms, with large exact vs. overlap gaps for long spans.",
+    "quote": "Items such as 1a_Title_Randomized, 1g_Title_Acronym, 3a_Registry_Number, and 17c_Masking_Type perform well in both strict and lenient evaluations due to their more standardized mentions, which share similar linguistic and contextual patterns.",
+    "page": "12",
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 246,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.756,
+     "numbers_in_source": 0.748
+    },
+    "score": 0.748,
+    "spread": 0.294
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Models and test: Baseline and enhanced PURE tested against expert spans in PubMed Central trial reports",
+      "verdict": "supported",
+      "words": "Baseline PURE and enhanced PURE term extraction models; Expert-annotated ground-truth term spans"
+     },
+     {
+      "detail": "Finding 1: did well on standard terms such as registry numbers",
+      "verdict": "supported",
+      "words": "Items such as 1a_Title_Randomized, 1g_Title_Acronym, 3a_Registry_Number, and 17c_Masking_Type perform well in both strict and lenient evaluations due to their more standardized mentions"
+     },
+     {
+      "detail": "Finding 2: scored lower on some long or easily confused terms",
+      "verdict": "supported",
+      "words": "F1 scores are lower for items such as 8b_Design_Framework, 17b_Masking_Not_masked, 20c_Statistical_methods_Analysis_population, and 20d_Statistical_methods_Missing_data."
+     },
+     {
+      "detail": "Finding 3: large exact vs. overlap gaps for long spans",
+      "verdict": "supported",
+      "words": "long-span items (1e_Title_Population, 1f_Title_Intervention, 16a_Randomization_Generation) showed large strict-vs-lenient gaps"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F7": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+     "E-F8": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+     "E-F9": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+     "E-F10": "The exclusions and length cap show which expert annotations the extraction score could represent."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "statement": "In the PubMed Central trial corpus, PURE training and testing left out disjoint expert spans, and the candidate length cap covered most term annotations (128 disjoint annotations, 3%; about 95% covered by a 10-token cap).",
+    "quote": "We fixed maximum span length L to 10 tokens, as this covered about 95% of the term annotations.",
+    "page": "11",
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Describes data split and span cap; no claim covers it"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 221,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "PURE"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.841,
+     "numbers_in_source": 0.943
+    },
+    "score": 0.841,
+    "spread": 0.197
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "Exclusion: PURE training and testing left out disjoint expert spans (128 disjoint annotations, 3%)",
+      "verdict": "supported",
+      "words": "128 annotations (3%) have disjoint spans; We excluded term mentions with disjoint spans from training and evaluation"
+     },
+     {
+      "detail": "Length cap: candidate length cap covered most term annotations (about 95% covered by a 10-token cap)",
+      "verdict": "supported",
+      "words": "We fixed maximum span length L to 10 tokens, as this covered about 95% of the term annotations."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The authors excluded PubMed Central trial records without a ClinicalTrials.gov identifier, sampled 500 articles per year, and screened until they found 100 eligible parallel-group trial protocol and main results pairs.",
+    "quote": "We then randomly selected 500 articles from each year, yielding 6000 citations.",
+    "page": "3",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Describes how trials were sampled; no claim covers it"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 218,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.808,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.808,
+    "spread": 0.154
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "Filtering: excluded PubMed Central trial records without a ClinicalTrials.gov identifier",
+      "verdict": "supported",
+      "words": "After filtering PubMed Central candidates for a ClinicalTrials.gov identifier; Articles excluded without a ClinicalTrials.gov identifier"
+     },
+     {
+      "detail": "Sampling: sampled 500 articles per year",
+      "verdict": "supported",
+      "words": "We then randomly selected 500 articles from each year, yielding 6000 citations."
+     },
+     {
+      "detail": "Screening outcome: screened until they found 100 eligible parallel-group trial protocol and main results pairs",
+      "verdict": "supported",
+      "words": "screened records until they had 100 eligible protocol–main-results pairs; We included parallel group RCTs of interventions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Experts labeled checklist items as present or absent in 200 PubMed Central trial publications and found a smaller share of the SPIRIT items in protocols than of the CONSORT items in results reports (61.8% vs. 75.6% of items assessed).",
+    "quote": "On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers.",
+    "page": "8",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 234,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.928,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.928,
+    "spread": 0.057
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "Data and task: Experts labeled checklist items as present or absent in 200 PubMed Central trial publications",
+      "verdict": "supported",
+      "words": "Across 200 articles (100 protocols and 100 results) ... the article-level dataset contains 8,285 positive and 8,315 negative labels"
+     },
+     {
+      "detail": "Comparison and numbers: smaller share of SPIRIT items in protocols than CONSORT items in results reports (61.8% vs. 75.6% of items assessed)",
+      "verdict": "supported",
+      "words": "On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "In the PubMed Central trial corpus, reports included items such as eligibility and registry numbers far more often than consent provisions, code sharing, or consent materials (more than 97% vs. fewer than 4% of relevant reports).",
+    "quote": "The least frequently reported items were related to consent provisions (26b_Consent_Provisions), code sharing (31e_Sharing_Code), and consent materials (32_Informed_Consent_Materials) reported in fewer than 4% of relevant articles.",
+    "page": "8",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1",
+     "stance": "supports",
+     "why": "Item frequencies show what annotations reveal about reports"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.949,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.949,
+    "spread": 0.055
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "High-frequency items: eligibility and registry numbers in more than 97% of reports",
+      "verdict": "supported",
+      "words": "eligibility criteria (10a_Participant_Inclusion) ... registry numbers (3a_Registry_number) ... all reported in more than 97% of the articles."
+     },
+     {
+      "detail": "Low-frequency items: consent provisions, code sharing, or consent materials in fewer than 4% of relevant reports",
+      "verdict": "supported",
+      "words": "consent provisions (26b_Consent_Provisions), code sharing (31e_Sharing_Code), and consent materials (32_Informed_Consent_Materials) reported in fewer than 4% of relevant articles."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Experts assigned SPIRIT and CONSORT labels to more than half the sentences in the PubMed Central trial corpus (26,613 of 52,294 sentences; 58.5% after excluding section headers; 30,960 annotations).",
+    "quote": "26,613 sentences (58.5%, excluding section headers) were annotated with checklist items. Each annotated sentence was annotated with an average of 1.16 items.",
+    "page": "8",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SPIRIT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.895,
+     "numbers_in_source": 0.96
+    },
+    "score": 0.895,
+    "spread": 0.068
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "Direction and counts: Experts assigned SPIRIT and CONSORT labels to more than half the sentences (26,613 of 52,294 sentences; 58.5% after excluding section headers)",
+      "verdict": "supported",
+      "words": "Sentences 52,294; Annotated sentences 26,613; 26,613 sentences (58.5%, excluding section headers) were annotated with checklist items."
+     },
+     {
+      "detail": "Annotation total: 30,960 annotations",
+      "verdict": "supported",
+      "words": "Annotations 30,960"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Experts marked 4,231 term spans across 22 checklist items in the PubMed Central trial corpus, finding registry numbers in more than 90% of reports but trial framework and center terms in fewer than 10% of titles.",
+    "quote": "Annotations 4,231 21.16 (7.37) 20.50 (10.00)",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 212,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.558,
+     "numbers_in_source": 0.86
+    },
+    "score": 0.558,
+    "spread": 0.197
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "Experts marked 4,231 term spans across 22 checklist items in the PubMed Central trial corpus, finding registry numbers in more than 90% of reports but trial framework and center terms in fewer than 10% of titles.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.558,
+      "numbers_in_source": 0.86
+     },
+     "score": 0.558,
+     "spread": 0.197
+    },
+    "numbers": [
+     {
+      "number": "4,231",
+      "found_in": "span",
+      "where": "Table 1 span and screenshot (Annotations 4,231), also in numbers_list"
+     },
+     {
+      "number": "22",
+      "found_in": "numbers_list",
+      "where": "numbers_list (Total term-level checklist items, p. 8 Text) and finding statement"
+     },
+     {
+      "number": "90%",
+      "found_in": "numbers_list",
+      "where": "numbers_list (>90%, p. 8 Text) and finding statement"
+     },
+     {
+      "number": "10%",
+      "found_in": "screenshot",
+      "where": "unhighlighted text in screenshot (less than 10% of the titles) and numbers_list (<10%, p. 8 Text)"
+     }
+    ],
+    "fidelity_problems": [
+     "Unsupported mention of experts",
+     "Calls annotations 'term spans' and articles 'reports'",
+     "Page 8 text for 22 items, >90% registry numbers, and <10% title framework/centers is missing from extracted spans"
+    ],
+    "verdict": "rewrite",
+    "proposal": "The term-level dataset included 4,231 annotations across 22 checklist items in the PubMed Central trial corpus, with registry numbers in more than 90% of articles but trial framework and center terms in fewer than 10% of titles.",
+    "changes": [
+     {
+      "old": "Experts marked 4,231 term spans",
+      "new": "The term-level dataset included 4,231 annotations",
+      "reason": "Source does not mention experts and calls these annotations, not term spans"
+     },
+     {
+      "old": "finding",
+      "new": "with",
+      "reason": "Keep grammar natural after removing unsupported subject"
+     },
+     {
+      "old": "reports",
+      "new": "articles",
+      "reason": "Match finding wording ('articles' rather than 'reports')"
+     }
+    ],
+    "note": "Removed the unsupported claim about experts and aligned wording with the finding; a reviewer may also want to verify the page 8 text for 22 items, >90%, and <10%, which is in the finding and numbers list but omitted from the extracted spans.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 228,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.467,
+      "numbers_in_source": 0.864
+     },
+     "score": 0.467,
+     "spread": 0.434
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "Counts: Experts marked 4,231 term spans across 22 checklist items",
+      "verdict": "supported",
+      "words": "Annotations 4,231; Total term-level checklist items: 22"
+     },
+     {
+      "detail": "High-frequency term: registry numbers in more than 90% of reports",
+      "verdict": "supported",
+      "words": "registry number, title population/intervention, and sample size annotated in over 90% of articles"
+     },
+     {
+      "detail": "Low-frequency terms: trial framework and center terms in fewer than 10% of titles",
+      "verdict": "supported",
+      "words": "title framework and centers in under 10% of titles"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How well can experts annotate clinical trial reports for reporting checklist items?",
+    "original_wording": "In this study, we report a corpus of 200 RCT publications, named SPIRIT-CONSORT-TM, annotated for transparency.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 83,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How accurately can language models evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "We also trained natural language processing (NLP) models that automatically identify these items in publications.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How much detail can expert annotations capture about what clinical trial reports include?",
+    "original_wording": "In this work, we aim to address some of these limitations by expert annotation of a larger corpus that not only focuses on results publications but also protocols of clinical trials and includes a larger and more granular set of checklist items than considered before.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How accurately can language models identify reporting checklist items at different levels of detail?",
+    "original_wording": "We trained and validated strong baseline models based on state-of-the-art neural network architectures for article, sentence, and term level recognition of RCT characteristics.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "content verified by JP"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "Q-Q1": "The claim describes what experts can capture when they annotate trial reporting.",
+     "Q-Q3": "The claim answers how finely experts can annotate checklist items in trial publications.",
+     "E-F18": "The article labels show that experts can document checklist item presence across paired trial publications.",
+     "E-F20": "The sentence annotations show that experts can locate checklist items within trial publications.",
+     "E-F21": "The term annotations show that experts can mark the specific words that express checklist items."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "Expert annotations can capture trial reporting checklist items at several levels of detail.",
+    "quote": "We curated an expert-annotated corpus of 200 publications (100 trials) and more than 26K sentences with 83 checklist items related to SPIRIT and CONSORT reporting guidelines, making SPIRIT-CONSORT-TM the largest and most fine-grained publicly available corpus of its kind.",
+    "supports": [
+     "E-F18",
+     "E-F20",
+     "E-F21"
+    ],
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q1": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: A large, fine-grained expert-annotated corpus answers how well experts can annotate checklist items."
+     }
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "supports",
+      "why": "Says experts can annotate checklist items richly, a positive answer"
+     },
+     "Q-Q3": {
+      "stance": "supports",
+      "why": "Says annotations capture items at several levels of detail"
+     },
+     "E-F18": {
+      "stance": "supports",
+      "why": "Annotators recorded presence of items across 200 publications"
+     },
+     "E-F20": {
+      "stance": "supports",
+      "why": "Large set of sentence-level labels shows fine detail"
+     },
+     "E-F21": {
+      "stance": "supports",
+      "why": "Term-level spans add a finer annotation level"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 91,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "Claim: Expert annotations can capture trial reporting checklist items at several levels of detail",
+      "verdict": "supported",
+      "words": "We curated an expert-annotated corpus of 200 publications (100 trials) and more than 26K sentences with 83 checklist items related to SPIRIT and CONSORT reporting guidelines, making SPIRIT-CONSORT-TM the largest and most fine-grained publicly available corpus of its kind."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "link_reasons": {
+     "Q-Q2": "The claim summarizes how well baseline models detect whether reports include checklist items.",
+     "Q-Q4": "The claim summarizes benchmark performance across levels of detail.",
+     "E-F1": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+     "E-F2": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+     "E-F3": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+     "E-F4": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+     "E-F5": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+     "E-F6": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+     "E-F7": "The term extraction result shows how well the baseline finds specific mentions of checklist items.",
+     "E-F8": "The term extraction result shows how well the baseline finds specific mentions of checklist items.",
+     "E-F9": "The term extraction result shows how well a tested model finds specific mentions of checklist items.",
+     "E-F10": "The term extraction result shows how well a tested model finds specific mentions of checklist items."
+    },
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "statement": "Baseline language models identify trial reporting checklist items reasonably well, but still make errors.",
+    "quote": "Our baseline models show reasonable performance, although there is room for improvement.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "E-F9": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Baseline F1 of 0.505/0.604 shows reasonable but imperfect performance, as the claim says."
+     },
+     "E-F10": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: This is the bespoke model, not the baseline; its gains only hint at room for improvement."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Models do reasonably well, a mostly positive answer on accuracy"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Baselines find checklist items reasonably well, despite errors"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Moderate sentence-level F1 is reasonable but imperfect"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Moderate F1 on protocols is reasonable but imperfect"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Beats the prior benchmark, yet errors remain"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Good article-level F1 with some errors remaining"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "Good protocol article-level F1 with some errors"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Strong F1 above prior work, but not perfect"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Baseline gets middling scores, reasonable but flawed"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Improved model still has moderate scores with errors"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Baseline performance is moderate, with errors"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Better but still imperfect extraction"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Claim: Baseline language models identify trial reporting checklist items reasonably well, but still make errors",
+      "verdict": "supported",
+      "words": "Our baseline models show reasonable performance, although there is room for improvement."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C3a": {
+   "node": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q2": "The claim interprets accuracy for detecting checklist item presence in whole reports.",
+     "Q-Q4": "The claim characterizes performance at the whole-report level.",
+     "E-F4": "The article-level benchmark result informs whether checklist detection may be useful in practice.",
+     "E-F5": "The article-level benchmark result informs whether checklist detection may be useful in practice.",
+     "E-F6": "The article-level benchmark result informs whether checklist detection may be useful in practice."
+    },
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "statement": "Language models may be useful for detecting reporting checklist items in whole trial publications.",
+    "quote": "While the performance, especially at the article level, seems reasonable for practical use",
+    "supports": [
+     "E-F4",
+     "E-F5",
+     "E-F6"
+    ],
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "Q-Q4": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Saying article-level detection is usable answers part of how accurate models are at each level."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Says models may be useful for whole-publication checks"
+     },
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Article-level detection is judged good enough for practical use"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "High article-level score suggests practical usefulness"
+     },
+     "E-F5": {
+      "stance": "supports",
+      "why": "High score on whole protocols suggests usefulness"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "High article-level score on results reports"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3a",
+    "details": [
+     {
+      "detail": "Claim: Language models may be useful for detecting reporting checklist items in whole trial publications",
+      "verdict": "supported",
+      "words": "While the performance, especially at the article level, seems reasonable for practical use"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C3b": {
+   "node": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q4": "The claim identifies sentence-level recognition as an area that still needs improvement.",
+     "E-F1": "The sentence-level result shows how well the model locates checklist items against expert labels.",
+     "E-F2": "The sentence-level result shows how well the model locates checklist items against expert labels.",
+     "E-F3": "The sentence-level result shows how well the model locates checklist items against expert labels."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Language models still need improvement in finding the sentences that report trial checklist items.",
+    "quote": "there is room for improving the model for the sentence-level predictions.",
+    "supports": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Points to a shortfall in sentence-level accuracy"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Sentence-level score leaves clear room for improvement"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Sentence-level score leaves room for improvement"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Score is still modest, so sentence-level work is needed"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3b",
+    "details": [
+     {
+      "detail": "Claim: Language models still need improvement in finding the sentences that report trial checklist items",
+      "verdict": "supported",
+      "words": "there is room for improving the model for the sentence-level predictions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C4a": {
+   "node": {
+    "id": "C-C4a",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q4": "The claim identifies exact text boundaries as a difficulty in term-level checklist recognition.",
+     "E-F7": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F8": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F9": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F10": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+     "E-F15": "Longer terms showed larger gaps between exact and overlapping matches."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Term extraction models struggle to find the exact boundaries of text that reports checklist items.",
+    "quote": "",
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F15"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Models struggle with exact term boundaries, a shortfall"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Exact match score is well below overlap score"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Exact scores trail overlap scores, so boundaries are hard"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Exact scores remain well under overlap scores"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Exact scores still trail overlap scores"
+     },
+     "E-F15": {
+      "stance": "supports",
+      "why": "Long spans show big exact vs overlap gaps"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": false,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4a",
+    "details": [
+     {
+      "detail": "Claim: Term extraction models struggle to find the exact boundaries of text that reports checklist items",
+      "verdict": "supported",
+      "words": "For term extraction, accurately capturing span boundaries is challenging"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C4b": {
+   "node": {
+    "id": "C-C4b",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q4": "The claim identifies document context as a way to improve term-level recognition.",
+     "E-F7": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+     "E-F8": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+     "E-F9": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+     "E-F10": "The extraction benchmark provides a comparison for testing the benefit of section context."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Section headings and sentence positions help models extract checklist terms from trial publications.",
+    "quote": "",
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_link_review": {
+     "E-F7": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Baseline scores alone are only the comparison point and do not show what headings add."
+     },
+     "E-F8": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Bespoke model beats baseline on all sentences, plausibly from the added structure features."
+     },
+     "E-F9": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Baseline-only scores serve as the reference and do not test headings or positions directly."
+     },
+     "E-F10": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Bespoke model's gain over baseline backs the claim that the extra context helps extraction."
+     }
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Headings and position help models extract terms better"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Baseline without such cues scores lower than the tailored model"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Bespoke model beats baseline, consistent with added cues helping"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Baseline lacks cues and trails the improved model"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Improved model beats baseline, consistent with cues helping"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": false,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4b",
+    "details": [
+     {
+      "detail": "Claim: Section headings and sentence positions help models extract checklist terms from trial publications",
+      "verdict": "supported",
+      "words": "prepending section headers and relative positions substantially boosts recall and F1"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "C-C4c": {
+   "node": {
+    "id": "C-C4c",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q4": "The claim describes a possible way to improve term-level checklist recognition.",
+     "E-F7": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+     "E-F8": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+     "E-F9": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+     "E-F10": "Evaluation on all or only positive sentences informs whether screening sentences first might help."
+    },
+    "answers_QUE": [
+     "Q-Q4"
+    ],
+    "statement": "Screening sentences for checklist items before extracting terms may improve term extraction.",
+    "quote": "Precision increases significantly in positive sentence only evaluation compared to all sentences evaluation, indicating that sentence-level classification before applying the term extraction model would improve performance.",
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    },
+    "link_stance": {
+     "Q-Q4": {
+      "stance": "supports",
+      "why": "Offers a way to raise term extraction accuracy"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "All-sentence scoring is the weaker contrast to positive-only"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "All-sentence scores are lower than positive-only ones"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Scores rise when only positive sentences are scored"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Positive-only scoring gives higher results than all sentences"
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4c",
+    "details": [
+     {
+      "detail": "Claim: Screening sentences for checklist items before extracting terms may improve term extraction",
+      "verdict": "supported",
+      "words": "Precision increases significantly in positive sentence only evaluation compared to all sentences evaluation, indicating that sentence-level classification before applying the term extraction model would improve performance."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "PubMed Central trial publications may not represent all randomized trial publications.",
+    "quote": "All included publications were available in PubMed Central, which may not be representative of all RCT publications, although we aimed to include RCT publications on a broad range of topics.",
+    "link_reasons": {
+     "E-F1": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F2": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F3": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F4": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F5": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F6": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F7": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F8": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F9": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F10": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+     "E-F18": "The article-level reporting rates may not represent trial publications outside PubMed Central.",
+     "E-F19": "The most and least common checklist items may differ outside PubMed Central.",
+     "E-F20": "The pattern of sentence annotations may not represent trial publications outside PubMed Central.",
+     "E-F21": "The pattern of term annotations may not represent trial publications outside PubMed Central."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Limitation: PubMed Central trial publications may not represent all randomized trial publications",
+      "verdict": "supported",
+      "words": "All included publications were available in PubMed Central, which may not be representative of all RCT publications"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.",
+    "quote": "Some checklist items are reported infrequently and thus not well-represented in the corpus; NLP models can be expected to underperform on such labels.",
+    "link_reasons": {
+     "E-F1": "The sentence-level score may hide weak performance on labels with few examples.",
+     "E-F2": "The sentence-level score may hide weak performance on labels with few examples.",
+     "E-F3": "The sentence-level score may hide weak performance on labels with few examples.",
+     "E-F4": "The article-level score may hide weak performance on labels with few examples.",
+     "E-F5": "The article-level score may hide weak performance on labels with few examples.",
+     "E-F6": "The article-level score may hide weak performance on labels with few examples.",
+     "E-F14": "The shortage of examples helps explain why the classifier struggled with rarely reported items."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F14"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Limitation: Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels",
+      "verdict": "supported",
+      "words": "Some checklist items are reported infrequently and thus not well-represented in the corpus; NLP models can be expected to underperform on such labels."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.",
+    "quote": "While the corpus is appropriate for identifying text related to SPIRIT or CONSORT items, we did not annotate whether each item was reported as recommended in the guidelines.",
+    "link_reasons": {
+     "E-F1": "Finding a relevant sentence does not show that it reports the item adequately.",
+     "E-F2": "Finding a relevant sentence does not show that it reports the item adequately.",
+     "E-F3": "Finding a relevant sentence does not show that it reports the item adequately.",
+     "E-F4": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+     "E-F5": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+     "E-F6": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+     "E-F7": "Extracting a text span does not establish that the checklist item was reported adequately.",
+     "E-F8": "Extracting a text span does not establish that the checklist item was reported adequately.",
+     "E-F9": "Extracting a text span does not establish that the checklist item was reported adequately.",
+     "E-F10": "Extracting a text span does not establish that the checklist item was reported adequately."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 121,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Limitation: The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations",
+      "verdict": "supported",
+      "words": "While the corpus is appropriate for identifying text related to SPIRIT or CONSORT items, we did not annotate whether each item was reported as recommended in the guidelines."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.",
+    "quote": "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly; future work might consider other types of trials for which SPIRIT and CONSORT extensions are available.",
+    "link_reasons": {
+     "E-F1": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F2": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F3": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F4": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F5": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F6": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F7": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F8": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F9": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F10": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+     "E-F18": "The reporting rates describe parallel-group effectiveness trials, not trial designs outside that scope."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 127,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Limitation: The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions",
+      "verdict": "supported",
+      "words": "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly; future work might consider other types of trials for which SPIRIT and CONSORT extensions are available."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The authors tested the models only on their own curated test set, without external validation.",
+    "quote": "Finally, the NLP models were only evaluated on our curated test set, and further external validation is needed to assess their generalizability.",
+    "link_reasons": {
+     "E-F1": "The sentence-level result has not been checked on an external test set.",
+     "E-F2": "The sentence-level result has not been checked on an external test set.",
+     "E-F3": "The sentence-level result has not been checked on an external test set.",
+     "E-F4": "The article-level result has not been checked on an external test set.",
+     "E-F5": "The article-level result has not been checked on an external test set.",
+     "E-F6": "The article-level result has not been checked on an external test set.",
+     "E-F7": "The term extraction result has not been checked on an external test set.",
+     "E-F8": "The term extraction result has not been checked on an external test set.",
+     "E-F9": "The term extraction result has not been checked on an external test set.",
+     "E-F10": "The term extraction result has not been checked on an external test set."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Limitation: The authors tested the models only on their own curated test set, without external validation",
+      "verdict": "supported",
+      "words": "Finally, the NLP models were only evaluated on our curated test set, and further external validation is needed to assess their generalizability."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "The term extraction benchmark excluded annotations whose words did not form a continuous span.",
+    "quote": "We excluded term mentions with disjoint spans from training and evaluation, as they are incompatible with a span prediction formulation for NER.",
+    "link_reasons": {
+     "E-F7": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F8": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F9": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F10": "The term extraction score does not show how well the model handles spans split across the text.",
+     "E-F16": "The disjoint spans counted in the corpus were outside the scope of model training and evaluation."
+    },
+    "applies_to": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F16"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 94,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "Limitation: The term extraction benchmark excluded annotations whose words did not form a continuous span",
+      "verdict": "supported",
+      "words": "We excluded term mentions with disjoint spans from training and evaluation, as they are incompatible with a span prediction formulation for NER."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "After the initial double annotation, only one expert labeled each remaining protocol and results pair.",
+    "quote": "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator.",
+    "link_reasons": {
+     "E-F1": "Some reference sentence labels came from a single expert without a duplicate check.",
+     "E-F2": "Some reference sentence labels came from a single expert without a duplicate check.",
+     "E-F3": "Some reference sentence labels came from a single expert without a duplicate check.",
+     "E-F4": "Some reference article labels came from a single expert without a duplicate check.",
+     "E-F5": "Some reference article labels came from a single expert without a duplicate check.",
+     "E-F6": "Some reference article labels came from a single expert without a duplicate check.",
+     "E-F7": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F8": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F9": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F10": "Some reference term spans came from a single expert without a duplicate check.",
+     "E-F18": "The article-level totals include labels that a second expert did not check.",
+     "E-F19": "The reported item frequencies include labels that a second expert did not check.",
+     "E-F20": "The sentence-level totals include labels that a second expert did not check.",
+     "E-F21": "The term-level totals include spans that a second expert did not check."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F18",
+     "E-F19",
+     "E-F20",
+     "E-F21"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Limitation: After the initial double annotation, only one expert labeled each remaining protocol and results pair",
+      "verdict": "supported",
+      "words": "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  },
+  "V-V8": {
+   "node": {
+    "id": "V-V8",
+    "type": "CVT",
+    "source_id": "V8",
+    "limitation": "The annotations omitted some broad, subjective, or rarely reported guideline items.",
+    "quote": "SPIRIT: 2b (Information from the World Health Organization Trial Registration Data Set) and 3 (Protocol version) are almost never reported in published protocols. 6a and 6b (Background and rationale) are broad and subjective, so we did not believe they could be assessed reliably.",
+    "link_reasons": {
+     "E-F1": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F2": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F3": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F4": "The article benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F5": "The article benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F6": "The article benchmark covers selected checklist items rather than the full guidelines.",
+     "E-F18": "The reporting rates refer to items the authors annotated, not to the full guidelines."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F18"
+    ],
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "jp_content": {
+     "decision": "accurate",
+     "correction": "",
+     "note": "JP spot-checked and approved 2026-12-06; row-by-row check planned week of 2026-12-07",
+     "by": "TSV",
+     "date": "2026-12-06"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 83,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V8",
+    "details": [
+     {
+      "detail": "Limitation: The annotations omitted some broad, subjective, or rarely reported guideline items",
+      "verdict": "supported",
+      "words": "SPIRIT: 2b (Information from the World Health Organization Trial Registration Data Set) and 3 (Protocol version) are almost never reported in published protocols. 6a and 6b (Background and rationale) are broad and subjective, so we did not believe they could be assessed reliably."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "content verified by JP"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+  "ratings": [
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "For free-text evaluation, we adopt Entailment–Contradiction Natural Language",
+      "quote_end": "and gives a score from 1 to 10.",
+      "locator": "Section 5.1, Experimental Setup, Evaluation",
+      "reason": "The LLM judge is from the same model family as the fine-tuned system, and the paper does not document temporal or self-match exclusions for retrieval, but neither concern is shown to explain the gains across the held-out evaluations and other metrics."
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 4,
+      "quote_start": "Full paper texts are excluded, since camera-ready versions",
+      "quote_end": "versions list authors, affiliations, and e-mail addresses.",
+      "locator": "Section 3.1, Data Collection, Anonymization",
+      "reason": "The authors provide links to the dataset, model, and code, but exact retraining requires reconstructing the manuscript inputs, and retrieval depends on a changing external index."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We also run a human evaluation on a separate",
+      "quote_end": "score matched the LLM-assigned score in 83% of cases.",
+      "locator": "Section 3.4, Quality Validation",
+      "reason": "One expert scored 500 papers from their reviews and matched the LLM-derived labels in 83% of cases, but this validates the labels rather than providing a human baseline for assessing manuscripts under the same conditions as the evaluated models."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "Novelty Reviewer (full framework) 0.62 0.3777 0.3187",
+      "quote_end": "0.3187 0.3231 0.7603 7.824 0.78 0.84",
+      "locator": "Table 2, Novelty Benchmark, full-framework row",
+      "reason": "The reported scores let readers calculate contrasts, such as a 2-percentage-point accuracy gain from retrieval, but the paper does not explicitly quantify the main contrasts or report their uncertainty."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Our experiments show that the resulting model produces",
+      "quote_end": "plagiarism, and generalizes to an unseen venue.",
+      "locator": "Section 8, Conclusion",
+      "reason": "The benchmark comparisons support the reported outperformance, but matching the aggregate label distribution does not establish calibration, and identifying sources in a ten-paper paraphrase test does not establish general plagiarism detection."
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "It covers 37,899 submissions and 102,021 official reviews",
+      "quote_end": "official reviews from ICLR and NeurIPS, 2022–2025.",
+      "locator": "Section 3.2, Dataset Composition and Statistics",
+      "reason": "The paper reports corpus totals, venue-by-year counts, review counts per paper, and a graphical reference-label distribution, but it does not provide class counts or proportions for each training and evaluation cohort."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "To model expert reasoning about originality, we fine-tune",
+      "quote_end": "we fine-tune Llama-3.1-8B-Instruct on our large-scale novelty benchmark.",
+      "locator": "Section 4.3, Fine-Tuning for Novelty Estimation",
+      "reason": "The paper identifies the base model and describes the fine-tuning inputs, supervision targets, and training setup."
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "First, a novelty score with a short evidence-based justification",
+      "quote_end": "the manuscript’s originality relative to the retrieved literature.",
+      "locator": "Section 4.4, Originality Report Generation",
+      "reason": "The paper defines the four ordinal score values and describes how the score and free-text justification are presented alongside a manuscript summary and ranked prior work."
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": 8,
+      "quote_start": "The model outputs a calibrated novelty score and",
+      "quote_end": "manuscript and the most relevant retrieved papers.",
+      "locator": "Section 4.4, Originality Report Generation",
+      "reason": "The model emits the ordinal novelty class directly; the similarity threshold filters retrieval candidates rather than converting a model output into a novelty class."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "Given the naturally skewed label distribution, where most",
+      "quote_end": "Precision and F1 are particularly informative metrics.",
+      "locator": "Section 5.1, Experimental Setup, Evaluation",
+      "reason": "The paper explains why class imbalance matters for score prediction and why reference agreement matters for text evaluation, but it does not explain how the metrics indicate usefulness in a reviewer’s decision-support workflow."
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "not-reported",
+      "page": 12,
+      "quote_start": "The dataset is built exclusively from publicly",
+      "quote_end": "exclusively from publicly available OpenReview data.",
+      "locator": "Section 7, Ethical Considerations",
+      "reason": "The ethics section describes public data and anonymization but does not report ethics approval, an exemption, or a determination that approval was not required."
+    }
+  ]
+}

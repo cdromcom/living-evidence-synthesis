@@ -1,0 +1,29 @@
+label	page	decision	models whose best caption is its own (of 3)	rank of its own caption, EmbeddingGemma 2	rank of its own caption, DNA-VL-STEER-2B	rank of its own caption, harrier-oss-v1-0.6b	caption
+Figure 1	1	matches	2	1	1	2	One label, three dimensions. An ICLR 2026 submission compared against flagged prior work. NOV- GAUGE evaluates each dimension independently, re- vealing that th
+Figure 2	2	matches	3	1	1	1	Overview of the NOVGAUGE framework. Two human-anchored construction pipelines produce pairs and multi-paper sets with task, problem, and method labels. Model ou
+Table 1	4	matches	3	1	1	1	Comparison with existing novelty and similarity benchmarks. #Dim. denotes the number of orthogonal dimensions along which novelty overlap is independently judge
+Table 2	4	FLAG	0	2	2	2	Final benchmark composition. “Main Dim.” denotes the dominant dimension in each subset.
+Table 3	7	matches	3	1	1	1	Pairwise novelty judgment results (full-paper content granularity). Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. Defi
+Figure 3		no crop: no image or drawing found next to the caption					
+Figure 4		no crop: no image or drawing found next to the caption					
+Figure 5		no crop: no image or drawing found next to the caption					
+Table 4	8	matches	3	1	1	1	Multi-paper similarity grouping results (full content granularity, 85 instances). Metrics follow the same cascade as Table 3. All metrics reported as percentage
+Figure 6	8	matches	3	1	1	1	Verified F1 across three content granularities for five representative models.
+Table 5		no crop: no table box found next to the caption					
+Table 6		no crop: no table box found next to the caption					
+Table 7		no crop: no table box found next to the caption					
+Table 8		no crop: no table box found next to the caption					
+Table 9		no crop: no table box found next to the caption					
+Table 10		no crop: no table box found next to the caption					
+Table 11		no crop: no table box found next to the caption					
+Table 12	19	matches	3	1	1	1	Content granularity ablation. Metrics averaged over the task, problem, and method dimensions. F1 measures binary prediction accuracy. Hal denotes Hallucination 
+Table 13	19	FLAG	0	5	3	4	Contribution-type distribution over 679 papers deduplicated by title. The # column gives the count. The other columns are percentages overall and within each so
+Table 14	19	FLAG	1	1	2	4	Domain distribution over 679 papers dedupli- cated by title. The # column gives the count. The other columns are percentages overall and within each source.
+Table 15		no crop: no table box found next to the caption					
+Table 16		no crop: no table box found next to the caption					
+Table 17		no crop: no table box found next to the caption					
+Table 18		no crop: no table box found next to the caption					
+Figure 7	21	matches	3	1	1	1	Rank drift between pairwise and grouping tasks for the 12 Frontier models. Top-4 is stable, shown with teal lines, but the mid-pack reorders substantially, show
+Table 19		no crop: no table box found next to the caption					
+Table 20		no crop: no table box found next to the caption					
+Table 21		no crop: no table box found next to the caption					

@@ -1,0 +1,1197 @@
+[
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 89 TRIPOD assessments of 70 papers, Gemini-2.5-pro achieved the highest mean F1-score of 0.74 (range 0.00–1.00) and median F1-score of 0.80 (IQR 0.66–0.91), with mean sensitivity 0.77 (range 0.00–1.00; median 0.90, IQR 0.66–0.95) and mean precision 0.73 (range 0.00–1.00; median 0.78, IQR 0.61–0.93).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9912069795484516,
+    "fidelity": 0.8880267291695869,
+    "numbers_in_source": 0.9861602043767257,
+    "table_cell_matches": 0.9433627609885507,
+    "_tokens": 1490
+   },
+   "liquid": {
+    "relevancy": 0.9473464111982295,
+    "fidelity": 0.9089088819510374,
+    "numbers_in_source": 0.9669280563847448,
+    "table_cell_matches": 0.9443876699825866,
+    "_tokens": 1388
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1680
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.912,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.923
+   },
+   "score": 0.912,
+   "spread": 0.064
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Table 1 footnote reporting 89 TRIPOD assessments of 70 papers.",
+   "reason": "Both quoted spans are fully visible and match, the Gemini-2.5-pro row shows the reported metrics, and the highlighted prose confirms that it had the highest mean F1-score."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Across 89 TRIPOD assessments of 70 papers, GPT-5 achieved the highest mean precision of 0.79 (range 0.00–1.00) and median precision of 0.87 (IQR 0.70–0.95), with mean F1-score 0.73 (range 0.00–1.00; median 0.79, IQR 0.64–0.91) and mean sensitivity 0.69 (range 0.00–1.00; median 0.81, IQR 0.55–0.91).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.982151804878981,
+    "fidelity": 0.7635667591957596,
+    "numbers_in_source": 0.9828108737769815,
+    "table_cell_matches": 0.9102863888386652,
+    "_tokens": 1341
+   },
+   "liquid": {
+    "relevancy": 0.9263262110422054,
+    "fidelity": 0.5518318827747386,
+    "numbers_in_source": 0.8585522082163695,
+    "table_cell_matches": 0.9386642107304031,
+    "_tokens": 1232
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1502
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.727,
+    "numbers_in_source": 0.929,
+    "table_cell_matches": 0.868
+   },
+   "score": 0.727,
+   "spread": 0.315
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The footnote reporting 89 assessments across 70 papers and the comparator rows needed to independently verify the highest-precision ranking.",
+   "reason": "The complete highlighted GPT-5 row matches the quote and all reported metric values, and both precision entries are bolded, consistent with the stated ranking."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Across 89 TRIPOD assessments of 70 papers, Gemma3 achieved the highest mean sensitivity of 0.80 (range 0.00–1.00; median 0.85, IQR 0.68–0.96), with mean precision 0.64 (range 0.00–1.00; median 0.67, IQR 0.46–0.86) and mean F1-score 0.67 (range 0.00–1.00; median 0.72, IQR 0.52–0.83), outperforming the random baseline.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9880486355923184,
+    "fidelity": 0.5237966862111769,
+    "numbers_in_source": 0.9798151008434972,
+    "table_cell_matches": 0.9233074868469275,
+    "_tokens": 1347
+   },
+   "liquid": {
+    "relevancy": 0.9079473360043948,
+    "fidelity": 0.46537633283081314,
+    "numbers_in_source": 0.9162814258085274,
+    "table_cell_matches": 0.9247327920698464,
+    "_tokens": 1235
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1505
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.623,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.91
+   },
+   "score": 0.623,
+   "spread": 0.415
+  },
+  "why_vision": [
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 89 TRIPOD assessments of 70 papers, the other models’ scores needed to verify the highest mean sensitivity, and the random-baseline scores.",
+   "reason": "The full highlighted Gemma3 row matches the quote and all reported metric values, and the bolded 0.80 is consistent with the claimed sensitivity ranking."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which value is sensitivity, precision or F1, and which pairs are mean/range versus median/IQR), the other models' rows (needed to confirm 'highest'), the 89 assessments of 70 papers, and the random baseline comparison are not in the crop.",
+   "reason": "The Gemma3 row is fully visible and all six values and ranges match the statement; the order fits the mean(range)/median(IQR) pairing and the bolded 0.80 fits the 'highest sensitivity' claim, but the headers and other rows are outside the crop."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Across 89 TRIPOD assessments of 70 papers, Llama3.2 performed below the random baseline with a mean F1-score of 0.50 (range 0.00–1.00; median 0.52, IQR 0.36–0.62), mean sensitivity 0.46 (range 0.00–1.00; median 0.45, IQR 0.30–0.62), and mean precision 0.62 (range 0.00–1.00; median 0.65, IQR 0.48–0.87).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9834173619814472,
+    "fidelity": 0.5202149765849308,
+    "numbers_in_source": 0.9661413363931046,
+    "table_cell_matches": 0.9315705556018822,
+    "_tokens": 1455
+   },
+   "liquid": {
+    "relevancy": 0.8843731882883168,
+    "fidelity": 0.2331424392472422,
+    "numbers_in_source": 0.9117397234636518,
+    "table_cell_matches": 0.9019840695403523,
+    "_tokens": 1340
+   },
+   "baseten": {
+    "relevancy": 0.9933071490757153,
+    "fidelity": 0.7057850278370112,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1628
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.486,
+    "numbers_in_source": 0.924,
+    "table_cell_matches": 0.9
+   },
+   "score": 0.486,
+   "spread": 0.473
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The counts of 89 TRIPOD assessments and 70 papers, and the identity and score of the random baseline.",
+   "reason": "Both highlighted spans are complete and match the supplied quotes, the Llama3.2 row matches all reported performance values, and the prose supports the stated direction by describing performance as worse."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "partial",
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The 89 assessments of 70 papers, and the 'random baseline' comparator (the prose says only 'performed worse'), are not shown. The table's column headers are also cut off.",
+   "reason": "The prose confirms the F1 mean of 0.50 and IQR 0.36–0.62, but the crop has no header row, so it cannot show that 0.46/0.45 (0.30–0.62) is sensitivity and 0.62/0.65 (0.48–0.87) is precision, or which values are mean and which median."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Across 89 TRIPOD assessments of 70 papers, Granite3.3 performed worst overall and below the random baseline with a mean F1-score of 0.44 (range 0.00–1.00; median 0.42, IQR 0.24–0.60), mean sensitivity 0.35 (range 0.00–1.00; median 0.29, IQR 0.15–0.49), and mean precision 0.66 (range 0.00–1.00; median 0.70, IQR 0.50–0.89).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9855850000962836,
+    "fidelity": 0.5176216068759618,
+    "numbers_in_source": 0.9899722288769752,
+    "table_cell_matches": 0.9502025049107375,
+    "_tokens": 1363
+   },
+   "liquid": {
+    "relevancy": 0.8795602432691022,
+    "fidelity": 0.34358811916772364,
+    "numbers_in_source": 0.9286581894219048,
+    "table_cell_matches": 0.9586813465078765,
+    "_tokens": 1266
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.6513548646660542,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1535
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.504,
+    "numbers_in_source": 0.941,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.504,
+   "spread": 0.308
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The counts of 89 TRIPOD assessments and 70 papers, the other models’ scores needed to verify the worst-overall ranking, and the random baseline score.",
+   "reason": "The complete highlighted Granite3.3 row matches the quote and all reported sensitivity, precision, and F1 statistics; the comparative claims require evidence outside the crop."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": null,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "Which metric each column reports (sensitivity, precision or F1, and mean or median). Also the 89 assessments of 70 papers, the comparison with other models, and the random baseline.",
+   "reason": "The crop shows the complete Granite3.3 row and all six values match the quote, but the column headers are cut off, so the crop cannot confirm which value is sensitivity, precision or F1; 'worst overall' and 'below random baseline' also need other rows and the baseline, which the crop does not show."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "Across 89 TRIPOD assessments of 70 papers, the proportional random baseline achieved a mean F1-score of 0.58 (range 0.00–1.00; median 0.62, IQR 0.39–0.79), mean sensitivity 0.58 (range 0.00–1.00; median 0.64, IQR 0.39–0.82), and mean precision 0.59 (range 0.00–1.00; median 0.62, IQR 0.38–0.81).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8386666009241789,
+    "fidelity": 0.489415319821954,
+    "numbers_in_source": 0.7389497209713599,
+    "table_cell_matches": 0.6972372117540127,
+    "_tokens": 1376
+   },
+   "liquid": {
+    "relevancy": 0.7926425476971976,
+    "fidelity": 0.9180379566796089,
+    "numbers_in_source": 0.9710878628386992,
+    "table_cell_matches": 0.9135825304317968,
+    "_tokens": 1272
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1533
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.842,
+    "fidelity": 0.782,
+    "numbers_in_source": 0.878,
+    "table_cell_matches": 0.789
+   },
+   "score": 0.782,
+   "spread": 0.45
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the count of 89 assessments across 70 papers or how the proportional random baseline was constructed.",
+   "reason": "Both highlighted spans are complete, the Baseline row contains the stated means, ranges, medians, and IQRs, and the prose confirms the mean F1-score of 0.58."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The 89 assessments of 70 papers are not shown. The Table 1 column headers are also not shown, so the sensitivity, precision and F1 columns and the mean (range) / median (IQR) pairing cannot be read from the crop.",
+   "reason": "The Baseline row values match the statement and the prose confirms the F1 figures (mean 0.58, IQR 0.39–0.79), but the crop cuts off the table header. Whether 0.58/0.64 are sensitivity and 0.59/0.62 are precision therefore cannot be confirmed."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Across 9 assessments of 7 papers (19 to 50 applicable subitems per assessment), Gemini-2.5-pro achieved 0.21 to 0.73 (21% to 73%) quote correctness by automatic matching and 0.80 to 0.97 (80% to 97%) quote correctness by manual evaluation.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9851261185198686,
+    "fidelity": 0.8318062686394494,
+    "numbers_in_source": 0.9535365613774669,
+    "table_cell_matches": 0.701275935957996,
+    "_tokens": 1275
+   },
+   "liquid": {
+    "relevancy": 0.924732767515995,
+    "fidelity": 0.9473464463918663,
+    "numbers_in_source": 0.9846549747602096,
+    "table_cell_matches": 0.9059967261529217,
+    "_tokens": 1168
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1461
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.911,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.834
+   },
+   "score": 0.834,
+   "spread": 0.205
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The separate statement in Section 2.5.1 identifying the seven papers with reference quotes is not shown.",
+   "reason": "The quoted sentence and the nine displayed assessments of seven distinct papers agree on Gemini-2.5-pro’s automatic correctness range of 21%–73% and higher manual range of 80%–97%, with 19–50 applicable subitems per assessment."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Across 9 assessments of 7 papers (16 to 49 applicable subitems per assessment), GPT-5 achieved 0.31 to 0.76 quote correctness by automatic matching, obtaining the highest automatic score among all 5 LLMs on 7 of the 9 assessments.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9703389061102751,
+    "fidelity": 0.5706433003086737,
+    "numbers_in_source": 0.8715328518924477,
+    "table_cell_matches": 0.6591378041328706,
+    "_tokens": 994
+   },
+   "liquid": {
+    "relevancy": 0.9239242508150917,
+    "fidelity": 0.9153904042941989,
+    "numbers_in_source": 0.9747381336954616,
+    "table_cell_matches": 0.8408545966587011,
+    "_tokens": 899
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1163
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.949,
+    "fidelity": 0.813,
+    "numbers_in_source": 0.917,
+    "table_cell_matches": 0.798
+   },
+   "score": 0.798,
+   "spread": 0.382
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Section 2.5.1, cited for the seven-paper reference-quote subset, is not shown.",
+   "reason": "The quoted rows match, and across the nine displayed assessments GPT-5 had 16 to 49 applicable subitems, scored 0.31 to 0.76 by automatic matching, and led all five models on seven assessments."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The crop shows all 9 assessments across 7 papers. GPT-5 has 16 to 49 applicable subitems and automatic scores of 0.31 to 0.76. It has the highest automatic score on 7 of 9 rows, and Gemini beats it only on Allenbach (development, 0.58 vs 0.57) and Arvind (0.58 vs 0.55)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Across 9 assessments of 7 papers (17 to 45 applicable subitems per assessment), Gemma3 achieved 0.06 to 0.32 quote correctness by automatic matching.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9827309825101076,
+    "fidelity": 0.5079782389537764,
+    "numbers_in_source": 0.8584855180606628,
+    "table_cell_matches": 0.5477393143006555,
+    "_tokens": 921
+   },
+   "liquid": {
+    "relevancy": 0.9443876885101722,
+    "fidelity": 0.9694201722124156,
+    "numbers_in_source": 0.9889774928886551,
+    "table_cell_matches": 0.9484877813041659,
+    "_tokens": 826
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1094
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.815,
+    "numbers_in_source": 0.933,
+    "table_cell_matches": 0.81
+   },
+   "score": 0.81,
+   "spread": 0.461
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Section 2.5.1's statement that seven papers had reference quotes.",
+   "reason": "All three quoted rows are fully visible and match, and across the nine displayed assessments Gemma3 has 17 to 45 applicable subitems and automatic quote correctness of 0.06 to 0.32."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption says the full study covers 89 assessments of 70 papers. The crop shows only the first 9 rows (7 papers), so the finding is correctly limited to those rows. The quoted spans cover only 3 of the 9 rows, but the other 6 are visible in the crop.",
+   "reason": "The three quoted rows match the table. The nine Gemma3 rows show 17 to 45 applicable subitems and automatic correctness of 0.06 to 0.32, across 7 distinct papers (Abbas, Allenbach, Anderson, Arnold, Artero, Arvind, Barda)."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Across 9 assessments of 7 papers (2 to 22 applicable subitems per assessment), Granite3.3 achieved 0.00 to 0.56 quote correctness by automatic matching.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9813036241394062,
+    "fidelity": 0.9123911186696935,
+    "numbers_in_source": 0.9741686923602951,
+    "table_cell_matches": 0.8925925160559818,
+    "_tokens": 928
+   },
+   "liquid": {
+    "relevancy": 0.9214505952516318,
+    "fidelity": 0.9617703056126032,
+    "numbers_in_source": 0.9822109721912676,
+    "table_cell_matches": 0.901984069540352,
+    "_tokens": 839
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1109
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.948,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.896
+   },
+   "score": 0.896,
+   "spread": 0.089
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Section 2.5.1, which is cited for the count of seven papers with reference quotes, is not shown.",
+   "reason": "The three quoted rows match the table, and across the nine displayed assessments Granite3.3 has 2–22 applicable subitems and automatic quote correctness of 0.00–0.56."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "Across 9 assessments of 7 papers (3 to 34 applicable subitems per assessment), Llama3.2 achieved 0.00 to 0.46 quote correctness by automatic matching.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9848559640132029,
+    "fidelity": 0.9161009646657187,
+    "numbers_in_source": 0.9759047712094934,
+    "table_cell_matches": 0.8772552515071759,
+    "_tokens": 929
+   },
+   "liquid": {
+    "relevancy": 0.9379953105602777,
+    "fidelity": 0.9523008890745357,
+    "numbers_in_source": 0.9822109721912676,
+    "table_cell_matches": 0.8345690488689224,
+    "_tokens": 835
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1111
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.966,
+    "fidelity": 0.948,
+    "numbers_in_source": 0.961,
+    "table_cell_matches": 0.876
+   },
+   "score": 0.876,
+   "spread": 0.08
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Section 2.5.1, the cited source for the count of seven papers with reference quotes, is not shown.",
+   "reason": "The quoted rows match, and across the nine visible assessments Llama3.2 has 3 to 34 applicable subitems and automatic quote correctness ranging from 0.00 to 0.46."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Manual evaluation of the supporting quotes retrieved by Gemini-2.5-pro revealed no hallucinations, with all retrieved quotes genuinely present in the original papers.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8447587619236256,
+    "fidelity": 0.9650791849196948,
+    "numbers_in_source": 0.7534822428097189,
+    "_tokens": 491
+   },
+   "liquid": {
+    "relevancy": 0.7606001568845183,
+    "fidelity": 0.8654269475643757,
+    "numbers_in_source": 0.8297254062733814,
+    "_tokens": 445
+   },
+   "baseten": {
+    "relevancy": 0.7981867777396212,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.679178699175393,
+    "_tokens": 649
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.801,
+    "fidelity": 0.936,
+    "numbers_in_source": 0.754
+   },
+   "score": 0.754,
+   "spread": 0.151
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Whether the evaluation covered multiple original papers.",
+   "reason": "The full highlighted quote matches and reports that manual evaluation found no hallucinations and confirmed that the retrieved quotes appeared in the original paper."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Discrepancies between automatic (21% to 73%) and manual (80% to 97%) quote correctness for Gemini-2.5-pro occurred mainly because the LLM captured the relevant text while omitting irrelevant leading or trailing words from the reference quote, or quoted a different equally correct passage.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8807357849894493,
+    "fidelity": 0.9313541173839788,
+    "numbers_in_source": 0.988546200557645,
+    "_tokens": 647
+   },
+   "liquid": {
+    "relevancy": 0.6794797559540494,
+    "fidelity": 0.9437774486750002,
+    "numbers_in_source": 0.983756763328956,
+    "_tokens": 592
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 805
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.828,
+    "fidelity": 0.938,
+    "numbers_in_source": 0.959
+   },
+   "score": 0.828,
+   "spread": 0.245
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "The Gemini-2.5-pro attribution and the automatic (21%–73%) and manual (80%–97%) quote correctness ranges.",
+   "reason": "The full highlighted quote matches and supports the stated reasons for the discrepancies, but the crop does not show the percentages needed to verify the comparison."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "Granite3.3 and Llama3.2 frequently falsely predicted 'not reported' and returned no quote, limiting evaluable applicable subitems in Table 2 to 2–22 for Granite3.3 and 3–34 for Llama3.2 compared with 19–50 for Gemini-2.5-pro and 16–49 for GPT-5.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8433926652624238,
+    "fidelity": 0.9364754980926546,
+    "numbers_in_source": 0.9909366281967462,
+    "table_cell_matches": 0.7502156806648128,
+    "_tokens": 926
+   },
+   "liquid": {
+    "relevancy": 0.7089106089513957,
+    "fidelity": 0.9050075616367265,
+    "numbers_in_source": 0.9918622051644941,
+    "table_cell_matches": 0.8783303301595949,
+    "_tokens": 875
+   },
+   "baseten": {
+    "relevancy": 0.7310585786300049,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.7057850278370112,
+    "_tokens": 1103
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.761,
+    "fidelity": 0.931,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.778
+   },
+   "score": 0.761,
+   "spread": 0.173
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table 2 is outside the crop, so the applicable-subitem ranges and the numerical comparison across models were not verified.",
+   "reason": "The full highlighted quote matches and confirms that Granite3.3 and Llama3.2 often falsely predicted “not reported” and therefore returned no quote; no numerical values are attributed to this crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "Across 89 assessments of 70 papers, Gemini-2.5-pro was the fastest model with a mean time of 18.8 minutes (range 14.3–23.9) and median 18.4 minutes (IQR 17.3–20.2) per assessment, at a mean API cost of 1.34 USD per assessment (total 119 USD).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9872735717989473,
+    "fidelity": 0.8160063704128306,
+    "numbers_in_source": 0.9876592741649816,
+    "table_cell_matches": 0.9407152788937458,
+    "_tokens": 1020
+   },
+   "liquid": {
+    "relevancy": 0.8484375970874274,
+    "fidelity": 0.44245746465890584,
+    "numbers_in_source": 0.816258906920776,
+    "table_cell_matches": 0.9206097969372273,
+    "_tokens": 932
+   },
+   "baseten": {
+    "relevancy": 0.9525741268224334,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8670357598021706,
+    "_tokens": 1211
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.929,
+    "fidelity": 0.713,
+    "numbers_in_source": 0.925,
+    "table_cell_matches": 0.909
+   },
+   "score": 0.713,
+   "spread": 0.438
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 89 assessments, the 70 papers, and the other models’ timing results needed to verify that Gemini-2.5-pro was the fastest.",
+   "reason": "Both quoted spans are visible, and the Gemini-2.5-pro row matches the reported timing and cost figures."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (mean vs median, range vs IQR, minutes, total vs per-assessment cost), the 89 assessments of 70 papers, and the other models' times that the 'fastest' claim relies on are not in the crop.",
+   "reason": "The Gemini-2.5-pro row (18.8 (14.3–23.9), 18.4 (17.3–20.2), 119, 1.34) and the highlighted sentence (1.34 for Gemini-2.5-pro) match the finding's values, and nothing in the crop contradicts it."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "Across 89 assessments of 70 papers, GPT-5 required a mean time of 25.7 minutes (range 14.9–43.5) and median 24.9 minutes (IQR 22.2–28.4) per assessment, with the lowest proprietary API cost at a mean of 0.93 USD per assessment (total 83 USD).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9874082347848712,
+    "fidelity": 0.8295118270505729,
+    "numbers_in_source": 0.9943669444954925,
+    "table_cell_matches": 0.9543138306427162,
+    "_tokens": 959
+   },
+   "liquid": {
+    "relevancy": 0.9108050410931221,
+    "fidelity": 0.6053266467051872,
+    "numbers_in_source": 0.932393922058789,
+    "table_cell_matches": 0.9538516878205946,
+    "_tokens": 870
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1135
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.956,
+    "fidelity": 0.776,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.915
+   },
+   "score": 0.776,
+   "spread": 0.288
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The footnote reporting 89 assessments of 70 papers and the other proprietary API rows needed to verify the lowest-cost ranking are not shown.",
+   "reason": "The full highlighted GPT-5 row matches the quote and all reported time and cost values drawn from that row, with nothing visible that contradicts the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "Across 89 assessments of 70 papers, local model Llama3.2 required a mean time of 19.9 minutes (range 10.1–37.2) and median 18.6 minutes (IQR 16.0–22.0) per assessment, with no direct financial costs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.988626281881283,
+    "fidelity": 0.9769898722976348,
+    "numbers_in_source": 0.9939142746168018,
+    "table_cell_matches": 0.963571131740049,
+    "_tokens": 880
+   },
+   "liquid": {
+    "relevancy": 0.9338367579315597,
+    "fidelity": 0.9763909012544021,
+    "numbers_in_source": 0.9932658085556062,
+    "table_cell_matches": 0.9490496552306851,
+    "_tokens": 801
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1061
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.951
+   },
+   "score": 0.951,
+   "spread": 0.055
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The footnote reporting 89 assessments of 70 papers is outside the crop.",
+   "reason": "The Llama3.2 row shows 19.9 (10.1–37.2) and 18.6 (16.0–22.0) in the expected order, and the highlighted text confirms that the locally run model had no direct financial costs."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "Across 89 assessments of 70 papers, local model Granite3.3 required a mean time of 29.0 minutes (range 18.1–59.8) and median 28.7 minutes (IQR 23.9–32.1) per assessment, with no direct financial costs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.989786492557303,
+    "fidelity": 0.962992038759781,
+    "numbers_in_source": 0.9935295799639781,
+    "table_cell_matches": 0.9619971358846737,
+    "_tokens": 847
+   },
+   "liquid": {
+    "relevancy": 0.9171639131195839,
+    "fidelity": 0.7433577872574367,
+    "numbers_in_source": 0.9617702796708202,
+    "table_cell_matches": 0.9650290515332739,
+    "_tokens": 772
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1028
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.892,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.95
+   },
+   "score": 0.892,
+   "spread": 0.227
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The footnote reporting 89 assessments of 70 papers, Granite3.3's local deployment, and whether the two NA entries mean no direct financial costs.",
+   "reason": "The full highlighted Granite3.3 row matches the quote and reports the stated mean, range, median, and IQR in the expected positions."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "Across 89 assessments of 70 papers, local model Gemma3 was the slowest model with a mean time of 34.2 minutes (range 25.4–69.8) and median 32.8 minutes (IQR 30.1–35.1) per assessment, with no direct financial costs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9889809276366457,
+    "fidelity": 0.8904751705152967,
+    "numbers_in_source": 0.985328061593777,
+    "table_cell_matches": 0.9629708587839199,
+    "_tokens": 931
+   },
+   "liquid": {
+    "relevancy": 0.908908940365952,
+    "fidelity": 0.6968409719892698,
+    "numbers_in_source": 0.9528232557911299,
+    "table_cell_matches": 0.9553544005013258,
+    "_tokens": 848
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9579122720843811,
+    "_tokens": 1104
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.818,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.959
+   },
+   "score": 0.818,
+   "spread": 0.194
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The footnote reporting 89 assessments of 70 papers, Gemma3’s local deployment, and the cost-column headers; the row shows NA rather than an explicit zero cost.",
+   "reason": "The highlighted text and Gemma3 row match the quote and timing values, and Gemma3’s mean of 34.2 minutes is the highest of the five models listed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "id": "F20",
+  "tier": "secondary",
+  "statement": "Restricting a convenience sample of 154 manually double-reviewer TRIPOD-scored papers to publicly available open-access articles to comply with publisher terms for proprietary LLMs reduced the evaluation set to 70 papers (89 separate study-type assessments per LLM), of which 7 papers had reference text quotes.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5064128696863965,
+    "fidelity": 0.4896622133399985,
+    "numbers_in_source": 0.6558704602205894,
+    "_tokens": 715
+   },
+   "liquid": {
+    "relevancy": 0.45962904341445415,
+    "fidelity": 0.8019817250196203,
+    "numbers_in_source": 0.9206097969372273,
+    "_tokens": 649
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.8519528019683106,
+    "numbers_in_source": 0.9324533088603709,
+    "_tokens": 867
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.478,
+    "fidelity": 0.715,
+    "numbers_in_source": 0.836
+   },
+   "score": 0.478,
+   "spread": 0.362
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Spiero-et-al-2026-Using-large-language-models-fo/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "89 separate study-type assessments per LLM",
+   "reason": "The complete highlighted quote confirms that publisher restrictions reduced the sample from 154 manually double-reviewer-scored papers to 70 publicly available papers, 7 of which had reference text quotes."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The '89 separate study-type assessments per LLM' figure is not in the crop or the quoted spans, so it must be checked elsewhere (for example Appendix E). The crop also does not show that the 70 papers are open-access beyond 'publicly available'.",
+   "reason": "The highlighted text shows all three quoted spans in full: 154 papers reduced to 70 because of publisher terms for the proprietary LLMs, and 7 of those 70 with reference text quotes."
+  },
+  "final": "pass"
+ }
+]

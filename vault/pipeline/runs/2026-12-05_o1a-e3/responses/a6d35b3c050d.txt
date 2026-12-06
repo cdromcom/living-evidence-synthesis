@@ -1,0 +1,18 @@
+```json
+{"adjudications": [
+  {"id": "F4",
+   "verdict": "A",
+   "fields": [
+     {"field": "table_or_figure", "a": "text", "b": "Not reported", "correct": "text (Results, running text; Fig. 1b shows the same data graphically)", "pdf_page": 4, "table_or_figure": "text", "row": "Not applicable", "column": "Not applicable", "span": "mean major-error scores ranged from 4.73 (95% CI 3.75 to 5.62; Haiku 4.5) to 8.65 (8.15 to 9.00; Opus 5.5) out of 9 points, and ten of the 15 models scored between 6 and 8. The 491 human reviews scored 2.40."},
+     {"field": "numbers[6].value (model major-error detection range)", "a": "53 to 96 %", "b": "not extracted", "correct": "53 to 96 %", "pdf_page": 1, "table_or_figure": "text (Abstract, Results)", "row": "Not applicable", "column": "Not applicable", "span": "On the original reports, the models' major-error detection scores ranged from 53% to 96%."}
+   ],
+   "reason": "Both readers give the same values (4.73, 8.65, 2.40, CIs, n=491). B only omits the 53–96% abstract range and the 10-of-15 count, and marks the locator 'Not reported' although the text locates them. A's percentages follow from the point scores (4.73/9 ≈ 53%, 8.65/9 ≈ 96%). The 27% human figure is on page 1, and 2.40/9 ≈ 27%."},
+  {"id": "F8",
+   "verdict": "A",
+   "fields": [
+     {"field": "table_or_figure", "a": "text", "b": "Not reported", "correct": "text (Results, memory-probe paragraph; details in Supplementary Fig. 3)", "pdf_page": 5, "table_or_figure": "text", "row": "Not applicable", "column": "Not applicable", "span": "Without a test paper, Fable 5 and Opus 5 listed 7 and Opus 5.5 listed 11 of the 14 error types, which are described in the reports of the original study."},
+     {"field": "numbers[1].value (error types listed by Fable 5 and Opus 5)", "a": "7", "b": "7 each", "correct": "7 (each of Fable 5 and Opus 5)", "pdf_page": 5, "table_or_figure": "text", "row": "Not applicable", "column": "Not applicable", "span": "Fable 5 and Opus 5 listed 7 and Opus 5.5 listed 11 of the 14 error types"}
+   ],
+   "reason": "The substantive content agrees: five models probed, none could name the papers, locate errors or recall the key, 7/7/11 of 14 error types listed, and trials behind papers 1 and 3 recognized by four models. The readers differ only in wording ('7' vs '7 each') and in whether the locator is given. The text is clear, so A's locators are correct."}
+]}
+```

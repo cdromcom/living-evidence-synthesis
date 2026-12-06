@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "VerT5erini checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open than on SciFact-Orig (F1 score: 36.4% vs. 68.2%).",
+      "quote": "VERT5ERINI 64.0 73.0 68.2 25.01.9 67.22.9 36.42.2 27.53.2",
+      "page": 6
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "ParagraphJoint checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open than on SciFact-Orig (F1 score: 50.3% vs. 69.1%).",
+      "quote": "PARAGRAPHJOINT 75.8 63.5 69.1 54.73.2 46.53.5 50.32.7 40.53.1",
+      "page": 6
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "MultiVerS checked biomedical claims against S2ORC abstracts and had the highest F1 score against expert annotations on SciFact-Open, but scored lower there than on SciFact-Orig (F1 score: 52.4% vs. 72.5%).",
+      "quote": "MULTIVERS 73.8 71.2 72.5 73.62.9 40.73.3 52.43.0 44.93.7",
+      "page": 6
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "MultiVerS10 checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open than on SciFact-Orig (F1 score: 51.3% vs. 67.6%).",
+      "quote": "MULTIVERS10 63.0 73.0 67.6 49.63.0 53.03.7 51.32.4 43.43.4",
+      "page": 6
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "ARSJoint checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open, where it did not contribute to the evidence pool, than on SciFact-Orig (F1 score: 41.4% vs. 71.2%).",
+      "quote": "ARSJOINT ∗ 72.2 70.3 71.2 46.12.9 37.63.4 41.42.7 -",
+      "page": 6
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "ParagraphJoint, VerT5erini, MultiVerS, MultiVerS10, and ARSJoint checked biomedical claims and agreed less on which S2ORC abstracts provided evidence when abstracts were newly added than when they were in SciFact-Orig (Jaccard: 0.04-0.20 vs. 0.51-0.77).",
+      "quote": "Overlap is relatively high (≥ 0.5) for predictions involving abstracts that were found in SCIFACT-ORIG, and is much lower (≤ 0.2) on abstracts added in SCIFACT-OPEN.",
+      "page": 7
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F1", "link": "Q-Q2", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F2", "link": "Q-Q1", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F2", "link": "Q-Q2", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F3", "link": "Q-Q2", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F4", "link": "Q-Q1", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F4", "link": "Q-Q2", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F5", "link": "Q-Q1", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F5", "link": "Q-Q2", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F6", "link": "Q-Q1", "reason": "No question wording was supplied, and evidence cannot link directly to questions."},
+    {"node": "E-F6", "link": "Q-Q2", "reason": "No question wording was supplied, and evidence cannot link directly to questions."}
+  ]
+}

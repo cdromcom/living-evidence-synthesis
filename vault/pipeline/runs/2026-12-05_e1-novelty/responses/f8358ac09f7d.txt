@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "NOVGAUGE evaluates judgment after candidate papers are retrieved.",
+      "quote_end": "full retrieval process is left to future work.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 22,
+      "quote_start": "On the 60 contested records, GPT-5.2 reaches 80% accuracy,",
+      "quote_end": "because the two lenient judges make correlated errors.",
+      "locator": "Appendix K.3, Table 21",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "Domain scope. All data derives from ICLR and",
+      "quote_end": "arXiv surveys. Cross-disciplinary generalization is untested.",
+      "locator": "Limitations",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 19,
+      "quote_start": "Hallucination Rate and Mismatch Rate standard deviations are omitted",
+      "quote_end": "available in the released per-sample raw counts.",
+      "locator": "Appendix H",
+      "confidence": "high"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 9,
+      "quote_start": "LLM judge dependency. The cascading metric relies on LLM",
+      "quote_end": "another capable model at some cost in comparability.",
+      "locator": "Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We evaluate 18 LLMs spanning frontier systems, mid-scale",
+      "quote_end": "mid-scale open-weight models, and specialised peer-review models.",
+      "locator": "Section 4.1",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "The benchmark’s human-review effort prioritized a test-heavy 2026 split,",
+      "quote_end": "training split that is not released with this benchmark.",
+      "locator": "Appendix D.8",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 6,
+      "quote_start": "This experiment tests whether more paper context improves novelty",
+      "quote_end": "abstract only, abstract plus introduction, and full paper.",
+      "locator": "Section 4.2",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 18,
+      "quote_start": "Per-model raw F1 and Verified F1 with cross-sample standard",
+      "quote_end": "samples (same samples used to compute Table 3).",
+      "locator": "Appendix H, Table 11",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "partial",
+      "page": 6,
+      "quote_start": "A human validation study on 100 non-hallucinated positive outputs",
+      "quote_end": "with Cohen’s κ = 0.74 (details in Appendix K).",
+      "locator": "Section 4.4",
+      "confidence": "medium"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 15,
+      "quote_start": "The 236 released pairs are a deliberately selected, content-available",
+      "quote_end": "high-precision filtering for evaluation rather than prevalence estimation.",
+      "locator": "Appendix D.9",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "Raw F1 increases for 13 of 18 models, with",
+      "quote_end": "models, with a mean loss of 5.0 points.",
+      "locator": "Section 5.2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "The best-performing model, GPT-5.5, achieves 43–72% Verified F1",
+      "quote_end": "correctness is conditioned on faithful evidence grounding.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 2,
+      "quote_start": "A systematic evaluation of 18 LLMs revealing that even",
+      "quote_end": "with failure patterns varying sharply across dimensions.",
+      "locator": "Section 1",
+      "confidence": "high"
+    }
+  ]
+}
+```

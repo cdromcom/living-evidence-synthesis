@@ -1,0 +1,40 @@
+```json
+{
+  "id": "E-F17",
+  "numbers": [
+    {
+      "number": "255",
+      "found_in": "numbers_list",
+      "where": "MIDL 2026 evaluation set size on printed page 10"
+    },
+    {
+      "number": "2026",
+      "found_in": "numbers_list",
+      "where": "part of MIDL 2026 dataset name in numbers_list and finding"
+    },
+    {
+      "number": "0.1891",
+      "found_in": "span",
+      "where": "Table 2 Paper Reviewer F1 Score, also in numbers_list and screenshot"
+    },
+    {
+      "number": "0.41",
+      "found_in": "span",
+      "where": "Table 2 Paper Reviewer Accuracy, also in numbers_list and screenshot"
+    }
+  ],
+  "fidelity_problems": [
+    "unsupported comparison to Novelty Reviewer not present in the finding, span, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Paper Reviewer rated novelty in 255 MIDL 2026 medical imaging research reports, evaluated against reviewer consensus (F1 score = 0.1891; accuracy = 0.41).",
+  "changes": [
+    {
+      "old": "matching reviewer consensus less closely than Novelty Reviewer",
+      "new": "evaluated against reviewer consensus",
+      "reason": "remove unsupported comparator (Novelty Reviewer) and comparative direction"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer, which does not appear in the finding, span, or screenshot."
+}
+```

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": false,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The Sonnet, 4o, and 4o-mini rows and the column headers are outside the crop, so the full model ranking and the seven-of-eight count cannot be verified.",
+      "reason": "The visible prose quote and both InternVL rows match and show the lowest sensitivity when both components are perturbed, but the cropped-off rows prevent verification of the full quote, numbers, and comparison."
+    }
+  ]
+}

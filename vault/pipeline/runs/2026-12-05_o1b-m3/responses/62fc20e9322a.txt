@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F26",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Few-shot setting, F1-macro metric label, BERT and dataset column headers, and the caption defining the significance markers.",
+      "reason": "The highlighted row contains all three reported scores with double asterisks, but the crop lacks the headers and caption needed to verify their dataset assignments and the p < 0.05 threshold."
+    }
+  ]
+}

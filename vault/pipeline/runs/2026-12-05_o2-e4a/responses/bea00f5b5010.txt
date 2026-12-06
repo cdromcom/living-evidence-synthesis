@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F18",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not explicitly state that the 117 cases are the same abstracts misclassified under both Basic and CoT prompts.",
+      "reason": "The highlighted rows and paragraph match the quoted spans and reported values, including the higher Few-Shot recovery rate for extraction-induced cases (43.1%) than for classification-inherent cases (18.2%)."
+    }
+  ]
+}

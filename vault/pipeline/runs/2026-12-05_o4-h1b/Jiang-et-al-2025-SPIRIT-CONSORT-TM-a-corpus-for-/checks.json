@@ -1,0 +1,1259 @@
+[
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across all publications and checklist items at the sentence level, the PubMedBERT multi-label classifier achieved micro-averaged precision of 0.756 (95% CI 0.748-0.763), recall of 0.729 (95% CI 0.723-0.737), and F1 of 0.742 (95% CI 0.741-0.744), and macro-averaged precision of 0.702 (95% CI 0.696-0.708), recall of 0.624 (95% CI 0.622-0.627), and F1 of 0.645 (95% CI 0.641-0.648).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9952554892627549,
+    "fidelity": 0.9903552224785253,
+    "numbers_in_source": 0.9980468638841885,
+    "table_cell_matches": 0.988504732089377,
+    "_tokens": 1538
+   },
+   "liquid": {
+    "relevancy": 0.9425380524700305,
+    "fidelity": 0.9323938998214542,
+    "numbers_in_source": 0.982806875807919,
+    "table_cell_matches": 0.9558448778334996,
+    "_tokens": 1343
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1746
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.985,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.946,
+   "spread": 0.095
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The PubMedBERT multi-label classifier, sentence-level evaluation, scope across all publications, and column headers identifying the metrics and 95% confidence level.",
+   "reason": "The complete highlighted quote and all six estimates and interval bounds match the Micro and Macro rows in the stated order, with no directional claim contradicted by the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On trial protocols restricted to SPIRIT items at the sentence level, the PubMedBERT classifier achieved micro-averaged precision of 0.759 (95% CI 0.748-0.769), recall of 0.738 (95% CI 0.733-0.746), and F1 of 0.748 (95% CI 0.745-0.751), and macro-averaged precision of 0.712 (95% CI 0.706-0.719), recall of 0.661 (95% CI 0.654-0.668), and F1 of 0.668 (95% CI 0.663-0.672).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9952600286282717,
+    "fidelity": 0.9900484461930812,
+    "numbers_in_source": 0.9976464569781134,
+    "table_cell_matches": 0.9666854498139027,
+    "_tokens": 1541
+   },
+   "liquid": {
+    "relevancy": 0.9507006862735488,
+    "fidelity": 0.9766559022453597,
+    "numbers_in_source": 0.9911317224343189,
+    "table_cell_matches": 0.9714106744207243,
+    "_tokens": 1325
+   },
+   "baseten": {
+    "relevancy": 0.9947798743064417,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1729
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.959
+   },
+   "score": 0.959,
+   "spread": 0.045
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the PubMedBERT model name, the trial-protocol or sentence-level context, or the column headers identifying the metrics and the 95% confidence level.",
+   "reason": "Both SPIRIT-only rows are fully visible and match the quoted values and intervals, with no directional claim contradicted by the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On results publications restricted to CONSORT items at the sentence level, the PubMedBERT classifier achieved micro-averaged precision of 0.767 (95% CI 0.758-0.774), recall of 0.729 (95% CI 0.720-0.740), and F1 of 0.748 (95% CI 0.744-0.751), and macro-averaged precision of 0.743 (95% CI 0.721-0.762), recall of 0.683 (95% CI 0.672-0.693), and F1 of 0.701 (95% CI 0.692-0.708), outperforming prior CONSORT-TM results (0.71 micro-F1 and 0.67 macro-F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9934840664119888,
+    "fidelity": 0.9787599248321026,
+    "numbers_in_source": 0.994184331879632,
+    "table_cell_matches": 0.9106609170635958,
+    "_tokens": 1687
+   },
+   "liquid": {
+    "relevancy": 0.9455894929648566,
+    "fidelity": 0.9352509608089142,
+    "numbers_in_source": 0.9897084809823832,
+    "table_cell_matches": 0.9553543854546441,
+    "_tokens": 1479
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9669140216112958,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 1903
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.978,
+    "fidelity": 0.96,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.93
+   },
+   "score": 0.93,
+   "spread": 0.07
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The PubMedBERT classifier name, the restriction to results publications, and the identification of prior work 34 as CONSORT-TM are not shown.",
+   "reason": "The highlighted table rows match all six sentence-level CONSORT-only metrics and their confidence intervals, and the highlighted prose confirms that both F1 scores are higher than those reported in prior work."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Across all publications and all 83 items at the article level, predictions derived from the PubMedBERT sentence classifier (plus a rule-based structured abstract detector) achieved micro-averaged precision of 0.887 (95% CI 0.880-0.892), recall of 0.845 (95% CI 0.842-0.847), and F1 of 0.865 (95% CI 0.862-0.867), and macro-averaged precision of 0.799 (95% CI 0.795-0.803), recall of 0.744 (95% CI 0.741-0.748), and F1 of 0.761 (95% CI 0.757-0.764).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9916222526867389,
+    "fidelity": 0.9801767417925978,
+    "numbers_in_source": 0.9932135563260814,
+    "table_cell_matches": 0.9448939447401323,
+    "_tokens": 1574
+   },
+   "liquid": {
+    "relevancy": 0.9512396472575343,
+    "fidelity": 0.9600334091439263,
+    "numbers_in_source": 0.9846549800904782,
+    "table_cell_matches": 0.9393264018497585,
+    "_tokens": 1375
+   },
+   "baseten": {
+    "relevancy": 0.9971990730328789,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1786
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.972,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.926
+   },
+   "score": 0.926,
+   "spread": 0.053
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption reporting 83 checklist items, the article-level and publication scope, and the PubMedBERT classifier and rule-based structured abstract detector are not shown.",
+   "reason": "The highlighted All-items rows show the full quote and match all six micro- and macro-averaged estimates and their confidence intervals."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On trial protocols restricted to SPIRIT items at the article level, the model achieved micro-averaged precision of 0.917 (95% CI 0.910-0.923), recall of 0.871 (95% CI 0.864-0.876), and F1 of 0.894 (95% CI 0.890-0.898), and macro-averaged precision of 0.846 (95% CI 0.842-0.853), recall of 0.793 (95% CI 0.784-0.802), and F1 of 0.810 (95% CI 0.806-0.814).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9932720098041716,
+    "fidelity": 0.9837571368570115,
+    "numbers_in_source": 0.9969303308308938,
+    "table_cell_matches": 0.961367858035339,
+    "_tokens": 1535
+   },
+   "liquid": {
+    "relevancy": 0.9687273145819647,
+    "fidelity": 0.9869178240838246,
+    "numbers_in_source": 0.9929897108466937,
+    "table_cell_matches": 0.9707615360197982,
+    "_tokens": 1319
+   },
+   "baseten": {
+    "relevancy": 0.9940889311437562,
+    "fidelity": 0.9840936082881853,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1724
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.985,
+    "fidelity": 0.985,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.955
+   },
+   "score": 0.955,
+   "spread": 0.038
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The article-level trial-protocol context, metric column headers, and 95% confidence-level label are not visible.",
+   "reason": "The highlighted SPIRIT-only rows show the complete quote and match all six estimates and interval bounds in the stated order, with each micro estimate higher than its macro counterpart."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On results publications restricted to CONSORT items at the article level, the model achieved micro-averaged precision of 0.924 (95% CI 0.917-0.931), recall of 0.918 (95% CI 0.914-0.923), and F1 of 0.921 (95% CI 0.916-0.925), and macro-averaged precision of 0.875 (95% CI 0.854-0.892), recall of 0.859 (95% CI 0.853-0.865), and F1 of 0.858 (95% CI 0.847-0.865), exceeding prior work (0.90 micro-F1 and 0.84 macro-F1).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9935459162728488,
+    "fidelity": 0.9802995376783499,
+    "numbers_in_source": 0.9933576950318203,
+    "table_cell_matches": 0.9152139909797378,
+    "_tokens": 1658
+   },
+   "liquid": {
+    "relevancy": 0.944991690854386,
+    "fidelity": 0.9831932134264341,
+    "numbers_in_source": 0.9921823569374525,
+    "table_cell_matches": 0.944387707037752,
+    "_tokens": 1454
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 1877
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.979,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.931
+   },
+   "score": 0.931,
+   "spread": 0.061
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not independently establish that the evaluated articles were results publications.",
+   "reason": "The highlighted article-level CONSORT-only rows match all reported metrics and confidence intervals, and both F1 scores are higher than the prior-work values quoted in the text."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Evaluated on all test sentences, the baseline PURE term extraction model achieved strict precision of 0.572 (95% CI 0.550-0.589), recall of 0.390 (95% CI 0.356-0.432), and F1 of 0.462 (95% CI 0.441-0.489), and lenient precision of 0.692 (95% CI 0.676-0.707), recall of 0.463 (95% CI 0.421-0.511), and F1 of 0.553 (95% CI 0.524-0.584).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.984732083818255,
+    "fidelity": 0.9826364782879533,
+    "numbers_in_source": 0.9953547974230667,
+    "table_cell_matches": 0.9609330589031374,
+    "_tokens": 1511
+   },
+   "liquid": {
+    "relevancy": 0.9294202613263113,
+    "fidelity": 0.9802989648603274,
+    "numbers_in_source": 0.9880595860449021,
+    "table_cell_matches": 0.9247327675159948,
+    "_tokens": 1323
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9770226300899744,
+    "table_cell_matches": 0.9525741268224334,
+    "_tokens": 1679
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.987,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.946,
+   "spread": 0.055
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The all-test-sentences section label, the strict and lenient metric headers, and the designation of the intervals as 95% confidence intervals are not visible.",
+   "reason": "The complete highlighted Baseline (PURE) row matches the quote, with all six estimates and interval bounds in the stated order and no directional claim contradicted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "Evaluated on all test sentences, the authors' enhanced PURE model (with prepended top-level section headers and relative sentence position embeddings) achieved strict precision of 0.554 (95% CI 0.544-0.570), recall of 0.537 (95% CI 0.530-0.542), and F1 of 0.545 (95% CI 0.539-0.552), and lenient precision of 0.683 (95% CI 0.669-0.699), recall of 0.644 (95% CI 0.637-0.650), and F1 of 0.663 (95% CI 0.655-0.669).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9887258288523337,
+    "fidelity": 0.970767359521724,
+    "numbers_in_source": 0.9930325005278196,
+    "table_cell_matches": 0.9587503648112261,
+    "_tokens": 1507
+   },
+   "liquid": {
+    "relevancy": 0.913582502580406,
+    "fidelity": 0.9563301688810888,
+    "numbers_in_source": 0.9892266862317245,
+    "table_cell_matches": 0.9490496722888966,
+    "_tokens": 1310
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1684
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.955,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.951
+   },
+   "score": 0.951,
+   "spread": 0.075
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The all-test-sentences grouping, the strict and lenient metric headers, the 95% confidence level, and the PURE model enhancements are not shown.",
+   "reason": "The complete highlighted row matches the quote and shows all six scores and interval bounds in the reported order, with the lenient scores higher than the corresponding strict scores."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "Evaluated only on test sentences containing term annotations, the baseline PURE model achieved strict precision of 0.722 (95% CI 0.697-0.745), recall of 0.390 (95% CI 0.356-0.432), and F1 of 0.505 (95% CI 0.479-0.540), and lenient precision of 0.878 (95% CI 0.861-0.892), recall of 0.463 (95% CI 0.421-0.511), and F1 of 0.604 (95% CI 0.569-0.643).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9915256817926553,
+    "fidelity": 0.9863048168053159,
+    "numbers_in_source": 0.9977355863259137,
+    "table_cell_matches": 0.9907061448547301,
+    "_tokens": 1548
+   },
+   "liquid": {
+    "relevancy": 0.8934987962820832,
+    "fidelity": 0.9841220958473049,
+    "numbers_in_source": 0.9924900115052435,
+    "table_cell_matches": 0.9798474677826143,
+    "_tokens": 1360
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9465966702001757,
+    "_tokens": 1718
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.972
+   },
+   "score": 0.951,
+   "spread": 0.098
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the strict and lenient column headers, identify the sentences as the test set, or specify the 95% confidence level.",
+   "reason": "The highlighted subset heading and Baseline (PURE) row match the quote, and all six estimates and interval bounds appear in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "Evaluated only on test sentences containing term annotations, the authors' enhanced PURE model achieved strict precision of 0.714 (95% CI 0.699-0.728), recall of 0.537 (95% CI 0.531-0.542), and F1 of 0.613 (95% CI 0.604-0.622), and lenient precision of 0.886 (95% CI 0.881-0.889), recall of 0.644 (95% CI 0.637-0.650), and F1 of 0.746 (95% CI 0.741-0.750).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9895864539426099,
+    "fidelity": 0.9848736481972336,
+    "numbers_in_source": 0.9968598205166347,
+    "table_cell_matches": 0.9886292894170371,
+    "_tokens": 1532
+   },
+   "liquid": {
+    "relevancy": 0.927111237942399,
+    "fidelity": 0.9710878628386992,
+    "numbers_in_source": 0.9891027958990132,
+    "table_cell_matches": 0.9714106646234706,
+    "_tokens": 1334
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9669140216112958,
+    "_tokens": 1710
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.986,
+    "table_cell_matches": 0.976
+   },
+   "score": 0.962,
+   "spread": 0.062
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the strict/lenient metric headers, the 95% confidence level, or whether the sentences are from the test set, and it labels the enhanced PURE model only as “Our model.”",
+   "reason": "The highlighted heading and complete row match the quoted text, and all six scores and interval bounds appear in the stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "Across 30 double-annotated trials (60 publications), article-level human inter-annotator agreement measured by Krippendorff's alpha (binary distance) improved from 0.682 in stage 1 (5 trials, pairs 001-005) to 0.756 in stage 2 (14 trials, pairs 006-019) and 0.773 in stage 3 (11 trials, pairs 020-030).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7087146622795544,
+    "fidelity": 0.8609046969841206,
+    "numbers_in_source": 0.9591863290105213,
+    "table_cell_matches": 0.893700338762615,
+    "_tokens": 1032
+   },
+   "liquid": {
+    "relevancy": 0.42825039614666655,
+    "fidelity": 0.7112901856319719,
+    "numbers_in_source": 0.8934988634212365,
+    "table_cell_matches": 0.7868847525691391,
+    "_tokens": 901
+   },
+   "baseten": {
+    "relevancy": 0.46879062662624377,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1224
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.535,
+    "fidelity": 0.837,
+    "numbers_in_source": 0.915,
+    "table_cell_matches": 0.812
+   },
+   "score": 0.535,
+   "spread": 0.28
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The stage labels, per-stage trial counts and pair ranges, and whether the trials were double-annotated are not shown.",
+   "reason": "The highlighted row shows article-level Krippendorff’s alpha (binary distance) increasing from 0.682 to 0.756 to 0.773, and the caption confirms 30 trials and 60 publications."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (stage 1/2/3) are cut off at the top of the crop. The stage definitions (5, 14 and 11 trials; pairs 001-005, 006-019, 020-030) are also not shown. The 'improved across stages' reading assumes the three columns are stages in ascending order.",
+   "reason": "The highlighted article-level row shows Krippendorff's α (binary distance) of 0.682, 0.756 and 0.773, which rise left to right, and the caption confirms 30 trials and 60 publications."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "Across 30 double-annotated trials (60 publications), sentence-level human inter-annotator agreement measured by Krippendorff's alpha (MASI distance) improved from 0.566 in stage 1 (pairs 001-005) to 0.619 in stage 2 (pairs 006-019) and 0.662 in stage 3 (pairs 020-030).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7793695629877444,
+    "fidelity": 0.9222435259086279,
+    "numbers_in_source": 0.9550757228708995,
+    "table_cell_matches": 0.9506010696400489,
+    "_tokens": 927
+   },
+   "liquid": {
+    "relevancy": 0.33839288556535163,
+    "fidelity": 0.8019816689965008,
+    "numbers_in_source": 0.9359474662106485,
+    "table_cell_matches": 0.846945123117602,
+    "_tokens": 802
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1125
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.539,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.944,
+    "table_cell_matches": 0.878
+   },
+   "score": 0.539,
+   "spread": 0.441
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption reporting 30 double-annotated trials and 60 publications, and the column headers identifying stages 1–3 and pair ranges 001–005, 006–019, and 020–030.",
+   "reason": "The complete highlighted sentence-level Krippendorff’s α (MASI distance) row matches the quote and shows an increase from 0.566 to 0.619 to 0.662."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (stage 1/2/3 and their pair ranges 001-005, 006-019, 020-030), the 30 double-annotated trials and 60 publications, and the paper's statement that agreement improved are not in the crop. The stage-to-column mapping is assumed to be left to right.",
+   "reason": "The highlighted row 'Sentence-level, Krippendorff's α (MASI distance)' shows 0.566, 0.619 and 0.662 as quoted, and the values rise left to right, which supports the 'improved' direction."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Across 30 double-annotated trials (60 publications), term-level human inter-annotator agreement measured by F1 score improved across stages from 0.300 (exact) and 0.500 (approximate) in stage 1 (pairs 001-005), to 0.548 (exact) and 0.741 (approximate) in stage 2 (pairs 006-019), and 0.599 (exact) and 0.760 (approximate) in stage 3 (pairs 020-030).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8260276154275468,
+    "fidelity": 0.9363157772937256,
+    "numbers_in_source": 0.9774041443258665,
+    "table_cell_matches": 0.9187997123643006,
+    "_tokens": 1210
+   },
+   "liquid": {
+    "relevancy": 0.3409858068555077,
+    "fidelity": 0.8145188340411822,
+    "numbers_in_source": 0.9642403727711325,
+    "table_cell_matches": 0.8945938446106848,
+    "_tokens": 1031
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1398
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.505,
+    "fidelity": 0.907,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.906
+   },
+   "score": 0.505,
+   "spread": 0.485
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The caption reporting 30 double-annotated trials and 60 publications, and the column headers identifying the stage-specific pair ranges.",
+   "reason": "The highlighted term-level row contains all six quoted F1 values, and both exact and approximate scores increase from left to right."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers mapping the three columns to stages 1, 2 and 3, the pair ranges (001-005, 006-019, 020-030), and the 30 trials / 60 publications sample size are not in the crop.",
+   "reason": "The highlighted Term-level row shows F1 (exact/approximate) of 0.300/0.500, 0.548/0.741 and 0.599/0.760, matching the quote and the statement, and both values rise left to right."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F14",
+  "tier": "secondary",
+  "statement": "Error analysis of the sentence classification model showed poor performance on infrequently reported checklist items (such as 30_Post_trial_care) and frequent confusion between semantically similar labels (such as 10a_Participants_inclusion and 10b_Center_interventionist_inclusion).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.7271278049739013,
+    "fidelity": 0.9542751880216064,
+    "numbers_in_source": 0.8487282126407573,
+    "_tokens": 578
+   },
+   "liquid": {
+    "relevancy": 0.5518318827747386,
+    "fidelity": 0.8542882099030751,
+    "numbers_in_source": 0.7945360234631076,
+    "_tokens": 524
+   },
+   "baseten": {
+    "relevancy": 0.5312093733737563,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.8175744761936437,
+    "_tokens": 736
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.603,
+    "fidelity": 0.929,
+    "numbers_in_source": 0.82
+   },
+   "score": 0.603,
+   "spread": 0.196
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and supports both poor performance on infrequently reported items and frequent confusion between similar labels."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F15",
+  "tier": "secondary",
+  "statement": "Error analysis of term extraction showed standardized items (1a_Title_Randomized, 1g_Title_Acronym, 3a_Registry_Number, 17c_Masking_Type) performed well, long-span items (1e_Title_Population, 1f_Title_Intervention, 16a_Randomization_Generation) showed large strict-vs-lenient gaps, and extremely long or lexically confusable items (20c_Statistical_methods_Analysis_population up to 72 tokens, 20d_Statistical_methods_Missing_data up to 45 tokens, 8b_Design_Framework, 17b_Masking_Not_masked) yielded lower F1 scores.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5178085305191985,
+    "fidelity": 0.9318248425089111,
+    "numbers_in_source": 0.9568500193779552,
+    "_tokens": 844
+   },
+   "liquid": {
+    "relevancy": 0.3031589534857877,
+    "fidelity": 0.8264340198766287,
+    "numbers_in_source": 0.922283164780277,
+    "_tokens": 793
+   },
+   "baseten": {
+    "relevancy": 0.4378234991142019,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9046505351008906,
+    "_tokens": 1021
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.42,
+    "fidelity": 0.884,
+    "numbers_in_source": 0.928
+   },
+   "score": 0.42,
+   "spread": 0.215
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not establish that 8b_Design_Framework and 17b_Masking_Not_masked are lexically confusable.",
+   "reason": "The crop shows all three quoted spans, confirms the 72- and 45-token maxima, and supports the reported strong performance, larger strict-versus-lenient gaps, and lower F1 scores for the respective items."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that this is an error analysis of term extraction. The characterisation of 8b_Design_Framework and 17b_Masking_Not_masked as 'lexically confusable' is the finding's own wording; the crop says only that their F1 scores are lower and gives no reason. The 1e/1f/16a 'larger discrepancies' sentence is visible in the crop but is not among the quoted spans.",
+   "reason": "All three quoted spans are fully shown and highlighted, the 72 and 45 token maxima match, and the crop supports good performance for the standardized items, larger strict-vs-lenient gaps for 1e/1f/16a, and lower F1 for 8b/17b/20c/20d."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "In the term-level dataset, 128 annotations (3%) had disjoint spans and were excluded from term extraction training and evaluation, while fixing the PURE maximum candidate span length to 10 tokens covered about 95% of term annotations.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.2964523250415693,
+    "fidelity": 0.9767683134773374,
+    "numbers_in_source": 0.9819311167184254,
+    "_tokens": 703
+   },
+   "liquid": {
+    "relevancy": 0.13323248940704166,
+    "fidelity": 0.9621930613958001,
+    "numbers_in_source": 0.9820078516496874,
+    "_tokens": 630
+   },
+   "baseten": {
+    "relevancy": 0.18242552380635632,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9740426428022031,
+    "_tokens": 855
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.204,
+    "fidelity": 0.971,
+    "numbers_in_source": 0.979
+   },
+   "score": 0.204,
+   "spread": 0.163
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "All three quoted spans are visible and confirm that 128 annotations (3%) had disjoint spans, that disjoint mentions were excluded from training and evaluation, and that a 10-token maximum span length covered about 95% of term annotations."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "All three highlighted spans are fully visible and match the quotes. The crop shows 128 annotations (3%) with disjoint spans, their exclusion from training and evaluation, and L fixed at 10 tokens covering about 95% of term annotations. The surrounding text also shows the PURE baseline and the term-level dataset."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F17",
+  "tier": "tertiary",
+  "statement": "After filtering PubMed Central candidates for a ClinicalTrials.gov identifier, the authors randomly sampled 500 articles per year and screened records until they had 100 eligible protocol–main-results pairs.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.17060810631048456,
+    "fidelity": 0.9263108261738763,
+    "numbers_in_source": 0.9607245914165512,
+    "table_cell_matches": 0.782208889782913,
+    "_tokens": 868
+   },
+   "liquid": {
+    "relevancy": 0.03865700059892157,
+    "fidelity": 0.8439240262488692,
+    "numbers_in_source": 0.9419087648454394,
+    "table_cell_matches": 0.862711480675699,
+    "_tokens": 764
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.679178699175393,
+    "_tokens": 1045
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.137,
+    "fidelity": 0.903,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.775
+   },
+   "score": 0.137,
+   "spread": 0.184
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list,number_not_in_pdf_text,span_not_found"
+  ],
+  "sampled": false,
+  "crop": null,
+  "sol": {
+   "overall": "cannot_verify",
+   "reason": "no crop could be made: the quoted span was not located in the PDF text, so there is nothing to look at"
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F18",
+  "tier": "tertiary",
+  "statement": "Across 200 articles (100 protocols and 100 results; 1,211,107 tokens, mean 6,055.54, SD 1,872.87, median 5,893.50, IQR 1,946.50), the article-level dataset contains 8,285 positive and 8,315 negative labels (mean 41.43, SD 7.54, median 42.00, IQR 10.25 of 83 items), with protocols reporting 2,841 SPIRIT items (mean 28.41, SD 5.12, median 28.00, IQR 7.00; 61.8% of considered items) and results articles reporting 2,493 CONSORT items (mean 24.93, SD 3.27, median 25.00, IQR 4.00; 75.6% of considered items, comparable to 74.3% in prior work).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3241816994656834,
+    "fidelity": 0.7509715784938901,
+    "numbers_in_source": 0.9339920375651904,
+    "table_cell_matches": 0.7843613090722437,
+    "_tokens": 1824
+   },
+   "liquid": {
+    "relevancy": 0.13457309352088717,
+    "fidelity": 0.8469450773877288,
+    "numbers_in_source": 0.9613429994010784,
+    "table_cell_matches": 0.8640749283950413,
+    "_tokens": 1679
+   },
+   "baseten": {
+    "relevancy": 0.2689414213699951,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.5621765008857981,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1985
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.243,
+    "fidelity": 0.834,
+    "numbers_in_source": 0.819,
+    "table_cell_matches": 0.801
+   },
+   "score": 0.243,
+   "spread": 0.399
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Article counts and breakdown, token statistics, the 8,315 negative labels, the 83-item denominator, and the 74.3% prior-work comparison.",
+   "reason": "The crop shows all quoted rows and percentages, and it supports the higher reporting proportion for CONSORT items in results articles (75.6%) than for SPIRIT items in protocols (61.8%)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers (mean (SD) vs median (IQR)) are not in the crop. The 200 articles, 100/100 split, token statistics, 8,315 negative labels, 83 items and the 74.3% prior-work comparison are also not shown.",
+   "reason": "All three table rows (8,285 / 41.43 (7.54) / 42.00 (10.25); 2,841 / 28.41 (5.12) / 28.00 (7.00); 2,493 / 24.93 (3.27) / 25.00 (4.00)) and the 61.8% and 75.6% sentence appear in the crop with the same values, and the higher proportion for CONSORT items than SPIRIT items is supported."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "In the article-level dataset, seven checklist items (10a_Participant_Inclusion, 11a_Intervention_Description, 12a_Outcome_Definitions, 7_Objectives, 20a_Statistical_methods_Outcomes, 3a_Registry_number, and 26a_Consent_Obtaining) were reported in more than 97% of articles, whereas three items (26b_Consent_Provisions, 31e_Sharing_Code, and 32_Informed_Consent_Materials) were reported in fewer than 4% of relevant articles.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.18921673212688223,
+    "fidelity": 0.976189510992389,
+    "numbers_in_source": 0.9816326145413049,
+    "_tokens": 758
+   },
+   "liquid": {
+    "relevancy": 0.19077760708438551,
+    "fidelity": 0.971087862838699,
+    "numbers_in_source": 0.9189035669525095,
+    "_tokens": 702
+   },
+   "baseten": {
+    "relevancy": 0.20181322226037882,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.8933094060543487,
+    "_tokens": 915
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.194,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.931
+   },
+   "score": 0.194,
+   "spread": 0.088
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches the supplied text and confirms that the seven listed items were reported in more than 97% of articles and the three least reported items in fewer than 4% of relevant articles."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "That the figures come from the 'article-level dataset' is not shown in the crop, which has only the Supplementary Table S2 caption. The crop also does not show that the items were counted in a table of per-article data.",
+   "reason": "The highlighted caption matches both quoted spans in full, lists exactly the seven items reported in more than 97% of articles and the three items reported in fewer than 4% of relevant articles, and the direction (most vs. least reported) is correct."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F20",
+  "tier": "tertiary",
+  "statement": "The sentence-level dataset contains 52,294 sentences (mean 261.47, SD 76.28, median 249.00, IQR 94.50) including 6,777 section headers, with 26,613 annotated sentences (58.5% excluding section headers; mean 133.07, SD 50.47, median 128.00, IQR 57.75) carrying 30,960 annotations (mean 154.80, SD 58.74, median 147.00, IQR 61.75; average 1.16 items per annotated sentence and 0.68 per sentence overall, with 11a_Intervention_Description averaging 20.36 and 12a_Outcomes_Definitions averaging 19.15 sentences per paper).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.13709222221371223,
+    "fidelity": 0.6008623490501032,
+    "numbers_in_source": 0.8406031395827109,
+    "table_cell_matches": 0.9023708355480488,
+    "_tokens": 1525
+   },
+   "liquid": {
+    "relevancy": 0.1121276444228025,
+    "fidelity": 0.9255334083483534,
+    "numbers_in_source": 0.967295737951592,
+    "table_cell_matches": 0.9278885276010448,
+    "_tokens": 1360
+   },
+   "baseten": {
+    "relevancy": 0.18242552380635632,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.8519528019683106,
+    "table_cell_matches": 0.8175744761936437,
+    "_tokens": 1699
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.144,
+    "fidelity": 0.828,
+    "numbers_in_source": 0.887,
+    "table_cell_matches": 0.883
+   },
+   "score": 0.144,
+   "spread": 0.357
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 6,777 section headers, the overall average of 0.68 annotations per sentence, and the per-paper averages of 20.36 for 11a_Intervention_Description and 19.15 for 12a_Outcomes_Definitions.",
+   "reason": "The crop shows all quoted spans, and the visible table values and text support the reported counts, summary statistics, 58.5% annotation rate excluding section headers, and average of 1.16 items per annotated sentence."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table's column headers (mean (SD), median (IQR)) are cut off, so the labels are not visible. The 6,777 section headers, the 0.68 annotations per sentence overall, and the 11a_Intervention_Description (20.36) and 12a_Outcomes_Definitions (19.15) per-paper averages are also not in the crop.",
+   "reason": "The crop shows every quoted table value (52,294; 26,613; 30,960 with their paired statistics), the 58.5% annotation rate excluding section headers, and the 1.16 items per annotated sentence, all matching the finding."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "id": "F21",
+  "tier": "tertiary",
+  "statement": "The term-level dataset includes 4,231 annotations (mean 21.16, SD 7.37, median 20.50, IQR 10.00), 3,926 unique term mentions (mean 19.63, SD 6.49, median 20.00, IQR 9.00), and 2,654 unique term types (mean 13.27, SD 3.05, median 14.00, IQR 4.00 out of 22 items), with registry number, title population/intervention, and sample size annotated in over 90% of articles, title framework and centers in under 10% of titles, and 17a_Masking_People_Masked most frequent (381 instances).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.15742227040741286,
+    "fidelity": 0.7253371476875039,
+    "numbers_in_source": 0.9343935256128422,
+    "table_cell_matches": 0.9224790700527019,
+    "_tokens": 1401
+   },
+   "liquid": {
+    "relevancy": 0.0668810591595924,
+    "fidelity": 0.8038110840607992,
+    "numbers_in_source": 0.9393264219552043,
+    "table_cell_matches": 0.8855499760320923,
+    "_tokens": 1297
+   },
+   "baseten": {
+    "relevancy": 0.13296424019782924,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.7549149868676283,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1593
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.119,
+    "fidelity": 0.807,
+    "numbers_in_source": 0.876,
+    "table_cell_matches": 0.846
+   },
+   "score": 0.119,
+   "spread": 0.191
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o4-h1b/Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 22-item denominator, the items annotated in over 90% of articles, and the preceding text identifying title framework and centers as the items reported in less than 10% of titles.",
+   "reason": "The crop shows all quoted spans, matches the three rows of statistics, and confirms that 17a_Masking_People_Masked was most frequent at 381 instances."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (which column is mean/SD and which is median/IQR) are not in the crop. The 'out of 22 items' scale is not shown. The claims that registry number, title population/intervention and sample size are annotated in over 90% of articles are not shown. The subject of 'are reported in less than 10% of the titles' (title framework and centers) is cut off and not in the crop.",
+   "reason": "The three table rows (4,231 / 21.16 (7.37) / 20.50 (10.00); 3,926 / 19.63 (6.49) / 20.00 (9.00); 2,654 / 13.27 (3.05) / 14.00 (4.00)) and the 17a_Masking_People_Masked sentence (381 instances) all appear exactly as quoted, and the crop contradicts none of them."
+  },
+  "final": "pass"
+ }
+]

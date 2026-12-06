@@ -1,0 +1,1078 @@
+[
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across 11 general-purpose LLMs evaluated zero-shot on 1,684 NovBench papers, GPT-4o achieved the highest Relevance (3.6983), Coverage (0.2332), and Correctness (0.6979), Qwen3-14B achieved the highest Clarity (0.6634), and GPT-5 scored lower across all four metrics (Relevance 3.2772, Coverage 0.1591, Clarity 0.6209, Correctness 0.4830).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9770817313948876,
+    "fidelity": 0.6508385973602268,
+    "numbers_in_source": 0.9490863760066469,
+    "table_cell_matches": 0.9278382605673129,
+    "_tokens": 1517
+   },
+   "liquid": {
+    "relevancy": 0.9301748277794349,
+    "fidelity": 0.924732767515995,
+    "numbers_in_source": 0.9723581887958076,
+    "table_cell_matches": 0.924732767515995,
+    "_tokens": 1354
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9579122720843811,
+    "table_cell_matches": 0.9626731126558706,
+    "_tokens": 1676
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.838,
+    "numbers_in_source": 0.96,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.838,
+   "spread": 0.289
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The full set of 11 models, the 1,684-paper sample size, and the column headers identifying the zero-shot setting.",
+   "reason": "The quoted rows are fully visible and match the reported values; boldface marks GPT-4o’s leads in Relevance, Coverage, and Correctness and Qwen3-14B’s lead in Clarity, while GPT-5 scores lower on all four metrics."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Under few-shot prompting with 2 demonstration examples on 1,684 NovBench papers, GPT-4o led general LLMs in Relevance (3.5609), Coverage (0.2391), and Correctness (0.7091), while gpt-oss-120b led in Clarity (0.6613); relative to zero-shot, few-shot generally improved Coverage and Correctness at the cost of lower Relevance.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9839248659981076,
+    "fidelity": 0.7861746013871129,
+    "numbers_in_source": 0.9588258814630699,
+    "table_cell_matches": 0.9267740122788781,
+    "_tokens": 1108
+   },
+   "liquid": {
+    "relevancy": 0.9171639131195839,
+    "fidelity": 0.7926424897150136,
+    "numbers_in_source": 0.9431609156332198,
+    "table_cell_matches": 0.933118962856365,
+    "_tokens": 992
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1283
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.962,
+    "fidelity": 0.815,
+    "numbers_in_source": 0.952,
+    "table_cell_matches": 0.933
+   },
+   "score": 0.815,
+   "spread": 0.081
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The two demonstration examples, the sample size of 1,684 NovBench papers, and the table headers identifying the prompting settings and metrics are not shown.",
+   "reason": "The quoted rows and passage are readable, the four reported scores match the visible entries, and the crop supports both the rankings among the displayed models and the trade-off of higher Coverage and Correctness for lower Relevance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "Under RAG prompting retrieving 5 related ACL/EMNLP/NAACL (2019–2022) papers per paper, Gemini-2.5-flash led general LLMs in Relevance (3.5089), Coverage (0.2270), and Clarity (0.6682, highest Clarity overall), while GPT-4o led in Correctness (0.6965); RAG generally improved Clarity while lowering Relevance relative to zero-shot and few-shot.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9772161206105956,
+    "fidelity": 0.4232307984450736,
+    "numbers_in_source": 0.8325998402984714,
+    "table_cell_matches": 0.9092283915073639,
+    "_tokens": 1188
+   },
+   "liquid": {
+    "relevancy": 0.8945938446106848,
+    "fidelity": 0.6693271558834542,
+    "numbers_in_source": 0.909861438966335,
+    "table_cell_matches": 0.9437774486750002,
+    "_tokens": 1068
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.7981867777396212,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1360
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.952,
+    "fidelity": 0.63,
+    "numbers_in_source": 0.892,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.63,
+   "spread": 0.375
+  },
+  "why_vision": [
+   "checks disagree",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Appendix E retrieval setup (five papers per target paper from ACL, EMNLP, and NAACL, 2019–2022), the table headers, and any rows above the crop needed to confirm the overall Clarity ranking.",
+   "reason": "The crop shows the full quoted spans and matching scores in the named rows, supports the rankings among the visible models, and explicitly reports higher Clarity and lower Relevance under RAG."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Column headers (metric names and zero-shot/few-shot/RAG grouping) are not in the crop, so the mapping is inferred from the finding and the adjacent text. The crop also does not show the retrieval setup (5 ACL/EMNLP/NAACL 2019–2022 papers) or the rest of the table, so 'led general LLMs' rests on the bold markings. The GPT-4o row is slightly clipped at the top, but its numbers are legible.",
+   "reason": "In the third column group the bold values match the finding (Gemini 3.5089, 0.2270 and 0.6682; GPT-4o 0.6965 for Correctness), and the highlighted text states higher Clarity and lower Relevance under RAG. Gemini's own Relevance rises slightly under RAG (3.4711 to 3.5089), but the finding's 'generally' covers this and GPT-4o falls as claimed."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "Among 8 peer-review-specialized LLMs on NovBench, SEA-S led specialized models in Relevance (3.6304 zero-shot; 3.4091 few-shot; 3.5170 RAG), Clarity (0.6630; 0.6519; 0.6662), and Correctness (0.7162; 0.7149; 0.6740—highest overall in zero-shot and few-shot), while SEA-E achieved the highest Coverage across all models (0.2610 zero-shot; 0.2483 few-shot; 0.2712 RAG), and CycleReviewer-70B reached 3.4632 Relevance and 0.6326 Correctness zero-shot.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9858461027005385,
+    "fidelity": 0.7516157548373648,
+    "numbers_in_source": 0.9639064698587531,
+    "table_cell_matches": 0.9678169062288976,
+    "_tokens": 1836
+   },
+   "liquid": {
+    "relevancy": 0.8923938078141637,
+    "fidelity": 0.7017027712545126,
+    "numbers_in_source": 0.926326235117654,
+    "table_cell_matches": 0.9180379566796089,
+    "_tokens": 1667
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9740426428022031,
+    "_tokens": 2059
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.953,
+    "fidelity": 0.782,
+    "numbers_in_source": 0.948,
+    "table_cell_matches": 0.953
+   },
+   "score": 0.782,
+   "spread": 0.192
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop omits the column headers, the NovBench label, and the other model rows needed to independently verify the overall Correctness and Coverage rankings.",
+   "reason": "All three quoted rows are visible, the reported scores match their table entries, and the eight visible rows support the stated rankings among specialized models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "Five fine-tuned peer-review LLMs (Reviewer2, Llama-OpenReviewer-8B, DeepReviewer-7B, DeepReviewer-14B, and CycleReviewer-8B) underperformed general LLMs due to instruction-following failures, with Reviewer2 collapsing from 1.8377 Relevance and 0.4517 Correctness in zero-shot to 0.1556 Relevance, 0.0000 Coverage, 0.0184 Clarity, and 0.0709 Correctness under RAG, and Llama-OpenReviewer-8B scoring 2.1293 Relevance and 0.2216 Correctness zero-shot (1.2235 Relevance and 0.1031 Correctness under RAG).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9830997099454112,
+    "fidelity": 0.6794221929927522,
+    "numbers_in_source": 0.9603489972386967,
+    "table_cell_matches": 0.9386745757001339,
+    "_tokens": 1628
+   },
+   "liquid": {
+    "relevancy": 0.931661596911407,
+    "fidelity": 0.8855499760320923,
+    "numbers_in_source": 0.9800744622161789,
+    "table_cell_matches": 0.8956789152485337,
+    "_tokens": 1506
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1825
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.832,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.909
+   },
+   "score": 0.832,
+   "spread": 0.253
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The table headers and metric scales, the full five-model roster, the comparison with general LLMs, and evidence that instruction-following failures caused the overall underperformance.",
+   "reason": "Both visible rows match the quoted values and show lower relevance and correctness in the reported RAG columns than in the zero-shot columns, while the highlighted prose confirms repetitive CycleReviewer evaluations and null or empty DeepReviewer evaluations."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "Human reviewer novelty evaluations achieved a Relevance score of 2.7899 on NovBench, which was lower than all 11 general-purpose LLMs in zero-shot (2.9475 to 3.6983) and top specialized LLMs (SEA-S 3.6304, CycleReviewer-70B 3.4632, SEA-E 3.4259).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9837838516891184,
+    "fidelity": 0.6905745740860305,
+    "numbers_in_source": 0.9681563189607976,
+    "table_cell_matches": 0.6476121593229422,
+    "_tokens": 889
+   },
+   "liquid": {
+    "relevancy": 0.9247327429621359,
+    "fidelity": 0.9040091525055919,
+    "numbers_in_source": 0.9750212202142489,
+    "table_cell_matches": 0.86941481543974,
+    "_tokens": 818
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9241418199787566,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1077
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.964,
+    "fidelity": 0.84,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.807
+   },
+   "score": 0.807,
+   "spread": 0.257
+  },
+  "why_vision": [
+   "flagged: multi_page,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The count of 11 general-purpose LLMs, their zero-shot Relevance range (2.9475–3.6983), the three specialized-model scores, and the table headers.",
+   "reason": "The crop shows the Human row with a score of 2.7899 and the complete highlighted sentence stating that Human scores relatively lower on Relevance."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "Compared against human reviewer sentiment polarity distributions on NovBench, GPT-4o produced a similar proportion of positive evaluations but fewer negative and more neutral evaluations, whereas SEA-S produced substantially more negative and fewer positive evaluations.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9686140333834298,
+    "fidelity": 0.9726043834235927,
+    "numbers_in_source": 0.9118186971707477,
+    "_tokens": 488
+   },
+   "liquid": {
+    "relevancy": 0.8956788822858928,
+    "fidelity": 0.9412730150477953,
+    "numbers_in_source": 0.8585522510574409,
+    "_tokens": 444
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.7772998611746911,
+    "_tokens": 643
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.945,
+    "fidelity": 0.967,
+    "numbers_in_source": 0.849
+   },
+   "score": 0.849,
+   "spread": 0.135
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not name NovBench or identify the humans as reviewers.",
+   "reason": "The complete highlighted quote matches the supplied text and supports all stated sentiment comparisons."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On 100 randomly selected NovBench samples evaluated pairwise by 4 NLP experts, the proposed four-dimensional automatic metrics correlated strongly with aggregated human judgments (Spearman ρ = 0.61, p < 0.001) and matched human model preference with 78% agreement.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9913452118335114,
+    "fidelity": 0.7805703820752437,
+    "numbers_in_source": 0.9282660490355784,
+    "_tokens": 772
+   },
+   "liquid": {
+    "relevancy": 0.9231077211580132,
+    "fidelity": 0.8074314582444966,
+    "numbers_in_source": 0.9726671973157198,
+    "_tokens": 702
+   },
+   "baseten": {
+    "relevancy": 0.9953904278206259,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 924
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.818,
+    "numbers_in_source": 0.949
+   },
+   "score": 0.818,
+   "spread": 0.086
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The NovBench name, the four metric dimensions, and how the human judgments were aggregated.",
+   "reason": "The full highlighted quote matches, and the crop confirms 100 randomly selected samples, four NLP evaluators making pairwise comparisons, a positive Spearman correlation of 0.61 (p < 0.001), and 78% agreement with human preference."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "Across 100 randomly sampled pairwise novelty evaluations, the 4 NLP expert evaluators achieved substantial inter-annotator agreement with Fleiss' κ = 0.72.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8232620809164867,
+    "fidelity": 0.9344385857255069,
+    "numbers_in_source": 0.9941463333496857,
+    "_tokens": 680
+   },
+   "liquid": {
+    "relevancy": 0.5632380144183797,
+    "fidelity": 0.8967541050973658,
+    "numbers_in_source": 0.9687273038947559,
+    "_tokens": 629
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 830
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.697,
+    "fidelity": 0.935,
+    "numbers_in_source": 0.97
+   },
+   "score": 0.697,
+   "spread": 0.26
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that 100 pairwise novelty evaluations were randomly sampled or that four NLP experts evaluated them.",
+   "reason": "The full highlighted quote matches and reports Fleiss’ κ = 0.72, explicitly describing it as substantial agreement."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "GPT-3.5 (released prior to EMNLP 2023) performed competitively with GPT-4o and Gemini-2.5-flash on EMNLP 2023 across zero-shot (Relevance 3.556, Coverage 0.228, Clarity 0.663, Correctness 0.676), few-shot (Relevance 3.505, Coverage 0.246, Clarity 0.660, Correctness 0.731), and RAG (Relevance 3.462, Coverage 0.237, Clarity 0.667, Correctness 0.679).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9615741401150568,
+    "fidelity": 0.7678241902572147,
+    "numbers_in_source": 0.9878918481959982,
+    "table_cell_matches": 0.9872950503289304,
+    "_tokens": 1673
+   },
+   "liquid": {
+    "relevancy": 0.861336635412339,
+    "fidelity": 0.7982845465228721,
+    "numbers_in_source": 0.9753012063270121,
+    "table_cell_matches": 0.9009573285492414,
+    "_tokens": 1533
+   },
+   "baseten": {
+    "relevancy": 0.9399133498259924,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1818
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.921,
+    "fidelity": 0.811,
+    "numbers_in_source": 0.978,
+    "table_cell_matches": 0.931
+   },
+   "score": 0.811,
+   "spread": 0.1
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "GPT-3.5’s release timing, the EMNLP 2023 dataset label, the column headers, and the corresponding EMNLP 2023 results for GPT-4o and Gemini-2.5-flash.",
+   "reason": "All three highlighted rows are fully visible and match the quote and all 12 scores in order, with no discrepancy in the evidence shown."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F11",
+  "tier": "secondary",
+  "statement": "On COLING 2020 papers, GPT-3.5 (zero-shot Relevance 3.611, Coverage 0.098, Clarity 0.664, Correctness 0.578; few-shot Relevance 3.580, Coverage 0.152, Clarity 0.661, Correctness 0.623) and GPT-4o (zero-shot Relevance 3.762, Coverage 0.111, Clarity 0.659, Correctness 0.583; few-shot Relevance 3.580, Coverage 0.118, Clarity 0.658, Correctness 0.555) showed similar Relevance and Clarity to EMNLP 2023 but lower Coverage and Correctness.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9673512119372581,
+    "fidelity": 0.7051751146525259,
+    "numbers_in_source": 0.9844349732182484,
+    "table_cell_matches": 0.9834300555664997,
+    "_tokens": 2064
+   },
+   "liquid": {
+    "relevancy": 0.8654269064791129,
+    "fidelity": 0.8329668939069348,
+    "numbers_in_source": 0.9771772376394373,
+    "table_cell_matches": 0.8867163920893504,
+    "_tokens": 1863
+   },
+   "baseten": {
+    "relevancy": 0.9465966702001757,
+    "fidelity": 0.8670357598021706,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9324533088603709,
+    "_tokens": 2203
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.926,
+    "fidelity": 0.802,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.934
+   },
+   "score": 0.802,
+   "spread": 0.162
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Dataset and metric headers, table and page identifiers, and the EMNLP 2023 GPT-4o few-shot comparator row.",
+   "reason": "All four highlighted rows match the quoted values in order, and the visible comparator rows show similar Relevance and Clarity but lower Coverage and Correctness for COLING 2020."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "In verbatim memorization tests prompting models to continue peer review sentences, models responded in all cases that they were not certain about the continuation, suggesting an absence of exact recall.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5899959952960088,
+    "fidelity": 0.9591445687532032,
+    "numbers_in_source": 0.9113442763309321,
+    "_tokens": 553
+   },
+   "liquid": {
+    "relevancy": 0.3674187108587446,
+    "fidelity": 0.9507006697393845,
+    "numbers_in_source": 0.8988750644761276,
+    "_tokens": 515
+   },
+   "baseten": {
+    "relevancy": 0.5,
+    "fidelity": 0.9820137900379085,
+    "numbers_in_source": 0.7772998611746911,
+    "_tokens": 704
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.486,
+    "fidelity": 0.964,
+    "numbers_in_source": 0.863
+   },
+   "score": 0.486,
+   "spread": 0.223
+  },
+  "why_vision": [
+   "low check score"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full highlighted quote matches and reports uncertainty in every tested continuation, suggesting but not proving an absence of exact recall."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Which models were tested and that the reviews are peer reviews are not shown in the crop; the finding's wording on both is consistent with the surrounding section.",
+   "reason": "The highlighted text matches the quote in full and says models responded in all cases that they were uncertain about the continuation, suggesting no exact recall, which is what the finding states."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F13",
+  "tier": "secondary",
+  "statement": "Under input paraphrasing and partial deletion perturbations, GPT-4o remained broadly stable across zero-shot (Relevance 3.702 baseline vs. 3.657 paraphrased / 3.614 deleted; Correctness 0.680 vs. 0.677 / 0.637), few-shot (Relevance 3.569 vs. 3.480 / 3.466; Correctness 0.699 vs. 0.675 / 0.671), and RAG (Relevance 3.460 vs. 3.430 / 3.392; Correctness 0.684 vs. 0.681 / 0.687), though Coverage declined under deletion (e.g., 0.243 to 0.168 in RAG).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9293145891380872,
+    "fidelity": 0.8742474985233023,
+    "numbers_in_source": 0.9800279000457169,
+    "table_cell_matches": 0.7996411779665705,
+    "_tokens": 2305
+   },
+   "liquid": {
+    "relevancy": 0.7709655531968403,
+    "fidelity": 0.8923938078141637,
+    "numbers_in_source": 0.9496057429756803,
+    "table_cell_matches": 0.8197010993033061,
+    "_tokens": 2103
+   },
+   "baseten": {
+    "relevancy": 0.7310585786300049,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 2425
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.81,
+    "fidelity": 0.91,
+    "numbers_in_source": 0.964,
+    "table_cell_matches": 0.841
+   },
+   "score": 0.81,
+   "spread": 0.198
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The GPT-4o Zero (change) and GPT-4o Zero (del) rows, including their Relevance and Correctness values.",
+   "reason": "The highlighted quotes match and the visible few-shot and RAG values support the stated comparisons, but the crop ends after the zero-shot baseline row."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "Across 4 representative models (SEA-E, SEA-S, GPT-4o, Gemini-2.5-flash), models consistently achieved higher Coverage and Relevance on resource papers (e.g., SEA-S Coverage 0.3025, Relevance 3.6402; GPT-4o Coverage 0.2668, Relevance 3.7266) than on methodological papers (SEA-S Coverage 0.2445, Relevance 3.6270; GPT-4o Coverage 0.2233, Relevance 3.6899), while Correctness was higher on resource papers for GPT-4o (0.7094 vs. 0.6947) and Gemini-2.5-flash (0.6187 vs. 0.5962) but slightly higher on methodological papers for SEA-S (0.7194 vs. 0.7048) and SEA-E (0.6869 vs. 0.6712).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9799209603515718,
+    "fidelity": 0.9013223656373727,
+    "numbers_in_source": 0.9685509423139307,
+    "table_cell_matches": 0.8812011086170825,
+    "_tokens": 1858
+   },
+   "liquid": {
+    "relevancy": 0.9126654941503799,
+    "fidelity": 0.9419087455427859,
+    "numbers_in_source": 0.9694201512966039,
+    "table_cell_matches": 0.8329668448243025,
+    "_tokens": 1673
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 2032
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.908,
+    "numbers_in_source": 0.94,
+    "table_cell_matches": 0.869
+   },
+   "score": 0.869,
+   "spread": 0.089
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table captions and column headers, the total of four representative models, and the results for SEA-E and Gemini-2.5-flash.",
+   "reason": "All four quoted rows match, and the visible values support higher resource-paper Coverage and Relevance for both SEA-S and GPT-4o, with higher Correctness on resource papers for GPT-4o and on methodological papers for SEA-S."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On NovBench samples with substantial reviewer disagreement (confidence gap ≥ 3), all 10 evaluated model–prompt configurations showed higher semantic similarity to high-confidence reviews (0.6537 to 0.6964) than to low-confidence reviews (0.6108 to 0.6535), with positive differences ranging from 0.0141 (SEA-E Zero) to 0.0429 (GPT-5 RAG).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9671211457764284,
+    "fidelity": 0.8507796804899043,
+    "numbers_in_source": 0.9561678648668568,
+    "table_cell_matches": 0.9078981036129073,
+    "_tokens": 1148
+   },
+   "liquid": {
+    "relevancy": 0.784939791646818,
+    "fidelity": 0.922283164780277,
+    "numbers_in_source": 0.9621930742288878,
+    "table_cell_matches": 0.9059967261529217,
+    "_tokens": 1049
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9465966702001757,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1341
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.903,
+    "fidelity": 0.907,
+    "numbers_in_source": 0.95,
+    "table_cell_matches": 0.889
+   },
+   "score": 0.889,
+   "spread": 0.182
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The NovBench dataset name is not shown in the crop.",
+   "reason": "The highlighted quotes and reported range endpoints are visible, and every visible row has higher similarity to high-confidence reviews, but the table is cut off after nine rows, preventing verification of the full ten-configuration comparison."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F16",
+  "tier": "secondary",
+  "statement": "On 87 manually annotated COLING 2020 paper introductions (2,300 sentences, 533 novelty descriptions; inter-rater Cohen's κ = 0.831 between 2 experienced reviewers), the context-prompt strategy performed best across LLMs, with GPT-5 achieving the highest Accuracy (0.89) and Macro F1 (0.84).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9172350626319943,
+    "fidelity": 0.978985375484033,
+    "numbers_in_source": 0.9943036587601052,
+    "table_cell_matches": 0.7749629787179945,
+    "_tokens": 1186
+   },
+   "liquid": {
+    "relevancy": 0.6511787787376218,
+    "fidelity": 0.9723581887958076,
+    "numbers_in_source": 0.983940445877137,
+    "table_cell_matches": 0.777031388960813,
+    "_tokens": 1094
+   },
+   "baseten": {
+    "relevancy": 0.8807970779778823,
+    "fidelity": 0.9579122720843811,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1359
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.816,
+    "fidelity": 0.97,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.734
+   },
+   "score": 0.734,
+   "spread": 0.266
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Figure 9 itself is not shown; its results are reported in the highlighted text.",
+   "reason": "All three quoted spans are visible and match, and the highlighted text confirms the annotation counts, inter-rater agreement, and GPT-5’s best reported accuracy (0.89) and macro F1 (0.84) with the context prompt."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F17",
+  "tier": "secondary",
+  "statement": "On 993 peer review comments (493 novelty-related evaluations from Lu et al., 2025 plus 500 random non-novelty evaluations), zero-shot GPT-4o-mini and GPT-5 achieved the highest Accuracy (0.93) and Macro F1 (0.93), outperforming Yuan et al.'s deep learning baseline and RAG prompting; GPT-4o-mini was chosen for cost-effectiveness.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9379359171840256,
+    "fidelity": 0.6093103275694074,
+    "numbers_in_source": 0.9485697653801585,
+    "table_cell_matches": 0.5987398090975341,
+    "_tokens": 1104
+   },
+   "liquid": {
+    "relevancy": 0.7790278588219662,
+    "fidelity": 0.6459092904278857,
+    "numbers_in_source": 0.9690756112744667,
+    "table_cell_matches": 0.7770314500803063,
+    "_tokens": 1028
+   },
+   "baseten": {
+    "relevancy": 0.8933094060543487,
+    "fidelity": 0.7057850278370112,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1285
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.87,
+    "fidelity": 0.654,
+    "numbers_in_source": 0.947,
+    "table_cell_matches": 0.718
+   },
+   "score": 0.654,
+   "spread": 0.179
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 993 is not printed but follows from 493 + 500; the crop does not show the specific comparisons with Yuan et al.'s baseline or RAG prompting, or the cost-effectiveness rationale for choosing GPT-4o-mini.",
+   "reason": "Both quoted spans are fully visible and match, and the crop reports the stated counts and identifies zero-shot GPT-4o-mini and GPT-5 as the best performers with Accuracy and Macro F1 of 0.93."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F18",
+  "tier": "secondary",
+  "statement": "Total local inference time per open-source LLM on NovBench ranged from 5 to 70 hours depending on parameter size, executed across 1 A100 80GB GPU (7B–32B models), 2 A100 80GB GPUs (70B models and DeepReviewer-14B), or 2 H100 80GB GPUs (gpt-oss-120B).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9294367136949375,
+    "fidelity": 0.7138478992932159,
+    "numbers_in_source": 0.9055313535242532,
+    "_tokens": 876
+   },
+   "liquid": {
+    "relevancy": 0.8408545966587012,
+    "fidelity": 0.8162589069207759,
+    "numbers_in_source": 0.9247327429621359,
+    "_tokens": 789
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9241418199787566,
+    "_tokens": 1026
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.898,
+    "fidelity": 0.812,
+    "numbers_in_source": 0.918
+   },
+   "score": 0.812,
+   "spread": 0.191
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the NovBench context, the local open-source model scope, or the GPU allocations by model.",
+   "reason": "The complete highlighted quote confirms that total inference time per model ranged from 5 to 70 hours depending on parameter size."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "id": "F19",
+  "tier": "tertiary",
+  "statement": "NovBench comprises 1,684 EMNLP 2023 papers with an average of 5.3 novelty description sentences and 7.7 novelty evaluations per paper, while the manually annotated COLING 2020 subset comprises 87 papers with an average of 6.1 novelty description sentences per paper.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.3320123244864477,
+    "fidelity": 0.9220587449690167,
+    "numbers_in_source": 0.9888345374963018,
+    "table_cell_matches": 0.9728501708296806,
+    "_tokens": 845
+   },
+   "liquid": {
+    "relevancy": 0.2700958777052581,
+    "fidelity": 0.9741625466804935,
+    "numbers_in_source": 0.9872129886168582,
+    "table_cell_matches": 0.9496057429756803,
+    "_tokens": 783
+   },
+   "baseten": {
+    "relevancy": 0.29421497216298875,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1024
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.299,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.981,
+    "table_cell_matches": 0.919
+   },
+   "score": 0.299,
+   "spread": 0.137
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: number_not_in_numbers_list,quote_differs_from_print"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "NovBench's EMNLP 2023 provenance, the COLING 2020 subset's manual annotation, and the table's column headers and page label.",
+   "reason": "Both quoted rows are fully visible and match, with NovBench showing more papers but fewer novelty description sentences per paper than COLING 2020, and 7.7 novelty evaluations per paper."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "Which paper venue the data come from (EMNLP 2023), and that COLING 2020 is the manually annotated subset.",
+   "reason": "Both rows are fully visible and the values 87, 6.1, 1,684, 5.3 and 7.7 appear, but the table header is cropped off. So the crop cannot confirm that the columns are papers, novelty description sentences per paper and novelty evaluations per paper, and numbers_match is false only because that mapping is unverified; the crop needs to include the header row."
+  },
+  "final": "cannot verify"
+ }
+]

@@ -1,0 +1,192 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "A scientiﬁc claim, supported by evidence identiﬁed by our system. To correctly verify this claim, the system must possess background knowledge that troponin is a protein found in cardiac muscle and that elevated levels of troponin are a marker of cardiac injury. In addition, it must be able to reason about di- rectional relationships between scientiﬁc processes: re- placing higher with lower would cause the rationale to REFUTE the claim rather than SUPPORT it. Finally, the system should interpret p < 0.001 as an indication that the reported ﬁnding is statistically signiﬁcant.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/figure1.png",
+   "page": 1,
+   "body": "More severe COVID-19 infection is associated with higher mean troponin (SMD 0.53, 95% CI 0.30 to 0.75, p < 0.001) Decision: SUPPORTS Claim Fact-checker Rationale Corpus Cardiac injury is common in critical cases of COVID-19. Figure 1: A scientiﬁc claim, supported by evidence identiﬁed by our system. To correctly verify this claim, the system must possess background knowledge that troponin is a protein found in cardiac muscle and that elevated levels of troponin are a marker of cardiac injury. In addition, it must be able to reason about di- rectional relationships between scientiﬁc processes: re- placing higher with lower would cause the rationale to REFUTE the claim rather than SUPPORT it. Finally, the system should interpret p < 0.001 as an indication that the reported ﬁnding is statistically signiﬁcant.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "caption": "Corpus construction. Citing abstracts are identiﬁed for each seed document. A claim is written based on the source citance in the citing abstract.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/figure2.png",
+   "page": 3,
+   "body": "Citing Cardiac injury is common in critical cases of COVID-19. Claim Seed Co- cited Dis- tractor Corpus N=601 N=140 N=4,259 Figure 2: Corpus construction. Citing abstracts are identiﬁed for each seed document. A claim is written based on the source citance in the citing abstract.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Most frequently occurring Medical Subject Headings (MeSH) terms (y-axis) among cited abstracts. MeSH is a controlled vocabulary used for indexing ar- ticles in PubMed. Topics range from clinical trial re- ports (“Humans”, “Risk Factors”) to molecular biology (“Cell Line”, “RNA”).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/figure3.png",
+   "page": 4,
+   "body": "0.0 0.2 0.4 0.6 0.8 1.0 Fraction of evidence abstracts Infant Microscopy Mutation Cell Differentiation Cells Risk Factors Models Gene Expression Regulation Receptors RNA Signal Transduction Cell Line Adult Aged Middle Aged Male Female Animals Mice Humans Figure 3: Most frequently occurring Medical Subject Headings (MeSH) terms (y-axis) among cited abstracts. MeSH is a controlled vocabulary used for indexing ar- ticles in PubMed. Topics range from clinical trial re- ports (“Humans”, “Risk Factors”) to molecular biology (“Cell Line”, “RNA”).",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "caption": "Reasoning types required to verify SCIFACT claims which are classiﬁed incorrectly by our modeling baseline. Words crucial for correct veriﬁcation are highlighted.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/table5.png",
+   "page": 8,
+   "body": "Table 5: Reasoning types required to verify SCIFACT claims which are classiﬁed incorrectly by our modeling baseline. Words crucial for correct veriﬁcation are highlighted.",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "decision": "not tested (only one table)"
+  },
+  {
+   "label": "Table 6",
+   "kind": "table",
+   "num": "6",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 7",
+   "kind": "table",
+   "num": "7",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Table 8",
+   "kind": "table",
+   "num": "8",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "A claim written based on a citance. Mate- rial unrelated to the citation is removed. The acronym “CVD” is expanded to “cardiovascular disease”.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/figure4.png",
+   "page": 14,
+   "body": "\"Future studies are also warranted to evaluate the potential association between WNT5A/PCP signaling in adipose tissue and atherosclerotic CVD, given the major role that IL-6 signaling plays in this condition as revealed by large Mendelian randomization studies 44, 45 .\" IL-6 signaling plays a major role in atherosclerotic cardiovascular disease. Source citance Claim Figure 4: A claim written based on a citance. Mate- rial unrelated to the citation is removed. The acronym “CVD” is expanded to “cardiovascular disease”.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "A claim supported by two rationales from the same abstract. The text of each rationale on its own provides sufﬁcient evidence to verify the claim.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/figure5.png",
+   "page": 15,
+   "body": "Antibiotics can have significant and long- lasting effects on the gastrointestinal tract microbiota, reducing colonization resistance against pathogens including Clostridium difficile. Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile Decision: SUPPORTS Claim Rationale 1 Our results indicate that antibiotic-mediated alteration of the gut microbiome converts the global metabolic profile to one that favours C. difficile germination and growth. Rationale 2 Figure 5: A claim supported by two rationales from the same abstract. The text of each rationale on its own provides sufﬁcient evidence to verify the claim.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "caption": "The evidence collection interface.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o3-e4b-h1a/Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie/caption_crops/figure7.png",
+   "page": 17,
+   "body": "Figure 7: The evidence collection interface.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 3,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  }
+ ],
+ "untestable": [
+  "table"
+ ],
+ "summary": {
+  "items": 15,
+  "tested": 6,
+  "matches": 6,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Table 2",
+   "Table 3",
+   "Table 4",
+   "Table 6",
+   "Table 7",
+   "Table 8",
+   "Figure 6"
+  ]
+ }
+}

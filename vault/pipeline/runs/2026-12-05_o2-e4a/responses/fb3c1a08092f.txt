@@ -1,0 +1,69 @@
+> [!success] **Summary**
+> The study asks whether large language models can judge if a research abstract supports or contradicts a scientific claim. It also asks whether citation sentences can replace expert-written examples in prompts.
+>
+> The authors tested models with and without examples on biomedical citation sentences paired with known abstracts and on expert-written claims paired with retrieved abstracts.
+>
+> The stronger model did best without examples on citation sentences, but examples improved its scores on expert-written claims. Citation examples brought it close to the fine-tuned comparison model.
+>
+> The study drew on a single biomedical dataset and relied on some existing expert labels. It did not assess explanations or show whether the results transfer to other fields.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can large language models (LLMs) check scientific claims against published evidence?
+- [[Q-Q3]] How accurately can LLMs tell whether a research abstract supports a claim, contradicts it, or gives too little information to decide?
+
+### 🔬 Methods
+- **Design.** The authors compared zero-shot prompts without examples and few-shot prompts with examples against a supervised baseline for abstract-level verification.
+- **Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p. 271).
+- **Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271).
+- **Tools.** MultiVerS was the supervised baseline, fine-tuned on SciFact claim and abstract pairs.
+- **Tools.** Sentence-BERT retrieved abstracts for SciFact, while SCitance tests used the reference abstracts unless the test withheld them.
+- **Tools.** GPT-2 scored perplexity, a measure of how surprising text is to a language model, for original citation sentences and generated negations (Appendix C, p. 274).
+- **Sample.** SciFact contained 1.4K expert-written claims; the authors kept supported and insufficient-information pairs from its training and development splits and collapsed duplicate citation–abstract pairs (Section 3, p. 270). After adding generated contradictions, SCitance had 656 pairs, including 91 test pairs; the extracted counts are not yet confirmed by a human (Table 1, p. 270).
+- **Procedure.**
+  1. Map eligible SciFact claims back to their original citation sentences.
+  2. Generate contradiction examples by negating the main claim with as few word changes as possible.
+  3. Keep negations within ±10% of the original sentence’s token count (Section 3, p. 271).
+  4. Ask the stronger language model to check whether each generated sentence negates the original.
+  5. Draw one random training example per eligible label for the few-shot prompts.
+  6. Give the models the reference abstracts for the main SCitance test.
+  7. Retrieve the top 3 abstracts per claim for the SciFact leaderboard test (Section 4, p. 272).
+  8. Compare predicted labels with the benchmark labels.
+  9. Repeat the support-versus-contradiction test without supplying the test abstract to see how much the model relies on it.
+
+**Table 1, p. 270.** SCitance splits by verification label. NEI means not enough information.
+
+| Fold | Support | Refute | NEI | All |
+| --- | --- | --- | --- | --- |
+| Train | 178 | 155 | 134 | 467 |
+| Dev | 38 | 31 | 29 | 98 |
+| Test | 35 | 39 | 17 | 91 |
+| All | 251 | 225 | 180 | 656 |
+
+### 📊 Findings
+- [[E-F1]] **Primary: Zero-shot leads three-way citation verification.** F1 combines precision and recall; micro-F1 pools decisions across labels, while macro-F1 weights labels equally. With reference abstracts, zero-shot GPT-4 led the three-way SCitance test with 80.1 micro-F1 and 79.1 macro-F1 (Table 2, p. 271).
+- [[E-F2]] **Primary: Citation examples lower citation verification scores.** With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zero-shot scores on the same three-way test (Table 2, p. 271).
+- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both measures (Table 2, p. 271). With examples, GPT-3.5 scored 43.7 micro-F1 and 36.5 macro-F1, lowering micro-F1 but raising macro-F1 compared with its zero-shot prompt (Table 2, p. 271).
+- [[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared with 68.6 F1 without examples on SciFact (Table 3, p. 272).
+- [[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with citation examples (Table 3, p. 272).
+- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-written examples (Table 3, p. 272).
+- [[E-F5]] **Secondary: Supervised baseline trails on micro-F1.** On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271). It trailed both GPT-4 prompts on micro-F1 but edged out the few-shot prompt on macro-F1 (Table 2, p. 271).
+- [[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-written examples (Table 3, p. 272). The ranking flagged in the automated check is not yet confirmed by a human.
+- [[E-F13]] **Secondary: Zero-shot scores rise on the binary task.** With reference abstracts and insufficient-information cases excluded, zero-shot GPT-4 scored 88.1 on both F1 measures, above its three-way scores (Table 2, p. 271).
+- [[E-F14]] **Secondary: Few-shot scores also rise without uncertain cases.** On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F1 and 86.7 macro-F1, above its three-way scores (Table 2, p. 271).
+- [[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without the abstracts, below its scores with them (Table 2, p. 271). The drop flagged in the automated check is not yet confirmed by a human.
+- [[E-F16]] **Secondary: Withholding abstracts lowers few-shot scores.** On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without the test abstracts, below its scores with them (Table 2, p. 271).
+- [[E-F17]] **Secondary: Perplexity does not distinguish generated negations.** A two-tailed t-test comparing generated negations with original citation sentences found no statistically significant difference in perplexity: t = 0.727 and p = 0.468 (Appendix C, p. 274). This test does not rule out other wording cues.
+
+### 💡 Claim supported
+- [[C-C1]] On SciFact, prompting with citation examples brought the stronger model close to the supervised baseline and to prompting with expert-written examples.
+- [[C-C2]] Citation sentences and generated counterexamples may reduce the need to write verification examples by hand. The study did not show that the dataset could be built without expert labels.
+- [[C-C3]] The stronger model could check citation sentences directly against their abstracts without first rewriting them as separate claims.
+- [[C-C5]] The authors interpret the lower scores without abstracts as evidence against strong shortcuts from generated negations. The tests show that abstracts helped, but do not rule out shortcuts.
+
+### 🚧 Caveats
+- [[V-V1]] **Prompt wording matters.** The reported scores may change under different instructions. "minor changes in prompt instruction can lead to signficant changes in performance." (p. 273)
+- [[V-V2]] **Complex sentences remain difficult.** Even the best tested prompts did not handle every citation sentence. "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances." (p. 273)
+- [[V-V4]] **Explanations went unevaluated.** The prompts requested rationales, but the reported scores do not show whether those rationales were sound. "Our study also does not address the important explainability aspect of claim verification." (p. 273)
+- [[V-V5]] **One biomedical data source.** SCitance reused manually checked relationships from SciFact, so the results do not establish transfer to other fields or fully automatic dataset construction. "the dataset used was not entirely free from manual curation since it is based on SciFact." (p. 273)
+- [[V-V6]] **The negation generator was retired.** This makes it harder to reproduce dataset construction with the original model. "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated." (p. 270)
+- [[V-V7]] **The supervised baseline saw different inputs at training.** MultiVerS learned from claim and abstract pairs but received citation sentences on SCitance. "For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well when given citances." (p. 272)

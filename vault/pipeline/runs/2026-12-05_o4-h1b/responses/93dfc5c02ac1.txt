@@ -1,0 +1,47 @@
+```json
+{
+  "id": "E-F22",
+  "numbers": [
+    {
+      "number": "5",
+      "found_in": "span",
+      "where": "5 article pairs in span, numbers list, and screenshot (p. 22)"
+    },
+    {
+      "number": "0.476",
+      "found_in": "span",
+      "where": "F1 score of 0.476 in span, numbers list, and screenshot (p. 22)"
+    },
+    {
+      "number": "10",
+      "found_in": "span",
+      "where": "10 questions in span, numbers list, and screenshot (p. 22)"
+    }
+  ],
+  "fidelity_problems": [
+    "dataset misnamed as SPIRIT-CONSORT-TM instead of SPIRIT-CONSORT-ELM",
+    "higher cost claim is not in the quoted span or screenshot",
+    "comparator called task-specific retrieval instead of default retrieval method"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "An unnamed model checking reporting in 5 trial-report pairs from SPIRIT-CONSORT-ELM scored lower with full text than with the default retrieval method (F1 score 0.476 across 10 questions).",
+  "changes": [
+    {
+      "old": "from SPIRIT-CONSORT-TM",
+      "new": "from SPIRIT-CONSORT-ELM",
+      "reason": "SPIRIT-CONSORT-ELM is the dataset in R while SPIRIT-CONSORT-TM is the retrieval pipeline"
+    },
+    {
+      "old": " and cost more",
+      "new": "",
+      "reason": "higher cost is not supported by the quoted span or screenshot"
+    },
+    {
+      "old": "task-specific retrieval",
+      "new": "the default retrieval method",
+      "reason": "matches wording in the quoted span"
+    }
+  ],
+  "note": "Fixed the dataset name to SPIRIT-CONSORT-ELM, removed the cost claim absent from the quote, and aligned the comparator wording with the quote."
+}
+```

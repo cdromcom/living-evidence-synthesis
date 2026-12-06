@@ -1,0 +1,875 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and an optimized prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "157 English-language parallel randomized trials (first reported outcome each) from 34 Cochrane systematic reviews of health interventions; ChatGPT-4 (paid web interface)... and optimized prompt"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on overall risk of bias",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for overall risk of bias"
+        },
+        {
+          "detail": "weighted kappa = 0.17; 95% CI: 0.02 to 0.32",
+          "verdict": "supported",
+          "words": "Overall risk of bias rating 0.17 (0.02, 0.32)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a minimal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "157 English-language parallel randomized trials... from 34 Cochrane systematic reviews of health interventions; ChatGPT-4... and minimal prompt"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on overall risk of bias",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for overall risk of bias"
+        },
+        {
+          "detail": "weighted kappa = 0.11; 95% CI: -0.04 to 0.27",
+          "verdict": "supported",
+          "words": "Overall risk of bias rating 0.17 (0.02, 0.32) 0.11 (-0.04, 0.27)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "ChatGPT-4 appraised 157 health intervention trials with RoB 2.0 and a maximal prompt",
+          "verdict": "supported",
+          "words": "157 English-language parallel randomized trials... from 34 Cochrane systematic reviews of health interventions; ChatGPT-4... and maximal prompt"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on overall risk of bias",
+          "verdict": "supported",
+          "words": "We found the agreement between ChatGPT and systematic review authors for assessment of overall risk of bias to be 0.16 (95% CI: 0.01 to 0.3) for the maximal ChatGPT prompt"
+        },
+        {
+          "detail": "weighted kappa = 0.16; 95% CI: 0.01 to 0.30",
+          "verdict": "supported",
+          "words": "Overall risk of bias rating 0.17 (0.02, 0.32) 0.11 (-0.04, 0.27) 0.16 (0.01, 0.3)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and an optimized prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and optimized prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "fair agreement with Cochrane reviewers on bias due to randomization",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the optimized prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to randomization"
+        },
+        {
+          "detail": "weighted kappa = 0.24; 95% CI: 0.02 to 0.47",
+          "verdict": "supported",
+          "words": "Risk of bias due to randomization 0.24 (0.02, 0.47)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a minimal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and minimal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias due to randomization",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to randomization"
+        },
+        {
+          "detail": "weighted kappa = 0.09; 95% CI: -0.16 to 0.33",
+          "verdict": "supported",
+          "words": "Risk of bias due to randomization 0.24 (0.02, 0.47) 0.09 (-0.16, 0.33)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a maximal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and maximal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias due to randomization",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to randomization"
+        },
+        {
+          "detail": "weighted kappa = 0.09; 95% CI: -0.15 to 0.34",
+          "verdict": "supported",
+          "words": "Risk of bias due to randomization 0.24 (0.02, 0.47) 0.09 (-0.16, 0.33) 0.09 (-0.15, 0.34)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and an optimized prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and optimized prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "agreeing least with Cochrane reviewers on bias from deviations from intended treatment",
+          "verdict": "supported",
+          "words": "For the optimized prompt, agreement ranged between 0.11 (95% CI: -0.11 to 0.33) to 0.29 (95% CI: 0.14 to 0.44) across risk of bias domains, with the lowest agreement for the deviations from the intended intervention domain"
+        },
+        {
+          "detail": "weighted kappa = 0.11; 95% CI: -0.11 to 0.33",
+          "verdict": "supported",
+          "words": "Risk of bias due to deviations from the intended intervention 0.11 (-0.11, 0.33)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a minimal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and minimal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "agreeing slightly with Cochrane reviewers on bias from deviations from intended treatment",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to deviations from the intended intervention"
+        },
+        {
+          "detail": "weighted kappa = 0.12; 95% CI: -0.12 to 0.37",
+          "verdict": "supported",
+          "words": "Risk of bias due to deviations from the intended intervention 0.11 (-0.11, 0.33) 0.12 (-0.12, 0.37)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a maximal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and maximal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "agreeing slightly with Cochrane reviewers on bias from deviations from intended treatment",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to deviations from the intended intervention"
+        },
+        {
+          "detail": "weighted kappa = 0.12; 95% CI: -0.13 to 0.36",
+          "verdict": "supported",
+          "words": "Risk of bias due to deviations from the intended intervention 0.11 (-0.11, 0.33) 0.12 (-0.12, 0.37) 0.12 (-0.13, 0.36)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and an optimized prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and optimized prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "showing its highest agreement with Cochrane reviewers on bias from missing outcome data",
+          "verdict": "supported",
+          "words": "For the optimized prompt... the highest agreement for the missing outcome data domain"
+        },
+        {
+          "detail": "weighted kappa = 0.29; 95% CI: 0.14 to 0.44",
+          "verdict": "supported",
+          "words": "Risk of bias due to missing outcome data 0.29 (0.14, 0.44)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a minimal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and minimal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "fair agreement with Cochrane reviewers on bias from missing outcome data",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the minimal prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to missing outcome data"
+        },
+        {
+          "detail": "weighted kappa = 0.23; 95% CI: 0.02 to 0.45",
+          "verdict": "supported",
+          "words": "Risk of bias due to missing outcome data 0.29 (0.14, 0.44) 0.23 (0.02, 0.45)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a maximal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and maximal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias from missing outcome data",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to missing outcome data"
+        },
+        {
+          "detail": "weighted kappa = 0.16; 95% CI: -0.05 to 0.36",
+          "verdict": "supported",
+          "words": "Risk of bias due to missing outcome data 0.29 (0.14, 0.44) 0.23 (0.02, 0.45) 0.16 (-0.05, 0.36)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F13",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and an optimized prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and optimized prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias from outcome measurement",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to measurement of the outcome"
+        },
+        {
+          "detail": "weighted kappa = 0.14; 95% CI: -0.13 to 0.41",
+          "verdict": "supported",
+          "words": "Risk of bias due to measurement of the outcome 0.14 (-0.13, 0.41)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F14",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a minimal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and minimal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias from outcome measurement",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the minimal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to measurement of the outcome"
+        },
+        {
+          "detail": "weighted kappa = 0.04; 95% CI: -0.18 to 0.25",
+          "verdict": "supported",
+          "words": "Risk of bias due to measurement of the outcome 0.14 (-0.13, 0.41) 0.04 (-0.18, 0.25)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F15",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a maximal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and maximal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias from outcome measurement",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the maximal prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to measurement of the outcome"
+        },
+        {
+          "detail": "weighted kappa = 0.05; 95% CI: -0.18 to 0.28",
+          "verdict": "supported",
+          "words": "Risk of bias due to measurement of the outcome 0.14 (-0.13, 0.41) 0.04 (-0.18, 0.25) 0.05 (-0.18, 0.28)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F16",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and an optimized prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and optimized prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "slight agreement with Cochrane reviewers on bias from selective reporting",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the optimized prompt showed slight agreement with Cochrane systematic reviewers for risk of bias due to selective reporting"
+        },
+        {
+          "detail": "weighted kappa = 0.17; 95% CI: -0.03 to 0.37",
+          "verdict": "supported",
+          "words": "Risk of bias due to selective reporting 0.17 (-0.03, 0.37)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F17",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a minimal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and minimal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "fair agreement with Cochrane reviewers on bias from selective reporting",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the minimal prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to selective reporting"
+        },
+        {
+          "detail": "weighted kappa = 0.29; 95% CI: 0.08 to 0.49",
+          "verdict": "supported",
+          "words": "Risk of bias due to selective reporting 0.17 (-0.03, 0.37) 0.29 (0.08, 0.49)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F18",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with RoB 2.0 and a maximal prompt on health intervention trials",
+          "verdict": "supported",
+          "words": "ChatGPT-4... and maximal prompt; 34 Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "fair agreement with Cochrane reviewers on bias from selective reporting",
+          "verdict": "supported",
+          "words": "ChatGPT-4 with the maximal prompt showed fair agreement with Cochrane systematic reviewers for risk of bias due to selective reporting"
+        },
+        {
+          "detail": "weighted kappa = 0.21; 95% CI: 0.04 to 0.37",
+          "verdict": "supported",
+          "words": "Risk of bias due to selective reporting 0.17 (-0.03, 0.37) 0.29 (0.08, 0.49) 0.21 (0.04, 0.37)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F19",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with the optimized prompt rated many Cochrane health trials as some concerns overall on RoB 2.0 when reviewers rated them low or high risk (41 low and 33 high)",
+          "verdict": "supported",
+          "words": "Some concerns 41 (26.11%) 71 (45.22%) 33 (21.02%)"
+        },
+        {
+          "detail": "exact matches: 4 low, 71 some concerns, 4 high",
+          "verdict": "supported",
+          "words": "Low risk of bias 4 (2.55%)... Some concerns 41 (26.11%) 71 (45.22%) 33 (21.02%)... High risk of bias 0 (0%) 2 (1.27%) 4 (2.55%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F20",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with the minimal prompt rated many Cochrane health trials as some concerns overall on RoB 2.0 when reviewers rated them low or high risk (42 low and 32 high)",
+          "verdict": "supported",
+          "words": "Some concerns 42 (26.75%) 66 (42.04%) 32 (20.38%)"
+        },
+        {
+          "detail": "exact matches: 3 low, 66 some concerns, 4 high",
+          "verdict": "supported",
+          "words": "Low risk of bias 3 (1.91%)... Some concerns 42 (26.75%) 66 (42.04%) 32 (20.38%)... High risk of bias 0 (0%) 3 (1.91%) 4 (2.55%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F21",
+      "details": [
+        {
+          "detail": "ChatGPT-4 with the maximal prompt rated many Cochrane health trials as some concerns overall on RoB 2.0 when reviewers rated them low or high risk (44 low and 31 high)",
+          "verdict": "supported",
+          "words": "Some concerns 44 (28.03%) 72 (45.86%) 31 (19.75%)"
+        },
+        {
+          "detail": "exact matches: 1 low, 72 some concerns, 6 high",
+          "verdict": "supported",
+          "words": "Low risk of bias 1 (0.64%)... Some concerns 44 (28.03%) 72 (45.86%) 31 (19.75%)... High risk of bias 0 (0%) 1 (0.64%) 6 (3.82%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F22",
+      "details": [
+        {
+          "detail": "ChatGPT-4 assessing bias in Cochrane health trials with RoB 2.0",
+          "verdict": "supported",
+          "words": "ChatGPT-4 (paid web interface)... Subgroups of the 157 English-language parallel randomized trials from 34 Cochrane systematic reviews"
+        },
+        {
+          "detail": "still showed slight to fair agreement with reviewers in subgroups such as drug trials and trials with objective or dichotomous outcomes",
+          "verdict": "supported",
+          "words": "ChatGPT showed “slight” to “fair” agreement for these subgroups; Stratified secondary analyses by pharmacologic interventions, assignment-to-intervention assessment, objective outcomes, and dichotomous outcomes"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F23",
+      "details": [
+        {
+          "detail": "ChatGPT-4 assessing bias in Cochrane health trials with RoB 2.0",
+          "verdict": "supported",
+          "words": "ChatGPT-4 (paid web interface)... 157 English-language parallel randomized trials from 34 Cochrane systematic reviews"
+        },
+        {
+          "detail": "still showed slight to fair agreement with reviewers after ratings of some concerns and high risk were combined",
+          "verdict": "supported",
+          "words": "Likewise, we performed a secondary analysis in which we collapsed ratings of “some concerns” and “high risk of bias” into a single category. This secondary analysis also showed “slight” to “fair” agreement (Supplement 11)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F24",
+      "details": [
+        {
+          "detail": "ChatGPT-4 using the optimized prompt on Cochrane health trials gave four kinds of flawed reasons when its RoB 2.0 ratings differed from reviewers'",
+          "verdict": "supported",
+          "words": "An analysis of the justifications provided by ChatGPT suggests four major types of problems."
+        },
+        {
+          "detail": "confused low- and high-risk features",
+          "verdict": "supported",
+          "words": "First, it appears that ChatGPT could not distinguish between characteristics of trials that are at low risk of bias and characteristics at high risk of bias."
+        },
+        {
+          "detail": "poor assumptions",
+          "verdict": "supported",
+          "words": "Second, ChatGPT was unable to make reasonable assumptions about risk of bias."
+        },
+        {
+          "detail": "misapplied rules",
+          "verdict": "supported",
+          "words": "Third, ChatGPT made errors that suggested that it was unfamiliar with recommended processes for risk of bias assessments."
+        },
+        {
+          "detail": "random errors",
+          "verdict": "supported",
+          "words": "Finally, ChatGPT made random errors in assessing risk of bias."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F25",
+      "details": [
+        {
+          "detail": "ChatGPT-4 assessments of Cochrane health trials with RoB 2.0 took no more than 15 minutes per trial by the authors' informal estimate",
+          "verdict": "supported",
+          "words": "While we did not record the exact duration our team spent using ChatGPT, we estimate that each trial took no longer than 15 minutes"
+        },
+        {
+          "detail": "less time than a reviewer assessment and consensus meeting took on average in prior studies",
+          "verdict": "supported",
+          "words": "less time than on average required for a reviewer to conduct an individual risk of bias assessment and consensus meeting according to empirical evidence (6, 7)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F26",
+      "details": [
+        {
+          "detail": "Cochrane reviewers, the reference for ChatGPT-4, rated 157 health trials with RoB 2.0",
+          "verdict": "supported",
+          "words": "Our primary analysis included data from 157 trials."
+        },
+        {
+          "detail": "found more trials with some concerns overall than with either low or high risk of bias (75 vs. 45 low and 37 high)",
+          "verdict": "supported",
+          "words": "Of these, 45 (28.7%) were rated at low risk of bias by Cochrane systematic reviewers, 75 (47.8%) at some concerns, and 37 (24.6%) at high risk of bias."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F27",
+      "details": [
+        {
+          "detail": "Human reviewers screened 372 Cochrane reviews for eligible randomized health trials assessed with RoB 2.0",
+          "verdict": "supported",
+          "words": "Screening of 372 Cochrane Database of Systematic Reviews records; Human dual independent screening against study eligibility criteria"
+        },
+        {
+          "detail": "used 34 of the 36 eligible reviews to assemble the study sample (157 unique trials)",
+          "verdict": "supported",
+          "words": "yielded 36 eligible reviews, of which 2 were not extracted after reaching the target sample size, leaving 34 reviews containing 157 unique trials; We included 157 trials from 34 systematic reviews."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F28",
+      "details": [
+        {
+          "detail": "Of the 34 included Cochrane reviews of health interventions",
+          "verdict": "supported",
+          "words": "34 included Cochrane systematic reviews of health interventions"
+        },
+        {
+          "detail": "more reported assessing bias for assignment to treatment than for adherence (24 vs. 0), and 10 did not report the assessment type",
+          "verdict": "supported",
+          "words": "Assignment to the intervention 24; 24 reviews assessed risk of bias for assignment to intervention, 0 (0%) for adherence, and 10 did not report the assessment type."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F29",
+      "details": [
+        {
+          "detail": "included Cochrane reviews of health interventions contributed more dichotomous than continuous outcomes (179 vs. 95)",
+          "verdict": "supported",
+          "words": "Dichotomous 179 (65.3%); Continuous 95 (34.7%)"
+        },
+        {
+          "detail": "and more definitely objective than definitely subjective outcomes (108 vs. 48)",
+          "verdict": "supported",
+          "words": "Definitely objective 108 (39.4%); Definitely subjective 48 (17.5%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "General-purpose LLMs",
+          "verdict": "unsupported",
+          "words": "Our results suggest that ChatGPT, at least as it stands today, is suboptimal for facilitating risk of bias assessments."
+        },
+        {
+          "detail": "do not yet agree well enough with reviewers to assist with trial bias assessment",
+          "verdict": "partly",
+          "words": "Our results suggest that ChatGPT, at least as it stands today, is suboptimal for facilitating risk of bias assessments."
+        }
+      ],
+      "overall": "fail",
+      "fix": "The study evaluated only ChatGPT-4, not general-purpose LLMs as a class, and framed the claim as 'suggest ... is suboptimal'. Narrow to: 'Results suggest ChatGPT-4 does not yet agree well enough with reviewers to assist with trial bias assessment.'"
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "LLM trial bias ratings",
+          "verdict": "unsupported",
+          "words": "ChatGPT-4 performs comparably poorly across all three prompt designs tested (minimal, maximal, and optimized)."
+        },
+        {
+          "detail": "agree similarly poorly with reviewers across levels of prompt detail",
+          "verdict": "partly",
+          "words": "Our results suggest that the performance of the three prompts is comparable."
+        }
+      ],
+      "overall": "fail",
+      "fix": "Generalizes from ChatGPT-4 and the three tested prompts to all LLMs and all levels of prompt detail. Narrow to: 'ChatGPT-4 trial bias ratings agree comparably poorly with reviewers across the three tested prompt designs (minimal, maximal, and optimized).'"
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "LLMs",
+          "verdict": "unsupported",
+          "words": "We found similar results when we restricted our analysis to subgroups for which we hypothesized that ChatGPT may be more reliable"
+        },
+        {
+          "detail": "agree no better with reviewers in trial and outcome subgroups expected to be easier to assess",
+          "verdict": "supported",
+          "words": "We found similar results when we restricted our analysis to subgroups for which we hypothesized that ChatGPT may be more reliable, including trials addressing pharmacologic interventions, reviews assessing the risk of bias associated with assignment to the intervention, objective outcomes, and dichotomous outcomes."
+        }
+      ],
+      "overall": "fail",
+      "fix": "Generalizes from ChatGPT-4 to all LLMs. Replace 'LLMs' with 'ChatGPT-4'."
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "LLMs",
+          "verdict": "unsupported",
+          "words": "Training ChatGPT to recognize features of trials at low versus high risk of bias may improve the reliability of its risk of bias assessments."
+        },
+        {
+          "detail": "may judge trial bias more reliably if trained to distinguish low- from high-risk trial features",
+          "verdict": "supported",
+          "words": "Training ChatGPT to recognize features of trials at low versus high risk of bias may improve the reliability of its risk of bias assessments."
+        }
+      ],
+      "overall": "fail",
+      "fix": "Generalizes from ChatGPT to all LLMs. Replace 'LLMs' with 'ChatGPT-4' (or 'ChatGPT')."
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "LLMs",
+          "verdict": "unsupported",
+          "words": "it is reasonable to expect that ChatGPT might encounter even more challenges with these other types of study designs."
+        },
+        {
+          "detail": "may have more trouble judging bias in observational and diagnostic studies than in randomized trials",
+          "verdict": "supported",
+          "words": "Since assessment of the risk of bias of observational studies or diagnostic studies is even more complicated, it is reasonable to expect that ChatGPT might encounter even more challenges with these other types of study designs."
+        }
+      ],
+      "overall": "fail",
+      "fix": "Generalizes from ChatGPT-4 to all LLMs. Replace 'LLMs' with 'ChatGPT-4' (or 'ChatGPT')."
+    },
+    {
+      "node": "C-C6",
+      "details": [
+        {
+          "detail": "General-purpose LLMs",
+          "verdict": "unsupported",
+          "words": "We caution against the adoption of ChatGPT for assessments of risk of bias, particularly the replacement of reviewers."
+        },
+        {
+          "detail": "should not replace human reviewers when assessing trial risk of bias",
+          "verdict": "partly",
+          "words": "We caution against the adoption of ChatGPT for assessments of risk of bias, particularly the replacement of reviewers."
+        }
+      ],
+      "overall": "fail",
+      "fix": "Generalizes from ChatGPT to all general-purpose LLMs and strengthens 'caution against' to 'should not'. Narrow to: 'The authors caution against adopting ChatGPT-4 to assess trial risk of bias or replace human reviewers.'"
+    },
+    {
+      "node": "C-C7",
+      "details": [
+        {
+          "detail": "Specialized machine learning tools",
+          "verdict": "partly",
+          "words": "adapting RobotReviewer to provide risk of bias assessments using the RoB 2.0 tool may be more promising."
+        },
+        {
+          "detail": "may be more promising than general-purpose LLMs",
+          "verdict": "unsupported",
+          "words": "Given the performance of ChatGPT, however, adapting RobotReviewer to provide risk of bias assessments using the RoB 2.0 tool may be more promising."
+        },
+        {
+          "detail": "for trial bias assessment",
+          "verdict": "supported",
+          "words": "to provide risk of bias assessments using the RoB 2.0 tool"
+        }
+      ],
+      "overall": "fail",
+      "fix": "Generalizes the comparator from ChatGPT to all general-purpose LLMs. Narrow to: 'Adapting specialized machine learning tools such as RobotReviewer to RoB 2.0 may be more promising than using ChatGPT-4 for trial bias assessment.'"
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "Even experienced human reviewers can disagree when applying RoB 2.0",
+          "verdict": "supported",
+          "words": "general poor agreement between even experienced reviewers in implementing the RoB 2.0 tool."
+        },
+        {
+          "detail": "so agreement with the reference is not a pure measure of model accuracy",
+          "verdict": "supported",
+          "words": "Though our results appear discouraging, they must also be contextualized considering general poor agreement between even experienced reviewers in implementing the RoB 2.0 tool."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The model's limited memory may have prevented it from processing the full RoB 2.0 guidance",
+          "verdict": "supported",
+          "words": "Our results may also be explained by ChatGPT’s limited memory, which may not be sufficient to fully process RoB 2.0’s extensive and lengthy guidance (38, 39)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "The study did not test whether rating disagreements would change systematic review conclusions or judgments about the certainty of evidence",
+          "verdict": "supported",
+          "words": "Finally, while we evaluated the degree of agreement between risk of bias judgments reported in systematic reviews and those made by ChatGPT, we did not consider the impact of these discrepancies."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs",
+          "verdict": "supported",
+          "words": "Thus, the results of our study may lack generalizability beyond English language parallel randomized trials, though these are the most common studies typically included in systematic reviews."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "Cochrane reviewers can misapply RoB 2.0 guidance, so a disagreement does not necessarily mean the model was wrong",
+          "verdict": "supported",
+          "words": "Hence, differences between risk of bias judgments between ChatGPT and Cochrane systematic reviewers may also represent errors on part of reviewers."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "Model updates and variation between responses may make the observed performance hard to reproduce",
+          "verdict": "supported",
+          "words": "It is possible that the performance that we observed may not be replicable in the future—though it is more likely that the capabilities of ChatGPT will improve rather than deteriorate."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "The study tested only the minimal, maximal, and optimized prompts, so other ways of prompting may produce different agreement",
+          "verdict": "supported",
+          "words": "Only three prompts were tested; It is possible that reviewers may be able to produce more reliable risk of bias assessments using alternative prompts."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V8",
+      "details": [
+        {
+          "detail": "The authors identified error types through an informal review of explanations for disagreements, not a formal qualitative analysis",
+          "verdict": "supported",
+          "words": "While we performed a general review of justifications for which ChatGPT and Cochrane reviewers made discrepant risk of bias judgments, we did not perform a formal qualitative analysis of the justifications."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V9",
+      "details": [
+        {
+          "detail": "The authors estimated the time per trial without recording it during the assessments",
+          "verdict": "supported",
+          "words": "While we did not record the exact duration our team spent using ChatGPT, we estimate that each trial took no longer than 15 minutes"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V10",
+      "details": [
+        {
+          "detail": "Limited information about the model's architecture and training data",
+          "verdict": "supported",
+          "words": "Further, there is limited details on how ChatGPT works internally, including model architecture and the training data."
+        },
+        {
+          "detail": "makes its appraisal performance harder to interpret",
+          "verdict": "partly",
+          "words": "ChatGPT's internal model architecture and training data are opaque, and outsourcing research appraisals to commercial entities introduces governance, conflict-of-interest, and security concerns."
+        }
+      ],
+      "overall": "minor",
+      "fix": "The extraction emphasizes opacity of internal workings plus governance, conflict-of-interest, and security concerns rather than specifically saying it makes appraisal performance harder to interpret; consider: 'Limited disclosure of ChatGPT's model architecture and training data leaves its internal workings opaque.'"
+    },
+    {
+      "node": "V-V11",
+      "details": [
+        {
+          "detail": "Too few trials per review prevented the planned meta-analysis of agreement",
+          "verdict": "supported",
+          "words": "we found there to be too few trials within each systematic review to assume normality, precluding our approach to perform meta-analyses."
+        },
+        {
+          "detail": "so the authors instead adjusted the variance for clustering",
+          "verdict": "supported",
+          "words": "the authors deviated from their registered protocol of random-effects meta-analysis and instead inflated variance for clustering."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

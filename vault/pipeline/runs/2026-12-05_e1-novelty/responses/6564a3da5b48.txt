@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F15",
+      "whole_quote": false,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The DeepReviewer-7B quote, its zero parseable JSON outputs and 50 manually inspected outputs, and the exclusion of both models from the quantitative tables.",
+      "reason": "The highlighted span matches the second quote and shows 647 of 649 positive-pair instances labeled is_similar=false, along with schema copying, but the first quoted span is absent."
+    }
+  ]
+}

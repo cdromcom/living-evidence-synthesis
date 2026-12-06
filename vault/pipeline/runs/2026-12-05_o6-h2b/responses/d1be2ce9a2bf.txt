@@ -1,0 +1,89 @@
+> [!success] **Summary**
+> How well can ChatGPT judge the risk of bias in randomized trials? Does giving it more detailed instructions improve agreement with systematic reviewers?
+>
+> The authors tested three prompts on trial results and compared the model’s ratings with judgments agreed on by Cochrane reviewers.
+>
+> Overall agreement was slight with every prompt. The model often chose “some concerns” where reviewers judged risk to be low or high. The authors caution against replacing reviewers with ChatGPT.
+>
+> Reviewers can disagree too, so a mismatch does not necessarily mean the model was wrong. The study tested one version of ChatGPT and did not check whether disagreements would change review conclusions.
+
+### ❓ Questions
+- [[Q-Q1]] How closely do ChatGPT’s trial risk-of-bias judgments match those of systematic reviewers?
+- [[Q-Q2]] How well does ChatGPT apply the Cochrane tool to judge overall risk of bias and specific sources of bias?
+
+### 🔬 Methods
+- **Design.** Agreement study comparing model ratings with consensus judgments from Cochrane systematic reviews.
+- **Tools.** ChatGPT-4, a large language model, ran in the paid chatbot interface (Data collection, p. 6).
+- **Tools.** RoB 2.0, Cochrane’s revised risk-of-bias tool for randomized trials, grades each domain as low risk, some concerns, or high risk (Background, p. 3).
+- **Tools.** AskYourPDF, a plug-in for reading and querying documents, gave the chatbot access to the guidance and trial materials (ChatGPT prompts, p. 5).
+- **Tools.** Weighted kappa measures agreement beyond chance and gives partial credit when ratings are close (Agreement between ChatGPT and consensus-based risk of bias assessments, p. 7). CI means confidence interval and shows the uncertainty around an estimate.
+- **Sample.** The authors screened 372 Cochrane reviews, excluded 336, and did not extract data from 2 eligible reviews after reaching their target (Figure 2, p. 18).
+- **Sample.** The final sample included 157 trials from 34 reviews (Systematic review and trial characteristics, p. 8).
+- **Procedure.**
+  1. Screen Cochrane reviews independently and in duplicate, starting with the most recent.
+  2. Select outcomes from each review’s summary of findings, prioritizing those listed first.
+  3. Keep English-language parallel randomized trials, excluding trials that relied on unpublished data or multiple publications.
+  4. Extract the Cochrane reviewers’ consensus ratings for each eligible trial result.
+  5. Give ChatGPT the tool guidance, trial report, and protocol or registration when available.
+  6. Ask for ratings and reasons in separate chats for the minimal, maximal, and optimized prompts without supplying the Cochrane judgments.
+  7. Compare ratings for the highest-listed eligible outcome per trial in the primary analysis.
+  8. Adjust the variance for clustering of trials within reviews.
+
+**Table 1, p. 14.** Interventions covered by the included Cochrane reviews, selected rows.
+
+| Type of intervention | |
+| --- | --- |
+| Pharmacologic | 18 (52.9%) |
+| Surgical | 6 (17.6%) |
+| Rehabilitation | 1 (2.9%) |
+| Lifestyle | 4 (11.8%) |
+| Other | 5 (14.7%) |
+
+### 📊 Findings
+- [[E-F1]] **Optimized prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.17, with a 95% CI of 0.02 to 0.32 (Table 3, p. 16).
+- [[E-F2]] **Minimal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.11, with a 95% CI of −0.04 to 0.27 (Table 3, p. 16).
+- [[E-F3]] **Maximal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.16, with a 95% CI of 0.01 to 0.30 (Table 3, p. 16).
+- [[E-F4]] **Optimized prompt: fair agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI of 0.02 to 0.47 (Table 3, p. 16).
+- [[E-F5]] **Minimal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI of −0.16 to 0.33 (Table 3, p. 16).
+- [[E-F6]] **Maximal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI of −0.15 to 0.34 (Table 3, p. 16).
+- [[E-F7]] **Optimized prompt: weakest agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.11, with a 95% CI of −0.11 to 0.33 (Table 3, p. 16).
+- [[E-F8]] **Minimal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.12, with a 95% CI of −0.12 to 0.37 (Table 3, p. 16).
+- [[E-F9]] **Maximal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.12, with a 95% CI of −0.13 to 0.36 (Table 3, p. 16).
+- [[E-F10]] **Optimized prompt: best agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, with a 95% CI of 0.14 to 0.44 (Table 3, p. 16).
+- [[E-F11]] **Minimal prompt: fair agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with a 95% CI of 0.02 to 0.45 (Table 3, p. 16).
+- [[E-F12]] **Maximal prompt: slight agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, with a 95% CI of −0.05 to 0.36 (Table 3, p. 16).
+- [[E-F13]] **Optimized prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14, with a 95% CI of −0.13 to 0.41 (Table 3, p. 16).
+- [[E-F14]] **Minimal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, with a 95% CI of −0.18 to 0.25 (Table 3, p. 16).
+- [[E-F15]] **Maximal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, with a 95% CI of −0.18 to 0.28 (Table 3, p. 16).
+- [[E-F16]] **Optimized prompt: slight agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17, with a 95% CI of −0.03 to 0.37 (Table 3, p. 16).
+- [[E-F17]] **Minimal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, with a 95% CI of 0.08 to 0.49 (Table 3, p. 16).
+- [[E-F18]] **Maximal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, with a 95% CI of 0.04 to 0.37 (Table 3, p. 16).
+- [[E-F19]] **Optimized prompt pulled ratings toward the middle.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 41 trials Cochrane reviewers rated low risk and 33 they rated high risk (Table 2, p. 15).
+- [[E-F20]] **Minimal prompt also favored the middle.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 42 trials Cochrane reviewers rated low risk and 32 they rated high risk (Table 2, p. 15).
+- [[E-F21]] **Maximal prompt showed the same rating shift.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 44 trials Cochrane reviewers rated low risk and 31 they rated high risk (Table 2, p. 15).
+- [[E-F22]] **Expected easier cases showed no clear gain.** Secondary result. Agreement with Cochrane reviewers stayed slight to fair in subsets such as drug trials, assessments of assignment effects, and objective or yes-or-no outcomes.
+- **Combining rating categories did not improve agreement clearly.** Secondary result. Agreement with Cochrane reviewers remained slight to fair after the authors combined “some concerns” and “high risk.”
+- [[E-F24]] **Model explanations revealed concrete judgment errors.** Secondary result from disagreements with Cochrane reviewers. The model confused low- and high-risk trial features, drew poor inferences, misapplied domain rules, and sometimes missed details the report stated.
+- **Assessment time was estimated, not measured.** Secondary result. The authors estimated no more than 15 minutes per trial with ChatGPT, below published averages for a human assessment and consensus meeting (Strengths and limitation, p. 12).
+- **Cochrane reviewers used all overall rating categories.** Secondary result. Reviewers rated 45 trials as low risk, 75 as having some concerns, and 37 as high risk (Systematic review and trial characteristics, p. 8).
+- **Yes-or-no outcomes outnumbered outcomes measured on scales.** Tertiary sample description. The collected assessments covered 179 dichotomous outcomes and 95 continuous outcomes (Table 1, p. 14).
+
+### 💡 Claim supported
+- [[C-C1]] The ChatGPT setup tested here agreed too weakly with Cochrane reviewers to provide dependable risk-of-bias judgments.
+- [[C-C2]] Overall agreement stayed slight across the tested prompts. More detailed instructions did not clearly improve it.
+- [[C-C3]] The authors found no clear improvement in the trial and outcome subgroups they expected the model to assess more easily.
+- [[C-C4]] The authors suggest training the model to distinguish low- from high-risk trial features. They did not test whether that training improves agreement.
+- [[C-C6]] The authors caution against using ChatGPT to replace human reviewers for trial risk-of-bias assessment.
+- [[C-C7]] The authors suggest adapting RobotReviewer, a tool built specifically for trial appraisal. They did not test it head-to-head against ChatGPT.
+
+### 🚧 Caveats
+- [[V-V1]] **Agreement is not accuracy.** Even trained reviewers can disagree, so matching their consensus is not the same as getting the rating right. "Previous studies suggest that agreement between reviewers in assessing risk of bias may be very poor" (p. 11).
+- [[V-V2]] **The guidance may have exceeded the model’s memory.** The authors raised this as a possible explanation, not a tested cause. "Our results may also be explained by ChatGPT’s limited memory" (p. 10).
+- [[V-V3]] **Downstream effects remain unknown.** The study did not test whether different ratings would change review conclusions or certainty judgments. "we did not consider the impact of these discrepancies." (p. 11)
+- [[V-V4]] **The sample covered one trial design and language.** The findings may not transfer to other designs or languages. "the results of our study may lack generalizability beyond English language parallel randomized trials" (p. 11).
+- [[V-V5]] **The reference ratings can be wrong.** A mismatch may reflect a reviewer’s mistake rather than a model error. "differences between risk of bias judgments between ChatGPT and Cochrane systematic reviewers may also represent errors on part of reviewers." (p. 11)
+- [[V-V6]] **Model updates and repeated runs may change results.** The study did not measure how often identical prompts yield the same ratings. "Even with identical prompts, ChatGPT might provide slightly different answers due to the inherent stochasticity in its response generation." (p. 11)
+- [[V-V7]] **Other prompts may behave differently.** These results do not establish what a prompt built around the tool’s signaling questions would achieve. "It is possible that reviewers may be able to produce more reliable risk of bias assessments using alternative prompts." (p. 11)
+- [[V-V8]] **The error review was informal.** The examples show what went wrong but do not establish how often each error occurred. "we did not perform a formal qualitative analysis of the justifications." (p. 12)
+- [[V-V10]] **Little is known about the model’s internals.** Limited disclosure makes it harder to explain the model’s performance. "Further, there is limited details on how ChatGPT works internally, including model architecture and the training data." (p. 13)
+- [[V-V11]] **The authors changed the clustering analysis.** Small samples within reviews prevented the planned pooling of review-level agreement estimates, so the authors adjusted the variance instead. "we found there to be too few trials within each systematic review to assume normality, precluding our approach to perform meta-analyses." (p. 8)

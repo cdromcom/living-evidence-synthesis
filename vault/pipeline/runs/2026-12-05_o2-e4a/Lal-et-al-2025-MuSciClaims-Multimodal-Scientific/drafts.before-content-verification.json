@@ -1,0 +1,3656 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "InternVL3, Sonnet, Qwen2.5, and Llava-Next gave zero-shot direct judgments on 1,515 MuSciClaims claim and figure pairs in physics, chemistry, and biology; InternVL3 scored highest and Llava-Next lowest (F1 scores: 0.70 vs. 0.64, 0.63, 0.33).",
+     "quote": "InternVL3 D 0.62 0.79 0.70 0.83 0.68 0.75 0.70 0.64 0.67 0.72 0.70 0.70",
+     "page": "6"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "o3 and o4-mini reasoned zero-shot before judging 1,515 MuSciClaims physics, chemistry, and biology claims and tied for first (F1 scores: overall 0.72 each; support 0.71 each; neutral 0.74 vs. 0.76; contradict 0.70 vs. 0.69).",
+     "quote": "o3 and o4-mini, models trained to analyze and do reasoning over images, achieve the highest performance (0.72 F1).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning; Llava-Next fared worst on contradictions (F1 scores: overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67).",
+     "quote": "Llava-Next D 0.37 0.92 0.53 0.68 0.33 0.44 1.00 0.00 0.01 0.68 0.42 0.33",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "o4-mini, InternVL3, and o3 judged MuSciClaims claims zero-shot and led in physics, chemistry, or biology, with the lowest top score in physics (best F1 scores: 0.57 for 288 physics, 0.72 for 309 chemistry, 0.77 for 918 biology claims).",
+     "quote": "On average, models are worst at verifying PHYSICS claims and best at judging CHEMISTRY claims. However, the highest performance is achieved on BIOLOGY claims.",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "4o-mini, 4o, Sonnet, and InternVL3 judged 918 MuSciClaims biology claims; picking panels before reasoning lowered F1 scores for the first two but not the others (full figure vs. panel first: 0.46 vs. 0.40; 0.56 vs. 0.47; 0.70 each; 0.58 each).",
+     "quote": "Model performance deteriorates when localizing before reasoning (I→R→D) as compared to reasoning over the entire figure (R→D).",
+     "page": "7"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "Sonnet, 4o, InternVL3, and 4o-mini picked relevant figure panels for 918 MuSciClaims biology claims; Sonnet matched the gold panel labels best (F1 scores: 0.70 vs. 0.61, 0.55, 0.50).",
+     "quote": "Sonnet 0.62 0.80 0.70",
+     "page": "7"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "Sonnet, InternVL3, GPT-4o, and 4o-mini answered basic questions about MuSciClaims biology figures; Sonnet matched the human-written answers most often (exact match accuracy: 78.65% vs. 68.41%, 54.90%, 42.27%).",
+     "quote": "Figure 3 shows that most models perform poorly on such questions. Sonnet performs the best, correctly answering ∼78% of the questions.",
+     "page": "8"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "4o-mini judged 918 MuSciClaims biology claims better with captions alone than with figures and captions, both directly and after reasoning (F1 scores: direct 0.46 vs. 0.42; after reasoning 0.50 vs. 0.46).",
+     "quote": "4o-mini D 0.42 0.46 0.38",
+     "page": "8"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "InternVL3, Sonnet, 4o, and 4o-mini judged paired MuSciClaims biology claims; only direct InternVL3 changed labels when both the observation and inference changed (prediction changes: 50% vs. 0%).",
+     "quote": "InternVL D 67% 72% 50% 65%",
+     "page": "8"
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 241,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 224,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 243,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 235,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 243,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 182,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 195,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q1",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F5",
+     "link": "Q-Q3",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q4",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q2",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q4",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q2",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q4",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q2",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q4",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q2",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    },
+    {
+     "node": "E-F12",
+     "link": "Q-Q4",
+     "reason": "The extraction gave no question wording or claim to carry this link."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "InternVL3, Sonnet, Qwen2.5, and Llava-Next gave zero-shot direct judgments on 1,515 MuSciClaims claim and figure pairs in physics, chemistry, and biology; InternVL3 scored highest and Llava-Next lowest (F1 scores: 0.70 vs. 0.64, 0.63, 0.33).",
+     "quote": "InternVL3 D 0.62 0.79 0.70 0.83 0.68 0.75 0.70 0.64 0.67 0.72 0.70 0.70",
+     "page": "6"
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "o3 and o4-mini reasoned zero-shot before judging 1,515 MuSciClaims physics, chemistry, and biology claims and tied for first (F1 scores: overall 0.72 each; support 0.71 each; neutral 0.74 vs. 0.76; contradict 0.70 vs. 0.69).",
+     "quote": "o3 and o4-mini, models trained to analyze and do reasoning over images, achieve the highest performance (0.72 F1).",
+     "page": "6"
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning; Llava-Next fared worst on contradictions (F1 scores: overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67).",
+     "quote": "Llava-Next D 0.37 0.92 0.53 0.68 0.33 0.44 1.00 0.00 0.01 0.68 0.42 0.33",
+     "page": "6"
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "type": "EVD",
+     "source_id": "F5",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "o4-mini, InternVL3, and o3 judged MuSciClaims claims zero-shot and led in physics, chemistry, or biology, with the lowest top score in physics (best F1 scores: 0.57 for 288 physics, 0.72 for 309 chemistry, 0.77 for 918 biology claims).",
+     "quote": "On average, models are worst at verifying PHYSICS claims and best at judging CHEMISTRY claims. However, the highest performance is achieved on BIOLOGY claims.",
+     "page": "7"
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "4o-mini, 4o, Sonnet, and InternVL3 judged 918 MuSciClaims biology claims; picking panels before reasoning lowered F1 scores for the first two but not the others (full figure vs. panel first: 0.46 vs. 0.40; 0.56 vs. 0.47; 0.70 each; 0.58 each).",
+     "quote": "Model performance deteriorates when localizing before reasoning (I→R→D) as compared to reasoning over the entire figure (R→D).",
+     "page": "7"
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "Sonnet, 4o, InternVL3, and 4o-mini picked relevant figure panels for 918 MuSciClaims biology claims; Sonnet matched the gold panel labels best (F1 scores: 0.70 vs. 0.61, 0.55, 0.50).",
+     "quote": "Sonnet 0.62 0.80 0.70",
+     "page": "7"
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "Sonnet, InternVL3, GPT-4o, and 4o-mini answered basic questions about MuSciClaims biology figures; Sonnet matched the human-written answers most often (exact match accuracy: 78.65% vs. 68.41%, 54.90%, 42.27%).",
+     "quote": "Figure 3 shows that most models perform poorly on such questions. Sonnet performs the best, correctly answering ∼78% of the questions.",
+     "page": "8"
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "4o-mini judged 918 MuSciClaims biology claims better with captions alone than with figures and captions, both directly and after reasoning (F1 scores: direct 0.46 vs. 0.42; after reasoning 0.50 vs. 0.46).",
+     "quote": "4o-mini D 0.42 0.46 0.38",
+     "page": "8"
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "type": "EVD",
+     "source_id": "F12",
+     "tier": "primary",
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "link_reasons": {},
+     "statement": "InternVL3, Sonnet, 4o, and 4o-mini judged paired MuSciClaims biology claims; only direct InternVL3 changed labels when both the observation and inference changed (prediction changes: 50% vs. 0%).",
+     "quote": "InternVL D 67% 72% 50% 65%",
+     "page": "8"
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 241,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 224,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F3": {
+     "chars": 243,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F5": {
+     "chars": 235,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F7": {
+     "chars": 243,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F8": {
+     "chars": 182,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 209,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 204,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F12": {
+     "chars": 195,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F4": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "secondary",
+    "statement": "On MuSciClaims, zero-shot reasoning before judging improved claim verification over direct judgments for closed-source models and Llava-Next but hurt the other open-source models (F1 score gains: 0.02-0.04 and 0.05; losses: 0.04-0.15).",
+    "quote": "Results show that reasoning leads to improvements (∼0.02-0.04) for closed-source models and Llava-Next, but the gains are rather small.",
+    "page": "6",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The comparison shows how asking for reasoning changed the scores obtained with direct judgments.",
+     "E-F2": "The comparison shows that reasoning prompts helped some models but hurt others."
+    }
+   },
+   "E-F6": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "tertiary",
+    "statement": "InternVL3, o3, and o4-mini zero-shot checking MuSciClaims detected fewer contradicted claims in physics than in chemistry or biology (physics: 0.38, 0.34, 0.34; chemistry: 0.66, 0.61, 0.56; biology: 0.71, 0.69, 0.64).",
+    "quote": "InternVL3 D 0.55 0.69 0.61 0.59 0.68 0.63 0.63 0.38 0.47 0.59 0.58 0.57",
+    "page": "17",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "E-F9": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "4o-mini, GPT-4o, Sonnet, and InternVL3 checked 101 MuSciClaims biology items with higher F1 scores using correct panel names than without hints; cropping to the right panel helped more except for Sonnet, whose score dipped slightly.",
+    "quote": "However, when given the relevant panels as a textual hint (TH→R→D), they fare much better. They improve even further when only given the relevant panel(s) of the figure (VH→R→D) as input, thus removing panel localization errors.",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F7": "Giving models the correct panel shows how much better they can judge claims when they need not locate the evidence.",
+     "E-F8": "Comparing panel names and crops with unhinted judgments tests the benefit of pointing models to the right evidence."
+    }
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "Three graduate-student raters checked a subset of edited MuSciClaims labels and all agreed that the edited claims contradicted the original supported claims (agreement: 100%).",
+    "quote": "We find that all three annotators agree that all perturbed claims are indeed contradictions of the corresponding supported claims (100% agreement).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Raters agreed on the checked contradictions, supporting part of the reference standard for direct judgments.",
+     "E-F2": "The human check supports the contradiction labels used to score the reasoning models.",
+     "E-F5": "The human check supports the contradiction labels used in the disciplinary breakdown."
+    }
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "o3's 100 sampled errors from zero-shot MuSciClaims verification were most often due to lack of domain expertise (27% vs. 23% each for visual understanding and perception, 17% for combining figure and caption information, and 10% other).",
+    "quote": "1. Domain Expertise (27%) - Models lack domain expertise, knowledge of related work and common practices of representing data specific to the scientific field.",
+    "page": "17",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F2": "Manual review of errors explains how o3 reached some of the wrong judgments counted in the benchmark."
+    }
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "4o-mini, GPT-4o, and Sonnet judged MuSciClaims biology claims better with one example than zero, and Sonnet tied its best with five (F1 scores: 0.45 vs. 0.42; 0.60 vs. 0.52; 0.71 vs. 0.68).",
+    "quote": "We find that performance improves for all models when they are provided any number of in-context examples. However, the benefits go down as the number of examples goes up.",
+    "page": "16",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "The few-shot comparison shows how examples changed scores relative to direct judgments without examples.",
+     "E-F5": "The biology comparison shows how the scores in that field changed when prompts included examples."
+    }
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored similarly after merging neutral and contradict into nonsupport (binary F1 score: 0.37-0.71; Sonnet after reasoning: 0.68 support, 0.72 nonsupport).",
+    "quote": "R→D 0.53 0.95 0.68 0.96 0.58 0.72 0.82 0.70 0.71",
+    "page": "19",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Merging the labels tests whether simplifying the task changes overall verification scores.",
+     "E-F3": "The binary task tests whether models still miss nonsupport when they no longer have to distinguish neutral from contradict."
+    }
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "4o-mini, 4o, and Sonnet generally judged MuSciClaims biology claims better with multi-panel than single-panel figures, except when Sonnet identified panels before reasoning (F1 score: 0.68 vs. 0.70).",
+    "quote": "However, results show models doing better on average for multi-panel setting compared to single-panel setting.",
+    "page": "17",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F1": "The split shows how claim verification scores differed between single-panel and multi-panel figures.",
+     "E-F7": "The comparison tests whether having more panels to search corresponded to worse claim verification."
+    }
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Across MuSciClaims runs, OpenAI models cost more in API fees than Claude, while open-source models were tracked in compute time (about 400 USD vs. 160 USD; about 40 GPU hours).",
+    "quote": "The total cost for OpenAI was ∼ 400 USD and ∼ 160 USD for Claude. The open-source experiments were conducted on 4 A6000 GPUs, each having 48 GB. The total GPU hours for all the experiments was ∼40.",
+    "page": "14",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The totals give cost and compute context for the benchmark without isolating the cost of direct judgments.",
+     "E-F2": "The OpenAI total includes reasoning models but does not isolate their costs."
+    }
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "MuSciClaims included 1,515 claim and figure pairs from Cell, JACS, and Nature Physics research reports, with equal class sizes but more biology than chemistry or physics (505 per class; 918 vs. 309 vs. 288).",
+    "quote": "Therefore, MUSCICLAIMS contains 1515 data points balanced equally across 3 class labels. Out of this, 918 data points are from biology, 309 from chemistry and 288 from physics.",
+    "page": "5",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {}
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can vision-language models check whether scientific figures and captions support a claim?",
+    "original_wording": "To remedy this gap, we introduce a new benchmark MUSCICLAIMS accompanied by diagnostics tasks."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Where do vision-language models go wrong when checking scientific claims against figures?",
+    "original_wording": "We also introduce a suite of diagnostic tasks that help understand model failures."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can vision-language models check claims against figures in physics, chemistry, and biology research reports?",
+    "original_wording": "We benchmark a suite of visual language models (VLMs) on MUSCICLAIMS."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can vision-language models interpret scientific figures as evidence for a claim?",
+    "original_wording": "Specifically, we design tasks that help uncover errors across aspects of basic visual understanding, evidence localization, cross-modal aggregation, and epistemic sensitivity."
+   },
+   "C-C1a": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Most vision-language models struggle to verify scientific claims against figures without task-specific training.",
+    "quote": "We find that most VLMs are poor at this task out-of-the-box",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes how accurately models check claims against figures without task-specific training.",
+     "Q-Q3": "The conclusion draws on verification results across physics, chemistry, and biology.",
+     "E-F1": "Direct judgment scores show how well the models verify claims out of the box.",
+     "E-F2": "Reasoning model scores add evidence about what models can do without task-specific training."
+    }
+   },
+   "C-C1b": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Asking vision-language models to reason before verifying scientific claims yields at best modest gains.",
+    "quote": "chain-of-thought only helps slightly.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes how reasoning before judgment changes claim verification accuracy.",
+     "Q-Q3": "The prompting comparison uses claim verification results pooled across the disciplines.",
+     "E-F4": "Reasoning prompts yielded small gains for some models and lower scores for others."
+    }
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence.",
+    "quote": "Particularly, they are significantly worse at understanding that given evidence contradicts (or is not related to) the claim.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F6",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies which relationships between figures and claims are harder for models to recognize.",
+     "Q-Q3": "The claim identifies a class of judgments that models struggle with across the disciplines.",
+     "E-F3": "Class-level results compare recognition of support with recognition of contradiction and neutral evidence.",
+     "E-F6": "The results show that models miss contradicted claims across fields, especially in physics.",
+     "E-F16": "Models still miss many unsupported biology claims after neutral and contradict are merged."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Vision-language models often miss the figure panel they need to verify a scientific claim.",
+    "quote": "EVIDENCELOCALIZATION shows that models are bad at identifying the right panel of data, a critical flaw in their claim verification capabilities.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies failure to locate the right figure panel as a source of verification errors.",
+     "Q-Q4": "Finding the relevant panel is part of interpreting a figure as evidence for a claim.",
+     "E-F7": "The panel identification results test whether models can find the evidence they need.",
+     "E-F8": "The localization diagnostic tests how panel selection affects claim verification.",
+     "E-F9": "Models judged claims better when given the correct panel names than when left to find the panels themselves."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Vision-language models struggle to combine figures and captions when verifying scientific claims.",
+    "quote": "CROSS-MODALAGGREGATION indicates that models do not effectively use both visual and textual information for their judgments.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies difficulty combining figures and captions as a source of wrong judgments.",
+     "Q-Q4": "The claim describes how models handle figure evidence that needs to be read alongside the caption.",
+     "E-F11": "The diagnostic tests whether models use both visual and written evidence in their judgments.",
+     "E-F14": "The error review found judgments that went wrong because the model gave too much weight to the figure or caption."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Vision-language models can misread basic features of figures used to support scientific claims.",
+    "quote": "Diagnostics also reveal that they do not understand some obvious characteristics of the associated figures.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Misreading basic figure features can lead to a wrong verification judgment.",
+     "Q-Q4": "The claim describes a weakness in reading the visual evidence itself.",
+     "E-F10": "The visual diagnostic checks whether models understand basic features of scientific figures.",
+     "E-F12": "The diagnostic probes whether model judgments respond appropriately to features of the figure.",
+     "E-F14": "The error review found failures to perceive or understand visual information."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The model comparison covers only 12 vision-language models.",
+    "quote": "However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "The direct judgment results may not generalize to architectures and sizes outside the tested set.",
+     "E-F2": "The reasoning model results do not establish how untested models would perform.",
+     "E-F4": "The mix of gains and losses with reasoning prompts may differ for untested models.",
+     "E-F5": "The disciplinary comparisons cover only the models tested."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study did not test models trained specifically for claim verification.",
+    "quote": "Due to the difficulty of creating data that VLMs have not already seen (published after their cutoff dates), we are unable to train models for this task.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgment scores do not show what models trained specifically for the task could achieve.",
+     "E-F2": "The reasoning model scores do not show whether task-specific training would improve judgments.",
+     "E-F15": "The comparison tests examples in prompts rather than examples used to train a model for the task."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Models received figure captions but no other text from the research reports.",
+    "quote": "But our dataset is limited to using captions as the textual part of the input to models. While these captions are descriptive, models might benefit from using extra context, such as that extracted from the Methods sections of papers.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgment scores do not show how models would perform with access to the full report.",
+     "E-F2": "Reasoning models could not draw on methods or other details outside the captions.",
+     "E-F11": "The diagnostic tests how models combine figures and captions, not figures and full research reports."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields.",
+    "quote": "In this work, we perform some qualitative evaluation of weaknesses in the reasoning produced by VLMs. However, we are unable to do so at scale. Such evaluation requires experts with incredibly specific domain expertise.",
+    "applies_to": [
+     "E-F4",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F4": "Changes in verification scores are not backed by a large-scale assessment of the reasoning itself.",
+     "E-F14": "The sampled error categories were not checked in a large-scale review of model reasoning."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The benchmark used only English-language research reports.",
+    "quote": "Our work only investigates English-language documents and this limits the generalizability of our findings to other languages, although most scientific articles are disseminated in English.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgment scores do not establish accuracy on reports written in other languages.",
+     "E-F2": "The reasoning model results do not show how well those models handle non-English claims and captions.",
+     "E-F5": "The disciplinary breakdown does not show whether the same pattern holds in other languages."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "High API costs kept o3 and o4-mini out of the full diagnostic suite.",
+    "quote": "Due to high cost of the recently released o3 and o4-mini models, we are unable to analyze it across the full spectrum of our diagnostics.",
+    "applies_to": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F7": "The panel identification results do not establish how the omitted models locate evidence.",
+     "E-F8": "The localization diagnostic cannot be assumed to apply to models that did not complete the suite.",
+     "E-F9": "The panel hint experiment does not show whether o3 or o4-mini would benefit from the same hints.",
+     "E-F10": "The diagnostic does not establish whether the omitted models share the same visual weaknesses.",
+     "E-F11": "The diagnostic does not show whether the omitted models combine figures and captions in the same way.",
+     "E-F12": "The diagnostic results do not establish how the omitted models would respond under the same conditions."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Graduate students with limited domain knowledge created the contradicted claims used as reference labels.",
+    "quote": "Our annotators are graduate students who are experts at reading figures but have limited domain knowledge.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F13",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgments were scored against contradiction labels created by raters with limited domain knowledge.",
+     "E-F2": "Reasoning models were scored against edited claims that were not created by specialists in each field.",
+     "E-F13": "Agreement among graduate students does not establish that specialists would agree.",
+     "E-F19": "The class balance describes the dataset but does not establish the scientific validity of its edited contradictions."
+    }
+   }
+  },
+  "dropped_links": [],
+  "writing_rules": {
+   "E-F4": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.15"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F6": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F9": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F13": {
+    "chars": 175,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F14": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F15": {
+    "chars": 189,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F16": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.71"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 199,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F18": {
+    "chars": 176,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "JACS"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 104,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 123,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1a": {
+    "chars": 112,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1b": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 113,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 59,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 74,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 76,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 115,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 58,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 68,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 105,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "InternVL3, Sonnet, Qwen2.5, and Llava-Next gave zero-shot direct judgments on 1,515 MuSciClaims claim and figure pairs in physics, chemistry, and biology; InternVL3 scored highest and Llava-Next lowest (F1 scores: 0.70 vs. 0.64, 0.63, 0.33).",
+    "quote": "InternVL3 D 0.62 0.79 0.70 0.83 0.68 0.75 0.70 0.64 0.67 0.72 0.70 0.70",
+    "page": "6",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.74,
+     "numbers_in_source": 0.879
+    },
+    "score": 0.74,
+    "spread": 0.445
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "InternVL3, Sonnet, Qwen2.5, and Llava-Next gave zero-shot direct judgments",
+      "verdict": "supported",
+      "words": "10 VLMs (4o-mini, 4o, Sonnet, Phi-4, Llava-Next, Llama-3.2, Molmo, InternVL3, Qwen2.5, DeepSeek) with zero-shot direct decision (D) prompt"
+     },
+     {
+      "detail": "on 1,515 MuSciClaims claim and figure pairs in physics, chemistry, and biology",
+      "verdict": "supported",
+      "words": "1,515 (claim, figure, caption) pairs from open-access Nature Physics, JACS, and Cell articles"
+     },
+     {
+      "detail": "InternVL3 scored highest (0.70 F1) and Llava-Next lowest (0.33 F1), with Sonnet 0.64 and Qwen2.5 0.63",
+      "verdict": "supported",
+      "words": "InternVL3 achieves the highest overall macro F1 (0.70), followed by Sonnet (0.64), Qwen2.5 (0.63)... and Llava-Next (0.33)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "o3 and o4-mini reasoned zero-shot before judging 1,515 MuSciClaims physics, chemistry, and biology claims and tied for first (F1 scores: overall 0.72 each; support 0.71 each; neutral 0.74 vs. 0.76; contradict 0.70 vs. 0.69).",
+    "quote": "o3 and o4-mini, models trained to analyze and do reasoning over images, achieve the highest performance (0.72 F1).",
+    "page": "6",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.822,
+     "numbers_in_source": 0.862
+    },
+    "score": 0.822,
+    "spread": 0.147
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "o3 and o4-mini reasoned zero-shot before judging 1,515 MuSciClaims physics, chemistry, and biology claims",
+      "verdict": "supported",
+      "words": "1,515 (claim, figure, caption) pairs from open-access Nature Physics, JACS, and Cell articles; o3-2025-04-16 and o4-mini-2025-04-16 using built-in visual reasoning in the zero-shot R→D setting"
+     },
+     {
+      "detail": "tied for first with overall F1 0.72 each",
+      "verdict": "supported",
+      "words": "o3 and o4-mini, models trained to analyze and do reasoning over images, achieve the highest performance (0.72 F1)."
+     },
+     {
+      "detail": "per-class F1 scores: support 0.71 each; neutral 0.74 vs. 0.76; contradict 0.70 vs. 0.69",
+      "verdict": "supported",
+      "words": "o3 R→D 0.67 0.74 0.71 0.69 0.79 0.74 0.82 0.61 0.70 0.73 0.72 0.72; o4-mini R→D 0.62 0.84 0.71 0.76 0.76 0.76 0.88 0.57 0.69 0.75 0.72 0.72"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning; Llava-Next fared worst on contradictions (F1 scores: overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67).",
+    "quote": "Llava-Next D 0.37 0.92 0.53 0.68 0.33 0.44 1.00 0.00 0.01 0.68 0.42 0.33",
+    "page": "6",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 243,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.365,
+     "numbers_in_source": 0.231
+    },
+    "score": 0.231,
+    "spread": 0.85
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning; Llava-Next fared worst on contradictions (F1 scores: overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.365,
+      "numbers_in_source": 0.231
+     },
+     "score": 0.231,
+     "spread": 0.85
+    },
+    "numbers": [
+     {
+      "number": "1,515",
+      "found_in": "nowhere",
+      "where": "present in finding PICOST (P), not in span, numbers_list, or screenshot"
+     },
+     {
+      "number": "0.33",
+      "found_in": "screenshot",
+      "where": "Table 1, Llava-Next D row, col 12 (overall F1); also in quote"
+     },
+     {
+      "number": "0.70",
+      "found_in": "screenshot",
+      "where": "Table 1, InternVL3 D row, col 12 (overall F1) and Section 5 text"
+     },
+     {
+      "number": "0.53",
+      "found_in": "screenshot",
+      "where": "Table 1, Llava-Next D row, col 3 (SUPPORT F1); also in quote"
+     },
+     {
+      "number": "0.70",
+      "found_in": "screenshot",
+      "where": "Table 1, InternVL3 D row, col 3 (SUPPORT F1)"
+     },
+     {
+      "number": "0.01",
+      "found_in": "screenshot",
+      "where": "Table 1, Llava-Next D row, col 9 (CONTRADICT F1); also in quote"
+     },
+     {
+      "number": "0.67",
+      "found_in": "screenshot",
+      "where": "Table 1, InternVL3 D row, col 9 (CONTRADICT F1)"
+     }
+    ],
+    "fidelity_problems": [],
+    "verdict": "ok",
+    "proposal": "",
+    "changes": [],
+    "note": "All six F1 scores match Table 1 in the screenshot (Llava-Next D and InternVL3 D rows) and 1,515 comes from the finding's PICOST; the decision models scored low because the finding's Numbers list and spans only extracted precision and recall rather than F1.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning",
+      "verdict": "supported",
+      "words": "1,515 (claim, figure, caption) pairs equally balanced across SUPPORT, NEUTRAL, and CONTRADICT from Physics, Chemistry, and Biology; evaluated zero-shot in D"
+     },
+     {
+      "detail": "Llava-Next fared worst on contradictions",
+      "verdict": "supported",
+      "words": "low CONTRADICT recall and high precision (D recall 0.00 for Llava-Next to 0.64 for InternVL3)"
+     },
+     {
+      "detail": "F1 scores: overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67",
+      "verdict": "supported",
+      "words": "Llava-Next D 0.37 0.92 0.53 0.68 0.33 0.44 1.00 0.00 0.01 0.68 0.42 0.33; InternVL3 D 0.62 0.79 0.70 0.83 0.68 0.75 0.70 0.64 0.67 0.72 0.70 0.70"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "o4-mini, InternVL3, and o3 judged MuSciClaims claims zero-shot and led in physics, chemistry, or biology, with the lowest top score in physics (best F1 scores: 0.57 for 288 physics, 0.72 for 309 chemistry, 0.77 for 918 biology claims).",
+    "quote": "On average, models are worst at verifying PHYSICS claims and best at judging CHEMISTRY claims. However, the highest performance is achieved on BIOLOGY claims.",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "supports",
+     "why": "Scores stayed low across fields, lowest in physics"
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.717,
+     "numbers_in_source": 0.912
+    },
+    "score": 0.717,
+    "spread": 0.108
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "o4-mini, InternVL3, and o3 judged MuSciClaims claims zero-shot and led in physics, chemistry, or biology",
+      "verdict": "supported",
+      "words": "12 VLMs evaluated zero-shot in D and R→D settings; best F1 0.57 by o4-mini R→D and InternVL3 D; best F1 0.72 by InternVL3 D; highest overall on Biology (0.77 by o3 and o4-mini R→D)"
+     },
+     {
+      "detail": "lowest top score in physics",
+      "verdict": "supported",
+      "words": "models perform worst on Physics (best F1 0.57...)"
+     },
+     {
+      "detail": "best F1 scores: 0.57 for 288 physics, 0.72 for 309 chemistry, 0.77 for 918 biology claims",
+      "verdict": "supported",
+      "words": "288 Physics, 309 Chemistry, and 918 Biology items; Physics (best F1 0.57...); Chemistry (best F1 0.72...); Biology (0.77...)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "4o-mini, 4o, Sonnet, and InternVL3 judged 918 MuSciClaims biology claims; picking panels before reasoning lowered F1 scores for the first two but not the others (full figure vs. panel first: 0.46 vs. 0.40; 0.56 vs. 0.47; 0.70 each; 0.58 each).",
+    "quote": "Model performance deteriorates when localizing before reasoning (I→R→D) as compared to reasoning over the entire figure (R→D).",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 243,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.904,
+     "numbers_in_source": 0.947
+    },
+    "score": 0.904,
+    "spread": 0.126
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "4o-mini, 4o, Sonnet, and InternVL3 judged 918 MuSciClaims biology claims",
+      "verdict": "supported",
+      "words": "On the 918-item Biology subset... 4o-mini, 4o, Sonnet, and InternVL3"
+     },
+     {
+      "detail": "picking panels before reasoning lowered F1 scores for the first two but not the others",
+      "verdict": "supported",
+      "words": "prompting VLMs to identify relevant panels before reasoning (I→R→D) reduces claim verification F1 compared to full-figure reasoning (R→D) for 4o-mini... and 4o..., while leaving Sonnet... and InternVL3... unchanged"
+     },
+     {
+      "detail": "full figure vs. panel first: 0.46 vs. 0.40; 0.56 vs. 0.47; 0.70 each; 0.58 each",
+      "verdict": "supported",
+      "words": "4o-mini (0.46 to 0.40) and 4o (0.56 to 0.47), while leaving Sonnet (0.70 vs. 0.70) and InternVL3 (0.58 vs. 0.58) unchanged"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "Sonnet, 4o, InternVL3, and 4o-mini picked relevant figure panels for 918 MuSciClaims biology claims; Sonnet matched the gold panel labels best (F1 scores: 0.70 vs. 0.61, 0.55, 0.50).",
+    "quote": "Sonnet 0.62 0.80 0.70",
+    "page": "7",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 182,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.9,
+     "numbers_in_source": 0.917
+    },
+    "score": 0.9,
+    "spread": 0.191
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Sonnet, 4o, InternVL3, and 4o-mini picked relevant figure panels for 918 MuSciClaims biology claims",
+      "verdict": "supported",
+      "words": "918 Biology (claim, figure, caption) pairs from Cell articles in MuSciClaims; 4o-mini, 4o, Sonnet, and InternVL3 prompted to list relevant figure panel names"
+     },
+     {
+      "detail": "Sonnet matched the gold panel labels best (F1 scores: 0.70 vs. 0.61, 0.55, 0.50)",
+      "verdict": "supported",
+      "words": "Sonnet achieves the highest panel-identification F1 at 0.70... followed by 4o at 0.61... InternVL3 at 0.55... and 4o-mini at 0.50"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "Sonnet, InternVL3, GPT-4o, and 4o-mini answered basic questions about MuSciClaims biology figures; Sonnet matched the human-written answers most often (exact match accuracy: 78.65% vs. 68.41%, 54.90%, 42.27%).",
+    "quote": "Figure 3 shows that most models perform poorly on such questions. Sonnet performs the best, correctly answering ∼78% of the questions.",
+    "page": "8",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 209,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.903,
+     "numbers_in_source": 0.976
+    },
+    "score": 0.903,
+    "spread": 0.055
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "Sonnet, InternVL3, GPT-4o, and 4o-mini answered basic questions about MuSciClaims biology figures",
+      "verdict": "supported",
+      "words": "On the Basic Visual Understanding diagnostic over Biology figures... 4o-mini, GPT-4o, Sonnet, and InternVL3 answering basic visual reading questions about figures"
+     },
+     {
+      "detail": "Sonnet matched the human-written answers most often (exact match accuracy: 78.65% vs. 68.41%, 54.90%, 42.27%)",
+      "verdict": "supported",
+      "words": "Human-created one-word gold answers; Sonnet achieves the highest Exact Match QA accuracy at 78.65%, followed by InternVL3 at 68.41%, GPT-4o at 54.90%, and 4o-mini at 42.27%"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "4o-mini judged 918 MuSciClaims biology claims better with captions alone than with figures and captions, both directly and after reasoning (F1 scores: direct 0.46 vs. 0.42; after reasoning 0.50 vs. 0.46).",
+    "quote": "4o-mini D 0.42 0.46 0.38",
+    "page": "8",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 204,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.924,
+     "numbers_in_source": 0.959
+    },
+    "score": 0.924,
+    "spread": 0.059
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "4o-mini judged 918 MuSciClaims biology claims better with captions alone than with figures and captions, both directly and after reasoning",
+      "verdict": "supported",
+      "words": "918 Biology (claim, figure, caption) pairs; 4o-mini scores higher with caption alone (C) than with figure plus caption (F+C) in both D... and R→D"
+     },
+     {
+      "detail": "F1 scores: direct 0.46 vs. 0.42; after reasoning 0.50 vs. 0.46",
+      "verdict": "supported",
+      "words": "D (F+C 0.42 vs. C 0.46, F 0.38) and R→D (0.46 vs. 0.50, 0.45)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "primary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "InternVL3, Sonnet, 4o, and 4o-mini judged paired MuSciClaims biology claims; only direct InternVL3 changed labels when both the observation and inference changed (prediction changes: 50% vs. 0%).",
+    "quote": "InternVL D 67% 72% 50% 65%",
+    "page": "8",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 195,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.835,
+     "numbers_in_source": 0.903
+    },
+    "score": 0.835,
+    "spread": 0.18
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "InternVL3, Sonnet, 4o, and 4o-mini judged paired MuSciClaims biology claims",
+      "verdict": "supported",
+      "words": "Paired supported and perturbed Biology claims from MuSciClaims; 4o-mini, 4o, Sonnet, and InternVL3 in D and R→D settings"
+     },
+     {
+      "detail": "only direct InternVL3 changed labels when both the observation and inference changed (prediction changes: 50% vs. 0%)",
+      "verdict": "supported",
+      "words": "InternVL3 D is most sensitive (Obs 67%, Inf 72%, Both 50%, None 65%)... with 7 of 8 setups at 0% when both observation and inference are perturbed"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "secondary",
+    "statement": "On MuSciClaims, zero-shot reasoning before judging improved claim verification over direct judgments for closed-source models and Llava-Next but hurt the other open-source models (F1 score gains: 0.02-0.04 and 0.05; losses: 0.04-0.15).",
+    "quote": "Results show that reasoning leads to improvements (∼0.02-0.04) for closed-source models and Llava-Next, but the gains are rather small.",
+    "page": "6",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The comparison shows how asking for reasoning changed the scores obtained with direct judgments.",
+     "E-F2": "The comparison shows that reasoning prompts helped some models but hurt others."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 235,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.15"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.697,
+     "numbers_in_source": 0.88
+    },
+    "score": 0.697,
+    "spread": 0.338
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "On MuSciClaims, zero-shot reasoning before judging improved claim verification over direct judgments for closed-source models and Llava-Next",
+      "verdict": "supported",
+      "words": "Results show that reasoning leads to improvements (∼0.02-0.04) for closed-source models and Llava-Next"
+     },
+     {
+      "detail": "hurt the other open-source models",
+      "verdict": "supported",
+      "words": "drops F1 by 0.04 to 0.15 for the other 6 open-source models"
+     },
+     {
+      "detail": "F1 score gains: 0.02-0.04 and 0.05; losses: 0.04-0.15",
+      "verdict": "supported",
+      "words": "improves overall macro F1 by 0.02 to 0.04 for closed-source models... and by 0.05 for Llava-Next... but drops F1 by 0.04 to 0.15 for the other 6 open-source models"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "tertiary",
+    "statement": "InternVL3, o3, and o4-mini zero-shot checking MuSciClaims detected fewer contradicted claims in physics than in chemistry or biology (physics: 0.38, 0.34, 0.34; chemistry: 0.66, 0.61, 0.56; biology: 0.71, 0.69, 0.64).",
+    "quote": "InternVL3 D 0.55 0.69 0.61 0.59 0.68 0.63 0.63 0.38 0.47 0.59 0.58 0.57",
+    "page": "17",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 217,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.843,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.843,
+    "spread": 0.211
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "InternVL3, o3, and o4-mini zero-shot checking MuSciClaims detected fewer contradicted claims in physics than in chemistry or biology",
+      "verdict": "supported",
+      "words": "12 VLMs evaluated zero-shot in D and R→D settings (highlighting top performers InternVL3 D, o3 R→D, o4-mini R→D); CONTRADICT recall is lowest in Physics... higher in Chemistry... and highest in Biology"
+     },
+     {
+      "detail": "physics: 0.38, 0.34, 0.34; chemistry: 0.66, 0.61, 0.56; biology: 0.71, 0.69, 0.64 (metric name 'recall' omitted from parenthetical)",
+      "verdict": "partly",
+      "words": "CONTRADICT recall is lowest in Physics (peaking at 0.38 for InternVL3 D and 0.34 for o3 and o4-mini R→D), higher in Chemistry (peaking at 0.66 for InternVL3 D, 0.61 for o3 R→D, and 0.56 for o4-mini R→D), and highest in Biology (peaking at 0.71 for InternVL3 D, 0.69 for o3 R→D, and 0.64 for o4-mini R→D)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify the metric name in the parenthetical, e.g., '(CONTRADICT recall — physics: 0.38, 0.34, 0.34; chemistry: 0.66, 0.61, 0.56; biology: 0.71, 0.69, 0.64)'."
+   },
+   "status": "approved by JP"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "statement": "4o-mini, GPT-4o, Sonnet, and InternVL3 checked 101 MuSciClaims biology items with higher F1 scores using correct panel names than without hints; cropping to the right panel helped more except for Sonnet, whose score dipped slightly.",
+    "quote": "However, when given the relevant panels as a textual hint (TH→R→D), they fare much better. They improve even further when only given the relevant panel(s) of the figure (VH→R→D) as input, thus removing panel localization errors.",
+    "page": "8",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8"
+    ],
+    "link_reasons": {
+     "E-F7": "Giving models the correct panel shows how much better they can judge claims when they need not locate the evidence.",
+     "E-F8": "Comparing panel names and crops with unhinted judgments tests the benefit of pointing models to the right evidence."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.45,
+     "numbers_in_source": 0.831
+    },
+    "score": 0.45,
+    "spread": 0.578
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "4o-mini, GPT-4o, Sonnet, and InternVL3 checked 101 MuSciClaims biology items with higher F1 scores using correct panel names than without hints; cropping to the right panel helped more except for Sonnet, whose score dipped slightly.",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.45,
+      "numbers_in_source": 0.831
+     },
+     "score": 0.45,
+     "spread": 0.578
+    },
+    "numbers": [
+     {
+      "number": "101",
+      "found_in": "span",
+      "where": "Span on printed page 7 ('n=101'), also in numbers_list and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Four model names, MuSciClaims biology scope, and F1 metric are absent from the spans and screenshot",
+     "Sonnet's slight dip under cropping relies on Figure 2, which is missing from the screenshot and appears to contrast with the prose span ('They improve even further')"
+    ],
+    "verdict": "extraction_problem",
+    "proposal": "",
+    "changes": [],
+    "note": "Check Figure 2 and surrounding text on page 7 to verify the four model names, MuSciClaims biology scope, F1 metric, and whether Sonnet's cropped-panel score dipped slightly below textual hints despite the quoted span saying they improve even further.",
+    "accepted": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "4o-mini, GPT-4o, Sonnet, and InternVL3 checked 101 MuSciClaims biology items",
+      "verdict": "supported",
+      "words": "On a randomly sampled class-balanced subset of 101 Biology items... all 4 models (4o-mini, GPT-4o, Sonnet, InternVL3)"
+     },
+     {
+      "detail": "higher F1 scores using correct panel names than without hints",
+      "verdict": "supported",
+      "words": "supplying gold panel names as textual hints (TH→R→D) raises weighted F1 above both R→D and I→R→D across all 4 models"
+     },
+     {
+      "detail": "cropping to the right panel helped more except for Sonnet, whose score dipped slightly",
+      "verdict": "supported",
+      "words": "supplying only the cropped relevant panel (VH→R→D) yields further gains for 4o-mini, GPT-4o, and InternVL3 while remaining visually slightly below TH→R→D for Sonnet"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "statement": "Three graduate-student raters checked a subset of edited MuSciClaims labels and all agreed that the edited claims contradicted the original supported claims (agreement: 100%).",
+    "quote": "We find that all three annotators agree that all perturbed claims are indeed contradictions of the corresponding supported claims (100% agreement).",
+    "page": "4",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Raters agreed on the checked contradictions, supporting part of the reference standard for direct judgments.",
+     "E-F2": "The human check supports the contradiction labels used to score the reasoning models.",
+     "E-F5": "The human check supports the contradiction labels used in the disciplinary breakdown."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Checks label quality of the dataset, no claim covers it"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 175,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.893,
+     "numbers_in_source": 0.955
+    },
+    "score": 0.893,
+    "spread": 0.109
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "Three graduate-student raters checked a subset of edited MuSciClaims labels",
+      "verdict": "partly",
+      "words": "Three human graduate-student annotators; manual verification on a subset of perturbed claims"
+     },
+     {
+      "detail": "all agreed that the edited claims contradicted the original supported claims (agreement: 100%)",
+      "verdict": "supported",
+      "words": "We find that all three annotators agree that all perturbed claims are indeed contradictions of the corresponding supported claims (100% agreement)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Change 'edited MuSciClaims labels' to 'edited MuSciClaims claims' since the claims (not labels) were perturbed."
+   },
+   "status": "approved by JP"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "statement": "o3's 100 sampled errors from zero-shot MuSciClaims verification were most often due to lack of domain expertise (27% vs. 23% each for visual understanding and perception, 17% for combining figure and caption information, and 10% other).",
+    "quote": "1. Domain Expertise (27%) - Models lack domain expertise, knowledge of related work and common practices of representing data specific to the scientific field.",
+    "page": "17",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F2": "Manual review of errors explains how o3 reached some of the wrong judgments counted in the benchmark."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.711,
+     "numbers_in_source": 0.918
+    },
+    "score": 0.711,
+    "spread": 0.371
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "o3's 100 sampled errors from zero-shot MuSciClaims verification",
+      "verdict": "supported",
+      "words": "we perform qualitative error analysis on a random sample of 100 errors in o3 reasoning (R→D) on MUSCICLAIMS; zero-shot R→D setting"
+     },
+     {
+      "detail": "most often due to lack of domain expertise (27% vs. 23% each for visual understanding and perception, 17% for combining figure and caption information, and 10% other)",
+      "verdict": "supported",
+      "words": "27% were attributed to lack of domain expertise, 23% to visual understanding, 23% to visual perception, 17% to cross-modal aggregation, and 10% to other errors; Cross Modal Aggregation (17%) - Models incorrectly weight information from one modality over another (such as focus on the caption more than the figure)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "statement": "4o-mini, GPT-4o, and Sonnet judged MuSciClaims biology claims better with one example than zero, and Sonnet tied its best with five (F1 scores: 0.45 vs. 0.42; 0.60 vs. 0.52; 0.71 vs. 0.68).",
+    "quote": "We find that performance improves for all models when they are provided any number of in-context examples. However, the benefits go down as the number of examples goes up.",
+    "page": "16",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "The few-shot comparison shows how examples changed scores relative to direct judgments without examples.",
+     "E-F5": "The biology comparison shows how the scores in that field changed when prompts included examples."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C1a",
+     "stance": "refutes",
+     "why": "Few examples help, qualifying the no-training struggle claim"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 189,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.927,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.927,
+    "spread": 0.086
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "4o-mini, GPT-4o, and Sonnet judged MuSciClaims biology claims better with one example than zero",
+      "verdict": "supported",
+      "words": "Providing few-shot examples... improves Biology D-setting F1 over zero-shot (k=0) for all 3 tested models, peaking at k=1 for 4o-mini... and GPT-4o... and at k=1 and k=5 for Sonnet"
+     },
+     {
+      "detail": "Sonnet tied its best with five",
+      "verdict": "supported",
+      "words": "at k=1 and k=5 for Sonnet (0.68 to 0.71; k=3 0.69, k=5 0.71)"
+     },
+     {
+      "detail": "F1 scores: 0.45 vs. 0.42; 0.60 vs. 0.52; 0.71 vs. 0.68",
+      "verdict": "supported",
+      "words": "4o-mini (0.42 to 0.45)... GPT-4o (0.52 to 0.60)... Sonnet (0.68 to 0.71)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "statement": "4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored similarly after merging neutral and contradict into nonsupport (binary F1 score: 0.37-0.71; Sonnet after reasoning: 0.68 support, 0.72 nonsupport).",
+    "quote": "R→D 0.53 0.95 0.68 0.96 0.58 0.72 0.82 0.70 0.71",
+    "page": "19",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "E-F1": "Merging the labels tests whether simplifying the task changes overall verification scores.",
+     "E-F3": "The binary task tests whether models still miss nonsupport when they no longer have to distinguish neutral from contradict."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.71"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.458,
+     "numbers_in_source": 0.513
+    },
+    "score": 0.458,
+    "spread": 0.449
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored similarly after merging neutral and contradict into nonsupport (binary F1 score: 0.37-0.71; Sonnet after reasoning: 0.68 support, 0.72 nonsupport).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.458,
+      "numbers_in_source": 0.513
+     },
+     "score": 0.458,
+     "spread": 0.449
+    },
+    "numbers": [
+     {
+      "number": "0.37",
+      "found_in": "numbers_list",
+      "where": "Table 10, 4o-mini I→R→D 2-class Overall F1 (p. 19)"
+     },
+     {
+      "number": "0.71",
+      "found_in": "span",
+      "where": "Table 10 Sonnet R→D row in span, screenshot, and numbers_list (Overall F1, p. 19)"
+     },
+     {
+      "number": "0.68",
+      "found_in": "span",
+      "where": "Table 10 Sonnet R→D row in span and screenshot without column headers; numbers_list has 0.68 only for Sonnet I→R→D Overall F1"
+     },
+     {
+      "number": "0.72",
+      "found_in": "span",
+      "where": "Table 10 Sonnet R→D row in span and screenshot without column headers; absent from numbers_list"
+     }
+    ],
+    "fidelity_problems": [
+     "missing comparator (close to 3-class scores)",
+     "unsupported prompting label 'after reasoning' for R→D",
+     "unverified per-class labels for 0.68 and 0.72 without table headers or numbers_list entries"
+    ],
+    "verdict": "rewrite",
+    "proposal": "4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored close to 3-class scores after merging neutral and contradict into nonsupport (binary F1 score: 4o-mini 0.37-0.51, 4o 0.45-0.56, Sonnet 0.68-0.71).",
+    "changes": [
+     {
+      "old": "scored similarly",
+      "new": "scored close to 3-class scores",
+      "reason": "add missing comparator from finding"
+     },
+     {
+      "old": "0.37-0.71; Sonnet after reasoning: 0.68 support, 0.72 nonsupport",
+      "new": "4o-mini 0.37-0.51, 4o 0.45-0.56, Sonnet 0.68-0.71",
+      "reason": "replace unsupported 'after reasoning' and unlabelled per-class figures with verified per-model overall F1 ranges from numbers_list"
+     }
+    ],
+    "note": "Added the missing 3-class comparator and replaced the unsupported 'after reasoning' label and unlabelled support/nonsupport F1 numbers with verified per-model overall F1 ranges from Table 10.",
+    "accepted": false,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.51",
+      "-0.56",
+      "-0.71"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.648,
+      "numbers_in_source": 0.845
+     },
+     "score": 0.648,
+     "spread": 0.421
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored similarly after merging neutral and contradict into nonsupport",
+      "verdict": "supported",
+      "words": "On Biology claims reformulated as a 2-class task (SUPPORT vs. NONSUPPORT), overall macro F1 remains close to 3-class scores for 4o-mini... 4o... and Sonnet; zero-shot settings; merging CONTRADICT and NEUTRAL into NONSUPPORT"
+     },
+     {
+      "detail": "binary F1 score: 0.37-0.71",
+      "verdict": "supported",
+      "words": "4o-mini (D 0.47, R→D 0.51, I→R→D 0.37), 4o (D 0.50, R→D 0.56, I→R→D 0.45), and Sonnet (D 0.70, R→D 0.71, I→R→D 0.68)"
+     },
+     {
+      "detail": "Sonnet after reasoning: 0.68 support, 0.72 nonsupport",
+      "verdict": "supported",
+      "words": "R→D 0.53 0.95 0.68 0.96 0.58 0.72 0.82 0.70 0.71"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "statement": "4o-mini, 4o, and Sonnet generally judged MuSciClaims biology claims better with multi-panel than single-panel figures, except when Sonnet identified panels before reasoning (F1 score: 0.68 vs. 0.70).",
+    "quote": "However, results show models doing better on average for multi-panel setting compared to single-panel setting.",
+    "page": "17",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F1": "The split shows how claim verification scores differed between single-panel and multi-panel figures.",
+     "E-F7": "The comparison tests whether having more panels to search corresponded to worse claim verification."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": "C-C3",
+     "stance": "refutes",
+     "why": "Better results on multi-panel figures cut against panel-missing"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 199,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.889,
+     "numbers_in_source": 0.936
+    },
+    "score": 0.889,
+    "spread": 0.14
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "4o-mini, 4o, and Sonnet generally judged MuSciClaims biology claims better with multi-panel than single-panel figures",
+      "verdict": "supported",
+      "words": "On Biology claims, 4o-mini... 4o... and Sonnet... achieve higher overall F1 on multi-panel than single-panel figures"
+     },
+     {
+      "detail": "except when Sonnet identified panels before reasoning (F1 score: 0.68 vs. 0.70)",
+      "verdict": "supported",
+      "words": "with Sonnet I→R→D as the sole exception (0.70 single-panel vs. 0.68 multi-panel)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "statement": "Across MuSciClaims runs, OpenAI models cost more in API fees than Claude, while open-source models were tracked in compute time (about 400 USD vs. 160 USD; about 40 GPU hours).",
+    "quote": "The total cost for OpenAI was ∼ 400 USD and ∼ 160 USD for Claude. The open-source experiments were conducted on 4 A6000 GPUs, each having 48 GB. The total GPU hours for all the experiments was ∼40.",
+    "page": "14",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The totals give cost and compute context for the benchmark without isolating the cost of direct judgments.",
+     "E-F2": "The OpenAI total includes reasoning models but does not isolate their costs."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Cost and compute details fit no claim"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 176,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.925,
+     "numbers_in_source": 0.972
+    },
+    "score": 0.925,
+    "spread": 0.048
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "Across MuSciClaims runs, OpenAI models cost more in API fees than Claude (about 400 USD vs. 160 USD)",
+      "verdict": "supported",
+      "words": "The total cost for OpenAI was ∼ 400 USD and ∼ 160 USD for Claude."
+     },
+     {
+      "detail": "while open-source models were tracked in compute time (about 40 GPU hours)",
+      "verdict": "supported",
+      "words": "The open-source experiments were conducted on 4 A6000 GPUs, each having 48 GB. The total GPU hours for all the experiments was ∼40."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "tertiary",
+    "statement": "MuSciClaims included 1,515 claim and figure pairs from Cell, JACS, and Nature Physics research reports, with equal class sizes but more biology than chemistry or physics (505 per class; 918 vs. 309 vs. 288).",
+    "quote": "Therefore, MUSCICLAIMS contains 1515 data points balanced equally across 3 class labels. Out of this, 918 data points are from biology, 309 from chemistry and 288 from physics.",
+    "page": "5",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "proposed_clm": {
+     "clm": null,
+     "stance": "",
+     "why": "Dataset makeup description, no claim covers it"
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 207,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "JACS"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.84,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.84,
+    "spread": 0.107
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "MuSciClaims included 1,515 claim and figure pairs from Cell, JACS, and Nature Physics research reports",
+      "verdict": "supported",
+      "words": "MuSciClaims contains 1,515 (claim, figure) pairs; Open-access peer-reviewed articles from Cell (biology), JACS (chemistry), and Nature Physics (physics)"
+     },
+     {
+      "detail": "equal class sizes (505 per class)",
+      "verdict": "supported",
+      "words": "equally balanced across 3 classes (505 SUPPORT, 505 CONTRADICT, and 505 NEUTRAL)"
+     },
+     {
+      "detail": "more biology than chemistry or physics (918 vs. 309 vs. 288)",
+      "verdict": "supported",
+      "words": "Out of this, 918 data points are from biology, 309 from chemistry and 288 from physics."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs check whether figures and captions support claims in research reports?",
+    "original_wording": "To remedy this gap, we introduce a new benchmark MUSCICLAIMS accompanied by diagnostics tasks.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 104,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "Where do vision-language models go wrong when checking scientific claims against figures?",
+    "original_wording": "We also introduce a suite of diagnostic tasks that help understand model failures.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs check claims against figures in research reports?",
+    "original_wording": "We benchmark a suite of visual language models (VLMs) on MUSCICLAIMS.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 123,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can vision-language models interpret scientific figures as evidence for a claim?",
+    "original_wording": "Specifically, we design tasks that help uncover errors across aspects of basic visual understanding, evidence localization, cross-modal aggregation, and epistemic sensitivity.",
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "approved by JP"
+  },
+  "C-C1a": {
+   "node": {
+    "id": "C-C1a",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Most vision-language models struggle to verify scientific claims against figures without task-specific training.",
+    "quote": "We find that most VLMs are poor at this task out-of-the-box",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes how accurately models check claims against figures without task-specific training.",
+     "Q-Q3": "The conclusion draws on verification results across physics, chemistry, and biology.",
+     "E-F1": "Direct judgment scores show how well the models verify claims out of the box.",
+     "E-F2": "Reasoning model scores add evidence about what models can do without task-specific training."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Says most models struggle, a negative answer on accuracy"
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "Says most VLMs do poorly out-of-the-box, a negative answer on how accurately they check claims against figures.",
+      "by": "Opus 5.5"
+     },
+     "E-F1": {
+      "stance": "supports",
+      "why": "Even the best model scored modestly and one scored very low"
+     },
+     "E-F2": {
+      "stance": "supports",
+      "why": "Top reasoning models reached only a middling score"
+     }
+    },
+    "jp_link_review": {
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Says most VLMs do poorly out-of-the-box, a negative answer on how accurately they check claims against figures."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 112,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1a",
+    "details": [
+     {
+      "detail": "Most vision-language models struggle to verify scientific claims against figures without task-specific training",
+      "verdict": "supported",
+      "words": "We find that most VLMs are poor at this task out-of-the-box"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C1b": {
+   "node": {
+    "id": "C-C1b",
+    "type": "CLM",
+    "source_id": "C1",
+    "statement": "Asking vision-language models to reason before verifying scientific claims yields at best modest gains.",
+    "quote": "chain-of-thought only helps slightly.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F4"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim describes how reasoning before judgment changes claim verification accuracy.",
+     "Q-Q3": "The prompting comparison uses claim verification results pooled across the disciplines.",
+     "E-F4": "Reasoning prompts yielded small gains for some models and lower scores for others."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Reasoning gives only modest gains, a shortfall in accuracy"
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "Only modest gains from reasoning hints accuracy stays limited, but the claim is about the method, not accuracy itself.",
+      "by": "Opus 5.5"
+     },
+     "E-F4": {
+      "stance": "supports",
+      "why": "Reasoning gains were small and sometimes negative"
+     }
+    },
+    "jp_link_review": {
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Only modest gains from reasoning hints accuracy stays limited, but the claim is about the method, not accuracy itself."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1b",
+    "details": [
+     {
+      "detail": "Asking vision-language models to reason before verifying scientific claims yields at best modest gains",
+      "verdict": "supported",
+      "words": "chain-of-thought only helps slightly."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "statement": "Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence.",
+    "quote": "Particularly, they are significantly worse at understanding that given evidence contradicts (or is not related to) the claim.",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "supports": [
+     "E-F3",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim identifies which relationships between figures and claims are harder for models to recognize.",
+     "Q-Q3": "The claim identifies a class of judgments that models struggle with across the disciplines.",
+     "E-F3": "Class-level results compare recognition of support with recognition of contradiction and neutral evidence.",
+     "E-F16": "Models still miss many unsupported biology claims after neutral and contradict are merged."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q1": {
+      "stance": "refutes",
+      "why": "Models are weaker on contradicting or unrelated evidence"
+     },
+     "Q-Q3": {
+      "stance": "refutes",
+      "why": "Models are poor at spotting contradicting or unrelated evidence, which limits overall checking accuracy.",
+      "by": "Opus 5.5"
+     },
+     "E-F3": {
+      "stance": "supports",
+      "why": "Llava-Next almost never caught contradictions"
+     },
+     "E-F6": {
+      "stance": "supports",
+      "why": "Contradiction detection was weak, especially in physics"
+     },
+     "E-F16": {
+      "stance": "refutes",
+      "why": "Support and nonsupport scores are similar (Sonnet 0.68 vs 0.72), not showing support is easier.",
+      "by": "Opus 5.5"
+     }
+    },
+    "jp_link_review": {
+     "Q-Q3": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Models are poor at spotting contradicting or unrelated evidence, which limits overall checking accuracy."
+     },
+     "E-F6": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Compares contradiction detection across domains, not support vs contradict evidence."
+     },
+     "E-F16": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: Support and nonsupport scores are similar (Sonnet 0.68 vs 0.72), not showing support is easier."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 113,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence",
+      "verdict": "supported",
+      "words": "Particularly, they are significantly worse at understanding that given evidence contradicts (or is not related to) the claim."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "statement": "Vision-language models often miss the figure panel they need to verify a scientific claim.",
+    "quote": "EVIDENCELOCALIZATION shows that models are bad at identifying the right panel of data, a critical flaw in their claim verification capabilities.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F7",
+     "E-F8",
+     "E-F9"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies failure to locate the right figure panel as a source of verification errors.",
+     "Q-Q4": "Finding the relevant panel is part of interpreting a figure as evidence for a claim.",
+     "E-F7": "The panel identification results test whether models can find the evidence they need.",
+     "E-F8": "The localization diagnostic tests how panel selection affects claim verification.",
+     "E-F9": "Models judged claims better when given the correct panel names than when left to find the panels themselves."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Names missing the right panel as a place models go wrong"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Missing the needed panel shows weak figure interpretation"
+     },
+     "E-F7": {
+      "stance": "supports",
+      "why": "Picking panels first lowers scores for some models, consistent with poor panel localization.",
+      "by": "Opus 5.5"
+     },
+     "E-F8": {
+      "stance": "supports",
+      "why": "Panel selection F1 is only 0.50 to 0.70, so models often miss the right panel.",
+      "by": "Opus 5.5"
+     },
+     "E-F9": {
+      "stance": "supports",
+      "why": "Giving the right panel improved scores, so localization was a problem"
+     }
+    },
+    "jp_link_review": {
+     "E-F7": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Picking panels first lowers scores for some models, consistent with poor panel localization."
+     },
+     "E-F8": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 keep: Panel selection F1 is only 0.50 to 0.70, so models often miss the right panel."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 90,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "Vision-language models often miss the figure panel they need to verify a scientific claim",
+      "verdict": "partly",
+      "words": "EVIDENCELOCALIZATION shows that models are bad at identifying the right panel of data, a critical flaw in their claim verification capabilities."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Saying models 'often fail to identify the right figure panel' is closer to the extraction than 'often miss', since F8 shows models have relatively high recall (0.68-0.80) but low precision (0.37-0.62, selecting many irrelevant panels)."
+   },
+   "status": "approved by JP"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "statement": "Vision-language models struggle to combine figures and captions when verifying scientific claims.",
+    "quote": "CROSS-MODALAGGREGATION indicates that models do not effectively use both visual and textual information for their judgments.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F11",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim identifies difficulty combining figures and captions as a source of wrong judgments.",
+     "Q-Q4": "The claim describes how models handle figure evidence that needs to be read alongside the caption.",
+     "E-F11": "The diagnostic tests whether models use both visual and written evidence in their judgments.",
+     "E-F14": "The error review found judgments that went wrong because the model gave too much weight to the figure or caption."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Names combining figures and captions as a failure point"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Struggling to combine figure and caption means poor interpretation"
+     },
+     "E-F11": {
+      "stance": "supports",
+      "why": "Captions alone beat figures plus captions, so figures add little"
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "17% of errors come from combining figure and caption; partial support, since the main error cause is domain expertise.",
+      "by": "Opus 5.5"
+     }
+    },
+    "jp_link_review": {
+     "E-F14": {
+      "decision": "keep",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 weak: 17% of errors come from combining figure and caption; partial support, since the main error cause is domain expertise."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Vision-language models struggle to combine figures and captions when verifying scientific claims",
+      "verdict": "supported",
+      "words": "CROSS-MODALAGGREGATION indicates that models do not effectively use both visual and textual information for their judgments."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "statement": "Vision-language models can misread basic features of figures used to support scientific claims.",
+    "quote": "Diagnostics also reveal that they do not understand some obvious characteristics of the associated figures.",
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q4"
+    ],
+    "supports": [
+     "E-F10",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "Q-Q2": "Misreading basic figure features can lead to a wrong verification judgment.",
+     "Q-Q4": "The claim describes a weakness in reading the visual evidence itself.",
+     "E-F10": "The visual diagnostic checks whether models understand basic features of scientific figures.",
+     "E-F14": "The error review found failures to perceive or understand visual information."
+    },
+    "link_checked": true,
+    "link_doubts": {},
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    },
+    "link_stance": {
+     "Q-Q2": {
+      "stance": "supports",
+      "why": "Names misreading basic figure features as an error source"
+     },
+     "Q-Q4": {
+      "stance": "refutes",
+      "why": "Misreading basic features means weak figure interpretation"
+     },
+     "E-F10": {
+      "stance": "supports",
+      "why": "Most models failed basic questions about figures"
+     },
+     "E-F12": {
+      "stance": "supports",
+      "why": "Predictions mostly did not change when the figure meaning changed"
+     },
+     "E-F14": {
+      "stance": "supports",
+      "why": "Many errors came from visual understanding and perception"
+     }
+    },
+    "jp_link_review": {
+     "E-F12": {
+      "decision": "remove",
+      "by": "Opus 5.5",
+      "date": "2026-12-06",
+      "note": "Opus 5.5 remove: Measures label changes on paired claims, not misreading basic figure features."
+     }
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "Vision-language models can misread basic features of figures used to support scientific claims",
+      "verdict": "partly",
+      "words": "Diagnostics also reveal that they do not understand some obvious characteristics of the associated figures."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Change 'figures used to support scientific claims' to 'figures associated with scientific claims', since the benchmark includes neutral and contradicted claims as well as supported ones."
+   },
+   "status": "approved by JP"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The model comparison covers only 12 vision-language models.",
+    "quote": "However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F4",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "The direct judgment results may not generalize to architectures and sizes outside the tested set.",
+     "E-F2": "The reasoning model results do not establish how untested models would perform.",
+     "E-F4": "The mix of gains and losses with reasoning prompts may differ for untested models.",
+     "E-F5": "The disciplinary comparisons cover only the models tested."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 59,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The model comparison covers only 12 vision-language models",
+      "verdict": "supported",
+      "words": "Only 12 VLMs were benchmarked; However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The study did not test models trained specifically for claim verification.",
+    "quote": "Due to the difficulty of creating data that VLMs have not already seen (published after their cutoff dates), we are unable to train models for this task.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgment scores do not show what models trained specifically for the task could achieve.",
+     "E-F2": "The reasoning model scores do not show whether task-specific training would improve judgments.",
+     "E-F15": "The comparison tests examples in prompts rather than examples used to train a model for the task."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 74,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The study did not test models trained specifically for claim verification",
+      "verdict": "supported",
+      "words": "Due to the difficulty of creating data that VLMs have not already seen (published after their cutoff dates), we are unable to train models for this task."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Models received figure captions but no other text from the research reports.",
+    "quote": "But our dataset is limited to using captions as the textual part of the input to models. While these captions are descriptive, models might benefit from using extra context, such as that extracted from the Methods sections of papers.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgment scores do not show how models would perform with access to the full report.",
+     "E-F2": "Reasoning models could not draw on methods or other details outside the captions.",
+     "E-F11": "The diagnostic tests how models combine figures and captions, not figures and full research reports."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 76,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Models received figure captions but no other text from the research reports",
+      "verdict": "supported",
+      "words": "But our dataset is limited to using captions as the textual part of the input to models."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields.",
+    "quote": "In this work, we perform some qualitative evaluation of weaknesses in the reasoning produced by VLMs. However, we are unable to do so at scale. Such evaluation requires experts with incredibly specific domain expertise.",
+    "applies_to": [
+     "E-F4",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F4": "Changes in verification scores are not backed by a large-scale assessment of the reasoning itself.",
+     "E-F14": "The sampled error categories were not checked in a large-scale review of model reasoning."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 115,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields",
+      "verdict": "supported",
+      "words": "However, we are unable to do so at scale. Such evaluation requires experts with incredibly specific domain expertise."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "The benchmark used only English-language research reports.",
+    "quote": "Our work only investigates English-language documents and this limits the generalizability of our findings to other languages, although most scientific articles are disseminated in English.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F5"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgment scores do not establish accuracy on reports written in other languages.",
+     "E-F2": "The reasoning model results do not show how well those models handle non-English claims and captions.",
+     "E-F5": "The disciplinary breakdown does not show whether the same pattern holds in other languages."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 58,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "The benchmark used only English-language research reports",
+      "verdict": "supported",
+      "words": "Our work only investigates English-language documents and this limits the generalizability of our findings to other languages"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "High API costs kept o3 and o4-mini out of the full diagnostic suite.",
+    "quote": "Due to high cost of the recently released o3 and o4-mini models, we are unable to analyze it across the full spectrum of our diagnostics.",
+    "applies_to": [
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10",
+     "E-F11",
+     "E-F12"
+    ],
+    "link_reasons": {
+     "E-F7": "The panel identification results do not establish how the omitted models locate evidence.",
+     "E-F8": "The localization diagnostic cannot be assumed to apply to models that did not complete the suite.",
+     "E-F9": "The panel hint experiment does not show whether o3 or o4-mini would benefit from the same hints.",
+     "E-F10": "The diagnostic does not establish whether the omitted models share the same visual weaknesses.",
+     "E-F11": "The diagnostic does not show whether the omitted models combine figures and captions in the same way.",
+     "E-F12": "The diagnostic results do not establish how the omitted models would respond under the same conditions."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 68,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "High API costs kept o3 and o4-mini out of the full diagnostic suite",
+      "verdict": "supported",
+      "words": "Due to high cost of the recently released o3 and o4-mini models, we are unable to analyze it across the full spectrum of our diagnostics."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Graduate students with limited domain knowledge created the contradicted claims used as reference labels.",
+    "quote": "Our annotators are graduate students who are experts at reading figures but have limited domain knowledge.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F13",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "E-F1": "Direct judgments were scored against contradiction labels created by raters with limited domain knowledge.",
+     "E-F2": "Reasoning models were scored against edited claims that were not created by specialists in each field.",
+     "E-F13": "Agreement among graduate students does not establish that specialists would agree.",
+     "E-F19": "The class balance describes the dataset but does not establish the scientific validity of its edited contradictions."
+    },
+    "link_checked": true,
+    "jp_review": {
+     "decision": "approved",
+     "note": ""
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 105,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Graduate students with limited domain knowledge created the contradicted claims used as reference labels",
+      "verdict": "supported",
+      "words": "Manual perturbations were produced by unpaid graduate students with limited domain knowledge; Our annotators are graduate students who are experts at reading figures but have limited domain knowledge."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "approved by JP"
+  }
+ }
+}

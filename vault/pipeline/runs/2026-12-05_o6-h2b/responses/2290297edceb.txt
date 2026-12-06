@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "The 14-model count from Figure 3 and the Figure 1 rows for o4-mini, o3-mini, GPT-4.1, and GPT-4o.",
+      "reason": "The highlighted values match and o3 leads the visible rows on both metrics, but the omitted Figure 1 rows prevent verification of all reported scores and the rankings across all 14 models."
+    }
+  ]
+}

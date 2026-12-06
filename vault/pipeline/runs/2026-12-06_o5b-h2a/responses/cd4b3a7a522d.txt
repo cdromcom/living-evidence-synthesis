@@ -1,0 +1,81 @@
+> [!success] **Summary**
+> How closely can large language model chatbots match expert judgments about bias and methodological rigor in systematic reviews?
+>
+> The researchers uploaded review files to free chatbots, prompted them to apply two appraisal tools, and compared their ratings with published expert assessments.
+>
+> The best chatbot depended on the tool and the measure of agreement. All chatbots matched experts more closely on overall confidence than on overall risk of bias in the samples tested. Some understated bias or gave reviews more credit than experts did.
+>
+> The samples were small, and the study did not test whether chatbots would give the same ratings on another run. The results do not establish that chatbots can replace expert appraisal.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately do chatbots judge the methodological rigor of systematic reviews compared with human experts?
+- [[Q-Q2]] How closely do chatbot ratings match experts on overall judgments and on individual parts of each appraisal tool?
+
+### 🔬 Methods
+- **Design.** The researchers benchmarked free web chatbots against published expert ratings using a separate review sample for each appraisal tool.
+- **Tools.** ChatGPT (GPT-4o), a free web chatbot (Methods, p. 1471).
+- **Tools.** Gemini (2.0 Flash), a free web chatbot (Methods, p. 1471).
+- **Tools.** DeepSeek (V3), a free web chatbot (Methods, p. 1471).
+- **Tools.** QWEN (2.5 Max), a free web chatbot (Methods, p. 1471).
+- **Tools.** ROBIS measures risk of bias in systematic reviews and rates overall risk as high, low, or unclear (Methods, p. 1472).
+- **Tools.** AMSTAR 2 appraises review methods and rates overall confidence in the results as high, moderate, low, or critically low (Methods, p. 1472).
+- **Tools.** Accuracy is the reported percentage of agreement with expert ratings. Cohen’s kappa and Krippendorff’s alpha measure agreement after accounting for chance.
+- **Sample.** Starting pool sizes and exclusion counts are not reported. The final samples contained 20 systematic reviews per tool (Methods, p. 1472).
+- **Sample.** ROBIS reviews came from Innocenti and colleagues’ rehabilitation journal dataset (Methods, p. 1472). AMSTAR 2 reviews came from datasets by Minozzi, Matthias, and Bojcic and colleagues (Methods, p. 1472).
+- **Procedure.**
+  1. Search PubMed and Google Scholar for published datasets with complete expert assessments.
+  2. Randomly sample systematic reviews from the eligible datasets.
+  3. Upload each review file to each chatbot’s web interface in March 2025 (Methods, p. 1472).
+  4. Submit the prompt for the relevant appraisal tool.
+  5. Record each chatbot’s ratings and explanations.
+  6. Calculate percent agreement with published expert ratings for each ROBIS domain and the overall risk judgment (Methods, p. 1472).
+  7. Calculate percent agreement with expert ratings for AMSTAR 2 critical items and overall confidence (Methods, p. 1472).
+  8. Calculate chance-adjusted agreement with experts for both overall judgments.
+
+**Table 1, p. 1472.** Chatbots in the benchmark, model column only.
+
+| LLM chatbot |
+| --- |
+| Gemini |
+| ChatGPT |
+| DeepSeek |
+| QWEN |
+
+### 📊 Findings
+- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 25%, 55%, 55%, and 55%, respectively (Table 1, p. 1472).
+- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 15%, 50%, 25%, and 25%, respectively (Table 1, p. 1472).
+- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 25%, 55%, 10%, and 15%, respectively (Table 1, p. 1472).
+- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 20%, 15%, 25%, and 35%, respectively (Table 1, p. 1472).
+- [[E-F5]] **Gemini led on chance-adjusted ROBIS agreement.** Primary evidence. For overall ROBIS ratings against experts, Gemini’s kappa was 0.297 and its alpha was 0.308 (Table 3, p. 1473).
+- [[E-F6]] **ChatGPT showed low chance-adjusted ROBIS agreement.** Primary evidence. For overall ROBIS ratings against experts, ChatGPT’s kappa was 0.186 and its alpha was 0.047 (Table 3, p. 1473).
+- [[E-F7]] **DeepSeek’s ROBIS agreement was near chance.** Primary evidence. For overall ROBIS ratings against experts, DeepSeek’s kappa was 0.034 and its alpha was −0.176 (Table 3, p. 1473).
+- [[E-F8]] **QWEN’s ROBIS agreement fell below chance.** Primary evidence. For overall ROBIS ratings against experts, QWEN’s kappa was −0.042 and its alpha was −0.423 (Table 3, p. 1473).
+- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473). The table lists AMSTAR 2 critical items in this order: 2, 4, 7, 9, 11, 13, and 15 (Table 2, p. 1473). In that order, Gemini’s AMSTAR 2 item agreement with experts was 70%, 40%, 45%, 70%, 70%, 75%, and 60% (Table 2, p. 1473). The item-to-score mapping is not yet confirmed by a human.
+- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473). In table order, QWEN’s AMSTAR 2 item agreement with experts was 65%, 50%, 60%, 90%, 55%, 85%, and 30% (Table 2, p. 1473).
+- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1473). In table order, ChatGPT’s AMSTAR 2 item agreement with experts was 75%, 40%, 65%, 70%, 55%, 45%, and 65% (Table 2, p. 1473).
+- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement on every critical item (Table 2, p. 1473). In table order, DeepSeek’s AMSTAR 2 item agreement with experts was 65%, 50%, 45%, 75%, 75%, 80%, and 80% (Table 2, p. 1473).
+- [[E-F13]] **Gemini trailed QWEN after chance adjustment.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its alpha was 0.566 (Table 4, p. 1474).
+- [[E-F14]] **QWEN led on chance-adjusted confidence agreement.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and its alpha was 0.597 (Table 4, p. 1474).
+- [[E-F15]] **ChatGPT showed moderate agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and its alpha was 0.465 (Table 4, p. 1474).
+- [[E-F16]] **DeepSeek showed low agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its alpha was 0.060 (Table 4, p. 1474).
+- **Overall expert agreement was higher on confidence.** Primary evidence. Every chatbot matched experts more closely on overall confidence than on overall risk of bias. The comparison used separate review samples.
+- [[E-F18]] **Some chatbots understated risk of bias.** Secondary evidence. Some chatbots rated overall ROBIS risk lower than the experts did. QWEN used “moderate,” an invalid overall ROBIS label, in 90% of its answers (Results, p. 1472).
+- [[E-F19]] **Some chatbots overstated confidence in results.** Secondary evidence. Some chatbots gave higher overall confidence ratings than experts did. The paper also describes nearly fixed ratings.
+
+### 💡 Claim supported
+- [[C-C1a]] Gemini led the tested chatbots on both overall ROBIS accuracy and chance-adjusted agreement with experts, but even its agreement was limited.
+- [[C-C1b]] Gemini shared the lead in overall AMSTAR 2 accuracy but did not lead on either chance-adjusted agreement measure (Table 2, p. 1473; Table 4, p. 1474).
+- [[C-C2a]] ChatGPT ranked second on overall ROBIS accuracy and chance-adjusted agreement with experts.
+- [[C-C2b]] Equal accuracy did not mean equal agreement beyond chance: QWEN scored higher than Gemini on both chance-adjusted measures for overall confidence.
+- [[C-C3a]] Some chatbots judged reviews to be at lower risk of bias than human experts did.
+- [[C-C3b]] Some chatbots rated confidence in review results higher than human experts did.
+- [[C-C4]] The authors suggest that some chatbots may favor middle ratings. The benchmark shows the response pattern but does not establish its cause.
+- [[C-C6]] Appraisal errors limit what researchers can delegate to these chatbots. In practice, keep expert review of the final judgments.
+
+### 🚧 Caveats
+- [[V-V1]] **Small, narrow samples.** The benchmark used 20 reviews per tool and tested only free chatbot versions (Methods, p. 1472; Discussion, p. 1474). "Limitations of the current study include the homogenous nature and relatively small sample size of the included studies" (p. 1474).
+- [[V-V2]] **No repeat-run test.** Agreement with experts does not tell us whether a chatbot would give the same rating on another run. "Another key use for future studies is to examine the test–retest reliability of the outputs generated by LLMs" (p. 1474).
+- [[V-V3]] **Unclear causes of errors.** Limited information about model training makes it difficult to explain why chatbots gave erroneous ratings. "the information of their training is not transparent and publicly available." (p. 1474)
+- [[V-V4]] **Other review types remain untested.** The findings do not establish whether the chatbots perform similarly on reviews of omics studies. "such as those synthesizing results from omics studies, which have other challenges." (p. 1474)
+- [[V-V5]] **Limited accuracy measures.** The paper did not report precision or F1, a measure that combines precision and recall (Methods, p. 1472). "we did not use analyses traditionally based on dichotomic responses, such as precision or F1 scores." (p. 1472)
+- **Partial credit is unclear.** The figures distinguish partially correct ratings, but the PDF text does not specify how those ratings contributed to reported accuracy (Figure 1, p. 1473; Figure 2, p. 1474).

@@ -1,0 +1,41 @@
+```json
+{
+  "id": "E-F18",
+  "numbers": [
+    {
+      "number": "70",
+      "found_in": "numbers_list",
+      "where": "Table 3 footnote, p. 8 (70 papers)"
+    },
+    {
+      "number": "29.0",
+      "found_in": "span",
+      "where": "Table 3, Granite3.3 row, mean time in minutes, p. 8 (also in numbers_list and screenshot)"
+    },
+    {
+      "number": "28.7",
+      "found_in": "span",
+      "where": "Table 3, Granite3.3 row, median time in minutes, p. 8 (also in numbers_list and screenshot)"
+    }
+  ],
+  "fidelity_problems": [
+    "unsupported comparison claiming Granite3.3 took less time on average than Gemma3",
+    "uses 'API fees' (non-exempt all-caps) instead of 'direct financial costs' from the finding"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Granite3.3 checked 70 medical prediction model research reports for TRIPOD adherence on a laptop and incurred no direct financial costs (mean 29.0 minutes per assessment; median 28.7).",
+  "changes": [
+    {
+      "old": ", took less time on average than Gemma3, and",
+      "new": " and",
+      "reason": "comparison to Gemma3 is not supported by the source material"
+    },
+    {
+      "old": "API fees",
+      "new": "direct financial costs",
+      "reason": "matches source wording and avoids non-exempt all-caps word"
+    }
+  ],
+  "note": "Removed the unsupported time comparison against Gemma3 and replaced 'API fees' with 'direct financial costs' to match the finding and style rules."
+}
+```

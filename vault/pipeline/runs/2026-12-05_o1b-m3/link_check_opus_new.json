@@ -1,0 +1,274 @@
+{
+ "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin": {
+  "links": {
+   "E-F20|C-C3a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Zero-shot ChatGPT-CoT reaches 63% on test and near 0% on some sets, below the fine-tuned models' ~90%."
+   },
+   "E-F21|C-C3a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Explains CoT's low accuracy as many 'unknown' answers; a caveat on why the zero-shot scores are low."
+   },
+   "E-F22|C-C3a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Zero-shot ChatGPT-IP gets 57% on test and very low on tecg/test-cc, below the fine-tuned detectors."
+   },
+   "E-F23|C-C3a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Few-shot ChatGPT gets 59% on test and 0% on tecg/test-cc, worse than the fine-tuned models."
+   },
+   "E-F24|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "89% on test but 0.5% on ood-gpt3 shows accuracy collapsing on unfamiliar generated reports."
+   },
+   "E-F25|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Adding GPT-3 training data raises test-cc from 6.4% to 15.7% for LR-2gram."
+   },
+   "E-F26|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Removing ChatGPT examples drops test-cc to 0.6%, consistent with generated training data helping."
+   },
+   "E-F27|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "94.8% on test vs 0.2% on ood-gpt3 shows poor generalization."
+   },
+   "E-F28|C-C2b": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "GPT-3 augmentation lifts test-cc only slightly, from 2.7% to 5.9%."
+   },
+   "E-F29|C-C2b": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Without ChatGPT examples test-cc falls from 2.7% to 0.3%; a small effect."
+   },
+   "E-F30|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "RF gets 90.8% on test but only 12.4% on ood-gpt3."
+   },
+   "E-F31|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT-3 augmentation raises RF test-cc from 29.9% to 44.0%."
+   },
+   "E-F32|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Dropping ChatGPT examples cuts RF test-cc from 29.9% to 8.5%."
+   },
+   "E-F33|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "95.4% on test vs 22.4% on ood-gpt3 shows lost accuracy on unfamiliar reports."
+   },
+   "E-F34|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT-3 augmentation raises test-cc from 9.1% to 19.7%."
+   },
+   "E-F35|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Without ChatGPT examples test-cc drops from 9.1% to 1.1%."
+   }
+  },
+  "unlinked": {
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Interprets which features LR/RF use; no claim covers detector feature analysis."
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "LIME/SHAP explanation of cues; no matching claim."
+   },
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes LLMFE score distributions, not detection performance."
+   },
+   "E-F36": {
+    "clm": null,
+    "stance": "",
+    "why": "Method detail on LLMFE feature clustering."
+   },
+   "E-F38": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset size description."
+   },
+   "E-F39": {
+    "clm": null,
+    "stance": "",
+    "why": "Readability check of generated data quality."
+   },
+   "E-F40": {
+    "clm": null,
+    "stance": "",
+    "why": "Length statistics of generated sections, not paraphrase length targets."
+   }
+  }
+ },
+ "Wahle-et-al-2022-How-Large-Language-Models-are-T": {
+  "links": {
+   "E-F2|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Machine paraphrases resemble human paraphrases and stay close to the originals, so they are convincing."
+   },
+   "E-F3|C-C3": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "SpinnerChief is a control spinner, not a large autoregressive model."
+   },
+   "E-F4|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Human accuracy drops for neural paraphrases, but BERT is not autoregressive."
+   },
+   "E-F5|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Human accuracy drops for RoBERTa paraphrases, but the model is not autoregressive."
+   },
+   "E-F8|C-C1": {
+    "verdict": "weak",
+    "stance": "refutes",
+    "why": "Originals rated clearer and more fluent than machine paraphrases, so paraphrases are less convincing."
+   },
+   "E-F10|C-C1": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Neural paraphrases rated fairly coherent, hinting they can be convincing."
+   },
+   "E-F18|C-C5": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "T5 F1 is near human accuracy on SpinnerChief and beats it only on theses."
+   },
+   "E-F19|C-C5": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "GPT-3 F1 is near or above human accuracy on SpinnerChief depending on corpus."
+   },
+   "E-F26|C-C5": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "T5 F1 on BERT paraphrases (78-85%) exceeds human accuracy (63-69%)."
+   },
+   "E-F27|C-C5": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT-3 F1 on BERT paraphrases (81-87%) exceeds human accuracy."
+   },
+   "E-F39|C-C3": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Agreement between raters is a reliability check on the benchmark, not detection accuracy."
+   },
+   "E-F42|C-C1": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Dataset description; does not bear on how convincing paraphrases are."
+   }
+  },
+  "unlinked": {
+   "E-F9": {
+    "clm": null,
+    "stance": "",
+    "why": "Quality of SpinnerChief control; no claim about spinner quality."
+   },
+   "E-F12": {
+    "clm": null,
+    "stance": "",
+    "why": "Human accuracy on SpinnerChief by corpus; no matching claim."
+   },
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Baseline detector performance by corpus; no matching claim."
+   },
+   "E-F15": {
+    "clm": null,
+    "stance": "",
+    "why": "Fine-tuned detector performance by corpus; no matching claim."
+   },
+   "E-F16": {
+    "clm": null,
+    "stance": "",
+    "why": "Fine-tuned detector performance by corpus; no matching claim."
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Detector comparison among fine-tuned models; no matching claim."
+   },
+   "E-F20": {
+    "clm": "C-C3",
+    "stance": "supports",
+    "why": "Humans only 63-69% accurate on neural paraphrases, though BERT is not autoregressive."
+   },
+   "E-F22": {
+    "clm": null,
+    "stance": "",
+    "why": "Baseline detector performance by corpus; no matching claim."
+   },
+   "E-F23": {
+    "clm": null,
+    "stance": "",
+    "why": "Fine-tuned detector comparison across paraphrase sources; no claim fits."
+   },
+   "E-F24": {
+    "clm": null,
+    "stance": "",
+    "why": "Fine-tuned detector performance by corpus; no matching claim."
+   },
+   "E-F25": {
+    "clm": null,
+    "stance": "",
+    "why": "Fine-tuned detector comparison; no matching claim."
+   },
+   "E-F36": {
+    "clm": null,
+    "stance": "",
+    "why": "Chance baseline; a measurement reference only."
+   },
+   "E-F37": {
+    "clm": null,
+    "stance": "",
+    "why": "Quality-control exclusion of assessments; method detail."
+   },
+   "E-F38": {
+    "clm": null,
+    "stance": "",
+    "why": "Rating time; method detail."
+   },
+   "E-F40": {
+    "clm": null,
+    "stance": "",
+    "why": "Rater agreement check; method detail."
+   },
+   "E-F41": {
+    "clm": null,
+    "stance": "",
+    "why": "Rater agreement by education level; method detail."
+   },
+   "E-F43": {
+    "clm": null,
+    "stance": "",
+    "why": "Participant demographics."
+   }
+  }
+ }
+}

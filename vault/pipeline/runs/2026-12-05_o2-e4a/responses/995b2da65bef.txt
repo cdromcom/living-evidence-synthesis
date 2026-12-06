@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F13",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The SCitance test-set label, the header identifying “No” as excluding NEI, and the Micro-F1 and Macro-F1 column headers.",
+      "reason": "The complete highlighted row matches the quote and shows 88.1 in both score columns for zero-shot GPT-4 on citance-abstract pairs."
+    }
+  ]
+}

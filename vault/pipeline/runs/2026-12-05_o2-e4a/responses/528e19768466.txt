@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F5",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the model-specific Single-Pass baselines, the One-by-One counts for GPT and Phi, or the Three-Pass counts and comparisons.",
+      "reason": "Both quoted spans are fully visible and match, showing Claude’s 639 pairs, LLaMA’s 659 pairs, and an iterative-prompting gain of over 4× relative to Single-Pass."
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "nodes": [
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "secondary",
+      "statement": "gpt-5.1-2025-11-13 classified 1,195 COMPare clinical trial outcomes and most often mislabeled outcomes that human reviewers called secondary (161 as non-prespecified; 9 as primary).",
+      "quote": "COMPare: Secondary 9 589 161",
+      "page": "15",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F2": "The confusion matrix shows which errors drove overall classification accuracy.",
+        "E-F3": "The matrix shows how human-rated primary outcomes were misclassified and which other outcomes were called primary.",
+        "E-F4": "The matrix shows that most errors on human-rated secondary outcomes were calls of non-prespecified.",
+        "E-F5": "The matrix shows both missed and false calls of non-prespecified outcomes."
+      }
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "secondary",
+      "statement": "gpt-5.1-2025-11-13 classified COMPare clinical trial outcomes against human labels more accurately with registrations than with protocols (40 vs. 19 trials; accuracy 95.3% vs. 69.0%; 95% confidence intervals 91.4-98.1% vs. 54.5-86.8%).",
+      "quote": "RegCheck achieved 262 95.3%, 95% CI [91.4, 98.1] overall accuracy for registrations, and 69.0%, 95% CI [54.5, 263 86.8] overall accuracy for protocols.",
+      "page": "15",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2"],
+      "link_reasons": {
+        "E-F2": "The post hoc comparison shows how overall classification accuracy varied by source document."
+      }
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "statement": "gpt-5.1-2025-11-13 classified COMPare clinical trial outcomes against human labels less accurately in 3 outlier protocols than in the other 16 (37.1% across 197 outcomes vs. 87.8% across 335).",
+      "quote": "RegCheck’s accuracy among the 197 total outcomes in 266 these three protocols was 37.1%; by contrast, its accuracy among the remaining sixteen 267 protocols’ 335 total outcomes was 87.8%.",
+      "page": "15",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F2", "E-F7"],
+      "link_reasons": {
+        "E-F2": "The outlier protocols show where outcome classification was especially unreliable.",
+        "E-F7": "The split within protocols shows that the low accuracy was concentrated in a few documents."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "statement": "gpt-5.1-2025-11-13 judged outcome misreporting in COMPare clinical trials, and adjudicators favored its calls over the original human calls more often (92 of 134 reviewed disagreements, 68.7%, vs. 42).",
+      "quote": "Percentage of adjudicated discrepancies favouring RegCheck 68.7%",
+      "page": "18",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F9", "E-F11"],
+      "link_reasons": {
+        "E-F9": "Manual review showed that disagreement with the original human labels did not always mean the model was wrong.",
+        "E-F11": "The split of reviewed disagreements shows how adjudication changed which calls counted as correct."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "gpt-5.1-2025-11-13 in RegCheck assessed 59 of 62 COMPare validation trials after 3 full exclusions and 1 partial exclusion (2 late registrations; 1 failed Letter parse; 1 failed protocol parse).",
+      "quote": "This meant that our final, analysed sample consisted of a 239 total of 59 clinical trials.",
+      "page": "13",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F9", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F1": "The exclusions show which validation trials could contribute to the extraction benchmark.",
+        "E-F2": "The final sample bounds the set of trials used to benchmark classification.",
+        "E-F9": "The final sample bounds the trial set for misreporting detection before adjudication.",
+        "E-F11": "The exclusions bound the trial set from which adjudicated cases were drawn.",
+        "E-F12": "The sample flow identifies the analyzed trial set behind the per-report cost estimate."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How practical are LLMs for checking outcome reporting in clinical trials?",
+      "original_wording": "To evaluate the accuracy and cost of RegCheck, an automated large language model 25 (LLM)-based workflow, for identifying clinical trial outcomes and detecting outcome 26 misreporting by comparing its outputs with manual assessments from the COMPare Trials 27 project."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can LLMs find clinical trial outcomes in registrations, protocols, and research reports?",
+      "original_wording": "RQ1 assessed outcome extraction 38 recall relative to COMPare."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or not specified in advance?",
+      "original_wording": "RQ2 assessed accuracy of outcome classification as primary, 39 secondary, or non-prespecified."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?",
+      "original_wording": "RQ3 assessed accuracy of misreporting detection relative to COMPare, with additional manual adjudication of discrepancies between RegCheck and COMPare."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "How much does it cost per research report to check clinical trial outcomes with LLMs?",
+      "original_wording": "RQ4 assessed the average per-paper cost of running the automated workflow."
+    },
+    {
+      "id": "Q-Q6",
+      "type": "QUE",
+      "source_id": "Q6",
+      "title": "How accurately can LLMs evaluate whether clinical trial outcome reporting follows reporting guidelines?",
+      "original_wording": "In this study, we developed and evaluated a variant of RegCheck which was aimed specifically at the extraction of outcomes from study registrations/protocols and papers, and the comparison of the consistency of reporting between these materials in accordance with CONSORT."
+    },
+    {
+      "id": "Q-Q7",
+      "type": "QUE",
+      "source_id": "Q7",
+      "title": "How well can LLMs find clinical trial outcomes in registrations, protocols, and research reports?",
+      "original_wording": "how accurately RegCheck extracted outcomes"
+    },
+    {
+      "id": "Q-Q8",
+      "type": "QUE",
+      "source_id": "Q8",
+      "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or not specified in advance?",
+      "original_wording": "124 accurately it classified outcomes as primary, secondary, or non-prespecified;"
+    },
+    {
+      "id": "Q-Q9",
+      "type": "QUE",
+      "source_id": "Q9",
+      "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?",
+      "original_wording": "how accurately it detected misreporting"
+    },
+    {
+      "id": "Q-Q10",
+      "type": "QUE",
+      "source_id": "Q10",
+      "title": "How much does it cost per research report to check clinical trial outcomes with LLMs?",
+      "original_wording": "how much it cost to run per paper"
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLM workflows can help screen whether published trial outcomes match what was registered.",
+      "quote": "Taken together, these results suggest that automated registration-to-publication 323 comparison of outcome reporting is technically feasible at a level likely to be practically 324 useful.",
+      "answers_QUE": ["Q-Q1", "Q-Q6"],
+      "supports": ["E-F1", "E-F2", "E-F9", "E-F11", "E-F12"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies screening as a practical use for automated outcome checks.",
+        "Q-Q6": "Comparing registered and published outcomes tests one aspect of reporting guideline adherence.",
+        "E-F1": "Outcome extraction supplies the information needed to compare registrations and reports.",
+        "E-F2": "Outcome classification distinguishes what trials planned from what they did not.",
+        "E-F9": "Agreement with the original human checks benchmarks how well automated screening flags misreporting.",
+        "E-F11": "The adjudicated estimate offers a second, exploratory view of screening accuracy.",
+        "E-F12": "The average running cost helps assess whether the screen is practical."
+      }
+    },
+    {
+      "id": "C-C2a",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLM workflows can find the clinical trial outcomes needed for reporting audits.",
+      "quote": "That RegCheck performed well on both 335 tasks suggests that this workflow can recover the structural information needed for trial 336 auditing.",
+      "answers_QUE": ["Q-Q2", "Q-Q7"],
+      "supports": ["E-F1"],
+      "link_reasons": {
+        "Q-Q2": "Finding outcomes in trial documents directly addresses extraction.",
+        "Q-Q7": "The claim describes whether automated extraction can supply outcomes for an audit.",
+        "E-F1": "The extraction benchmark measures how many outcomes found by human reviewers the workflow recovered."
+      }
+    },
+    {
+      "id": "C-C2b",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLM workflows can classify trial outcomes by how they were specified, a step in reporting audits.",
+      "quote": "That RegCheck performed well on both 335 tasks suggests that this workflow can recover the structural information needed for trial 336 auditing.",
+      "answers_QUE": ["Q-Q3", "Q-Q8"],
+      "supports": ["E-F2", "E-F3", "E-F4", "E-F5", "E-F7"],
+      "link_reasons": {
+        "Q-Q3": "The claim addresses whether LLMs can assign the outcome categories needed for auditing.",
+        "Q-Q8": "The claim addresses classification by how each outcome was specified.",
+        "E-F2": "Overall agreement with human outcome categories benchmarks classification.",
+        "E-F3": "The primary outcome results show how well the workflow recognized that category.",
+        "E-F4": "The secondary outcome results show how well the workflow recognized that category.",
+        "E-F5": "The non-prespecified outcome results show how well the workflow recognized unplanned outcomes.",
+        "E-F7": "The registration and protocol comparison shows where classification worked better."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLM workflows can sometimes judge trial outcome misreporting more accurately than human reviewers.",
+      "quote": "This implies, overall, that RegCheck may function well 348 in the role of an outcome reporting evaluator, at times rendering judgements which are 349 more accurate than those rendered by human evaluators.",
+      "answers_QUE": ["Q-Q4", "Q-Q9"],
+      "supports": ["E-F9", "E-F10", "E-F11"],
+      "link_reasons": {
+        "Q-Q4": "The claim compares automated and human judgments about trial outcome misreporting.",
+        "Q-Q9": "The claim says automated judgments can be more accurate in individual cases.",
+        "E-F9": "The comparison with original human judgments establishes the disagreements that prompted adjudication.",
+        "E-F10": "Manual adjudication found cases where the automated call was better than the original human call.",
+        "E-F11": "The exploratory post-adjudication estimate reflects changes to which judgments counted as correct."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLM workflows could detect clinical trial outcome misreporting accurately enough to support review.",
+      "quote": "The primary practical implication of this work is that a highly-accurate system for 384 automated examination and detection of outcome (mis)reporting is, in principle, 385 achievable.",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q6", "Q-Q9"],
+      "supports": ["E-F1", "E-F2", "E-F9", "E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies review support as a possible practical use.",
+        "Q-Q4": "The claim addresses the potential accuracy of automated misreporting detection.",
+        "Q-Q6": "Flagging misreported outcomes helps reviewers check adherence to outcome reporting guidance.",
+        "Q-Q9": "The claim describes how accurate misreporting detection might become.",
+        "E-F1": "Finding outcomes is a prerequisite for detecting misreporting.",
+        "E-F2": "Classifying outcomes is a prerequisite for deciding which reporting differences matter.",
+        "E-F9": "The original human judgments provide the prespecified benchmark for detection accuracy.",
+        "E-F11": "The exploratory adjudicated estimate suggests what detection accuracy could be after correcting some reference labels."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "LLM workflows may cost little enough per report to support trial outcome checks at scale.",
+      "quote": "At an average 414 cost of about 6 USD per paper, RegCheck may offer a scalable and practical tool to 415 support more transparent and reliable clinical trial reporting.",
+      "answers_QUE": ["Q-Q1", "Q-Q5", "Q-Q10"],
+      "supports": ["E-F1", "E-F2", "E-F9", "E-F11", "E-F12"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses whether running costs make automated outcome checks practical at scale.",
+        "Q-Q5": "The claim interprets the measured per-report cost in terms of scalability.",
+        "Q-Q10": "The claim addresses whether per-report running costs might allow wider use.",
+        "E-F1": "The extraction benchmark shows whether the workflow recovers the outcomes that the running cost pays to check.",
+        "E-F2": "Classification accuracy helps show whether the workflow delivers usable labels at the reported cost.",
+        "E-F9": "The prespecified detection benchmark helps show how useful the checks are at the reported cost.",
+        "E-F11": "The exploratory adjudicated estimate gives additional context for what the running cost buys.",
+        "E-F12": "The measured average cost per report is the basis for the scalability claim."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "The results come from an unreviewed working paper and may change.",
+      "quote": "Note: this is a working paper. Results are subject to change.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "E-F1": "The extraction benchmark is provisional.",
+        "E-F2": "The overall classification benchmark is provisional.",
+        "E-F3": "The primary outcome classification results are provisional.",
+        "E-F4": "The secondary outcome classification results are provisional.",
+        "E-F5": "The non-prespecified outcome classification results are provisional.",
+        "E-F6": "The reported confusion matrix may change.",
+        "E-F7": "The comparison by document type may change.",
+        "E-F8": "The comparison of protocol subsets may change.",
+        "E-F9": "The original misreporting accuracy estimate is provisional.",
+        "E-F10": "The discrepancy adjudication tally is provisional.",
+        "E-F11": "The post-adjudication accuracy estimate is provisional.",
+        "E-F12": "The reported running cost is provisional.",
+        "E-F13": "The account of the analyzed sample may change."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate.",
+      "quote": "Readers should note in any case that our registered primary outcome for RQ3 is the pre-adjudicated accuracy, and this post-adjudicated accuracy should thus be interpreted cautiously as an additional unregistered outcome in any case.",
+      "applies_to": ["E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F10": "The adjudication tally describes disagreements and does not establish how often both sides were right.",
+        "E-F11": "The revised accuracy estimate could be too high because agreements were not checked."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.",
+      "quote": "216 keeping with our registration, this analysis was restricted to outcomes that had been 217 correctly identified (i.e., RQ1) and appropriately classified (i.e., RQ2).",
+      "applies_to": ["E-F2", "E-F3", "E-F4", "E-F5", "E-F9", "E-F11"],
+      "link_reasons": {
+        "E-F2": "Overall classification accuracy excludes outcomes not found by both the workflow and human reviewers.",
+        "E-F3": "Primary outcome classification excludes outcomes not found by both the workflow and human reviewers.",
+        "E-F4": "Secondary outcome classification excludes outcomes not found by both the workflow and human reviewers.",
+        "E-F5": "Non-prespecified outcome classification excludes outcomes not found by both sides.",
+        "E-F9": "The detection benchmark excludes outcomes that failed extraction or classification.",
+        "E-F11": "Adjudication does not restore outcomes excluded for extraction or classification errors."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The workflow did not reliably read some trial protocols and could not read one Letter-format report.",
+      "quote": "Future work must 401 also tackle the ingestion issues which appear to arise in the case of a small number of 402 protocols; or alternatively, constrain the scope of RegCheck’s use to registrations only.",
+      "applies_to": ["E-F2", "E-F7", "E-F8", "E-F13"],
+      "link_reasons": {
+        "E-F2": "Overall classification accuracy includes the effects of failures to read source documents.",
+        "E-F7": "The registration and protocol comparison reflects differences in document processing as well as classification.",
+        "E-F8": "The authors linked the unusually low accuracy in the outlier protocols to problems reading those documents.",
+        "E-F13": "Document processing failures removed material from the analyzed trial sample."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The benchmark used decade-old trials that may not reflect current reporting practices.",
+      "quote": "First, COMPare, although highly rigorous, was conducted 371 on trials from 10 years ago, and may not necessarily reflect how outcomes are reported 372 and discussed today.",
+      "applies_to": ["E-F1", "E-F2", "E-F9", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Current trial documents may present outcomes differently, limiting transfer of the extraction result.",
+        "E-F2": "Current reporting practices may affect how easily outcome categories can be assigned.",
+        "E-F9": "Detection accuracy on older reports may not carry over to current reports.",
+        "E-F11": "Adjudication does not address whether the benchmark reflects current reporting practices."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The benchmark used CONSORT 2010 rather than the current reporting guidance.",
+      "quote": "In addition, COMPare (and thus RegCheck) focused specifically on 373 adherence to CONSORT 2010 guidance, which differs in some ways to current CONSORT 374 . CC-BY 4.0",
+      "applies_to": ["E-F1", "E-F2", "E-F9", "E-F11"],
+      "link_reasons": {
+        "E-F1": "The extracted outcome set reflects a benchmark built for the older guidance.",
+        "E-F2": "The outcome labels were evaluated in an audit designed around the older guidance.",
+        "E-F9": "The original detection benchmark does not establish accuracy under current guidance.",
+        "E-F11": "The revised detection estimate still applies to judgments under the older guidance."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "Trials from a small set of high-impact general medical journals may not represent the wider trial literature.",
+      "quote": "Another limitation was that the 377 sample was restricted to a specific corpus of trials from high impact journals and may not 378 fully represent the broader clinical trial literature.",
+      "applies_to": ["E-F1", "E-F2", "E-F9", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F1": "Outcome extraction was not benchmarked across the wider range of trial reports.",
+        "E-F2": "Classification accuracy may not transfer to reports from other journals.",
+        "E-F9": "The original detection estimate may not generalize beyond the sampled journals.",
+        "E-F11": "The adjudicated estimate remains limited to the sampled journals.",
+        "E-F12": "The average cost reflects the mix of reports and source documents in this journal sample."
+      }
+    },
+    {
+      "id": "V-V8",
+      "type": "CVT",
+      "source_id": "V8",
+      "limitation": "The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.",
+      "quote": "As such, the results reported here are specifically applicable 381 to the use of GPT-5.1 on high reasoning effort, and should not be generalized beyond this.",
+      "applies_to": ["E-F1", "E-F2", "E-F9", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F1": "Other models or settings may extract a different share of outcomes.",
+        "E-F2": "The classification estimate does not establish performance for other models or settings.",
+        "E-F9": "The original detection benchmark applies to the tested workflow settings.",
+        "E-F11": "The adjusted accuracy estimate does not establish performance for other workflow settings.",
+        "E-F12": "The running cost reflects the tested setup and may differ under other settings."
+      }
+    },
+    {
+      "id": "V-V9",
+      "type": "CVT",
+      "source_id": "V9",
+      "limitation": "Without a per-report cost breakdown, the average obscures the higher cost of checking trials against protocols.",
+      "quote": "Although we do not have a breakdown of the specific per-paper costs, it should be 303 noted that those papers which used protocols (rather than trial registrations) will have had 304 a much higher average cost:",
+      "applies_to": ["E-F12"],
+      "link_reasons": {
+        "E-F12": "The pooled average cannot show how much more protocol-based checks cost than registration-based checks."
+      }
+    },
+    {
+      "id": "V-V10",
+      "type": "CVT",
+      "source_id": "V10",
+      "limitation": "The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.",
+      "quote": "We would like to caveat that the deployment of such a solution should not, 389 under any circumstances, be used in place of human judgement.",
+      "applies_to": ["E-F1", "E-F2", "E-F9", "E-F11"],
+      "link_reasons": {
+        "E-F1": "Finding trial outcomes does not establish that editorial judgment can be delegated.",
+        "E-F2": "Correctly classifying outcomes does not establish that human oversight is unnecessary.",
+        "E-F9": "Agreement with human judgments is not evidence that editorial review can be automated without oversight.",
+        "E-F11": "The adjudicated estimate does not test what happens when users rely on the workflow without checking its calls."
+      }
+    },
+    {
+      "id": "V-V11",
+      "type": "CVT",
+      "source_id": "V11",
+      "limitation": "The developer of the workflow conducted the initial review of misreporting disagreements.",
+      "quote": "JC is the developer of RegCheck. All other authors declare no conflict of interest.",
+      "applies_to": ["E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F10": "The initial review that informed the adjudication tally was not independent of the workflow developer.",
+        "E-F11": "The revised accuracy estimate relies on adjudication in which the workflow developer took part."
+      }
+    }
+  ],
+  "dropped_links": []
+}

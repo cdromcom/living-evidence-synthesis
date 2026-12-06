@@ -1,0 +1,35 @@
+```json
+{
+  "id": "E-F20",
+  "numbers": [
+    {
+      "number": "10",
+      "found_in": "numbers_list",
+      "where": "Numbers list (Paraphrased papers tested, p. 11) and screenshot ('of 10 cases')"
+    },
+    {
+      "number": "4",
+      "found_in": "span",
+      "where": "Span, screenshot ('recognize only 4 sources'), and Numbers list (p. 11)"
+    },
+    {
+      "number": "3",
+      "found_in": "span",
+      "where": "Span, screenshot ('penalize 3 and 2, respectively'), and Numbers list (p. 11)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison to Novelty Reviewer, which does not appear in the span, finding, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-OSS-20B checked 10 paraphrased research reports for copied ideas, finding 4 known sources and penalizing 3 reports.",
+  "changes": [
+    {
+      "old": "finding fewer known sources and penalizing fewer reports than Novelty Reviewer (4 sources found; 3 penalized)",
+      "new": "finding 4 known sources and penalizing 3 reports",
+      "reason": "Remove unsupported comparison to Novelty Reviewer and state the counts directly"
+    }
+  ],
+  "note": "Removed the unsupported comparison to Novelty Reviewer because that comparator is not named in the provided span, finding, or screenshot."
+}
+```

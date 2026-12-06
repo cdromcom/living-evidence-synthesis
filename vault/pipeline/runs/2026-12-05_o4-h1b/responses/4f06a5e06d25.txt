@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "yes",
+    "I": "yes",
+    "R": "no",
+    "D": "unsure",
+    "O": "unsure",
+    "T": "unsure"
+  },
+  "reason": "R incorrectly treats baseline PubMedBERT [A] as a reference standard rather than a comparator; D has the correct count of 34 but the CONSORT 2010 edition is not specified; O matches all five numerical values but the table labels 0.71 as F, not explicitly Micro-F1; T confirms the April 1, 2024 preprint posting but does not establish the two 2021 dates."
+}

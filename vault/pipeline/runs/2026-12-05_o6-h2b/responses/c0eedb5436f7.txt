@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "The main limitation is reliance on the gold standard",
+      "quote_end": "published RoB judgements that themselves may carry error.",
+      "locator": "Discussion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 7,
+      "quote_start": "The authors can also not exclude the possibility of",
+      "quote_end": "the published meta-analyses used as gold reference.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 6,
+      "quote_start": "Trial selection was alphabetical and chronological rather than random,",
+      "quote_end": "introduced selection bias and may limit generalisability.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "low-risk",
+      "page": 3,
+      "quote_start": "To account for clustering within source reviews or meta-analyses,",
+      "quote_end": "calculated cluster-adjusted 95% confidence intervals for κ and AC2.",
+      "locator": "Methods, Statistics",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 7,
+      "quote_start": "All data and code used in this study are",
+      "quote_end": "in the OSF repository at https://doi.org/10.17605/OSF.IO/K45C7.",
+      "locator": "Data sharing statement",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "To address this gap, we evaluated the performance of",
+      "quote_end": "conducting RoB assessments on published randomised controlled trials.",
+      "locator": "Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 3,
+      "quote_start": "Human expert-generated RoB assessments were obtained from the original",
+      "quote_end": "did not audit the internal assessment procedures of each review.",
+      "locator": "Methods, Data sources and selection criteria",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "not-addressed",
+      "page": 3,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "A sensitivity analysis addressed model limitations in extracting trial",
+      "quote_end": "recalculating Domain 6 (overall risk of bias).",
+      "locator": "Results, Sensitivity analysis",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "All agreement estimates are reported with 95% CIs.",
+      "quote_end": "cluster-adjusted 95% confidence intervals for κ and AC2.",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "The primary outcome was interobserver reliability, measured with unweighted",
+      "quote_end": "calculated the Gwet second-order agreement coefficient (AC2).",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "Marginal homogeneity was assessed using the Stuart–Maxwell test",
+      "quote_end": "test with Benjamini–Hochberg false discovery rate adjustment.",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "unresolved",
+      "page": 7,
+      "quote_start": "The authors can also not exclude the possibility of",
+      "quote_end": "the published meta-analyses used as gold reference.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 3,
+      "quote_start": "The sample-size calculation (n = 100 trials per RoB",
+      "quote_end": "detect a κ difference of 0.15 (α = 0.05).",
+      "locator": "Methods, Statistics",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "For RoB 1, κ ranged from 0.27 (95% CI,",
+      "quote_end": "to 0.39 (95% CI, 0.20–0.59) for DeepSeek v3.",
+      "locator": "Results, Primary outcome: interobserver reliability",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 4,
+      "quote_start": "Stuart–Maxwell rejected equality of category proportions for all models",
+      "quote_end": "toward ‘Some concerns/High’ relative to the gold standard.",
+      "locator": "Results, Secondary outcomes",
+      "confidence": "medium"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 1,
+      "quote_start": "None of the evaluated LLMs were sufficiently reliable for",
+      "quote_end": "RoB 2 rule-in and rule-out performance remained modest.",
+      "locator": "Summary, Interpretation",
+      "confidence": "high"
+    },
+    {
+      "signal": "study-type",
+      "rating": "confirmatory",
+      "page": 2,
+      "quote_start": "The protocol was preregistered on the Open Science Framework",
+      "quote_end": "(DOI 10.17605/OSF.IO/K45C7) and is reproduced in eAppendix 1.",
+      "locator": "Methods, Study design",
+      "confidence": "medium"
+    }
+  ]
+}
+```

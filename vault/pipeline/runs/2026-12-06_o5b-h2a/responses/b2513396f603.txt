@@ -1,0 +1,512 @@
+```json
+{
+  "checks": [
+    {
+      "node": "E-F1",
+      "details": [
+        {
+          "detail": "ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist",
+          "verdict": "supported",
+          "words": "13 orthopedic RCTs published Jan 2023–Mar 2025 in KSSTA (n=10) and Journal of Experimental Orthopaedics (n=3); ChatGPT (OpenAI GPT-4, April 2025)... and DeepSeek (Standard R1 2025); JBI RCT checklist domains"
+        },
+        {
+          "detail": "agreed with both human raters most on Q8 and Q9 (100%)",
+          "verdict": "supported",
+          "words": "Exact agreement across all four raters (expert R1, novice R2, ChatGPT-4, DeepSeek-R1); Perfect agreement (100%) was observed for Q8 (“Were outcomes measured in the same way for treatment groups?”) and Q9 (“Were outcomes measured reliably?”)."
+        },
+        {
+          "detail": "Q6: 92.3%; Q1, Q10 and Q12: 84.6%",
+          "verdict": "supported",
+          "words": "High agreement (>84%) was noted for Q1 (randomization; 84.6%), Q6 (identical treatment apart from the intervention; 92.3%), Q10 (follow-up completeness; 84.6%), and Q12 (appropriateness of statistical analysis; 84.6%)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F2",
+      "details": [
+        {
+          "detail": "ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist",
+          "verdict": "supported",
+          "words": "13 orthopedic RCTs published Jan 2023–Mar 2025 in KSSTA (n=10) and Journal of Experimental Orthopaedics (n=3); ChatGPT (OpenAI GPT-4, April 2025)... and DeepSeek (Standard R1 2025); JBI RCT checklist domains"
+        },
+        {
+          "detail": "agreed with both human raters least on Q13, Q7 and Q3 (38.5%, 46.2% and 53.8%, respectively)",
+          "verdict": "supported",
+          "words": "Exact agreement across all four raters (expert R1, novice R2, ChatGPT-4, DeepSeek-R1); In contrast, the lowest levels of agreement were observed for Q13 (trial design adequacy; 38.5%), Q7 (blinding of outcome assessors; 46.2%), and Q3 (baseline comparability; 53.8%)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F3",
+      "details": [
+        {
+          "detail": "ChatGPT-4 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist",
+          "verdict": "supported",
+          "words": "ChatGPT (OpenAI GPT-4, April 2025 release); 13 orthopedic RCTs published Jan 2023–Mar 2025; revised 2023 JBI Critical Appraisal Checklist for RCTs"
+        },
+        {
+          "detail": "differed from the expert (mean deviation: 17.77%)",
+          "verdict": "supported",
+          "words": "Experienced human orthopedic reviewer R1; Overall, the mean deviation between CGPT and R1 was 17.8%.; Mean 17.77 17.18 10.66"
+        },
+        {
+          "detail": "Q8, Q9 and Q11: 0%",
+          "verdict": "supported",
+          "words": "The highest level of agreement between CGPT and R1 was observed for Q8, Q9, and Q11, with no deviations (0%), indicating complete concordance."
+        },
+        {
+          "detail": "Q2, Q3, Q7 and Q13: 38.5%",
+          "verdict": "supported",
+          "words": "38.50% (5/13) in Q2, Q3, Q7, and Q13"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F4",
+      "details": [
+        {
+          "detail": "DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist",
+          "verdict": "supported",
+          "words": "DeepSeek (Standard R1 2025 version); 13 orthopedic RCTs published Jan 2023–Mar 2025; revised 2023 JBI Critical Appraisal Checklist for RCTs"
+        },
+        {
+          "detail": "differed from the expert (mean deviation: 17.18%)",
+          "verdict": "supported",
+          "words": "Experienced human orthopedic reviewer R1; The mean deviation between DS and R1 was 17.2%.; Mean 17.77 17.18 10.66"
+        },
+        {
+          "detail": "Q8, Q9, Q11 and Q12: 0%",
+          "verdict": "supported",
+          "words": "0.00% deviation (0/13) in Q8, Q9, Q11, and Q12"
+        },
+        {
+          "detail": "Q2, Q3 and Q7: 38.5%",
+          "verdict": "supported",
+          "words": "The greatest discrepancies relative to R1 were observed in domains Q2, Q3, and Q7 (each 38.5%)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F6",
+      "details": [
+        {
+          "detail": "ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist",
+          "verdict": "supported",
+          "words": "ChatGPT (OpenAI GPT-4, April 2025) and DeepSeek (Standard R1 2025); 13 orthopedic RCTs; revised 2023 JBI Critical Appraisal Checklist for RCTs"
+        },
+        {
+          "detail": "agreed with each other on most ratings (91.12% overall)",
+          "verdict": "supported",
+          "words": "When comparing the 2 AI systems directly, CGPT and DS agreed on 91.1% of ratings overall.; Overall 151/169 89.34 154/169 91.12"
+        },
+        {
+          "detail": "six domains: 100%",
+          "verdict": "supported",
+          "words": "Perfect concordance (100%) was observed for 6 domains (Q1, Q3, Q6, Q8, Q9, and Q11)"
+        },
+        {
+          "detail": "Q4: 61.54%",
+          "verdict": "supported",
+          "words": "whereas the lowest agreement occurred in Q4 (61.5%); CGPT–DS Q4 agreement: 61.54%"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F8",
+      "details": [
+        {
+          "detail": "ChatGPT-4 and DeepSeek-R1 gave 169 JBI ratings of orthopedic trials",
+          "verdict": "supported",
+          "words": "13 orthopedic RCTs published Jan 2023–Mar 2025 (169 numerically coded domain ratings); ChatGPT (OpenAI GPT-4, April 2025) and DeepSeek (Standard R1 2025); 13 JBI RCT domains"
+        },
+        {
+          "detail": "lined up more closely with each other than either did with either human reviewer (Kendall's tau: 0.787 vs. 0.612-0.706)",
+          "verdict": "supported",
+          "words": "The highest agreement was observed between CGPT and DS (τ = 0.787), followed by DS and R2 (τ = 0.706), DS and R1 (τ = 0.684), CGPT and R2 (τ = 0.627), and CGPT and R1 (τ = 0.612)."
+        },
+        {
+          "detail": "human pair: 0.792",
+          "verdict": "supported",
+          "words": "The strongest concordance overall was observed between R2 and R1 (τ = 0.792)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F9",
+      "details": [
+        {
+          "detail": "ChatGPT-4 and DeepSeek-R1 gave 169 JBI ratings of orthopedic trials",
+          "verdict": "supported",
+          "words": "13 orthopedic RCTs published Jan 2023–Mar 2025 (169 numerically coded domain ratings); ChatGPT (OpenAI GPT-4, April 2025) and DeepSeek (Standard R1 2025); 13 JBI RCT domains"
+        },
+        {
+          "detail": "correlated more strongly with each other than any pair involving a human reviewer (Pearson's r: 0.91 vs. 0.64-0.76 for mixed pairs and 0.89 for humans)",
+          "verdict": "supported",
+          "words": "The strongest association was observed between the 2 AI models (r = 0.91), followed by R2 and R1 (r = 0.89)... The lowest correlation was observed between CGPT and R1 (r = 0.64) (Table 5).; 0.91 0.67 0.64 0.76 0.68 0.89"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F10",
+      "details": [
+        {
+          "detail": "ChatGPT-4 and DeepSeek-R1 appraised orthopedic trials with the JBI checklist",
+          "verdict": "supported",
+          "words": "13 orthopedic RCTs; ChatGPT (OpenAI GPT-4, April 2025), DeepSeek (Standard R1 2025); revised 2023 JBI RCT checklist"
+        },
+        {
+          "detail": "reversed the expert's yes or no judgments more often than the novice did across 169 ratings (8.9% and 7.7% vs. 2.4%)",
+          "verdict": "supported",
+          "words": "Among the 169 rated items, such major discrepancies occurred only 4 times (2.4%) between the 2 human reviewers (R1 and R2). In contrast, CGPT exhibited 15 “binary flips” (8.9%) and DS 13 (7.7%) relative to R1 (Table 6)."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F5",
+      "details": [
+        {
+          "detail": "Novice reviewer R2 appraised 13 orthopedic randomized trials with the revised JBI checklist",
+          "verdict": "supported",
+          "words": "Novice human reviewer R2 (<20 completed peer reviews) using revised 2023 JBI RCT checklist; 13 orthopedic RCTs"
+        },
+        {
+          "detail": "differing from expert R1 (mean deviation: 10.66%)",
+          "verdict": "supported",
+          "words": "Overall, the mean deviation between R2 and R1 was 10.7%.; Mean 17.77 17.18 10.66"
+        },
+        {
+          "detail": "domain range: 0-23.10%",
+          "verdict": "supported",
+          "words": "0.00% deviation (0/13) in Q8, Q9, Q10, and Q12... and 23.10% (3/13) in Q2 and Q13"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F7",
+      "details": [
+        {
+          "detail": "Novice reviewer R2 and expert R1 appraised 13 orthopedic randomized trials with the revised JBI checklist",
+          "verdict": "supported",
+          "words": "Novice human reviewer R2... Experienced human orthopedic reviewer R1... using revised 2023 JBI RCT checklist; 13 orthopedic RCTs"
+        },
+        {
+          "detail": "agreement (89.34% overall; 151 of 169 ratings)",
+          "verdict": "supported",
+          "words": "Agreement between the human reviewers (R1 and R2) was also high (89.3%); Overall 151/169 89.34"
+        },
+        {
+          "detail": "domain range: 76.90-100%",
+          "verdict": "supported",
+          "words": "with 100% agreement (13/13) in Q8, Q9, Q10, and Q12... and 76.90% (10/13) in Q2 and Q13"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F11",
+      "details": [
+        {
+          "detail": "ChatGPT-4, DeepSeek-R1 and novice R2 differed from expert R1 on orthopedic trial bias, with unclear including not applicable",
+          "verdict": "supported",
+          "words": "ChatGPT (OpenAI GPT-4, April 2025), DeepSeek (Standard R1 2025), and novice human reviewer R2; Experienced human orthopedic reviewer R1; Unclear/Not applicable (coded 1)"
+        },
+        {
+          "detail": "yes to unclear: 6, 7, 5",
+          "verdict": "supported",
+          "words": "0 → 1 5 0 → 1 6 0 → 1 7 (R2: 5, CGPT: 6, DS: 7)"
+        },
+        {
+          "detail": "unclear to yes: 0, 1, 2",
+          "verdict": "supported",
+          "words": "1→ 0 2 1 → 0 0 1 → 0 1 (R2: 2, CGPT: 0, DS: 1)"
+        },
+        {
+          "detail": "unclear to no: 8, 6, 4",
+          "verdict": "supported",
+          "words": "1 → 2 4 1 → 2 8 1 → 2 6 (R2: 4, CGPT: 8, DS: 6)"
+        },
+        {
+          "detail": "no to unclear: 0, 2, 4",
+          "verdict": "supported",
+          "words": "2 → 1 4 2 → 1 0 2 → 1 2 (R2: 4, CGPT: 0, DS: 2)"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "E-F12",
+      "details": [
+        {
+          "detail": "13 English-language orthopedic randomized trials from two journals",
+          "verdict": "supported",
+          "words": "13 English-language orthopedic RCTs; examined 13 RCTs"
+        },
+        {
+          "detail": "10 from Knee Surgery, Sports Traumatology, Arthroscopy vs. 3 from Journal of Experimental Orthopaedics",
+          "verdict": "supported",
+          "words": "published in Knee Surgery, Sports Traumatology, Arthroscopy (n = 10)9–18 and the Journal of Experimental Orthopaedics (n = 3).19–21"
+        },
+        {
+          "detail": "5,000-12,000 tokens per report",
+          "verdict": "supported",
+          "words": "articles ranged from 5,000 to 12,000 tokens"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C1",
+      "details": [
+        {
+          "detail": "LLMs can reliably assess risk of bias",
+          "verdict": "supported",
+          "words": "This suggests that AI can reliably perform tasks; AI can reliably perform structured, checklist-driven, rule-based RoB appraisal tasks"
+        },
+        {
+          "detail": "when checklist criteria are clear and predictable",
+          "verdict": "supported",
+          "words": "tasks that are checklist-driven and predictable; where standards are well operationalized"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C2",
+      "details": [
+        {
+          "detail": "LLMs can reverse expert judgments",
+          "verdict": "supported",
+          "words": "Frequent binary decision reversals relative to an expert reviewer; fundamentally different conclusions about RoB"
+        },
+        {
+          "detail": "casting doubt on standalone appraisal of risk of bias",
+          "verdict": "supported",
+          "words": "raise serious questions about the validity of AI-based assessments; validity of standalone AI-based RoB assessments"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C3",
+      "details": [
+        {
+          "detail": "Moderately trained human reviewers may outperform LLMs",
+          "verdict": "supported",
+          "words": "These findings suggest that even moderate methodological training may enable human reviewers to outperform current AI systems"
+        },
+        {
+          "detail": "when risk-of-bias judgments require interpretation",
+          "verdict": "supported",
+          "words": "in more complex appraisal domains, particularly those requiring interpretive judgement and experience-based pattern recognition"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "C-C4",
+      "details": [
+        {
+          "detail": "Prompt structure and reasoning aids may matter more",
+          "verdict": "supported",
+          "words": "might be less critical than structure of prompts or the application of reasoning aids"
+        },
+        {
+          "detail": "than model design",
+          "verdict": "partly",
+          "words": "differences in training data or model architecture (node says 'model design', which loosely compresses 'training data or model architecture' and omits training data)"
+        },
+        {
+          "detail": "for agreement between LLM appraisals",
+          "verdict": "supported",
+          "words": "High agreement between ChatGPT-4 and DeepSeek-R1—even when disagreeing with humans—implies"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Replace 'model design' with 'model architecture or training data'."
+    },
+    {
+      "node": "C-C5",
+      "details": [
+        {
+          "detail": "LLMs may complement human appraisal by screening objective criteria",
+          "verdict": "supported",
+          "words": "A pragmatic path forward may lie in a hybrid framework, in which AI supports the efficient pre-screening of objective criteria"
+        },
+        {
+          "detail": "while reviewers make interpretive judgments",
+          "verdict": "supported",
+          "words": "while more complex, interpretive assessments remain the responsibility of trained human reviewers"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V1",
+      "details": [
+        {
+          "detail": "Both models tended to judge risk of bias for whole trials",
+          "verdict": "supported",
+          "words": "Instead, they tended to default to a more general, study-level interpretation"
+        },
+        {
+          "detail": "rather than for individual outcomes as the revised checklist required",
+          "verdict": "supported",
+          "words": "failed to consistently apply the revised 2023 JBI outcome-specific, multi-level RoB framework; failing to capture the level of nuance required by the revised tool"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V2",
+      "details": [
+        {
+          "detail": "The models sometimes missed or misread trial methods described indirectly or scattered across the report",
+          "verdict": "supported",
+          "words": "AI systems were more likely to overlook or misinterpret these cues... less effective at synthesizing contextual information and interpreting implicitly reported details; dispersed or implicitly reported methodological details"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V3",
+      "details": [
+        {
+          "detail": "The models' underlying reasoning was often inaccessible",
+          "verdict": "supported",
+          "words": "The decision-making processes of deep learning models remain largely opaque; even when outputs appear accurate, the underlying reasoning is often not accessible."
+        },
+        {
+          "detail": "making individual risk-of-bias judgments hard to audit",
+          "verdict": "supported",
+          "words": "limiting auditability and trust in individual RoB judgements"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V4",
+      "details": [
+        {
+          "detail": "Reviewers may accept AI risk-of-bias judgments without checking them against expert judgment",
+          "verdict": "partly",
+          "words": "A key concern is automation bias – the tendency of users to accept AI-generated outputs uncritically, even when they may conflict with expert judgement. (node frames this as not checking against expert judgment rather than accepting uncritically even when conflicting with expert judgment)"
+        }
+      ],
+      "overall": "minor",
+      "fix": "Reword to: 'Reviewers may accept AI risk-of-bias judgments uncritically, even when they conflict with expert judgment.'"
+    },
+    {
+      "node": "V-V5",
+      "details": [
+        {
+          "detail": "The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields",
+          "verdict": "supported",
+          "words": "First, the relatively small, field-specific sample of 13 RCTs published in orthopedic journals may not fully capture the heterogeneity of reporting practices across medical disciplines."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V6",
+      "details": [
+        {
+          "detail": "The study's deep-reasoning setup may not reflect how the models perform in other configurations",
+          "verdict": "supported",
+          "words": "Second, the use of deep-reasoning approaches (e.g., chain-of-thought prompting) provided an experimental framework for comparing models but may not fully reflect the performance of AI systems under alternative or more advanced configurations."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V7",
+      "details": [
+        {
+          "detail": "The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference",
+          "verdict": "supported",
+          "words": "Third, the use of a single expert reviewer as the reference standard introduces an element of subjectivity.; without multi-expert consensus or third-party adjudication"
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V8",
+      "details": [
+        {
+          "detail": "The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction",
+          "verdict": "supported",
+          "words": "Fourth, the study did not evaluate practical workflow metrics, such as appraisal time, resource utilization, or user satisfaction, which limits its applicability to real-world implementation."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V9",
+      "details": [
+        {
+          "detail": "The findings reflect the model versions tested and may not hold as AI systems change",
+          "verdict": "supported",
+          "words": "Finally, given the rapid evolution of AI systems and the growing landscape of open-source alternatives, these findings represent a temporal snapshot."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V10",
+      "details": [
+        {
+          "detail": "Each model rated each report only once, so the study could not assess run-to-run reproducibility",
+          "verdict": "supported",
+          "words": "This study did not assess output reproducibility or reliability, as each model was queried only once per article, and prompts were not repeated to evaluate response consistency across multiple runs."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    },
+    {
+      "node": "V-V11",
+      "details": [
+        {
+          "detail": "The models' claims that they used the revised checklist did not verify that they applied it correctly",
+          "verdict": "supported",
+          "words": "Both LLMs claimed to use the revised 2023 JBI checklist... However, this apparent self-verification does not necessarily ensure that the tool was applied accurately or in accordance with its intended methodological framework."
+        }
+      ],
+      "overall": "pass",
+      "fix": ""
+    }
+  ]
+}
+```

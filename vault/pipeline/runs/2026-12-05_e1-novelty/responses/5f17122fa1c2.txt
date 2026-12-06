@@ -1,0 +1,275 @@
+{
+  "findings": [
+    {
+      "id": "F3",
+      "found": true,
+      "P": "NovGauge paper pairs with expert-verified labels for the evaluated dimensions.",
+      "I": "DeepReviewer-14B, using full-paper inputs.",
+      "R": "Expert overlap labels, followed by source-text verification and an independent evidence–reason check.",
+      "D": "Evidence-grounded overlap in task, problem, or method.",
+      "T": "Not reported",
+      "context": "Results §5.1, full-paper pairwise novelty judgment.",
+      "statement": "DeepReviewer-14B achieved Verified F1 of 15.9% on task, 15.7% on problem, and 9.7% on method.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Verified F1 (Task)","value":"15.9","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"DeepReviewer-14B","column":"Task — VF1"},
+        {"outcome":"accuracy","measure":"Verified F1 (Problem)","value":"15.7","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"DeepReviewer-14B","column":"Problem — VF1"},
+        {"outcome":"accuracy","measure":"Verified F1 (Method)","value":"9.7","unit":"%","pdf_page":7,"table_or_figure":"Table 3","row":"DeepReviewer-14B","column":"Method — VF1"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"8B and DeepReviewer-14B reach at most 15.9%\nVerified F1, suggesting that review-oriented fine-","pdf_page":6},
+        {"text":"DeepReviewer-14B","pdf_page":7}
+      ],
+      "notes": "The prose summarizes the maximum; Table 3 gives all three dimension-specific values."
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "Gold-positive and gold-negative NovGauge pairwise instances, separated by dimension.",
+      "I": "Binary similarity judgments from the evaluated LLM panel.",
+      "R": "Expert-verified dimension-specific overlap labels.",
+      "D": "Correct detection of overlap on positive instances and correct rejection of overlap on negative instances.",
+      "T": "Not reported",
+      "context": "Results §5.1, positive versus negative accuracy averaged across the model panel.",
+      "statement": "Negative accuracy exceeded positive accuracy in every dimension: 92% versus 59% for task, 97% versus 51% for problem, and 90% versus 47% for method.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Negative Accuracy (Task)","value":"92","unit":"%","pdf_page":7,"table_or_figure":"Figure 5","row":"Task","column":"Negative Accuracy"},
+        {"outcome":"accuracy","measure":"Negative Accuracy (Problem)","value":"97","unit":"%","pdf_page":7,"table_or_figure":"Figure 5","row":"Problem","column":"Negative Accuracy"},
+        {"outcome":"accuracy","measure":"Negative Accuracy (Method)","value":"90","unit":"%","pdf_page":7,"table_or_figure":"Figure 5","row":"Method","column":"Negative Accuracy"},
+        {"outcome":"accuracy","measure":"Positive Accuracy (Task)","value":"59","unit":"%","pdf_page":7,"table_or_figure":"Figure 5","row":"Task","column":"Positive Accuracy"},
+        {"outcome":"accuracy","measure":"Positive Accuracy (Problem)","value":"51","unit":"%","pdf_page":7,"table_or_figure":"Figure 5","row":"Problem","column":"Positive Accuracy"},
+        {"outcome":"accuracy","measure":"Positive Accuracy (Method)","value":"47","unit":"%","pdf_page":7,"table_or_figure":"Figure 5","row":"Method","column":"Positive Accuracy"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"els achieve 90–97% negative accuracy but only\n47–59% positive accuracy, as shown in Figure 5.","pdf_page":6},
+        {"text":"similar pairs) versus negative accuracy (correctly rejecting\nnot-similar pairs) across three dimensions, averaged\nover 18 models.","pdf_page":7}
+      ],
+      "notes": "These are the all-panel values displayed in Figure 5, not the survey-only breakdown."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "Positive pairwise predictions, separated into true positives and false positives.",
+      "I": "LLM-predicted overlap labels, cited evidence spans, and reasons.",
+      "R": "Expert overlap labels distinguish true from false positives; source texts and an LLM evidence judge assess faithfulness.",
+      "D": "Fabricated or unsupported evidence for a positive overlap prediction.",
+      "T": "Not reported",
+      "context": "Results §5.1, panel means for correct versus incorrect positive predictions.",
+      "statement": "Hallucination rose from 6.4% on true positives to 24.9% on false positives. Among outputs that passed the hallucination check, mismatch rose from 72.5% to 85.1%.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Hallucination Rate (True Positives)","value":"6.4","unit":"%","pdf_page":7,"table_or_figure":"Figure 4","row":"TP","column":"Hallucination"},
+        {"outcome":"accuracy","measure":"Hallucination Rate (False Positives)","value":"24.9","unit":"%","pdf_page":7,"table_or_figure":"Figure 4","row":"FP","column":"Hallucination"},
+        {"outcome":"accuracy","measure":"Mismatch Rate (True Positives)","value":"72.5","unit":"%","pdf_page":7,"table_or_figure":"Figure 4","row":"TP","column":"Mismatch"},
+        {"outcome":"accuracy","measure":"Mismatch Rate (False Positives)","value":"85.1","unit":"%","pdf_page":7,"table_or_figure":"Figure 4","row":"FP","column":"Mismatch"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Rate rises from 6.4% on true positives to 24.9% on\nfalse positives. Mismatch Rate also increases, from\n72.5% to 85.1%.","pdf_page":6},
+        {"text":"Figure 4: Faithfulness on correct versus incorrect posi-\ntive predictions. Panel mean over 18 models.","pdf_page":7}
+      ],
+      "notes": "The values are stated in the prose on original PDF page 6 and plotted in Figure 4 on original PDF page 7. The metric entries cite the figure."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "NovGauge pairwise instances evaluated at multiple input granularities.",
+      "I": "The same pairwise judgment task run with abstracts, abstracts plus introductions, and full papers.",
+      "R": "Fixed expert overlap labels; Verified F1 additionally requires source-backed evidence and a supported reason.",
+      "D": "Change in raw and evidence-verified overlap performance with more paper context.",
+      "T": "Not reported",
+      "context": "Results §5.2 and Appendix I, abstract-only versus full-paper comparison.",
+      "statement": "From abstracts to full papers, mean raw F1 increased by 3.9 percentage points, but mean Verified F1 decreased by 5.0 percentage points. GPT-5.5 and GPT-5.4-mini were the only models whose Verified F1 did not decrease.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Mean Raw F1 gain (abstract to full paper)","value":"3.9","unit":"percentage points","pdf_page":7,"table_or_figure":"§5.2 (prose)","row":"","column":""},
+        {"outcome":"accuracy","measure":"Mean Verified F1 loss (abstract to full paper)","value":"5.0","unit":"percentage points","pdf_page":7,"table_or_figure":"§5.2 (prose)","row":"","column":""},
+        {"outcome":"accuracy","measure":"Verified F1 (GPT-5.5, abstract)","value":"45.2","unit":"%","pdf_page":19,"table_or_figure":"Table 12","row":"GPT-5.5","column":"VF1 — abs"},
+        {"outcome":"accuracy","measure":"Verified F1 (GPT-5.5, full paper)","value":"58.5","unit":"%","pdf_page":19,"table_or_figure":"Table 12","row":"GPT-5.5","column":"VF1 — full"},
+        {"outcome":"accuracy","measure":"Verified F1 (GPT-5.4-mini, abstract)","value":"34.4","unit":"%","pdf_page":19,"table_or_figure":"Table 12","row":"GPT-5.4-mini","column":"VF1 — abs"},
+        {"outcome":"accuracy","measure":"Verified F1 (GPT-5.4-mini, full paper)","value":"39.5","unit":"%","pdf_page":19,"table_or_figure":"Table 12","row":"GPT-5.4-mini","column":"VF1 — full"}
+      ],
+      "numbers": [
+        {"label":"Models whose raw F1 increased","value":"13/18","unit":"models","pdf_page":7,"table_or_figure":"§5.2 (prose)","row":"","column":""},
+        {"label":"Models whose Verified F1 decreased","value":"16/18","unit":"models","pdf_page":7,"table_or_figure":"§5.2 (prose)","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"Raw F1 increases for 13 of 18 models,\nwith a mean gain of 3.9 points. But verified F1\ndecreases for 16 of 18 models, with a mean loss of\n5.0 points.","pdf_page":7},
+        {"text":"The columns are abs for abstract only, a+i for abstract and intro,\nand full for the full paper.","pdf_page":19}
+      ],
+      "notes": "Table 12 gives rounded per-model scores, not a panel-wide mean-change row. The aggregate changes are reported in §5.2."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "A stratified sample of non-hallucinated positive outputs from the pairwise and grouping tasks.",
+      "I": "The LLM mismatch judge's supported-versus-unsupported verdict.",
+      "R": "Human annotations of whether the cited evidence logically supports the stated reason.",
+      "D": "Unsupported reasoning in a positive prediction whose evidence spans passed the hallucination check.",
+      "T": "Not reported",
+      "context": "Appendix K.1, human validation of the evidence judge.",
+      "statement": "The judge agreed with human labels in 87.0% of cases (Cohen’s κ = 0.74). For detecting unsupported reasoning, precision was 78.8%, recall was 95.3%, and F1 was 86.3%.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Raw agreement with human labels","value":"87.0","unit":"%","pdf_page":21,"table_or_figure":"Appendix K.1 (prose; Table 17 on page 20)","row":"","column":""},
+        {"outcome":"consistency","measure":"Cohen's kappa","value":"0.74","unit":"none","pdf_page":21,"table_or_figure":"Appendix K.1 (prose; Table 17 on page 20)","row":"","column":""},
+        {"outcome":"accuracy","measure":"Precision (unsupported reasoning)","value":"78.8","unit":"%","pdf_page":21,"table_or_figure":"Appendix K.1 (prose)","row":"","column":""},
+        {"outcome":"accuracy","measure":"Recall (unsupported reasoning)","value":"95.3","unit":"%","pdf_page":21,"table_or_figure":"Appendix K.1 (prose)","row":"","column":""},
+        {"outcome":"accuracy","measure":"F1 (unsupported reasoning)","value":"86.3","unit":"%","pdf_page":21,"table_or_figure":"Appendix K.1 (prose)","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Human validation sample size","value":"100","unit":"outputs","pdf_page":20,"table_or_figure":"Table 17 caption","row":"","column":""},
+        {"label":"Wilson confidence interval for raw agreement (95% confidence)","value":"79.0–92.2","unit":"%","pdf_page":21,"table_or_figure":"Appendix K.1 (prose)","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"judge on 100 stratified non-hallucinated positive\noutputs.","pdf_page":20},
+        {"text":"human labels in 87.0% of cases (95% Wilson CI:\n79.0–92.2), with Cohen’s κ = 0.74.","pdf_page":21},
+        {"text":"78.8% precision, 95.3% recall, and 86.3% F1.","pdf_page":21}
+      ],
+      "notes": "Precision, recall, and F1 treat unsupported reasoning as the positive class."
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Claude Sonnet 4.6 outputs under the three input-granularity settings.",
+      "I": "Mismatch verdicts from GPT-5.2, Gemini-3.1-Pro, and DeepSeek-V4-Pro.",
+      "R": "The other judges' verdicts; no human reference is used for these agreement metrics.",
+      "D": "Inter-judge consistency on whether cited evidence supports the reason.",
+      "T": "Not reported",
+      "context": "Appendix K.3, pairwise and three-way agreement across judges.",
+      "statement": "The tabulated pairwise raw agreement ranged from 79.2% to 82.5%, with Cohen’s κ of 0.52–0.62. Three-way exact agreement ranged from 66.1% to 75.7%, and method was the lowest-agreement dimension at every input granularity.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Pairwise raw agreement between judges","value":"79.2–82.5","unit":"%","pdf_page":22,"table_or_figure":"Table 19","row":"GPT-5.2 & DeepSeek-V4-Pro (min); Gemini-3.1-Pro & DeepSeek-V4-Pro (max)","column":"Raw agreement — Abstract (min); Full (max)"},
+        {"outcome":"consistency","measure":"Pairwise Cohen's kappa between judges","value":"0.52–0.62","unit":"none","pdf_page":22,"table_or_figure":"Table 19","row":"GPT-5.2 & Gemini-3.1-Pro (min); Gemini-3.1-Pro & DeepSeek-V4-Pro (max)","column":"Cohen’s κ — Full (min); Abstract and Abstract and intro (tied max)"},
+        {"outcome":"consistency","measure":"Three-way exact agreement","value":"66.1–75.7","unit":"%","pdf_page":22,"table_or_figure":"Table 20","row":"Method (min); Task (max)","column":"Abstract and intro (min); Full (max)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"is 79–83% with κ = 0.52–0.62. Agreement among\nall three judges is 66–76%, with the lowest value\nfor method, as shown in Tables 19 and 20.","pdf_page":22},
+        {"text":"Percentage of records with the same verdict\nfrom all three judges, by dimension and input setting.","pdf_page":22}
+      ],
+      "notes": "The prose rounds pairwise raw agreement to 79–83% and three-way agreement to 66–76%; the metric entries use the exact displayed table extrema."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "Gold-positive dimension-specific pairwise instances in the model's completed positive run.",
+      "I": "LLaMA-OpenReviewer-8B binary predictions in the required JSON format.",
+      "R": "Expert-verified positive overlap labels.",
+      "D": "False negatives caused by the model almost always predicting no similarity.",
+      "T": "Not reported",
+      "context": "Appendix L, failed specialised peer-review models.",
+      "statement": "LLaMA-OpenReviewer-8B predicted no similarity on 647 of 649 gold-positive dimension-specific instances.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"False-negative degeneration rate (LLaMA-OpenReviewer-8B on positive instances)","value":"647/649","unit":"proportion","pdf_page":22,"table_or_figure":"Appendix L (prose)","row":"LLaMA-OpenReviewer-8B","column":""}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"specific instances, it predicted is_similar=false\nfor 647 of 649 instances and copied the prompt’s\nJSON schema verbatim into the evidence fields","pdf_page":22}
+      ],
+      "notes": "The denominator counts dimension-specific instances, not unique paper pairs. The negative run was incomplete, so this proportion is not an overall error rate."
+    },
+    {
+      "id": "F16",
+      "found": true,
+      "P": "Repeated full-paper pairwise evaluations on the same NovGauge test set.",
+      "I": "Repeated inference for each evaluated model, with raw F1 and Verified F1 computed separately by dimension.",
+      "R": "The same expert overlap labels and evidence verification protocol in each run.",
+      "D": "Run-to-run variability in raw F1 and Verified F1.",
+      "T": "Not reported",
+      "context": "Appendix H, variability across independent inference samples.",
+      "statement": "The paper describes cross-sample standard deviations as typically 0.5–3.0 percentage points. This is not the full range: the displayed Table 11 values span 0.0–5.1 percentage points.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Typical cross-sample standard deviation of F1 and Verified F1","value":"0.5–3.0","unit":"percentage points","pdf_page":20,"table_or_figure":"Appendix H (prose; range starts on page 19)","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Independent inference runs per reported standard deviation","value":"3","unit":"runs","pdf_page":18,"table_or_figure":"Table 11 caption","row":"","column":""},
+        {"label":"Smallest displayed cross-sample standard deviation","value":"0.0","unit":"percentage points","pdf_page":18,"table_or_figure":"Table 11","row":"CycleReviewer-8B","column":"Task — VF1"},
+        {"label":"Largest displayed cross-sample standard deviation","value":"5.1","unit":"percentage points","pdf_page":18,"table_or_figure":"Table 11","row":"Qwen3-8B","column":"Problem — F1"}
+      ],
+      "spans": [
+        {"text":"Values are mean ± std across the n=3 inference samples","pdf_page":18},
+        {"text":"standard deviations are typically small, at 0.5–3.0","pdf_page":19},
+        {"text":"percentage points, confirming that the benchmark’s\nconclusions are robust to sample variation.","pdf_page":20}
+      ],
+      "notes": "The range starts on original PDF page 19 and its unit appears at the top of the neighboring page 20. Table 11 on page 18 confirms that the prose gives a typical range, not extrema."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "The positive-only ICLR pairwise subset, with task omitted from the year-stratified analysis because of sparse coverage.",
+      "I": "Model rankings from the full ICLR subset.",
+      "R": "Model rankings recomputed on the pre-2026 ICLR subset.",
+      "D": "Stability of the rankings after removing the dominant test year.",
+      "T": "Pre-2026 ICLR pairs versus the full ICLR subset, which includes 2026.",
+      "context": "Appendix D.8, year distribution and temporal skew.",
+      "statement": "Spearman correlations between the full and pre-2026 ICLR rankings ranged from 0.87 to 0.98 across input settings and metrics.",
+      "metrics": [
+        {"outcome":"consistency","measure":"Spearman correlation (full vs. pre-2026 ICLR rankings)","value":"0.87–0.98","unit":"none","pdf_page":15,"table_or_figure":"Table 8","row":"Verified-Recall (min); Mismatch (max)","column":"Abstract and intro (min); Full (max)"}
+      ],
+      "numbers": [],
+      "spans": [
+        {"text":"Spearman correlation between the full ICLR\nranking and the pre-2026 ranking.","pdf_page":15},
+        {"text":"shows Spearman correlations of 0.87–0.98 across\ninput settings and metrics.","pdf_page":15}
+      ],
+      "notes": "Full in the comparison label means the complete ICLR subset; Full as a Table 8 column means full-paper input."
+    },
+    {
+      "id": "F18",
+      "found": true,
+      "P": "NovGauge multi-paper grouping instances with ground-truth dimension-specific partitions.",
+      "I": "Claude Opus 4.7 grouping judgments with full-paper input.",
+      "R": "Human-verified groupings and the benchmark's evidence verification cascade.",
+      "D": "Verified recovery of groups sharing the same task, problem, or method.",
+      "T": "Not reported",
+      "context": "Appendix J, ranking drift from pairwise judgment to multi-paper grouping.",
+      "statement": "Claude Opus 4.7 had mean grouping Verified F1 of 2.6% and ranked last among the evaluated frontier models on grouping.",
+      "metrics": [
+        {"outcome":"accuracy","measure":"Grouping mean Verified F1 (Claude Opus 4.7)","value":"2.6","unit":"%","pdf_page":20,"table_or_figure":"Appendix J (prose)","row":"","column":""}
+      ],
+      "numbers": [
+        {"label":"Grouping rank","value":"12","unit":"rank","pdf_page":21,"table_or_figure":"Figure 7","row":"Claude Opus 4.7","column":"Grouping Rank"},
+        {"label":"Grouping Verified F1, task","value":"7.8","unit":"%","pdf_page":8,"table_or_figure":"Table 4","row":"Claude Opus 4.7","column":"Task — VF1"},
+        {"label":"Grouping Verified F1, problem","value":"0.0","unit":"%","pdf_page":8,"table_or_figure":"Table 4","row":"Claude Opus 4.7","column":"Problem — VF1"},
+        {"label":"Grouping Verified F1, method","value":"0.0","unit":"%","pdf_page":8,"table_or_figure":"Table 4","row":"Claude Opus 4.7","column":"Method — VF1"}
+      ],
+      "spans": [
+        {"text":"to last place (VF1 = 2.6%), while two DeepSeek-","pdf_page":20},
+        {"text":"Rank drift between pairwise and grouping tasks for the 12 Frontier models.","pdf_page":21}
+      ],
+      "notes": "Appendix J reports the overall value; the mean of the three Table 4 dimension scores confirms it."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "NovGauge papers deduplicated by title, drawn from ICLR review-grounded pairs and survey co-citations.",
+      "I": "Descriptive classification by contribution type and scientific domain using titles, abstracts, and source descriptions.",
+      "R": "Not reported for the contribution-type and domain classifications.",
+      "D": "Benchmark coverage by contribution type and scientific domain, including cross-type and cross-domain pairs.",
+      "T": "ICLR forums from 2023–2026 and arXiv surveys from 2023–2024.",
+      "context": "Methods §§3.2–3.3 and Appendix G.4, benchmark composition and scope.",
+      "statement": "The benchmark is concentrated in computer science and in papers that contribute a method. The survey source has a lower share of computer science papers than the ICLR source. The paper reports descriptive coverage, not a performance metric for that coverage.",
+      "metrics": [],
+      "numbers": [
+        {"label":"Pairwise paper-pair records","value":"619","unit":"pairs","pdf_page":4,"table_or_figure":"§3.2 (prose)","row":"","column":""},
+        {"label":"Dimension-specific pairwise evaluation instances","value":"875","unit":"instances","pdf_page":4,"table_or_figure":"§3.2 (prose)","row":"","column":""},
+        {"label":"Multi-paper grouping sets","value":"50","unit":"sets","pdf_page":4,"table_or_figure":"Table 2","row":"Survey co-citation sets","column":"Size"},
+        {"label":"Dimension-specific grouping instances","value":"85","unit":"instances","pdf_page":5,"table_or_figure":"§3.3 (prose)","row":"","column":""},
+        {"label":"Deduplicated papers in the coverage analysis","value":"679","unit":"papers","pdf_page":18,"table_or_figure":"Appendix G.4 (prose)","row":"","column":""},
+        {"label":"Method papers","value":"496","unit":"papers","pdf_page":19,"table_or_figure":"Table 13","row":"Method","column":"#"},
+        {"label":"Method papers, overall share","value":"73.0","unit":"%","pdf_page":19,"table_or_figure":"Table 13","row":"Method","column":"All"},
+        {"label":"Computer science papers","value":"588","unit":"papers","pdf_page":19,"table_or_figure":"Table 14","row":"Computer Science","column":"#"},
+        {"label":"Computer science papers, overall share","value":"86.6","unit":"%","pdf_page":19,"table_or_figure":"Table 14","row":"Computer Science","column":"All"},
+        {"label":"Computer science share within ICLR","value":"96.5","unit":"%","pdf_page":19,"table_or_figure":"Table 14","row":"Computer Science","column":"ICLR"},
+        {"label":"Computer science share within the survey source","value":"66.5","unit":"%","pdf_page":19,"table_or_figure":"Table 14","row":"Computer Science","column":"Survey"},
+        {"label":"Pairs spanning different contribution types","value":"19.5","unit":"%","pdf_page":19,"table_or_figure":"Appendix G.4 (prose)","row":"","column":""},
+        {"label":"Pairs spanning different scientific domains","value":"11.0","unit":"%","pdf_page":19,"table_or_figure":"Appendix G.4 (prose)","row":"","column":""}
+      ],
+      "spans": [
+        {"text":"process 42,682 ICLR 2023–2026 OpenReview fo-","pdf_page":4},
+        {"text":"extract similarity groupings from 459 CS arXiv sur-\nveys (2023–2024).","pdf_page":4},
+        {"text":"We classify 679 papers (deduplicated by title) by\ncontribution type and scientific domain using ti-","pdf_page":18},
+        {"text":"Among 619 pairs, 19.5% span different paper\ntypes and 11.0% span different scientific domains.","pdf_page":19}
+      ],
+      "notes": "Not reported: accuracy, consistency, time, or cost for the paper-type and scientific-domain classifications. The figures in Tables 13 and 14 are descriptive corpus statistics."
+    }
+  ]
+}

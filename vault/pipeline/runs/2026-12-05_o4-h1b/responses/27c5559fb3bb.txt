@@ -1,0 +1,30 @@
+```json
+{
+  "id": "E-F25",
+  "numbers": [
+    {
+      "number": "$1.45",
+      "found_in": "span",
+      "where": "Quoted span, screenshot, and numbers_list (GPT-5 API cost, printed page 24)"
+    },
+    {
+      "number": "$0.45",
+      "found_in": "span",
+      "where": "Quoted span, screenshot, and numbers_list (Qwen-2.5 Together AI API cost, printed page 24)"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported dataset name SPIRIT-CONSORT-TM not present in the source material"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "GPT-5 checking trial research reports cost more per report through its application interface than Qwen-2.5 through Together AI (about $1.45 vs. $0.45).",
+  "changes": [
+    {
+      "old": " from SPIRIT-CONSORT-TM",
+      "new": "",
+      "reason": "Remove dataset name not supported by the finding, span, or screenshot"
+    }
+  ],
+  "note": "Removed the unsupported dataset name SPIRIT-CONSORT-TM while keeping the verified per-article API costs ($1.45 vs. $0.45) intact."
+}
+```

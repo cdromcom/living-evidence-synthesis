@@ -1,0 +1,112 @@
+{
+ "items": [
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "caption": "NavGuide risk of bias domains.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/caption_crops/table1.png",
+   "page": 3,
+   "body": "Table 1. NavGuide risk of bias domains. Domain Name Question 1 Selection bias Are the study groups at risk of not representing their source populations in a manner that might introduce selection bias? 2 Blinding Was knowledge of the group assignments inadequately prevented (ie, blinded or masked) during the study, potentially leading to subjective measurement of either exposure or outcome? 3 Exposure assessment Were exposure assessment methods lacking accuracy? 4 Outcome assessment Were outcome assessment methods lacking accuracy? 5 Confounding Was potential confounding inadequately incorporated? 6 Incomplete outcome data Were incomplete outcome data inadequately addressed? 7 Selective outcome reporting Does the study report appear to have selective outcome reporting? 8 Conflict of interest Did the study receive any support from a company, study author, or other entity having a financial interest in any of the exposures studied? 9 Other issues Did the study appear to have other problems that could put it at a risk of bias?",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Overall results for each large language model and humans: exact match.a",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/caption_crops/table2.png",
+   "page": 4,
+   "body": "Table 2. Overall results for each large language model and humans: exact match.a Comparison Number of citations, n Percent concordance (95% CI) Gwet AC2 (95% CI) Cohen κ (95% CI) F1-score (95% CI) GPT-5-mini 1003 64.5 (61.5-67.5) 0.882 (0.863-0.902) 0.199 (0.136-0.262) 0.311 (0.269-0.347) Gemini-3 1007 50.7 (47.7-53.8) 0.891 (0.880-0.903) 0.164 (0.102-0.226) 0.250 (0.212-0.297) Human 1 1007 87.5 (85.4-89.5) 0.975 (0.969-0.981) 0.399 (0.286-0.513) 0.449 (0.394-0.650) Human 2 1006 91.4 (89.6-93.1) 0.984 (0.980-0.989) 0.597 (0.497-0.696) 0.527 (0.475-0.754) Human 1-Human 2 1006 81.2 (78.8-83.6) 0.964 (0.957-0.971) 0.138 (0.044-0.232) 0.322 (0.269-0.457) aN<1007 in cases where assessments of not applicable were removed.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 2,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 2
+   },
+   "votes": 1,
+   "decision": "FLAG"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Overall results for each large language model (LLM) and humans: partial match.a",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/caption_crops/table3.png",
+   "page": 4,
+   "body": "Table 3. Overall results for each large language model (LLM) and humans: partial match.a Comparison Number of citations, n Percent concordance (95% CI) Gwet AC2 (95% CI) Cohen κ (95% CI) F1-score (95% CI) GPT-5-mini 1003 91.9 (90.1-93.5) 0.910 (0.889-0.930) 0.241 (0.133-0.349) 0.614 (0.557-0.669) Gemini-3 1007 95.6 (94.2-96.8) 0.954 (0.939-0.968) 0.269 (0.118-0.419) 0.634 (0.553-0.704) Human 1 1007 97.9 (96.8-98.7) 0.978 (0.969-0.988) 0.478 (0.287-0.668) 0.739 (0.632-0.830) https://bioinform.jmir.org/2026/1/e99716 JMIR Bioinform Biotech 2026 | vol. 7 | e99716 | p. 4 (page number not for citation purposes)",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "Performance by domain and human risk of bias (RoB) assessment: GPT-5-mini. This figure presents a stacked bar graph of the perform- ance of GPT-5-mini vs human consensus. Blue indicates where the large language model (LLM) matched the consensus exactly, yellow indicates where it matched in direction but not in magnitude, and red indicates where it disagreed in direction. The left bar shows overall performance, the next 8 bars show performance for each domain, and the rightmost 3 bars show performance by human consensus. Note that there were no citations with a human consensus rating of high.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/caption_crops/figure1.png",
+   "page": 5,
+   "body": "Figure 1. Performance by domain and human risk of bias (RoB) assessment: GPT-5-mini. This figure presents a stacked bar graph of the perform- ance of GPT-5-mini vs human consensus. Blue indicates where the large language model (LLM) matched the consensus exactly, yellow indicates where it matched in direction but not in magnitude, and red indicates where it disagreed in direction. The left bar shows overall performance, the next 8 bars show performance for each domain, and the rightmost 3 bars show performance by human consensus. Note that there were no citations with a human consensus rating of high.",
+   "method": "images and drawings next to the caption",
+   "decision": "not tested (only one figure)"
+  },
+  {
+   "label": "Table 4",
+   "kind": "table",
+   "num": "4",
+   "caption": "Reproducibility results for each large language model (LLM).a",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/caption_crops/table4.png",
+   "page": 6,
+   "body": "Table 4. Reproducibility results for each large language model (LLM).a Domain GPT-5-mini all agree—exact match, n/N (%) Gemini-3 all agree—exact match, n/N (%) GPT-5-mini all agree— partial match, n/N (%) Gemini-3 all ag —partial match (%) Overall 632/1019 (62) 602/1021 (59) 917/1019 (90) 971/1021 (95) 1 (selection bias) 41/127 (32) 53/127 (42) 90/127 (71) 109/127 (86) 2 (blinding) 110/127 (87) 55/128 (43) 124/127 (98) 128/128 (100) 3 (exposure assessment) 82/128 (64) 74/128 (58) 124/128 (97) 125/128 (98) 4 (outcome assessment) 106/128 (83) 102/128 (80) 109/128 (85) 128/128 (100) 5 (confounding) 67/128 (52) 61/128 (48) 116/128 (91) 119/128 (93) 6 (incomplete outcome data) 60/127 (47) 72/127 (57) 100/127 (79) 112/127 (88) 7 (selective outcome reporting) 56/128 (44) 67/128 (52) 120/128 (94) 128/128 (100) 8 (conflict of interest) 113/126 (90) 122/127 (96) 118/126 (94) 124/127 (98) Any LLM label=human consensus 795/1019 (78) 767/1021 (75) 958/1019 (94) 991/1021 (97) Majority vote=human consensus 652/1019 (64) 552/1021 (54) 907/1019 (89) 981/1021 (96) aPartial match means agreement in direction but not necessarily in magnitude (eg, low and probably low).",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 2,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 2,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 5",
+   "kind": "table",
+   "num": "5",
+   "caption": "Post-AI adjudication agreement.a",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/caption_crops/table5.png",
+   "page": 7,
+   "body": "Table 5. Post-AI adjudication agreement.a Domain Number of disagreements, n/N (%) Post-AI adjudication agreement Agreement in direction Human, n/N (%) GPT-5-mini, n/N (%) Between, n/N (%) Human, n/N (%) GPT-5-mini, n/N (%) Overall 85/1007 (8.4) 40/85 (47.0) 26/85 (30.6) 19/85 (22.4) 47/85 (55.3) 38/85 (44.7) 1 (selection bias) 31/127 (24.4) 11/31 (35.5) 10/31 (32.3) 10/31 (32.3) 15/31 (48.4) 16/31 (51.6) 2 (blinding) 6/126 (4.8) 6/6 (100) 0/6 (0) 0/6 (0) 6/6 (100) 0/6 (0) 3 (exposure assessment) 1/127 (0.8) 0/1 (0) 1/1 (100) 0/1 (0) 0/1 (0) 1/1 (100) 4 (outcome assessment) 2/126 (1.6) 2/2 (100) 0/2 (0) 0/2 (0) 2/2 (100) 0/2 (0) 5 (confounding) 14/128 (10.9) 4/14 (28.6) 5/14 (35.7) 5/14 (35.7) 5/14 (35.7) 9/14 (64.3) 6 (incomplete outcome data) 22/123 (17.9) 13/22 (59.1) 6/22 (27.3) 3/22 (13.6) 14/22 (63.6) 8/22 (36.4) 7 (selective outcome reporting) 5/126 (4.0) 4/5 (80) 1/5 (20) 0/5 (0) 4/5 (80) 1/5 (20) 8 (conflict of interest) 4/126 (3.2) 0/4 (0) 3/4 (75) 1/4 (25) 1/4 (25) 3/4 (75) aAgreement in direction but not in magnitude, such as low and probably low.",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [
+  "figure"
+ ],
+ "summary": {
+  "items": 6,
+  "tested": 5,
+  "matches": 4,
+  "flagged": [
+   "Table 2"
+  ],
+  "no_crop": []
+ }
+}

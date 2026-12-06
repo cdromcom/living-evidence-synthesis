@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F16",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "fail",
+      "unseen": "The training sample size for the TRAIN + GPT3 run.",
+      "reason": "All five accuracies and the 100-paper evaluation sample size match, but the text attributes the 600 training papers to TRAIN, not to the TRAIN + GPT3 run reported in Table 3."
+    }
+  ]
+}

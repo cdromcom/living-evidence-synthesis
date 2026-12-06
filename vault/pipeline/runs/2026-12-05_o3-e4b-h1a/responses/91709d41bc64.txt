@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show that the 44 cases were dev-set claim-evidence pairs where the FEVER + SCIFACT predictor was correct and the SCIFACT-only predictor was wrong.",
+      "reason": "The full highlighted quote matches and states that the SCIFACT-trained model predicted NOINFO in 36 of 44 cases."
+    }
+  ]
+}

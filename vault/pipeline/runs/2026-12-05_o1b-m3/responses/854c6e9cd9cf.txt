@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "A Benchmark Dataset to Distinguish Human-Written and",
+      "quote_end": "Distinguish Human-Written and Machine-Generated Scientific Papers",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "It is indeed increasingly difficult to differentiate genuine research",
+      "quote_end": "of scientific literature and fostering trust among researchers.",
+      "locator": "1. Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "However, these advancements also raise concerns regarding the integrity",
+      "quote_end": "authenticity of academic writing and scientific publications [11,12].",
+      "locator": "1. Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "This work introduces a novel benchmark to address this",
+      "quote_end": "in Figure 1—can be summarized as follows:",
+      "locator": "1. Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Table 1 offers an overview of our dataset, including",
+      "quote_end": "including sources and numbers of samples and tokens.",
+      "locator": "3. Benchmark Dataset, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "Total real (extraction) 16 k 16.6 M",
+      "quote_end": "4 k 3.5 M Total 33 k 28.5 M",
+      "locator": "3. Benchmark Dataset, Table 1",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "We exclude scientific papers published after ChatGPT (after November",
+      "quote_end": "machine-generated papers leaking into our real dataset.",
+      "locator": "3.1. Real Papers Collection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "Each PDF is then fed to the PyMuPDF [55]",
+      "quote_end": "We discard data points where the parsing was unsuccessful.",
+      "locator": "3.1. Real Papers Collection",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 5,
+      "quote_start": "Despite having tested several heuristic rules to identify and",
+      "quote_end": "We discard data points where the parsing was unsuccessful.",
+      "locator": "3.1. Real Papers Collection",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "For classification, we use OpenAI’s gpt-3.5-turbo-0613 model with the",
+      "quote_end": "gpt-3.5-turbo-16k-0613 model as a larger context length is needed.",
+      "locator": "4.2.6. ChatGPT",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "We adapt Galactica-mini (https://huggingface.co/facebook/galactica-125m) (accessed on 24 April",
+      "quote_end": "output layer that predicts probabilities for two labels: fake and real.",
+      "locator": "4.2.3. Galactica",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "fully",
+      "page": 11,
+      "quote_start": "Our LLMFE implementation uses OpenAI’s gpt-3.5-turbo-0613 with the default",
+      "quote_end": "0.0—for deterministic behavior—for the Feature Scoring step.",
+      "locator": "4.2.7. Large Language Model Feature Extractor (LLMFE)",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 9,
+      "quote_start": "This is set up as a binary classification where",
+      "quote_end": "indicating whether the paper is real (0) or fake (1).",
+      "locator": "4.2.2. GPT-3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We take the majority vote from three model instances",
+      "quote_end": "as the final output for each sample.",
+      "locator": "4.2.4. RoBERTa",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "Table 3 presents a summary of the accuracy scores",
+      "quote_end": "achieved by our models on various splits.",
+      "locator": "4.3. Performance",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "We also assess each classifier’s generalization capabilities on out-of-domain",
+      "quote_end": "likely real-world performance of the different classifiers.",
+      "locator": "1. Introduction",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "In this section, we delve into the construction of",
+      "quote_end": "as real, fake, and co-created, respectively.",
+      "locator": "3. Benchmark Dataset",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "We build and evaluate seven classifiers to perform the",
+      "quote_end": "then performs classification with Random Forest.",
+      "locator": "4.2. Classifiers",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "To generate a cohesive document, we prompt ChatGPT",
+      "quote_end": "substituting [TITLE] with the desired title utterance.",
+      "locator": "3.2.4. ChatGPT",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "On our specific task, we observe the best classification",
+      "quote_end": "of the different prompting styles, see Table A3 in the appendix.",
+      "locator": "4.2.6. ChatGPT",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "Institutional Review Board Statement: Not applicable.",
+      "quote_end": "Institutional Review Board Statement: Not applicable.",
+      "locator": "Back Matter, Institutional Review Board Statement",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "Funding: This paper has been supported by the German",
+      "quote_end": "of Education and Research (BMBF, grant 01IS17049).",
+      "locator": "Back Matter, Funding",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "fully",
+      "page": 17,
+      "quote_start": "Conflicts of Interest: The authors declare no conflict",
+      "quote_end": "The authors declare no conflict of interest.",
+      "locator": "Back Matter, Conflicts of Interest",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We release our benchmark dataset, baseline models, and testing",
+      "quote_end": "(https://huggingface.co/datasets/tum-nlp/IDMGSP) (accessed on 31 July 2023).",
+      "locator": "1. Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "We release our benchmark dataset, baseline models, and testing",
+      "quote_end": "(https://huggingface.co/datasets/tum-nlp/IDMGSP) (accessed on 31 July 2023).",
+      "locator": "1. Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "We divide our dataset (displayed in Table 1) into",
+      "quote_end": "utilized for our experiments are detailed in Table 2.",
+      "locator": "4.1. Data Splits and Generalization Tests, Table 2",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "Figure 6 shows the distribution of Flesch–Kincaid Grade Level",
+      "quote_end": "papers from the different generators and real papers.",
+      "locator": "4.4.4. Readability Metrics for Different Generators, Figure 6",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Table 2. Overview of the datasets used to train",
+      "quote_end": "represents the number of papers used per source.",
+      "locator": "4. Detection Experiments, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 12,
+      "quote_start": "(*) ChatGPT-IO and LLMFE accuracies have been evaluated on",
+      "quote_end": "100 scientific papers per test set due to API limits.",
+      "locator": "4.3. Performance, Table 3",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    }
+  ]
+}
+```

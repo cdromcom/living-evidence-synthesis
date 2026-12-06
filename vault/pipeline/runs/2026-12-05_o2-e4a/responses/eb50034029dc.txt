@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The SciFact test set, the top-3 dense document retrieval setting, the GPT-3.5 model label, the F1 column header, and whether the ICL claims came from SciFact are not shown.",
+      "reason": "The complete highlighted row pairs “Few-shot (ICL w/ claims)” with 39.9, matching the reported score without making a comparison."
+    }
+  ]
+}

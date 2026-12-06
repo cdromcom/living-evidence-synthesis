@@ -1,0 +1,30 @@
+```json
+{
+  "id": "E-F24",
+  "numbers": [
+    {
+      "number": "10",
+      "found_in": "numbers_list",
+      "where": "Numbers list (Paraphrased papers tested: 10, p. 11) and finding P"
+    },
+    {
+      "number": "1",
+      "found_in": "span",
+      "where": "Span, screenshot, and Numbers list ('detect 1 case each')"
+    }
+  ],
+  "fidelity_problems": [
+    "Unsupported comparison to Novelty Reviewer, which does not appear in the finding, span, or screenshot"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Paper Reviewer checked 10 paraphrased research reports for copied ideas, detecting 1 case.",
+  "changes": [
+    {
+      "old": "detecting fewer cases than Novelty Reviewer (1 case detected)",
+      "new": "detecting 1 case",
+      "reason": "Remove unsupported comparison to Novelty Reviewer"
+    }
+  ],
+  "note": "Removed the unsupported claim that Paper Reviewer detected fewer cases than Novelty Reviewer, as Novelty Reviewer is not mentioned in the provided material."
+}
+```

@@ -1,0 +1,77 @@
+> [!success] **Summary**
+> Can large language models (LLMs) tell whether medical prediction model studies report what a checklist asks for? How long do these checks take, and what do they cost?
+>
+> The authors compared model checklist scores with human reviewers’ ratings and tested whether retrieved quotes supported items the models correctly marked as reported.
+>
+> The best models scored better than random guessing, but the authors recommend using them to draft assessments rather than to make final decisions.
+>
+> The benchmark used an older checklist and a convenience sample. The models could not read tables, figures, or supplements, and only a small subset of reports had reference quotes.
+
+### ❓ Questions
+- [[Q-Q1]] How much time and money do LLMs need to check research reports against a reporting guideline?
+- [[Q-Q2]] How well do LLMs judge whether research reports cover what a reporting guideline asks for?
+
+### 🔬 Methods
+- **Design.** The authors benchmarked checklist scoring against scores from two human reviewers and checked supporting quotes against human-selected passages (Sections 2.5.1–2.5.3, pp. 3–4).
+- **Tools.**
+  - **Gemini-2.5-pro.** Hosted model accessed through an application programming interface (API) (Section 2.2, p. 3).
+  - **GPT-5.** Hosted model accessed through an API (Section 2.2, p. 3).
+  - **Gemma3.** Model run on a laptop (Sections 2.2 and 2.5.4, pp. 3–4).
+  - **Granite3.3.** Model run on a laptop (Sections 2.2 and 2.5.4, pp. 3–4).
+  - **Llama3.2.** Model run on a laptop (Sections 2.2 and 2.5.4, pp. 3–4).
+  - **TRIPOD.** Transparent Reporting of a multivariable prediction model for Individual Prognosis or Diagnosis. The authors used the original checklist, which has 93 subitems (Section 2.1, p. 2).
+  - **Python and Ollama.** The study used Python to run the evaluation and Ollama to run models locally.
+- **Sample.** Publisher terms for hosted models restricted a convenience sample of 154 previously scored research reports to 70 publicly available reports (Section 2.5.1, p. 3). Separate scoring by study type yielded 89 assessments per model, and 7 reports had reference quotes (Section 2.5.1, p. 3).
+- **Procedure.**
+  1. Split each report into sections that matched the checklist.
+  2. Skip subitems that do not apply to the study type.
+  3. Prompt the model separately for each applicable subitem using the corresponding section and a worked abstract example.
+  4. Ask the model to mark each subitem as reported or not reported and quote the text supporting a reported label.
+  5. Compare model labels with the human ratings and with random guesses based on how often each subitem was reported.
+  6. Compare quotes for correctly identified reported subitems with the reference quotes using automatic text matching.
+  7. Review non-exact quote matches from the highest-scoring model by hand.
+  8. Record processing time and fees for hosted models.
+
+**Table 3, p. 8.** Models in the benchmark and their API costs, selected columns. NA means not applicable because the model ran locally.
+
+| LLM | Total | Mean |
+| --- | --- | --- |
+| Gemini-2.5-pro | 119 | 1.34 |
+| Gemma3 | NA | NA |
+| GPT-5 | 83 | 0.93 |
+| Granite3.3 | NA | NA |
+| Llama3.2 | NA | NA |
+
+### 📊 Findings
+- [[E-F1]] **Highest mean F1 for checklist scoring.** Primary evidence. F1 combines sensitivity, the share of reported items found, and precision, the share of reported labels that were correct (Section 2.5.2, p. 3). Against reviewer ratings, Gemini-2.5-pro had the highest mean TRIPOD F1, 0.74, versus 0.58 for random guessing (Table 1, p. 6). Its mean sensitivity was 0.77 and mean precision was 0.73 on the same task (Table 1, p. 6).
+- [[E-F2]] **Highest precision for identifying reported items.** Primary evidence. Against reviewer ratings, GPT-5 had the highest mean TRIPOD precision, 0.79, versus 0.73 for Gemini-2.5-pro (Table 1, p. 6). Its mean sensitivity was lower, 0.69 versus 0.77, and its mean F1 was 0.73 versus 0.74 (Table 1, p. 6).
+- [[E-F3]] **Best local model for checklist scoring.** Primary evidence. Against reviewer ratings, Gemma3 had the highest mean TRIPOD sensitivity, 0.80, but lower mean precision than GPT-5, 0.64 versus 0.79 (Table 1, p. 6). Its mean F1 was 0.67, above the random baseline of 0.58 (Table 1, p. 6).
+- **Local checklist scoring below random guessing.** Primary evidence, not yet confirmed by a human. Against reviewer ratings, Llama3.2 had a mean TRIPOD F1 of 0.50, below the random baseline of 0.58 (Table 1, p. 6). Its mean sensitivity was 0.46, compared with 0.58 for random guessing (Table 1, p. 6).
+- **Lowest overall F1 for checklist scoring.** Primary evidence, not yet confirmed by a human. Against reviewer ratings, Granite3.3 had a mean TRIPOD F1 of 0.44, below the random baseline of 0.58 (Table 1, p. 6). Its mean sensitivity was 0.35, compared with 0.58 for random guessing (Table 1, p. 6).
+- [[E-F7]] **Human review accepted more supporting quotes.** Primary evidence. For correctly identified TRIPOD subitems, reviewers accepted 80% to 97% of Gemini-2.5-pro quotes, versus 21% to 73% by automatic matching (Section 3.2, p. 4). This comparison covered 9 assessments of 7 reports with reference quotes (Table 2, p. 7).
+- **Hosted models led automatic quote matching.** Primary evidence. On correctly identified TRIPOD subitems, GPT-5 matched reference quotes 31% to 76% of the time and led on 7 of 9 assessments (Table 2, p. 7). The authors did not review its quotes by hand.
+- **Local models matched fewer reference quotes.** Primary evidence. On correctly identified TRIPOD subitems, automatic match rates ranged from 0.06 to 0.32 for Gemma3 and 0.00 to 0.56 for Granite3.3 (Table 2, p. 7). Llama3.2 ranged from 0.00 to 0.46, compared with 0.21 to 0.73 for Gemini-2.5-pro (Table 2, p. 7).
+- [[E-F15]] **Fastest average time per checklist assessment.** Primary evidence. Gemini-2.5-pro averaged 18.8 minutes versus 25.7 for GPT-5 (Table 3, p. 8). Its mean API fee was $1.34 per assessment versus $0.93 for GPT-5 (Table 3, p. 8).
+- [[E-F16]] **Lower API fee among hosted models.** Primary evidence. GPT-5 cost $83 in total versus $119 for Gemini-2.5-pro (Table 3, p. 8). Its checklist assessments took 25.7 minutes on average versus 18.8 for Gemini-2.5-pro (Table 3, p. 8).
+- [[E-F17]] **Fastest checklist assessment on the laptop.** Primary evidence. Llama3.2 averaged 19.9 minutes per assessment versus 29.0 for Granite3.3 (Table 3, p. 8). Neither model incurred API fees.
+- [[E-F18]] **Middle runtime among the local models.** Primary evidence. Granite3.3 averaged 29.0 minutes per assessment versus 34.2 for Gemma3 (Table 3, p. 8). Neither model incurred API fees.
+- [[E-F19]] **Highest average runtime among tested models.** Primary evidence. Gemma3 averaged 34.2 minutes per assessment versus 18.8 for the fastest model, Gemini-2.5-pro (Table 3, p. 8). Gemma3 incurred no API fee.
+- [[E-F6]] **Random baseline ignored the report text.** Secondary evidence. Against reviewer ratings, prevalence-based guessing averaged 0.58 on TRIPOD F1, compared with 0.74 for the best model (Table 1, p. 6). It guessed “reported” at the observed rate for each subitem without reading the reports.
+- **Human reviewers checked quotes against reports.** Secondary evidence. The authors found no fabricated quotes in the Gemini-2.5-pro quotes they reviewed, but a real quote did not always support the label (Section 3.2, p. 4). Automatic matching could reject a shorter quote or a different passage that reviewers accepted.
+- **Missed items limited the quote comparison.** Secondary evidence. Granite3.3 and Llama3.2 often missed reported subitems and returned no quote, leaving fewer quotes to check than for the hosted models (Section 3.2, p. 4). The matching results therefore compare different sets of subitems across models.
+
+### 💡 Claim supported
+- [[C-C1]] Some models matched human TRIPOD ratings better than prevalence-based random guesses. Others scored below that baseline.
+- [[C-C3a]] Each model completed a checklist assessment in well under an hour on average. The study did not measure whether model use saved reviewer time.
+- [[C-C3b]] The hosted models had low direct fees per assessment in this setup. Those fees do not capture the cost of human verification.
+- [[C-C4]] The authors recommend using models to suggest scores and supporting quotes, not to make final decisions. Reviewers should check both the labels and the evidence.
+- [[C-C5]] The authors note that their checklist scores were similar to some published results for trial reporting. This was an indirect comparison, not a test across study designs under the same conditions.
+
+### 🚧 Caveats
+- [[V-V1]] **Convenience sample.** The results may not generalize beyond open-access prediction model research reports from the prior review. "a set of included studies within a previously manually conducted systematic review on medical prediction models" (p. 6)
+- [[V-V2]] **Possible prior exposure.** Some models may have seen the reports during training, although the reviewers’ checklist ratings were not public. "these studies could have been part of the training data for some of the LLMs" (p. 6)
+- [[V-V3]] **Older checklist.** The benchmark used the original TRIPOD checklist because that was the version with reference scores. It does not establish performance on TRIPOD+AI. "we did not use the most recent version of TRIPOD" (p. 6)
+- [[V-V4]] **Few reference quotes.** Reference quotes were available for only 7 reports, and only the best-scoring model had its quotes reviewed by hand (Sections 2.5.1 and 2.5.3, pp. 3–4). "we only had limited reference data for the quotes as these are costly to collect" (p. 6)
+- [[V-V5]] **Incomplete access to reporting details.** Models could miss subitems reported only outside the main text. "tables and figures as well as supplementary files could not be accessed by the LLMs within our setup" (p. 8)
+- [[V-V6]] **No preset standard for acceptable scores.** Beating random guesses does not by itself show that the scores are good enough for independent use. "we did not define thresholds for acceptable performance of the LLM upfront." (p. 8)
+- [[V-V7]] **Prompt not optimized.** The prompt used brief checklist descriptions. The study did not test whether clearer descriptions would improve scores. "Future research could try to further optimize the scoring by rephrasing the TRIPOD checklist" (p. 8)

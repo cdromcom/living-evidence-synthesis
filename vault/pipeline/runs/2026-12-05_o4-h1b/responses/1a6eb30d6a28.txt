@@ -1,0 +1,508 @@
+{
+  "nodes": [
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "link_reasons": {
+        "E-F4": "Expert agreement provides context for evaluating article-level predictions against human labels.",
+        "E-F5": "Expert agreement provides context for evaluating article-level predictions against human labels.",
+        "E-F6": "Expert agreement provides context for evaluating article-level predictions against human labels."
+      },
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6"],
+      "statement": "Human experts who supplied article-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central agreed more at each annotation stage (Krippendorff's alpha with binary distance: 0.682, 0.756, 0.773).",
+      "quote": "Article-level Krippendorff’s α (binary distance) 0.682 0.756 0.773",
+      "page": "9"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "link_reasons": {
+        "E-F1": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model.",
+        "E-F2": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model.",
+        "E-F3": "Expert agreement shows how consistently humans assigned the sentence labels used to score the model."
+      },
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3"],
+      "statement": "Human experts who supplied sentence-level SPIRIT and CONSORT reference labels for 60 trial publications from PubMed Central agreed more at each annotation stage (Krippendorff's alpha with MASI distance: 0.566, 0.619, 0.662).",
+      "quote": "Sentence-level Krippendorff’s α (MASI distance) 0.566 0.619 0.662",
+      "page": "9"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "link_reasons": {
+        "E-F7": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+        "E-F8": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+        "E-F9": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores.",
+        "E-F10": "Human span agreement shows how much the choice of exact or overlapping matches matters for extraction scores."
+      },
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F8", "E-F9", "E-F10"],
+      "statement": "Experts who supplied reference spans in 60 PubMed Central trial publications agreed more at each stage and more on overlapping than exact matches (F1 scores, exact vs. overlap: 0.300 vs. 0.500; 0.548 vs. 0.741; 0.599 vs. 0.760).",
+      "quote": "Term-level F1 score (exact/approximate) 0.300/0.500 0.548/0.741 0.599/0.760",
+      "page": "9"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "link_reasons": {
+        "E-F1": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+        "E-F2": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+        "E-F3": "Rare and similar labels explain where the sentence classifier struggled against expert labels.",
+        "E-F4": "Article-level predictions used the sentence classifier that struggled with rare and similar labels.",
+        "E-F5": "Article-level predictions used the sentence classifier that struggled with rare and similar labels.",
+        "E-F6": "Article-level predictions used the sentence classifier that struggled with rare and similar labels."
+      },
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6"],
+      "statement": "PubMedBERT, tested against expert sentence labels in the PubMed Central trial corpus, struggled with rare items such as post-trial care and often confused participant eligibility with center or interventionist eligibility.",
+      "quote": "Analyzing the model predictions, we observe that the model does not perform well on infrequently reported items (e.g., 30_Post_trial_care), consistent with our prior work14,34, and often confuses labels that are similar (e.g., 10a_Participants_inclusion and 10b_Center_interventionist_inclusion).",
+      "page": "10"
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "link_reasons": {
+        "E-F7": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+        "E-F8": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+        "E-F9": "The item-level analysis shows which kinds of spans the overall extraction scores can hide.",
+        "E-F10": "The item-level analysis shows which kinds of spans the overall extraction scores can hide."
+      },
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F8", "E-F9", "E-F10"],
+      "statement": "Baseline and enhanced PURE, tested against expert spans in PubMed Central trial reports, did well on standard terms such as registry numbers but scored lower on some long or easily confused terms, with large exact vs. overlap gaps for long spans.",
+      "quote": "Items such as 1a_Title_Randomized, 1g_Title_Acronym, 3a_Registry_Number, and 17c_Masking_Type perform well in both strict and lenient evaluations due to their more standardized mentions, which share similar linguistic and contextual patterns.",
+      "page": "12"
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "link_reasons": {
+        "E-F7": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+        "E-F8": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+        "E-F9": "The exclusions and length cap show which expert annotations the extraction score could represent.",
+        "E-F10": "The exclusions and length cap show which expert annotations the extraction score could represent."
+      },
+      "answers_QUE": [],
+      "supports_EVD": ["E-F7", "E-F8", "E-F9", "E-F10"],
+      "statement": "In the PubMed Central trial corpus, PURE training and testing left out disjoint expert spans, and the candidate length cap covered most term annotations (128 disjoint annotations, 3%; about 95% covered by a 10-token cap).",
+      "quote": "We fixed maximum span length L to 10 tokens, as this covered about 95% of the term annotations.",
+      "page": "11"
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "tertiary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "The authors excluded PubMed Central trial records without a ClinicalTrials.gov identifier, sampled 500 articles per year, and screened until they found 100 eligible parallel-group trial protocol and main results pairs.",
+      "quote": "We then randomly selected 500 articles from each year, yielding 6000 citations.",
+      "page": "3"
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "tertiary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Experts labeled checklist items as present or absent in 200 PubMed Central trial publications and found a smaller share of the SPIRIT items in protocols than of the CONSORT items in results reports (61.8% vs. 75.6% of items assessed).",
+      "quote": "On average, 61.8% of SPIRIT items considered were present in the protocol papers, while 75.6% of CONSORT items considered were reported in the results papers.",
+      "page": "8"
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "In the PubMed Central trial corpus, reports included items such as eligibility and registry numbers far more often than consent provisions, code sharing, or consent materials (more than 97% vs. fewer than 4% of relevant reports).",
+      "quote": "The least frequently reported items were related to consent provisions (26b_Consent_Provisions), code sharing (31e_Sharing_Code), and consent materials (32_Informed_Consent_Materials) reported in fewer than 4% of relevant articles.",
+      "page": "8"
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "tertiary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Experts assigned SPIRIT and CONSORT labels to more than half the sentences in the PubMed Central trial corpus (26,613 of 52,294 sentences; 58.5% after excluding section headers; 30,960 annotations).",
+      "quote": "26,613 sentences (58.5%, excluding section headers) were annotated with checklist items. Each annotated sentence was annotated with an average of 1.16 items.",
+      "page": "8"
+    },
+    {
+      "id": "E-F21",
+      "type": "EVD",
+      "source_id": "F21",
+      "tier": "tertiary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Experts marked 4,231 term spans across 22 checklist items in the PubMed Central trial corpus, finding registry numbers in more than 90% of reports but trial framework and center terms in fewer than 10% of titles.",
+      "quote": "Annotations 4,231 21.16 (7.37) 20.50 (10.00)",
+      "page": "7"
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can experts annotate clinical trial reports for reporting checklist items?",
+      "original_wording": "In this study, we report a corpus of 200 RCT publications, named SPIRIT-CONSORT-TM, annotated for transparency."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How accurately can language models tell which reporting checklist items a research report includes?",
+      "original_wording": "We also trained natural language processing (NLP) models that automatically identify these items in publications."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How much detail can expert annotations capture about what clinical trial reports include?",
+      "original_wording": "In this work, we aim to address some of these limitations by expert annotation of a larger corpus that not only focuses on results publications but also protocols of clinical trials and includes a larger and more granular set of checklist items than considered before."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How accurately can language models identify reporting checklist items at different levels of detail?",
+      "original_wording": "We trained and validated strong baseline models based on state-of-the-art neural network architectures for article, sentence, and term level recognition of RCT characteristics."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "link_reasons": {
+        "Q-Q1": "The claim describes what experts can capture when they annotate trial reporting.",
+        "Q-Q3": "The claim answers how finely experts can annotate checklist items in trial publications.",
+        "E-F18": "The article labels show that experts can document checklist item presence across paired trial publications.",
+        "E-F20": "The sentence annotations show that experts can locate checklist items within trial publications.",
+        "E-F21": "The term annotations show that experts can mark the specific words that express checklist items."
+      },
+      "answers_QUE": ["Q-Q1", "Q-Q3"],
+      "statement": "Expert annotations can capture trial reporting checklist items at several levels of detail.",
+      "quote": "We curated an expert-annotated corpus of 200 publications (100 trials) and more than 26K sentences with 83 checklist items related to SPIRIT and CONSORT reporting guidelines, making SPIRIT-CONSORT-TM the largest and most fine-grained publicly available corpus of its kind.",
+      "supports": ["E-F18", "E-F20", "E-F21"]
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "link_reasons": {
+        "Q-Q2": "The claim summarizes how well baseline models detect whether reports include checklist items.",
+        "Q-Q4": "The claim summarizes benchmark performance across levels of detail.",
+        "E-F1": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+        "E-F2": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+        "E-F3": "The sentence recognition result contributes to the overall assessment of checklist item detection.",
+        "E-F4": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+        "E-F5": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+        "E-F6": "The article recognition result shows how well the baseline detects checklist items in whole reports.",
+        "E-F7": "The term extraction result shows how well the baseline finds specific mentions of checklist items.",
+        "E-F8": "The term extraction result shows how well the baseline finds specific mentions of checklist items.",
+        "E-F9": "The term extraction result shows how well a tested model finds specific mentions of checklist items.",
+        "E-F10": "The term extraction result shows how well a tested model finds specific mentions of checklist items."
+      },
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "statement": "Baseline language models identify trial reporting checklist items reasonably well, but still make errors.",
+      "quote": "Our baseline models show reasonable performance, although there is room for improvement.",
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10"]
+    },
+    {
+      "id": "C-C3a",
+      "type": "CLM",
+      "source_id": "C3",
+      "link_reasons": {
+        "Q-Q2": "The claim interprets accuracy for detecting checklist item presence in whole reports.",
+        "Q-Q4": "The claim characterizes performance at the whole-report level.",
+        "E-F4": "The article-level benchmark result informs whether checklist detection may be useful in practice.",
+        "E-F5": "The article-level benchmark result informs whether checklist detection may be useful in practice.",
+        "E-F6": "The article-level benchmark result informs whether checklist detection may be useful in practice."
+      },
+      "answers_QUE": ["Q-Q2", "Q-Q4"],
+      "statement": "Language models may be useful for detecting reporting checklist items in whole trial publications.",
+      "quote": "While the performance, especially at the article level, seems reasonable for practical use",
+      "supports": ["E-F4", "E-F5", "E-F6"]
+    },
+    {
+      "id": "C-C3b",
+      "type": "CLM",
+      "source_id": "C3",
+      "link_reasons": {
+        "Q-Q4": "The claim identifies sentence-level recognition as an area that still needs improvement.",
+        "E-F1": "The sentence-level result shows how well the model locates checklist items against expert labels.",
+        "E-F2": "The sentence-level result shows how well the model locates checklist items against expert labels.",
+        "E-F3": "The sentence-level result shows how well the model locates checklist items against expert labels."
+      },
+      "answers_QUE": ["Q-Q4"],
+      "statement": "Language models still need improvement in finding the sentences that report trial checklist items.",
+      "quote": "there is room for improving the model for the sentence-level predictions.",
+      "supports": ["E-F1", "E-F2", "E-F3"]
+    },
+    {
+      "id": "C-C4a",
+      "type": "CLM",
+      "source_id": "C4",
+      "link_reasons": {
+        "Q-Q4": "The claim identifies exact text boundaries as a difficulty in term-level checklist recognition.",
+        "E-F7": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+        "E-F8": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+        "E-F9": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+        "E-F10": "The comparison of exact and overlapping matches shows the effect of boundary errors.",
+        "E-F15": "Longer terms showed larger gaps between exact and overlapping matches."
+      },
+      "answers_QUE": ["Q-Q4"],
+      "statement": "Term extraction models struggle to find the exact boundaries of text that reports checklist items.",
+      "quote": "",
+      "supports": ["E-F7", "E-F8", "E-F9", "E-F10", "E-F15"]
+    },
+    {
+      "id": "C-C4b",
+      "type": "CLM",
+      "source_id": "C4",
+      "link_reasons": {
+        "Q-Q4": "The claim identifies document context as a way to improve term-level recognition.",
+        "E-F7": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+        "E-F8": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+        "E-F9": "The extraction benchmark provides a comparison for testing the benefit of section context.",
+        "E-F10": "The extraction benchmark provides a comparison for testing the benefit of section context."
+      },
+      "answers_QUE": ["Q-Q4"],
+      "statement": "Section headings and sentence positions help models extract checklist terms from trial publications.",
+      "quote": "",
+      "supports": ["E-F7", "E-F8", "E-F9", "E-F10"]
+    },
+    {
+      "id": "C-C4c",
+      "type": "CLM",
+      "source_id": "C4",
+      "link_reasons": {
+        "Q-Q4": "The claim describes a possible way to improve term-level checklist recognition.",
+        "E-F7": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+        "E-F8": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+        "E-F9": "Evaluation on all or only positive sentences informs whether screening sentences first might help.",
+        "E-F10": "Evaluation on all or only positive sentences informs whether screening sentences first might help."
+      },
+      "answers_QUE": ["Q-Q4"],
+      "statement": "Screening sentences for checklist items before extracting terms may improve term extraction.",
+      "quote": "Precision increases significantly in positive sentence only evaluation compared to all sentences evaluation, indicating that sentence-level classification before applying the term extraction model would improve performance.",
+      "supports": ["E-F7", "E-F8", "E-F9", "E-F10"]
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "PubMed Central trial publications may not represent all randomized trial publications.",
+      "quote": "All included publications were available in PubMed Central, which may not be representative of all RCT publications, although we aimed to include RCT publications on a broad range of topics.",
+      "link_reasons": {
+        "E-F1": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F2": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F3": "The sentence benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F4": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F5": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F6": "The article benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F7": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F8": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F9": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F10": "The term extraction benchmark may not generalize to trial publications outside PubMed Central.",
+        "E-F18": "The article-level reporting rates may not represent trial publications outside PubMed Central.",
+        "E-F19": "The most and least common checklist items may differ outside PubMed Central.",
+        "E-F20": "The pattern of sentence annotations may not represent trial publications outside PubMed Central.",
+        "E-F21": "The pattern of term annotations may not represent trial publications outside PubMed Central."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F18", "E-F19", "E-F20", "E-F21"]
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.",
+      "quote": "Some checklist items are reported infrequently and thus not well-represented in the corpus; NLP models can be expected to underperform on such labels.",
+      "link_reasons": {
+        "E-F1": "The sentence-level score may hide weak performance on labels with few examples.",
+        "E-F2": "The sentence-level score may hide weak performance on labels with few examples.",
+        "E-F3": "The sentence-level score may hide weak performance on labels with few examples.",
+        "E-F4": "The article-level score may hide weak performance on labels with few examples.",
+        "E-F5": "The article-level score may hide weak performance on labels with few examples.",
+        "E-F6": "The article-level score may hide weak performance on labels with few examples.",
+        "E-F14": "The shortage of examples helps explain why the classifier struggled with rarely reported items."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F14"]
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.",
+      "quote": "While the corpus is appropriate for identifying text related to SPIRIT or CONSORT items, we did not annotate whether each item was reported as recommended in the guidelines.",
+      "link_reasons": {
+        "E-F1": "Finding a relevant sentence does not show that it reports the item adequately.",
+        "E-F2": "Finding a relevant sentence does not show that it reports the item adequately.",
+        "E-F3": "Finding a relevant sentence does not show that it reports the item adequately.",
+        "E-F4": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+        "E-F5": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+        "E-F6": "Detecting an item in a report does not establish that it meets the guideline recommendation.",
+        "E-F7": "Extracting a text span does not establish that the checklist item was reported adequately.",
+        "E-F8": "Extracting a text span does not establish that the checklist item was reported adequately.",
+        "E-F9": "Extracting a text span does not establish that the checklist item was reported adequately.",
+        "E-F10": "Extracting a text span does not establish that the checklist item was reported adequately."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10"]
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.",
+      "quote": "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly; future work might consider other types of trials for which SPIRIT and CONSORT extensions are available.",
+      "link_reasons": {
+        "E-F1": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F2": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F3": "The sentence benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F4": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F5": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F6": "The article benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F7": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F8": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F9": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F10": "The term benchmark does not establish performance on trial designs that need guideline extensions.",
+        "E-F18": "The reporting rates describe parallel-group effectiveness trials, not trial designs outside that scope."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F18"]
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The authors tested the models only on their own curated test set, without external validation.",
+      "quote": "Finally, the NLP models were only evaluated on our curated test set, and further external validation is needed to assess their generalizability.",
+      "link_reasons": {
+        "E-F1": "The sentence-level result has not been checked on an external test set.",
+        "E-F2": "The sentence-level result has not been checked on an external test set.",
+        "E-F3": "The sentence-level result has not been checked on an external test set.",
+        "E-F4": "The article-level result has not been checked on an external test set.",
+        "E-F5": "The article-level result has not been checked on an external test set.",
+        "E-F6": "The article-level result has not been checked on an external test set.",
+        "E-F7": "The term extraction result has not been checked on an external test set.",
+        "E-F8": "The term extraction result has not been checked on an external test set.",
+        "E-F9": "The term extraction result has not been checked on an external test set.",
+        "E-F10": "The term extraction result has not been checked on an external test set."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10"]
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The term extraction benchmark excluded annotations whose words did not form a continuous span.",
+      "quote": "We excluded term mentions with disjoint spans from training and evaluation, as they are incompatible with a span prediction formulation for NER.",
+      "link_reasons": {
+        "E-F7": "The term extraction score does not show how well the model handles spans split across the text.",
+        "E-F8": "The term extraction score does not show how well the model handles spans split across the text.",
+        "E-F9": "The term extraction score does not show how well the model handles spans split across the text.",
+        "E-F10": "The term extraction score does not show how well the model handles spans split across the text.",
+        "E-F16": "The disjoint spans counted in the corpus were outside the scope of model training and evaluation."
+      },
+      "applies_to": ["E-F7", "E-F8", "E-F9", "E-F10", "E-F16"]
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "After the initial double annotation, only one expert labeled each remaining protocol and results pair.",
+      "quote": "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator.",
+      "link_reasons": {
+        "E-F1": "Some reference sentence labels came from a single expert without a duplicate check.",
+        "E-F2": "Some reference sentence labels came from a single expert without a duplicate check.",
+        "E-F3": "Some reference sentence labels came from a single expert without a duplicate check.",
+        "E-F4": "Some reference article labels came from a single expert without a duplicate check.",
+        "E-F5": "Some reference article labels came from a single expert without a duplicate check.",
+        "E-F6": "Some reference article labels came from a single expert without a duplicate check.",
+        "E-F7": "Some reference term spans came from a single expert without a duplicate check.",
+        "E-F8": "Some reference term spans came from a single expert without a duplicate check.",
+        "E-F9": "Some reference term spans came from a single expert without a duplicate check.",
+        "E-F10": "Some reference term spans came from a single expert without a duplicate check.",
+        "E-F18": "The article-level totals include labels that a second expert did not check.",
+        "E-F19": "The reported item frequencies include labels that a second expert did not check.",
+        "E-F20": "The sentence-level totals include labels that a second expert did not check.",
+        "E-F21": "The term-level totals include spans that a second expert did not check."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F18", "E-F19", "E-F20", "E-F21"]
+    },
+    {
+      "id": "V-V8",
+      "type": "CVT",
+      "source_id": "V8",
+      "limitation": "The annotations omitted some broad, subjective, or rarely reported guideline items.",
+      "quote": "SPIRIT: 2b (Information from the World Health Organization Trial Registration Data Set) and 3 (Protocol version) are almost never reported in published protocols. 6a and 6b (Background and rationale) are broad and subjective, so we did not believe they could be assessed reliably.",
+      "link_reasons": {
+        "E-F1": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+        "E-F2": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+        "E-F3": "The sentence benchmark covers selected checklist items rather than the full guidelines.",
+        "E-F4": "The article benchmark covers selected checklist items rather than the full guidelines.",
+        "E-F5": "The article benchmark covers selected checklist items rather than the full guidelines.",
+        "E-F6": "The article benchmark covers selected checklist items rather than the full guidelines.",
+        "E-F18": "The reporting rates refer to items the authors annotated, not to the full guidelines."
+      },
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F18"]
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C1",
+      "link": "E-F11",
+      "reason": "Article-level agreement measures consistency, not the level of detail captured."
+    },
+    {
+      "node": "C-C1",
+      "link": "E-F12",
+      "reason": "Sentence-level agreement measures consistency, not the level of detail captured."
+    },
+    {
+      "node": "C-C1",
+      "link": "E-F13",
+      "reason": "Term-level agreement measures consistency, not the level of detail captured."
+    },
+    {
+      "node": "C-C3b",
+      "link": "Q-Q2",
+      "reason": "Locating a sentence is not the same task as judging whether a whole report includes an item."
+    },
+    {
+      "node": "C-C4a",
+      "link": "Q-Q2",
+      "reason": "Exact span boundaries are not needed to tell whether a report includes an item."
+    },
+    {
+      "node": "C-C4b",
+      "link": "Q-Q2",
+      "reason": "The benefit of section context was reported for term extraction, not for report-level detection."
+    },
+    {
+      "node": "C-C4c",
+      "link": "Q-Q2",
+      "reason": "The proposed screening step targets term extraction rather than report-level detection."
+    }
+  ]
+}

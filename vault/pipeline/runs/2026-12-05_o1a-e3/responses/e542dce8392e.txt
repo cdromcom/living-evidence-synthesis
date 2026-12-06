@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 14,
+      "quote_start": "We used the same error types as the original study",
+      "quote_end": "the modified manuscripts or model scores with human assessors.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 14,
+      "quote_start": "The 55 further trials were prepared and checked by",
+      "quote_end": "and reviewed once by 12 of the 15 models.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 14,
+      "quote_start": "We assessed predefined methodological errors in reports of randomized",
+      "quote_end": "other study designs or broader aspects of peer review.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 16,
+      "quote_start": "Full methods are provided in the Supplementary Methods.",
+      "quote_end": "Full methods are provided in the Supplementary Methods.",
+      "locator": "Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "some-concerns",
+      "page": 16,
+      "quote_start": "The control and error-seeded versions of the three 2026",
+      "quote_end": "available from the corresponding author on request.",
+      "locator": "Data availability",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "The human comparison used historical reviews, and we did",
+      "quote_end": "human reviewers to assess the 2026 manuscripts.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "The human comparison used historical reviews, and we did",
+      "quote_end": "human reviewers to assess the 2026 manuscripts.",
+      "locator": "Discussion",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 12,
+      "quote_start": "The models were used as released, without any training",
+      "quote_end": "without any training or examples for the task.",
+      "locator": "Results, Model review time and estimated cost",
+      "confidence": "low"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "To assess whether the results depended on the choice",
+      "quote_end": "(93.5% identical item scores; Supplementary Fig. 1d).",
+      "locator": "Results, Study design and validation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "addressed",
+      "page": 7,
+      "quote_start": "Across the 58 trials, mean major-error scores ranged from",
+      "quote_end": "the same error types (Fig. 2a, Supplementary Table 2).",
+      "locator": "Results, LLMs identify inserted errors in clinical trial manuscripts published in 2026",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Scoring was highly consistent between judges, with 94.4% agreement",
+      "quote_end": "trials (Cohen's κ 0.93 and 0.94 to 0.97).",
+      "locator": "Results, Study design and validation",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "none",
+      "confidence": "medium"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 7,
+      "quote_start": "We then repeated the test with 12 models on",
+      "quote_end": "after the training cutoffs reported for these models.",
+      "locator": "Results, LLMs identify inserted errors in clinical trial manuscripts published in 2026",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 7,
+      "quote_start": "These comprised 26 trials from leading clinical journals and",
+      "quote_end": "published in this period were included (Supplementary Table 3).",
+      "locator": "Results, LLMs identify inserted errors in clinical trial manuscripts published in 2026",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "Sonnet found 4.29 more of the 14 errors than",
+      "quote_end": "1.96 more than Sonnet (both P = 0.0001).",
+      "locator": "Results, LLMs identify most of the inserted errors that human reviewers missed",
+      "confidence": "high"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "addressed",
+      "page": 4,
+      "quote_start": "However, we did not detect statistically significant differences among",
+      "quote_end": "Opus 5 versus Fable: 0.23, P = 0.42).",
+      "locator": "Results, LLMs identify most of the inserted errors that human reviewers missed",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Opus 5.5 achieved the highest major-error detection score (99%),",
+      "quote_end": "alternatives with scores of 94% and 86%, respectively.",
+      "locator": "Abstract",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 1,
+      "quote_start": "We tested whether 15 large language models (LLMs), including",
+      "quote_end": "four open-weight models, detect the same errors.",
+      "locator": "Abstract",
+      "confidence": "high"
+    }
+  ]
+}
+```

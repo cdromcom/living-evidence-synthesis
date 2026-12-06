@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F7",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The total of 8 models and the GPT-5 table row, including its 6.5% Basic missed rate.",
+      "reason": "The quoted spans match and the visible rows show higher false-positive rates than missed rates, but the GPT-5 row is outside the crop, so the 6.5% lower endpoint of the missed-rate range cannot be verified."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F10",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The sample of 250 oncology RCTs, the title-and-full-abstract input condition, the 95% confidence level, and the confusion-matrix counts and percentages.",
+      "reason": "Both quoted spans are fully visible, and the GPT-3.5 Turbo row shows all four reported point estimates and interval bounds in the stated order."
+    }
+  ]
+}

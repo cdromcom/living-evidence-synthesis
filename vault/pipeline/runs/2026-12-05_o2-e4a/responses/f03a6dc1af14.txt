@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports, with Claude 3.5 matching human annotations better (best F1 score: 0.59 vs. 0.48).",
+      "quote": "Claude 3.5 0.59 0.62 0.60 0.42 0.33 0.66",
+      "page": 7
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports (best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50).",
+      "quote": "GPT-4-Turbo 0.56 0.66 0.57 0.47 0.34 0.69",
+      "page": 7
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports (most F1 scores below 0.7).",
+      "quote": "Comparing the precision-recall tradeoff trends between open- and closed-source models, we see that closed-source models balance precision and recall better.",
+      "page": 5
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports (One-by-One maxima: 2230 and 2228 sentences; human median: 82 sentences).",
+      "quote": "Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low.",
+      "page": 25
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs from AI and machine learning research reports with One-by-One than with Single-Pass, but Claude 3.5 retrieved fewer with Three-Pass (659 vs. 145; 639 vs. 250; 174 vs. 250).",
+      "quote": "Claude and LLaMA produce the highest counts (639 and 659 pairs, respectively), with substantial gaps (Claude: 119.4, LLaMA: 95.1) and high SD (Claude: 183.5, LLaMA: 185.0).",
+      "page": 7
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass but held steady with One-by-One (about 0.60 vs. 0.40 for Single-Pass; 0.76 vs. 0.78 for One-by-One).",
+      "quote": "Example: LLaMA’s recall plunges from about 0.60 in small papers to roughly 0.40 in ≥20 k-token papers under Single-Pass.",
+      "page": 21
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Claude 3.5 extracted a smaller share of methodological claims than human annotators did from AI and machine learning research reports (18.6-20.9% vs. 42.1%).",
+      "quote": "Human 42.1 (1) 24.2 (2) 23.6 (3) 7.5 (4) 2.5 (5)",
+      "page": 8
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {},
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "Models from Claude 3.5 to Ministral-8B extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%).",
+      "quote": "Claude 3-Pass 26.8 (2) 13.0 (4) 35.4 (1) 23.6 (3) 1.2 (5)",
+      "page": 23
+    }
+  ],
+  "dropped_links": [
+    {"node": "E-F1", "link": "Q-Q1", "reason": "The extraction references Q1 but does not supply its wording."},
+    {"node": "E-F1", "link": "Q-Q2", "reason": "The extraction references Q2 but does not supply its wording."},
+    {"node": "E-F1", "link": "Q-Q3", "reason": "The extraction references Q3 but does not supply its wording."},
+    {"node": "E-F2", "link": "Q-Q1", "reason": "The extraction references Q1 but does not supply its wording."},
+    {"node": "E-F2", "link": "Q-Q2", "reason": "The extraction references Q2 but does not supply its wording."},
+    {"node": "E-F2", "link": "Q-Q3", "reason": "The extraction references Q3 but does not supply its wording."},
+    {"node": "E-F2", "link": "Q-Q4", "reason": "The extraction references Q4 but does not supply its wording."},
+    {"node": "E-F3", "link": "Q-Q1", "reason": "The extraction references Q1 but does not supply its wording."},
+    {"node": "E-F3", "link": "Q-Q2", "reason": "The extraction references Q2 but does not supply its wording."},
+    {"node": "E-F4", "link": "Q-Q1", "reason": "The extraction references Q1 but does not supply its wording."},
+    {"node": "E-F4", "link": "Q-Q4", "reason": "The extraction references Q4 but does not supply its wording."},
+    {"node": "E-F5", "link": "Q-Q1", "reason": "The extraction references Q1 but does not supply its wording."},
+    {"node": "E-F5", "link": "Q-Q4", "reason": "The extraction references Q4 but does not supply its wording."},
+    {"node": "E-F6", "link": "Q-Q2", "reason": "The extraction references Q2 but does not supply its wording."},
+    {"node": "E-F6", "link": "Q-Q4", "reason": "The extraction references Q4 but does not supply its wording."},
+    {"node": "E-F7", "link": "Q-Q2", "reason": "The extraction references Q2 but does not supply its wording."},
+    {"node": "E-F7", "link": "Q-Q3", "reason": "The extraction references Q3 but does not supply its wording."},
+    {"node": "E-F8", "link": "Q-Q2", "reason": "The extraction references Q2 but does not supply its wording."},
+    {"node": "E-F8", "link": "Q-Q3", "reason": "The extraction references Q3 but does not supply its wording."}
+  ]
+}

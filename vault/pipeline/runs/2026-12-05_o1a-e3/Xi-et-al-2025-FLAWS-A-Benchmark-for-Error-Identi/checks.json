@@ -1,0 +1,815 @@
+[
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "Across all 713 FLAWS paper-error pairs, GPT 5 achieves the highest raw error identification accuracy at k=10 (0.391), followed by DeepSeek Reasoner v3.1 (0.352), Grok 4 (0.234), Claude Sonnet 4.5 (0.215), and Gemini 2.5 Pro (0.198), with no model exceeding 50% and k=1 accuracies ranging from 0.052 to 0.090.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9848620292509489,
+    "fidelity": 0.861757627736847,
+    "numbers_in_source": 0.949905236885842,
+    "table_cell_matches": 0.8867429075749694,
+    "_tokens": 1328
+   },
+   "liquid": {
+    "relevancy": 0.9069765896220852,
+    "fidelity": 0.8978195100129135,
+    "numbers_in_source": 0.9323938775841122,
+    "table_cell_matches": 0.8934988298516644,
+    "_tokens": 1169
+   },
+   "baseten": {
+    "relevancy": 0.9820137900379085,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8519528019683106,
+    "_tokens": 1500
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.9,
+    "numbers_in_source": 0.935,
+    "table_cell_matches": 0.877
+   },
+   "score": 0.877,
+   "spread": 0.078
+  },
+  "why_vision": [
+   "flagged: multi_page,span_not_found"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": false,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The third quoted span about the 50% ceiling, the total of 713 pairs, the other models’ scores and ranking, and the full k=1 accuracy range.",
+   "reason": "The visible highlights match the first two quoted spans and confirm GPT 5 leads at k=10 with 0.391 accuracy, but the third quoted span is not in the crop."
+  },
+  "dispute": false,
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "Using a logistic regression model excluding same-model insertion-identification pairs and aggregating coefficients over k=1 to 10 via 1000 bootstrap resamples, GPT 5 ranks 1st (β_j=2.10, 95% CI [1.93, 2.29]), followed by DeepSeek Reasoner v3.1 (1.90, [1.71, 2.08]), Grok 4 (1.68, [1.48, 1.86]), Claude Sonnet 4.5 (1.47, [1.26, 1.65]), and Gemini 2.5 Pro (1.41, [1.01, 1.84]).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9863392780805931,
+    "fidelity": 0.9898017812921038,
+    "numbers_in_source": 0.9969847050874068,
+    "table_cell_matches": 0.967381318264391,
+    "_tokens": 1690
+   },
+   "liquid": {
+    "relevancy": 0.8345689514582286,
+    "fidelity": 0.9604745827187782,
+    "numbers_in_source": 0.9830011202050623,
+    "table_cell_matches": 0.9728204400218757,
+    "_tokens": 1551
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1866
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.929,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.968,
+    "table_cell_matches": 0.94
+   },
+   "score": 0.929,
+   "spread": 0.152
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The logistic regression specification, exclusion of same-model insertion-identification pairs, aggregation over k = 1 to 10, and use of 1,000 bootstrap resamples are not shown.",
+   "reason": "All five quoted rows are visible, and their coefficients, confidence interval bounds, and ranks match the reported descending order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On the 448 Gemini 2.5 Pro-inserted errors at k=10, GPT 5 achieves the highest accuracy (0.440) followed by DeepSeek Reasoner v3.1 (0.393), Grok 4 (0.259), Claude Sonnet 4.5 (0.250), and Gemini 2.5 Pro (0.234); on the 265 GPT 5-inserted errors at k=10, DeepSeek Reasoner v3.1 leads non-insertion models (0.283) behind GPT 5 (0.309), followed by Grok 4 (0.192), Claude Sonnet 4.5 (0.155), and Gemini 2.5 Pro (0.136).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9820633886979103,
+    "fidelity": 0.7268756894371837,
+    "numbers_in_source": 0.9495057458580494,
+    "table_cell_matches": 0.7000041653818747,
+    "_tokens": 1683
+   },
+   "liquid": {
+    "relevancy": 0.8945938446106848,
+    "fidelity": 0.9331189408404075,
+    "numbers_in_source": 0.9807405387624178,
+    "table_cell_matches": 0.9019841007287431,
+    "_tokens": 1524
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1836
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.867,
+    "numbers_in_source": 0.959,
+    "table_cell_matches": 0.832
+   },
+   "score": 0.832,
+   "spread": 0.213
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The insertion-model group labels, sample sizes (448 and 265), k=10 column header, and the remaining scores needed to verify both full rankings.",
+   "reason": "Both highlighted rows match the quoted spans, the visible scores match the finding, and the comparisons shown in the crop agree with the stated rankings."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "In the logistic regression at k=1, GPT 5 (β_{j,1}=0.83±0.24) and Grok 4 (0.82±0.21) achieve the highest identification coefficients, whereas at k=10 GPT 5 (2.76±0.14) and DeepSeek Reasoner v3.1 (2.56±0.12) clearly outperform Grok 4 (1.98±0.13), Claude Sonnet 4.5 (1.87±0.10), and Gemini 2.5 Pro (1.64±0.21).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9852095000324714,
+    "fidelity": 0.919769931211187,
+    "numbers_in_source": 0.9613888207276257,
+    "table_cell_matches": 0.8302499138759107,
+    "_tokens": 1699
+   },
+   "liquid": {
+    "relevancy": 0.8988750965428836,
+    "fidelity": 0.9634345813541488,
+    "numbers_in_source": 0.9830011202050623,
+    "table_cell_matches": 0.9528232557911299,
+    "_tokens": 1545
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1855
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.954,
+    "fidelity": 0.951,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.899
+   },
+   "score": 0.899,
+   "spread": 0.123
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers identifying k=1 and k=10, the logistic regression context, and the Claude Sonnet 4.5 row (1.87±0.10) are not shown.",
+   "reason": "The highlighted rows match the quote, and the visible estimates and uncertainties support the stated ordering among the models shown."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F5",
+  "tier": "secondary",
+  "statement": "Relative to Gemini 2.5 Pro-inserted errors (baseline γ_{i,k}=0.0), GPT 5-inserted errors have negative logistic regression difficulty coefficients across all cutoffs (γ_{i,1}=-0.48±0.19, γ_{i,3}=-0.55±0.14, γ_{i,6}=-0.41±0.11, γ_{i,10}=-0.49±0.11), showing they are harder to identify.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8109055500216673,
+    "fidelity": 0.9541039803533334,
+    "numbers_in_source": 0.9881894676616283,
+    "table_cell_matches": 0.9602657527478059,
+    "_tokens": 1090
+   },
+   "liquid": {
+    "relevancy": 0.6298905410749499,
+    "fidelity": 0.931661574450847,
+    "numbers_in_source": 0.9738699985190604,
+    "table_cell_matches": 0.9030012817024493,
+    "_tokens": 994
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1241
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.707,
+    "fidelity": 0.946,
+    "numbers_in_source": 0.976,
+    "table_cell_matches": 0.873
+   },
+   "score": 0.707,
+   "spread": 0.205
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Gemini 2.5 Pro baseline row and its 0.0 coefficients, the cutoff column headers, and the page number.",
+   "reason": "The highlighted GPT 5 row shows all four reported negative coefficients and their standard errors in order, and the highlighted caption confirms that smaller coefficients indicate errors that are harder to identify."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F6",
+  "tier": "secondary",
+  "statement": "Although prompted to return up to 10 error candidates, GPT 5 (median 9, mean 8.56 on Gemini-inserted and 8.43 on GPT 5-inserted) and DeepSeek Reasoner v3.1 (median 9, mean 7.77 and 7.65) produce far more candidates than Claude Sonnet 4.5 (median 5, mean 5.41 and 5.32), Grok 4 (median 5 and 4, mean 4.88 and 4.60), and Gemini 2.5 Pro (median 4, mean 3.83 and 3.79).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8241931777081639,
+    "fidelity": 0.8498351619005458,
+    "numbers_in_source": 0.9715864591366894,
+    "table_cell_matches": 0.6050825631401545,
+    "_tokens": 1505
+   },
+   "liquid": {
+    "relevancy": 0.6352640476916854,
+    "fidelity": 0.8978195100129135,
+    "numbers_in_source": 0.9630251747240609,
+    "table_cell_matches": 0.8680967952231283,
+    "_tokens": 1454
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.9399133498259924,
+    "numbers_in_source": 0.8670357598021706,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1670
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.722,
+    "fidelity": 0.896,
+    "numbers_in_source": 0.934,
+    "table_cell_matches": 0.75
+   },
+   "score": 0.722,
+   "spread": 0.263
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 10-candidate prompt limit, the insertion-source label for the visible GPT 5 row, the other condition-specific means, and Grok 4's exact median for each condition.",
+   "reason": "Both quoted spans are visible and match; the GPT 5 row shows a median of 9 and a mean of 8.56, and the highlighted prose confirms that GPT 5 and DeepSeek returned more candidates than the other models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F7",
+  "tier": "secondary",
+  "statement": "In human validation of 59 ICML 2025 papers, 53/59 (90%) of Gemini 2.5 Pro-inserted errors and 57/59 (97%) of GPT 5-inserted errors were judged to be valid scientific errors, with no surface-level inconsistencies observed.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6195922188036271,
+    "fidelity": 0.35036060024837734,
+    "numbers_in_source": 0.8700953476768496,
+    "_tokens": 727
+   },
+   "liquid": {
+    "relevancy": 0.3674187108587446,
+    "fidelity": 0.5115576639608707,
+    "numbers_in_source": 0.8280859546236765,
+    "_tokens": 659
+   },
+   "baseten": {
+    "relevancy": 0.679178699175393,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9579122720843811,
+    "_tokens": 875
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.555,
+    "fidelity": 0.589,
+    "numbers_in_source": 0.885
+   },
+   "score": 0.555,
+   "spread": 0.554
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not identify the papers as ICML 2025 papers, establish that validation was performed by humans, or show that no surface-level inconsistencies were observed.",
+   "reason": "The complete highlighted quote matches and reports a higher valid-error rate for GPT 5 (57/59, 97%) than for Gemini 2.5 Pro (53/59, 90%)."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that the 59 papers are from ICML 2025. It also does not support 'no surface-level inconsistencies observed'. The text after the quote is cut off at 'the invalid examples consists of cases', so the reason the remaining errors were invalid is not visible. Check that last clause against the paper.",
+   "reason": "The highlighted sentence is complete and matches the quote, and 53/59 (90%) for Gemini 2.5 Pro and 57/59 (97%) for GPT 5 appear exactly as stated."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F8",
+  "tier": "secondary",
+  "statement": "On a randomly selected subset of 29 papers annotated independently by two of three ML graduate researchers, annotators showed 100% agreement on error validity (29/29 Gemini 2.5 Pro and 28/29 GPT 5 valid) and agreed on 253 of 285 error identification judgments (32 disagreements, 11%), yielding Krippendorff's α=0.73 (95% CI [0.62, 0.80]).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.6710444092893322,
+    "fidelity": 0.8155695426914602,
+    "numbers_in_source": 0.8994484819998537,
+    "table_cell_matches": 0.6644588821964501,
+    "_tokens": 1061
+   },
+   "liquid": {
+    "relevancy": 0.6590141931444925,
+    "fidelity": 0.7136582391830445,
+    "numbers_in_source": 0.9197608344391219,
+    "table_cell_matches": 0.8469451231176017,
+    "_tokens": 937
+   },
+   "baseten": {
+    "relevancy": 0.7057850278370112,
+    "fidelity": 0.7981867777396212,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.7310585786300049,
+    "_tokens": 1243
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.679,
+    "fidelity": 0.776,
+    "numbers_in_source": 0.879,
+    "table_cell_matches": 0.747
+   },
+   "score": 0.679,
+   "spread": 0.182
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The random selection of 29 papers, the independent assignment of two of three ML graduate researchers per paper, the explicit attribution of the 29 valid errors to Gemini 2.5 Pro, and the cited Table 12 cells are not shown.",
+   "reason": "All three quoted spans are visible and match, and the crop reports 100% validity agreement, 253 agreements and 32 disagreements (11%) out of 285 identification judgments, and α = 0.73 with a 95% confidence interval of [0.62, 0.80]."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F9",
+  "tier": "secondary",
+  "statement": "On the 253 human-agreed error identification instances, the automated evaluation metric (Levenshtein similarity >0.5 or LLM-as-a-judge) achieved Krippendorff's α=0.93 (95% CI [0.89, 0.96]) against human labels, with precision 0.91 and recall 0.98 for identified errors (support 63) and precision 0.99 and recall 0.97 for non-identified errors (support 190).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8831240145797022,
+    "fidelity": 0.9706955288389917,
+    "numbers_in_source": 0.9889101470038675,
+    "table_cell_matches": 0.9698935369462993,
+    "_tokens": 1129
+   },
+   "liquid": {
+    "relevancy": 0.790736043108081,
+    "fidelity": 0.9630251621625656,
+    "numbers_in_source": 0.982007864115636,
+    "table_cell_matches": 0.8680967952231283,
+    "_tokens": 1015
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1320
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.88,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.965,
+    "table_cell_matches": 0.891
+   },
+   "score": 0.88,
+   "spread": 0.176
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Levenshtein similarity threshold (>0.5) is not shown in this crop.",
+   "reason": "The highlighted quotes match, and the crop confirms the 253 instances, the reported agreement and confidence interval, and the precision, recall, and support for both labels."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F10",
+  "tier": "secondary",
+  "statement": "On a separate pilot set of 19 peer-reviewed papers (190 verified error instances), Levenshtein similarity and LLM-as-a-judge agreed on 167/190 (88%) cases; against manual inspection, the combined LLM OR Levenshtein metric achieved the highest Identified F1 (0.78, recall 0.90, accuracy 0.88) compared to Levenshtein alone (F1 0.73, recall 0.79, accuracy 0.88) and LLM-as-a-judge alone (F1 0.63, recall 0.62, accuracy 0.84).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8756257865349438,
+    "fidelity": 0.7050557409010747,
+    "numbers_in_source": 0.9027795668985412,
+    "table_cell_matches": 0.4874267864077794,
+    "_tokens": 1343
+   },
+   "liquid": {
+    "relevancy": 0.8092223384537088,
+    "fidelity": 0.8978194776494809,
+    "numbers_in_source": 0.9412729955470649,
+    "table_cell_matches": 0.6844938420364028,
+    "_tokens": 1242
+   },
+   "baseten": {
+    "relevancy": 0.9669140216112958,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.7981867777396212,
+    "table_cell_matches": 0.46879062662624377,
+    "_tokens": 1528
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.884,
+    "fidelity": 0.836,
+    "numbers_in_source": 0.881,
+    "table_cell_matches": 0.547
+   },
+   "score": 0.547,
+   "spread": 0.216
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 19-paper pilot design, manual-inspection reference, the combined metric's OR rule and accuracy, and both standalone methods' performance scores.",
+   "reason": "Both quoted spans are fully visible and match, showing strong agreement (167 of 190 cases, 88%) and an Identified recall of 0.90 and F1 of 0.78; the standalone comparisons are outside the crop."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Table caption and column headers; which method block the 'Identified' row belongs to; accuracy values (0.88, 0.84); the Levenshtein-only and LLM-only rows (F1 0.73 and 0.63, recall 0.79 and 0.62); 19 papers and manual-inspection baseline.",
+   "reason": "The 167/190 (88%) agreement sentence is fully visible and matches, but the table row shows only 0.68, 0.90, 0.78, 42 with no header or method label. The crop therefore cannot show that 0.90 and 0.78 belong to the combined LLM OR Levenshtein metric, or that it scored highest."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On an extension benchmark of 115 error-paper pairs from 100 non-ML computer science papers (67 Gemini 2.5 Pro-inserted, 48 GPT 5-inserted), GPT 5 ranks highest at k=10 (46.3%), followed by DeepSeek Reasoner v3.1 (27.8%), Grok 4 (27.0%), Claude Sonnet 4.5 (21.7%), and Gemini 2.5 Pro (14.6%), while at k=3 DeepSeek Reasoner v3.1 (23.5%) and Grok 4 (19.1%) outperform GPT 5 (17.9%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.978412572769963,
+    "fidelity": 0.828221845341296,
+    "numbers_in_source": 0.9681501734830892,
+    "table_cell_matches": 0.7481602597399677,
+    "_tokens": 1452
+   },
+   "liquid": {
+    "relevancy": 0.8345689514582288,
+    "fidelity": 0.9512396636202057,
+    "numbers_in_source": 0.9859914262356433,
+    "table_cell_matches": 0.9278885748103414,
+    "_tokens": 1329
+   },
+   "baseten": {
+    "relevancy": 0.9241418199787566,
+    "fidelity": 0.9324533088603709,
+    "numbers_in_source": 0.7981867777396212,
+    "table_cell_matches": 0.8354835371034369,
+    "_tokens": 1635
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.912,
+    "fidelity": 0.904,
+    "numbers_in_source": 0.917,
+    "table_cell_matches": 0.837
+   },
+   "score": 0.837,
+   "spread": 0.188
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "Table 20’s attribution of 67 pairs to Gemini 2.5 Pro and 48 to GPT 5; the crop shows the counts as 67 + 48 = 115 but does not label them by model.",
+   "reason": "All quoted text and accuracy values are visible, and the prose identifies GPT 5 as the leader at k=10, which distinguishes that column from the k=3 column where DeepSeek Reasoner v3.1 and Grok 4 score higher than GPT 5."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F12",
+  "tier": "secondary",
+  "statement": "In the non-ML CS extension (100 papers), 32% (241/742) of Gemini 2.5 Pro-inserted errors and 7% (113/1735) of GPT 5-inserted errors survived to PDF compilation, and two expert human annotators reviewing 24 errors (12 papers) achieved a 96% agreement rate (1 disagreement).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8101188747202549,
+    "fidelity": 0.8733490662629133,
+    "numbers_in_source": 0.9708682991893305,
+    "table_cell_matches": 0.7062213034316097,
+    "_tokens": 968
+   },
+   "liquid": {
+    "relevancy": 0.6217699924242097,
+    "fidelity": 0.9231077211580132,
+    "numbers_in_source": 0.9548587322240967,
+    "table_cell_matches": 0.7112901131873929,
+    "_tokens": 885
+   },
+   "baseten": {
+    "relevancy": 0.7549149868676283,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.5926665999540697,
+    "_tokens": 1144
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.729,
+    "fidelity": 0.9,
+    "numbers_in_source": 0.943,
+    "table_cell_matches": 0.67
+   },
+   "score": 0.67,
+   "spread": 0.188
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-paper total and the Table 20 counts underlying the retention rates (241/742 for Gemini 2.5 Pro and 113/1735 for GPT 5).",
+   "reason": "Both highlighted spans match, and the crop confirms higher retention for Gemini 2.5 Pro than for GPT 5 (32% vs. 7%) and 96% agreement between two expert annotators, with one disagreement across 24 errors from 12 papers."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F13",
+  "tier": "tertiary",
+  "statement": "Across the three largest error categories, GPT 5 ranks 1st in all three: Errors in Assumption (n=361, β_j=1.68 [1.19, 2.31]; DeepSeek Reasoner v3.1 2nd at 1.67), Errors in Algorithm/Proof (n=181, β_j=2.17 [1.81, 2.68]; Grok 4 2nd at 1.51, DeepSeek Reasoner v3.1 3rd at 1.42), and Incorrect or Incomplete Analysis (n=97, β_j=6.59 [3.13, 9.77]; DeepSeek Reasoner v3.1 2nd at 5.58).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9775961042032845,
+    "fidelity": 0.9243356755201066,
+    "numbers_in_source": 0.9850176571244272,
+    "table_cell_matches": 0.8450033589864744,
+    "_tokens": 1650
+   },
+   "liquid": {
+    "relevancy": 0.9263262110422054,
+    "fidelity": 0.8640749698282354,
+    "numbers_in_source": 0.9604745827187784,
+    "table_cell_matches": 0.8855500475403731,
+    "_tokens": 1509
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9149009549929797,
+    "numbers_in_source": 0.8807970779778823,
+    "table_cell_matches": 0.7772998611746911,
+    "_tokens": 1813
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.958,
+    "fidelity": 0.901,
+    "numbers_in_source": 0.942,
+    "table_cell_matches": 0.836
+   },
+   "score": 0.836,
+   "spread": 0.108
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample sizes of 181 and 97, the category labels for the second and third tables, DeepSeek Reasoner v3.1’s second-place score of 5.58 in the third category, and whether these are the three largest categories.",
+   "reason": "All three quoted spans are fully visible and match, and the visible rows show GPT 5 ranked first in all three tables."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "id": "F14",
+  "tier": "tertiary",
+  "statement": "From 623 ICML 2025 papers, Gemini 2.5 Pro generated 4025 errors and retained 1287 (32%) across 448 papers (72%) after filtering and PDF compilation, whereas GPT 5 generated 9154 errors and retained only 468 (5%) across 265 papers (43%), with most GPT 5 filtering occurring at the easy-error prompt stage (19% remaining) versus internal identification for Gemini 2.5 Pro (39% remaining).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.42749917798584836,
+    "fidelity": 0.6300500658549726,
+    "numbers_in_source": 0.9533637832786854,
+    "table_cell_matches": 0.7782432159230638,
+    "_tokens": 1119
+   },
+   "liquid": {
+    "relevancy": 0.3205203208757167,
+    "fidelity": 0.9180379301353274,
+    "numbers_in_source": 0.9710878826478594,
+    "table_cell_matches": 0.8297254062733813,
+    "_tokens": 1046
+   },
+   "baseten": {
+    "relevancy": 0.32082130082460697,
+    "fidelity": 0.7057850278370112,
+    "numbers_in_source": 0.7057850278370112,
+    "table_cell_matches": 0.6513548646660542,
+    "_tokens": 1293
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.356,
+    "fidelity": 0.751,
+    "numbers_in_source": 0.877,
+    "table_cell_matches": 0.753
+   },
+   "score": 0.356,
+   "spread": 0.288
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1a-e3/Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The initial 623 papers, the generated-error totals (4,025 and 9,154), GPT 5's 19% retention after the easy-error prompt, and which stage removed the most errors for each model.",
+   "reason": "Both quoted spans are fully visible and match, and the visible figures show lower retention for GPT 5 than for Gemini 2.5 Pro after both internal identification and PDF compilation."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show the table's column headers, so it cannot confirm which values are Gemini or GPT 5 and which are papers or errors. It also does not show the 623 papers, the 4025 and 9154 generated errors, the 19% easy-error-stage figure, or that most filtering occurs at that stage for GPT 5 and at internal identification for Gemini. The arithmetic is consistent with the stated assignment (448/623 = 72%, 265/623 = 43%, 1287/4025 = 32%, 468/9154 = 5%).",
+   "reason": "Both highlighted spans are complete and match, the PDF Compilation values (448 (72%), 1287 (32%), 265 (43%), 468 (5%)) and the 39% and 7% figures appear as stated, and they support the direction that GPT 5 retains less than Gemini 2.5 Pro."
+  },
+  "final": "pass"
+ }
+]

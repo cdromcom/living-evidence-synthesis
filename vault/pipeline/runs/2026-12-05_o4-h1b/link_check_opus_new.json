@@ -1,0 +1,275 @@
+{
+ "Jiang-et-al-2024-CONSORT-TM-Text-classification-": {
+  "links": {
+   "E-F5|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Tests headers plus position only, not surrounding sentences; the gain is mixed, a loose fit"
+   },
+   "E-F6|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Headers plus relative position beat the baseline, but surrounding sentences are not tested"
+   },
+   "E-F13|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "High F1 on common items such as objectives and registration supports recognition"
+   },
+   "E-F16|C-C4a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "BioGPT macro F1 of 0.55 is no better than the fine-tuned classifier"
+   },
+   "E-F17|C-C4b": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "GPT-4 gains on rare items but drops on common ones, so no clear overall advantage"
+   }
+  },
+  "unlinked": {
+   "E-F29": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset description, not a finding about any claim"
+   },
+   "E-F30": {
+    "clm": null,
+    "stance": "",
+    "why": "Quality check of generated text; says nothing about classifier gains"
+   },
+   "E-F31": {
+    "clm": null,
+    "stance": "",
+    "why": "Error breakdown; no listed claim covers error types"
+   },
+   "E-F32": {
+    "clm": null,
+    "stance": "",
+    "why": "Confusion between items; would need a new claim on error sources"
+   }
+  }
+ },
+ "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-": {
+  "links": {
+   "E-F11|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Article-level expert agreement is moderate and rising, so article-level annotation of checklist items is reliable."
+   },
+   "E-F12|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Sentence-level agreement rises across stages, so annotation captures items at sentence granularity."
+   },
+   "E-F13|C-C1": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Term-level span agreement improves across stages, showing annotation at the finest level of detail."
+   },
+   "E-F14|C-C3b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Sentence-level errors on rare and similar items show the model needs improvement."
+   },
+   "E-F19|C-C1": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Item reporting frequency concerns trial reporting practice, not whether the annotations capture detail."
+   }
+  },
+  "unlinked": {
+   "E-F16": {
+    "clm": null,
+    "stance": "",
+    "why": "Model setup detail (span length cap, excluded disjoint spans); bears on no listed claim."
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset sampling description; fits no claim."
+   }
+  }
+ },
+ "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve": {
+  "links": {
+   "E-F7|C-C6": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Performance shifts by question format, with middling agreement, so reliability is not yet uniform."
+   },
+   "E-F8|C-C6": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Lower scores on CONSORT questions point to reliability gaps across checklists."
+   },
+   "E-F10|C-C2a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Zero-shot with a generated prompt still reaches reasonable F1 (0.814)."
+   },
+   "E-F11|C-C2a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "The one-shot setting gives reasonable performance (F1 0.828), slightly above zero-shot."
+   },
+   "E-F12|C-C2a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "The one-shot setting with similar examples still performs reasonably (F1 0.826)."
+   },
+   "E-F14|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Better snippets raise scores, so retrieval quality matters, though this is not compared with LLM retrieval."
+   },
+   "E-F15|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "The task-specific model is best at picking examples, a loose match to the retrieval claim."
+   },
+   "E-F16|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "A general embedding falls below the task-specific matcher, though this concerns example selection, not evidence."
+   },
+   "E-F17|C-C2a": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Concerns 3- and 5-shot degradation, while the claim covers only zero- and one-shot settings."
+   },
+   "E-F19|C-C6": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Much lower CONSORT-only F1 shows reliability is not yet sufficient everywhere."
+   },
+   "E-F24|C-C6": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Failures on contextual questions and propagating errors show reliability still needs work."
+   },
+   "E-F25|C-C2b": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Gives a cost comparison only, not judging performance of small vs large models."
+   },
+   "E-F27|C-C1a": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Describes how often items were reported in the dataset, not whether element-level assessment works."
+   },
+   "E-F28|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Shows the element-level questions map onto checklist items, though coverage is partial."
+   }
+  },
+  "unlinked": {}
+ },
+ "Kataoka-et-al-2025-Large-language-models-for-aut": {
+  "links": {},
+  "unlinked": {
+   "E-F9": {
+    "clm": null,
+    "stance": "",
+    "why": "Tests prompt order (checklist vs manuscript first), not checklist format; no claim covers prompt order"
+   },
+   "E-F10": {
+    "clm": null,
+    "stance": "",
+    "why": "Thinking-budget sensitivity is a configuration check that no listed claim addresses"
+   },
+   "E-F11": {
+    "clm": null,
+    "stance": "",
+    "why": "Reasoning-effort output completeness is a configuration finding that no claim covers"
+   },
+   "E-F12": {
+    "clm": null,
+    "stance": "",
+    "why": "Processing-time comparison; no claim concerns speed"
+   },
+   "E-F13": {
+    "clm": null,
+    "stance": "",
+    "why": "Cost figure; no claim concerns API cost"
+   },
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Processing-time comparison; no claim concerns speed"
+   },
+   "E-F15": {
+    "clm": null,
+    "stance": "",
+    "why": "Cost figure; no claim concerns API cost"
+   },
+   "E-F16": {
+    "clm": null,
+    "stance": "",
+    "why": "License-subgroup robustness check that no listed claim covers"
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset description of license screening"
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "Human-rated adherence of the reviews describes the dataset, not LLM performance"
+   }
+  }
+ },
+ "Spiero-et-al-2026-Using-large-language-models-fo": {
+  "links": {
+   "E-F4|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Llama3.2 scored worse than random, which shows LLM scoring cannot replace human judgment."
+   },
+   "E-F5|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Granite3.3 scored worse than random, so LLMs are not reliable enough to replace humans."
+   },
+   "E-F8|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "GPT-5 matched human quotes up to 76% even by strict automatic matching, backing up its judgments."
+   },
+   "E-F9|C-C2": {
+    "verdict": "keep",
+    "stance": "refutes",
+    "why": "Gemma3 matched only 6-32% of reference quotes, against the claim that LLMs often back judgments with quotes."
+   },
+   "E-F10|C-C2": {
+    "verdict": "keep",
+    "stance": "refutes",
+    "why": "Granite3.3 quote accuracy of 0-56% undercuts the claim of often-correct supporting quotes."
+   },
+   "E-F11|C-C2": {
+    "verdict": "keep",
+    "stance": "refutes",
+    "why": "Llama3.2 matched under half of the reference quotes, against reliable quote support."
+   },
+   "E-F13|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Hand-checked Gemini quotes were 80-97% correct; the automatic matching understated this."
+   },
+   "E-F14|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Smaller LLMs falsely marked items as not reported, showing they cannot replace human checking."
+   }
+  },
+  "unlinked": {
+   "E-F20": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset description of the open-access filtering; it bears on no claim."
+   }
+  }
+ }
+}

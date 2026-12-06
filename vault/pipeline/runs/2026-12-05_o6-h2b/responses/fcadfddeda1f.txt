@@ -1,0 +1,76 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "partial",
+      "page": 10,
+      "quote_start": "As in many LLM benchmarks, class imbalance is",
+      "quote_end": "predicts one class could achieve deceptively high accuracy.",
+      "locator": "Discussion",
+      "reason": "The study compares multiple LLMs with expert reviewers but does not evaluate the simple majority-class baseline it identifies as relevant under class imbalance."
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "addressed",
+      "page": 3,
+      "quote_start": "In Stuart et al. [7], each article was independently",
+      "quote_end": "from oversight, interpretive differences, or unclear article content.",
+      "locator": "Methods, Dataset Construction",
+      "reason": "The paper specifies two independent expert reviewers per article from a panel of seven, describes how disagreements were resolved, and reports pre-reconciliation reviewer performance against consensus."
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": 6,
+      "quote_start": "We evaluated six performance metrics: accuracy, the fraction",
+      "quote_end": "and PR-AUC, which emphasizes performance on rare positive events.",
+      "locator": "Methods, Statistical Analysis and Error Inspection",
+      "reason": "The study acknowledges class imbalance but reports neither kappa nor MCC nor another chance-corrected metric; F1 and PR-AUC do not substitute for one."
+    },
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "Large Language Models for Full-Text Methods Assessment:",
+      "quote_end": "Assessment: A Case Study on Mediation Analysis",
+      "locator": "Title",
+      "reason": "The title names large language models, the task, and the domain, but does not clearly identify the work as a model evaluation or benchmark."
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "To assess how prompt design influenced model performance,",
+      "quote_end": "(see Appendix A.4 for the exact prompts used).",
+      "locator": "Methods, Model Implementation",
+      "reason": "The paper names the existing models, describes how they were adapted to the task through prompting, and reports the inference settings and prompt text."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "To account for this imbalance, we evaluated performance",
+      "quote_end": "but also sensitivity to less frequent methodological features.",
+      "locator": "Results, Performance by Methodological Domain",
+      "reason": "The paper explains why overall accuracy alone is insufficient for full-text methods review: correctly classifying most cases can still mask failure to identify rare methodological features."
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "not-reported",
+      "page": 6,
+      "quote_start": "All code to reproduce analyses is available at",
+      "quote_end": "code to reproduce analyses is available at https://github.com/yiqunchen/CausalJudge.",
+      "locator": "Methods, Statistical Analysis and Error Inspection",
+      "reason": "The paper links to analysis code and describes the dataset's provenance, but does not say where the benchmark data and consensus labels can be accessed or why they cannot be shared."
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-applicable",
+      "page": 3,
+      "quote_start": "We analyzed the same set of 180 articles",
+      "quote_end": "journals (ranked by impact factor at the time).",
+      "locator": "Methods, Dataset Construction",
+      "reason": "The study benchmarks existing models on a single article corpus without a separate model-development dataset, so there are no development and evaluation distributions to compare."
+    }
+  ]
+}

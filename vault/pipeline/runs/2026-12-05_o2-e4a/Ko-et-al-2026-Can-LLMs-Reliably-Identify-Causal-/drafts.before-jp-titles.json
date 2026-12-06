@@ -1,0 +1,4189 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro with basic prompting best classified conclusions as causal or non-causal in 1,000 multidisciplinary AI4Science abstracts against author labels (weighted F1 score: 0.853 vs. 0.834 for Claude Opus 4.6 and 0.799 for GPT-4o mini).",
+     "quote": "As shown in Table 1, among the Basic configurations, Gemini achieves the highest performance with a weighted F1 of 0.853, followed by Claude Opus (0.834), Llama (0.831), and Qwen (0.830).",
+     "page": 4
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro and other models classified conclusions in multidisciplinary AI4Science abstracts; basic prompting beat all alternatives for 3 of 8 models (weighted F1 score: 0.853 for Gemini 3.1 Pro basic vs. 0.711 for GPT-4o mini self-refinement).",
+     "quote": "The Basic prompt achieves the best performance for three of the eight models (Gemini, Llama, and GPT-5), and ties with CoT as the best for GPT-4o mini.",
+     "page": 4
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Qwen 3.5 397B with few-shot prompting tied Claude Opus 4.6 for best causal classification of conclusions in multidisciplinary AI4Science abstracts (weighted F1 score: 0.836 each; basic: 0.830 for Qwen 3.5 397B vs. 0.831 for Llama 3.3 70B).",
+     "quote": "Under Basic prompting, Llama ranks third and Qwen fourth; under Few-Shot prompting, Qwen ties Claude Opus for the best result across all models, with a weighted F1 of 0.836.",
+     "page": 4
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro, GPT-5 and the other models with basic prompting scored higher on causal than non-causal conclusions in multidisciplinary abstracts labeled by two authors (F1 score: 0.867-0.901 causal vs. 0.581-0.715 non-causal).",
+     "quote": "GPT-5 0.884 0.581 51.5 6.5 −0.002 −15.0 −0.007 +1.9 −0.014 +8.1 7.5",
+     "page": 6
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro, GPT-5 and the other models using basic prompts mislabeled non-causal conclusions more often than they missed causal ones in multidisciplinary abstracts (false-positive rate: 29.2-51.5% vs. missed rate: 6.5-14.9%).",
+     "quote": "The false-positive rate is also high, ranging from 29.2% for Gemini (95% CI [23.7%, 34.5%]) to 51.5% for GPT-5 (95% CI [45.8%, 57.5%]).",
+     "page": 5
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude Sonnet 4.5 and the other models labeled fewer non-causal conclusions as causal in multidisciplinary abstracts with few-shot than basic prompts (false-positive rate: down 13.3 percentage points on average; F1 score: weighted -0.007; non-causal +0.026).",
+     "quote": "Across all eight models, Few-Shot examples reduce false positives by an average of 13.3 percentage points, with Claude Sonnet showing the largest reduction (−28.0 pp).",
+     "page": 5
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude Sonnet 4.5 classified conclusions in multidisciplinary abstracts less well with chain-of-thought than basic prompting, while GPT-4o and Claude Opus 4.6 improved (weighted F1 score changes: -0.019 vs. +0.017 and +0.001).",
+     "quote": "It notably degrades Claude Sonnet (−0.019 in weighted F1, Table 1), mainly through over-correction: its missed rate triples from 0.077 under Basic to 0.236 under CoT (see Table B.1).",
+     "page": 5
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4o mini classified conclusions in multidisciplinary abstracts worse with self-refinement than basic prompting, while Claude Opus 4.6 improved (weighted F1 score change: -0.088 vs. +0.012; predictions flipped: 40.1% vs. 5.8%).",
+     "quote": "GPT-4o mini flips 40.1% of predictions but achieves no net improvement (0.0 pp)",
+     "page": 5
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5, GPT-4o mini and the other models using basic prompts misclassified conclusions in multidisciplinary abstracts mostly when their extracts resembled the authors' versions (59-74% of errors vs. 26.4-41.2% below 0.7 SBERT cosine similarity).",
+     "quote": "Across all models, using a threshold of 0.7 to identify high-similarity extractions, 26–41% of end-to-end errors are associated with imperfect extraction, while 59–74% occur despite high-similarity extractions.",
+     "page": 6
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "type": "EVD",
+     "source_id": "F13",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5, GPT-4o mini and the other models with basic prompts classified author-extracted conclusions from multidisciplinary abstracts less well than when given full abstracts (mean weighted F1 score: 0.801 vs. 0.823).",
+     "quote": "Notably, providing models with human-annotated conclusions does not consistently improve aggregate performance over the end-to-end setting; weighted F1 decreases by 0.022 on average across the eight LLMs.",
+     "page": 7
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Qwen 3.5 397B and the other models using basic prompts extracted conclusions from multidisciplinary abstracts closer to author annotations than rule-based methods (mean SBERT cosine similarity: 0.740-0.782 vs. 0.592-0.686).",
+     "quote": "LLM extractions consistently outperform all rule-based baselines, with the best LLM (Qwen) exceeding the best heuristic (last 30% of abstract) by 0.096 in mean cosine similarity.",
+     "page": 14
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Fine-tuned SciBERT beat Gemini 3.1 Pro and the other models using basic prompts at classifying author-extracted conclusions from multidisciplinary abstracts (weighted F1 score: 0.842 vs. 0.749-0.820; SciBERT non-causal F1 score: 0.682).",
+     "quote": "For causal classification, however, the picture is more nuanced: fine-tuned SciBERT (Beltagy et al., 2019) achieves the highest aggregate weighted F1 of 0.842, surpassing all eight LLMs by 2.2 to 9.3 percentage points.",
+     "page": 7
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Fine-tuned SciBERT mislabeled more author-extracted non-causal conclusions from multidisciplinary abstracts than most models using basic prompts, but fewer than GPT-5 (false-positive rate: 0.358 vs. 0.127-0.308 and 0.396).",
+     "quote": "While SciBERT achieves the highest aggregate F1, its false-positive rate (0.358) is higher than that of seven of the eight LLMs. Classical TF-IDF classifiers exhibit the highest false-positive rates (0.427–0.750).",
+     "page": 7
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "type": "EVD",
+     "source_id": "F20",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Across 32 model and prompt combinations, causal classification of conclusions in abstracts from 20 disciplines scored higher and varied less in biomedical than in several physical sciences (biomedical median weighted F1 scores near or above 0.9).",
+     "quote": "By contrast, several physical-science disciplines, including Materials Science, Biochemistry/Molecular Biology, Chemistry, and Condensed Matter Physics, show lower median scores and wider variation, suggesting greater sensitivity to model and prompt choice.",
+     "page": 8
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "type": "EVD",
+     "source_id": "F21",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Across 32 model and prompt combinations, models more often correctly rejected causal labels for author-labeled non-causal conclusions in biomedical abstracts than in physical and chemical science abstracts (mean specificity: 0.669 vs. 0.588).",
+     "quote": "Low-specificity configurations are concentrated among GPT-family models, consistent with their higher false-positive rates in Table 2.",
+     "page": 8
+    }
+   },
+   "r0_writing_rules": {
+    "E-F1": {
+     "chars": 241,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 248,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 239,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 228,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.715",
+      "-0.901"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-14.9",
+      "-51.5"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 258,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 226,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-41.2",
+      "-74"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SBERT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F13": {
+     "chars": 215,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.686",
+      "-0.782"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SBERT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F15": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.820"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F16": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.308"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F20": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F21": {
+     "chars": 242,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "dropped_links": [
+    {
+     "node": "E-F1",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q2",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F1",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F2",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F3",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q2",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F6",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q2",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F7",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F8",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F9",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F10",
+     "link": "Q-Q3",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F11",
+     "link": "Q-Q4",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F13",
+     "link": "Q-Q4",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F14",
+     "link": "Q-Q4",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F14",
+     "link": "Q-Q5",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F15",
+     "link": "Q-Q4",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F15",
+     "link": "Q-Q5",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F16",
+     "link": "Q-Q4",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F16",
+     "link": "Q-Q5",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F20",
+     "link": "Q-Q1",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F20",
+     "link": "Q-Q6",
+     "reason": "The extraction did not supply the question text."
+    },
+    {
+     "node": "E-F21",
+     "link": "Q-Q6",
+     "reason": "The extraction did not supply the question text."
+    }
+   ],
+   "r1": {
+    "E-F1": {
+     "id": "E-F1",
+     "type": "EVD",
+     "source_id": "F1",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro with basic prompting best classified conclusions as causal or non-causal in 1,000 multidisciplinary AI4Science abstracts against author labels (weighted F1 score: 0.853 vs. 0.834 for Claude Opus 4.6 and 0.799 for GPT-4o mini).",
+     "quote": "As shown in Table 1, among the Basic configurations, Gemini achieves the highest performance with a weighted F1 of 0.853, followed by Claude Opus (0.834), Llama (0.831), and Qwen (0.830).",
+     "page": 4
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "type": "EVD",
+     "source_id": "F2",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro and other models classified conclusions in multidisciplinary AI4Science abstracts; basic prompting beat all alternatives for 3 of 8 models (weighted F1 score: 0.853 for Gemini 3.1 Pro basic vs. 0.711 for GPT-4o mini self-refinement).",
+     "quote": "The Basic prompt achieves the best performance for three of the eight models (Gemini, Llama, and GPT-5), and ties with CoT as the best for GPT-4o mini.",
+     "page": 4
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "type": "EVD",
+     "source_id": "F3",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Qwen 3.5 397B with few-shot prompting tied Claude Opus 4.6 for best causal classification of conclusions in multidisciplinary AI4Science abstracts (weighted F1 score: 0.836 each; basic: 0.830 for Qwen 3.5 397B vs. 0.831 for Llama 3.3 70B).",
+     "quote": "Under Basic prompting, Llama ranks third and Qwen fourth; under Few-Shot prompting, Qwen ties Claude Opus for the best result across all models, with a weighted F1 of 0.836.",
+     "page": 4
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "type": "EVD",
+     "source_id": "F6",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro, GPT-5 and the other models with basic prompting scored higher on causal than non-causal conclusions in multidisciplinary abstracts labeled by two authors (F1 score: 0.867-0.901 causal vs. 0.581-0.715 non-causal).",
+     "quote": "GPT-5 0.884 0.581 51.5 6.5 −0.002 −15.0 −0.007 +1.9 −0.014 +8.1 7.5",
+     "page": 6
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "type": "EVD",
+     "source_id": "F7",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Gemini 3.1 Pro, GPT-5 and the other models using basic prompts mislabeled non-causal conclusions more often than they missed causal ones in multidisciplinary abstracts (false-positive rate: 29.2-51.5% vs. missed rate: 6.5-14.9%).",
+     "quote": "The false-positive rate is also high, ranging from 29.2% for Gemini (95% CI [23.7%, 34.5%]) to 51.5% for GPT-5 (95% CI [45.8%, 57.5%]).",
+     "page": 5
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "type": "EVD",
+     "source_id": "F8",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude Sonnet 4.5 and the other models labeled fewer non-causal conclusions as causal in multidisciplinary abstracts with few-shot than basic prompts (false-positive rate: down 13.3 percentage points on average; F1 score: weighted -0.007; non-causal +0.026).",
+     "quote": "Across all eight models, Few-Shot examples reduce false positives by an average of 13.3 percentage points, with Claude Sonnet showing the largest reduction (−28.0 pp).",
+     "page": 5
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "type": "EVD",
+     "source_id": "F9",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Claude Sonnet 4.5 classified conclusions in multidisciplinary abstracts less well with chain-of-thought than basic prompting, while GPT-4o and Claude Opus 4.6 improved (weighted F1 score changes: -0.019 vs. +0.017 and +0.001).",
+     "quote": "It notably degrades Claude Sonnet (−0.019 in weighted F1, Table 1), mainly through over-correction: its missed rate triples from 0.077 under Basic to 0.236 under CoT (see Table B.1).",
+     "page": 5
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "type": "EVD",
+     "source_id": "F10",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-4o mini classified conclusions in multidisciplinary abstracts worse with self-refinement than basic prompting, while Claude Opus 4.6 improved (weighted F1 score change: -0.088 vs. +0.012; predictions flipped: 40.1% vs. 5.8%).",
+     "quote": "GPT-4o mini flips 40.1% of predictions but achieves no net improvement (0.0 pp)",
+     "page": 5
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "type": "EVD",
+     "source_id": "F11",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5, GPT-4o mini and the other models using basic prompts misclassified conclusions in multidisciplinary abstracts mostly when their extracts resembled the authors' versions (59-74% of errors vs. 26.4-41.2% below 0.7 SBERT cosine similarity).",
+     "quote": "Across all models, using a threshold of 0.7 to identify high-similarity extractions, 26–41% of end-to-end errors are associated with imperfect extraction, while 59–74% occur despite high-similarity extractions.",
+     "page": 6
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "type": "EVD",
+     "source_id": "F13",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "GPT-5, GPT-4o mini and the other models with basic prompts classified author-extracted conclusions from multidisciplinary abstracts less well than when given full abstracts (mean weighted F1 score: 0.801 vs. 0.823).",
+     "quote": "Notably, providing models with human-annotated conclusions does not consistently improve aggregate performance over the end-to-end setting; weighted F1 decreases by 0.022 on average across the eight LLMs.",
+     "page": 7
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "type": "EVD",
+     "source_id": "F14",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Qwen 3.5 397B and the other models using basic prompts extracted conclusions from multidisciplinary abstracts closer to author annotations than rule-based methods (mean SBERT cosine similarity: 0.740-0.782 vs. 0.592-0.686).",
+     "quote": "LLM extractions consistently outperform all rule-based baselines, with the best LLM (Qwen) exceeding the best heuristic (last 30% of abstract) by 0.096 in mean cosine similarity.",
+     "page": 14
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "type": "EVD",
+     "source_id": "F15",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Fine-tuned SciBERT beat Gemini 3.1 Pro and the other models using basic prompts at classifying author-extracted conclusions from multidisciplinary abstracts (weighted F1 score: 0.842 vs. 0.749-0.820; SciBERT non-causal F1 score: 0.682).",
+     "quote": "For causal classification, however, the picture is more nuanced: fine-tuned SciBERT (Beltagy et al., 2019) achieves the highest aggregate weighted F1 of 0.842, surpassing all eight LLMs by 2.2 to 9.3 percentage points.",
+     "page": 7
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "type": "EVD",
+     "source_id": "F16",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Fine-tuned SciBERT mislabeled more author-extracted non-causal conclusions from multidisciplinary abstracts than most models using basic prompts, but fewer than GPT-5 (false-positive rate: 0.358 vs. 0.127-0.308 and 0.396).",
+     "quote": "While SciBERT achieves the highest aggregate F1, its false-positive rate (0.358) is higher than that of seven of the eight LLMs. Classical TF-IDF classifiers exhibit the highest false-positive rates (0.427–0.750).",
+     "page": 7
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "type": "EVD",
+     "source_id": "F20",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Across 32 model and prompt combinations, causal classification of conclusions in abstracts from 20 disciplines scored higher and varied less in biomedical than in several physical sciences (biomedical median weighted F1 scores near or above 0.9).",
+     "quote": "By contrast, several physical-science disciplines, including Materials Science, Biochemistry/Molecular Biology, Chemistry, and Condensed Matter Physics, show lower median scores and wider variation, suggesting greater sensitivity to model and prompt choice.",
+     "page": 8
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "type": "EVD",
+     "source_id": "F21",
+     "tier": "primary",
+     "link_reasons": {},
+     "answers_QUE": [],
+     "supports_EVD": [],
+     "statement": "Across 32 model and prompt combinations, models more often correctly rejected causal labels for author-labeled non-causal conclusions in biomedical abstracts than in physical and chemical science abstracts (mean specificity: 0.669 vs. 0.588).",
+     "quote": "Low-specificity configurations are concentrated among GPT-family models, consistent with their higher false-positive rates in Table 2.",
+     "page": 8
+    }
+   },
+   "r1_writing_rules": {
+    "E-F1": {
+     "chars": 241,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F2": {
+     "chars": 248,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F3": {
+     "chars": 239,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F6": {
+     "chars": 228,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.715",
+      "-0.901"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F7": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-14.9",
+      "-51.5"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F8": {
+     "chars": 258,
+     "length_ok": false,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F9": {
+     "chars": 226,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F10": {
+     "chars": 229,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F11": {
+     "chars": 244,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-41.2",
+      "-74"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SBERT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F13": {
+     "chars": 215,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F14": {
+     "chars": 223,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.686",
+      "-0.782"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [
+      "SBERT"
+     ],
+     "caps_ok": false,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F15": {
+     "chars": 236,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.820"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F16": {
+     "chars": 222,
+     "length_ok": true,
+     "numbers_not_on_card": [
+      "-0.308"
+     ],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": false
+    },
+    "E-F20": {
+     "chars": 246,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "E-F21": {
+     "chars": 242,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    }
+   },
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F4": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The accuracy range shows how closely the best and worst setups matched the human labels.",
+     "E-F2": "The endpoints show how much end-to-end accuracy varied across model and prompt combinations."
+    },
+    "statement": "Gemini 3.1 Pro with Basic prompting matched human causal labels on scientific abstracts most accurately across 32 setups, and GPT-4o mini with SR prompting matched them least accurately (accuracy: 0.853 vs. 0.698).",
+    "quote": "Basic 0.853 0.901 0.715 0.808 0.853",
+    "page": 13
+   },
+   "E-F5": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F1": "Overlapping intervals show uncertainty in the ranking of models by overall F1 score.",
+     "E-F7": "The nonoverlapping intervals show a clearer difference in false-positive rates than in top models' overall scores."
+    },
+    "statement": "With Basic prompting on scientific abstracts, Gemini 3.1 Pro's F1 score interval overlapped Claude Opus 4.6's, but its false-positive interval fell below GPT-5's (95% intervals: F1 score 0.831-0.874 vs. 0.810-0.860; rate 23.7-34.6% vs. 45.8-57.5%).",
+    "quote": "Gemini 3.1 Pro 0.853 [0.831, 0.874] 29.2 [23.7, 34.6]",
+    "page": 13
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F11": "A correct final label did not always mean the model had extracted the conclusion accurately.",
+     "E-F13": "The recovery rates show how often low extraction similarity and a correct final label occurred together."
+    },
+    "statement": "Claude Opus 4.6 and GPT-4o mini with Basic prompting sometimes matched human causal labels on scientific abstracts despite low similarity to human-extracted conclusions (SBERT cosine below 0.7; recovery: 15.3% vs. 25.3%).",
+    "quote": "We also observe a complementary “lucky recovery” pattern: in 15–25% of cases, models produce imperfect extractions but still assign the correct end-to-end label.",
+    "page": 6
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F11": "Human ratings show what the similarity measure captures when separating extraction from classification errors.",
+     "E-F12": "Human ratings show that low similarity did not necessarily mean the extraction lost causal meaning.",
+     "E-F14": "Comparing SBERT similarity with human ratings tests the measure used to score extraction."
+    },
+    "statement": "GPT-4o with Basic prompting preserved causal meaning in 100 sampled scientific abstract extractions by human ratings, which rose with SBERT similarity (mean score: 4.44 of 5; Spearman correlation: 0.397; Pearson correlation: 0.412).",
+    "quote": "Mean human scores increase monotonically with SBERT cosine (Table B.5), with a statistically significant Spearman correlation of ρ = 0.397 (p < 0.0001) and Pearson r = 0.412 (p < 0.0001).",
+    "page": 14
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F7": "The case study shows that false causal labels can persist across prompts.",
+     "E-F8": "The comparison shows which persistent false positives few-shot prompting was more likely to correct.",
+     "E-F11": "Providing human-extracted conclusions distinguished extraction errors from errors that persisted at classification."
+    },
+    "statement": "GPT-5 with few-shot prompting corrected 34 of 117 persistent false causal labels on scientific abstracts, recovering more often from extraction errors than from errors that remained with human-extracted conclusions (43.1% vs. 18.2%).",
+    "quote": "Few-Shot prompting resolves 34 of the 117 persistent false positives (29.1%), recovering 22 extraction-induced cases (43.1%) versus 12 classification-inherent cases (18.2%).",
+    "page": 15
+   },
+   "E-F19": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F7": "False-positive rates differed even more across models when they classified abstracts directly.",
+     "E-F11": "Removing extraction did not remove differences in false-positive rates across models."
+    },
+    "statement": "Four models directly classified 200 scientific abstracts against human causal labels, with wider false-positive gaps than after extraction and GPT-5 still most prone to false positives and Qwen 3.5 397B best calibrated.",
+    "quote": "False-positive rates diverge more sharply than in the end-to-end pipeline, with GPT-5 remaining the most biased and Qwen the most calibrated.",
+    "page": 7
+   },
+   "E-F22": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F1": "Independent agreement shows how reliable the human labels were before the annotators resolved disagreements.",
+     "E-F2": "The annotators' agreement qualifies the shared reference standard used to compare setups.",
+     "E-F6": "Human agreement qualifies the reference used to count mistakes on each causal label.",
+     "E-F7": "The raters did not always agree on which conclusions belonged in the non-causal reference class.",
+     "E-F15": "The classifier comparison used consensus labels that the human raters did not always assign independently."
+    },
+    "statement": "The two human raters who set the reference labels for 1,000 AI4Science abstracts across 20 disciplines agreed with each other imperfectly on whether conclusions were causal before resolving disagreements (Cohen's kappa: 0.638).",
+    "quote": "Pre-adjudication Cohen’s κ for the causal/non-causal classification is 0.638, indicating substantial inter-annotator agreement.",
+    "page": 3
+   },
+   "E-F23": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "Human raters labeled more of the 1,000 AI4Science abstracts across 20 disciplines causal than non-causal, with the causal share lowest in Materials Science and highest in Organic Chemistry (740 vs. 260 overall; 50% vs. 98%).",
+    "quote": "In the final dataset, 74.0% of abstracts (n=740) are labeled causal, and 26.0% (n=260) are labeled non-causal.",
+    "page": 3
+   },
+   "E-F24": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F20"
+    ],
+    "link_reasons": {
+     "E-F1": "The reported scores exclude Claude Opus refusals rather than counting them as wrong judgments.",
+     "E-F2": "Unequal refusal rates mean that model comparisons need not cover the same abstracts.",
+     "E-F6": "Error rates for Claude Opus omit abstracts that its API declined to process.",
+     "E-F7": "Refusals reduce the set of abstracts included in the false-positive analysis.",
+     "E-F20": "Biomedical refusals reduced the coverage of the discipline-level evaluation."
+    },
+    "statement": "Claude Opus 4.6 refused biomedical abstracts that the study then excluded from scoring, while the other tested models had lower reported refusal rates (about 2.6% on biomedical abstracts vs. below 0.5% for other models).",
+    "quote": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation. Other models exhibited refusal rates below 0.5%.",
+    "page": 9
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs tell whether the main conclusion of a scientific abstract is causal?",
+    "original_wording": "Using 1,000 manually annotated abstracts spanning 20 disciplines, we evaluate eight frontier LLMs under four prompting strategies on a causal conclusion identification task."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How reliably can LLMs identify causal conclusions in research reports?",
+    "original_wording": "In this work, we present an extensive evaluation of state-of-the-art LLMs for identifying causal conclusions in scientific literature, providing practical insights for scientists seeking to use LLMs for scientific discovery and for AI researchers developing causal reasoning systems."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How do proprietary and open-weight LLMs compare at identifying causal conclusions in scientific abstracts?",
+    "original_wording": "We then use this dataset to evaluate eight LLMs, including six proprietary and two open-weight models, under four prompting strategies for causal conclusion identification."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "When LLMs mislabel causality in scientific abstracts, do they pick the wrong conclusion or misjudge the right one?",
+    "original_wording": "To understand where errors arise, we further decompose the end-to-end task into two complementary settings: conclusion extraction and classification given human-annotated conclusions."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How well do LLMs identify causal conclusions in scientific abstracts compared with simpler methods?",
+    "original_wording": "In each setting, we compare LLM performance with non-LLM baselines."
+   },
+   "Q-Q6": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How does LLM accuracy at identifying causal conclusions vary across scientific fields?",
+    "original_wording": "Finally, we conduct a discipline-level analysis to examine cross-field heterogeneity."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions.",
+    "quote": "All eight models systematically produce false-positive causal predictions, misclassifying non-causal conclusions more frequently than missing true causal ones.",
+    "supports": [
+     "E-F6",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim explains which kind of error is more common when models label abstract conclusions.",
+     "Q-Q2": "The tendency to overcall causality limits how reliably models can identify causal conclusions.",
+     "Q-Q3": "The same direction of error occurs across the tested proprietary and open-weight models.",
+     "E-F6": "Comparing errors on causal and non-causal conclusions shows which kind of mistake is more common.",
+     "E-F7": "False-positive rates across models show that overcalling causality is not confined to one model."
+    }
+   },
+   "C-C2a": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q5"
+    ],
+    "statement": "Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal.",
+    "quote": "Thus, supervised fine-tuning improves aggregate accuracy",
+    "supports": [
+     "E-F15"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim gives a point of comparison for proprietary and open-weight LLMs on causal labeling.",
+     "Q-Q5": "The claim identifies an advantage of a supervised baseline on classifying causal conclusions.",
+     "E-F15": "The supervised classifier's aggregate performance supports the conclusion on classification."
+    }
+   },
+   "C-C2b": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q5"
+    ],
+    "statement": "Supervised fine-tuning alone does not reliably prevent false causal labels.",
+    "quote": "but does not automatically resolve calibration.",
+    "supports": [
+     "E-F16"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim shows why comparing models on overall scores alone can miss differences in false causal labels.",
+     "Q-Q5": "The claim identifies a weakness that can persist in a supervised baseline.",
+     "E-F16": "The classification-only comparison shows that supervised training does not guarantee fewer false positives."
+    }
+   },
+   "C-C3": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "statement": "A binary causal label misses distinctions between clear causal claims and language that merely suggests causation.",
+    "quote": "The systematic false-positive pattern suggests causal meaning in abstracts lies on a continuum, often describing mechanisms or associations that invite causal interpretation without being purely causal.",
+    "supports": [
+     "E-F6",
+     "E-F7",
+     "E-F18",
+     "E-F22"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim explains why identifying causal conclusions is harder than assigning a binary label suggests.",
+     "E-F6": "Uneven errors across the labels show that models have more trouble recognizing non-causal conclusions.",
+     "E-F7": "Repeated false causal labels show that the boundary is difficult for different models.",
+     "E-F18": "Some non-causal conclusions still received causal labels after the extraction step was removed.",
+     "E-F22": "Human disagreement before adjudication also shows that the binary boundary is not always clear."
+    }
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "statement": "Better overall performance at detecting causal claims can come with more false causal labels.",
+    "quote": "Results show that all LLMs systematically produce false-positive causal predictions on non-causal abstracts, while also indicating a trade-off between aggregate accuracy and calibration: higher aggregate F1 is often associated with higher false-positive rate.",
+    "supports": [
+     "E-F7",
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim explains why a better overall score does not necessarily mean fewer false causal labels.",
+     "Q-Q5": "The claim shows why comparisons with supervised baselines should consider false positives as well as overall scores.",
+     "E-F7": "False-positive rates provide the error measure that can diverge from overall model performance.",
+     "E-F15": "The supervised classifier's overall score supplies one side of the comparison with LLMs.",
+     "E-F16": "The classification-only false-positive rates supply the other side of the comparison with overall scores."
+    }
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "statement": "LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings.",
+    "quote": "LLM-based causal extraction should therefore be treated as a screening tool requiring human verification, rather than as a replacement for expert judgment, particularly in high-stakes settings such as systematic reviews and policy analysis.",
+    "supports": [
+     "E-F7",
+     "E-F10",
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim distinguishes first-pass screening from reliable standalone judgment.",
+     "E-F7": "False causal labels across models explain why screening results need verification.",
+     "E-F10": "The trade-off between missed and false causal labels limits what a screening setup can establish.",
+     "E-F18": "Persistent false positives show that changing the prompt does not eliminate the need for verification.",
+     "E-F19": "Direct classification still produced false positives, so removing extraction did not remove the need for verification."
+    }
+   },
+   "C-C6": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "statement": "Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions.",
+    "quote": "These results suggest that frontier open-weight models are comparable to proprietary models in identifying causal conclusions from scientific text.",
+    "supports": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim directly compares open-weight and proprietary models on the same task.",
+     "E-F1": "Benchmark scores provide a shared basis for comparing the model families.",
+     "E-F3": "The comparison between open-weight and proprietary models supports the conclusion that their performance is similar."
+    }
+   },
+   "C-C7": {
+    "id": "C-C7",
+    "type": "CLM",
+    "source_id": "C7",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "statement": "The best LLM setup depends on whether false alarms or missed causal claims matter more.",
+    "quote": "The optimal model-prompt configuration therefore depends on the downstream application’s tolerance for false positives versus false negatives.",
+    "supports": [
+     "E-F8",
+     "E-F10",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim explains why model comparisons can favor different setups depending on which error matters most.",
+     "E-F8": "Prompt changes affect the balance between false alarms and missed causal claims.",
+     "E-F10": "Setups that catch more causal claims need not be the ones that produce the fewest false alarms.",
+     "E-F21": "Variation in error patterns across fields helps explain why a setup may not suit every application."
+    }
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Testing only abstracts left causal reasoning elsewhere in full research reports unevaluated.",
+    "quote": "Our evaluation is based on 1,000 English-language abstracts spanning 20 disciplines. Although this provides broad cross-disciplinary coverage, abstracts may not capture causal reasoning distributed across full paper sections (Teufel, 1999).",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F20",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "E-F1": "End-to-end scores do not establish how well models identify causal conclusions in full reports.",
+     "E-F2": "Comparisons of prompting strategies do not cover longer texts with reasoning spread across sections.",
+     "E-F6": "The observed error pattern may change when models see causal reasoning elsewhere in a report.",
+     "E-F7": "Abstract-only false-positive rates may not carry over to judgments informed by full reports.",
+     "E-F20": "Field comparisons use only the causal information presented in abstracts.",
+     "E-F21": "Differences across fields may change when models have access to the full reports."
+    }
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Binary reference labels forced graded scientific claims into causal or non-causal categories.",
+    "quote": "Our binary causal/non-causal scheme, which aims to support consistent evaluation across disciplines, does not capture the graded nature of scientific causal claims (Yu et al., 2019), representing an important direction for future work.",
+    "applies_to": [
+     "E-F1",
+     "E-F6",
+     "E-F7",
+     "E-F15",
+     "E-F22"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall scores measure agreement with binary labels, not judgment of how strongly a conclusion implies causation.",
+     "E-F6": "A counted error can reflect a borderline claim that the labels force into one class.",
+     "E-F7": "A false positive can be a claim that suggests causation but does not meet the binary standard.",
+     "E-F15": "The classifier comparison does not test whether systems can distinguish degrees of causal meaning.",
+     "E-F22": "Human agreement reflects choices between binary labels, not agreement on degrees of causal meaning."
+    }
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Uncontrolled updates to hosted models limited reproducibility across API versions.",
+    "quote": "Because model versioning and internal updates are beyond our control, results may vary over time or across API versions.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F1": "The reported end-to-end scores may change after a hosted model update.",
+     "E-F2": "The measured differences between prompt setups may change across model versions.",
+     "E-F3": "The comparison between model families reflects the hosted versions tested.",
+     "E-F6": "The balance between kinds of classification errors may change after updates.",
+     "E-F7": "False-positive rates may not reproduce on later API versions.",
+     "E-F8": "The effect of changing prompts may depend on the hosted model version.",
+     "E-F9": "Results for the tested prompts may change if providers update the models.",
+     "E-F10": "The best setup for avoiding a particular error may change with a new model version."
+    }
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Excluding biomedical abstracts that Claude Opus 4.6 refused made its scores conditional on API coverage.",
+    "quote": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F20",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "The aggregate scores do not count omitted refusals as failed judgments.",
+     "E-F2": "Model and prompt comparisons may not use the same set of abstracts.",
+     "E-F6": "The error breakdown does not include biomedical abstracts that the API refused.",
+     "E-F7": "The false-positive rate describes scored abstracts only, not every abstract submitted.",
+     "E-F20": "The omissions reduce scoring coverage in biomedical fields.",
+     "E-F24": "The excluded cases are coverage failures rather than scored classification errors."
+    }
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Few non-causal abstracts per field made discipline-level performance estimates imprecise.",
+    "quote": "Per-discipline CIs are naturally wider due to smaller within-discipline sample sizes (50 abstracts per field, with 1–25 non-causal cases).",
+    "applies_to": [
+     "E-F20",
+     "E-F21",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "E-F20": "Sparse non-causal cases make field-level false-positive estimates sensitive to individual abstracts.",
+     "E-F21": "Small within-field samples make differences between disciplines less precise.",
+     "E-F23": "The class counts show which fields have the least data for estimating errors on non-causal conclusions."
+    }
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "SBERT similarity can fall when wording changes even if the extraction preserves the causal meaning.",
+    "quote": "The metric is nevertheless sensitive to phrasing variation rather than a direct measure of causal semantics, which we note as a caveat when interpreting extraction-only results.",
+    "applies_to": [
+     "E-F11",
+     "E-F12",
+     "E-F14",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F11": "Low similarity can make a sound extraction look like an extraction error.",
+     "E-F12": "Some apparent recoveries may be correct labels following an adequate paraphrase.",
+     "E-F14": "An extraction score can reflect wording differences as well as loss of causal content.",
+     "E-F17": "Association with human ratings does not make similarity a direct measure of causal meaning."
+    }
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "The study did not test a supervised pipeline that both extracted conclusions and classified them.",
+    "quote": "The higher aggregate F1 achieved by the fine-tuned SciBERT model for conclusion extraction suggests the potential of an end-to-end pipeline that combines a supervised conclusion extractor with a supervised classifier, providing a natural direction for future work.",
+    "applies_to": [
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F15": "A supervised result on one stage does not establish performance for a fully supervised pipeline.",
+     "E-F16": "Classification-only false-positive rates do not show what would happen after supervised extraction."
+    }
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C1",
+    "link": "E-F16",
+    "reason": "The quoted conclusion concerns the direction of errors across LLMs, not whether that direction depends on model size."
+   },
+   {
+    "node": "C-C2b",
+    "link": "E-F8",
+    "reason": "The prompting comparison does not test whether supervised fine-tuning alone prevents false causal labels."
+   },
+   {
+    "node": "C-C3",
+    "link": "Q-Q6",
+    "reason": "The quoted conclusion explains ambiguity in binary labels but does not compare fields."
+   },
+   {
+    "node": "C-C4",
+    "link": "Q-Q6",
+    "reason": "The quoted trade-off does not say how performance varies by field."
+   },
+   {
+    "node": "C-C4",
+    "link": "E-F20",
+    "reason": "Cross-field performance differences do not by themselves establish the quoted trade-off."
+   },
+   {
+    "node": "C-C4",
+    "link": "E-F21",
+    "reason": "The discipline-level analysis does not directly establish the quoted trade-off."
+   },
+   {
+    "node": "C-C7",
+    "link": "Q-Q6",
+    "reason": "The claim concerns which errors an application can tolerate, not how accuracy varies across fields."
+   }
+  ],
+  "writing_rules": {
+   "E-F4": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F5": {
+    "chars": 248,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-0.860",
+     "-0.874",
+     "-34.6",
+     "-57.5"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F12": {
+    "chars": 221,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SBERT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SBERT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F18": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F19": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F22": {
+    "chars": 227,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F23": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "E-F24": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q1": {
+    "chars": 92,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 70,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 106,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 114,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 99,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q6": {
+    "chars": 86,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2a": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2b": {
+    "chars": 75,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3": {
+    "chars": 114,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 108,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "C-C6": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C7": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 92,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 93,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 82,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 99,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F1": {
+   "node": {
+    "id": "E-F1",
+    "type": "EVD",
+    "source_id": "F1",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini 3.1 Pro with basic prompting best classified conclusions as causal or non-causal in 1,000 multidisciplinary AI4Science abstracts against author labels (weighted F1 score: 0.853 vs. 0.834 for Claude Opus 4.6 and 0.799 for GPT-4o mini).",
+    "quote": "As shown in Table 1, among the Basic configurations, Gemini achieves the highest performance with a weighted F1 of 0.853, followed by Claude Opus (0.834), Llama (0.831), and Qwen (0.830).",
+    "page": 4
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.909,
+     "numbers_in_source": 0.95
+    },
+    "score": 0.909,
+    "spread": 0.142
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F1",
+    "details": [
+     {
+      "detail": "Gemini 3.1 Pro with basic prompting best classified conclusions as causal or non-causal",
+      "verdict": "supported",
+      "words": "among the Basic configurations, Gemini achieves the highest performance with a weighted F1 of 0.853"
+     },
+     {
+      "detail": "in 1,000 multidisciplinary AI4Science abstracts against author labels",
+      "verdict": "supported",
+      "words": "1,000 scientific abstracts spanning 20 natural and biomedical disciplines from the AI4Science corpus ... Consensus causal vs non-causal labels manually annotated and adjudicated by two authors"
+     },
+     {
+      "detail": "weighted F1 score: 0.853 vs. 0.834 for Claude Opus 4.6 and 0.799 for GPT-4o mini",
+      "verdict": "supported",
+      "words": "Gemini achieves the highest performance with a weighted F1 of 0.853, followed by Claude Opus (0.834) ... GPT-4o mini reaching 0.799"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F2": {
+   "node": {
+    "id": "E-F2",
+    "type": "EVD",
+    "source_id": "F2",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini 3.1 Pro and other models classified conclusions in multidisciplinary AI4Science abstracts; basic prompting beat all alternatives for 3 of 8 models (weighted F1 score: 0.853 for Gemini 3.1 Pro basic vs. 0.711 for GPT-4o mini self-refinement).",
+    "quote": "The Basic prompt achieves the best performance for three of the eight models (Gemini, Llama, and GPT-5), and ties with CoT as the best for GPT-4o mini.",
+    "page": 4
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 248,
+    "length_ok": false,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.883,
+     "numbers_in_source": 0.952
+    },
+    "score": 0.883,
+    "spread": 0.076
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F2",
+    "details": [
+     {
+      "detail": "Gemini 3.1 Pro and other models classified conclusions in multidisciplinary AI4Science abstracts",
+      "verdict": "supported",
+      "words": "1,000 scientific abstracts spanning 20 natural and biomedical disciplines from the AI4Science corpus ... Eight frontier LLMs paired with four prompting strategies"
+     },
+     {
+      "detail": "basic prompting beat all alternatives for 3 of 8 models",
+      "verdict": "supported",
+      "words": "The Basic prompt achieves the best performance for three of the eight models (Gemini, Llama, and GPT-5), and ties with CoT as the best for GPT-4o mini."
+     },
+     {
+      "detail": "weighted F1 score: 0.853 for Gemini 3.1 Pro basic vs. 0.711 for GPT-4o mini self-refinement",
+      "verdict": "supported",
+      "words": "Gemini 3.1 Pro Basic Weighted F1 0.853 ... GPT-4o mini 0.799 0.793 0.799 0.711"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F3": {
+   "node": {
+    "id": "E-F3",
+    "type": "EVD",
+    "source_id": "F3",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Qwen 3.5 397B with few-shot prompting tied Claude Opus 4.6 for best causal classification of conclusions in multidisciplinary AI4Science abstracts (weighted F1 score: 0.836 each; basic: 0.830 for Qwen 3.5 397B vs. 0.831 for Llama 3.3 70B).",
+    "quote": "Under Basic prompting, Llama ranks third and Qwen fourth; under Few-Shot prompting, Qwen ties Claude Opus for the best result across all models, with a weighted F1 of 0.836.",
+    "page": 4
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 239,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.927,
+     "numbers_in_source": 0.958
+    },
+    "score": 0.927,
+    "spread": 0.082
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F3",
+    "details": [
+     {
+      "detail": "Qwen 3.5 397B with few-shot prompting tied Claude Opus 4.6 for best causal classification",
+      "verdict": "partly",
+      "words": "under Few-Shot prompting, Qwen ties Claude Opus for the best result across all models, with a weighted F1 of 0.836"
+     },
+     {
+      "detail": "in multidisciplinary AI4Science abstracts",
+      "verdict": "supported",
+      "words": "1,000 scientific abstracts spanning 20 disciplines from the AI4Science corpus"
+     },
+     {
+      "detail": "weighted F1 score: 0.836 each; basic: 0.830 for Qwen 3.5 397B vs. 0.831 for Llama 3.3 70B",
+      "verdict": "supported",
+      "words": "Llama 3.3 70B (0.831) ... Qwen 3.5 397B (0.830) ... Qwen ties Claude Opus for the best result across all models, with a weighted F1 of 0.836"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Clarify that Qwen 3.5 397B tied Claude Opus 4.6 for the best score specifically under few-shot prompting (not across all prompting strategies)."
+   },
+   "status": "pass with notes"
+  },
+  "E-F6": {
+   "node": {
+    "id": "E-F6",
+    "type": "EVD",
+    "source_id": "F6",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini 3.1 Pro, GPT-5 and the other models with basic prompting scored higher on causal than non-causal conclusions in multidisciplinary abstracts labeled by two authors (F1 score: 0.867-0.901 causal vs. 0.581-0.715 non-causal).",
+    "quote": "GPT-5 0.884 0.581 51.5 6.5 −0.002 −15.0 −0.007 +1.9 −0.014 +8.1 7.5",
+    "page": 6
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 228,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.715",
+     "-0.901"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.846,
+     "numbers_in_source": 0.898
+    },
+    "score": 0.846,
+    "spread": 0.22
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F6",
+    "details": [
+     {
+      "detail": "Gemini 3.1 Pro, GPT-5 and the other models with basic prompting scored higher on causal than non-causal conclusions",
+      "verdict": "supported",
+      "words": "Under Basic prompting, all 8 LLMs show a systematic class-level F1 asymmetry"
+     },
+     {
+      "detail": "in multidisciplinary abstracts labeled by two authors",
+      "verdict": "supported",
+      "words": "1,000 scientific abstracts spanning 20 disciplines ... Consensus causal vs non-causal labels manually annotated by two authors"
+     },
+     {
+      "detail": "F1 score: 0.867-0.901 causal vs. 0.581-0.715 non-causal",
+      "verdict": "supported",
+      "words": "The F1 score on truly causal conclusions ranges from 0.867 to 0.901, whereas that on truly non-causal conclusions ranges from 0.581 to 0.715"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F7": {
+   "node": {
+    "id": "E-F7",
+    "type": "EVD",
+    "source_id": "F7",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Gemini 3.1 Pro, GPT-5 and the other models using basic prompts mislabeled non-causal conclusions more often than they missed causal ones in multidisciplinary abstracts (false-positive rate: 29.2-51.5% vs. missed rate: 6.5-14.9%).",
+    "quote": "The false-positive rate is also high, ranging from 29.2% for Gemini (95% CI [23.7%, 34.5%]) to 51.5% for GPT-5 (95% CI [45.8%, 57.5%]).",
+    "page": 5
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-14.9",
+     "-51.5"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.814,
+     "numbers_in_source": 0.915
+    },
+    "score": 0.814,
+    "spread": 0.075
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F7",
+    "details": [
+     {
+      "detail": "Gemini 3.1 Pro, GPT-5 and the other models using basic prompts mislabeled non-causal conclusions more often than they missed causal ones in multidisciplinary abstracts",
+      "verdict": "supported",
+      "words": "Under Basic prompting, all 8 LLMs exhibit high false-positive rates on truly non-causal abstracts ... compared with much lower missed rates on truly causal abstracts"
+     },
+     {
+      "detail": "false-positive rate: 29.2-51.5%",
+      "verdict": "supported",
+      "words": "The false-positive rate is also high, ranging from 29.2% for Gemini (95% CI [23.7%, 34.5%]) to 51.5% for GPT-5 (95% CI [45.8%, 57.5%])."
+     },
+     {
+      "detail": "missed rate: 6.5-14.9%",
+      "verdict": "supported",
+      "words": "GPT-5 0.884 0.581 51.5 6.5 ... GPT-4o 0.867 0.647 31.9 14.9"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F8": {
+   "node": {
+    "id": "E-F8",
+    "type": "EVD",
+    "source_id": "F8",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude Sonnet 4.5 and the other models labeled fewer non-causal conclusions as causal in multidisciplinary abstracts with few-shot than basic prompts (false-positive rate: down 13.3 percentage points on average; F1 score: weighted -0.007; non-causal +0.026).",
+    "quote": "Across all eight models, Few-Shot examples reduce false positives by an average of 13.3 percentage points, with Claude Sonnet showing the largest reduction (−28.0 pp).",
+    "page": 5
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 258,
+    "length_ok": false,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.761,
+     "numbers_in_source": 0.86
+    },
+    "score": 0.761,
+    "spread": 0.263
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F8",
+    "details": [
+     {
+      "detail": "Claude Sonnet 4.5 and the other models labeled fewer non-causal conclusions as causal in multidisciplinary abstracts with few-shot than basic prompts",
+      "verdict": "supported",
+      "words": "Across all eight models, Few-Shot examples reduce false positives by an average of 13.3 percentage points, with Claude Sonnet showing the largest reduction (−28.0 pp)."
+     },
+     {
+      "detail": "false-positive rate: down 13.3 percentage points on average",
+      "verdict": "supported",
+      "words": "reduce false positives by an average of 13.3 percentage points"
+     },
+     {
+      "detail": "F1 score: weighted -0.007; non-causal +0.026",
+      "verdict": "partly",
+      "words": "Six of the eight models also improve their non-causal F1 under Few-Shot prompting (mean ∆ = +0.026, Table B.1) ... This effect is largely neutral in aggregate weighted F1 (mean ∆ = −0.007)"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify that -0.007 and +0.026 are mean changes in weighted and non-causal F1 across the eight models."
+   },
+   "status": "needs JP review"
+  },
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Claude Sonnet 4.5 classified conclusions in multidisciplinary abstracts less well with chain-of-thought than basic prompting, while GPT-4o and Claude Opus 4.6 improved (weighted F1 score changes: -0.019 vs. +0.017 and +0.001).",
+    "quote": "It notably degrades Claude Sonnet (−0.019 in weighted F1, Table 1), mainly through over-correction: its missed rate triples from 0.077 under Basic to 0.236 under CoT (see Table B.1).",
+    "page": 5
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.743,
+     "numbers_in_source": 0.84
+    },
+    "score": 0.743,
+    "spread": 0.251
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "Claude Sonnet 4.5 classified conclusions in multidisciplinary abstracts less well with chain-of-thought than basic prompting (-0.019)",
+      "verdict": "supported",
+      "words": "It notably degrades Claude Sonnet (−0.019 in weighted F1, Table 1)"
+     },
+     {
+      "detail": "while GPT-4o and Claude Opus 4.6 improved (+0.017 and +0.001)",
+      "verdict": "supported",
+      "words": "CoT improves weighted F1 for only two of the eight models (Claude Opus and GPT-4o) ... +0.017 ... Claude Opus 4.6 ... +0.001"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-4o mini classified conclusions in multidisciplinary abstracts worse with self-refinement than basic prompting, while Claude Opus 4.6 improved (weighted F1 score change: -0.088 vs. +0.012; predictions flipped: 40.1% vs. 5.8%).",
+    "quote": "GPT-4o mini flips 40.1% of predictions but achieves no net improvement (0.0 pp)",
+    "page": 5
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 229,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.834,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.834,
+    "spread": 0.157
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-4o mini classified conclusions in multidisciplinary abstracts worse with self-refinement than basic prompting (-0.088; predictions flipped: 40.1%)",
+      "verdict": "supported",
+      "words": "GPT-4o mini flips 40.1% of predictions ... ΔF1,w = −0.088"
+     },
+     {
+      "detail": "while Claude Opus 4.6 improved (+0.012; predictions flipped: 5.8%)",
+      "verdict": "supported",
+      "words": "Claude Opus 4.6 achieves the largest weighted F1 gain (+0.012, −4.3 pp FPR, 5.8% flips)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-5, GPT-4o mini and the other models using basic prompts misclassified conclusions in multidisciplinary abstracts mostly when their extracts resembled the authors' versions (59-74% of errors vs. 26.4-41.2% below 0.7 SBERT cosine similarity).",
+    "quote": "Across all models, using a threshold of 0.7 to identify high-similarity extractions, 26–41% of end-to-end errors are associated with imperfect extraction, while 59–74% occur despite high-similarity extractions.",
+    "page": 6
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 244,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-41.2",
+     "-74"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SBERT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.699,
+     "numbers_in_source": 0.817
+    },
+    "score": 0.699,
+    "spread": 0.271
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "GPT-5, GPT-4o mini and the other models using basic prompts misclassified conclusions in multidisciplinary abstracts mostly when their extracts resembled the authors' versions",
+      "verdict": "supported",
+      "words": "Across all models, using a threshold of 0.7 to identify high-similarity extractions, 26–41% of end-to-end errors are associated with imperfect extraction, while 59–74% occur despite high-similarity extractions."
+     },
+     {
+      "detail": "59-74% of errors vs. 26.4-41.2% below 0.7 SBERT cosine similarity",
+      "verdict": "supported",
+      "words": "GPT-5 64.4 13.4 17.4 4.8 26.4 ... GPT-4o mini 54.8 11.7 25.3 8.2 41.2 ... 59–74% occur despite high-similarity extractions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "GPT-5, GPT-4o mini and the other models with basic prompts classified human-annotated conclusions from multidisciplinary abstracts less well than in the end-to-end setting (mean weighted F1 score: 0.801 vs. 0.823).",
+    "quote": "Notably, providing models with human-annotated conclusions does not consistently improve aggregate performance over the end-to-end setting; weighted F1 decreases by 0.022 on average across the eight LLMs.",
+    "page": 7
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.811,
+     "numbers_in_source": 0.924
+    },
+    "score": 0.811,
+    "spread": 0.096
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-5, GPT-4o mini and the other models with basic prompts classified author-extracted conclusions from multidisciplinary abstracts less well than when given full abstracts (mean weighted F1 score: 0.801 vs. 0.823).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.565,
+      "numbers_in_source": 0.908
+     },
+     "score": 0.565,
+     "spread": 0.535
+    },
+    "numbers": [
+     {
+      "number": "0.801",
+      "found_in": "span",
+      "where": "Table B.2 Mean row (HA input) in span, numbers_list, and screenshot"
+     },
+     {
+      "number": "0.823",
+      "found_in": "span",
+      "where": "Table B.2 Mean row (E2E) in span, numbers_list, and screenshot"
+     }
+    ],
+    "fidelity_problems": [
+     "Says author-extracted conclusions instead of human-annotated conclusions",
+     "Says when given full abstracts instead of in the end-to-end setting"
+    ],
+    "verdict": "rewrite",
+    "proposal": "GPT-5, GPT-4o mini and the other models with basic prompts classified human-annotated conclusions from multidisciplinary abstracts less well than in the end-to-end setting (mean weighted F1 score: 0.801 vs. 0.823).",
+    "changes": [
+     {
+      "old": "author-extracted",
+      "new": "human-annotated",
+      "reason": "Source specifies human-annotated conclusions, not author-extracted"
+     },
+     {
+      "old": "when given full abstracts",
+      "new": "in the end-to-end setting",
+      "reason": "Source compares against the end-to-end setting rather than explicitly full abstracts"
+     }
+    ],
+    "note": "Replaced 'author-extracted' with 'human-annotated' and aligned the comparator with 'in the end-to-end setting' as stated in the source.",
+    "accepted": true,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 214,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.811,
+      "numbers_in_source": 0.924
+     },
+     "score": 0.811,
+     "spread": 0.096
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "GPT-5, GPT-4o mini and the other models with basic prompts classified author-extracted conclusions from multidisciplinary abstracts less well than when given full abstracts",
+      "verdict": "supported",
+      "words": "Notably, providing models with human-annotated conclusions does not consistently improve aggregate performance over the end-to-end setting; weighted F1 decreases by 0.022 on average across the eight LLMs."
+     },
+     {
+      "detail": "mean weighted F1 score: 0.801 vs. 0.823",
+      "verdict": "supported",
+      "words": "Mean 0.823 0.801 −0.022"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by gemini-4-neon)"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Qwen 3.5 397B and the other models using basic prompts extracted conclusions from multidisciplinary abstracts closer to author annotations than rule-based methods (mean SBERT cosine similarity: 0.740-0.782 vs. 0.592-0.686).",
+    "quote": "LLM extractions consistently outperform all rule-based baselines, with the best LLM (Qwen) exceeding the best heuristic (last 30% of abstract) by 0.096 in mean cosine similarity.",
+    "page": 14
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 223,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.686",
+     "-0.782"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SBERT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.821,
+     "numbers_in_source": 0.905
+    },
+    "score": 0.821,
+    "spread": 0.216
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "Qwen 3.5 397B and the other models using basic prompts extracted conclusions from multidisciplinary abstracts closer to author annotations than rule-based methods",
+      "verdict": "supported",
+      "words": "LLM extractions consistently outperform all rule-based baselines, with the best LLM (Qwen) exceeding the best heuristic (last 30% of abstract) by 0.096 in mean cosine similarity."
+     },
+     {
+      "detail": "mean SBERT cosine similarity: 0.740-0.782 vs. 0.592-0.686",
+      "verdict": "supported",
+      "words": "LLM mean SBERT cosine similarity ranges from 0.740 (GPT-4o mini ...) to 0.782 (Qwen 3.5 397B ...), whereas rule-based heuristics range from 0.592 (last sentence ...) to 0.686 (last 30% of abstract ...)"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Fine-tuned SciBERT beat Gemini 3.1 Pro and the other models using basic prompts at classifying author-extracted conclusions from multidisciplinary abstracts (weighted F1 score: 0.842 vs. 0.749-0.820; SciBERT non-causal F1 score: 0.682).",
+    "quote": "For causal classification, however, the picture is more nuanced: fine-tuned SciBERT (Beltagy et al., 2019) achieves the highest aggregate weighted F1 of 0.842, surpassing all eight LLMs by 2.2 to 9.3 percentage points.",
+    "page": 7
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 236,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.820"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.778,
+     "numbers_in_source": 0.913
+    },
+    "score": 0.778,
+    "spread": 0.22
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "Fine-tuned SciBERT beat Gemini 3.1 Pro and the other models using basic prompts at classifying author-extracted conclusions from multidisciplinary abstracts",
+      "verdict": "supported",
+      "words": "fine-tuned SciBERT (Beltagy et al., 2019) achieves the highest aggregate weighted F1 of 0.842, surpassing all eight LLMs by 2.2 to 9.3 percentage points."
+     },
+     {
+      "detail": "weighted F1 score: 0.842 vs. 0.749-0.820",
+      "verdict": "supported",
+      "words": "The strongest LLM, Gemini, reaches 0.820, while GPT-4o mini ranks lowest at 0.749."
+     },
+     {
+      "detail": "SciBERT non-causal F1 score: 0.682",
+      "verdict": "supported",
+      "words": "SciBERT (fine-tuned) 0.842 0.682 0.358"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Fine-tuned SciBERT mislabeled more author-extracted non-causal conclusions from multidisciplinary abstracts than most models using basic prompts, but fewer than GPT-5 (false-positive rate: 0.358 vs. 0.127-0.308 and 0.396).",
+    "quote": "While SciBERT achieves the highest aggregate F1, its false-positive rate (0.358) is higher than that of seven of the eight LLMs. Classical TF-IDF classifiers exhibit the highest false-positive rates (0.427–0.750).",
+    "page": 7
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 222,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-0.308"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.784,
+     "numbers_in_source": 0.904
+    },
+    "score": 0.784,
+    "spread": 0.122
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "Fine-tuned SciBERT mislabeled more author-extracted non-causal conclusions from multidisciplinary abstracts than most models using basic prompts, but fewer than GPT-5",
+      "verdict": "supported",
+      "words": "While SciBERT achieves the highest aggregate F1, its false-positive rate (0.358) is higher than that of seven of the eight LLMs."
+     },
+     {
+      "detail": "false-positive rate: 0.358 vs. 0.127-0.308 and 0.396",
+      "verdict": "supported",
+      "words": "SciBERT (fine-tuned) ... 0.358 ... GPT-4o mini ... 0.127 ... Llama 3.3 70B ... 0.308 ... GPT-5 0.799 0.611 0.396"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F20": {
+   "node": {
+    "id": "E-F20",
+    "type": "EVD",
+    "source_id": "F20",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 32 model and prompt combinations, causal classification of conclusions in abstracts from 20 disciplines scored higher and varied less in biomedical than in several physical sciences (biomedical median weighted F1 scores near or above 0.9).",
+    "quote": "By contrast, several physical-science disciplines, including Materials Science, Biochemistry/Molecular Biology, Chemistry, and Condensed Matter Physics, show lower median scores and wider variation, suggesting greater sensitivity to model and prompt choice.",
+    "page": 8
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 246,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.899,
+     "numbers_in_source": 0.937
+    },
+    "score": 0.899,
+    "spread": 0.09
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F20",
+    "details": [
+     {
+      "detail": "Across 32 model and prompt combinations, causal classification of conclusions in abstracts from 20 disciplines",
+      "verdict": "supported",
+      "words": "Across all 32 model-prompt configurations on 20 disciplines"
+     },
+     {
+      "detail": "scored higher and varied less in biomedical than in several physical sciences",
+      "verdict": "supported",
+      "words": "Biomedical disciplines ... achieve the highest median weighted F1 scores, approaching or exceeding 0.9 across model-prompt configurations ... several physical-science disciplines ... show lower median scores and wider variation"
+     },
+     {
+      "detail": "biomedical median weighted F1 scores near or above 0.9",
+      "verdict": "supported",
+      "words": "approaching or exceeding 0.9 across model-prompt configurations"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F21": {
+   "node": {
+    "id": "E-F21",
+    "type": "EVD",
+    "source_id": "F21",
+    "tier": "primary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "Across 32 model and prompt combinations, models more often correctly rejected causal labels for author-labeled non-causal conclusions in biomedical abstracts than in physical and chemical science abstracts (mean specificity: 0.669 vs. 0.588).",
+    "quote": "Low-specificity configurations are concentrated among GPT-family models, consistent with their higher false-positive rates in Table 2.",
+    "page": 8
+   },
+   "author": "sol",
+   "how": "single author draft (no critique or vote)",
+   "writing_rules": {
+    "chars": 242,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.899,
+     "numbers_in_source": 0.938
+    },
+    "score": 0.899,
+    "spread": 0.137
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F21",
+    "details": [
+     {
+      "detail": "Across 32 model and prompt combinations, models more often correctly rejected causal labels for author-labeled non-causal conclusions in biomedical abstracts than in physical and chemical science abstracts",
+      "verdict": "supported",
+      "words": "biomedical disciplines achieve mean specificity of 0.669 across model–prompt configurations, compared with 0.588 for physical and chemical disciplines ... driven primarily by more reliable rejection of non-causal conclusions"
+     },
+     {
+      "detail": "mean specificity: 0.669 vs. 0.588",
+      "verdict": "supported",
+      "words": "mean specificity of 0.669 ... compared with 0.588 for physical and chemical disciplines"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F4": {
+   "node": {
+    "id": "E-F4",
+    "type": "EVD",
+    "source_id": "F4",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_reasons": {
+     "E-F1": "The accuracy range shows how closely the best and worst setups matched the human labels.",
+     "E-F2": "The endpoints show how much end-to-end accuracy varied across model and prompt combinations."
+    },
+    "statement": "Gemini 3.1 Pro with Basic prompting matched human causal labels on scientific abstracts most accurately across 32 setups, and GPT-4o mini with SR prompting matched them least accurately (accuracy: 0.853 vs. 0.698).",
+    "quote": "Basic 0.853 0.901 0.715 0.808 0.853",
+    "page": 13,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 214,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.929,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.929,
+    "spread": 0.049
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F4",
+    "details": [
+     {
+      "detail": "Gemini 3.1 Pro with Basic prompting matched human causal labels on scientific abstracts most accurately across 32 setups (accuracy: 0.853)",
+      "verdict": "supported",
+      "words": "Basic 0.853 0.901 0.715 0.808 0.853"
+     },
+     {
+      "detail": "and GPT-4o mini with SR prompting matched them least accurately (accuracy: 0.698)",
+      "verdict": "supported",
+      "words": "SR 0.698 0.783 0.505 0.644 0.711"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F5": {
+   "node": {
+    "id": "E-F5",
+    "type": "EVD",
+    "source_id": "F5",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "E-F1": "Overlapping intervals show uncertainty in the ranking of models by overall F1 score.",
+     "E-F7": "The nonoverlapping intervals show a clearer difference in false-positive rates than in top models' overall scores."
+    },
+    "statement": "With Basic prompting on scientific abstracts, Gemini 3.1 Pro's F1 score interval overlapped Claude Opus 4.6's, but its false-positive interval fell below GPT-5's (95% intervals: F1 score 0.831-0.874 vs. 0.810-0.860; rate 23.7-34.6% vs. 45.8-57.5%).",
+    "quote": "Gemini 3.1 Pro 0.853 [0.831, 0.874] 29.2 [23.7, 34.6]",
+    "page": 13,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 248,
+    "length_ok": false,
+    "numbers_not_on_card": [
+     "-0.860",
+     "-0.874",
+     "-34.6",
+     "-57.5"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.897,
+     "numbers_in_source": 0.953
+    },
+    "score": 0.897,
+    "spread": 0.077
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F5",
+    "details": [
+     {
+      "detail": "With Basic prompting on scientific abstracts, Gemini 3.1 Pro's F1 score interval overlapped Claude Opus 4.6's (95% intervals: F1 score 0.831-0.874 vs. 0.810-0.860)",
+      "verdict": "partly",
+      "words": "Gemini 3.1 Pro 0.853 [0.831, 0.874] ... Claude Opus 4.6 [0.810, 0.860] ... Weighted F1 differences between top-tier configurations are within overlapping CIs"
+     },
+     {
+      "detail": "but its false-positive interval fell below GPT-5's (rate 23.7-34.6% vs. 45.8-57.5%)",
+      "verdict": "supported",
+      "words": "Gemini 3.1 Pro 0.853 [0.831, 0.874] 29.2 [23.7, 34.6] ... GPT-5 0.805 [0.777, 0.830] 51.5 [45.8, 57.5]"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Specify 'weighted F1 score' rather than 'F1 score' to distinguish it from macro and per-class F1."
+   },
+   "status": "needs JP review"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11",
+     "E-F13"
+    ],
+    "link_reasons": {
+     "E-F11": "A correct final label did not always mean the model had extracted the conclusion accurately.",
+     "E-F13": "The recovery rates show how often low extraction similarity and a correct final label occurred together."
+    },
+    "statement": "Claude Opus 4.6 and GPT-4o mini with Basic prompting sometimes matched human causal labels on scientific abstracts despite low similarity to human-extracted conclusions (SBERT cosine below 0.7; recovery: 15.3% vs. 25.3%).",
+    "quote": "We also observe a complementary “lucky recovery” pattern: in 15–25% of cases, models produce imperfect extractions but still assign the correct end-to-end label.",
+    "page": 6,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 221,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SBERT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.806,
+     "numbers_in_source": 0.95
+    },
+    "score": 0.806,
+    "spread": 0.196
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "Claude Opus 4.6 and GPT-4o mini with Basic prompting sometimes matched human causal labels on scientific abstracts despite low similarity to human-extracted conclusions",
+      "verdict": "supported",
+      "words": "We also observe a complementary “lucky recovery” pattern: in 15–25% of cases, models produce imperfect extractions but still assign the correct end-to-end label."
+     },
+     {
+      "detail": "SBERT cosine below 0.7; recovery: 15.3% vs. 25.3%",
+      "verdict": "supported",
+      "words": "Claude Opus 4.6 66.5 12.1 15.3 6.1 33.5 ... GPT-4o mini 54.8 11.7 25.3 8.2 41.2"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F11",
+     "E-F12",
+     "E-F14"
+    ],
+    "link_reasons": {
+     "E-F11": "Human ratings show what the similarity measure captures when separating extraction from classification errors.",
+     "E-F12": "Human ratings show that low similarity did not necessarily mean the extraction lost causal meaning.",
+     "E-F14": "Comparing SBERT similarity with human ratings tests the measure used to score extraction."
+    },
+    "statement": "GPT-4o with Basic prompting preserved causal meaning in 100 sampled scientific abstract extractions by human ratings, which rose with SBERT similarity (mean score: 4.44 of 5; Spearman correlation: 0.397; Pearson correlation: 0.412).",
+    "quote": "Mean human scores increase monotonically with SBERT cosine (Table B.5), with a statistically significant Spearman correlation of ρ = 0.397 (p < 0.0001) and Pearson r = 0.412 (p < 0.0001).",
+    "page": 14,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [
+     "SBERT"
+    ],
+    "caps_ok": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.91,
+     "numbers_in_source": 0.942
+    },
+    "score": 0.91,
+    "spread": 0.078
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "GPT-4o with Basic prompting preserved causal meaning in 100 sampled scientific abstract extractions by human ratings",
+      "verdict": "partly",
+      "words": "LLM extractions preserve causal content well in the majority of cases (mean score 4.44/5, with 79% of pairs receiving a score of 4 or 5)"
+     },
+     {
+      "detail": "which rose with SBERT similarity (mean score: 4.44 of 5; Spearman correlation: 0.397; Pearson correlation: 0.412)",
+      "verdict": "supported",
+      "words": "Mean human scores increase monotonically with SBERT cosine (Table B.5), with a statistically significant Spearman correlation of ρ = 0.397 (p < 0.0001) and Pearson r = 0.412 (p < 0.0001)."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Qualify that GPT-4o preserved causal meaning well in the majority of the 100 sampled extractions rather than implying all 100."
+   },
+   "status": "needs JP review"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F8",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F7": "The case study shows that false causal labels can persist across prompts.",
+     "E-F8": "The comparison shows which persistent false positives few-shot prompting was more likely to correct.",
+     "E-F11": "Providing human-extracted conclusions distinguished extraction errors from errors that persisted at classification."
+    },
+    "statement": "GPT-5 with few-shot prompting corrected 34 of 117 persistent false causal labels on scientific abstracts, recovering more often from extraction errors than from errors that remained with human-extracted conclusions (43.1% vs. 18.2%).",
+    "quote": "Few-Shot prompting resolves 34 of the 117 persistent false positives (29.1%), recovering 22 extraction-induced cases (43.1%) versus 12 classification-inherent cases (18.2%).",
+    "page": 15,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 233,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.897,
+     "numbers_in_source": 0.97
+    },
+    "score": 0.897,
+    "spread": 0.128
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "GPT-5 with few-shot prompting corrected 34 of 117 persistent false causal labels on scientific abstracts",
+      "verdict": "supported",
+      "words": "Few-Shot prompting resolves 34 of the 117 persistent false positives (29.1%)"
+     },
+     {
+      "detail": "recovering more often from extraction errors than from errors that remained with human-extracted conclusions (43.1% vs. 18.2%)",
+      "verdict": "supported",
+      "words": "recovering 22 extraction-induced cases (43.1%) versus 12 classification-inherent cases (18.2%) ... Extraction-induced 51 (43.6%) 51/51 22/51 ... Classification-inherent 66 (56.4%) 0/66 12/66"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F19": {
+   "node": {
+    "id": "E-F19",
+    "type": "EVD",
+    "source_id": "F19",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F7",
+     "E-F11"
+    ],
+    "link_reasons": {
+     "E-F7": "False-positive rates differed even more across models when they classified abstracts directly.",
+     "E-F11": "Removing extraction did not remove differences in false-positive rates across models."
+    },
+    "statement": "Four models directly classified 200 scientific abstracts against human causal labels, with wider false-positive gaps than after extraction and GPT-5 still most prone to false positives and Qwen 3.5 397B best calibrated.",
+    "quote": "False-positive rates diverge more sharply than in the end-to-end pipeline, with GPT-5 remaining the most biased and Qwen the most calibrated.",
+    "page": 7,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 219,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.874,
+     "numbers_in_source": 0.908
+    },
+    "score": 0.874,
+    "spread": 0.178
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F19",
+    "details": [
+     {
+      "detail": "Four models directly classified 200 scientific abstracts against human causal labels",
+      "verdict": "supported",
+      "words": "four models (GPT-5, Claude Opus 4.6, Gemini 3.1 Pro, and Qwen 3.5 397B) classified 200 randomly sampled abstracts as causal or non-causal without first extracting a conclusion."
+     },
+     {
+      "detail": "with wider false-positive gaps than after extraction and GPT-5 still most prone to false positives and Qwen 3.5 397B best calibrated",
+      "verdict": "supported",
+      "words": "False-positive rates diverge more sharply than in the end-to-end pipeline, with GPT-5 remaining the most biased and Qwen the most calibrated."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F22": {
+   "node": {
+    "id": "E-F22",
+    "type": "EVD",
+    "source_id": "F22",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F15"
+    ],
+    "link_reasons": {
+     "E-F1": "Independent agreement shows how reliable the human labels were before the annotators resolved disagreements.",
+     "E-F2": "The annotators' agreement qualifies the shared reference standard used to compare setups.",
+     "E-F6": "Human agreement qualifies the reference used to count mistakes on each causal label.",
+     "E-F7": "The raters did not always agree on which conclusions belonged in the non-causal reference class.",
+     "E-F15": "The classifier comparison used consensus labels that the human raters did not always assign independently."
+    },
+    "statement": "The two human raters who set the reference labels for 1,000 AI4Science abstracts across 20 disciplines agreed with each other imperfectly on whether conclusions were causal before resolving disagreements (Cohen's kappa: 0.638).",
+    "quote": "Pre-adjudication Cohen’s κ for the causal/non-causal classification is 0.638, indicating substantial inter-annotator agreement.",
+    "page": 3,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 227,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.789,
+     "numbers_in_source": 0.93
+    },
+    "score": 0.789,
+    "spread": 0.252
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F22",
+    "details": [
+     {
+      "detail": "The two human raters who set the reference labels for 1,000 AI4Science abstracts across 20 disciplines",
+      "verdict": "supported",
+      "words": "1,000 scientific abstracts spanning 20 disciplines from the AI4Science corpus ... Independent binary causal/non-causal annotations by two authors prior to consensus adjudication"
+     },
+     {
+      "detail": "agreed with each other imperfectly on whether conclusions were causal before resolving disagreements (Cohen's kappa: 0.638)",
+      "verdict": "partly",
+      "words": "Pre-adjudication Cohen’s κ for the causal/non-causal classification is 0.638, indicating substantial inter-annotator agreement."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Note that the paper characterizes pre-adjudication Cohen's kappa of 0.638 as substantial inter-annotator agreement rather than only 'imperfectly'."
+   },
+   "status": "pass with notes"
+  },
+  "E-F23": {
+   "node": {
+    "id": "E-F23",
+    "type": "EVD",
+    "source_id": "F23",
+    "tier": "tertiary",
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "link_reasons": {},
+    "statement": "Human raters labeled more of the 1,000 AI4Science abstracts across 20 disciplines causal than non-causal, with the causal share lowest in Materials Science and highest in Organic Chemistry (740 vs. 260 overall; 50% vs. 98%).",
+    "quote": "In the final dataset, 74.0% of abstracts (n=740) are labeled causal, and 26.0% (n=260) are labeled non-causal.",
+    "page": 3
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 224,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.892,
+     "numbers_in_source": 0.963
+    },
+    "score": 0.892,
+    "spread": 0.143
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F23",
+    "details": [
+     {
+      "detail": "Human raters labeled more of the 1,000 AI4Science abstracts across 20 disciplines causal than non-causal (740 vs. 260 overall)",
+      "verdict": "supported",
+      "words": "In the final dataset, 74.0% of abstracts (n=740) are labeled causal, and 26.0% (n=260) are labeled non-causal."
+     },
+     {
+      "detail": "with the causal share lowest in Materials Science and highest in Organic Chemistry (50% vs. 98%)",
+      "verdict": "supported",
+      "words": "Materials Science 25 25 50 ... Organic Chemistry 49 1 98"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "E-F24": {
+   "node": {
+    "id": "E-F24",
+    "type": "EVD",
+    "source_id": "F24",
+    "tier": "secondary",
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F20"
+    ],
+    "link_reasons": {
+     "E-F1": "The reported scores exclude Claude Opus refusals rather than counting them as wrong judgments.",
+     "E-F2": "Unequal refusal rates mean that model comparisons need not cover the same abstracts.",
+     "E-F6": "Error rates for Claude Opus omit abstracts that its API declined to process.",
+     "E-F7": "Refusals reduce the set of abstracts included in the false-positive analysis.",
+     "E-F20": "Biomedical refusals reduced the coverage of the discipline-level evaluation."
+    },
+    "statement": "Claude Opus 4.6 refused biomedical abstracts that the study then excluded from scoring, while the other tested models had lower reported refusal rates (about 2.6% on biomedical abstracts vs. below 0.5% for other models).",
+    "quote": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation. Other models exhibited refusal rates below 0.5%.",
+    "page": 9,
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 220,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.927,
+     "numbers_in_source": 0.961
+    },
+    "score": 0.927,
+    "spread": 0.101
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F24",
+    "details": [
+     {
+      "detail": "Claude Opus 4.6 refused biomedical abstracts that the study then excluded from scoring (about 2.6% on biomedical abstracts)",
+      "verdict": "supported",
+      "words": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation."
+     },
+     {
+      "detail": "while the other tested models had lower reported refusal rates (below 0.5% for other models)",
+      "verdict": "supported",
+      "words": "Other models exhibited refusal rates below 0.5%."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How accurately can LLMs tell whether the main conclusion of a scientific abstract is causal?",
+    "original_wording": "Using 1,000 manually annotated abstracts spanning 20 disciplines, we evaluate eight frontier LLMs under four prompting strategies on a causal conclusion identification task."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How reliably can LLMs identify causal conclusions in research reports?",
+    "original_wording": "In this work, we present an extensive evaluation of state-of-the-art LLMs for identifying causal conclusions in scientific literature, providing practical insights for scientists seeking to use LLMs for scientific discovery and for AI researchers developing causal reasoning systems."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 70,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How do proprietary and open-weight LLMs compare at identifying causal conclusions in scientific abstracts?",
+    "original_wording": "We then use this dataset to evaluate eight LLMs, including six proprietary and two open-weight models, under four prompting strategies for causal conclusion identification."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 106,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "When LLMs mislabel causality in scientific abstracts, do they pick the wrong conclusion or misjudge the right one?",
+    "original_wording": "To understand where errors arise, we further decompose the end-to-end task into two complementary settings: conclusion extraction and classification given human-annotated conclusions."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How well do LLMs identify causal conclusions in scientific abstracts compared with simpler methods?",
+    "original_wording": "In each setting, we compare LLM performance with non-LLM baselines."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q6": {
+   "node": {
+    "id": "Q-Q6",
+    "type": "QUE",
+    "source_id": "Q6",
+    "title": "How does LLM accuracy at identifying causal conclusions vary across scientific fields?",
+    "original_wording": "Finally, we conduct a discipline-level analysis to examine cross-field heterogeneity."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 86,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q2",
+     "Q-Q3"
+    ],
+    "statement": "LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions.",
+    "quote": "All eight models systematically produce false-positive causal predictions, misclassifying non-causal conclusions more frequently than missing true causal ones.",
+    "supports": [
+     "E-F6",
+     "E-F7"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim explains which kind of error is more common when models label abstract conclusions.",
+     "Q-Q2": "The tendency to overcall causality limits how reliably models can identify causal conclusions.",
+     "Q-Q3": "The same direction of error occurs across the tested proprietary and open-weight models.",
+     "E-F6": "Comparing errors on causal and non-causal conclusions shows which kind of mistake is more common.",
+     "E-F7": "False-positive rates across models show that overcalling causality is not confined to one model."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim says all models overcall causality; it does not compare proprietary with open-weight models, so the match to this question is loose."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions",
+      "verdict": "supported",
+      "words": "All eight models systematically produce false-positive causal predictions, misclassifying non-causal conclusions more frequently than missing true causal ones."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2a": {
+   "node": {
+    "id": "C-C2a",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q5"
+    ],
+    "statement": "Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal.",
+    "quote": "Thus, supervised fine-tuning improves aggregate accuracy",
+    "supports": [
+     "E-F15"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim gives a point of comparison for proprietary and open-weight LLMs on causal labeling.",
+     "Q-Q5": "The claim identifies an advantage of a supervised baseline on classifying causal conclusions.",
+     "E-F15": "The supervised classifier's aggregate performance supports the conclusion on classification."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim is about supervised fine-tuning versus LLMs, not proprietary versus open-weight LLMs, so it looks like a different question."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 100,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2a",
+    "details": [
+     {
+      "detail": "Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal",
+      "verdict": "supported",
+      "words": "Thus, supervised fine-tuning improves aggregate accuracy"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2b": {
+   "node": {
+    "id": "C-C2b",
+    "type": "CLM",
+    "source_id": "C2",
+    "answers_QUE": [
+     "Q-Q3",
+     "Q-Q5"
+    ],
+    "statement": "Supervised fine-tuning alone does not reliably prevent false causal labels.",
+    "quote": "but does not automatically resolve calibration.",
+    "supports": [
+     "E-F16"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim shows why comparing models on overall scores alone can miss differences in false causal labels.",
+     "Q-Q5": "The claim identifies a weakness that can persist in a supervised baseline.",
+     "E-F16": "The classification-only comparison shows that supervised training does not guarantee fewer false positives."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim concerns false causal labels in a supervised classifier, not the proprietary versus open-weight comparison, so the link looks wrong."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 75,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2b",
+    "details": [
+     {
+      "detail": "Supervised fine-tuning alone does not reliably prevent false causal labels",
+      "verdict": "supported",
+      "words": "but does not automatically resolve calibration."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3": {
+   "node": {
+    "id": "C-C3",
+    "type": "CLM",
+    "source_id": "C3",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "statement": "A binary causal label misses distinctions between clear causal claims and language that merely suggests causation.",
+    "quote": "The systematic false-positive pattern suggests causal meaning in abstracts lies on a continuum, often describing mechanisms or associations that invite causal interpretation without being purely causal.",
+    "supports": [
+     "E-F6",
+     "E-F7",
+     "E-F18",
+     "E-F22"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim explains why identifying causal conclusions is harder than assigning a binary label suggests.",
+     "E-F6": "Uneven errors across the labels show that models have more trouble recognizing non-causal conclusions.",
+     "E-F7": "Repeated false causal labels show that the boundary is difficult for different models.",
+     "E-F18": "Some non-causal conclusions still received causal labels after the extraction step was removed.",
+     "E-F22": "Human disagreement before adjudication also shows that the binary boundary is not always clear."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F18": "E-F18 is about few-shot prompting correcting persistent false positives; it only loosely shows the binary boundary is blurry."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 114,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3",
+    "details": [
+     {
+      "detail": "A binary causal label misses distinctions between clear causal claims and language that merely suggests causation",
+      "verdict": "supported",
+      "words": "The systematic false-positive pattern suggests causal meaning in abstracts lies on a continuum, often describing mechanisms or associations that invite causal interpretation without being purely causal."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q5"
+    ],
+    "statement": "Better overall performance at detecting causal claims can come with more false causal labels.",
+    "quote": "Results show that all LLMs systematically produce false-positive causal predictions on non-causal abstracts, while also indicating a trade-off between aggregate accuracy and calibration: higher aggregate F1 is often associated with higher false-positive rate.",
+    "supports": [
+     "E-F7",
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "Q-Q1": "The claim explains why a better overall score does not necessarily mean fewer false causal labels.",
+     "Q-Q5": "The claim shows why comparisons with supervised baselines should consider false positives as well as overall scores.",
+     "E-F7": "False-positive rates provide the error measure that can diverge from overall model performance.",
+     "E-F15": "The supervised classifier's overall score supplies one side of the comparison with LLMs.",
+     "E-F16": "The classification-only false-positive rates supply the other side of the comparison with overall scores."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F7": "E-F7 compares false-positive and missed rates, not the link between overall F1 and false positives, so it is only loosely relevant to the trade-off."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "Better overall performance at detecting causal claims can come with more false causal labels",
+      "verdict": "supported",
+      "words": "indicating a trade-off between aggregate accuracy and calibration: higher aggregate F1 is often associated with higher false-positive rate."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "answers_QUE": [
+     "Q-Q2"
+    ],
+    "statement": "LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings.",
+    "quote": "LLM-based causal extraction should therefore be treated as a screening tool requiring human verification, rather than as a replacement for expert judgment, particularly in high-stakes settings such as systematic reviews and policy analysis.",
+    "supports": [
+     "E-F7",
+     "E-F10",
+     "E-F18",
+     "E-F19"
+    ],
+    "link_reasons": {
+     "Q-Q2": "The claim distinguishes first-pass screening from reliable standalone judgment.",
+     "E-F7": "False causal labels across models explain why screening results need verification.",
+     "E-F10": "The trade-off between missed and false causal labels limits what a screening setup can establish.",
+     "E-F18": "Persistent false positives show that changing the prompt does not eliminate the need for verification.",
+     "E-F19": "Direct classification still produced false positives, so removing extraction did not remove the need for verification."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "E-F10": "E-F10 is about self-refinement flipping predictions without net gain, not a trade-off between missed and false causal labels, so the stated reason does not match."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 108,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": false,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings",
+      "verdict": "supported",
+      "words": "LLM-based causal extraction should therefore be treated as a screening tool requiring human verification, rather than as a replacement for expert judgment, particularly in high-stakes settings such as systematic reviews and policy analysis."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "C-C6": {
+   "node": {
+    "id": "C-C6",
+    "type": "CLM",
+    "source_id": "C6",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "statement": "Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions.",
+    "quote": "These results suggest that frontier open-weight models are comparable to proprietary models in identifying causal conclusions from scientific text.",
+    "supports": [
+     "E-F1",
+     "E-F3"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim directly compares open-weight and proprietary models on the same task.",
+     "E-F1": "Benchmark scores provide a shared basis for comparing the model families.",
+     "E-F3": "The comparison between open-weight and proprietary models supports the conclusion that their performance is similar."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C6",
+    "details": [
+     {
+      "detail": "Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions",
+      "verdict": "partly",
+      "words": "These results suggest that frontier open-weight models are comparable to proprietary models in identifying causal conclusions from scientific text."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Qualify as 'frontier open-weight LLMs' rather than all open-weight LLMs."
+   },
+   "status": "pass with notes"
+  },
+  "C-C7": {
+   "node": {
+    "id": "C-C7",
+    "type": "CLM",
+    "source_id": "C7",
+    "answers_QUE": [
+     "Q-Q3"
+    ],
+    "statement": "The best LLM setup depends on whether false alarms or missed causal claims matter more.",
+    "quote": "The optimal model-prompt configuration therefore depends on the downstream application’s tolerance for false positives versus false negatives.",
+    "supports": [
+     "E-F8",
+     "E-F10",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "Q-Q3": "The claim explains why model comparisons can favor different setups depending on which error matters most.",
+     "E-F8": "Prompt changes affect the balance between false alarms and missed causal claims.",
+     "E-F10": "Setups that catch more causal claims need not be the ones that produce the fewest false alarms.",
+     "E-F21": "Variation in error patterns across fields helps explain why a setup may not suit every application."
+    },
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The claim is about choosing a setup by error tolerance, not about proprietary versus open-weight models, so the match is loose.",
+     "E-F10": "E-F10 shows self-refinement doing worse than basic prompting; it does not show a trade-off between catching causal claims and avoiding false alarms.",
+     "E-F21": "E-F21 reports specificity differences between fields, which does not bear on choosing a setup by tolerance for false positives versus false negatives."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C7",
+    "details": [
+     {
+      "detail": "The best LLM setup depends on whether false alarms or missed causal claims matter more",
+      "verdict": "supported",
+      "words": "The optimal model-prompt configuration therefore depends on the downstream application’s tolerance for false positives versus false negatives."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "Testing only abstracts left causal reasoning elsewhere in full research reports unevaluated.",
+    "quote": "Our evaluation is based on 1,000 English-language abstracts spanning 20 disciplines. Although this provides broad cross-disciplinary coverage, abstracts may not capture causal reasoning distributed across full paper sections (Teufel, 1999).",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F20",
+     "E-F21"
+    ],
+    "link_reasons": {
+     "E-F1": "End-to-end scores do not establish how well models identify causal conclusions in full reports.",
+     "E-F2": "Comparisons of prompting strategies do not cover longer texts with reasoning spread across sections.",
+     "E-F6": "The observed error pattern may change when models see causal reasoning elsewhere in a report.",
+     "E-F7": "Abstract-only false-positive rates may not carry over to judgments informed by full reports.",
+     "E-F20": "Field comparisons use only the causal information presented in abstracts.",
+     "E-F21": "Differences across fields may change when models have access to the full reports."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "Testing only abstracts left causal reasoning elsewhere in full research reports unevaluated",
+      "verdict": "supported",
+      "words": "Our evaluation is based on 1,000 English-language abstracts spanning 20 disciplines. Although this provides broad cross-disciplinary coverage, abstracts may not capture causal reasoning distributed across full paper sections (Teufel, 1999)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "Binary reference labels forced graded scientific claims into causal or non-causal categories.",
+    "quote": "Our binary causal/non-causal scheme, which aims to support consistent evaluation across disciplines, does not capture the graded nature of scientific causal claims (Yu et al., 2019), representing an important direction for future work.",
+    "applies_to": [
+     "E-F1",
+     "E-F6",
+     "E-F7",
+     "E-F15",
+     "E-F22"
+    ],
+    "link_reasons": {
+     "E-F1": "Overall scores measure agreement with binary labels, not judgment of how strongly a conclusion implies causation.",
+     "E-F6": "A counted error can reflect a borderline claim that the labels force into one class.",
+     "E-F7": "A false positive can be a claim that suggests causation but does not meet the binary standard.",
+     "E-F15": "The classifier comparison does not test whether systems can distinguish degrees of causal meaning.",
+     "E-F22": "Human agreement reflects choices between binary labels, not agreement on degrees of causal meaning."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "Binary reference labels forced graded scientific claims into causal or non-causal categories",
+      "verdict": "supported",
+      "words": "Our binary causal/non-causal scheme, which aims to support consistent evaluation across disciplines, does not capture the graded nature of scientific causal claims (Yu et al., 2019), representing an important direction for future work."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Uncontrolled updates to hosted models limited reproducibility across API versions.",
+    "quote": "Because model versioning and internal updates are beyond our control, results may vary over time or across API versions.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F6",
+     "E-F7",
+     "E-F8",
+     "E-F9",
+     "E-F10"
+    ],
+    "link_reasons": {
+     "E-F1": "The reported end-to-end scores may change after a hosted model update.",
+     "E-F2": "The measured differences between prompt setups may change across model versions.",
+     "E-F3": "The comparison between model families reflects the hosted versions tested.",
+     "E-F6": "The balance between kinds of classification errors may change after updates.",
+     "E-F7": "False-positive rates may not reproduce on later API versions.",
+     "E-F8": "The effect of changing prompts may depend on the hosted model version.",
+     "E-F9": "Results for the tested prompts may change if providers update the models.",
+     "E-F10": "The best setup for avoiding a particular error may change with a new model version."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 82,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Uncontrolled updates to hosted models limited reproducibility across API versions",
+      "verdict": "supported",
+      "words": "Because model versioning and internal updates are beyond our control, results may vary over time or across API versions."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Excluding biomedical abstracts that Claude Opus 4.6 refused made its scores conditional on API coverage.",
+    "quote": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation.",
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F6",
+     "E-F7",
+     "E-F20",
+     "E-F24"
+    ],
+    "link_reasons": {
+     "E-F1": "The aggregate scores do not count omitted refusals as failed judgments.",
+     "E-F2": "Model and prompt comparisons may not use the same set of abstracts.",
+     "E-F6": "The error breakdown does not include biomedical abstracts that the API refused.",
+     "E-F7": "The false-positive rate describes scored abstracts only, not every abstract submitted.",
+     "E-F20": "The omissions reduce scoring coverage in biomedical fields.",
+     "E-F24": "The excluded cases are coverage failures rather than scored classification errors."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Excluding biomedical abstracts that Claude Opus 4.6 refused made its scores conditional on API coverage",
+      "verdict": "supported",
+      "words": "We also observed API-level safety refusals for Claude Opus 4.6 on approximately 2.6% of biomedical abstracts; these rows were excluded from metric computation."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Few non-causal abstracts per field made discipline-level performance estimates imprecise.",
+    "quote": "Per-discipline CIs are naturally wider due to smaller within-discipline sample sizes (50 abstracts per field, with 1–25 non-causal cases).",
+    "applies_to": [
+     "E-F20",
+     "E-F21",
+     "E-F23"
+    ],
+    "link_reasons": {
+     "E-F20": "Sparse non-causal cases make field-level false-positive estimates sensitive to individual abstracts.",
+     "E-F21": "Small within-field samples make differences between disciplines less precise.",
+     "E-F23": "The class counts show which fields have the least data for estimating errors on non-causal conclusions."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 89,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Few non-causal abstracts per field made discipline-level performance estimates imprecise",
+      "verdict": "supported",
+      "words": "Per-discipline CIs are naturally wider due to smaller within-discipline sample sizes (50 abstracts per field, with 1–25 non-causal cases)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "SBERT similarity can fall when wording changes even if the extraction preserves the causal meaning.",
+    "quote": "The metric is nevertheless sensitive to phrasing variation rather than a direct measure of causal semantics, which we note as a caveat when interpreting extraction-only results.",
+    "applies_to": [
+     "E-F11",
+     "E-F12",
+     "E-F14",
+     "E-F17"
+    ],
+    "link_reasons": {
+     "E-F11": "Low similarity can make a sound extraction look like an extraction error.",
+     "E-F12": "Some apparent recoveries may be correct labels following an adequate paraphrase.",
+     "E-F14": "An extraction score can reflect wording differences as well as loss of causal content.",
+     "E-F17": "Association with human ratings does not make similarity a direct measure of causal meaning."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 99,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "SBERT similarity can fall when wording changes even if the extraction preserves the causal meaning",
+      "verdict": "supported",
+      "words": "The metric is nevertheless sensitive to phrasing variation rather than a direct measure of causal semantics, which we note as a caveat when interpreting extraction-only results."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "The study did not test a supervised pipeline that both extracted conclusions and classified them.",
+    "quote": "The higher aggregate F1 achieved by the fine-tuned SciBERT model for conclusion extraction suggests the potential of an end-to-end pipeline that combines a supervised conclusion extractor with a supervised classifier, providing a natural direction for future work.",
+    "applies_to": [
+     "E-F15",
+     "E-F16"
+    ],
+    "link_reasons": {
+     "E-F15": "A supervised result on one stage does not establish performance for a fully supervised pipeline.",
+     "E-F16": "Classification-only false-positive rates do not show what would happen after supervised extraction."
+    },
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 97,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "The study did not test a supervised pipeline that both extracted conclusions and classified them",
+      "verdict": "supported",
+      "words": "Supervised fine-tuning (SciBERT) was evaluated only on classification of human-annotated conclusions rather than in an end-to-end supervised extraction-and-classification pipeline ... suggests the potential of an end-to-end pipeline that combines a supervised conclusion extractor with a supervised classifier, providing a natural direction for future work."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  }
+ }
+}

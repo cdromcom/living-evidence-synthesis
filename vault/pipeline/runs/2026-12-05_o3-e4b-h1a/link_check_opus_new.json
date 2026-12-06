@@ -1,0 +1,222 @@
+{
+ "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie": {
+  "links": {
+   "E-F1|C-C2a": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Adding SciFact data to FEVER raises sentence-selection F1 from 48.4 to 69.7"
+   },
+   "E-F2|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "FEVER+SciFact label accuracy of 81.9% beats FEVER alone at 67.6%, so science data helps verdicts"
+   },
+   "E-F12|C-C2b": {
+    "verdict": "remove",
+    "stance": "supports",
+    "why": "Compares combined training to SciFact-only, not science data added to general training"
+   },
+   "E-F16|C-C3": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Errors after retrieval show selection and labeling both fail, but the analysis does not quantify each stage"
+   }
+  },
+  "unlinked": {
+   "E-F3": {
+    "clm": null,
+    "stance": "",
+    "why": "Encoder comparison for evidence selection; no claim covers model choice"
+   },
+   "E-F4": {
+    "clm": null,
+    "stance": "",
+    "why": "Encoder comparison for label prediction; no matching claim"
+   },
+   "E-F10": {
+    "clm": null,
+    "stance": "",
+    "why": "Annotation agreement check on the dataset, not a claim finding"
+   },
+   "E-F13": {
+    "clm": null,
+    "stance": "",
+    "why": "Sanity check of the selector against a published FEVER baseline"
+   },
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Full-abstract versus pipeline comparison; no claim covers this"
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Threshold tuning detail across training sources"
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "Training cost figures"
+   },
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Dataset description statistics"
+   }
+  }
+ },
+ "Wadden-et-al-2022-SciFact-Open-Towards-open-doma": {
+  "links": {
+   "E-F6|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Low overlap on new abstracts shows pooled systems add diverse evidence. This relates only indirectly to discerning gaps."
+   },
+   "E-F7|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Pooling added many new evidence pairs, so a small pool still built a richer test set."
+   },
+   "E-F8|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Describes pooled annotation precision by system agreement. This is benchmark construction quality, not performance gaps."
+   },
+   "E-F9|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "The pool would capture 82% of known evidence, so the benchmark is reasonably complete despite few systems."
+   },
+   "E-F14|C-C2": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "A retrieval-depth check showing few evidence pairs near the cutoff. It bears on annotation completeness only loosely."
+   },
+   "E-F15|C-C1a": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "An error analysis of open-setting mistakes. It characterizes failures but does not show a decline versus the closed setting."
+   },
+   "E-F21|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Clear F1 differences among models on the pooled benchmark show it discerns performance gaps."
+   },
+   "E-F22|C-C2": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Large F1 spread across models on less-studied claims shows the benchmark separates systems."
+   }
+  },
+  "unlinked": {
+   "E-F16": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes how evidence is distributed across claims; this is a dataset characteristic that no claim addresses."
+   },
+   "E-F17": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes the features of well-studied claims; no claim concerns this."
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "A specificity-mismatch analysis of the annotations; no matching claim."
+   },
+   "E-F19": {
+    "clm": null,
+    "stance": "",
+    "why": "Generality mismatch by claim popularity is a dataset property that no claim covers."
+   },
+   "E-F20": {
+    "clm": null,
+    "stance": "",
+    "why": "Counts claims with conflicting evidence; this is a dataset description with no fitting claim."
+   }
+  }
+ },
+ "Chen-et-al-2025-AutoReporter-Development-and-val": {
+  "links": {
+   "E-F11|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Zero-shot o3-mini tool detected PRISMA reporting fixes, showing automated completeness checking works."
+   }
+  },
+  "unlinked": {
+   "E-F2": {
+    "clm": null,
+    "stance": "",
+    "why": "Compares cost and runtime across retrieval strategies, not across reasoning models; no claim fits."
+   },
+   "E-F10": {
+    "clm": null,
+    "stance": "",
+    "why": "Time and cost figures per review with no comparison to other models; no claim fits."
+   }
+  }
+ },
+ "Cummins-et-al-2026-Automating-clinical-trial-out": {
+  "links": {
+   "E-F6|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Confusion matrix of outcome classification: most secondary outcomes labeled correctly, errors concentrated there"
+   },
+   "E-F8|C-C2b": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Classification accuracy is high (87.8%) in most protocols, though poor in 3 outlier protocols"
+   }
+  },
+  "unlinked": {
+   "E-F13": {
+    "clm": null,
+    "stance": "",
+    "why": "Describes the analysed sample and its exclusions, not a finding about any claim"
+   }
+  }
+ },
+ "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut": {
+  "links": {
+   "E-F9|C-C1": {
+    "verdict": "weak",
+    "stance": "supports",
+    "why": "Run-to-run consistency shows the tool is reliable, which only indirectly supports its usefulness to authors."
+   },
+   "E-F15|C-C4": {
+    "verdict": "keep",
+    "stance": "supports",
+    "why": "Ratings rose more after author edits, consistent with feedback prompting revised reporting."
+   }
+  },
+  "unlinked": {
+   "E-F11": {
+    "clm": null,
+    "stance": "",
+    "why": "Robustness check on duplicate survey responses; no claim covers it."
+   },
+   "E-F12": {
+    "clm": null,
+    "stance": "",
+    "why": "Number of flagged items did not relate to author ratings; no listed claim addresses this."
+   },
+   "E-F13": {
+    "clm": null,
+    "stance": "",
+    "why": "Selection-bias check on survey participants; methodological, fits no claim."
+   },
+   "E-F14": {
+    "clm": null,
+    "stance": "",
+    "why": "Validation of GPT-4 feedback extraction, a check of the measuring tool."
+   },
+   "E-F18": {
+    "clm": null,
+    "stance": "",
+    "why": "Participation and response counts are a dataset description."
+   }
+  }
+ }
+}

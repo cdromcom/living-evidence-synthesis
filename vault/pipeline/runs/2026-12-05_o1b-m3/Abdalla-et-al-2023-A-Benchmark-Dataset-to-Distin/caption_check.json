@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "label": "Figure 1",
+   "kind": "figure",
+   "num": "1",
+   "caption": "This work’s overview. Six methods are used to machine-generate papers, which are then mixed with human-written ones to create our benchmark dataset. Seven models are then tested as baselines to identify the authorship of a given output.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/figure1.png",
+   "page": 2,
+   "body": "Galactica LLM ChatGPT LLM GPT-2 LLM SCIgen CFG Query Title: \"Video (language) modeling ...\" Abstract: \"Advances in video modeling ...\" Introduction: \"Video data is a growing ...\" Conclusion: \"In our work, we tested the ...\" Detection Benchmark Generation Detect- GPT GPT-3 Galactica RoBERTa Logistic Regr. ChatGPT LLMFE (our) GPT-3 LLM ChatGPT LLM (Para- phraser) Abstract: \"...\" Introduction: \"...\" Conclusion: \"...\" Explanation Explainability insights Logistic Regression Coefficients LIME LLMFE Feature Distributions SHAP Random Forest Feature Importance Figure 1. This work’s overview. Six methods are used to machine-generate papers, which are then mixed with human-written ones to create our benchmark dataset. Seven models are then tested as baselines to identify the authorship of a given output.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 1",
+   "kind": "table",
+   "num": "1",
+   "error": "no table box found next to the caption",
+   "decision": "no crop: no table box found next to the caption"
+  },
+  {
+   "label": "Figure 2",
+   "kind": "figure",
+   "num": "2",
+   "error": "caption not found in the PDF text",
+   "decision": "no crop: caption not found in the PDF text"
+  },
+  {
+   "label": "Figure 3",
+   "kind": "figure",
+   "num": "3",
+   "caption": "Our co-created test dataset TEST-CC contains 4000 papers with varying shares of real and ChatGPT-paraphrased sections.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/figure3.png",
+   "page": 7,
+   "body": "Real Paraphrased Real Paraphrased Real Real Paraphrased Paraphrased Real Paraphrased Paraphrased Paraphrased 1000 papers 1000 papers 1000 papers 1000 papers Figure 3. Our co-created test dataset TEST-CC contains 4000 papers with varying shares of real and ChatGPT-paraphrased sections.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 2",
+   "kind": "table",
+   "num": "2",
+   "caption": "Overview of the datasets used to train and evaluate the classiﬁers. Each column represents the number of papers used per source. Concerning real papers, unless indicated, we use samples extracted with parsing 1 (see Section 3.1).",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/table2.png",
+   "page": 8,
+   "body": "Table 2. Overview of the datasets used to train and evaluate the classiﬁers. Each column represents the number of papers used per source. Concerning real papers, unless indicated, we use samples extracted with parsing 1 (see Section 3.1). arXiv ChatGPT GPT-2 SCIgen Galactica GPT-3 ChatGPT Dataset (Real) (Fake) (Fake) (Fake) (Fake) (Fake) (Co-Created) Standard train (TRAIN) 8 k 2 k 2 k 2 k 2 k - - Standard train subset (TRAIN-SUB) 4 k 1 k 1 k 1 k 1 k - - TRAIN without ChatGPT (TRAIN-CG) 8 k - 2 k 2 k 2 k - - TRAIN plus GPT-3 (TRAIN + GPT3) 8 k 2 k 2 k 2 k 2 k 1.2 k - Standard test (TEST) 4 k 1 k 1 k 1 k 1 k - - Out-of-domain GPT-3 only (OOD-GPT3) - - - - - 1 k - Out-of-domain real (OOD-REAL) 4 k (parsing 2) - - - - - - ChatGPT only (TECG) - 1 k - - - - - Co-created test (TEST-CC) - - - - - - 4 k",
+   "method": "text blocks after the caption (no table box found), plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 4",
+   "kind": "figure",
+   "num": "4",
+   "caption": "LLMFE follows a four-step process: (1) Generate features suitable for distinguishing real and fake papers using the LLM based on multiple pairs of one real and one fake paper each. (2) Remove duplicate features through hierarchical clustering on embeddings of the feature descriptions. (3) Score scientiﬁc papers along the remaining features using the LLM. (4) Finally, train a Random Forest Classiﬁer to predict the real or fake label based on the feature scores.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/figure4.png",
+   "page": 11,
+   "body": "Real paper Fake paper vs. Real paper Fake paper vs. 1 2 n_pairs … Real paper Fake paper vs. LLM Feature Feature Feature Feature d_thres Feature Feature Feature Feature LLM Paper Feature Feature Feature Feature 3 7 1 8 Label + Random Forest Classifier LLM Paper Feature Feature Feature Feature 3 7 1 8 Label Random Forest Classifier Training Inference Repeat n_sampletimes Hierarchical Clustering Embedding Embedding Embedding Embedding Embedding Embedding … Figure 4. LLMFE follows a four-step process: (1) Generate features suitable for distinguishing real and fake papers using the LLM based on multiple pairs of one real and one fake paper each. (2) Remove duplicate features through hierarchical clustering on embeddings of the feature descriptions. (3) Score scientiﬁc papers along the remaining features using the LLM. (4) Finally, train a Random Forest Classiﬁer to predict the real or fake label based on the feature scores.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Table 3",
+   "kind": "table",
+   "num": "3",
+   "caption": "Experiment results reported with accuracy metric. Out-of-domain experiments, i.e., evalu- ation on unseen generators, are highlighted in blue. Highest values per test set are highlighted in bold. (*) ChatGPT-IO and LLMFE accuracies have been evaluated on randomly sampled subsets of 100 scientiﬁc papers per test set due to API limits.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/table3.png",
+   "page": 12,
+   "body": "Table 3. Experiment results reported with accuracy metric. Out-of-domain experiments, i.e., evalu- ation on unseen generators, are highlighted in blue. Highest values per test set are highlighted in bold. (*) ChatGPT-IO and LLMFE accuracies have been evaluated on randomly sampled subsets of 100 scientiﬁc papers per test set due to API limits. Model Train Dataset TEST OOD-GPT3 OOD-REAL TECG TEST-CC LR-1gram (tf-idf) (our) TRAIN 95.3% 4.0% 94.6% 96.1% 7.8% LR-1gram (tf-idf) (our) TRAIN + GPT3 94.6% 86.5% 86.2% 97.8% 13.7% LR-1gram (tf-idf) (our) TRAIN-CG 86.6% 0.8% 97.8% 32.6% 1.2% RF-1gram (tf-idf) (our) TRAIN 94.8% 24.7% 87.3% 100.0% 8.1% RF-1gram (tf-idf) (our) TRAIN + GPT3 91.7% 95.0% 69.3% 100.0% 15.1% RF-1gram (tf-idf) (our) TRAIN-CG 97.6% 7.0% 95.0% 57.0% 1.7% Galactica (our) TRAIN 98.4% 25.9% 95.5% 84.0% 6.8% Galactica (our) TRAIN + GPT3 98.5% 71.2% 95.1% 84.0% 12.0% Galactica (our) TRAIN-CG 96.4% 12.4% 97.6% 61.3% 2.4% RoBERTa (our) TRAIN 72.3% 55.5% 50.0% 100.0% 63.5% RoBERTa (our) TRAIN + GPT3 65.7% 100.0% 29.1% 100.0% 75.0% RoBERTa (our) TRAIN-CG 86.0% 2.0% 92.5% 76.5% 9.2% GPT-3 (our) TRAIN-SUB 100.0% 25.9% 99.0% 100.0% N/A DetectGPT - 61.5% 0.0% 99.9% 68.7% N/A ChatGPT-IO (our) (*) - 69.0% 49.0% 89.0% 0.0% 3.0% LLMFE (our) (*) TRAIN + GPT3 80.0% 62.0% 70.0% 90.0% 33.0%",
+   "method": "PyMuPDF table box next to the caption, plus footnote lines",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 5",
+   "kind": "figure",
+   "num": "5",
+   "caption": "Explainability insights from our Logistic Regression (LR) and Large Language Model Feature Extractor (LLMFE) classiﬁers. (a) shows the 1-grams with the 10 lowest (indicating real) and highest (indicating fake) coefﬁcients learned by LR. (b) shows the distributions of scores for the eight most important features (according to Random Forest feature importance) learned by LLMFE.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/figure5.png",
+   "page": 14,
+   "body": "(a) LR 1-gram coefﬁcients 0 2 4 6 8 10 Grammar And Syntax Real Fake 0 2 4 6 8 10 Mathematical Formalism 0 2 4 6 8 10 Use Of Domain-Specific Terminology 0 2 4 6 8 10 Abstract Clarity 0 2 4 6 8 10 Conclusion Length 0 2 4 6 8 10 Use Of Passive Voice 0 2 4 6 8 10 Emotive Language 0 2 4 6 8 10 Cohesion (b) LLMFE feature distributions Figure 5. Explainability insights from our Logistic Regression (LR) and Large Language Model Feature Extractor (LLMFE) classiﬁers. (a) shows the 1-grams with the 10 lowest (indicating real) and highest (indicating fake) coefﬁcients learned by LR. (b) shows the distributions of scores for the eight most important features (according to Random Forest feature importance) learned by LLMFE.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  },
+  {
+   "label": "Figure 6",
+   "kind": "figure",
+   "num": "6",
+   "error": "caption not found in the PDF text",
+   "decision": "no crop: caption not found in the PDF text"
+  },
+  {
+   "label": "Figure 7",
+   "kind": "figure",
+   "num": "7",
+   "error": "no image or drawing found next to the caption",
+   "decision": "no crop: no image or drawing found next to the caption"
+  },
+  {
+   "label": "Figure 8",
+   "kind": "figure",
+   "num": "8",
+   "caption": "Paraphrasing sections with ChatGPT has a tendency to result in sections shorter than the original. The reduction in section length is most visible for the longer introduction and conclusion sections. For an analysis of lengths of generated fake scientiﬁc papers, see Figure 7 in the appendix.",
+   "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o1b-m3/Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin/caption_crops/figure8.png",
+   "page": 16,
+   "body": "100 200 300 400 500 Token count (original) 100 200 300 400 500 Token count (paraphrased) Abstract 200 400 600 800 1000 Token count (original) 0 200 400 600 800 1000 Introduction 200 400 600 800 1000 Token count (original) 0 200 400 600 800 1000 Conclusion Figure 8. Paraphrasing sections with ChatGPT has a tendency to result in sections shorter than the original. The reduction in section length is most visible for the longer introduction and conclusion sections. For an analysis of lengths of generated fake scientiﬁc papers, see Figure 7 in the appendix.",
+   "method": "images and drawings next to the caption",
+   "ranks": {
+    "EmbeddingGemma 2": 1,
+    "DNA-VL-STEER-2B": 1,
+    "harrier-oss-v1-0.6b": 1
+   },
+   "votes": 3,
+   "decision": "matches"
+  }
+ ],
+ "untestable": [],
+ "summary": {
+  "items": 11,
+  "tested": 7,
+  "matches": 7,
+  "flagged": [],
+  "no_crop": [
+   "Table 1",
+   "Figure 2",
+   "Figure 6",
+   "Figure 7"
+  ]
+ }
+}

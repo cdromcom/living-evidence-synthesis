@@ -1,0 +1,38 @@
+```json
+{
+  "id": "E-F11",
+  "numbers": [
+    {"number": "6", "found_in": "span", "where": "Table 6, row 0 → 1, N (R1 → CGPT); also in numbers_list and screenshot"},
+    {"number": "7", "found_in": "span", "where": "Table 6, row 0 → 1, N (R1 → DS); also in numbers_list and screenshot"},
+    {"number": "5", "found_in": "span", "where": "Table 6, row 0 → 1, N (R1 → R2); also in numbers_list and screenshot"},
+    {"number": "0", "found_in": "span", "where": "Table 6, row 1 → 0, N (R1 → CGPT); also in numbers_list and screenshot"},
+    {"number": "1", "found_in": "span", "where": "Table 6, row 1 → 0, N (R1 → DS); also in numbers_list and screenshot"},
+    {"number": "2", "found_in": "span", "where": "Table 6, row 1 → 0, N (R1 → R2); also in numbers_list and screenshot"},
+    {"number": "8", "found_in": "span", "where": "Table 6, row 1 → 2, N (R1 → CGPT); also in numbers_list and screenshot"},
+    {"number": "6", "found_in": "span", "where": "Table 6, row 1 → 2, N (R1 → DS); also in numbers_list and screenshot"},
+    {"number": "4", "found_in": "span", "where": "Table 6, row 1 → 2, N (R1 → R2); also in numbers_list and screenshot"},
+    {"number": "0", "found_in": "span", "where": "Table 6, row 2 → 1, N (R1 → CGPT); also in numbers_list and screenshot"},
+    {"number": "2", "found_in": "span", "where": "Table 6, row 2 → 1, N (R1 → DS); also in numbers_list and screenshot"},
+    {"number": "4", "found_in": "span", "where": "Table 6, row 2 → 1, N (R1 → R2); also in numbers_list and screenshot"}
+  ],
+  "fidelity_problems": [
+    "R1 is described as experienced rather than expert in the finding",
+    "Finding refers to risk-of-bias ratings rather than general trial bias"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "ChatGPT-4, DeepSeek-R1 and novice R2 differed from experienced R1 on orthopedic trial risk of bias, with unclear including not applicable (yes to unclear: 6, 7, 5; unclear to yes: 0, 1, 2; unclear to no: 8, 6, 4; no to unclear: 0, 2, 4).",
+  "changes": [
+    {
+      "old": "expert R1",
+      "new": "experienced R1",
+      "reason": "match finding comparator description"
+    },
+    {
+      "old": "orthopedic trial bias",
+      "new": "orthopedic trial risk of bias",
+      "reason": "match finding outcome wording"
+    }
+  ],
+  "note": "All 12 transition counts and their order match Table 6, the spans, and the screenshot; only R1's label and the risk-of-bias wording were tightened to match the finding."
+}
+```

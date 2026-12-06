@@ -1,0 +1,1812 @@
+[
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F1",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, ChatGPT o3 achieved interobserver agreement with published human judgements of unweighted Cohen's κ = 0.36 (95% CI 0.18–0.54) and Gwet's AC2 = 0.53 (95% CI 0.37–0.69).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9930474629839557,
+    "fidelity": 0.9783394033822734,
+    "numbers_in_source": 0.9946569721214278,
+    "table_cell_matches": 0.9681750717474054,
+    "_tokens": 1092
+   },
+   "liquid": {
+    "relevancy": 0.9009573285492414,
+    "fidelity": 0.9672957491115113,
+    "numbers_in_source": 0.9853381964203409,
+    "table_cell_matches": 0.9473464463918663,
+    "_tokens": 985
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1249
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.957,
+    "fidelity": 0.973,
+    "numbers_in_source": 0.978,
+    "table_cell_matches": 0.932
+   },
+   "score": 0.932,
+   "spread": 0.092
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F1.png",
+  "sol": {
+   "id": "F1",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size, the published human comparator, and the column headers identifying RoB 1 and the agreement metrics.",
+   "reason": "Both quoted spans are fully visible, and the highlighted ChatGPT o3 rows show both reported estimates and confidence intervals without contradicting the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F2",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, Google Gemini Flash 2.0 achieved interobserver agreement with published human judgements of unweighted Cohen's κ = 0.27 (95% CI 0.07–0.46) and Gwet's AC2 = 0.52 (95% CI 0.31–0.73).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9908401070229083,
+    "fidelity": 0.9769958959511722,
+    "numbers_in_source": 0.9942842859765165,
+    "table_cell_matches": 0.9761066442271356,
+    "_tokens": 1107
+   },
+   "liquid": {
+    "relevancy": 0.9153904042941989,
+    "fidelity": 0.9723581887958076,
+    "numbers_in_source": 0.9880595860449021,
+    "table_cell_matches": 0.9548587474299327,
+    "_tokens": 1011
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1286
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.941,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F2.png",
+  "sol": {
+   "id": "F2",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size, the RoB 1 and statistic column headings, and the comparison with published human judgements are not shown.",
+   "reason": "Both highlighted rows match the quoted spans and show the reported estimates of 0.27 (0.07–0.46) and 0.52 (0.31–0.73), with no directional claim contradicted by the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F3",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, DeepSeek v3 achieved the highest interobserver agreement among the four models with unweighted Cohen's κ = 0.39 (95% CI 0.20–0.59) and Gwet's AC2 = 0.55 (95% CI 0.35–0.74).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.990050902971833,
+    "fidelity": 0.7516095233502866,
+    "numbers_in_source": 0.9207469572233711,
+    "table_cell_matches": 0.8501579985322826,
+    "_tokens": 1082
+   },
+   "liquid": {
+    "relevancy": 0.8557211905097769,
+    "fidelity": 0.6943934713380894,
+    "numbers_in_source": 0.9406307461572498,
+    "table_cell_matches": 0.9406307461572498,
+    "_tokens": 986
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1262
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.941,
+    "fidelity": 0.784,
+    "numbers_in_source": 0.936,
+    "table_cell_matches": 0.891
+   },
+   "score": 0.784,
+   "spread": 0.21
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F3.png",
+  "sol": {
+   "id": "F3",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size, the metric and RoB 1 column headings, and the other three models’ results needed to confirm the highest-agreement ranking.",
+   "reason": "Both quoted DeepSeek v3 spans are fully visible and contain the reported estimates and confidence intervals, with nothing in the visible rows contradicting the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F4",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, Grok 3 achieved interobserver agreement with published human judgements of unweighted Cohen's κ = 0.28 (95% CI 0.10–0.46) and Gwet's AC2 = 0.51 (95% CI 0.32–0.69).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9904332479183544,
+    "fidelity": 0.9835849924472936,
+    "numbers_in_source": 0.9905171895817017,
+    "table_cell_matches": 0.9707510629155339,
+    "_tokens": 1078
+   },
+   "liquid": {
+    "relevancy": 0.9231076961181082,
+    "fidelity": 0.9717299575804363,
+    "numbers_in_source": 0.9876434407423442,
+    "table_cell_matches": 0.9543578545371754,
+    "_tokens": 971
+   },
+   "baseten": {
+    "relevancy": 0.9890130573694068,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1258
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.968,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.983,
+    "table_cell_matches": 0.939
+   },
+   "score": 0.939,
+   "spread": 0.077
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F4.png",
+  "sol": {
+   "id": "F4",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs, the RoB 1 and metric column headers, the unweighted specification for Cohen’s κ, and the published human judgments as the comparator.",
+   "reason": "Both highlighted Grok 3 rows match the quoted spans and show the reported estimates and confidence intervals, with no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F5",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, ChatGPT o3 achieved interobserver agreement with published human judgements of unweighted Cohen's κ = 0.06 (95% CI −0.07 to 0.18) and Gwet's AC2 = 0.17 (95% CI 0.04–0.31).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.990978241323422,
+    "fidelity": 0.975655996579642,
+    "numbers_in_source": 0.9839032665277929,
+    "table_cell_matches": 0.9771886284773861,
+    "_tokens": 1102
+   },
+   "liquid": {
+    "relevancy": 0.9271112141032921,
+    "fidelity": 0.9747381250088389,
+    "numbers_in_source": 0.9920921801954046,
+    "table_cell_matches": 0.9517730635659626,
+    "_tokens": 996
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9706877692486436,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.7549149868676283,
+    "_tokens": 1259
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.974,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.895
+   },
+   "score": 0.895,
+   "spread": 0.222
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F5.png",
+  "sol": {
+   "id": "F5",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs, the RoB 2 overall Domain 6 label, the metric headers specifying unweighted Cohen’s κ and Gwet’s AC2 with 95% CIs, and the published human judgments comparator.",
+   "reason": "Both highlighted ChatGPT o3 rows match the quoted spans and show the reported estimates and confidence intervals; the finding makes no directional claim beyond reporting those values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F6",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, Google Gemini Flash 2.0 achieved the highest interobserver agreement among the four models with unweighted Cohen's κ = 0.13 (95% CI −0.04 to 0.31) and Gwet's AC2 = 0.45 (95% CI 0.3–0.6).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9862861513182418,
+    "fidelity": 0.737597517960542,
+    "numbers_in_source": 0.952033665898262,
+    "table_cell_matches": 0.9596093788235213,
+    "_tokens": 1111
+   },
+   "liquid": {
+    "relevancy": 0.8361588106327521,
+    "fidelity": 0.5886412999748191,
+    "numbers_in_source": 0.944991690854386,
+    "table_cell_matches": 0.9543578545371754,
+    "_tokens": 1023
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1291
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.934,
+    "fidelity": 0.744,
+    "numbers_in_source": 0.943,
+    "table_cell_matches": 0.943
+   },
+   "score": 0.744,
+   "spread": 0.316
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F6.png",
+  "sol": {
+   "id": "F6",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs, the overall RoB 2 Domain 6 label, and the other three models’ scores needed to independently confirm the highest ranking.",
+   "reason": "Both quoted spans are fully visible and match Gemini Flash 2.0’s reported κ of 0.13 (95% CI −0.04 to 0.31) and AC2 of 0.45 (95% CI 0.3 to 0.6)."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F7",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, DeepSeek v3 achieved interobserver agreement with published human judgements of unweighted Cohen's κ = 0.12 (95% CI −0.01 to 0.25) and Gwet's AC2 = 0.23 (95% CI 0.09–0.37).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9911159613962778,
+    "fidelity": 0.9778527202273452,
+    "numbers_in_source": 0.9910001996026826,
+    "table_cell_matches": 0.9799750615775439,
+    "_tokens": 1089
+   },
+   "liquid": {
+    "relevancy": 0.9079473065198395,
+    "fidelity": 0.9763908931223396,
+    "numbers_in_source": 0.990715929717213,
+    "table_cell_matches": 0.9634345813541488,
+    "_tokens": 996
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1268
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.96,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.969,
+    "table_cell_matches": 0.949
+   },
+   "score": 0.949,
+   "spread": 0.083
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F7.png",
+  "sol": {
+   "id": "F7",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size, the RoB 2 overall Domain 6 designation, the published human comparator, and the metric headers identifying unweighted Cohen’s κ and Gwet’s AC2.",
+   "reason": "Both highlighted DeepSeek v3 rows contain the full quoted spans and show the reported estimates and confidence intervals without contradicting the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F8",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, Grok 3 achieved interobserver agreement with published human judgements of unweighted Cohen's κ = 0.09 (95% CI −0.05 to 0.22) and Gwet's AC2 = 0.3 (95% CI 0.17–0.43).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9913641907407583,
+    "fidelity": 0.9796203683861194,
+    "numbers_in_source": 0.9756154862811361,
+    "table_cell_matches": 0.9797194036457091,
+    "_tokens": 1083
+   },
+   "liquid": {
+    "relevancy": 0.8901534902387225,
+    "fidelity": 0.952823224075894,
+    "numbers_in_source": 0.9859914262356433,
+    "table_cell_matches": 0.9412729760463283,
+    "_tokens": 982
+   },
+   "baseten": {
+    "relevancy": 0.9706877692486436,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9241418199787566,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1263
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.951,
+    "fidelity": 0.969,
+    "numbers_in_source": 0.962,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.938,
+   "spread": 0.101
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F8.png",
+  "sol": {
+   "id": "F8",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs, the RoB 2 overall Domain 6 designation, the published human comparator, and the column headers identifying the statistics.",
+   "reason": "Both highlighted Grok 3 rows match the quoted spans and show the reported estimates and confidence intervals, with no conflicting comparison."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F9",
+  "tier": "primary",
+  "statement": "On repeat RoB 1 assessments across 100 RCTs, ChatGPT o3 achieved intraobserver reliability of Cohen's κ = 0.65 (95% CI 0.49–0.81).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9931534670179203,
+    "fidelity": 0.9801732207530273,
+    "numbers_in_source": 0.9936704332231111,
+    "table_cell_matches": 0.9816000451338568,
+    "_tokens": 806
+   },
+   "liquid": {
+    "relevancy": 0.9634345813541488,
+    "fidelity": 0.9813847788666585,
+    "numbers_in_source": 0.9924900128199623,
+    "table_cell_matches": 0.9634345937818329,
+    "_tokens": 721
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9669140216112958,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 971
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.98,
+    "fidelity": 0.98,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.95
+   },
+   "score": 0.95,
+   "spread": 0.077
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F9.png",
+  "sol": {
+   "id": "F9",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size and the column header identifying the estimate as intraobserver κ for repeat RoB 1 assessments.",
+   "reason": "The full highlighted ChatGPT o3 row matches the quote and shows 0.65 (0.49–0.81), with no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F10",
+  "tier": "primary",
+  "statement": "On repeat RoB 1 assessments across 100 RCTs, Google Gemini Flash 2.0 achieved the lowest intraobserver reliability among the four models with Cohen's κ = 0.47 (95% CI 0.33–0.60).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9907047881019282,
+    "fidelity": 0.5253987855704861,
+    "numbers_in_source": 0.9414286567500223,
+    "table_cell_matches": 0.9744907704422378,
+    "_tokens": 819
+   },
+   "liquid": {
+    "relevancy": 0.8807794852980975,
+    "fidelity": 0.5489713256185713,
+    "numbers_in_source": 0.9089089111584988,
+    "table_cell_matches": 0.9393264219552045,
+    "_tokens": 741
+   },
+   "baseten": {
+    "relevancy": 0.9740426428022031,
+    "fidelity": 0.8175744761936437,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 998
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.949,
+    "fidelity": 0.631,
+    "numbers_in_source": 0.93,
+    "table_cell_matches": 0.946
+   },
+   "score": 0.631,
+   "spread": 0.292
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F10.png",
+  "sol": {
+   "id": "F10",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The column headers, repeat RoB 1 assessment context, sample size of 100 RCTs, and the other three models’ values needed to confirm that Gemini Flash 2.0 ranked lowest.",
+   "reason": "The complete highlighted row matches the quote and shows 0.47 (0.33–0.60) for Gemini Flash 2.0; the ranking depends on comparator rows outside the crop."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F11",
+  "tier": "primary",
+  "statement": "On repeat RoB 1 assessments across 100 RCTs, DeepSeek v3 achieved intraobserver reliability of Cohen's κ = 0.55 (95% CI 0.34–0.75).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9917556446646663,
+    "fidelity": 0.9713068523932993,
+    "numbers_in_source": 0.9495955169266199,
+    "table_cell_matches": 0.9790069465895483,
+    "_tokens": 799
+   },
+   "liquid": {
+    "relevancy": 0.9399818810585857,
+    "fidelity": 0.9791511543168845,
+    "numbers_in_source": 0.9894703132238821,
+    "table_cell_matches": 0.9425380524700306,
+    "_tokens": 721
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 978
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.97,
+    "fidelity": 0.976,
+    "numbers_in_source": 0.967,
+    "table_cell_matches": 0.938
+   },
+   "score": 0.938,
+   "spread": 0.086
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F11.png",
+  "sol": {
+   "id": "F11",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs and the headers identifying the RoB 1 intraobserver κ column.",
+   "reason": "The complete highlighted DeepSeek v3 row matches the quote and shows κ = 0.55 with a 95% CI of 0.34–0.75 in the expected position."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F12",
+  "tier": "primary",
+  "statement": "On repeat RoB 1 assessments across 100 RCTs, Grok 3 achieved the highest intraobserver reliability among the four models with Cohen's κ = 0.71 (95% CI 0.60–0.83).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9930312335152313,
+    "fidelity": 0.752366504442608,
+    "numbers_in_source": 0.9693952386488097,
+    "table_cell_matches": 0.9729931799269935,
+    "_tokens": 802
+   },
+   "liquid": {
+    "relevancy": 0.9050075616367265,
+    "fidelity": 0.7017027712545126,
+    "numbers_in_source": 0.9473464287950506,
+    "table_cell_matches": 0.9197608084040443,
+    "_tokens": 717
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.8807970779778823,
+    "numbers_in_source": 0.9525741268224334,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 982
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.778,
+    "numbers_in_source": 0.956,
+    "table_cell_matches": 0.936
+   },
+   "score": 0.778,
+   "spread": 0.179
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F12.png",
+  "sol": {
+   "id": "F12",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs, the repeat RoB 1 assessment context, and the other three models’ values needed to verify the highest ranking.",
+   "reason": "The complete highlighted Grok 3 row matches the quote and shows κ = 0.71 (95% CI 0.60–0.83), with no visible evidence contradicting the stated ranking."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F13",
+  "tier": "primary",
+  "statement": "On repeat RoB 2 assessments across 100 RCTs, ChatGPT o3 achieved intraobserver reliability of Cohen's κ = 0.48 (95% CI 0.31–0.66).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9945763603129514,
+    "fidelity": 0.973408274812837,
+    "numbers_in_source": 0.9855331646621057,
+    "table_cell_matches": 0.9778816682727455,
+    "_tokens": 806
+   },
+   "liquid": {
+    "relevancy": 0.9595874911224447,
+    "fidelity": 0.9835710092738871,
+    "numbers_in_source": 0.9918154182931114,
+    "table_cell_matches": 0.9595874911224447,
+    "_tokens": 721
+   },
+   "baseten": {
+    "relevancy": 0.9770226300899744,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 971
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.977,
+    "fidelity": 0.977,
+    "numbers_in_source": 0.975,
+    "table_cell_matches": 0.947
+   },
+   "score": 0.947,
+   "spread": 0.073
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F13.png",
+  "sol": {
+   "id": "F13",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 2 assessment context and sample size of 100 RCTs.",
+   "reason": "The highlighted ChatGPT o3 row matches the full quote and shows κ = 0.48 with a 95% CI of 0.31–0.66, with no directional comparison claimed."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F14",
+  "tier": "primary",
+  "statement": "On repeat RoB 2 assessments across 100 RCTs, Google Gemini Flash 2.0 achieved intraobserver reliability of Cohen's κ = 0.52 (95% CI 0.34–0.69), tied with Grok 3 for highest on RoB 2.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9907318815375021,
+    "fidelity": 0.22757309040292192,
+    "numbers_in_source": 0.8890429379505191,
+    "table_cell_matches": 0.9608957365271948,
+    "_tokens": 824
+   },
+   "liquid": {
+    "relevancy": 0.9089089111584988,
+    "fidelity": 0.4310830488319751,
+    "numbers_in_source": 0.7750222748943976,
+    "table_cell_matches": 0.9687272932075437,
+    "_tokens": 749
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.7549149868676283,
+    "numbers_in_source": 0.8175744761936437,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1003
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.471,
+    "numbers_in_source": 0.827,
+    "table_cell_matches": 0.941
+   },
+   "score": 0.471,
+   "spread": 0.527
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F14.png",
+  "sol": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size, the RoB 2 repeat-assessment context and column header, and the tie with Grok 3 for highest.",
+   "reason": "The complete highlighted row matches the quote and shows 0.52 (0.34–0.69) for Gemini Flash 2.0, with no visible evidence contradicting the finding."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F14",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": false,
+   "overall": "cannot_verify",
+   "unseen": "Column headers (which metric and which tool each value belongs to), the other models' rows including Grok 3, the sample of 100 RCTs, and the repeat-assessment design.",
+   "reason": "The row shows 0.52 (0.34–0.69) for Gemini Flash 2.0, but it also holds a second kappa with CI (0.45 (0.3–0.6)) and no header is visible, so the crop cannot confirm that 0.52 is the intraobserver RoB 2 kappa, and without the other rows it cannot support 'tied for highest'."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F15",
+  "tier": "primary",
+  "statement": "On repeat RoB 2 assessments across 100 RCTs, DeepSeek v3 achieved the lowest intraobserver reliability among the four models with Cohen's κ = 0.34 (95% CI 0.14–0.54).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9903346731041813,
+    "fidelity": 0.5636312986805169,
+    "numbers_in_source": 0.9625564232940067,
+    "table_cell_matches": 0.9649108146602761,
+    "_tokens": 803
+   },
+   "liquid": {
+    "relevancy": 0.8978194776494809,
+    "fidelity": 0.6819920731984267,
+    "numbers_in_source": 0.9568104110251615,
+    "table_cell_matches": 0.9484878157763937,
+    "_tokens": 727
+   },
+   "baseten": {
+    "relevancy": 0.9626731126558706,
+    "fidelity": 0.8933094060543487,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 982
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.95,
+    "fidelity": 0.713,
+    "numbers_in_source": 0.951,
+    "table_cell_matches": 0.951
+   },
+   "score": 0.713,
+   "spread": 0.33
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F15.png",
+  "sol": {
+   "id": "F15",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The 100-RCT sample size, the repeat-assessment design, and the other three models’ values needed to verify the lowest ranking.",
+   "reason": "The full highlighted DeepSeek v3 row matches the quote and reports κ = 0.34 (95% CI 0.14–0.54), consistent with the finding."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F16",
+  "tier": "primary",
+  "statement": "On repeat RoB 2 assessments across 100 RCTs, Grok 3 achieved intraobserver reliability of Cohen's κ = 0.52 (95% CI 0.35–0.69), tied with Google Gemini Flash 2.0 for highest on RoB 2.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9877811270182218,
+    "fidelity": 0.1923200157100114,
+    "numbers_in_source": 0.830017533745189,
+    "table_cell_matches": 0.9112839253272261,
+    "_tokens": 811
+   },
+   "liquid": {
+    "relevancy": 0.9278885512056967,
+    "fidelity": 0.6352640476916852,
+    "numbers_in_source": 0.8599502146459558,
+    "table_cell_matches": 0.9692483642712575,
+    "_tokens": 729
+   },
+   "baseten": {
+    "relevancy": 0.9859363729567544,
+    "fidelity": 0.8175744761936437,
+    "numbers_in_source": 0.9046505351008906,
+    "table_cell_matches": 0.9241418199787566,
+    "_tokens": 991
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.967,
+    "fidelity": 0.548,
+    "numbers_in_source": 0.865,
+    "table_cell_matches": 0.935
+   },
+   "score": 0.548,
+   "spread": 0.625
+  },
+  "why_vision": [
+   "low check score",
+   "checks disagree",
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F16.png",
+  "sol": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample of 100 RCTs and the comparison showing that Grok 3 tied with Google Gemini Flash 2.0 for the highest RoB 2 intraobserver κ.",
+   "reason": "The full highlighted Grok 3 row matches the quote and shows κ = 0.52 with a 95% CI of 0.35–0.69."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F16",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": null,
+   "overall": "cannot_verify",
+   "unseen": "Sample size (100 RCTs), the repeat-assessment design, the Gemini Flash 2.0 comparator and the 'tied for highest' claim are not in the crop.",
+   "reason": "The crop shows only the Grok 3 row with no column headers or caption, so it cannot confirm that 0.52 (0.35–0.69) is the RoB 2 intraobserver κ rather than another column, and 0.52 also appears again later in the row."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F17",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, ChatGPT o3 achieved sensitivity = 0.82, combined High/Unclear sensitivity = 0.98, specificity = 0.62, PPV = 0.93, NPV = 0.97, and F1-score = 0.87.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9912883725931328,
+    "fidelity": 0.9819889107249077,
+    "numbers_in_source": 0.9942130607150399,
+    "table_cell_matches": 0.9629878580825219,
+    "_tokens": 988
+   },
+   "liquid": {
+    "relevancy": 0.9366370078424174,
+    "fidelity": 0.9720457872095132,
+    "numbers_in_source": 0.9915290498796454,
+    "table_cell_matches": 0.9796179341324797,
+    "_tokens": 879
+   },
+   "baseten": {
+    "relevancy": 0.9924227587321393,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9324533088603709,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1131
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.973,
+    "fidelity": 0.981,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.961
+   },
+   "score": 0.961,
+   "spread": 0.062
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F17.png",
+  "sol": {
+   "id": "F17",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 1 designation, the sample size of 100 RCTs, and the table column headings.",
+   "reason": "The highlighted ChatGPT o3 row shows the full quote and all six reported metric values in the stated order, with no directional comparison to verify."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F18",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, Google Gemini Flash 2.0 achieved sensitivity = 0.75, combined High/Unclear sensitivity = 0.93, specificity = 0.69, PPV = 0.94, NPV = 0.95, and F1-score = 0.83.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9914099350084906,
+    "fidelity": 0.9843929052249267,
+    "numbers_in_source": 0.9959496842037776,
+    "table_cell_matches": 0.9715578536820995,
+    "_tokens": 998
+   },
+   "liquid": {
+    "relevancy": 0.9393264018497585,
+    "fidelity": 0.9766559102883231,
+    "numbers_in_source": 0.992315714526005,
+    "table_cell_matches": 0.9761229490873041,
+    "_tokens": 899
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9875683491468141,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9399133498259924,
+    "_tokens": 1161
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.974,
+    "fidelity": 0.983,
+    "numbers_in_source": 0.984,
+    "table_cell_matches": 0.963
+   },
+   "score": 0.963,
+   "spread": 0.052
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F18.png",
+  "sol": {
+   "id": "F18",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "RoB 1 context and the sample size of 100 RCTs",
+   "reason": "The full highlighted Gemini Flash 2.0 row matches the quote and contains all six reported metric values in the expected order, with no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F19",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, DeepSeek v3 achieved sensitivity = 0.92, combined High/Unclear sensitivity = 0.96, specificity = 0.54, PPV = 0.93, NPV = 0.97, and F1-score = 0.92.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9877595952894748,
+    "fidelity": 0.9705792250984856,
+    "numbers_in_source": 0.9930139443492884,
+    "table_cell_matches": 0.9447449326474011,
+    "_tokens": 978
+   },
+   "liquid": {
+    "relevancy": 0.9153904042941989,
+    "fidelity": 0.9568104256033106,
+    "numbers_in_source": 0.9889774890430527,
+    "table_cell_matches": 0.9800744691053433,
+    "_tokens": 879
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9626731126558706,
+    "table_cell_matches": 0.9046505351008906,
+    "_tokens": 1141
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.968,
+    "numbers_in_source": 0.982,
+    "table_cell_matches": 0.943
+   },
+   "score": 0.943,
+   "spread": 0.076
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F19.png",
+  "sol": {
+   "id": "F19",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 1 designation, the sample size of 100 RCTs, and the table's column headers are outside the crop.",
+   "reason": "The full highlighted DeepSeek v3 row matches the quote and contains all six reported metric values in the expected order, with no directional claim to contradict."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F20",
+  "tier": "primary",
+  "statement": "On RoB 1 across 100 RCTs, Grok 3 achieved sensitivity = 0.72, combined High/Unclear sensitivity = 0.99, specificity = 0.69, PPV = 0.94, NPV = 0.96, and F1-score = 0.92.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9890938771304925,
+    "fidelity": 0.8858925064829635,
+    "numbers_in_source": 0.9758489364501576,
+    "table_cell_matches": 0.8612606197618569,
+    "_tokens": 975
+   },
+   "liquid": {
+    "relevancy": 0.9278885512056967,
+    "fidelity": 0.9626113493465946,
+    "numbers_in_source": 0.9866159525691183,
+    "table_cell_matches": 0.9769180149526571,
+    "_tokens": 866
+   },
+   "baseten": {
+    "relevancy": 0.991422514586288,
+    "fidelity": 0.9859363729567544,
+    "numbers_in_source": 0.9706877692486436,
+    "table_cell_matches": 0.9149009549929797,
+    "_tokens": 1139
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.969,
+    "fidelity": 0.945,
+    "numbers_in_source": 0.978,
+    "table_cell_matches": 0.918
+   },
+   "score": 0.918,
+   "spread": 0.116
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F20.png",
+  "sol": {
+   "id": "F20",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 1 designation, the sample size of 100 RCTs, and the table column headers.",
+   "reason": "The complete highlighted Grok 3 row matches the quote and shows all six reported metric values in the stated order, with no directional comparison asserted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F21",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, ChatGPT o3 achieved high-risk sensitivity = 0.55, combined High/some concerns sensitivity = 0.96, specificity = 0.78, PPV = 0.38, NPV = 0.48, and F1-score = 0.45.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9902562334916523,
+    "fidelity": 0.9773166344070672,
+    "numbers_in_source": 0.9921987998616388,
+    "table_cell_matches": 0.9643257472094803,
+    "_tokens": 1003
+   },
+   "liquid": {
+    "relevancy": 0.9412730150477953,
+    "fidelity": 0.9694201722124156,
+    "numbers_in_source": 0.9877837218249579,
+    "table_cell_matches": 0.9796179341324797,
+    "_tokens": 897
+   },
+   "baseten": {
+    "relevancy": 0.9840936082881853,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9399133498259924,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1149
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.972,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.973,
+    "table_cell_matches": 0.942
+   },
+   "score": 0.942,
+   "spread": 0.099
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F21.png",
+  "sol": {
+   "id": "F21",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 2 overall Domain 6 heading, metric column headers, and sample size of 100 RCTs.",
+   "reason": "The complete highlighted ChatGPT o3 row matches the quote and contains all six reported metric values in the stated order, with no directional claim contradicted."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F22",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, Google Gemini Flash 2.0 achieved high-risk sensitivity = 0.05, combined High/some concerns sensitivity = 0.47, specificity = 0.99, PPV = 0.5, NPV = 0.61, and F1-score = 0.09.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909173620083628,
+    "fidelity": 0.9850889443096077,
+    "numbers_in_source": 0.992521620766501,
+    "table_cell_matches": 0.9679286149193546,
+    "_tokens": 1007
+   },
+   "liquid": {
+    "relevancy": 0.9050075616367264,
+    "fidelity": 0.9646368301542616,
+    "numbers_in_source": 0.9885929689920608,
+    "table_cell_matches": 0.9843907730630798,
+    "_tokens": 917
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.8933094060543487,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1173
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.959,
+    "fidelity": 0.975,
+    "numbers_in_source": 0.958,
+    "table_cell_matches": 0.949
+   },
+   "score": 0.949,
+   "spread": 0.099
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F22.png",
+  "sol": {
+   "id": "F22",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The Google attribution, the RoB 2 overall Domain 6 label, the sample size of 100 RCTs, and the column headers.",
+   "reason": "The full Gemini Flash 2.0 row matches the quoted span and shows all six reported metric values in the expected order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F23",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, DeepSeek v3 achieved high-risk sensitivity = 0.5, combined High/some concerns sensitivity = 0.98, specificity = 0.8, PPV = 0.38, NPV = 0.51, and F1-score = 0.43.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9909238057300858,
+    "fidelity": 0.9841330154817202,
+    "numbers_in_source": 0.9940204806689327,
+    "table_cell_matches": 0.9739851816723607,
+    "_tokens": 985
+   },
+   "liquid": {
+    "relevancy": 0.9135825304317968,
+    "fidelity": 0.9707615360197982,
+    "numbers_in_source": 0.990555077733073,
+    "table_cell_matches": 0.980957682481314,
+    "_tokens": 897
+   },
+   "baseten": {
+    "relevancy": 0.9796676466573412,
+    "fidelity": 0.9796676466573412,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1151
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.961,
+    "fidelity": 0.978,
+    "numbers_in_source": 0.966,
+    "table_cell_matches": 0.949
+   },
+   "score": 0.949,
+   "spread": 0.088
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F23.png",
+  "sol": {
+   "id": "F23",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The sample size of 100 RCTs, the RoB 2 overall Domain 6 heading, and the metric column headers.",
+   "reason": "The full highlighted DeepSeek v3 row matches the quote and contains all six reported metric values in the stated order, with no directional claim beyond those values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F24",
+  "tier": "primary",
+  "statement": "On RoB 2 overall Domain 6 across 100 RCTs, Grok 3 achieved high-risk sensitivity = 0.2, combined High/some concerns sensitivity = 0.94, specificity = 0.89, PPV = 0.31, NPV = 0.52, and F1-score = 0.24.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9876796224690604,
+    "fidelity": 0.9578330735720929,
+    "numbers_in_source": 0.9862488614595073,
+    "table_cell_matches": 0.9384682751913865,
+    "_tokens": 985
+   },
+   "liquid": {
+    "relevancy": 0.9180379566796089,
+    "fidelity": 0.9665563954376202,
+    "numbers_in_source": 0.9881951950817937,
+    "table_cell_matches": 0.9695910399845147,
+    "_tokens": 884
+   },
+   "baseten": {
+    "relevancy": 0.9902915235185259,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9149009549929797,
+    "table_cell_matches": 0.8933094060543487,
+    "_tokens": 1152
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.965,
+    "fidelity": 0.967,
+    "numbers_in_source": 0.963,
+    "table_cell_matches": 0.934
+   },
+   "score": 0.934,
+   "spread": 0.076
+  },
+  "why_vision": [
+   "flagged: multi_page,number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F24.png",
+  "sol": {
+   "id": "F24",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 2 overall Domain 6 label, the sample size of 100 RCTs, and the table column headers.",
+   "reason": "The full Grok 3 row matches the quote, and all six reported metrics match the values in their stated order."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F25",
+  "tier": "secondary",
+  "statement": "Cluster-adjusted confidence intervals for κ and AC2 accounting for clustering within source reviews and meta-analyses were similar to the primary estimates and did not change interpretation.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8441813325422047,
+    "fidelity": 0.9470377947791255,
+    "numbers_in_source": 0.8199938647906446,
+    "_tokens": 551
+   },
+   "liquid": {
+    "relevancy": 0.656411801269104,
+    "fidelity": 0.9490496893471023,
+    "numbers_in_source": 0.7626986935018872,
+    "_tokens": 483
+   },
+   "baseten": {
+    "relevancy": 0.7772998611746911,
+    "fidelity": 0.9975273768433653,
+    "numbers_in_source": 0.7981867777396212,
+    "_tokens": 696
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.759,
+    "fidelity": 0.965,
+    "numbers_in_source": 0.794
+   },
+   "score": 0.759,
+   "spread": 0.188
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F25.png",
+  "sol": {
+   "id": "F25",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not specify that clustering was within source reviews and meta-analyses.",
+   "reason": "The full highlighted quote states that the cluster-adjusted confidence intervals for κ and AC2 were similar to the primary estimates and did not change the interpretation."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F26",
+  "tier": "secondary",
+  "statement": "On RoB 2, the Stuart–Maxwell test rejected equality of category proportions for all four models (raw and Benjamini–Hochberg adjusted p < 0.001), indicating a systematic shift toward 'Some concerns/High' relative to the human gold standard.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9256497881385032,
+    "fidelity": 0.9521031240178899,
+    "numbers_in_source": 0.9173682499207823,
+    "_tokens": 642
+   },
+   "liquid": {
+    "relevancy": 0.7626986296533915,
+    "fidelity": 0.9255334083483534,
+    "numbers_in_source": 0.9247327429621359,
+    "_tokens": 564
+   },
+   "baseten": {
+    "relevancy": 0.7981867777396212,
+    "fidelity": 0.9924227587321393,
+    "numbers_in_source": 0.8807970779778823,
+    "_tokens": 782
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.829,
+    "fidelity": 0.957,
+    "numbers_in_source": 0.908
+   },
+   "score": 0.829,
+   "spread": 0.163
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F26.png",
+  "sol": {
+   "id": "F26",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The RoB 2 label, the exact count of four models, and the identification of the gold standard as human.",
+   "reason": "The complete highlighted quote reports raw and BH-adjusted p < 0.001 for all models and states that ratings shifted toward ‘Some concerns/High’ relative to the gold standard."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F27",
+  "tier": "secondary",
+  "statement": "In the pooled 3 × 3 RoB 2 confusion matrix for ChatGPT o3, trials rated High by ChatGPT o3 were rated Low (42%), Some concerns (23%), or High (35%) by humans; trials rated Some concerns were rated Low (76%), Some concerns (17%), or High (7%); and trials rated Low were rated Low (94%), Some concerns (3%), or High (3%).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9522324716235149,
+    "fidelity": 0.9185794428803773,
+    "numbers_in_source": 0.9855925449703072,
+    "table_cell_matches": 0.9358194757465671,
+    "_tokens": 989
+   },
+   "liquid": {
+    "relevancy": 0.852843267318609,
+    "fidelity": 0.9338367361351328,
+    "numbers_in_source": 0.9771772533745151,
+    "table_cell_matches": 0.8640749283950411,
+    "_tokens": 906
+   },
+   "baseten": {
+    "relevancy": 0.9579122720843811,
+    "fidelity": 0.9626731126558706,
+    "numbers_in_source": 0.9740426428022031,
+    "table_cell_matches": 0.8807970779778823,
+    "_tokens": 1138
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.921,
+    "fidelity": 0.938,
+    "numbers_in_source": 0.979,
+    "table_cell_matches": 0.894
+   },
+   "score": 0.894,
+   "spread": 0.105
+  },
+  "why_vision": [
+   "flagged: number_not_in_numbers_list"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F27.png",
+  "sol": {
+   "id": "F27",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The full caption and all nine percentages are visible, and the axis labels confirm that the rows are ChatGPT o3 ratings and the columns are human gold-standard ratings."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F28",
+  "tier": "secondary",
+  "statement": "Imputing gold-standard Domain 5 values when trial protocols were unavailable and recalculating overall Domain 6 did not improve overall RoB 2 interobserver reliability, with Cohen's κ remaining at 0.05 (95% CI −0.07 to 0.18) for ChatGPT o3 and 0.19 (95% CI 0.02–0.36) for DeepSeek v3.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9515834985635075,
+    "fidelity": 0.97703602857466,
+    "numbers_in_source": 0.9927524916544985,
+    "_tokens": 965
+   },
+   "liquid": {
+    "relevancy": 0.861336635412339,
+    "fidelity": 0.915390431616886,
+    "numbers_in_source": 0.9824118285034548,
+    "_tokens": 886
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9525741268224334,
+    "numbers_in_source": 0.9399133498259924,
+    "_tokens": 1106
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.909,
+    "fidelity": 0.948,
+    "numbers_in_source": 0.972
+   },
+   "score": 0.909,
+   "spread": 0.09
+  },
+  "why_vision": [
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F28.png",
+  "sol": {
+   "id": "F28",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The imputation of gold-standard Domain 5 values when trial protocols were unavailable and the recalculation of overall Domain 6.",
+   "reason": "The highlighted text reports no improvement in overall RoB 2 performance and gives the stated unchanged Cohen’s κ values and confidence intervals for both models."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F29",
+  "tier": "secondary",
+  "statement": "When LLMs rated Domain 5 as 'Some concerns' or 'High bias' due to unavailable trial protocols, imputing the gold-standard Domain 5 rating markedly improved Domain 5 interobserver reliability, with the highest κ values seen for DeepSeek v3 (0.96) and ChatGPT o3 (0.95).",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.9575139603081899,
+    "fidelity": 0.9304286297426172,
+    "numbers_in_source": 0.9946500976689173,
+    "_tokens": 712
+   },
+   "liquid": {
+    "relevancy": 0.86271152245847,
+    "fidelity": 0.9069765896220852,
+    "numbers_in_source": 0.9892266899913325,
+    "_tokens": 648
+   },
+   "baseten": {
+    "relevancy": 0.9149009549929797,
+    "fidelity": 0.9046505351008906,
+    "numbers_in_source": 0.8670357598021706,
+    "_tokens": 849
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.912,
+    "fidelity": 0.914,
+    "numbers_in_source": 0.95
+   },
+   "score": 0.912,
+   "spread": 0.128
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F29.png",
+  "sol": {
+   "id": "F29",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The crop does not show that unavailable trial protocols prompted the Domain 5 ratings of 'Some concerns' or 'High bias', that gold-standard Domain 5 ratings were imputed, or how much reliability improved after imputation.",
+   "reason": "The full highlighted quote identifies DeepSeek v3 (0.96) and ChatGPT o3 (0.95) as having the highest κ values."
+  },
+  "dispute": false,
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F30",
+  "tier": "tertiary",
+  "statement": "The RoB 1 validation corpus comprised 100 RCTs and 700 individual RoB assessments drawn from 10 Cochrane reviews published between 2024 and 2025: 3 in orthopaedics and trauma, 3 in paediatrics, 2 in oncology, and 2 in cardiology.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.5661932864629121,
+    "fidelity": 0.7404123536592088,
+    "numbers_in_source": 0.9439430683163965,
+    "_tokens": 800
+   },
+   "liquid": {
+    "relevancy": 0.3281194543862172,
+    "fidelity": 0.9373196027831473,
+    "numbers_in_source": 0.9815947953157623,
+    "_tokens": 707
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9770226300899744,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 934
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.414,
+    "fidelity": 0.885,
+    "numbers_in_source": 0.957
+   },
+   "score": 0.414,
+   "spread": 0.238
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F30.png",
+  "sol": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 10 reviews, their Cochrane designation, and the counts for orthopaedics and trauma, paediatrics, and oncology.",
+   "reason": "Both quoted spans are fully visible and match, confirming 100 RCTs, 700 individual RoB assessments, two cardiology reviews, and the 2024–2025 publication range."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F30",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": false,
+   "direction_right": true,
+   "overall": "cannot_verify",
+   "unseen": "The total of 10 Cochrane reviews and the specialty breakdown (3 orthopaedics and trauma, 3 paediatrics, 2 oncology) are not in the crop. The sentence after 'Three reviews were' is cut off, and the crop does not show which specialty those three belong to.",
+   "reason": "The crop confirms 100 RCTs, 700 assessments, two cardiology reviews and the 2024–2025 dates, but the composition figures, which are the core of this finding, fall in text the crop does not show, so they can be neither confirmed nor refuted."
+  },
+  "final": "cannot verify"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F31",
+  "tier": "tertiary",
+  "statement": "The RoB 2 validation corpus comprised 100 RCTs drawn from 6 meta-analyses published between 2023 and 2024: 2 in internal medicine, 2 in vascular surgery, 1 in cardiology, and 1 in pulmonary medicine.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.529705785006553,
+    "fidelity": 0.878927428487549,
+    "numbers_in_source": 0.9718041099659418,
+    "_tokens": 760
+   },
+   "liquid": {
+    "relevancy": 0.21701808414032223,
+    "fidelity": 0.9108050697522632,
+    "numbers_in_source": 0.9758520559412114,
+    "_tokens": 679
+   },
+   "baseten": {
+    "relevancy": 0.34864513533394575,
+    "fidelity": 0.9740426428022031,
+    "numbers_in_source": 0.9465966702001757,
+    "_tokens": 900
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.365,
+    "fidelity": 0.921,
+    "numbers_in_source": 0.965
+   },
+   "score": 0.365,
+   "spread": 0.313
+  },
+  "why_vision": [
+   "low check score",
+   "flagged: multi_page"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F31.png",
+  "sol": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The corpus size of 100 RCTs is reported on page 3 and is not shown in this crop.",
+   "reason": "The complete highlighted quote matches and lists specialty counts that sum to six reviews, all published between 2023 and 2024."
+  },
+  "dispute": true,
+  "opus": {
+   "id": "F31",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": true,
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "The total of 100 RCTs is not stated in this crop. The crop shows the review counts (2, 2, 1, 1), which sum to 6, so the figure of 6 meta-analyses is derived from them.",
+   "reason": "The highlighted sentences match the quote and give two internal medicine, two vascular surgery, one cardiology and one pulmonary review, all published between 2023 and 2024."
+  },
+  "final": "pass"
+ },
+ {
+  "ck": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "id": "F32",
+  "tier": "tertiary",
+  "statement": "Across all evaluated LLMs, low-risk judgements predominated overall, although the absolute distribution of judgements varied across models.",
+  "dm": {
+   "perplexity": {
+    "relevancy": 0.8748329404170827,
+    "fidelity": 0.9294445315297425,
+    "numbers_in_source": 0.9546102852453384,
+    "_tokens": 496
+   },
+   "liquid": {
+    "relevancy": 0.7520794091113433,
+    "fidelity": 0.8878724258181845,
+    "numbers_in_source": 0.8393014989835829,
+    "_tokens": 429
+   },
+   "baseten": {
+    "relevancy": 0.6513548646660542,
+    "fidelity": 0.9940889311437562,
+    "numbers_in_source": 0.8354835371034369,
+    "_tokens": 644
+   }
+  },
+  "summary": {
+   "means": {
+    "relevancy": 0.759,
+    "fidelity": 0.937,
+    "numbers_in_source": 0.876
+   },
+   "score": 0.759,
+   "spread": 0.223
+  },
+  "why_vision": [
+   "every finding gets a crop look (JP, 2026-11-25)"
+  ],
+  "sampled": false,
+  "crop": "/Users/ppatel/living-synthesis/pipeline/runs/2026-12-05_o6-h2b/Nyrhi-et-al-2026-Large-language-models-for-risk-/crops/F32.png",
+  "sol": {
+   "id": "F32",
+   "whole_quote": true,
+   "quote_matches": true,
+   "numbers_match": "not applicable",
+   "direction_right": true,
+   "overall": "pass",
+   "unseen": "",
+   "reason": "The complete highlighted quote matches and states that low-risk judgements predominated across all models, although the absolute distribution varied."
+  },
+  "dispute": false,
+  "final": "pass"
+ }
+]

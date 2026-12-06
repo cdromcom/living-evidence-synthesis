@@ -1,0 +1,65 @@
+```json
+{
+  "id": "E-F14",
+  "numbers": [
+    {
+      "number": "39",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Models listed (p. 1091)"
+    },
+    {
+      "number": "10",
+      "found_in": "screenshot",
+      "where": "Results text ('Across the 10 included studies') and finding P"
+    },
+    {
+      "number": "31.19",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Study design bias macro F1 min (p. 1091)"
+    },
+    {
+      "number": "76.08",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Study design bias macro F1 max (p. 1091)"
+    },
+    {
+      "number": "40.00",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Misclassification bias macro F1 min (p. 1091)"
+    },
+    {
+      "number": "86.65",
+      "found_in": "span",
+      "where": "Gemini-3.1-pro-preview row in span, screenshot, and numbers_list (p. 1092)"
+    },
+    {
+      "number": "49.24",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Confounding bias macro F1 min (p. 1091)"
+    },
+    {
+      "number": "78.23",
+      "found_in": "numbers_list",
+      "where": "Supplement Table C1, Confounding bias macro F1 max (p. 1092)"
+    }
+  ],
+  "fidelity_problems": [
+    "Statement says agreement varied by bias domain, contradicting the source which states performance was largely consistent across bias domains with no meaningful deviations"
+  ],
+  "verdict": "corrected",
+  "corrected_statement": "Across 39 LLMs appraising 10 pharmacoepidemiology studies with APPRAISE, agreement with human adjudication was largely consistent across bias domains (F1 score: study design 31.19-76.08%, misclassification 40.00-86.65%, confounding 49.24-78.23%).",
+  "changes": [
+    {
+      "old": "research reports",
+      "new": "studies",
+      "reason": "shorten to stay within 247-character limit and match source wording"
+    },
+    {
+      "old": "varied by bias domain",
+      "new": "was largely consistent across bias domains",
+      "reason": "source states performance was largely consistent across bias domains, not that it varied"
+    }
+  ],
+  "note": "Fixed the conclusion to match the source quote stating performance was largely consistent across bias domains, and shortened 'research reports' to 'studies' to keep the statement within 247 characters."
+}
+```

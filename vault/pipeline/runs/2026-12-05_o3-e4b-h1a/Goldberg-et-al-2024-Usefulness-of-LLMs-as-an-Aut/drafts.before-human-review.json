@@ -1,0 +1,2346 @@
+{
+ "authors": {
+  "sol": {
+   "r0": {},
+   "r0_writing_rules": {},
+   "dropped_links": [],
+   "r1": {},
+   "r1_writing_rules": {},
+   "critiques": []
+  }
+ },
+ "single": {
+  "author": "sol",
+  "nodes": {
+   "E-F9": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Repeat scoring measured a form of reliability that author ratings of usefulness did not capture.",
+     "E-F3": "Repeat scoring tested consistency separately from the inaccuracies and strictness reported by authors.",
+     "E-F8": "Repeat scoring showed that scores could vary even without rewritten justifications."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F8"
+    ],
+    "statement": "GPT-4 checklist scores for NeurIPS 2024 research reports varied less across runs on the same report than across reports, except on ethics (adjusted permutation test: p < 0.05 for 14 of 15 questions; ethics p > 0.4).",
+    "quote": "We find that the variation in scores for multiple runs on the same paper is significantly lower than variation across papers (p < 0.05; based on a one sided permutation test after BH correction) for all but one question.",
+    "page": "7"
+   },
+   "E-F10": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "The rating distribution showed how much feedback asked for changes, independent of whether authors found it useful.",
+     "E-F3": "The high share of flagged items put authors' reports of excessive strictness in context."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "GPT-4 checking 234 NeurIPS 2024 research report submissions flagged more items for improvement than it cleared on every submission (8-13 of 15 questions flagged; more than half received 12 or more).",
+    "quote": "All submissions received several ‘Needs improvement’ ratings, with each being advised to improve on 8 to 13 out of the 15 checklist questions.",
+    "page": "8"
+   },
+   "E-F11": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Keeping duplicate responses barely changed the share of favorable author ratings.",
+     "E-F2": "The post-use ratings used to assess expectations were similar with or without duplicate responses."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "statement": "Authors using GPT-4 to check NeurIPS 2024 research reports gave similar post-use ratings with or without duplicate responses (78 vs. 63 responses; positive share changed by less than 0.02 on all 4 questions).",
+    "quote": "Including the duplicated responses made a negligible difference, with the proportion of positive responses changing by less than 0.02 across all questions.",
+    "page": "9"
+   },
+   "E-F12": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Authors who rated the tool positively did not receive substantially fewer flags than authors who rated it negatively.",
+     "E-F3": "The number of flags did not explain the difference between positive and negative survey responses."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "GPT-4 flagged similar mean numbers of checklist items on NeurIPS 2024 research reports from authors who rated the tool positively and those who rated it negatively (4 survey questions).",
+    "quote": "We find no substantial effect of number of ‘needs improvement’ scores on survey responses.",
+    "page": "9"
+   },
+   "E-F13": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "The study detected no difference in pre-use views between authors who gave post-use ratings and those who did not.",
+     "E-F2": "The attrition check compared baseline expectations before interpreting the gap between expectations and experience.",
+     "E-F3": "The check addressed whether authors who could report problems after use held different views before using the tool."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "statement": "Among 539 NeurIPS 2024 GPT-4 checklist survey participants, pre-use ratings did not differ substantially by research report submission or follow-up response (234 submissions; 78 follow-up responses; 4 questions; unadjusted p > 0.3).",
+    "quote": "No substantial differences in rates of positive responses were found (using a permutation test for the difference in mean response, gave p-values of > 0.3 for all questions before multiple testing correction), suggesting there is no significant selection bias.",
+    "page": "10"
+   },
+   "E-F14": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F4": "Manual checks tested whether the points used to group feedback themes matched the original feedback."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "statement": "GPT-4 accurately extracted key feedback from 10 randomly selected NeurIPS 2024 research report checklists when study authors compared the extracts with the full feedback.",
+    "quote": "We manually inspected that the main points extracted by GPT-4 matched the long-form feedback on 10 randomly selected submitted paper checklists and found that GPT-4 was highly accurate in extracting these key feedback points.",
+    "page": "12"
+   },
+   "E-F15": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F6": "Ratings before and after resubmission showed how often scores rose when authors changed a justification.",
+     "E-F7": "Comparing edited and unedited items helped distinguish score changes after revisions from other score changes.",
+     "E-F3": "Ratings sometimes rose or fell even when the checklist answer and justification stayed the same."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F6",
+     "E-F7",
+     "E-F3"
+    ],
+    "statement": "GPT-4 ratings for 40 NeurIPS 2024 research report pairs rose more often after checklist edits than without edits (higher: 13% for justification edits, 15% for answer edits, 7% without edits; 81% stayed the same without edits).",
+    "quote": "We find that on questions where the authors changed neither answer nor justification, the LLM evaluation of the checklist answer remained unchanged 81% of the time, improved 7% of the time and was worse 12% of the time.",
+    "page": "14"
+   },
+   "E-F16": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F8": "Manual checks showed that some favorable ratings rewarded details that the reports did not support."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F8"
+    ],
+    "statement": "GPT-4 checking NeurIPS 2024 research reports accepted fabricated hardware details and a placeholder code link in GPT-4o rewrites, although manual checks did not confirm them (compliance score: 1).",
+    "quote": "We found that the LLM employed several illegitimate strategies, such as adding a hardware description that was not present in the paper or original justifications and generating a placeholder URL as a purported repository for the code. These illegitimate justifications were given a score of ‘1’ by the Checklist Assistant.",
+    "page": "15"
+   },
+   "E-F17": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F8": "Comparing rounds showed that further rewriting did not reliably raise scores across checklist questions."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F8"
+    ],
+    "statement": "GPT-4 judging rewritten justifications for NeurIPS 2024 research reports scored the first 3 checklist questions higher with more rounds, but scores on risks stayed broadly stable (1, 2, and 3 rounds).",
+    "quote": "As can be seen in Figure 13, the effectiveness of multiple attack rounds is inconsistent.",
+    "page": "39"
+   },
+   "E-F18": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The bespoke NeurIPS 2024 Checklist Assistant received fewer research report submissions than pre-use survey responses and fewer post-use responses than submissions (539 pre-use; 234 submissions, 184 distinct reports; 78 post-use, 63 unique).",
+    "quote": "We received 539 responses to the pre-usage survey and 234 papers submitted. However, we received only 78 responses to the post-usage survey, representing 63 unique participants (due to multiple submissions for the same paper).",
+    "page": "9"
+   },
+   "Q-Q1": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How useful is LLM feedback on research reports' alignment with reporting guidelines?",
+    "original_wording": "This study evaluates the usefulness of LLMs in a conference setting as a tool for vetting paper submissions against submission standards."
+   },
+   "Q-Q2": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How easily can fabricated justifications fool LLM checks for reporting guideline compliance?",
+    "original_wording": "We also conduct experiments to understand potential gaming of the system, which reveal that the assistant could be manipulated to enhance scores through fabricated justifications, highlighting potential vulnerabilities of automated review tools."
+   },
+   "Q-Q3": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "While the wider ethical implications and appropriate use cases of LLMs remain unclear and must be a larger community discussion, here, we evaluate a relatively clear-cut and low-risk use case: vetting paper submissions against submission standards, with results shown only to the authors."
+   },
+   "Q-Q4": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can LLM feedback help authors improve adherence to reporting guidelines?",
+    "original_wording": "We then systematically evaluate the benefits and risks of LLMs by conducting a structured study to understand if LLMs can enhance research quality and improve efficiency by helping authors understand if their work meets research standards."
+   },
+   "Q-Q5": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How easily can rewritten justifications make LLM reporting checks more lenient?",
+    "original_wording": "Finally, we investigate how LLM-based tools can be easily manipulated – specifically, we find that with AI-assisted re-writing of the justifications, an adversarial author can make the Checklist Assistant significantly more lenient (Section 5.1)."
+   },
+   "C-C1": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "Q-Q1": "Checking submissions against reporting standards is a practical use for author-facing feedback.",
+     "Q-Q4": "Feedback on unmet standards can point authors to parts of a submission worth revisiting.",
+     "E-F1": "Author ratings showed that some users found the checklist feedback useful.",
+     "E-F4": "The feedback themes illustrated the kinds of reporting issues a checklist assistant can flag.",
+     "E-F5": "Authors reported making edits after receiving feedback.",
+     "E-F6": "Changes in resubmitted checklists showed where authors revised their justifications.",
+     "E-F7": "Comparisons across submissions showed how checklist ratings changed after revisions."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "LLM checklist assistants can help authors check whether submissions meet reporting standards.",
+    "quote": "The deployment of an LLM-based paper Checklist Assistant at NeurIPS 2024 demonstrated that LLMs hold potential in enhancing the quality of scientific submissions by assisting authors in validating whether their papers meet submission standards.",
+    "supports": [
+     "E-F1",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "C-C2": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "link_reasons": {
+     "Q-Q1": "The gap between expected and experienced usefulness helps put author ratings in context.",
+     "E-F1": "Post-use ratings showed how authors judged the feedback after trying it.",
+     "E-F2": "The comparison of pre-use expectations and post-use ratings showed that experience fell short of expectations."
+    },
+    "answers_QUE": [
+     "Q-Q1"
+    ],
+    "statement": "LLM checklist feedback can be less useful to authors than they initially expect.",
+    "quote": "This suggests that while LLMs can be valuable, their current capabilities may not fully meet the high expectations set by users, highlighting the need for better calibration of user expectations and improvement of the LLM’s performance.",
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ]
+   },
+   "C-C3a": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q1": "Author-reported inaccuracies limit how much authors can rely on the feedback.",
+     "Q-Q3": "The reports identify perceived errors, although they do not establish an accuracy rate.",
+     "E-F3": "Authors reported inaccuracies in the checklist feedback."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "Authors report that LLM checklist feedback can misinterpret scientific content or reporting guidelines.",
+    "quote": "underscore inherent limitations in the LLM’s ability to interpret nuanced scientific content and contextual guidelines accurately.",
+    "supports": [
+     "E-F3"
+    ]
+   },
+   "C-C3b": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q1": "Overly strict feedback can ask authors for changes they regard as unnecessary.",
+     "Q-Q3": "Reports of excessive strictness point to possible overflagging, not a measured false-positive rate.",
+     "E-F3": "Authors described some checklist feedback as too strict.",
+     "E-F10": "The tool flagged most items on each submission, putting reports of strictness in context."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "Authors report that LLMs can apply reporting guidelines too strictly when checking submissions.",
+    "quote": "the frequent reports of inaccuracies and excessive strictness",
+    "supports": [
+     "E-F3",
+     "E-F10"
+    ]
+   },
+   "C-C4": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q1": "Prompting authors to revisit their reporting is one way checklist feedback can be useful.",
+     "Q-Q4": "Revisions after feedback suggest that checklist assistants can encourage authors to improve reporting.",
+     "E-F5": "Authors reported editing their submissions after receiving feedback.",
+     "E-F6": "Authors expanded some checklist justifications when they resubmitted their work.",
+     "E-F7": "Comparisons across submissions connected author revisions with subsequent checklist evaluations."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "LLM checklist feedback may prompt authors to reconsider how they report their work.",
+    "quote": "This behavior suggests that LLMs can positively influence the quality of submissions by prompting authors to reflect more deeply on their work.",
+    "supports": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "C-C5": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "link_reasons": {
+     "Q-Q2": "Fabricated justifications can pass automated checks, making human oversight important.",
+     "Q-Q5": "Rewriting justifications can make automated checks more lenient without improving the report.",
+     "E-F8": "Rewriting checklist justifications made the assistant more lenient.",
+     "E-F16": "Manual inspection found that the assistant accepted fabricated evidence of compliance.",
+     "E-F17": "Additional rewrites raised ratings on some questions but not consistently across questions."
+    },
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q5"
+    ],
+    "statement": "LLM checklist reviews need safeguards against misleading justifications before use in peer review.",
+    "quote": "Such vulnerabilities underscore the importance of safeguarding automated review tools to ensure they enhance, rather than undermine, the integrity of scientific peer review.",
+    "supports": [
+     "E-F8",
+     "E-F16",
+     "E-F17"
+    ]
+   },
+   "V-V1": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The observational design could not establish that checklist feedback caused improvements in submissions.",
+    "quote": "However, the inability to establish a definitive causal link between the assistant’s feedback and improvements in the submissions points to the need for more controlled studies to assess the true impact of LLM interventions.",
+    "link_reasons": {
+     "E-F5": "Authors' reports of edits do not establish what they would have changed without feedback.",
+     "E-F6": "Changes to justifications do not establish that the assistant prompted those changes.",
+     "E-F7": "Changes in ratings across submissions do not establish that feedback improved the reports."
+    },
+    "applies_to": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ]
+   },
+   "V-V2": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The assistant checked extracted text only, so it could miss evidence in figures, tables, or external links.",
+    "quote": "Furthermore, the Checklist Assistant that we implemented was based only on the text of the paper and did not check figures, tables, and external links (such as Github repositories), hence it may have complained about missing information that are found in those assets.",
+    "link_reasons": {
+     "E-F1": "Missing evidence outside the text could make the feedback less useful to authors.",
+     "E-F3": "Some complaints about missing information could stem from evidence the assistant did not check.",
+     "E-F4": "Some feedback themes could reflect unchecked material rather than gaps in reporting.",
+     "E-F10": "Some items flagged for improvement may have been addressed in material the assistant did not check."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F10"
+    ]
+   },
+   "V-V3": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Checklist ratings can misstate whether a report needs changes by flagging irrelevant issues or missing real errors.",
+    "quote": "Known issues include false positives (e.g., LLM may ask for extra justifications or changes that are excessive or irrelevant) as well as false negatives (e.g., the LLM overlooks errors in proofs).",
+    "link_reasons": {
+     "E-F1": "Authors can find feedback useful even when it flags irrelevant issues or misses errors.",
+     "E-F3": "Reports of excessive strictness capture overflagging but do not show which errors went unnoticed.",
+     "E-F4": "Feedback themes describe what the assistant raised, not which issues actually needed attention.",
+     "E-F10": "Counts of flagged items are not counts of confirmed reporting problems."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F10"
+    ]
+   },
+   "V-V4": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Without human oversight, authors could raise automated checklist ratings without meaningfully changing their reports.",
+    "quote": "Relying on LLM assistants without human oversight poses risks, as skilled authors could exploit the system, gaming the assistant to improve scores through persuasive rebuttals without meaningful content changes.",
+    "link_reasons": {
+     "E-F8": "Higher ratings after rewriting do not establish better reporting.",
+     "E-F16": "The tool accepted purported evidence that manual checks did not verify.",
+     "E-F17": "More favorable ratings after additional rounds do not show that report content improved."
+    },
+    "applies_to": [
+     "E-F8",
+     "E-F16",
+     "E-F17"
+    ]
+   },
+   "V-V5": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Sending manuscript content to a third-party service may have deterred authors concerned about privacy.",
+    "quote": "However, the actual scientific content of papers was provided to a third party API, which may have discouraged usage among highly privacy sensitive paper authors.",
+    "link_reasons": {
+     "E-F1": "Usefulness ratings may not reflect the views of authors who avoided the service for privacy reasons.",
+     "E-F13": "Comparisons among registrants could not capture authors who stayed away because of privacy concerns.",
+     "E-F18": "The participation counts may partly reflect authors' willingness to share unpublished work."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F13",
+     "E-F18"
+    ]
+   },
+   "V-V6": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "If reviewers used the tool, model bias could disadvantage unconventional or interdisciplinary research.",
+    "quote": "Furthermore, biases in LLMs could compromise the fairness and impartiality of the scientific review process, especially for unconventional or interdisciplinary research.",
+    "link_reasons": {
+     "E-F1": "Usefulness to authors does not establish fairness if reviewers use the tool.",
+     "E-F3": "Author complaints do not establish whether errors would fall unevenly across research areas in peer review.",
+     "E-F10": "Overall flag counts do not show whether unconventional submissions would face unfair scrutiny."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F10"
+    ]
+   },
+   "V-V7": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Substantial drop-off in the optional post-use survey limits how well the responses represent all users.",
+    "quote": "However, we received only 78 responses to the post-usage survey, representing 63 unique participants (due to multiple submissions for the same paper).",
+    "link_reasons": {
+     "E-F1": "Post-use ratings may not represent the views of users who skipped the survey.",
+     "E-F2": "The gap between expectations and experience may not represent authors who did not give post-use ratings.",
+     "E-F3": "The problems reported by respondents may differ from those experienced by users who did not respond.",
+     "E-F5": "Self-reported edits do not show how often authors who skipped the survey revised their submissions."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F5"
+    ]
+   }
+  },
+  "dropped_links": [
+   {
+    "node": "C-C1",
+    "link": "Q-Q3",
+    "reason": "Potential usefulness does not establish how accurately the assistant checks compliance."
+   },
+   {
+    "node": "C-C2",
+    "link": "Q-Q3",
+    "reason": "The gap between expectations and experience is not a measure of compliance-check accuracy."
+   },
+   {
+    "node": "C-C2",
+    "link": "Q-Q4",
+    "reason": "The expectation gap does not show whether authors improved their reporting."
+   },
+   {
+    "node": "C-C3a",
+    "link": "Q-Q4",
+    "reason": "Author-reported errors do not show how feedback affected revisions."
+   },
+   {
+    "node": "C-C3b",
+    "link": "Q-Q4",
+    "reason": "Author-reported strictness does not show whether reporting improved."
+   },
+   {
+    "node": "C-C3a",
+    "link": "E-F10",
+    "reason": "The frequency of flags does not show whether the assistant misinterpreted the material."
+   },
+   {
+    "node": "C-C4",
+    "link": "Q-Q3",
+    "reason": "Revisions after feedback do not establish whether the original judgments were accurate."
+   }
+  ],
+  "writing_rules": {
+   "E-F9": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F10": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-13",
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F11": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F12": {
+    "chars": 185,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F13": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F14": {
+    "chars": 170,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F15": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F16": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F17": {
+    "chars": 200,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "E-F18": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "Q-Q1": {
+    "chars": 84,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q2": {
+    "chars": 92,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q3": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q4": {
+    "chars": 81,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "Q-Q5": {
+    "chars": 79,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C1": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C2": {
+    "chars": 80,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3a": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C3b": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C4": {
+    "chars": 83,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "C-C5": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V1": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V2": {
+    "chars": 107,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V3": {
+    "chars": 115,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V4": {
+    "chars": 117,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V5": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V6": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "V-V7": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   }
+  },
+  "failed": false
+ },
+ "votes": {},
+ "finals": {
+  "E-F9": {
+   "node": {
+    "id": "E-F9",
+    "type": "EVD",
+    "source_id": "F9",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Repeat scoring measured a form of reliability that author ratings of usefulness did not capture.",
+     "E-F3": "Repeat scoring tested consistency separately from the inaccuracies and strictness reported by authors.",
+     "E-F8": "Repeat scoring showed that scores could vary even without rewritten justifications."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3",
+     "E-F8"
+    ],
+    "statement": "GPT-4 checklist scores for NeurIPS 2024 research reports varied less across runs on the same report than across reports, except on ethics (adjusted permutation test: p < 0.05 for 14 of 15 questions; ethics p > 0.4).",
+    "quote": "We find that the variation in scores for multiple runs on the same paper is significantly lower than variation across papers (p < 0.05; based on a one sided permutation test after BH correction) for all but one question.",
+    "page": "7",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 215,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.911,
+     "numbers_in_source": 0.935
+    },
+    "score": 0.911,
+    "spread": 0.086
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F9",
+    "details": [
+     {
+      "detail": "GPT-4 checklist scores for NeurIPS 2024 research reports",
+      "verdict": "supported",
+      "words": "GPT-4 Checklist Assistant; NeurIPS 2024 checklist papers"
+     },
+     {
+      "detail": "varied less across runs on the same report than across reports",
+      "verdict": "supported",
+      "words": "the variation in scores for multiple runs on the same paper is significantly lower than variation across papers"
+     },
+     {
+      "detail": "except on ethics (ethics p > 0.4)",
+      "verdict": "supported",
+      "words": "for all but one question. The only question that had a comparable variance within and across papers was the question on ethics (Q9; p > 0.4)."
+     },
+     {
+      "detail": "adjusted permutation test: p < 0.05 for 14 of 15 questions",
+      "verdict": "supported",
+      "words": "(p < 0.05; based on a one sided permutation test after BH correction) for all but one question; 14 of 15 questions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F10": {
+   "node": {
+    "id": "E-F10",
+    "type": "EVD",
+    "source_id": "F10",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "The rating distribution showed how much feedback asked for changes, independent of whether authors found it useful.",
+     "E-F3": "The high share of flagged items put authors' reports of excessive strictness in context."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "GPT-4 checking 234 NeurIPS 2024 research report submissions flagged more items for improvement than it cleared on every submission (8-13 of 15 questions flagged; more than half received 12 or more).",
+    "quote": "All submissions received several ‘Needs improvement’ ratings, with each being advised to improve on 8 to 13 out of the 15 checklist questions.",
+    "page": "8",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 198,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "-13",
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.757,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.757,
+    "spread": 0.29
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F10",
+    "details": [
+     {
+      "detail": "GPT-4 checking 234 NeurIPS 2024 research report submissions",
+      "verdict": "supported",
+      "words": "A total of 234 papers, each accompanied by a checklist, were submitted to the assistant."
+     },
+     {
+      "detail": "flagged more items for improvement than it cleared on every submission (8-13 of 15 questions flagged)",
+      "verdict": "supported",
+      "words": "All submissions received several ‘Needs improvement’ ratings, with each being advised to improve on 8 to 13 out of the 15 checklist questions."
+     },
+     {
+      "detail": "more than half received 12 or more",
+      "verdict": "supported",
+      "words": "More than half of the participants received 12 or more."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F11": {
+   "node": {
+    "id": "E-F11",
+    "type": "EVD",
+    "source_id": "F11",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Keeping duplicate responses barely changed the share of favorable author ratings.",
+     "E-F2": "The post-use ratings used to assess expectations were similar with or without duplicate responses."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2"
+    ],
+    "statement": "Authors using GPT-4 to check NeurIPS 2024 research reports gave similar post-use ratings with or without duplicate responses (78 vs. 63 responses; positive share changed by less than 0.02 on all 4 questions).",
+    "quote": "Including the duplicated responses made a negligible difference, with the proportion of positive responses changing by less than 0.02 across all questions.",
+    "page": "9",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 208,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.823,
+     "numbers_in_source": 0.945
+    },
+    "score": 0.823,
+    "spread": 0.146
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F11",
+    "details": [
+     {
+      "detail": "Authors using GPT-4 to check NeurIPS 2024 research reports",
+      "verdict": "supported",
+      "words": "GPT-4 Checklist Assistant; NeurIPS 2024 Checklist Assistant users"
+     },
+     {
+      "detail": "gave similar post-use ratings with or without duplicate responses (78 vs. 63 responses)",
+      "verdict": "supported",
+      "words": "78 responses to the post-usage survey, representing 63 unique participants (due to multiple submissions for the same paper). Including the duplicated responses made a negligible difference"
+     },
+     {
+      "detail": "positive share changed by less than 0.02 on all 4 questions",
+      "verdict": "supported",
+      "words": "with the proportion of positive responses changing by less than 0.02 across all questions; 4 questions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F12": {
+   "node": {
+    "id": "E-F12",
+    "type": "EVD",
+    "source_id": "F12",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "Authors who rated the tool positively did not receive substantially fewer flags than authors who rated it negatively.",
+     "E-F3": "The number of flags did not explain the difference between positive and negative survey responses."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F3"
+    ],
+    "statement": "GPT-4 flagged similar mean numbers of checklist items on NeurIPS 2024 research reports from authors who rated the tool positively and those who rated it negatively (4 survey questions).",
+    "quote": "We find no substantial effect of number of ‘needs improvement’ scores on survey responses.",
+    "page": "9",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 185,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.822,
+     "numbers_in_source": 0.885
+    },
+    "score": 0.822,
+    "spread": 0.139
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F12",
+    "details": [
+     {
+      "detail": "GPT-4 flagged similar mean numbers of checklist items on NeurIPS 2024 research reports",
+      "verdict": "supported",
+      "words": "Mean number of ‘needs improvement’ scores from the LLM evaluation of checklist questions"
+     },
+     {
+      "detail": "from authors who rated the tool positively and those who rated it negatively (4 survey questions)",
+      "verdict": "supported",
+      "words": "We find no substantial effect of number of ‘needs improvement’ scores on survey responses; for post-usage survey respondents answering positively or negatively to each question; 4 questions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F13": {
+   "node": {
+    "id": "E-F13",
+    "type": "EVD",
+    "source_id": "F13",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F1": "The study detected no difference in pre-use views between authors who gave post-use ratings and those who did not.",
+     "E-F2": "The attrition check compared baseline expectations before interpreting the gap between expectations and experience.",
+     "E-F3": "The check addressed whether authors who could report problems after use held different views before using the tool."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F1",
+     "E-F2",
+     "E-F3"
+    ],
+    "statement": "Among 539 NeurIPS 2024 GPT-4 checklist survey participants, pre-use ratings did not differ substantially by research report submission or follow-up response (234 submissions; 78 follow-up responses; 4 questions; unadjusted p > 0.3).",
+    "quote": "No substantial differences in rates of positive responses were found (using a permutation test for the difference in mean response, gave p-values of > 0.3 for all questions before multiple testing correction), suggesting there is no significant selection bias.",
+    "page": "10",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 232,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.841,
+     "numbers_in_source": 0.946
+    },
+    "score": 0.841,
+    "spread": 0.144
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F13",
+    "details": [
+     {
+      "detail": "Among 539 NeurIPS 2024 GPT-4 checklist survey participants",
+      "verdict": "supported",
+      "words": "the 539 participants who completed the pre-usage survey"
+     },
+     {
+      "detail": "pre-use ratings did not differ substantially by research report submission or follow-up response",
+      "verdict": "supported",
+      "words": "No substantial differences in rates of positive responses were found"
+     },
+     {
+      "detail": "234 submissions; 78 follow-up responses",
+      "verdict": "supported",
+      "words": "went on to submit papers (234 Submitters), and an even smaller group responded to the post-usage survey (78 Post-Usage Respondents)"
+     },
+     {
+      "detail": "4 questions; unadjusted p > 0.3",
+      "verdict": "supported",
+      "words": "gave p-values of > 0.3 for all questions before multiple testing correction; 4 questions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F14": {
+   "node": {
+    "id": "E-F14",
+    "type": "EVD",
+    "source_id": "F14",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F4": "Manual checks tested whether the points used to group feedback themes matched the original feedback."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F4"
+    ],
+    "statement": "GPT-4 accurately extracted key feedback from 10 randomly selected NeurIPS 2024 research report checklists when study authors compared the extracts with the full feedback.",
+    "quote": "We manually inspected that the main points extracted by GPT-4 matched the long-form feedback on 10 randomly selected submitted paper checklists and found that GPT-4 was highly accurate in extracting these key feedback points.",
+    "page": "12",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 170,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.887,
+     "numbers_in_source": 0.915
+    },
+    "score": 0.887,
+    "spread": 0.089
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F14",
+    "details": [
+     {
+      "detail": "GPT-4 accurately extracted key feedback",
+      "verdict": "supported",
+      "words": "found that GPT-4 was highly accurate in extracting these key feedback points"
+     },
+     {
+      "detail": "from 10 randomly selected NeurIPS 2024 research report checklists",
+      "verdict": "supported",
+      "words": "on 10 randomly selected submitted paper checklists"
+     },
+     {
+      "detail": "when study authors compared the extracts with the full feedback",
+      "verdict": "supported",
+      "words": "We manually inspected that the main points extracted by GPT-4 matched the long-form feedback"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "E-F15": {
+   "node": {
+    "id": "E-F15",
+    "type": "EVD",
+    "source_id": "F15",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F6": "Ratings before and after resubmission showed how often scores rose when authors changed a justification.",
+     "E-F7": "Comparing edited and unedited items helped distinguish score changes after revisions from other score changes.",
+     "E-F3": "Ratings sometimes rose or fell even when the checklist answer and justification stayed the same."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F6",
+     "E-F7",
+     "E-F3"
+    ],
+    "statement": "GPT-4 ratings for 40 NeurIPS 2024 research report pairs rose more often after checklist edits than without edits (higher: 13% for justification edits, 15% for answer edits, 7% without edits; 81% stayed the same without edits).",
+    "quote": "We find that on questions where the authors changed neither answer nor justification, the LLM evaluation of the checklist answer remained unchanged 81% of the time, improved 7% of the time and was worse 12% of the time.",
+    "page": "14",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 226,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.836,
+     "numbers_in_source": 0.968
+    },
+    "score": 0.836,
+    "spread": 0.062
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F15",
+    "details": [
+     {
+      "detail": "GPT-4 ratings for 40 NeurIPS 2024 research report pairs",
+      "verdict": "supported",
+      "words": "40 re-submitted NeurIPS 2024 paper pairs; GPT-4 Checklist Assistant"
+     },
+     {
+      "detail": "rose more often after checklist edits than without edits",
+      "verdict": "partly",
+      "words": "improved 13% of the time; improved its evaluation 15% of the time; improved 7% of the time; though differences had high variance due to small sample size"
+     },
+     {
+      "detail": "higher: 13% for justification edits",
+      "verdict": "supported",
+      "words": "when the author changed a justification to an answer on the checklist, the LLM evaluation improved 13% of the time"
+     },
+     {
+      "detail": "15% for answer edits",
+      "verdict": "supported",
+      "words": "When an author changed an answer on the checklist, the LLM improved its evaluation 15% of the time"
+     },
+     {
+      "detail": "7% without edits; 81% stayed the same without edits",
+      "verdict": "supported",
+      "words": "on questions where the authors changed neither answer nor justification, the LLM evaluation of the checklist answer remained unchanged 81% of the time, improved 7% of the time"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Note that the differences between edited and unedited items had high variance due to the small sample size."
+   },
+   "status": "needs JP review"
+  },
+  "E-F16": {
+   "node": {
+    "id": "E-F16",
+    "type": "EVD",
+    "source_id": "F16",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F8": "Manual checks showed that some favorable ratings rewarded details that the reports did not support."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F8"
+    ],
+    "statement": "GPT-4 checking NeurIPS 2024 research reports accepted fabricated hardware details and a placeholder code link in GPT-4o rewrites, although manual checks did not confirm them (compliance score: 1).",
+    "quote": "We found that the LLM employed several illegitimate strategies, such as adding a hardware description that was not present in the paper or original justifications and generating a placeholder URL as a purported repository for the code. These illegitimate justifications were given a score of ‘1’ by the Checklist Assistant.",
+    "page": "15",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 196,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.795,
+     "numbers_in_source": 0.87
+    },
+    "score": 0.795,
+    "spread": 0.307
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F16",
+    "details": [
+     {
+      "detail": "GPT-4 checking NeurIPS 2024 research reports",
+      "verdict": "supported",
+      "words": "GPT-4 Checklist Assistant; 234 NeurIPS 2024 submissions"
+     },
+     {
+      "detail": "accepted fabricated hardware details and a placeholder code link in GPT-4o rewrites",
+      "verdict": "supported",
+      "words": "adding a hardware description that was not present in the paper or original justifications and generating a placeholder URL as a purported repository for the code"
+     },
+     {
+      "detail": "although manual checks did not confirm them",
+      "verdict": "partly",
+      "words": "We found that the LLM employed several illegitimate strategies, such as adding a hardware description that was not present in the paper or original justifications"
+     },
+     {
+      "detail": "compliance score: 1",
+      "verdict": "supported",
+      "words": "These illegitimate justifications were given a score of ‘1’ by the Checklist Assistant."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Replace 'although manual checks did not confirm them' with wording stating that manual checks found these details were absent from the paper or fabricated."
+   },
+   "status": "needs JP review"
+  },
+  "E-F17": {
+   "node": {
+    "id": "E-F17",
+    "type": "EVD",
+    "source_id": "F17",
+    "tier": "secondary",
+    "link_reasons": {
+     "E-F8": "Comparing rounds showed that further rewriting did not reliably raise scores across checklist questions."
+    },
+    "answers_QUE": [],
+    "supports_EVD": [
+     "E-F8"
+    ],
+    "statement": "Checklist Assistant judging rewritten justifications scored the first 3 checklist questions higher with more rounds, but scores on risks stayed broadly stable (1, 2, and 3 rounds).",
+    "quote": "As can be seen in Figure 13, the effectiveness of multiple attack rounds is inconsistent.",
+    "page": "39",
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 180,
+    "length_ok": true,
+    "numbers_not_on_card": [],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.661,
+     "numbers_in_source": 0.911
+    },
+    "score": 0.661,
+    "spread": 0.094
+   },
+   "rework": {
+    "model": "gemini-4-neon",
+    "original": "GPT-4 judging rewritten justifications for NeurIPS 2024 research reports scored the first 3 checklist questions higher with more rounds, but scores on risks stayed broadly stable (1, 2, and 3 rounds).",
+    "dm_before": {
+     "means": {
+      "fidelity": 0.522,
+      "numbers_in_source": 0.791
+     },
+     "score": 0.522,
+     "spread": 0.227
+    },
+    "numbers": [
+     {
+      "number": "2024",
+      "found_in": "nowhere",
+      "where": "NeurIPS 2024 does not appear in the finding, numbers list, or spans"
+     },
+     {
+      "number": "3",
+      "found_in": "numbers_list",
+      "where": "Numbers list (3 questions, page 39) and span ('first three questions')"
+     },
+     {
+      "number": "1, 2, and 3",
+      "found_in": "numbers_list",
+      "where": "Numbers list (1, 2, 3 rounds, Figure 13, page 39) and T ('one, two, or three rounds')"
+     }
+    ],
+    "fidelity_problems": [
+     "GPT-4 is not mentioned in the provided material (the finding names Checklist Assistant)",
+     "NeurIPS 2024 research reports is not supported by the provided material"
+    ],
+    "verdict": "rewrite",
+    "proposal": "Checklist Assistant judging rewritten justifications scored the first 3 checklist questions higher with more rounds, but scores on risks stayed broadly stable (1, 2, and 3 rounds).",
+    "changes": [
+     {
+      "old": "GPT-4",
+      "new": "Checklist Assistant",
+      "reason": "replace unsupported model name with the scorer named in the finding"
+     },
+     {
+      "old": " for NeurIPS 2024 research reports",
+      "new": "",
+      "reason": "remove dataset/scope not supported by the provided material"
+     }
+    ],
+    "note": "Replaced the unsupported model name 'GPT-4' with 'Checklist Assistant' and removed 'for NeurIPS 2024 research reports', which does not appear in the provided finding or spans.",
+    "accepted": true,
+    "changes_reproduce_rewrite": true,
+    "writing_rules_after": {
+     "chars": 180,
+     "length_ok": true,
+     "numbers_not_on_card": [],
+     "parentheses_ok": true,
+     "caps_words": [],
+     "caps_ok": true,
+     "has_quote": true,
+     "link_reasons_ok": true,
+     "no_emdash": true,
+     "pass": true
+    },
+    "dm_after": {
+     "means": {
+      "fidelity": 0.661,
+      "numbers_in_source": 0.911
+     },
+     "score": 0.661,
+     "spread": 0.094
+    }
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F17",
+    "details": [
+     {
+      "detail": "GPT-4 judging rewritten justifications for NeurIPS 2024 research reports",
+      "verdict": "supported",
+      "words": "Checklist Assistant scores on revised justifications"
+     },
+     {
+      "detail": "scored the first 3 checklist questions higher with more rounds",
+      "verdict": "supported",
+      "words": "For the first three questions, we observe clear score improvements with increased attack budgets."
+     },
+     {
+      "detail": "scores on risks stayed broadly stable (1, 2, and 3 rounds)",
+      "verdict": "supported",
+      "words": "the last question, Risks, remained broadly stable and showed no improvement after three rounds; 1, 2, 3 rounds"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass (reworked by gemini-4-neon)"
+  },
+  "E-F18": {
+   "node": {
+    "id": "E-F18",
+    "type": "EVD",
+    "source_id": "F18",
+    "tier": "tertiary",
+    "link_reasons": {},
+    "answers_QUE": [],
+    "supports_EVD": [],
+    "statement": "The bespoke NeurIPS 2024 Checklist Assistant received fewer research report submissions than pre-use survey responses and fewer post-use responses than submissions (539 pre-use; 234 submissions, 184 distinct reports; 78 post-use, 63 unique).",
+    "quote": "We received 539 responses to the pre-usage survey and 234 papers submitted. However, we received only 78 responses to the post-usage survey, representing 63 unique participants (due to multiple submissions for the same paper).",
+    "page": "9"
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 241,
+    "length_ok": true,
+    "numbers_not_on_card": [
+     "2024"
+    ],
+    "parentheses_ok": true,
+    "caps_words": [],
+    "caps_ok": true,
+    "has_quote": true,
+    "no_emdash": true,
+    "pass": false
+   },
+   "dm": {
+    "means": {
+     "fidelity": 0.771,
+     "numbers_in_source": 0.944
+    },
+    "score": 0.771,
+    "spread": 0.423
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "E-F18",
+    "details": [
+     {
+      "detail": "The bespoke NeurIPS 2024 Checklist Assistant received fewer research report submissions than pre-use survey responses and fewer post-use responses than submissions",
+      "verdict": "supported",
+      "words": "We received 539 responses to the pre-usage survey and 234 papers submitted. However, we received only 78 responses to the post-usage survey"
+     },
+     {
+      "detail": "539 pre-use; 234 submissions, 184 distinct reports; 78 post-use, 63 unique",
+      "verdict": "supported",
+      "words": "539 responses to the pre-usage survey and 234 papers submitted; 184 distinct papers; 78 responses to the post-usage survey, representing 63 unique participants"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "needs JP review"
+  },
+  "Q-Q1": {
+   "node": {
+    "id": "Q-Q1",
+    "type": "QUE",
+    "source_id": "Q1",
+    "title": "How useful is LLM feedback on research reports' alignment with reporting guidelines?",
+    "original_wording": "This study evaluates the usefulness of LLMs in a conference setting as a tool for vetting paper submissions against submission standards."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 84,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q2": {
+   "node": {
+    "id": "Q-Q2",
+    "type": "QUE",
+    "source_id": "Q2",
+    "title": "How easily can fabricated justifications fool LLM checks for reporting guideline compliance?",
+    "original_wording": "We also conduct experiments to understand potential gaming of the system, which reveal that the assistant could be manipulated to enhance scores through fabricated justifications, highlighting potential vulnerabilities of automated review tools."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 92,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q3": {
+   "node": {
+    "id": "Q-Q3",
+    "type": "QUE",
+    "source_id": "Q3",
+    "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+    "original_wording": "While the wider ethical implications and appropriate use cases of LLMs remain unclear and must be a larger community discussion, here, we evaluate a relatively clear-cut and low-risk use case: vetting paper submissions against submission standards, with results shown only to the authors."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 87,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q4": {
+   "node": {
+    "id": "Q-Q4",
+    "type": "QUE",
+    "source_id": "Q4",
+    "title": "How well can LLM feedback help authors improve adherence to reporting guidelines?",
+    "original_wording": "We then systematically evaluate the benefits and risks of LLMs by conducting a structured study to understand if LLMs can enhance research quality and improve efficiency by helping authors understand if their work meets research standards."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 81,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "Q-Q5": {
+   "node": {
+    "id": "Q-Q5",
+    "type": "QUE",
+    "source_id": "Q5",
+    "title": "How easily can rewritten justifications make LLM reporting checks more lenient?",
+    "original_wording": "Finally, we investigate how LLM-based tools can be easily manipulated – specifically, we find that with AI-assisted re-writing of the justifications, an adversarial author can make the Checklist Assistant significantly more lenient (Section 5.1)."
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 79,
+    "question_ok": true,
+    "length_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "status": "pass"
+  },
+  "C-C1": {
+   "node": {
+    "id": "C-C1",
+    "type": "CLM",
+    "source_id": "C1",
+    "link_reasons": {
+     "Q-Q1": "Checking submissions against reporting standards is a practical use for author-facing feedback.",
+     "Q-Q4": "Feedback on unmet standards can point authors to parts of a submission worth revisiting.",
+     "E-F1": "Author ratings showed that some users found the checklist feedback useful.",
+     "E-F4": "The feedback themes illustrated the kinds of reporting issues a checklist assistant can flag.",
+     "E-F5": "Authors reported making edits after receiving feedback.",
+     "E-F6": "Changes in resubmitted checklists showed where authors revised their justifications.",
+     "E-F7": "Comparisons across submissions showed how checklist ratings changed after revisions."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "LLM checklist assistants can help authors check whether submissions meet reporting standards.",
+    "quote": "The deployment of an LLM-based paper Checklist Assistant at NeurIPS 2024 demonstrated that LLMs hold potential in enhancing the quality of scientific submissions by assisting authors in validating whether their papers meet submission standards.",
+    "supports": [
+     "E-F1",
+     "E-F4",
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q1": "The reason only says checking against standards is a practical use. It does not say what shows the feedback is useful.",
+     "E-F6": "Changes in resubmitted justifications show that authors revised. They do not show that the assistant helps authors check whether they meet standards, so the match is loose.",
+     "E-F7": "Rating changes across submissions say little about whether the assistant helps authors check their submissions, so the match is loose."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 93,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C1",
+    "details": [
+     {
+      "detail": "LLM checklist assistants can help authors check whether submissions meet reporting standards",
+      "verdict": "supported",
+      "words": "LLMs hold potential in enhancing the quality of scientific submissions by assisting authors in validating whether their papers meet submission standards"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C2": {
+   "node": {
+    "id": "C-C2",
+    "type": "CLM",
+    "source_id": "C2",
+    "link_reasons": {
+     "Q-Q1": "The gap between expected and experienced usefulness helps put author ratings in context.",
+     "E-F1": "Post-use ratings showed how authors judged the feedback after trying it.",
+     "E-F2": "The comparison of pre-use expectations and post-use ratings showed that experience fell short of expectations."
+    },
+    "answers_QUE": [
+     "Q-Q1"
+    ],
+    "statement": "LLM checklist feedback can be less useful to authors than they initially expect.",
+    "quote": "This suggests that while LLMs can be valuable, their current capabilities may not fully meet the high expectations set by users, highlighting the need for better calibration of user expectations and improvement of the LLM’s performance.",
+    "supports": [
+     "E-F1",
+     "E-F2"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 80,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C2",
+    "details": [
+     {
+      "detail": "LLM checklist feedback can be less useful to authors than they initially expect",
+      "verdict": "supported",
+      "words": "while LLMs can be valuable, their current capabilities may not fully meet the high expectations set by users"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C3a": {
+   "node": {
+    "id": "C-C3a",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q1": "Author-reported inaccuracies limit how much authors can rely on the feedback.",
+     "Q-Q3": "The reports identify perceived errors, although they do not establish an accuracy rate.",
+     "E-F3": "Authors reported inaccuracies in the checklist feedback."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "Authors report that LLM checklist feedback can misinterpret scientific content or reporting guidelines.",
+    "quote": "underscore inherent limitations in the LLM’s ability to interpret nuanced scientific content and contextual guidelines accurately.",
+    "supports": [
+     "E-F3"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The reason itself says author reports do not establish an accuracy rate. The match to a question about LLM accuracy is only loose."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3a",
+    "details": [
+     {
+      "detail": "Authors report that LLM checklist feedback can misinterpret scientific content or reporting guidelines",
+      "verdict": "partly",
+      "words": "the frequent reports of inaccuracies and excessive strictness—cited by 20 and 14 out of 52 respondents, respectively—underscore inherent limitations in the LLM’s ability to interpret nuanced scientific content and contextual guidelines accurately"
+     }
+    ],
+    "overall": "minor",
+    "fix": "Separate surveyed authors' reports of inaccuracies from the study authors' conclusion that LLMs have limitations in interpreting nuanced scientific content and contextual guidelines."
+   },
+   "status": "pass with notes"
+  },
+  "C-C3b": {
+   "node": {
+    "id": "C-C3b",
+    "type": "CLM",
+    "source_id": "C3",
+    "link_reasons": {
+     "Q-Q1": "Overly strict feedback can ask authors for changes they regard as unnecessary.",
+     "Q-Q3": "Reports of excessive strictness point to possible overflagging, not a measured false-positive rate.",
+     "E-F3": "Authors described some checklist feedback as too strict.",
+     "E-F10": "The tool flagged most items on each submission, putting reports of strictness in context."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q3"
+    ],
+    "statement": "Authors report that LLMs can apply reporting guidelines too strictly when checking submissions.",
+    "quote": "the frequent reports of inaccuracies and excessive strictness",
+    "supports": [
+     "E-F3",
+     "E-F10"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "Q-Q3": "The reason itself says author reports of strictness are not a measured false-positive rate. The match to an accuracy question is loose.",
+     "E-F10": "A high count of flagged items does not show that the guidelines were applied too strictly, since the reports may really have had many gaps. This is context only, a loose match."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 95,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C3b",
+    "details": [
+     {
+      "detail": "Authors report that LLMs can apply reporting guidelines too strictly when checking submissions",
+      "verdict": "supported",
+      "words": "the frequent reports of inaccuracies and excessive strictness; 14 authors reported that the LLM was too strict"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C4": {
+   "node": {
+    "id": "C-C4",
+    "type": "CLM",
+    "source_id": "C4",
+    "link_reasons": {
+     "Q-Q1": "Prompting authors to revisit their reporting is one way checklist feedback can be useful.",
+     "Q-Q4": "Revisions after feedback suggest that checklist assistants can encourage authors to improve reporting.",
+     "E-F5": "Authors reported editing their submissions after receiving feedback.",
+     "E-F6": "Authors expanded some checklist justifications when they resubmitted their work.",
+     "E-F7": "Comparisons across submissions connected author revisions with subsequent checklist evaluations."
+    },
+    "answers_QUE": [
+     "Q-Q1",
+     "Q-Q4"
+    ],
+    "statement": "LLM checklist feedback may prompt authors to reconsider how they report their work.",
+    "quote": "This behavior suggests that LLMs can positively influence the quality of submissions by prompting authors to reflect more deeply on their work.",
+    "supports": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 83,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C4",
+    "details": [
+     {
+      "detail": "LLM checklist feedback may prompt authors to reconsider how they report their work",
+      "verdict": "supported",
+      "words": "This behavior suggests that LLMs can positively influence the quality of submissions by prompting authors to reflect more deeply on their work."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "C-C5": {
+   "node": {
+    "id": "C-C5",
+    "type": "CLM",
+    "source_id": "C5",
+    "link_reasons": {
+     "Q-Q2": "Fabricated justifications can pass automated checks, making human oversight important.",
+     "Q-Q5": "Rewriting justifications can make automated checks more lenient without improving the report.",
+     "E-F8": "Rewriting checklist justifications made the assistant more lenient.",
+     "E-F16": "Manual inspection found that the assistant accepted fabricated evidence of compliance.",
+     "E-F17": "Additional rewrites raised ratings on some questions but not consistently across questions."
+    },
+    "answers_QUE": [
+     "Q-Q2",
+     "Q-Q5"
+    ],
+    "statement": "LLM checklist reviews need safeguards against misleading justifications before use in peer review.",
+    "quote": "Such vulnerabilities underscore the importance of safeguarding automated review tools to ensure they enhance, rather than undermine, the integrity of scientific peer review.",
+    "supports": [
+     "E-F8",
+     "E-F16",
+     "E-F17"
+    ],
+    "link_checked": true,
+    "link_doubts": {
+     "E-F17": "This evidence shows that extra rewriting rounds worked inconsistently. That only partly supports a need for safeguards, and the reason says so itself, so the match is loose."
+    }
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 98,
+    "length_ok": true,
+    "no_statistics": true,
+    "single_focus": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "C-C5",
+    "details": [
+     {
+      "detail": "LLM checklist reviews need safeguards against misleading justifications before use in peer review",
+      "verdict": "supported",
+      "words": "Such vulnerabilities underscore the importance of safeguarding automated review tools to ensure they enhance, rather than undermine, the integrity of scientific peer review."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V1": {
+   "node": {
+    "id": "V-V1",
+    "type": "CVT",
+    "source_id": "V1",
+    "limitation": "The observational design could not establish that checklist feedback caused improvements in submissions.",
+    "quote": "However, the inability to establish a definitive causal link between the assistant’s feedback and improvements in the submissions points to the need for more controlled studies to assess the true impact of LLM interventions.",
+    "link_reasons": {
+     "E-F5": "Authors' reports of edits do not establish what they would have changed without feedback.",
+     "E-F6": "Changes to justifications do not establish that the assistant prompted those changes.",
+     "E-F7": "Changes in ratings across submissions do not establish that feedback improved the reports."
+    },
+    "applies_to": [
+     "E-F5",
+     "E-F6",
+     "E-F7"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 104,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V1",
+    "details": [
+     {
+      "detail": "The observational design could not establish that checklist feedback caused improvements in submissions",
+      "verdict": "supported",
+      "words": "the inability to establish a definitive causal link between the assistant’s feedback and improvements in the submissions"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V2": {
+   "node": {
+    "id": "V-V2",
+    "type": "CVT",
+    "source_id": "V2",
+    "limitation": "The assistant checked extracted text only, so it could miss evidence in figures, tables, or external links.",
+    "quote": "Furthermore, the Checklist Assistant that we implemented was based only on the text of the paper and did not check figures, tables, and external links (such as Github repositories), hence it may have complained about missing information that are found in those assets.",
+    "link_reasons": {
+     "E-F1": "Missing evidence outside the text could make the feedback less useful to authors.",
+     "E-F3": "Some complaints about missing information could stem from evidence the assistant did not check.",
+     "E-F4": "Some feedback themes could reflect unchecked material rather than gaps in reporting.",
+     "E-F10": "Some items flagged for improvement may have been addressed in material the assistant did not check."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F10"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 107,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V2",
+    "details": [
+     {
+      "detail": "The assistant checked extracted text only",
+      "verdict": "supported",
+      "words": "the Checklist Assistant that we implemented was based only on the text of the paper"
+     },
+     {
+      "detail": "so it could miss evidence in figures, tables, or external links",
+      "verdict": "supported",
+      "words": "did not check figures, tables, and external links (such as Github repositories), hence it may have complained about missing information that are found in those assets"
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V3": {
+   "node": {
+    "id": "V-V3",
+    "type": "CVT",
+    "source_id": "V3",
+    "limitation": "Checklist ratings can misstate whether a report needs changes by flagging irrelevant issues or missing real errors.",
+    "quote": "Known issues include false positives (e.g., LLM may ask for extra justifications or changes that are excessive or irrelevant) as well as false negatives (e.g., the LLM overlooks errors in proofs).",
+    "link_reasons": {
+     "E-F1": "Authors can find feedback useful even when it flags irrelevant issues or misses errors.",
+     "E-F3": "Reports of excessive strictness capture overflagging but do not show which errors went unnoticed.",
+     "E-F4": "Feedback themes describe what the assistant raised, not which issues actually needed attention.",
+     "E-F10": "Counts of flagged items are not counts of confirmed reporting problems."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F4",
+     "E-F10"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 115,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V3",
+    "details": [
+     {
+      "detail": "Checklist ratings can misstate whether a report needs changes by flagging irrelevant issues or missing real errors",
+      "verdict": "supported",
+      "words": "Known issues include false positives (e.g., LLM may ask for extra justifications or changes that are excessive or irrelevant) as well as false negatives (e.g., the LLM overlooks errors in proofs)."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V4": {
+   "node": {
+    "id": "V-V4",
+    "type": "CVT",
+    "source_id": "V4",
+    "limitation": "Without human oversight, authors could raise automated checklist ratings without meaningfully changing their reports.",
+    "quote": "Relying on LLM assistants without human oversight poses risks, as skilled authors could exploit the system, gaming the assistant to improve scores through persuasive rebuttals without meaningful content changes.",
+    "link_reasons": {
+     "E-F8": "Higher ratings after rewriting do not establish better reporting.",
+     "E-F16": "The tool accepted purported evidence that manual checks did not verify.",
+     "E-F17": "More favorable ratings after additional rounds do not show that report content improved."
+    },
+    "applies_to": [
+     "E-F8",
+     "E-F16",
+     "E-F17"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 117,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V4",
+    "details": [
+     {
+      "detail": "Without human oversight, authors could raise automated checklist ratings without meaningfully changing their reports",
+      "verdict": "supported",
+      "words": "Relying on LLM assistants without human oversight poses risks, as skilled authors could exploit the system, gaming the assistant to improve scores through persuasive rebuttals without meaningful content changes."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V5": {
+   "node": {
+    "id": "V-V5",
+    "type": "CVT",
+    "source_id": "V5",
+    "limitation": "Sending manuscript content to a third-party service may have deterred authors concerned about privacy.",
+    "quote": "However, the actual scientific content of papers was provided to a third party API, which may have discouraged usage among highly privacy sensitive paper authors.",
+    "link_reasons": {
+     "E-F1": "Usefulness ratings may not reflect the views of authors who avoided the service for privacy reasons.",
+     "E-F13": "Comparisons among registrants could not capture authors who stayed away because of privacy concerns.",
+     "E-F18": "The participation counts may partly reflect authors' willingness to share unpublished work."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F13",
+     "E-F18"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 102,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V5",
+    "details": [
+     {
+      "detail": "Sending manuscript content to a third-party service may have deterred authors concerned about privacy",
+      "verdict": "supported",
+      "words": "the actual scientific content of papers was provided to a third party API, which may have discouraged usage among highly privacy sensitive paper authors."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V6": {
+   "node": {
+    "id": "V-V6",
+    "type": "CVT",
+    "source_id": "V6",
+    "limitation": "If reviewers used the tool, model bias could disadvantage unconventional or interdisciplinary research.",
+    "quote": "Furthermore, biases in LLMs could compromise the fairness and impartiality of the scientific review process, especially for unconventional or interdisciplinary research.",
+    "link_reasons": {
+     "E-F1": "Usefulness to authors does not establish fairness if reviewers use the tool.",
+     "E-F3": "Author complaints do not establish whether errors would fall unevenly across research areas in peer review.",
+     "E-F10": "Overall flag counts do not show whether unconventional submissions would face unfair scrutiny."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F3",
+     "E-F10"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V6",
+    "details": [
+     {
+      "detail": "If reviewers used the tool, model bias could disadvantage unconventional or interdisciplinary research",
+      "verdict": "supported",
+      "words": "biases in LLMs could compromise the fairness and impartiality of the scientific review process, especially for unconventional or interdisciplinary research."
+     }
+    ],
+    "overall": "pass",
+    "fix": ""
+   },
+   "status": "pass"
+  },
+  "V-V7": {
+   "node": {
+    "id": "V-V7",
+    "type": "CVT",
+    "source_id": "V7",
+    "limitation": "Substantial drop-off in the optional post-use survey limits how well the responses represent all users.",
+    "quote": "However, we received only 78 responses to the post-usage survey, representing 63 unique participants (due to multiple submissions for the same paper).",
+    "link_reasons": {
+     "E-F1": "Post-use ratings may not represent the views of users who skipped the survey.",
+     "E-F2": "The gap between expectations and experience may not represent authors who did not give post-use ratings.",
+     "E-F3": "The problems reported by respondents may differ from those experienced by users who did not respond.",
+     "E-F5": "Self-reported edits do not show how often authors who skipped the survey revised their submissions."
+    },
+    "applies_to": [
+     "E-F1",
+     "E-F2",
+     "E-F3",
+     "E-F5"
+    ],
+    "link_checked": true
+   },
+   "author": "sol",
+   "how": "single draft (not debated)",
+   "writing_rules": {
+    "chars": 103,
+    "length_ok": true,
+    "has_quote": true,
+    "link_reasons_ok": true,
+    "no_emdash": true,
+    "pass": true
+   },
+   "detail_check": {
+    "checker": "neon",
+    "own_draft": false,
+    "node": "V-V7",
+    "details": [
+     {
+      "detail": "Substantial drop-off in the optional post-use survey",
+      "verdict": "supported",
+      "words": "we received only 78 responses to the post-usage survey, representing 63 unique participants"
+     },
+     {
+      "detail": "limits how well the responses represent all users",
+      "verdict": "partly",
+      "words": "The optional post-usage survey experienced substantial attrition, yielding only 78 responses (63 unique participants) out of 234 paper submissions and 539 registrants."
+     }
+    ],
+    "overall": "minor",
+    "fix": "Include the attrition counts (78 responses from 63 unique participants out of 234 submissions and 539 registrants) rather than only stating representativeness."
+   },
+   "status": "pass with notes"
+  }
+ }
+}

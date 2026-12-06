@@ -1,0 +1,427 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "secondary",
+      "statement": "Fable 5 and Opus 5 scored 1,796 clinical trial reviews for inserted-error detection and agreed slightly less on original reports than on 2026 reports (94.4% vs. 95.3-97.9%; Cohen's kappa 0.93 vs. 0.94-0.97).",
+      "quote": "Scoring was highly consistent between judges, with 94.4% agreement on the original trial manuscripts and 95.3 to 97.9% on the 2026 trials (Cohen's κ 0.93 and 0.94 to 0.97).",
+      "page": "4",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7", "E-F10", "E-F11", "E-F12", "E-F14", "E-F15", "E-F16"],
+      "link_reasons": {
+        "E-F4": "Judge agreement shows how consistently the original benchmark reviews were scored.",
+        "E-F5": "Judge agreement qualifies the model scores used in the historical human comparison.",
+        "E-F6": "Judge agreement shows how consistently reviewers received credit for detecting inserted errors.",
+        "E-F7": "Judge agreement checks the scoring behind differences among model reviews.",
+        "E-F10": "Agreement on the recent trials checks the consistency of the detection scores.",
+        "E-F11": "Agreement on the recent trials checks the scoring used to estimate sensitivity.",
+        "E-F12": "Agreement on the recent trials qualifies comparisons based on their review scores.",
+        "E-F14": "Item scoring agreement qualifies the reported detection of individual error types.",
+        "E-F15": "Item scoring agreement qualifies comparisons based on which errors the reviews detected.",
+        "E-F16": "Agreement on the recent trials qualifies the scoring of flags on unmodified reports."
+      }
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "secondary",
+      "statement": "Kimi K3 and GPT-6.1 Sol rescored 405 clinical trial reviews for inserted-error detection and ranked models almost identically to Fable 5 and Opus 5 (Spearman correlation 0.992-0.996).",
+      "quote": "Both produced similar scores and nearly identical model rankings to the original judges (Spearman ρ = 0.992 to 0.996; Supplementary Fig. 1a–c).",
+      "page": "4",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7", "E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F4": "Rescoring the original trial reviews tested whether model rankings depended on the judges.",
+        "E-F5": "Independent rescoring checked the model side of the historical comparison, not the human reviews.",
+        "E-F6": "The alternative judges checked whether inserted-error scores depended on the original judges.",
+        "E-F7": "The near-identical rankings show that the choice of judge did not substantially change model ordering.",
+        "E-F10": "Rescoring a subset of recent trial reviews tested how much detection results depended on the judges.",
+        "E-F11": "The judge check corroborated rankings on the recent subset, not on the full trial set.",
+        "E-F12": "The alternative judges checked whether relative model performance held on the recent subset."
+      }
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "secondary",
+      "statement": "Kimi K3 rescored inserted-error detection in clinical trial reviews with reworded instructions and rarely differed from its scores under the original wording (93.5% of item scores identical).",
+      "quote": "Rewording the scoring instructions also changed few Kimi K3 scores (93.5% identical item scores; Supplementary Fig. 1d).",
+      "page": "4",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F10"],
+      "link_reasons": {
+        "E-F4": "The rewording check tested whether small instruction changes altered the original benchmark scores.",
+        "E-F10": "The rewording check tested whether detection scores depended on the exact scoring instructions."
+      }
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "secondary",
+      "statement": "Haiku 4.5, Sonnet 5, Opus 5, Fable 5 and Opus 5.5 could not name the 3 original clinical trial reports, locate inserted errors or recall an answer key in memory probes, but some listed known error types without a report (7-11 of 14).",
+      "quote": "None of the models could name the three test papers, identify where any error had been inserted or recall an answer key for any of them.",
+      "page": "5",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F5", "E-F6", "E-F7"],
+      "link_reasons": {
+        "E-F4": "Failure to recall the answer key makes direct memorization less likely on the original reports.",
+        "E-F5": "The probes test whether scores in the historical comparison could reflect recall of the original benchmark.",
+        "E-F6": "Failure to recall inserted locations weighs against memorization as the source of item detections.",
+        "E-F7": "Partial recall of error types leaves some prior exposure possible when comparing models."
+      }
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "statement": "Memory probes on 3 recent clinical trial reports found no recall of result values or of both journal and year, though Fable 5, Opus 5 and Opus 5.5 recognized some previously registered or described trials (2-3 of 3).",
+      "quote": "No review named a trial, site or sponsor. In memory probes with the error-inserted versions, no model named the journal and year in which these trials were published or recalled any of their result values, although Fable 5, Opus 5 and Opus 5.5 recognized two or three of the trials, which had been registered or described before publication (Supplementary Fig. 3).",
+      "page": "7",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "E-F10": "Failure to recall published results weighs against direct memorization on the recent subset.",
+        "E-F11": "The probes checked for prior exposure on a subset, not across the full sensitivity benchmark.",
+        "E-F12": "Recognition of some trials leaves prior familiarity possible despite no recall of their published results."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "statement": "Models reviewing clinical trial reports generally found similar numbers of inserted errors on recent and original reports (12 of 15 within about 1 error per review; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1-1.4 fewer of 14).",
+      "quote": "For 12 models, the result was within about one error per review of that on the original trial manuscripts; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1 to 1.4 fewer of the 14 errors on the 2026 trials, mostly minor ones.",
+      "page": "7",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F4": "Similar scores on recent reports show that detection generally carried over beyond the original benchmark.",
+        "E-F10": "The cross-corpus comparison shows how closely recent trial scores matched the original scores.",
+        "E-F11": "The comparison shows that detection held up across corpora for most models, but not equally for all."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "statement": "Models that found more inserted errors in 58 clinical trial reports flagged more error types on unmodified reports, less clearly among models tested on all trials (Spearman correlation -0.76, p = 0.001 for 15 vs. -0.55, p = 0.067 for 12).",
+      "quote": "Models that detected more inserted errors also flagged more error types on control manuscripts; sensitivity and specificity were inversely related across the 15 models (Spearman ρ = −0.76, P = 0.001), although less clearly among the 12 models tested on all trials (ρ = −0.55, P = 0.067).",
+      "page": "10",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F11", "E-F16"],
+      "link_reasons": {
+        "E-F11": "Greater sensitivity tended to come with more flags on unmodified reports.",
+        "E-F16": "Lower measured specificity tended to accompany higher sensitivity, less clearly on the full trial set."
+      }
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "statement": "Models reviewing unmodified clinical trial reports flagged unsupported conclusions far more often than abstract-results discrepancies, text-table discrepancies or reversed comparisons (576 of 704 reviews vs. 3 or fewer each).",
+      "quote": "Five error types accounted for 1,557 of the 1,737 flagged items (Fig. 2c). Models most often flagged conclusions unsupported by the results (576 of 704 reviews), missing reasons for non-enrolment (447), the Hawthorne effect (189), poor response rates (175) and exclusions from intention-to-treat analyses (170).",
+      "page": "10",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F16", "E-F17"],
+      "link_reasons": {
+        "E-F16": "The breakdown shows which error types the models flagged most often on unmodified reports.",
+        "E-F17": "The breakdown shows which kinds of flags contributed most to measured losses in specificity."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "secondary",
+      "statement": "Gemini 3.8 Flash and Opus 5.5 set the fastest and slowest mean review times among 12 models checking clinical trial reports, both below published human self-reports (1.4-16.3 minutes vs. 5-8.5 hours).",
+      "quote": "Human reviewers report spending 5 to 8.5 hours on a review4. A model review took 1.4 minutes (Gemini 3.8 Flash) to 16.3 minutes (Opus 5.5) for the 12 models we timed (Supplementary Table 4).",
+      "page": "12",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F4": "The timing adds a speed comparison from the literature, not a timing test on the original reports.",
+        "E-F10": "The timing shows how long models took to produce the recent trial reviews.",
+        "E-F11": "The timing gives practical context for detection performance without measuring human review time on the same reports."
+      }
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "secondary",
+      "statement": "Across 12 models checking clinical trial reports for inserted errors, gpt-oss-120b cost the least per review and Opus 5.5 the most at list prices, while GPT-6 Luna cost the least per score point (0.005-2.24 USD per review; under 0.001-0.17 USD per point).",
+      "quote": "We estimated the cost of a review at the developers' list prices from the text the model read (about 10,000 tokens) and its total output, including reasoning tokens, which ranged from 6,000 tokens (gpt-oss-120b) to 110,000 (Opus 5.5) among the 12 models whose token counts were recorded. A review cost an estimated $0.005 (gpt-oss-120b) to $2.24 (Opus 5.5) (Supplementary Table 4, Supplementary Fig. 7a).",
+      "page": "12",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F10": "Estimated costs show how much models charged at list prices for different detection scores on the trial subset.",
+        "E-F11": "Cost per score point adds an efficiency comparison, but it was not measured on the full set of trials."
+      }
+    },
+    {
+      "id": "E-F21",
+      "type": "EVD",
+      "source_id": "F21",
+      "tier": "secondary",
+      "statement": "Across 15 models checking clinical trial reports, longer reviews tracked higher inserted-error scores more closely on original than on recent reports, but rarely within models (Spearman correlation 0.60 vs. 0.49).",
+      "quote": "On the original trial manuscripts, the correlation across models was stronger (ρ = 0.60, P = 0.018), again without statistically significant correlations within 14 of the 15 models.",
+      "page": "12",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F4", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F4": "Review length tracked detection across models on the original reports, but rarely within a model.",
+        "E-F10": "The recent-trial subset shows whether longer reviews generally accompanied higher detection scores.",
+        "E-F11": "The subset analysis checks review length as a possible explanation for differences in detection."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can LLMs identify errors in research reports?",
+      "original_wording": "We tested whether 15 large language models (LLMs), including four open-weight models, detect the same errors."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can LLMs identify methodological errors in research reports?",
+      "original_wording": "We therefore repeated the largest inserted-error experiment with 15 current language models from six developers, including four open-weight models that can run locally."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How accurately can LLMs flag inserted methodological errors without flagging the same error types in unmodified reports?",
+      "original_wording": "For each model we report sensitivity, the proportion of inserted errors found, and specificity, the proportion of error types not flagged on the unmodified manuscripts."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs can find methodological errors in clinical trial reports that human reviewers miss.",
+      "quote": "Our findings suggest that LLMs can identify methodological errors in reports of randomized clinical trials that human peer review may miss.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F4", "E-F5", "E-F10", "E-F11"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a kind of research report error that models can detect.",
+        "Q-Q2": "The claim describes what models can add to human detection of trial methods errors.",
+        "E-F4": "The original inserted-error benchmark measured model detection on reports used in the historical experiment.",
+        "E-F5": "The historical comparison tested model detection against what human reviewers found.",
+        "E-F10": "The recent trial subset shows that models also detected inserted errors outside the historical benchmark.",
+        "E-F11": "The expanded trial set tested model detection on a broader sample of recent reports."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Memorization of the original reports is unlikely to explain LLM error detection on clinical trial benchmarks.",
+      "quote": "This pattern was observed both in the manuscripts used in the original inserted-error study7 and in 58 recently published trials, making memorization of the original test papers an unlikely explanation.",
+      "answers_QUE": ["Q-Q1", "Q-Q2"],
+      "supports": ["E-F8", "E-F9", "E-F10", "E-F11", "E-F13"],
+      "link_reasons": {
+        "Q-Q1": "The claim addresses whether benchmark detection reflects recall of the original reports.",
+        "Q-Q2": "The claim addresses whether detection of methods errors carries over beyond familiar reports.",
+        "E-F8": "The original-report probes found no recall of the answer keys or inserted error locations.",
+        "E-F9": "The recent-report probes found some trial recognition but no recall of published result values.",
+        "E-F10": "Detection on newly published trials shows that performance was not confined to the original reports.",
+        "E-F11": "Detection across the expanded recent set makes recall of the original reports less plausible as an explanation.",
+        "E-F13": "Most models had similar detection scores on the original and recent trial reports."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Leading LLMs can find nearly all tested methodological errors that are visible in trial reports.",
+      "quote": "In this study, the models could not execute code or access anything beyond the manuscript, yet the leading models detected nearly all errors that were detectable in principle.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports": ["E-F10", "E-F11", "E-F14"],
+      "link_reasons": {
+        "Q-Q1": "The claim gives the level of detection leading models can reach on visible errors.",
+        "Q-Q2": "The claim bounds strong detection to the methodological errors tested in the trial text.",
+        "Q-Q3": "The claim addresses detection of inserted errors, not how often models flag unmodified reports.",
+        "E-F10": "The recent subset measured how many of the inserted errors the leading models could find.",
+        "E-F11": "The expanded benchmark measured sensitivity to predefined errors visible in trial reports.",
+        "E-F14": "The breakdown by error type shows what models could detect from the report text."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "Validated AI-assisted methods checks should become routine at preprint submission.",
+      "quote": "Building on these efforts, we argue that validated AI-assisted methodological checks should become a routine part of preprint submission.",
+      "answers_QUE": [],
+      "supports": ["E-F10", "E-F11", "E-F19", "E-F20"],
+      "link_reasons": {
+        "E-F10": "Detection on the recent trial subset helps motivate validated checks before submission.",
+        "E-F11": "Detection on a wider set of trial reports supports the case for routine methods checks.",
+        "E-F19": "Model review times show that a methods check can be produced in minutes.",
+        "E-F20": "Estimated review costs help assess whether routine checks are financially practical."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "AI-assisted methodological checks can complement human peer review of clinical trial reports.",
+      "quote": "How best to combine human and AI review remains to be established, but these findings support AI-assisted methodological checks as a complement to human peer review.",
+      "answers_QUE": ["Q-Q1", "Q-Q2", "Q-Q3"],
+      "supports": ["E-F4", "E-F10", "E-F11", "E-F16", "E-F19", "E-F20"],
+      "link_reasons": {
+        "Q-Q1": "The claim places model error detection alongside human review rather than in its place.",
+        "Q-Q2": "The claim identifies a supporting role for model checks of trial methods.",
+        "Q-Q3": "The claim frames model flags as a check for human review, not a stand-alone verdict.",
+        "E-F4": "Detection on the original benchmark shows what a model check could add to human review.",
+        "E-F10": "Detection on the recent trial subset shows that a model check can find errors in newer reports.",
+        "E-F11": "Sensitivity on the expanded trial set shows the potential reach of a supplementary check.",
+        "E-F16": "Flags on unmodified reports show why model comments may still need human judgment.",
+        "E-F19": "Short model review times make a supplementary check practical to run.",
+        "E-F20": "Low estimated costs for some models make a supplementary check practical to run."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.",
+      "quote": "Every error tested here is visible in the text, whereas errors in data handling or analysis code, undisclosed deviations from the registered protocol23 and fabricated data24 are not.",
+      "applies_to": ["E-F4", "E-F10", "E-F11", "E-F14", "E-F15"],
+      "link_reasons": {
+        "E-F4": "The original benchmark measured detection only of errors visible in the reports.",
+        "E-F10": "Performance on the recent subset does not establish that models can audit data or code.",
+        "E-F11": "Measured sensitivity applies only to errors that can be identified from the report text.",
+        "E-F14": "The error-type results exclude problems that require access to data or code.",
+        "E-F15": "The item comparisons do not cover deviations or fabrication hidden from the reviewer."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity.",
+      "quote": "However, a comment on a control manuscript is not necessarily incorrect, as it may identify a genuine limitation of the published trial.",
+      "applies_to": ["E-F16", "E-F17", "E-F18"],
+      "link_reasons": {
+        "E-F16": "The specificity estimate can count genuine limitations as false alarms.",
+        "E-F17": "The trade-off uses specificity that may treat valid criticisms as false alarms.",
+        "E-F18": "The flag counts do not separate genuine limitations from mistaken criticisms."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.",
+      "quote": "We assessed predefined methodological errors in reports of randomized clinical trials, and the findings may not generalize to other study designs or broader aspects of peer review.",
+      "applies_to": ["E-F4", "E-F5", "E-F10", "E-F11", "E-F14", "E-F15"],
+      "link_reasons": {
+        "E-F4": "The original benchmark does not establish detection performance beyond the tested trial errors.",
+        "E-F5": "The human comparison covers a narrow detection task, not overall peer review quality.",
+        "E-F10": "The recent subset does not show whether detection carries over to other study designs.",
+        "E-F11": "The sensitivity estimates apply to predefined errors in randomized trial reports.",
+        "E-F14": "The error-type breakdown covers only the predefined categories.",
+        "E-F15": "The item-level results do not establish performance on other peer review tasks."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "Human reviews were historical, with no independent human check of the modified reports or model scores.",
+      "quote": "The human comparison used historical reviews, and we did not recruit human reviewers to assess the 2026 manuscripts. We used the same error types as the original study but did not independently validate the modified manuscripts or model scores with human assessors.",
+      "applies_to": ["E-F4", "E-F5", "E-F10", "E-F11", "E-F16"],
+      "link_reasons": {
+        "E-F4": "The original benchmark model scores were not independently checked by human assessors.",
+        "E-F5": "The study used historical human reviews rather than recruiting a new comparison group.",
+        "E-F10": "No human reviewers independently assessed the recent modified reports or model scores.",
+        "E-F11": "Sensitivity on the recent trials was not measured against newly recruited human reviewers.",
+        "E-F16": "Human assessors did not independently check the scoring behind specificity."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.",
+      "quote": "The 55 further trials were prepared and checked by language-model agents and reviewed once by 12 of the 15 models.",
+      "applies_to": ["E-F10", "E-F11", "E-F12", "E-F16"],
+      "link_reasons": {
+        "E-F10": "The additional reports do not independently replicate the subset results for models that reviewed only the subset.",
+        "E-F11": "Sensitivity on the additional reports rests on one review per participating model.",
+        "E-F12": "Not all models were tested on the expanded set, limiting comparisons across models.",
+        "E-F16": "Specificity comparisons span different numbers of reports for models with and without full coverage."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "Model judges can agree while sharing biases, such as favoring reviews that resemble their own.",
+      "quote": "Agreement across model judges cannot exclude shared biases, including a preference for outputs resembling their own38.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F10", "E-F11"],
+      "link_reasons": {
+        "E-F1": "High agreement between the original judges does not rule out a shared bias.",
+        "E-F2": "Similar rankings across developers do not establish that all judges scored without bias.",
+        "E-F3": "Stable scores after rewording do not rule out bias under either version.",
+        "E-F4": "Shared scoring preferences could affect detection scores on the original benchmark.",
+        "E-F10": "Shared scoring preferences could affect which detections received credit on the recent subset.",
+        "E-F11": "Sensitivity estimates depend on model judges that may share scoring biases."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.",
+      "quote": "Prior exposure to trial findings cannot be fully excluded, even when publication followed a reported training cutoff, because earlier summaries may have been available39.",
+      "applies_to": ["E-F8", "E-F9", "E-F10", "E-F11", "E-F13"],
+      "link_reasons": {
+        "E-F8": "Failure to recall the original reports does not exclude exposure to descriptions of the benchmark.",
+        "E-F9": "Failure to recall publication details or result values does not exclude exposure to earlier summaries.",
+        "E-F10": "Recent publication dates do not guarantee that models had no prior knowledge of the trials.",
+        "E-F11": "The expanded recent set may still include trials whose findings circulated before publication.",
+        "E-F13": "Similar detection across older and newer reports does not prove all newer trials were unfamiliar."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "E-F3",
+      "link": "E-F1",
+      "reason": "Rewording instructions for one alternative judge did not test agreement between the original judges."
+    },
+    {
+      "node": "E-F3",
+      "link": "E-F2",
+      "reason": "The rewording check measured item agreement within one judge, not model rankings across judges."
+    },
+    {
+      "node": "C-C2",
+      "link": "E-F16",
+      "reason": "Flags on unmodified reports do not show how many inserted errors leading models detected."
+    },
+    {
+      "node": "C-C3",
+      "link": "Q-Q1",
+      "reason": "A recommendation about preprint submission does not answer how well models detect errors."
+    },
+    {
+      "node": "C-C3",
+      "link": "Q-Q2",
+      "reason": "A recommendation about when to run checks does not establish their methodological detection performance."
+    }
+  ]
+}

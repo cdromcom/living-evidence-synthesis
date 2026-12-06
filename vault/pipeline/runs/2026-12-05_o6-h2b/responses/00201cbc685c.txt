@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 appraised 180 mediation research reports from psychiatry and psychology journals on 14 criteria, scoring higher on F1 but lower on accuracy than individual human reviewers (F1 score: 64.0% vs. 57.1%; accuracy: 87.5% vs. 88.8%).",
+      "quote": "Advanced reasoning LLMs (GPT-5 and GPT-o3) achieved comparable performances, which achieved 87.5% accuracy and 64.0% F1.",
+      "page": 7,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 appraised mediation research reports in psychiatry and psychology, and their average scores tracked human reviewers' averages across 14 criteria (Pearson correlation: 0.71 for accuracy and 0.95 for F1 score).",
+      "quote": "Figure 2. Average human reviewer performance versus advanced reasoning LLMs (GPT-5 and GPT-o3), measured by accuracy (left) and F1 (right). Both panels show a strong Pearson correlation between human and LLM performance.",
+      "page": 7,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for randomized exposure and nearly matched the best human reviewer (accuracy: 0.95-0.97 vs. 0.98; F1 score: 0.91-0.94 vs. 0.96).",
+      "quote": "All models achieved near-human accuracy (0.95–0.97) on identifying whether the exposure was randomized, with minimal benefit from detailed prompting.",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 checked whether exposures, mediators, and outcomes occurred in the expected order in psychiatry and psychology research reports, beating GPT-4o but trailing the best human reviewer (F1 score: 0.85-0.88 vs. 0.61-0.76 vs. 0.97-0.98).",
+      "quote": "Reasoning-based models (GPT-5 and GPT-o3) performed strongly here, achieving high accuracy (0.86–0.93) and consistent F1 scores (0.85–0.88).",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for baseline mediator and outcome adjustment, trailing the best human reviewer but beating GPT-4o and GPT-4o-mini (accuracy: 0.94-0.97 vs. 0.98-0.99 vs. 0.89-0.93 vs. 0.73-0.78).",
+      "quote": "Determining whether the model adjusted for baseline measures of the mediator or outcome generally showed high but model-dependent performance: GPT-5 and GPT-o3 closely approaching human accuracy (0.94–0.97), while GPT-4o-mini consistently performed more poorly.",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology mediation research reports for covariate inclusion and trailed the best human reviewer (F1 score: 0.81-0.84 vs. 0.96-0.98; accuracy: 0.77-0.82 vs. 0.95-0.97).",
+      "quote": "Similar patterns held for exposure–outcome and mediator–outcome covariates, with GPT-o3 yielding the highest AUC (0.79–0.83) and precision (0.73–0.77), followed by GPT-5.",
+      "page": 17,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports for post-exposure controls and trailed the best human reviewer (F1 score: 0.23-0.37 vs. 0.89; accuracy: 0.74-0.93 vs. 0.99).",
+      "quote": "Identifying whether the model included post-exposure controls proved particularly challenging: despite high accuracy (>0.86), F1 scores were low (<0.37) due to poor precision (LLMs: 0.15–0.30 vs. the best human reviewer: 0.89).",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for mediator-outcome linearity tests, nearly matching the best human reviewer on accuracy but not F1 (accuracy: 0.91-0.92 vs. 0.93; F1 score: 0.00-0.03 vs. 0.17).",
+      "quote": "Severe class imbalance, characterized by the rarity of explicit linearity and interaction assessments in original studies, led to extremely low F1 scores (<0.10 for LLMs, 0.17 for humans) despite high accuracy (0.91–0.92).",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 checked psychiatry and psychology research reports for exposure-mediator interaction tests, beating GPT-4o and GPT-4o-mini but trailing the best human reviewer (F1 score: 0.53-0.59 vs. 0.22-0.26 vs. 0.03-0.04 vs. 0.89).",
+      "quote": "Reasoning models (GPT-5, GPT-o3) managed slightly better performance on interaction effects, reaching moderate F1 scores (0.50–0.60 compared to 0.89 for the best human reviewer), whereas non-reasoning models showed significantly weaker outcomes.",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-o3 identified causal mediation methods in psychiatry and psychology research reports better with detailed prompts but trailed the best human reviewer (F1 score: 0.48 to 0.78 for GPT-5, 0.19 to 0.54 for GPT-o3, 1.00 for the human).",
+      "quote": "Specifically, detailed prompting significantly improved performance in identifying studies that explicitly used causal mediation methods (GPT-5: F1 +0.30; GPT-o3: F1 +0.35), alongside notable accuracy improvements.",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "statement": "GPT-4o-mini, GPT-4o, GPT-o3, and GPT-5 checked psychiatry and psychology research reports and trailed the best human reviewer (F1 score for assumption discussion: 0.44-0.54 vs. 0.98; for sensitivity analysis: 0.08-0.41 vs. 0.89).",
+      "quote": "However, detailed prompts had minimal impact on whether studies discussed underlying assumptions or performed sensitivity analyses, with only GPT-o3 showing modest improvement (+0.10 F1).",
+      "page": 8,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "statement": "Claude Sonnet 4 and Gemini 2.5 appraised mediation research reports in psychiatry and psychology and nearly matched GPT-5 and GPT-o3 in accuracy on most of the 14 criteria.",
+      "quote": "Both models demonstrated performance patterns broadly similar to the GPT family, with accuracies closely matching those of GPT-5 and o3 across most criteria.",
+      "page": 26,
+      "link_reasons": {}
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "statement": "GPT-5 and GPT-4o appraised mediation research reports in psychiatry and psychology; GPT-5 mainly overread wording as evidence of sound methods, while GPT-4o also mistook pre-exposure demographics for post-exposure controls.",
+      "quote": "Although reasoning models like GPT-5 achieved the high overall accuracy comparable to average human reviewers, most of its mistakes involve overinterpreting weak or misleading linguistic cues.",
+      "page": 9,
+      "link_reasons": {}
+    }
+  ],
+  "dropped_links": []
+}

@@ -1,0 +1,432 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-3.5 Turbo given only the abstract conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; conclusion-only input.",
+      "statement": "GPT-3.5 Turbo achieved 0.87 accuracy, 0.86 precision, 0.93 recall, and a 0.89 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.87", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.86", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.89", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.83 - 0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.82 - 0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.90 - 0.96", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.86 - 0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.87 (0.83 - 0.91)", "pdf_page": 11},
+        {"text": "0.86 (0.82 - 0.90)", "pdf_page": 11},
+        {"text": "0.93 (0.90 - 0.96)", "pdf_page": 11},
+        {"text": "0.89 (0.86 - 0.93)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F2",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-4o given only the abstract conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; conclusion-only input.",
+      "statement": "GPT-4o achieved 0.87 accuracy, 0.91 precision, 0.87 recall, and a 0.89 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.87", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.87", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.89", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.83 - 0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.87 - 0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.83 - 0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.85 - 0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / GPT-4o", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.87 (0.83 - 0.91)", "pdf_page": 11},
+        {"text": "0.91 (0.87 - 0.94)", "pdf_page": 11},
+        {"text": "0.89 (0.85 - 0.93)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F3",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "o1 given only the abstract conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; conclusion-only input.",
+      "statement": "o1 achieved 0.92 accuracy, 0.92 precision, 0.95 recall, and a 0.93 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.92", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.92", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.89 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.89 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.92 - 0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.90 - 0.96", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Conclusion / o1", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.92 (0.89 - 0.95)", "pdf_page": 11},
+        {"text": "0.95 (0.92 - 0.97)", "pdf_page": 11},
+        {"text": "0.93 (0.90 - 0.96)", "pdf_page": 11},
+        {"text": "0.932 (conclusion only)", "pdf_page": 9}
+      ],
+      "notes": "The Results prose on PDF page 9 gives F1 as 0.932. Table 1 on PDF page 11 rounds it to 0.93; the table value is reported."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-3.5 Turbo given the abstract methods and conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; methods and conclusion input.",
+      "statement": "GPT-3.5 Turbo achieved 0.90 accuracy, 0.90 precision, 0.94 recall, and a 0.92 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.92", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.86 - 0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.86 - 0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.91 - 0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.90 (0.86 - 0.94)", "pdf_page": 11},
+        {"text": "0.90 (0.86 - 0.93)", "pdf_page": 11},
+        {"text": "0.94 (0.91 - 0.97)", "pdf_page": 11},
+        {"text": "0.92 (0.88 - 0.95)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-4o given the abstract methods and conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; methods and conclusion input.",
+      "statement": "GPT-4o achieved 0.90 accuracy, 0.94 precision, 0.88 recall, and a 0.91 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.88", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.86 - 0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.91 - 0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.84 - 0.92", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / GPT-4o", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.90 (0.86 - 0.94)", "pdf_page": 11},
+        {"text": "0.94 (0.91 - 0.97)", "pdf_page": 11},
+        {"text": "0.88 (0.84 - 0.92)", "pdf_page": 11},
+        {"text": "0.91 (0.88 - 0.95)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "o1 given the abstract methods and conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; methods and conclusion input.",
+      "statement": "o1 achieved 0.95 accuracy, 0.95 precision, 0.97 recall, and a 0.96 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.96", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.93 - 0.98", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.93 - 0.98", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.94 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.93 - 0.98", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + conclusion / o1", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.95 (0.93 - 0.98)", "pdf_page": 11},
+        {"text": "0.97 (0.94 - 0.99)", "pdf_page": 11},
+        {"text": "0.96 (0.93 - 0.98)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-3.5 Turbo given the abstract methods, results, and conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; methods, results, and conclusion input.",
+      "statement": "GPT-3.5 Turbo achieved 0.90 accuracy, 0.91 precision, 0.91 recall, and a 0.91 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.86 - 0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.90 (0.86 - 0.93)", "pdf_page": 11},
+        {"text": "0.91 (0.88 - 0.95)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-4o given the abstract methods, results, and conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; methods, results, and conclusion input.",
+      "statement": "GPT-4o achieved 0.94 accuracy, 0.99 precision, 0.90 recall, and a 0.94 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.91 - 0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.97 - 1.00", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.87 - 0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.91 - 0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / GPT-4o", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.94 (0.91 - 0.97)", "pdf_page": 11},
+        {"text": "0.99 (0.97 - 1.00)", "pdf_page": 11},
+        {"text": "0.90 (0.87 - 0.94)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "o1 given the abstract methods, results, and conclusion.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; methods, results, and conclusion input.",
+      "statement": "o1 achieved 0.97 accuracy, 0.98 precision, 0.97 recall, and a 0.98 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.98", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.98", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.95 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.96 - 1.00", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.95 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.96 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Methods + results + conclusion / o1", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.97 (0.95 - 0.99)", "pdf_page": 11},
+        {"text": "0.98 (0.96 - 1.00)", "pdf_page": 11},
+        {"text": "0.98 (0.96 - 0.99)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-3.5 Turbo given the title and full abstract.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; title and full abstract input.",
+      "statement": "GPT-3.5 Turbo achieved 0.90 accuracy, 0.90 precision, 0.92 recall, and a 0.91 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.90", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.92", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.86 - 0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.86 - 0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.89 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-3.5 Turbo", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.90 (0.86 - 0.93)", "pdf_page": 11},
+        {"text": "0.90 (0.86 - 0.94)", "pdf_page": 11},
+        {"text": "0.92 (0.89 - 0.95)", "pdf_page": 11},
+        {"text": "0.91 (0.88 - 0.95)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "GPT-4o given the title and full abstract.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; title and full abstract input.",
+      "statement": "GPT-4o achieved 0.93 accuracy, 0.96 precision, 0.91 recall, and a 0.94 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.93", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.96", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.91", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.94", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.90 - 0.96", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.94 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.88 - 0.95", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.91 - 0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / GPT-4o", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.93 (0.90 - 0.96)", "pdf_page": 11},
+        {"text": "0.96 (0.94 - 0.99)", "pdf_page": 11},
+        {"text": "0.91 (0.88 - 0.95)", "pdf_page": 11},
+        {"text": "0.94 (0.91 - 0.97)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F12",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint, from seven major medical journals (PDF page 7).",
+      "I": "o1 given the title and full abstract.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; title and full abstract input.",
+      "statement": "o1 achieved 0.97 accuracy, 0.98 precision, 0.97 recall, and a 0.97 F1 score (PDF page 11).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Accuracy", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "Accuracy"},
+        {"outcome": "accuracy", "measure": "Precision", "value": "0.98", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "Precision"},
+        {"outcome": "accuracy", "measure": "Recall", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "Recall"},
+        {"outcome": "accuracy", "measure": "F1-Score", "value": "0.97", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "F1-Score"}
+      ],
+      "numbers": [
+        {"label": "Accuracy 95% confidence interval", "value": "0.95 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "Accuracy"},
+        {"label": "Precision 95% confidence interval", "value": "0.96 - 1.00", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "Precision"},
+        {"label": "Recall 95% confidence interval", "value": "0.94 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "Recall"},
+        {"label": "F1-Score 95% confidence interval", "value": "0.95 - 0.99", "unit": "proportion", "pdf_page": 11, "table_or_figure": "Table 1", "row": "Title + abstract / o1", "column": "F1-Score"}
+      ],
+      "spans": [
+        {"text": "0.97 (0.95 - 0.99)", "pdf_page": 11},
+        {"text": "0.98 (0.96 - 1.00)", "pdf_page": 11},
+        {"text": "0.97 (0.94 - 0.99)", "pdf_page": 11}
+      ],
+      "notes": ""
+    },
+    {
+      "id": "F13",
+      "found": true,
+      "P": "Ten human-labeled negative oncology randomized controlled trial reports in the discrepant o1 subset (PDF page 9).",
+      "I": "o1 classifications from the abstract conclusion alone compared with o1 classifications from the title and full abstract.",
+      "R": "Consensus human annotations established whether each trial met its primary endpoint. A reference standard for spin was not reported.",
+      "D": "Potential spin or unclear reporting in conclusions of trials that did not meet their primary endpoint.",
+      "T": "Parent sample: trials published from 2005 to 2023 (PDF page 7).",
+      "context": "Results; descriptive review of cases classified incorrectly as positive from the conclusion alone and correctly as negative from the title and full abstract. Table 2 is on PDF page 12, with its caption on PDF page 13.",
+      "statement": "Of the ten discrepant trials, six omitted the primary endpoint from the conclusion, one reported an improvement in the primary endpoint only in a subgroup, one did not distinguish the unimproved primary endpoint from improved secondary endpoints, and two named the superior treatment without identifying it as the control (PDF page 9).",
+      "metrics": [],
+      "numbers": [
+        {"label": "Trials incorrectly predicted positive from the conclusion and correctly predicted negative from the title and abstract", "value": "10", "unit": "trials", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Primary endpoint not mentioned in the conclusion", "value": "6", "unit": "trials", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Primary endpoint improvement reported in a subgroup", "value": "1", "unit": "trial", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Unimproved primary endpoint not distinguished from improved secondary endpoints", "value": "1", "unit": "trial", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Superior arm not identified as the control", "value": "2", "unit": "trials", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "Of these ten trials, six did not mention the primary endpoint in the conclusion.", "pdf_page": 9},
+        {"text": "One mentioned an improvement of the primary endpoint in a subgroup.", "pdf_page": 9},
+        {"text": "One mentioned both improved secondary endpoints and the unimproved primary endpoint without specifying which was which.", "pdf_page": 9},
+        {"text": "The remaining two trials mentioned that one arm was superior to the other one without specifying that it was the control arm which showed improved results.", "pdf_page": 9},
+        {"text": "Table 2. Trials that were incorrectly predicted as positive by o1 when the model was only provided with the conclusion but predicted correctly when provided with the title and abstract.", "pdf_page": 13}
+      ],
+      "notes": "Spin-detection performance metrics: Not reported. These are descriptive counts in a selected subset, not counts of independently confirmed spin."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "250 two-arm oncology randomized controlled trial reports with one primary endpoint (PDF page 7).",
+      "I": "Manual positive or negative classification by the two human annotators before consensus discussion.",
+      "R": "Not reported. This is a comparison between annotators, not against an independent reference test.",
+      "D": "Whether the trial met its primary endpoint.",
+      "T": "Trials published from 2005 to 2023 (PDF page 7); disagreement measured before consensus discussion.",
+      "context": "Results; consistency of human annotations used as the reference labels for model evaluation.",
+      "statement": "The annotators initially disagreed on 7 trials (2.8%); all disagreements were resolved during discussion (PDF page 9).",
+      "metrics": [
+        {"outcome": "consistency", "measure": "inter-annotator disagreement rate", "value": "2.8", "unit": "%", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "numbers": [
+        {"label": "Trials with initial annotator disagreement", "value": "7", "unit": "trials", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "Annotators disagreed on 2.8% of trials (n=7).", "pdf_page": 9},
+        {"text": "All disagreements were caused by simple mistakes and could be easily resolved during the discussion.", "pdf_page": 9},
+        {"text": "A third author (D.R.Z.) was responsible to judge disagreements that persisted after discussion.", "pdf_page": 7}
+      ],
+      "notes": "PDF page 7 describes the adjudication procedure. No disagreement persisted after discussion, so the third annotator was not needed."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "250 randomly sampled two-arm oncology randomized controlled trial reports with one primary endpoint (PDF pages 4 and 7).",
+      "I": "Not reported for this descriptive finding; the counts come from human annotations, not model outputs.",
+      "R": "Consensus human annotations based on the abstract when clear, otherwise on the full publication or protocol (PDF page 7).",
+      "D": "Whether the trial met its primary endpoint: positive if met, negative if not met.",
+      "T": "Trials published from 2005 to 2023 (PDF pages 4 and 7).",
+      "context": "Results; distribution of the reference labels in the evaluation sample.",
+      "statement": "Of the 250 trial reports, human annotators classified 146 (58.4%) as positive and 104 (41.6%) as negative (PDF pages 4 and 9).",
+      "metrics": [],
+      "numbers": [
+        {"label": "Total randomized controlled trial reports", "value": "250", "unit": "reports", "pdf_page": 4, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Human-annotated positive trials", "value": "146", "unit": "trials", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Human-annotated positive trials", "value": "58.4", "unit": "%", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Human-annotated negative trials", "value": "104", "unit": "trials", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""},
+        {"label": "Human-annotated negative trials", "value": "41.6", "unit": "%", "pdf_page": 9, "table_or_figure": "", "row": "", "column": ""}
+      ],
+      "spans": [
+        {"text": "The analysis included 250 RCT reports", "pdf_page": 4},
+        {"text": "146 (58.4%) were positive and 104 (41.6%) were negative.", "pdf_page": 4},
+        {"text": "Ultimately, 58.4% (n=146) of trials were annotated as positive and 41.6% (n=104) as negative.", "pdf_page": 9}
+      ],
+      "notes": "Performance metrics: Not reported for this finding. The counts describe the reference-label distribution."
+    }
+  ]
+}

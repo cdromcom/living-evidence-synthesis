@@ -1,0 +1,62 @@
+> [!success] **Summary**
+> How closely can large language models match human reviewers when checking whether research reports include the information that reporting guidelines ask for?
+>
+> The authors compared models and prompting methods on trial reports and protocols, then tested their chosen setup across several biomedical reporting guidelines.
+>
+> They conclude that a reasoning model can check reporting without prompt examples, retrieval, or fine-tuning. Agreement with human ratings was generally high but varied across reviews.
+>
+> The evaluations covered only English text. The same tool scored the revisions it helped guide, so the pilot did not independently establish that the revised reports met every reporting requirement.
+
+### ❓ Questions
+- [[Q-Q1]] How accurately can a large language model (LLM) check whether research reports meet reporting guidelines?
+- [[Q-Q2]] How closely do automated checks of manuscript reporting match human ratings?
+
+### 🔬 Methods
+- **Design.** The authors selected a prompt on validation data, tested it on separate trial reports and protocols, and compared its ratings with published human ratings.
+- **Tools.** AutoReporter: the automated checker, using o3-mini without prompt examples or retrieval.
+- **Tools.** o3-mini: the reasoning model selected for AutoReporter.
+- **Tools.** o1: another reasoning model used for comparison.
+- **Tools.** GPT-4o: a general-purpose model used for comparison.
+- **Tools.** GPT-4o-mini: a smaller general-purpose model used for comparison.
+- **Tools.** PubMedBERT: the fine-tuned comparison model.
+- **Tools.** SPIRIT-CONSORT-TM: an annotated corpus for CONSORT, the trial report checklist, and SPIRIT, the trial protocol checklist.
+- **Tools.** BenchReport: a benchmark that combines published human ratings of reporting completeness.
+- **Tools.** PRISMA: the reporting checklist for systematic reviews used in the revision pilot.
+- **Sample.** The source corpus contained 100 English randomized trial reports and 100 English randomized trial protocols (Section Datasets, p. 3).
+- **Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, p. 3). They did not report an exclusion count.
+- **Procedure.**
+  1. Develop the prompt on the CONSORT training reports.
+  2. Compare prompts with and without examples across retrieval options on the CONSORT validation reports.
+  3. Apply the selected prompt to held-out CONSORT reports and SPIRIT protocols.
+  4. Ask the model to rate each item as wholly reported or not, quote evidence, and suggest fixes for gaps.
+  5. Compare the model’s ratings with human ratings on the test sets and BenchReport.
+  6. Use AutoReporter to rescore systematic reviews after revisions based on its feedback.
+
+**Table 1, p. 12.** Test sets and model comparison, selected rows.
+
+| Test Set | Metric | GPT-4o | GPT-4o-mini | o1 | o3-mini | SOTA PubMedBERT |
+| --- | --- | --- | --- | --- | --- | --- |
+| CONSORT | Accuracy | 84.630 (81.392 - 87.868) | 80.535 (77.678 - 83.392) | 91.650 (88.369 - 94.931) | 90.090 (87.204 - 92.976) | N.R. |
+| SPIRIT | Accuracy | 86.978 (85.023 - 88.933) | 83.451 (81.325 - 85.578) | 90.336 (87.913 - 92.759) | 92.071 (89.892 - 94.250) | N.R. |
+
+### 📊 Findings
+- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p. 12). Its macro F1, which balances precision and recall with equal weight per class, was 87.342% versus PubMedBERT’s 85.8% on CONSORT (Table 1, p. 12). For CONSORT, o3-mini’s micro F1, which pools decisions, was lower than PubMedBERT’s: 90.090% versus 92.1% (Table 1, p. 12). The automatic check’s crop omitted that row, so the comparison was not yet confirmed by a human in that check.
+- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 83.451% for GPT-4o-mini (Table 1, p. 12). Its SPIRIT macro F1 was 91.077% versus 81.0% for fine-tuned PubMedBERT (Table 1, p. 13).
+- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710 human ratings for 506 research reports (Section Results, p. 5). For those checks, Cohen’s kappa, which measures agreement beyond chance, exceeded 0.6 in 9 of 10 reviews (Section Results, p. 5).
+- [[E-F9]] **Primary: BenchReport performance varied across reviews.** Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in Sucha (Table 2, p. 14). Kappa for the same checks ranged from 0.590 in McCord to 0.957 in Sucha (Table 2, p. 14).
+- **Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward (Section Results, p. 5). The paper reports no independent human rating of the revised reports.
+- [[E-F1]] **Secondary: Retrieval did not improve CONSORT validation.** For o3-mini, no retrieval beat BM25S and hybrid retrieval and was comparable to contextual retrieval on CONSORT accuracy. GPT-4o-mini showed no accuracy differences across retrieval options. The authors reported that prompts without examples were not worse than prompts with examples for either model.
+- [[E-F3]] **Secondary: The paper compares models, not splits.** The paper reports no differences in CONSORT accuracy, precision, or recall between the general-purpose and reasoning models in this analysis. It also reports that prompts without examples were not worse than those with examples on the CONSORT and SPIRIT tests. The extracted split-to-split comparison differs from the paper’s wording.
+- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1, p. 12). Per SPIRIT protocol, o3-mini averaged 544.512 seconds and US$0.653, compared with 884.151 seconds and US$5.710 for o1 (Table 1, p. 13).
+
+### 💡 Claim supported
+- [[C-C1a]] Prompts without examples can match prompts with examples on reporting checks. The authors observed this on CONSORT and SPIRIT.
+- [[C-C1b]] A reasoning model can check reporting without retrieving selected passages. On CONSORT validation, giving o3-mini the article without retrieval matched the contextual method and beat the keyword and hybrid methods.
+- [[C-C2]] An LLM without task-specific fine-tuning can compete with fine-tuned PubMedBERT. The comparison favored o3-mini on SPIRIT, but the CONSORT result depended on the metric.
+- [[C-C3]] AutoReporter can check reporting across biomedical guidelines, fields, and article types. Its agreement with human ratings varied by review, so the overall result does not predict performance for every guideline.
+- [[C-C4]] AutoReporter can automate item-by-item screening without fine-tuning or retrieval. In practice, its flags can guide human review rather than replace it.
+
+### 🚧 Caveats
+- [[V-V1]] **English text only.** The benchmarks do not establish performance in other languages. The authors note that they used "only text motivating future evaluation of multilingual competency." (p. 6).
+- [[V-V2]] **Specialized fields may need different methods.** The study does not rule out gains from fine-tuning or retrieval-augmented generation (RAG) in more technical fields. The authors note that "tuning or RAG may still improve performance in technical fields." (p. 6).
+- [[V-V3]] **A quote does not verify a judgment.** A passage can be relevant without showing that the report meets every part of a checklist item. "Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agentic workflows could increase interpretability." (p. 6).

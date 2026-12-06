@@ -1,0 +1,355 @@
+{
+  "nodes": [
+    {
+      "id": "E-F1",
+      "type": "EVD",
+      "source_id": "F1",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot T5 and GPT-3 paraphrased 500 examples from the PPDB dataset, and their outputs scored higher on semantic and word overlap with the originals as model size increased.",
+      "quote": "With the increasing number of parameters, both models’ semantic similarity scores (BERTScore, BARTScore) also rise.",
+      "page": "5"
+    },
+    {
+      "id": "E-F2",
+      "type": "EVD",
+      "source_id": "F2",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot GPT-3 175B and T5 11B paraphrased originals from 500 PPDB pairs; human and machine paraphrases were more alike than either was to the originals (mean BERTScore: 81% vs. 79% for machine vs. original and 76% for human vs. original).",
+      "quote": "The average BERTScore between human-paraphrases and originals (76%) is lower than between machine-generated paraphrases and originals (79%). The similarity between human-paraphrases and machine-generated paraphrases is highest (81%).",
+      "page": "6"
+    },
+    {
+      "id": "E-F3",
+      "type": "EVD",
+      "source_id": "F3",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fifty crowdworkers distinguished SpinnerChief paraphrases from original paragraphs better than chance (mean accuracy: 82% vs. 50%; 95% confidence interval: 76-89%; unsure: 2.8%).",
+      "quote": "SpinnerChief (Control) 82% 76%-89% - 2.8 %",
+      "page": "7"
+    },
+    {
+      "id": "E-F4",
+      "type": "EVD",
+      "source_id": "F4",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished BERT paraphrases from original paragraphs less accurately than they did with SpinnerChief paraphrases (accuracy: 67%; 95% confidence interval: 63-71%; unsure: 4.9%; p = 1e-11).",
+      "quote": "BERT 67% 63%–71% 14.2 (1e-11) 4.9%",
+      "page": "7"
+    },
+    {
+      "id": "E-F5",
+      "type": "EVD",
+      "source_id": "F5",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished RoBERTa paraphrases from original paragraphs less accurately than they did with SpinnerChief paraphrases (accuracy: 65%; 95% confidence interval: 61-70%; unsure: 5.5%; p = 1e-29).",
+      "quote": "RoBERTa 65% 61%–70% 18.1 (1e-29) 5.5%",
+      "page": "7"
+    },
+    {
+      "id": "E-F6",
+      "type": "EVD",
+      "source_id": "F6",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished few-shot T5 11B paraphrases from original paragraphs less accurately than they did with SpinnerChief paraphrases (accuracy: 56%; 95% confidence interval: 51-59%; unsure: 7.1%; p = 1e-16).",
+      "quote": "T5 11B 56% 51%–59% 16.6 (1e-16) 7.1%",
+      "page": "7"
+    },
+    {
+      "id": "E-F7",
+      "type": "EVD",
+      "source_id": "F7",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished few-shot GPT-3 175B paraphrases from original paragraphs less accurately than they did with SpinnerChief (accuracy: 53% vs. 50% chance; 95% confidence interval: 49-55%; unsure: 7.2%; p = 1e-34 vs. SpinnerChief).",
+      "quote": "GPT-3 175B 53% 49%–55% 19.2 (1e-34) 7.2%",
+      "page": "7"
+    },
+    {
+      "id": "E-F8",
+      "type": "EVD",
+      "source_id": "F8",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fifty-five human raters scored original Wikipedia texts higher than machine paraphrases for clarity, fluency, and coherence (means on a 1-5 scale: 3.98; 4.21; 3.81, respectively).",
+      "quote": "Original 3.98 (±0.78) 4.21 (±0.81) 3.81 (±0.92)",
+      "page": "7"
+    },
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fifty-five human raters scored SpinnerChief Wikipedia paraphrases lower than originals and other paraphrases for clarity, fluency, and coherence (means on a 1-5 scale: 2.52; 2.94; 2.83, respectively).",
+      "quote": "SpinnerChief 2.52 (±1.15) 2.94 (±1.19) 2.83 (±1.23)",
+      "page": "7"
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fifty-five human raters scored BERT Wikipedia paraphrases as more coherent than other machine paraphrases (means on a 1-5 scale: clarity 3.45; fluency 3.34; coherence 3.73).",
+      "quote": "BERT 3.45 (±.1.29) 3.34 (±0.90) 3.73 (±1.22)",
+      "page": "7"
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fifty-five human raters found few-shot GPT-3 175B Wikipedia paraphrases clearer and more fluent than other machine paraphrases, but less coherent than BERT's (means on a 1-5 scale: clarity 3.92; fluency 3.60; coherence 3.72).",
+      "quote": "GPT-3 3.92 (±0.97) 3.60 (±1.02) 3.72 (±1.07)",
+      "page": "7"
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished SpinnerChief paraphrases from original paragraphs less accurately in student theses than in arXiv or Wikipedia (accuracy: 79.32% vs. 83.25% and 84.96%, respectively).",
+      "quote": "Human Baseline† 83.25 79.32 84.96 68.93 63.41 69.08 55.74 50.60 52.82",
+      "page": "8"
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "PlagScan distinguished SpinnerChief paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs (F1 score: 49.29% vs. 55.07% and 57.10%, respectively).",
+      "quote": "PlagScan†† 55.07 49.29 57.10 57.73 50.22 59.04 49.28 48.90 50.19",
+      "page": "8"
+    },
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Word2vec with Naive Bayes distinguished SpinnerChief paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs (F1 score: 58.24% vs. 65.89% and 66.83%, respectively).",
+      "quote": "w2v + NB 65.89 58.24 66.83 62.12 59.96 63.38 52.78 51.01 51.15",
+      "page": "8"
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned BERT distinguished SpinnerChief paraphrases from originals less well in Wikipedia than in arXiv or student thesis paragraphs (F1 score: 57.45% vs. 64.59% and 63.59%, respectively).",
+      "quote": "BERT 64.59 63.59 57.45 80.83 74.74 83.21 52.44 50.89 52.59",
+      "page": "8"
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned RoBERTa distinguished SpinnerChief paraphrases from originals better in arXiv than in student thesis or Wikipedia paragraphs (F1 score: 66.00% vs. 58.24% and 58.94%, respectively).",
+      "quote": "RoBERTa 66.00 58.24 58.94 70.41 68.99 72.18 53.14 49.90 53.81",
+      "page": "8"
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned Longformer beat BERT and RoBERTa at distinguishing SpinnerChief paraphrases from originals (F1 score by corpus: arXiv 78.34%; student theses 74.82%; Wikipedia 67.11%).",
+      "quote": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98 54.70 50.84 53.99",
+      "page": "8"
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot T5 11B distinguished SpinnerChief paraphrases from originals better in student theses than in arXiv or Wikipedia paragraphs (F1 score: 83.45% vs. 82.92% and 79.92%, respectively; all p < 0.05).",
+      "quote": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗ 84.66∗∗ 78.09∗∗ 82.37∗∗ 59.80∗∗ 61.42∗∗ 62.72∗∗",
+      "page": "8"
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot GPT-3 175B distinguished SpinnerChief paraphrases from originals better in arXiv than in student thesis or Wikipedia paragraphs (F1 score: 83.20% vs. 82.11% and 79.68%, respectively; all p < 0.05).",
+      "quote": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗ 87.21∗∗ 81.02∗∗ 84.48∗∗ 66.52∗∗ 64.38∗∗ 65.79∗∗",
+      "page": "8"
+    },
+    {
+      "id": "E-F20",
+      "type": "EVD",
+      "source_id": "F20",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished BERT paraphrases from originals less accurately in student theses than in arXiv or Wikipedia paragraphs (accuracy: 63.41% vs. 68.93% and 69.08%, respectively).",
+      "quote": "Human Baseline† 83.25 79.32 84.96 68.93 63.41 69.08 55.74 50.60 52.82",
+      "page": "8"
+    },
+    {
+      "id": "E-F21",
+      "type": "EVD",
+      "source_id": "F21",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "PlagScan distinguished BERT paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs (F1 score: 50.22% vs. 57.73% and 59.04%, respectively).",
+      "quote": "PlagScan†† 55.07 49.29 57.10 57.73 50.22 59.04 49.28 48.90 50.19",
+      "page": "8"
+    },
+    {
+      "id": "E-F22",
+      "type": "EVD",
+      "source_id": "F22",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Word2vec with Naive Bayes distinguished BERT paraphrases from originals less well in student theses than in arXiv or Wikipedia paragraphs (F1 score: 59.96% vs. 62.12% and 63.38%, respectively).",
+      "quote": "w2v + NB 65.89 58.24 66.83 62.12 59.96 63.38 52.78 51.01 51.15",
+      "page": "8"
+    },
+    {
+      "id": "E-F23",
+      "type": "EVD",
+      "source_id": "F23",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned BERT detected BERT paraphrases better than SpinnerChief paraphrases (F1 score: arXiv 80.83% vs. 64.59%; student theses 74.74% vs. 63.59%; Wikipedia 83.21% vs. 57.45%).",
+      "quote": "BERT 64.59 63.59 57.45 80.83 74.74 83.21 52.44 50.89 52.59",
+      "page": "8"
+    },
+    {
+      "id": "E-F24",
+      "type": "EVD",
+      "source_id": "F24",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned RoBERTa distinguished BERT paraphrases from originals better in Wikipedia than in arXiv or student thesis paragraphs (F1 score: 72.18% vs. 70.41% and 68.99%, respectively).",
+      "quote": "RoBERTa 66.00 58.24 58.94 70.41 68.99 72.18 53.14 49.90 53.81",
+      "page": "8"
+    },
+    {
+      "id": "E-F25",
+      "type": "EVD",
+      "source_id": "F25",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned Longformer detected BERT paraphrases worse than SpinnerChief paraphrases on arXiv and theses but better on Wikipedia (F1 score: arXiv 65.18% vs. 78.34%; theses 65.72% vs. 74.82%; Wikipedia 69.98% vs. 67.11%).",
+      "quote": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98 54.70 50.84 53.99",
+      "page": "8"
+    },
+    {
+      "id": "E-F26",
+      "type": "EVD",
+      "source_id": "F26",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot T5 11B detected BERT paraphrases best on arXiv, but trailed the BERT detector on Wikipedia (F1 score: arXiv 84.66%; student theses 78.09%; Wikipedia 82.37% vs. BERT's 83.21%).",
+      "quote": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗ 84.66∗∗ 78.09∗∗ 82.37∗∗ 59.80∗∗ 61.42∗∗ 62.72∗∗",
+      "page": "8"
+    },
+    {
+      "id": "E-F27",
+      "type": "EVD",
+      "source_id": "F27",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot GPT-3 175B beat all other automated detectors at distinguishing BERT paraphrases from originals (F1 score: arXiv 87.21%; student theses 81.02%; Wikipedia 84.48%; all p < 0.05).",
+      "quote": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗ 87.21∗∗ 81.02∗∗ 84.48∗∗ 66.52∗∗ 64.38∗∗ 65.79∗∗",
+      "page": "8"
+    },
+    {
+      "id": "E-F28",
+      "type": "EVD",
+      "source_id": "F28",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Crowdworkers distinguished GPT-3 175B paraphrases from originals with near-chance accuracy on all three sources (arXiv 55.74%; student theses 50.60%; Wikipedia 52.82%).",
+      "quote": "Human Baseline† 83.25 79.32 84.96 68.93 63.41 69.08 55.74 50.60 52.82",
+      "page": "8"
+    },
+    {
+      "id": "E-F29",
+      "type": "EVD",
+      "source_id": "F29",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "PlagScan distinguished GPT-3 175B paraphrases from originals about as well as random guesses (F1 score: arXiv 49.28%; student theses 48.90%; Wikipedia 50.19%).",
+      "quote": "PlagScan†† 55.07 49.29 57.10 57.73 50.22 59.04 49.28 48.90 50.19",
+      "page": "8"
+    },
+    {
+      "id": "E-F30",
+      "type": "EVD",
+      "source_id": "F30",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Word2vec with Naive Bayes distinguished GPT-3 175B paraphrases from originals about as well as random guesses (F1 score: arXiv 52.78%; student theses 51.01%; Wikipedia 51.15%).",
+      "quote": "w2v + NB 65.89 58.24 66.83 62.12 59.96 63.38 52.78 51.01 51.15",
+      "page": "8"
+    },
+    {
+      "id": "E-F31",
+      "type": "EVD",
+      "source_id": "F31",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned BERT distinguished GPT-3 175B paraphrases from originals about as well as random guesses (F1 score: arXiv 52.44%; student theses 50.89%; Wikipedia 52.59%).",
+      "quote": "BERT 64.59 63.59 57.45 80.83 74.74 83.21 52.44 50.89 52.59",
+      "page": "8"
+    },
+    {
+      "id": "E-F32",
+      "type": "EVD",
+      "source_id": "F32",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned RoBERTa distinguished GPT-3 175B paraphrases from originals about as well as random guesses (F1 score: arXiv 53.14%; student theses 49.90%; Wikipedia 53.81%).",
+      "quote": "RoBERTa 66.00 58.24 58.94 70.41 68.99 72.18 53.14 49.90 53.81",
+      "page": "8"
+    },
+    {
+      "id": "E-F33",
+      "type": "EVD",
+      "source_id": "F33",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Fine-tuned Longformer distinguished GPT-3 175B paraphrases from originals about as well as random guesses (F1 score: arXiv 54.70%; student theses 50.84%; Wikipedia 53.99%).",
+      "quote": "Longformer 78.34 74.82 67.11 65.18 65.72 69.98 54.70 50.84 53.99",
+      "page": "8"
+    },
+    {
+      "id": "E-F34",
+      "type": "EVD",
+      "source_id": "F34",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot T5 11B beat fine-tuned detectors at distinguishing GPT-3 175B paraphrases from originals (F1 score: arXiv 59.80%; student theses 61.42%; Wikipedia 62.72%; all p < 0.05).",
+      "quote": "T5 11B 82.92∗∗ 83.45∗∗ 79.92∗∗ 84.66∗∗ 78.09∗∗ 82.37∗∗ 59.80∗∗ 61.42∗∗ 62.72∗∗",
+      "page": "8"
+    },
+    {
+      "id": "E-F35",
+      "type": "EVD",
+      "source_id": "F35",
+      "tier": "primary",
+      "link_reasons": {},
+      "statement": "Few-shot GPT-3 175B beat all other automated detectors at distinguishing its own paraphrases from originals (F1 score: arXiv 66.52%; student theses 64.38%; Wikipedia 65.79%; all p < 0.05).",
+      "quote": "GPT-3 175B 83.20∗∗ 82.11∗∗ 79.68∗∗ 87.21∗∗ 81.02∗∗ 84.48∗∗ 66.52∗∗ 64.38∗∗ 65.79∗∗",
+      "page": "8"
+    }
+  ],
+  "dropped_links": []
+}

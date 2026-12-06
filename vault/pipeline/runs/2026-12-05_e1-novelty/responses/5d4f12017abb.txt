@@ -1,0 +1,438 @@
+{
+  "nodes": [
+    {
+      "id": "E-F9",
+      "type": "EVD",
+      "source_id": "F9",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F8"],
+      "statement": "Four NLP experts, the reference for NovBench's automatic metrics, agreed substantially with one another when judging 100 pairs of model-written novelty evaluations (Fleiss' kappa: 0.72).",
+      "quote": "The inter-annotator agreement, measured by Fleiss’ κ, reached 0.72, indicating substantial agreement.",
+      "page": 7,
+      "link_reasons": {
+        "E-F8": "Agreement among experts shows how consistently the human reference ranked the same model outputs."
+      }
+    },
+    {
+      "id": "E-F10",
+      "type": "EVD",
+      "source_id": "F10",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3"],
+      "statement": "GPT-3.5 assessed novelty in 1,684 EMNLP 2023 NLP research reports, keeping pace with GPT-4o and Gemini-2.5-flash and beating both in few-shot coverage and correctness (coverage: 0.246; correctness: 0.731).",
+      "quote": "GPT-3.5 Few 3.505 0.246 0.660 0.731",
+      "page": 19,
+      "link_reasons": {
+        "E-F1": "A model released before the conference gives a zero-shot check on whether newer models benefited from seeing the data.",
+        "E-F2": "The older model's higher few-shot coverage and correctness challenge the idea that newer models had a data exposure advantage.",
+        "E-F3": "The older model's competitive retrieval results provide a check on whether the newer models benefited from prior exposure."
+      }
+    },
+    {
+      "id": "E-F11",
+      "type": "EVD",
+      "source_id": "F11",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2"],
+      "statement": "GPT-3.5 and GPT-4o assessed novelty zero-shot and few-shot in 87 COLING 2020 NLP research reports, with lower coverage and correctness than on EMNLP 2023 (coverage: 0.098-0.152; correctness: 0.555-0.623).",
+      "quote": "GPT-4o Few 3.580 0.118 0.658 0.555",
+      "page": 19,
+      "link_reasons": {
+        "E-F1": "Lower coverage and correctness on COLING qualify how well the zero-shot results carry over to another conference corpus.",
+        "E-F2": "Lower coverage and correctness on COLING qualify how well the few-shot results carry over to another conference corpus."
+      }
+    },
+    {
+      "id": "E-F12",
+      "type": "EVD",
+      "source_id": "F12",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3"],
+      "statement": "LLMs asked to finish NovBench peer review sentences verbatim always reported uncertainty rather than demonstrating exact recall of the human-written text.",
+      "quote": "Third, we test for verbatim memorization by prompting models to continue review sentences. In all cases, models respond that they are not certain about the continuation, suggesting the absence of exact recall.",
+      "page": 18,
+      "link_reasons": {
+        "E-F1": "The probe did not demonstrate verbatim recall of the human reviews used to benchmark zero-shot outputs.",
+        "E-F2": "The probe did not demonstrate verbatim recall of the human reviews used to benchmark few-shot outputs.",
+        "E-F3": "The probe did not demonstrate verbatim recall of the human reviews used to benchmark retrieval-based outputs."
+      }
+    },
+    {
+      "id": "E-F13",
+      "type": "EVD",
+      "source_id": "F13",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3"],
+      "statement": "GPT-4o assessed novelty in EMNLP 2023 NLP research reports with and without input edits; partial deletion cut coverage with retrieval but barely changed correctness (coverage: 0.168 vs. 0.243; correctness: 0.687 vs. 0.684).",
+      "quote": "GPT-4o RAG (del) 3.392 0.168 0.668 0.687",
+      "page": 20,
+      "link_reasons": {
+        "E-F1": "The zero-shot sensitivity check tests how rewriting or trimming the input changes the baseline result.",
+        "E-F2": "The few-shot sensitivity check tests whether scores hold up when the input is reworded or shortened.",
+        "E-F3": "Partial deletion reduced retrieval-based coverage even though correctness barely changed."
+      }
+    },
+    {
+      "id": "E-F16",
+      "type": "EVD",
+      "source_id": "F16",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "statement": "GPT-5 used context prompts to find novelty claims in 87 COLING 2020 NLP research report introductions from NLPeer, leading tested models against reviewer labels (accuracy: 0.89; F1 score: 0.84; reviewers' Cohen's kappa: 0.831).",
+      "quote": "As shown in the Figure 9, the context prompt strategy yielded the best performance across all models, with GPT-5 achieving the highest Accuracy (0.89) and Macro F1 score (0.84).",
+      "page": 14,
+      "link_reasons": {
+        "E-F1": "Reviewer labels validate the extraction of author novelty claims used to build the zero-shot benchmark.",
+        "E-F2": "Reviewer labels validate the extraction of author novelty claims used to build the few-shot benchmark.",
+        "E-F3": "Reviewer labels validate the extraction of author novelty claims used to build the retrieval benchmark.",
+        "E-F4": "The annotation test checks how reliably the benchmark pipeline identifies the authors' novelty claims."
+      }
+    },
+    {
+      "id": "E-F17",
+      "type": "EVD",
+      "source_id": "F17",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "statement": "GPT-4o-mini and GPT-5 zero-shot identified novelty judgments in 993 labeled peer review comments, beating Yuan et al.'s classifier and retrieval prompts (accuracy: 0.93; F1 score: 0.93).",
+      "quote": "The results in the Figure 10 indicate that GPT-4o-mini and GPT-5 achieved the best performance under the zero-shot prompting strategy, registering the highest combined Accuracy (0.93) and Macro F1 score (0.93).",
+      "page": 15,
+      "link_reasons": {
+        "E-F1": "The label comparison validates the extraction of reviewer novelty judgments used in the zero-shot benchmark.",
+        "E-F2": "The label comparison validates the extraction of reviewer novelty judgments used in the few-shot benchmark.",
+        "E-F3": "The label comparison validates the extraction of reviewer novelty judgments used in the retrieval benchmark.",
+        "E-F4": "The classifier test checks how reliably the benchmark pipeline identifies novelty judgments in human reviews."
+      }
+    },
+    {
+      "id": "E-F18",
+      "type": "EVD",
+      "source_id": "F18",
+      "tier": "secondary",
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "statement": "Locally run open-source and specialized LLMs assessing novelty in 1,684 EMNLP 2023 NLP research reports varied in total runtime across model sizes and hardware setups (5-70 hours per model).",
+      "quote": "The total inference time per model, contingent upon its parameter size, ranged from 5 to 70 hours.",
+      "page": 17,
+      "link_reasons": {
+        "E-F1": "The timing range gives compute context for local models in the zero-shot comparison.",
+        "E-F2": "The timing range gives compute context for local models but does not isolate the cost of few-shot prompting.",
+        "E-F3": "The timing range gives compute context for local models but does not isolate the cost of retrieval.",
+        "E-F4": "Local runtimes provide practical context for comparing model quality on this benchmark.",
+        "E-F5": "The range includes locally run specialized reviewers but does not give their individual runtimes."
+      }
+    },
+    {
+      "id": "E-F19",
+      "type": "EVD",
+      "source_id": "F19",
+      "tier": "tertiary",
+      "answers_QUE": [],
+      "supports_EVD": [],
+      "statement": "NovBench's 1,684 EMNLP 2023 NLP research reports had fewer novelty-description sentences per report than the 87 COLING 2020 reports (average sentences: 5.3 vs. 6.1; NovBench novelty evaluations per report: 7.7).",
+      "quote": "NovBench 1,684 5.3 7.7",
+      "page": 4,
+      "link_reasons": {}
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How well can LLMs evaluate the novelty of research reports?",
+      "original_wording": "To address this gap, we introduce NovBench, the first large-scale benchmark designed to evaluate LLMs’ capability to generate novelty evaluations in support of human peer review."
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How closely do benchmark scores for LLM-written novelty evaluations match expert judgments?",
+      "original_wording": "Furthermore, we propose a four-dimensional evaluation framework (including Relevance, Correctness, Coverage, and Clarity) to assess the quality of LLM-generated novelty evaluations."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How closely do benchmark scores for LLM-written novelty evaluations match expert judgments?",
+      "original_wording": "We propose a four-dimensional, interpretable, and semantics-aware framework for evaluating LLM-generated novelty review text."
+    },
+    {
+      "id": "Q-Q4",
+      "type": "QUE",
+      "source_id": "Q4",
+      "title": "How do novelty evaluations by general-purpose and peer-review LLMs compare with human judgments?",
+      "original_wording": "We conduct systematic evaluation and benchmarking of current general LLMs (e.g., GPT-5 (OpenAI, 2025), Gemini-2.5-flash (Gemini Team, 2025)) and specialized LLMs on the novelty evaluation task. Based on this benchmark, we further analyze the gap between LLM-generated evaluations and human judgments, providing an in-depth understanding of these models’ advantages and limitations in identifying and articulating novelty."
+    },
+    {
+      "id": "Q-Q5",
+      "type": "QUE",
+      "source_id": "Q5",
+      "title": "What affects the quality of LLM-written novelty evaluations?",
+      "original_wording": "We conduct a comprehensive empirical analysis that identifies key factors for generating high-quality, highly interpretable novelty review text, and reveals important behavioral patterns of LLMs in novelty evaluation, thus directing the future development of more reliable AI-assisted peer review."
+    },
+    {
+      "id": "C-C1a",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "Giving LLMs retrieved material alone does not make them reliable judges of research novelty.",
+      "quote": "retrieval augmentation or advanced prompting alone is insufficient to support genuine novelty understanding",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies a limit on how well LLMs judge novelty even when given retrieved material.",
+        "Q-Q4": "The claim explains why retrieval alone does not close the gap with human novelty judgments.",
+        "Q-Q5": "The claim identifies retrieval as a change that is insufficient on its own.",
+        "E-F1": "Zero-shot results provide a baseline for judging whether retrieval resolves the gaps in novelty assessment.",
+        "E-F2": "Few-shot results give a comparison that adds examples rather than retrieved material.",
+        "E-F3": "The retrieval results directly test whether access to related material resolves weaknesses in novelty assessment.",
+        "E-F4": "The broader model comparison puts the remaining weaknesses of retrieval-based judgments in context."
+      }
+    },
+    {
+      "id": "C-C1b",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "The prompting strategies tested do not by themselves make LLMs reliable judges of research novelty.",
+      "quote": "retrieval augmentation or advanced prompting alone is insufficient to support genuine novelty understanding",
+      "answers_QUE": ["Q-Q1", "Q-Q4", "Q-Q5"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "Q-Q1": "The claim describes what LLMs still struggle with when the prompt changes.",
+        "Q-Q4": "The claim says the tested prompts are not enough to close the gap with human novelty judgments.",
+        "Q-Q5": "The claim identifies prompting as a change that is insufficient on its own.",
+        "E-F1": "Zero-shot performance shows the starting point for comparing changes to the prompt.",
+        "E-F2": "Few-shot performance tests whether examples in the prompt overcome weaknesses in novelty judgment.",
+        "E-F3": "The retrieval condition tests another way of changing what the model sees in the prompt.",
+        "E-F4": "The broader comparison shows how weaknesses persist across models rather than in just one prompt condition."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "LLMs often focus on different novelty claims than human reviewers do.",
+      "quote": "Even when restricted to novelty descriptions from the introduction, LLMs emphasize points that diverge from those identified by human reviewers.",
+      "answers_QUE": ["Q-Q1", "Q-Q4"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "Q-Q1": "The claim identifies missed reviewer priorities as a weakness in LLM novelty assessment.",
+        "Q-Q4": "The claim describes a specific difference between model-written and human novelty evaluations.",
+        "E-F1": "Zero-shot coverage measures overlap with the novelty points human reviewers raise.",
+        "E-F2": "Few-shot coverage tests whether examples help models address the points human reviewers raise.",
+        "E-F3": "Retrieval-based coverage tests whether related material helps models address reviewer priorities.",
+        "E-F4": "The model comparison shows whether the coverage gap extends beyond a single model or setup.",
+        "E-F5": "The specialized reviewer comparison shows whether peer-review training resolves the coverage gap."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLMs can clearly restate novelty claims without showing that they understand what makes the work new.",
+      "quote": "In contrast, LLMs perform well on Clarity, effectively identifying key term and major contributions in novelty descriptions, largely due to strong information extraction capabilities rather than a deeper understanding of novelty.",
+      "answers_QUE": ["Q-Q4", "Q-Q5"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4"],
+      "link_reasons": {
+        "Q-Q4": "The claim explains why a clear model-written evaluation need not match a human novelty judgment.",
+        "Q-Q5": "The claim distinguishes extracting novelty claims from judging what is genuinely new.",
+        "E-F1": "The zero-shot results distinguish clarity from agreement with the substance of human reviews.",
+        "E-F2": "The few-shot results show whether clarity can coexist with gaps in substantive judgment.",
+        "E-F3": "The retrieval results let clarity be compared with coverage and correctness under added context.",
+        "E-F4": "The broader model comparison helps distinguish clear writing from substantive novelty assessment."
+      }
+    },
+    {
+      "id": "C-C4a",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "General-purpose LLMs give more favorable novelty feedback than LLMs fine-tuned on peer reviews.",
+      "quote": "general-purpose models tend to accommodate user expectations by generating more favorable feedback, whereas models fine-tuned on peer review data adopt a more critical stance",
+      "answers_QUE": ["Q-Q4", "Q-Q5"],
+      "supports": ["E-F7"],
+      "link_reasons": {
+        "Q-Q4": "The claim distinguishes the tone of novelty assessments from general-purpose and specialized models.",
+        "Q-Q5": "The claim identifies a difference in tone associated with peer-review training.",
+        "E-F7": "The comparison of feedback tone underlies the contrast between general-purpose and specialized models."
+      }
+    },
+    {
+      "id": "C-C4b",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLMs fine-tuned on peer reviews may invent criticisms when judging novelty.",
+      "quote": "sometimes excessively so, potentially leading them to overemphasize or even fabricate negative points",
+      "answers_QUE": ["Q-Q5"],
+      "supports": ["E-F7"],
+      "link_reasons": {
+        "Q-Q5": "The claim identifies unsupported criticism as a possible consequence of an overly critical stance.",
+        "E-F7": "The negative slant supports the authors' concern about invented criticism but does not measure how often it occurs."
+      }
+    },
+    {
+      "id": "C-C5",
+      "type": "CLM",
+      "source_id": "C5",
+      "statement": "Some LLMs fine-tuned on peer reviews struggle to follow novelty assessment instructions.",
+      "quote": "Finally, we observe that some models fine-tuned on peer review data exhibit severe instruction-following issues, leading to substantial performance decrease and highlighting the need for improved fine-tuning strategies.",
+      "answers_QUE": ["Q-Q4", "Q-Q5"],
+      "supports": ["E-F5"],
+      "link_reasons": {
+        "Q-Q4": "The claim identifies a weakness that limits the performance of some specialized reviewers.",
+        "Q-Q5": "The claim identifies instruction following as a factor in novelty evaluation quality.",
+        "E-F5": "The specialized model results tie some performance losses to failures to follow task instructions."
+      }
+    },
+    {
+      "id": "C-C6",
+      "type": "CLM",
+      "source_id": "C6",
+      "statement": "The contamination checks suggest that novelty scores do not mainly reflect prior exposure to the benchmark.",
+      "quote": "Results show that model performance is largely consistent across model generations and publication years, and remains stable under controlled input perturbations, suggesting that performance is not driven by memorization or temporal leakage.",
+      "answers_QUE": ["Q-Q5"],
+      "supports": ["E-F10", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "Q-Q5": "The claim addresses whether prior exposure explains the measured quality of novelty evaluations.",
+        "E-F10": "A model released before the conference kept pace with newer models, weakening the case for a recency advantage.",
+        "E-F11": "The cross-year comparison checks for a recency effect, though coverage and correctness were lower on the older corpus.",
+        "E-F12": "The sentence completion probe did not show exact recall, but cannot rule out other forms of prior exposure.",
+        "E-F13": "The input edits check dependence on original wording, though deleting text did reduce coverage."
+      }
+    },
+    {
+      "id": "C-C7",
+      "type": "CLM",
+      "source_id": "C7",
+      "statement": "NovBench's automatic metrics usually favor the same model-written novelty evaluations as human experts.",
+      "quote": "This result confirms that our metrics are capable of correctly identifying superior model-generated evaluation, consistent with human preference (Agreement = 78%).",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F8", "E-F9"],
+      "link_reasons": {
+        "Q-Q2": "The claim states how closely metric-based preferences track expert judgments of output quality.",
+        "Q-Q3": "The claim describes how well the framework ranks model-written novelty evaluations against expert preferences.",
+        "E-F8": "The pairwise comparison directly measures how often the framework and experts prefer the same evaluation.",
+        "E-F9": "Agreement among experts indicates how consistent the human reference was for that pairwise comparison."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Using only research report introductions can leave out methods and results needed to judge novelty.",
+      "quote": "While the introduction contains the primary novelty claims, relying solely on this section, rather than the full paper text, may omit detailed content required to fully support the evaluation.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7"],
+      "link_reasons": {
+        "E-F1": "Zero-shot evaluations may miss novelty that is explained only in the methods or results.",
+        "E-F2": "Few-shot examples do not supply the omitted methods and results of the target report.",
+        "E-F3": "Retrieved material does not replace missing methods and results from the target report.",
+        "E-F4": "The model comparison does not show how the same systems would perform with full reports.",
+        "E-F5": "Specialized reviewers were not tested here on the full source text.",
+        "E-F6": "Differences from human judgments may reflect the narrower source text available to the models.",
+        "E-F7": "The tone comparison may not generalize to evaluations based on complete research reports."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.",
+      "quote": "Second, the data used are sourced from COLING and EMNLP proceedings, where the readily available peer review text predominantly corresponds to accepted papers, potentially introducing selection bias.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F11", "E-F19"],
+      "link_reasons": {
+        "E-F1": "Zero-shot performance on mostly accepted reports may not represent performance on rejected submissions.",
+        "E-F2": "Few-shot results may not generalize to submissions that reviewers judged insufficiently novel.",
+        "E-F3": "The retrieval comparison does not show how retrieval performs on a representative mix of submissions.",
+        "E-F4": "Relative model performance may change when rejected submissions are better represented.",
+        "E-F5": "The specialized reviewers were tested on a corpus dominated by accepted reports.",
+        "E-F6": "The observed gap from human reviewers may differ on a corpus that includes more rejected reports.",
+        "E-F11": "Comparing two conference corpora does not remove their shared emphasis on accepted reports.",
+        "E-F19": "The corpus statistics describe the available proceedings rather than all submissions."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.",
+      "quote": "In addition, our benchmark is constructed from a limited set of NLP venues, which may restrict its generalizability to broader research domains, as conferences such as ICLR and NeurIPS adopt different review formats, scoring rubrics, and cover broader interdisciplinary areas.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F14"],
+      "link_reasons": {
+        "E-F1": "Zero-shot results may change in fields that define or judge novelty differently.",
+        "E-F2": "The effect of few-shot examples may not carry over to venues with different review formats.",
+        "E-F3": "Retrieval performance may differ where relevant literature and novelty criteria differ.",
+        "E-F4": "Model rankings on NLP reports need not hold in other research fields.",
+        "E-F5": "Specialized reviewers may perform differently under other venues' review criteria.",
+        "E-F14": "Evidence drawn from these NLP venues has limited reach beyond their review practices and subject matter."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The benchmark tests simple prompts, not advanced prompting or multi-agent review.",
+      "quote": "Third, we employ relatively simple prompt engineering strategies and do not explore more advanced prompting techniques or multi-agent architectures.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5"],
+      "link_reasons": {
+        "E-F1": "A simple zero-shot prompt does not show how the models would perform with more structured instructions.",
+        "E-F2": "The few-shot findings are limited to the example-based setup tested.",
+        "E-F3": "Basic retrieval does not establish what more elaborate retrieval workflows could achieve.",
+        "E-F4": "The model comparison does not extend to advanced prompting or multi-agent setups.",
+        "E-F5": "The specialized model results do not establish how those models would perform in a multi-agent workflow."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The benchmark uses human review comments without accounting for how confident reviewers are in their judgments.",
+      "quote": "Moreover, the credibility of reviewer comments remains an important concern, and we do not incorporate numerical scores (e.g., confidence scores) into the analysis.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F6", "E-F8"],
+      "link_reasons": {
+        "E-F1": "Zero-shot agreement with review comments does not distinguish confident judgments from tentative ones.",
+        "E-F2": "Few-shot scores do not show whether models match more confident reviewers more closely.",
+        "E-F3": "Retrieval scores do not account for uncertainty in the reviewer judgments used as a reference.",
+        "E-F4": "The benchmark comparison does not weight human review comments by reviewer confidence.",
+        "E-F6": "The measured gap from human reviews does not distinguish doubtful comments from confident judgments.",
+        "E-F8": "Expert preference validation does not address uncertainty in the underlying benchmark reviewer comments."
+      }
+    },
+    {
+      "id": "V-V6",
+      "type": "CVT",
+      "source_id": "V6",
+      "limitation": "The analysis pools different kinds of novelty, so it cannot show how well models judge methodological novelty on its own.",
+      "quote": "Fourth, although EMNLP places greater emphasis on methodological novelty, our analysis does not distinguish between different types of novelty.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F14"],
+      "link_reasons": {
+        "E-F1": "Overall zero-shot scores can hide differences in performance across types of novelty.",
+        "E-F2": "Few-shot scores do not show which kinds of novelty benefit from examples.",
+        "E-F3": "The retrieval results do not show whether retrieval helps with some kinds of novelty more than others.",
+        "E-F4": "The overall comparison may hide differences between models on specific kinds of novelty.",
+        "E-F14": "The analysis does not separate methodological novelty from other kinds of novelty."
+      }
+    },
+    {
+      "id": "V-V7",
+      "type": "CVT",
+      "source_id": "V7",
+      "limitation": "Agreement with expert preferences does not establish that the automatic metrics are robust beyond the validation sample.",
+      "quote": "Finally, despite the effectiveness of our proposed metrics, further research is needed to develop more robust evaluation methods.",
+      "applies_to": ["E-F8"],
+      "link_reasons": {
+        "E-F8": "The pairwise validation shows agreement on the tested examples, not that the metrics will hold up in other settings."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C4b",
+      "link": "Q-Q4",
+      "reason": "The risk of invented criticism is an interpretation of tone, not a measured difference from human judgments."
+    }
+  ]
+}

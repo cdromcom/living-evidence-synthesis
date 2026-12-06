@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F12",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": false,
+      "overall": "cannot_verify",
+      "unseen": "Table 9's column headers, the two GPT-5 PaperAudit-Review synthetic-paper rows, and the Baseline-Review and DeepReview scores.",
+      "reason": "The visible scores match the reported values and show lower scores for corrupted papers under Gemini-2.5-Pro PaperAudit-Review, but the cropped table does not show the remaining scores needed to verify the full comparison."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "construct-validity",
+      "rating": "some-concerns",
+      "page": 19,
+      "quote_start": "We have focused on recognizing sentences reporting CONSORT",
+      "quote_end": "which we have not attempted in this study.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "internal-validity",
+      "rating": "some-concerns",
+      "page": 11,
+      "quote_start": "To evaluate in-context learning with GPT-4, we randomly",
+      "quote_end": "using OpenAI API for GPT-4 incurs significant cost.",
+      "locator": "Materials and Methods, Evaluation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "external-validity",
+      "rating": "some-concerns",
+      "page": 19,
+      "quote_start": "A limitation of our study is the limited",
+      "quote_end": "especially for the infrequently reported CONSORT checklist items.",
+      "locator": "Discussion, Limitations",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-rigor",
+      "rating": "some-concerns",
+      "page": 13,
+      "quote_start": "Standard deviation is shown in parentheses. We",
+      "quote_end": "McNemar’s test, is statistically significant (p < .0001).",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "reproducibility",
+      "rating": "low-risk",
+      "page": 20,
+      "quote_start": "CONSORT-TM dataset, the PubMedBERT models, and source",
+      "quote_end": "and source code are available at https://github.com/ScienceNLP-Lab/RCT-Transparency.",
+      "locator": "Data Availability",
+      "confidence": "medium"
+    },
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "Using a corpus annotated at the sentence level",
+      "quote_end": "learning with GPT-4) and compared their performance.",
+      "locator": "Abstract, Materials and Methods",
+      "confidence": "medium"
+    },
+    {
+      "signal": "human-baseline",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "train-dev-test",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the fine-tuned PubMedBERT and BioGPT models,",
+      "quote_end": "in training or test set for each cross-validation run.",
+      "locator": "Materials and Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "ablation-experiments",
+      "rating": "addressed",
+      "page": 13,
+      "quote_start": "Table 2. Overall model performance for CONSORT sentence",
+      "quote_end": "input representations and additional features are shown.",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "confidence-intervals",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "The best performances are marked in bold.",
+      "quote_end": "Standard deviation is shown in parentheses.",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "chance-corrected-metrics",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "multiple-comparisons",
+      "rating": "not-addressed",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "data-leakage",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "To evaluate the fine-tuned PubMedBERT and BioGPT models,",
+      "quote_end": "in training or test set for each cross-validation run.",
+      "locator": "Materials and Methods, Evaluation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "statistical-power",
+      "rating": "justified",
+      "page": 11,
+      "quote_start": "To evaluate in-context learning with GPT-4, we randomly",
+      "quote_end": "using OpenAI API for GPT-4 incurs significant cost.",
+      "locator": "Materials and Methods, Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "effect-size",
+      "rating": "partial",
+      "page": 15,
+      "quote_start": "For the baseline model (sentence text only),",
+      "quote_end": "improves the results most (2 percentage points).",
+      "locator": "Results, Data augmentation",
+      "confidence": "medium"
+    },
+    {
+      "signal": "exact-p-values",
+      "rating": "not-addressed",
+      "page": 13,
+      "quote_start": "* indicates that the performance difference with the",
+      "quote_end": "McNemar’s test, is statistically significant (p < .0001).",
+      "locator": "Results, Table 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "spin",
+      "rating": "addressed",
+      "page": 2,
+      "quote_start": "Most CONSORT checklist items can be recognized reasonably",
+      "quote_end": "PubMedBERT model but there is room for improvement.",
+      "locator": "Abstract, Conclusion",
+      "confidence": "medium"
+    },
+    {
+      "signal": "study-type",
+      "rating": "exploratory",
+      "page": 4,
+      "quote_start": "In this study, we extend our work by",
+      "quote_end": "full CONSORT checklist at fine granularity (37 items).",
+      "locator": "Background and Significance",
+      "confidence": "high"
+    }
+  ]
+}
+```

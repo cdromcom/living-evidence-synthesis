@@ -1,0 +1,242 @@
+{
+  "nodes": [
+    {
+      "id": "E-F14",
+      "type": "EVD",
+      "source_id": "F14",
+      "tier": "secondary",
+      "statement": "Human raters who set the reference labels for primary endpoint achievement in 250 oncology trials from major medical journals initially disagreed but resolved every case by discussion (2.8%; 7 trials).",
+      "quote": "Annotators disagreed on 2.8% of trials (n=7). All disagreements were caused by simple mistakes and could be easily resolved during the discussion.",
+      "page": 9,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "E-F1": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F2": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F3": "The raters resolved initial disagreements before their labels were used to check model predictions.",
+        "E-F4": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F5": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F6": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F7": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F8": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F9": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F10": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F11": "The initial disagreement rate shows how consistently raters assigned the reference labels.",
+        "E-F12": "The raters resolved initial disagreements before their labels were used to check model predictions.",
+        "E-F13": "The raters' consensus established which trials were negative, not whether their conclusions contained spin."
+      }
+    },
+    {
+      "id": "E-F15",
+      "type": "EVD",
+      "source_id": "F15",
+      "tier": "secondary",
+      "statement": "Human raters set the reference labels for primary endpoint achievement in 250 oncology trials from major medical journals and classified more as positive than negative (58.4%, 146 trials vs. 41.6%, 104 trials).",
+      "quote": "Ultimately, 58.4% (n=146) of trials were annotated as positive and 41.6% (n=104) as negative.",
+      "page": 9,
+      "answers_QUE": [],
+      "supports_EVD": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13"],
+      "link_reasons": {
+        "E-F1": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F2": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F3": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F4": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F5": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F6": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F7": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F8": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F9": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F10": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F11": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F12": "The human label counts show how common positive and negative trials were in the benchmark.",
+        "E-F13": "The negative trial count gives the size of the group eligible to be flagged by the discrepancy rule."
+      }
+    },
+    {
+      "id": "Q-Q1",
+      "type": "QUE",
+      "source_id": "Q1",
+      "title": "How accurately can LLMs judge from different parts of an abstract whether a cancer trial met its primary endpoint?",
+      "original_wording": "To determine whether large language models (LLMs) can accurately classify oncology RCTs as positive or negative based on primary endpoint achievement when provided with different sections of the trial report"
+    },
+    {
+      "id": "Q-Q2",
+      "type": "QUE",
+      "source_id": "Q2",
+      "title": "How well can LLMs flag possible spin in cancer trial conclusions?",
+      "original_wording": "thereby assessing their utility in identifying potential spin in conclusions."
+    },
+    {
+      "id": "Q-Q3",
+      "type": "QUE",
+      "source_id": "Q3",
+      "title": "How well can LLMs flag possible spin when a trial conclusion makes a negative result sound positive?",
+      "original_wording": "As multiple studies have identified the conclusion as the most frequent source of spin4,5, we hypothesized that trials which are correctly classified as negative by an LLM when provided with the title and abstract, but incorrectly classified as positive when provided with only the conclusion, would be likely to contain some form of spin."
+    },
+    {
+      "id": "C-C1",
+      "type": "CLM",
+      "source_id": "C1",
+      "statement": "LLMs can accurately judge whether cancer trials meet their primary endpoints from limited abstract text.",
+      "quote": "Our findings demonstrate that modern LLMs, particularly more advanced models, can achieve high classification accuracy even when provided with limited information.",
+      "answers_QUE": ["Q-Q1"],
+      "supports": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12"],
+      "link_reasons": {
+        "Q-Q1": "The claim answers whether limited abstract text can suffice for accurate endpoint judgments.",
+        "E-F1": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F2": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F3": "The conclusion-only result shows how well the model judged trial outcomes with less context.",
+        "E-F4": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F5": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F6": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F7": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F8": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F9": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F10": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F11": "The benchmark checks model judgments of primary endpoint achievement against human labels.",
+        "E-F12": "The classification results show how model judgments of trial outcomes depend on the text provided."
+      }
+    },
+    {
+      "id": "C-C2",
+      "type": "CLM",
+      "source_id": "C2",
+      "statement": "Negative trial conclusions often contain possible spin when LLMs misread them as positive despite the abstract.",
+      "quote": "Our findings also support the hypothesis that trials which are correctly classified as negative by an LLM when provided with the title and abstract, but incorrectly classified as positive when provided with only the conclusion are likely to contain patterns that may be interpreted as spin.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F3", "E-F12", "E-F13"],
+      "link_reasons": {
+        "Q-Q2": "The claim identifies a model error that can point to possible spin in trial conclusions.",
+        "Q-Q3": "The claim explains why a shift from negative to positive may signal spin.",
+        "E-F3": "Conclusion-only errors supply the positive judgments that can trigger a flag.",
+        "E-F12": "The classification comparison identifies negative trials that the model reads as positive from the conclusion alone.",
+        "E-F13": "The review of flagged conclusions shows which discrepancies had wording that could be read as spin."
+      }
+    },
+    {
+      "id": "C-C3",
+      "type": "CLM",
+      "source_id": "C3",
+      "statement": "LLMs can flag possible spin or unclear wording in trial conclusions for human review.",
+      "quote": "However, it demonstrated its potential to inform editors, reviewers, and authors alike of potential spin or unclear writing.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F3", "E-F12", "E-F13"],
+      "link_reasons": {
+        "Q-Q2": "The claim frames spin flags as prompts for human review rather than definitive judgments.",
+        "Q-Q3": "The claim explains how a mismatch can help reviewers decide which conclusions to check.",
+        "E-F3": "Conclusion-only errors show why a flag still needs a human check.",
+        "E-F12": "Differences across inputs provide a way to select conclusions for human review.",
+        "E-F13": "The flagged cases illustrate why a reviewer must distinguish possible spin from other explanations."
+      }
+    },
+    {
+      "id": "C-C4",
+      "type": "CLM",
+      "source_id": "C4",
+      "statement": "LLMs can flag possible spin in cancer trials when judgments from conclusions and full abstracts disagree.",
+      "quote": "In conclusion, LLMs can effectively detect potential spin in oncology RCT reporting by identifying discrepancies between conclusions and full abstracts with high accuracy.",
+      "answers_QUE": ["Q-Q2", "Q-Q3"],
+      "supports": ["E-F3", "E-F12", "E-F13"],
+      "link_reasons": {
+        "Q-Q2": "The claim explains how LLM judgments can flag possible spin in cancer trial reporting.",
+        "Q-Q3": "The claim identifies disagreement between conclusion and abstract judgments as the signal.",
+        "E-F3": "Conclusion-only classification provides one side of the comparison used to flag possible spin.",
+        "E-F12": "The classification results provide the comparison between abstract and conclusion judgments.",
+        "E-F13": "The review of flagged cases shows that some mismatches correspond to questionable reporting."
+      }
+    },
+    {
+      "id": "V-V1",
+      "type": "CVT",
+      "source_id": "V1",
+      "limitation": "Without a definitive standard for spin, deciding whether a flagged conclusion contains spin depends on judgment.",
+      "quote": "While there is no ground truth of what constitutes spin, not mentioning the results for the primary endpoint at all in the conclusion, mentioning an improvement of the primary endpoint that only occurred in a subgroup, or mixed reporting of primary and secondary endpoints without clear distinction would be at least considered questionable by many readers.16",
+      "applies_to": ["E-F13"],
+      "link_reasons": {
+        "E-F13": "The review of flagged conclusions cannot establish spin against a definitive reference standard."
+      }
+    },
+    {
+      "id": "V-V2",
+      "type": "CVT",
+      "source_id": "V2",
+      "limitation": "Even a clear conclusion can trigger a false flag when the model mistakes the better-performing control arm for the intervention.",
+      "quote": "Our findings also highlight that the LLM-based approach is not perfectly specific: Two of the ten studies’ conclusions clearly mentioned which arm had better outcomes. However, the LLM did not know which arm was the intervention and which arm was the control, so it assumed that the superior arm was the intervention arm.",
+      "applies_to": ["E-F3", "E-F13"],
+      "link_reasons": {
+        "E-F3": "A conclusion-only error can come from misidentifying the control arm rather than from misleading wording.",
+        "E-F13": "A flag can reflect confusion about the trial arms even when the conclusion clearly names the better treatment."
+      }
+    },
+    {
+      "id": "V-V3",
+      "type": "CVT",
+      "source_id": "V3",
+      "limitation": "The approach is likely unsuitable for fully automated spin detection because it can flag conclusions that do not mislead.",
+      "quote": "Therefore, our approach is likely not suitable as a fully automated solution.",
+      "applies_to": ["E-F3", "E-F12", "E-F13"],
+      "link_reasons": {
+        "E-F3": "An incorrect conclusion-only judgment does not by itself establish spin.",
+        "E-F12": "A mismatch between model judgments is a reason to review a conclusion, not a definitive finding of spin.",
+        "E-F13": "Flagged cases can include conclusions that were not misleading, limiting fully automated use."
+      }
+    },
+    {
+      "id": "V-V4",
+      "type": "CVT",
+      "source_id": "V4",
+      "limitation": "The benchmark included only two-arm cancer trials with a single primary endpoint.",
+      "quote": "A limitation of this study is that it is limited to RCTs with two arms and one endpoint.",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15"],
+      "link_reasons": {
+        "E-F1": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F2": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F3": "Conclusion-only classification was not tested in trials with more arms or multiple primary endpoints.",
+        "E-F4": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F5": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F6": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F7": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F8": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F9": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F10": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F11": "The classification benchmark does not show how the models handle more arms or multiple primary endpoints.",
+        "E-F12": "The comparison across inputs may not generalize to trials with more arms or multiple primary endpoints.",
+        "E-F13": "The flagged cases do not show how the spin rule works in trials with more arms or multiple primary endpoints.",
+        "E-F14": "Human disagreement was measured only in trials with two arms and a single primary endpoint.",
+        "E-F15": "The label counts describe only the sampled trials with two arms and a single primary endpoint."
+      }
+    },
+    {
+      "id": "V-V5",
+      "type": "CVT",
+      "source_id": "V5",
+      "limitation": "The benchmark excluded trials that used approaches other than standard hypothesis testing, such as Bayesian designs.",
+      "quote": "In addition, this study did not include designs other than standard hypothesis testing, such as Bayesian approaches.18",
+      "applies_to": ["E-F1", "E-F2", "E-F3", "E-F4", "E-F5", "E-F6", "E-F7", "E-F8", "E-F9", "E-F10", "E-F11", "E-F12", "E-F13", "E-F14", "E-F15"],
+      "link_reasons": {
+        "E-F1": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F2": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F3": "Conclusion-only classification was not tested on trials that use Bayesian designs.",
+        "E-F4": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F5": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F6": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F7": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F8": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F9": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F10": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F11": "The classification result does not establish performance on trials that use Bayesian designs.",
+        "E-F12": "The comparison across inputs does not show whether results hold for trials that use Bayesian designs.",
+        "E-F13": "The flagged cases do not show whether the spin rule works in trials that use Bayesian designs.",
+        "E-F14": "The disagreement rate does not describe human judgments of trials that use Bayesian designs.",
+        "E-F15": "The label counts exclude trials that use Bayesian designs."
+      }
+    }
+  ],
+  "dropped_links": [
+    {
+      "node": "C-C4",
+      "link": "Q-Q1",
+      "reason": "The claim concerns using discrepancies to flag spin, not accuracy in judging primary endpoint achievement."
+    }
+  ]
+}

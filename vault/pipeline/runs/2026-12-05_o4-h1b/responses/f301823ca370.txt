@@ -1,0 +1,11 @@
+{
+  "slots": {
+    "P": "unsure",
+    "I": "unsure",
+    "R": "no",
+    "D": "yes",
+    "O": "yes",
+    "T": "unsure"
+  },
+  "reason": "P confirms the source corpus and 119 questions but not the 40-article test split; I confirms SPIRIT-CONSORT-TM snippets and random example selection but not the exact model identifier, hand-crafted CoT prompt, or one-shot setup; R misplaces the zero-shot comparison, which is a model baseline rather than part of the expert reference standard; and T does not establish the experiment dates, exact model identifier, or dataset year."
+}

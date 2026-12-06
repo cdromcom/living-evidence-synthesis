@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F4",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": false,
+      "direction_right": true,
+      "overall": "cannot_verify",
+      "unseen": "The Claude-opus-4.5 and Claude-opus-4.6 accuracy and F1 values, and the seven-model count from Figure 3.",
+      "reason": "All quoted spans and visible values match, and the visible rows support the stated direction, but the two missing Opus rows prevent verification of all Figure 1 values and the full ranking."
+    }
+  ]
+}

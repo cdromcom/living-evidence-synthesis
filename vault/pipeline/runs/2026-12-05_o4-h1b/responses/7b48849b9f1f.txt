@@ -1,0 +1,121 @@
+{
+  "ratings": [
+    {
+      "signal": "baseline-adequacy",
+      "rating": "addressed",
+      "page": 12,
+      "quote_start": "BioGPT fine-tuning yields modest improvement over the baseline",
+      "quote_end": "PubMedBERT models which use richer input representations.",
+      "locator": "Results, High-level comparison of PubMedBERT and GPT-based models",
+      "reason": "The sentence-only PubMedBERT baseline and its input ablations isolate the contribution of the proposed features, while BioGPT and prompted GPT-4 provide alternative model comparisons."
+    },
+    {
+      "signal": "effect-size",
+      "rating": "addressed",
+      "page": 15,
+      "quote_start": "For the baseline model (sentence text only),",
+      "quote_end": "UMLS-EDA improves the results most (2 percentage points).",
+      "locator": "Results, Data augmentation; Table 3",
+      "reason": "The paper reports absolute performance differences as well as the underlying F1 scores for the compared models."
+    },
+    {
+      "signal": "spin",
+      "rating": "partial",
+      "page": 19,
+      "quote_start": "In this study, we extended our earlier work",
+      "quote_end": "all CONSORT checklist items in RCT publications.",
+      "locator": "Conclusions",
+      "reason": "The abstract acknowledges room for improvement, but the conclusion overstates coverage by claiming recognition of all checklist items even though item 2a was excluded."
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 9,
+      "quote_start": "We used the prompts shown in Table 1",
+      "quote_end": "OpenAI GPT-4 API (generation performed on Sept. 11, 2023).",
+      "locator": "Materials and Methods, Prompt-based augmentation using GPT-4",
+      "reason": "The generation date is reported for the synthetic augmentation data, but neither the publication date range nor the collection dates of the 50-article corpus are given."
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "partial",
+      "page": 11,
+      "quote_start": "In addition to sentence-level results, we also report",
+      "quote_end": "at least one sentence relevant to the checklist item.",
+      "locator": "Materials and Methods, Evaluation",
+      "reason": "The paper specifies how sentence labels are aggregated into article-level decisions but does not state the cutoff used to convert PubMedBERT sigmoid scores into sentence labels."
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 16,
+      "quote_start": "While article-level predictions may be less useful than",
+      "quote_end": "pointing out whether or not a publications reports a specific item.",
+      "locator": "Discussion, opening paragraph",
+      "reason": "The paper explains that article-level evaluation measures the ability needed for automated screening: determining whether an item is reported anywhere in the article."
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Using GPT-4 for rephrasing also seem to largely",
+      "quote_end": "EDA and UMLS-EDA methods do not preserve meaning.",
+      "locator": "Results, Data augmentation",
+      "reason": "The authors make qualitative judgments about whether augmented sentences preserve meaning but do not explain who made those judgments or how they were made."
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 29,
+      "quote_start": "The CONSORT checklist items and their descriptions are",
+      "quote_end": "their descriptions are provided below in Table S1.",
+      "locator": "Supplementary Material, CONSORT checklist",
+      "reason": "The checklist defines the labels and the paper identifies the annotation unit, but it does not provide the procedures used to apply those labels to individual sentences."
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 37,
+      "quote_start": "We note that inter-annotator agreement for these labels",
+      "quote_end": "annotators often confused them as well",
+      "locator": "Supplementary Material, Error analysis",
+      "reason": "The paper qualitatively notes lower agreement for some labels but provides neither an annotator count nor numerical agreement estimates."
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "not-reported",
+      "page": 6,
+      "quote_start": "The CONSORT-TM corpus21 consists of 50 RCT publications",
+      "quote_end": "at the sentence level with 37 CONSORT checklist items.",
+      "locator": "Materials and Methods, Dataset",
+      "reason": "The paper describes the annotated corpus but does not report the annotators’ expertise, training, or professional backgrounds."
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "partial",
+      "page": 32,
+      "quote_start": "In one-shot setting, we pick one sentence randomly",
+      "quote_end": "from the samples in CONSORT-TM for each label.",
+      "locator": "Supplementary Material, Prompt for GPT-4 in-context learning",
+      "reason": "The paper identifies the source and selection method for prompt examples but does not establish that those examples were kept separate from the evaluation articles."
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "not-reported",
+      "page": 11,
+      "quote_start": "To evaluate in-context learning with GPT-4, we randomly",
+      "quote_end": "using OpenAI API for GPT-4 incurs significant cost.",
+      "locator": "Materials and Methods, Evaluation",
+      "reason": "Calling the API cost significant does not quantify it, and the experimental settings report training schedules rather than hardware, runtime, or actual compute usage."
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "none",
+      "locator": "Methods and end matter",
+      "reason": "The study evaluates models on published articles, and the paper gives no indication that patients, the public, or prospective end users were involved."
+    }
+  ]
+}

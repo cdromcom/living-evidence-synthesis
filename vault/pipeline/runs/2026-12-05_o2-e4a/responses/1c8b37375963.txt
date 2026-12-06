@@ -1,0 +1,270 @@
+{"paper": {"title": "Zero-shot Scientific Claim Verification Using LLMs and Citation Text", "authors": "Carlos Alvarez, Maxwell Bennett, Lucy Lu Wang", "year": "2024", "venue": "Proceedings of the Fourth Workshop on Scholarly Document Processing (SDP 2024)", "doi": "Not reported", "version": "published", "task_type": "Claim verification and conclusion judging"},
+ "questions": [
+  {"id": "Q1", "original_wording": "In this work, we investigate whether zero-shot scientific claim verification could be enabled using large language models (LLMs) and distant supervision examples taken directly from citation texts.", "kind": "aim", "section": "Abstract", "pdf_page": 1, "reframed": "How accurately can LLMs verify scientific claims in a zero-shot or in-context learning setting using citation texts as distant supervision?"},
+  {"id": "Q2", "original_wording": "(i) whether expert-written claims are needed at all", "kind": "question", "section": "Introduction", "pdf_page": 1, "reframed": "Are manually curated expert-written claims necessary for scientific claim verification with LLMs?"},
+  {"id": "Q3", "original_wording": "(ii) whether large language models (LLMs) can verify scientific claims in zero- or few-shot settings with no need for supervision labels or model finetuning.", "kind": "question", "section": "Introduction", "pdf_page": 1, "reframed": "How accurately can LLMs verify scientific claims in zero-shot or few-shot settings without supervision labels or model finetuning?"},
+  {"id": "Q4", "original_wording": "Towards (i), we investigate whether citation sentences (“citances”) and citing relationships from the scientific literature could be used directly as noisy labeled data, without converting citances to claims.", "kind": "aim", "section": "Introduction", "pdf_page": 1, "reframed": "Can citation sentences and citing relationships from scientific papers be used directly as noisy labeled examples for scientific claim verification without converting them into atomic claims?"}
+ ],
+ "findings": [
+  {"id": "F1", "tier": "primary", "tier_reason": "Directly measures zero-shot GPT-4 accuracy on scientific claim verification using citation-abstract pairs.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, zero-shot GPT-4 achieved 80.1 Micro-F1 and 79.1 Macro-F1, the highest performance among all tested models on SCitance.", "P": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact (35 Support, 39 Refute, 17 NEI)", "I": "GPT-4 (gpt-4-0613) via OpenAI API, temperature 0.2, zero-shot prompt predicting veracity token and rationale", "R": "SCitance gold labels (SciFact annotator Support/NEI labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Abstract-provided setting (gold abstract supplied without retrieval); includes NEI class",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "80.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-4", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "79.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "SCitance test set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"},
+    {"label": "Zero-shot GPT-4 Micro-F1 on SCitance (with NEI)", "value": "80.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-4", "column": "Micro-F1"},
+    {"label": "Zero-shot GPT-4 Macro-F1 on SCitance (with NEI)", "value": "79.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "Yes Citance-abstract pairs Zero-shot GPT-4 80.1 79.1", "pdf_page": 3},
+    {"text": "Surprisingly, zero-shot prompting with GPT-4 yields the best results on SCitance (80.1 micro-F1), markedly higher than MultiVerS trained on claim-abstract pairs and several points better than the few-shot setting with in-context examples (75.4 micro-F1).", "pdf_page": 4}
+   ], "multi_page": true, "confidence": "high", "notes": "All SCitance comparators in Table 2 (with NEI) are Few-shot GPT-4 (75.4/73.3), MultiVerS (73.8/73.6), Zero-shot GPT-3.5 (44.2/34.5), and Few-shot GPT-3.5 (43.7/36.5)."},
+  {"id": "F2", "tier": "primary", "tier_reason": "Directly measures few-shot GPT-4 accuracy on SCitance using citance-abstract ICL examples.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, few-shot GPT-4 prompted with SCitance in-context examples achieved 75.4 Micro-F1 and 73.3 Macro-F1.", "P": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact (35 Support, 39 Refute, 17 NEI)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, few-shot ICL with 1 random example per label from SCitance train split", "R": "SCitance gold labels (SciFact annotator Support/NEI labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Abstract-provided setting (gold abstract supplied without retrieval); includes NEI class",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "75.4", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-4", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "73.3", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "SCitance test set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"},
+    {"label": "Few-shot GPT-4 Micro-F1 on SCitance (with NEI)", "value": "75.4", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-4", "column": "Micro-F1"},
+    {"label": "Few-shot GPT-4 Macro-F1 on SCitance (with NEI)", "value": "73.3", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "Yes Citance-abstract pairs Few-shot GPT-4 75.4 73.3", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": "Underperformed zero-shot GPT-4 on SCitance (80.1 Micro-F1 / 79.1 Macro-F1)."},
+  {"id": "F3", "tier": "primary", "tier_reason": "Directly measures zero-shot GPT-3.5 accuracy on scientific claim verification using citation-abstract pairs.", "answers_QUE": ["Q1", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, zero-shot GPT-3.5 achieved 44.2 Micro-F1 and 34.5 Macro-F1.", "P": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact (35 Support, 39 Refute, 17 NEI)", "I": "GPT-3.5 (gpt-3.5-turbo-0125) via OpenAI API, temperature 0.2, zero-shot prompt predicting veracity token and rationale", "R": "SCitance gold labels (SciFact annotator Support/NEI labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-3.5-turbo-0125 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Abstract-provided setting (gold abstract supplied without retrieval); includes NEI class",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "44.2", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-3.5", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "34.5", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-3.5", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "SCitance test set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"},
+    {"label": "Zero-shot GPT-3.5 Micro-F1 on SCitance (with NEI)", "value": "44.2", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-3.5", "column": "Micro-F1"},
+    {"label": "Zero-shot GPT-3.5 Macro-F1 on SCitance (with NEI)", "value": "34.5", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Zero-shot GPT-3.5", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "Yes Citance-abstract pairs Zero-shot GPT-3.5 44.2 34.5", "pdf_page": 3},
+    {"text": "By contrast, we observe significantly worse performance from zero- and few-shot GPT-3.5, with micro-F1 scores of 44.2. and 43.7.", "pdf_page": 4}
+   ], "multi_page": true, "confidence": "high", "notes": "The model string gpt-3.5-turbo-0125 reflects a January 2024 snapshot although the paper cites OpenAI (2023)."},
+  {"id": "F4", "tier": "primary", "tier_reason": "Directly measures few-shot GPT-3.5 accuracy on SCitance using citance-abstract ICL examples.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, few-shot GPT-3.5 prompted with SCitance in-context examples achieved 43.7 Micro-F1 and 36.5 Macro-F1.", "P": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact (35 Support, 39 Refute, 17 NEI)", "I": "GPT-3.5 (gpt-3.5-turbo-0125), temperature 0.2, few-shot ICL with 1 random example per label from SCitance train split", "R": "SCitance gold labels (SciFact annotator Support/NEI labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-3.5-turbo-0125 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Abstract-provided setting (gold abstract supplied without retrieval); includes NEI class",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "43.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-3.5", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "36.5", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-3.5", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "SCitance test set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"},
+    {"label": "Few-shot GPT-3.5 Micro-F1 on SCitance (with NEI)", "value": "43.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-3.5", "column": "Micro-F1"},
+    {"label": "Few-shot GPT-3.5 Macro-F1 on SCitance (with NEI)", "value": "36.5", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | Few-shot GPT-3.5", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "Yes Citance-abstract pairs Few-shot GPT-3.5 43.7 36.5", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": ""},
+  {"id": "F5", "tier": "secondary", "tier_reason": "Provides the supervised finetuned baseline comparator on SCitance to interpret LLM prompting results.", "answers_QUE": [], "supports": ["F1", "F2", "F3", "F4"], "section": "Results", "statement": "On the SCitance test set of 91 citance-abstract pairs including NEI labels, the supervised baseline MultiVerS (trained on claim-abstract pairs) achieved 73.8 Micro-F1 and 73.6 Macro-F1.", "P": "SCitance test set of 91 biomedical citance-abstract pairs derived from SciFact (35 Support, 39 Refute, 17 NEI)", "I": "MultiVerS (Longformer-based supervised model trained on FEVER and weak supervision, fine-tuned on SciFact claim-abstract pairs)", "R": "SCitance gold labels (SciFact annotator Support/NEI labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Three-way abstract-level citance veracity classification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; MultiVerS (Wadden et al., 2022), SciFact (2020), published August 2024", "context": "Abstract-provided setting; domain shift for MultiVerS because it was trained on claim-abstract pairs rather than citances",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "73.8", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | MultiVerS*", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "73.6", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | MultiVerS*", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "SCitance test set size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"},
+    {"label": "MultiVerS Micro-F1 on SCitance (with NEI)", "value": "73.8", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | MultiVerS*", "column": "Micro-F1"},
+    {"label": "MultiVerS Macro-F1 on SCitance (with NEI)", "value": "73.6", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "Yes | Citance-abstract pairs | MultiVerS*", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "Yes Citance-abstract pairs MultiVerS∗ 73.8 73.6", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": "Authors note on page 4 that evaluating MultiVerS on citances represents a domain shift."},
+  {"id": "F6", "tier": "primary", "tier_reason": "Directly answers whether GPT-4 prompted with citance-abstract ICL examples can verify scientific claims on SciFact comparably to supervised models.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-4 prompted with SCitance citance ICL examples achieved an F1 score of 71.7.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, few-shot ICL with SCitance citance examples and top-3 Sentence-BERT retrieved abstracts", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Retrieval setting using Sentence-BERT S-PubMedBert-MS-MARCO-SCIFACT; ICL examples drawn from SCitance train split",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "71.7", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-4 | Few-shot (ICL w/ citances)", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "Top retrieved evidence documents per claim", "value": "3", "unit": "documents", "pdf_page": 4, "table_or_figure": "Prose (Section 4 Retrieval setting)", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Few-shot GPT-4 (ICL w/ citances) F1 on SciFact", "value": "71.7", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-4 | Few-shot (ICL w/ citances)", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "Few-shot (ICL w/ citances) 71.7", "pdf_page": 4},
+    {"text": "We retrieve the top 3 documents per claim and use these as evidence abstracts in prompting.", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": "Within 0.8 F1 points of supervised MultiVerS (72.5) and 0.5 F1 points of few-shot GPT-4 with SciFact claims (72.2); Table 3 does not specify whether F1 is micro or macro."},
+  {"id": "F7", "tier": "primary", "tier_reason": "Directly measures few-shot GPT-4 accuracy on SciFact when using expert-written claim ICL examples, enabling comparison with citance ICL.", "answers_QUE": ["Q2", "Q3"], "supports": [], "section": "Results", "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-4 prompted with SciFact claim ICL examples achieved an F1 score of 72.2.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, few-shot ICL with SciFact claim examples and top-3 Sentence-BERT retrieved abstracts", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Retrieval setting using Sentence-BERT S-PubMedBert-MS-MARCO-SCIFACT; ICL examples drawn from SciFact train split",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "72.2", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-4 | Few-shot (ICL w/ claims)", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "Top retrieved evidence documents per claim", "value": "3", "unit": "documents", "pdf_page": 4, "table_or_figure": "Prose (Section 4 Retrieval setting)", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Few-shot GPT-4 (ICL w/ claims) F1 on SciFact", "value": "72.2", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-4 | Few-shot (ICL w/ claims)", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "Few-shot (ICL w/ claims) 72.2", "pdf_page": 4},
+    {"text": "Using SciFact’s own training data as in-context learning examples provided a marginal boost to performance over using citances.", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": "Highest LLM score on SciFact in Table 3, 0.3 points below supervised MultiVerS (72.5) and 0.5 points above citance ICL (71.7)."},
+  {"id": "F8", "tier": "primary", "tier_reason": "Directly measures zero-shot GPT-4 accuracy on SciFact without any supervision labels or ICL examples.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results", "statement": "On the SciFact test set using top-3 dense document retrieval, zero-shot GPT-4 achieved an F1 score of 68.6.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, zero-shot prompt with top-3 Sentence-BERT retrieved abstracts", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Retrieval setting using Sentence-BERT S-PubMedBert-MS-MARCO-SCIFACT; zero-shot prompt",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "68.6", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-4 | Zero-shot", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "Top retrieved evidence documents per claim", "value": "3", "unit": "documents", "pdf_page": 4, "table_or_figure": "Prose (Section 4 Retrieval setting)", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Zero-shot GPT-4 F1 on SciFact", "value": "68.6", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-4 | Zero-shot", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "Zero-shot 68.6", "pdf_page": 4},
+    {"text": "In contrast to performance on SCitance, zero-shot prompting with GPT-4 performed less well—by a difference of 3 points.", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": "Prose rounds the gap between zero-shot GPT-4 (68.6) and few-shot GPT-4 with citances (71.7, diff 3.1) or claims (72.2, diff 3.6) to 3 points."},
+  {"id": "F9", "tier": "primary", "tier_reason": "Directly measures few-shot GPT-3.5 accuracy on SciFact using SCitance citance ICL examples.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": [], "section": "Results", "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-3.5 prompted with SCitance citance ICL examples achieved an F1 score of 39.0.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "GPT-3.5 (gpt-3.5-turbo-0125), temperature 0.2, few-shot ICL with SCitance citance examples and top-3 Sentence-BERT retrieved abstracts", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-3.5-turbo-0125 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Retrieval setting using Sentence-BERT S-PubMedBert-MS-MARCO-SCIFACT; ICL examples drawn from SCitance train split",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "39.0", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-3.5 | Few-shot (ICL w/ citances)", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "Top retrieved evidence documents per claim", "value": "3", "unit": "documents", "pdf_page": 4, "table_or_figure": "Prose (Section 4 Retrieval setting)", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Few-shot GPT-3.5 (ICL w/ citances) F1 on SciFact", "value": "39.0", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-3.5 | Few-shot (ICL w/ citances)", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "Few-shot (ICL w/ citances) 39.0", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F10", "tier": "primary", "tier_reason": "Directly measures few-shot GPT-3.5 accuracy on SciFact using expert-written claim ICL examples.", "answers_QUE": ["Q2", "Q3"], "supports": [], "section": "Results", "statement": "On the SciFact test set using top-3 dense document retrieval, few-shot GPT-3.5 prompted with SciFact claim ICL examples achieved an F1 score of 39.9.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "GPT-3.5 (gpt-3.5-turbo-0125), temperature 0.2, few-shot ICL with SciFact claim examples and top-3 Sentence-BERT retrieved abstracts", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-3.5-turbo-0125 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Retrieval setting using Sentence-BERT S-PubMedBert-MS-MARCO-SCIFACT; ICL examples drawn from SciFact train split",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "39.9", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-3.5 | Few-shot (ICL w/ claims)", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "Top retrieved evidence documents per claim", "value": "3", "unit": "documents", "pdf_page": 4, "table_or_figure": "Prose (Section 4 Retrieval setting)", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Few-shot GPT-3.5 (ICL w/ claims) F1 on SciFact", "value": "39.9", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-3.5 | Few-shot (ICL w/ claims)", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "Few-shot (ICL w/ claims) 39.9", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F11", "tier": "primary", "tier_reason": "Directly measures zero-shot GPT-3.5 accuracy on SciFact without supervision labels or ICL examples.", "answers_QUE": ["Q1", "Q3"], "supports": [], "section": "Results", "statement": "On the SciFact test set using top-3 dense document retrieval, zero-shot GPT-3.5 achieved an F1 score of 35.0.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "GPT-3.5 (gpt-3.5-turbo-0125), temperature 0.2, zero-shot prompt with top-3 Sentence-BERT retrieved abstracts", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; gpt-3.5-turbo-0125 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Retrieval setting using Sentence-BERT S-PubMedBert-MS-MARCO-SCIFACT; zero-shot prompt",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "35.0", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-3.5 | Zero-shot", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "Top retrieved evidence documents per claim", "value": "3", "unit": "documents", "pdf_page": 4, "table_or_figure": "Prose (Section 4 Retrieval setting)", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Zero-shot GPT-3.5 F1 on SciFact", "value": "35.0", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "GPT-3.5 | Zero-shot", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "Zero-shot 35.0", "pdf_page": 4},
+    {"text": "GPT-3.5, however, performs far worse in both zero- and few-shot settings, similar to its performance on SCitance.", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F12", "tier": "secondary", "tier_reason": "Provides the supervised finetuned comparator on SciFact to benchmark zero- and few-shot LLM performance.", "answers_QUE": [], "supports": ["F6", "F7", "F8", "F9", "F10", "F11"], "section": "Results", "statement": "On the SciFact test set, the supervised baseline MultiVerS fine-tuned on SciFact claims achieved an F1 score of 72.5, the highest score in Table 3.", "P": "SciFact test set of biomedical scientific claims evaluated via public leaderboard (test set size not reported)", "I": "MultiVerS (Longformer-based supervised model trained on FEVER and weak supervision, fine-tuned on SciFact claims)", "R": "SciFact public leaderboard gold claim-evidence veracity labels", "D": "Three-way abstract-level scientific claim verification (SUPPORTS, CONTRADICTS, NOT_ENOUGH_INFO)", "T": "Experiment dates not reported; MultiVerS (Wadden et al., 2022), SciFact (2020), published August 2024", "context": "Supervised baseline trained on manually curated claim-evidence pairs",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "F1", "value": "72.5", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "MultiVerS | Trained on claims", "column": "F1"}
+   ],
+   "numbers": [
+    {"label": "MultiVerS F1 on SciFact", "value": "72.5", "unit": "points (0-100)", "pdf_page": 4, "table_or_figure": "Table 3", "row": "MultiVerS | Trained on claims", "column": "F1"}
+   ],
+   "spans": [
+    {"text": "MultiVerS Trained on claims 72.5", "pdf_page": 4}
+   ], "multi_page": false, "confidence": "high", "notes": ""},
+  {"id": "F13", "tier": "secondary", "tier_reason": "Establishes the citance-abstract binary baseline for the ablation testing negation bias in SCitance.", "answers_QUE": [], "supports": ["F1", "F6"], "section": "Results", "statement": "On the SCitance test set excluding NEI instances (citance-abstract pairs), zero-shot GPT-4 achieved 88.1 Micro-F1 and 88.1 Macro-F1.", "P": "SCitance test set Support and Refute citance-abstract pairs derived from SciFact (35 Support, 39 Refute; NEI excluded)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, zero-shot binary prompt (SUPPORTS or CONTRADICTS)", "R": "SCitance gold labels (SciFact Support labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Binary abstract-level citance veracity classification (SUPPORTS vs CONTRADICTS)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Ablation baseline with gold abstracts provided and NEI class excluded",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "88.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Zero-shot GPT-4", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "88.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Zero-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "Zero-shot GPT-4 Micro-F1 on SCitance (no NEI, with abstract)", "value": "88.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Zero-shot GPT-4", "column": "Micro-F1"},
+    {"label": "Zero-shot GPT-4 Macro-F1 on SCitance (no NEI, with abstract)", "value": "88.1", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Zero-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "No Citance-abstract pairs Zero-shot GPT-4 88.1 88.1", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": ""},
+  {"id": "F14", "tier": "secondary", "tier_reason": "Establishes the few-shot citance-abstract binary baseline for the ablation testing negation bias in SCitance.", "answers_QUE": [], "supports": ["F2", "F6"], "section": "Results", "statement": "On the SCitance test set excluding NEI instances (citance-abstract pairs), few-shot GPT-4 achieved 86.8 Micro-F1 and 86.7 Macro-F1.", "P": "SCitance test set Support and Refute citance-abstract pairs derived from SciFact (35 Support, 39 Refute; NEI excluded)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, few-shot binary ICL prompt (SUPPORTS or CONTRADICTS)", "R": "SCitance gold labels (SciFact Support labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Binary abstract-level citance veracity classification (SUPPORTS vs CONTRADICTS)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Ablation baseline with gold abstracts provided and NEI class excluded",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "86.8", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Few-shot GPT-4", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "86.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Few-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "Few-shot GPT-4 Micro-F1 on SCitance (no NEI, with abstract)", "value": "86.8", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Few-shot GPT-4", "column": "Micro-F1"},
+    {"label": "Few-shot GPT-4 Macro-F1 on SCitance (no NEI, with abstract)", "value": "86.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-abstract pairs | Few-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "No Citance-abstract pairs Few-shot GPT-4 86.8 86.7", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": ""},
+  {"id": "F15", "tier": "secondary", "tier_reason": "Ablation without evidence abstracts assessing whether zero-shot GPT-4 exploits artifacts from automatic negation generation.", "answers_QUE": [], "supports": ["F1", "F6", "F13"], "section": "Results", "statement": "In the citance-only ablation without evidence abstracts (excluding NEI), zero-shot GPT-4 dropped to 69.7 Micro-F1 and 68.4 Macro-F1, indicating that negation generation did not introduce strong exploitable shortcuts.", "P": "SCitance test set Support and Refute citances only (35 Support, 39 Refute; no evidence abstracts, NEI excluded)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, zero-shot citance-only prompt estimating whether literature SUPPORTS or CONTRADICTS", "R": "SCitance gold labels (SciFact Support labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Binary citance veracity classification without evidence abstracts (bias ablation)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Citance-only ablation with no evidence abstracts provided; NEI excluded",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "69.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Zero-shot GPT-4", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "68.4", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Zero-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "Zero-shot GPT-4 Micro-F1 on SCitance (no NEI, citance-only)", "value": "69.7", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Zero-shot GPT-4", "column": "Micro-F1"},
+    {"label": "Zero-shot GPT-4 Macro-F1 on SCitance (no NEI, citance-only)", "value": "68.4", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Zero-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "No Citance-only Zero-shot GPT-4 69.7 68.4", "pdf_page": 3},
+    {"text": "Low F1-scores associated with citance-only settings indicate that negation generation did not introduce significant biases into the data that can be exploited by LLMs for claim verification.", "pdf_page": 4}
+   ], "multi_page": true, "confidence": "high", "notes": ""},
+  {"id": "F16", "tier": "secondary", "tier_reason": "Ablation without evidence abstracts assessing whether few-shot GPT-4 exploits artifacts from automatic negation generation.", "answers_QUE": [], "supports": ["F2", "F6", "F14"], "section": "Results", "statement": "In the citance-only ablation without evidence abstracts (excluding NEI), few-shot GPT-4 dropped to 71.6 Micro-F1 and 70.9 Macro-F1.", "P": "SCitance test set Support and Refute citances only (35 Support, 39 Refute; no evidence abstracts, NEI excluded)", "I": "GPT-4 (gpt-4-0613), temperature 0.2, few-shot citance-only prompt estimating whether literature SUPPORTS or CONTRADICTS", "R": "SCitance gold labels (SciFact Support labels and GPT-3.5-generated Refute negations verified by GPT-4)", "D": "Binary citance veracity classification without evidence abstracts (bias ablation)", "T": "Experiment dates not reported; gpt-4-0613 (OpenAI, 2023), SciFact (2020), published August 2024", "context": "Citance-only ablation with no evidence abstracts provided; NEI excluded",
+   "metrics": [
+    {"outcome": "accuracy", "measure": "Micro-F1", "value": "71.6", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Few-shot GPT-4", "column": "Micro-F1"},
+    {"outcome": "accuracy", "measure": "Macro-F1", "value": "70.9", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Few-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "numbers": [
+    {"label": "Few-shot GPT-4 Micro-F1 on SCitance (no NEI, citance-only)", "value": "71.6", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Few-shot GPT-4", "column": "Micro-F1"},
+    {"label": "Few-shot GPT-4 Macro-F1 on SCitance (no NEI, citance-only)", "value": "70.9", "unit": "points (0-100)", "pdf_page": 3, "table_or_figure": "Table 2", "row": "No | Citance-only | Few-shot GPT-4", "column": "Macro-F1"}
+   ],
+   "spans": [
+    {"text": "No Citance-only Few-shot GPT-4 71.6 70.9", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": ""},
+  {"id": "F17", "tier": "secondary", "tier_reason": "Tests for lexical distribution bias in automatically generated negations used to construct SCitance.", "answers_QUE": [], "supports": ["F1", "F2", "F6", "F15", "F16"], "section": "Appendix C", "statement": "An independent two-tailed t-test comparing GPT-2 perplexity score distributions between original citances and GPT-3.5-generated negations found no statistically significant difference (t = 0.727, p = 0.468).", "P": "Original citances and automatically generated negations in SCitance (exact split or count used not explicitly stated)", "I": "GPT-3.5 (text-davinci-003) automatic citance negation evaluated via GPT-2 (Radford et al., 2019) perplexity scores", "R": "Original unmodified SCitance citances", "D": "Lexical distribution difference / lexical bias between original citances and generated negations", "T": "Experiment dates not reported; text-davinci-003 (deprecated), GPT-2 (2019), published August 2024", "context": "Independent two-tailed t-test on GPT-2 perplexity distributions (Figure 1)",
+   "metrics": [],
+   "numbers": [
+    {"label": "Independent two-tailed t-statistic for perplexity difference", "value": "0.727", "unit": "t-statistic", "pdf_page": 6, "table_or_figure": "Figure 1 / Appendix C prose", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "p-value for perplexity difference", "value": "0.468", "unit": "p-value", "pdf_page": 6, "table_or_figure": "Figure 1 / Appendix C prose", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "spans": [
+    {"text": "We conduct an independent two-tailed T-test and find that any difference between the two perplexity distributions (Figure 1) is not statistically significant (t = 0.727; p = 0.468).", "pdf_page": 6}
+   ], "multi_page": false, "confidence": "high", "notes": "Assesses lexical bias in generated negations rather than verification accuracy, consistency, time, or cost."},
+  {"id": "F18", "tier": "secondary", "tier_reason": "Qualitative prompt and model comparison explaining the choice of GPT-3.5 and prompt wording for generating SCitance negations.", "answers_QUE": [], "supports": ["F1", "F2", "F6"], "section": "Dataset", "statement": "In a qualitative evaluation of 6 prompt variants on 20 SCitance citances, GPT-4 tended to negate passively by inserting words like 'not' whereas GPT-3.5 flipped word meanings, and the minimal-edit negation prompt yielded the best results.", "P": "20 biomedical citances sampled from SCitance", "I": "GPT-3.5 (text-davinci-003) and GPT-4 prompted with 6 negation prompt variants (Table 5)", "R": "Qualitative human evaluation on 3 criteria (clause preservation, active negation, main-claim-only negation)", "D": "Quality of automatically generated active citance negations", "T": "Experiment dates not reported; text-davinci-003 (deprecated), GPT-4 (2023), published August 2024", "context": "Prompt engineering and model selection for negation generation",
+   "metrics": [],
+   "numbers": [
+    {"label": "Number of negation prompt variants tested", "value": "6", "unit": "prompts", "pdf_page": 6, "table_or_figure": "Appendix B prose / Table 5", "row": "Not applicable", "column": "Not applicable"},
+    {"label": "Sample size of citances evaluated", "value": "20", "unit": "citances", "pdf_page": 2, "table_or_figure": "Prose (Section 3 Generating citance negations)", "row": "Not applicable", "column": "Not applicable"}
+   ],
+   "spans": [
+    {"text": "We test six prompts on twenty citances using both GPT-3.5 and GPT-4, and compare the resulting negations to determine the optimal setting for negation generation.", "pdf_page": 6},
+    {"text": "Upon comparing model outputs, we find that GPT-4 tends to negate by inserting negation words like “not” rather than flipping the meaning of words in the sentence.", "pdf_page": 3}
+   ], "multi_page": true, "confidence": "high", "notes": "No quantitative scores reported for this qualitative evaluation; the winning prompt was 'Please negate this sentence by changing as few words as possible in the original sentence'."},
+  {"id": "F19", "tier": "tertiary", "tier_reason": "Descriptive statistics of the constructed SCitance dataset and its train/dev/test splits.", "answers_QUE": [], "supports": [], "section": "Dataset", "statement": "The constructed SCitance dataset contains 656 total citance-abstract instances (251 Support, 225 Refute, and 180 NEI), split into 467 train, 98 dev, and 91 test instances.", "P": "Biomedical citance-abstract pairs derived from SciFact train and dev splits plus GPT-3.5-generated negations", "I": "Dataset construction pipeline using SciFact citance mappings, GPT-3.5 (text-davinci-003) negation, token-length filter, and GPT-4 negation verification", "R": "Not reported", "D": "Distribution of veracity labels (Support, Refute, NEI) across SCitance folds", "T": "SciFact (Wadden et al., 2020); text-davinci-003 (deprecated); published August 2024", "context": "Corpus descriptive statistics",
+   "metrics": [],
+   "numbers": [
+    {"label": "SCitance total instances", "value": "656", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "All"},
+    {"label": "SCitance Support instances", "value": "251", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "Support"},
+    {"label": "SCitance Refute instances", "value": "225", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "Refute"},
+    {"label": "SCitance NEI instances", "value": "180", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "All", "column": "NEI"},
+    {"label": "SCitance Train split size", "value": "467", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Train", "column": "All"},
+    {"label": "SCitance Dev split size", "value": "98", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Dev", "column": "All"},
+    {"label": "SCitance Test split size", "value": "91", "unit": "instances", "pdf_page": 2, "table_or_figure": "Table 1", "row": "Test", "column": "All"}
+   ],
+   "spans": [
+    {"text": "All 251 225 180 656", "pdf_page": 2},
+    {"text": "Train 178 155 134 467", "pdf_page": 2},
+    {"text": "Dev 38 31 29 98", "pdf_page": 2},
+    {"text": "Test 35 39 17 91", "pdf_page": 2}
+   ], "multi_page": false, "confidence": "high", "notes": "Numbers are smaller than SciFact (1,400 claims) because multiple SciFact claims from the same citance and evidence document map to a single SCitance instance."}
+ ],
+ "caveats": [
+  {"id": "V1", "section": "Limitations", "text": "Model performance is highly sensitive to prompt engineering, with minor wording changes causing significant performance shifts.", "applies_to": ["F1", "F2", "F3", "F4", "F6", "F7", "F8", "F9", "F10", "F11"], "span": {"text": "Prompt engineering was crucial for performance, yet minor changes in prompt instruction can lead to signficant changes in performance.", "pdf_page": 5}},
+  {"id": "V2", "section": "Limitations", "text": "Even with the best prompts, LLMs still fail in some cases to handle the complex syntactic structure of naturally occurring citation sentences.", "applies_to": ["F1", "F2", "F3", "F4"], "span": {"text": "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances.", "pdf_page": 5}},
+  {"id": "V3", "section": "Discussion & Conclusion", "text": "Automatically negating or generating variants of complex scientific sentences while preserving internal logical relationships remains challenging.", "applies_to": ["F18", "F19"], "span": {"text": "Negating or generating variants of complex sentences while preserving logical internal relationships remains a challenge.", "pdf_page": 4}},
+  {"id": "V4", "section": "Limitations", "text": "The study does not evaluate explainability or rationales for claim verification decisions.", "applies_to": ["F1", "F2", "F3", "F4", "F6", "F7", "F8", "F9", "F10", "F11"], "span": {"text": "Our study also does not address the important explainability aspect of claim verification.", "pdf_page": 5}},
+  {"id": "V5", "section": "Limitations", "text": "Results are limited to a single biomedical dataset (SciFact), and SCitance still relies on SciFact's manually validated claim-evidence relationships rather than being constructed fully automatically from scratch.", "applies_to": ["F1", "F2", "F6", "F7", "F19"], "span": {"text": "Finally, the demonstrated effectiveness of LLMs is limited to one dataset in a single scientific subdomain, and the dataset used was not entirely free from manual curation since it is based on SciFact.", "pdf_page": 5}},
+  {"id": "V6", "section": "Dataset", "text": "The OpenAI model used to generate negations for SCitance (text-davinci-003) has since been deprecated, affecting reproducibility.", "applies_to": ["F17", "F18", "F19"], "span": {"text": "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.", "pdf_page": 2}},
+  {"id": "V7", "section": "Results", "text": "Evaluating MultiVerS on SCitance represents a domain shift because MultiVerS was trained on atomic claim-abstract pairs rather than citances.", "applies_to": ["F5"], "span": {"text": "For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well when given citances.", "pdf_page": 4}}
+ ],
+ "claims": [
+  {"id": "C1", "section": "Discussion & Conclusion", "text": "Prompting GPT-4 with in-context learning examples from SCitance achieves performance within 1 F1 point of supervised finetuned models trained on manually curated claim-evidence pairs.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": ["F6", "F12"], "span": {"text": "GPT-4, when prompted with ICL examples from SCitance, performs within 1-pt F1 of finetuned models that rely on manually curated claim-evidence pairs.", "pdf_page": 4}},
+  {"id": "C2", "section": "Discussion & Conclusion", "text": "Using citation sentences directly as noisy labeled data with LLM-generated negations is a viable alternative to manual data curation that could ease transfer to new scientific domains.", "answers_QUE": ["Q1", "Q2", "Q4"], "supports": ["F1", "F6", "F7", "F12", "F15", "F16", "F17"], "span": {"text": "Thus, using citation sentences directly as noisy labeled data and prompting LLMs to produce small numbers of negations and counter-examples can serve as a potential alternative to manual data curation.", "pdf_page": 4}},
+  {"id": "C3", "section": "Results", "text": "GPT-4 can reason about citation-evidence relationships out-of-the-box without rewriting citances into atomic claims.", "answers_QUE": ["Q1", "Q2", "Q3", "Q4"], "supports": ["F1", "F2", "F5"], "span": {"text": "This indicates that GPT-4 is able to reason about citation-evidence relationships out-of-the-box and without modifying citances into atomic claims.", "pdf_page": 4}},
+  {"id": "C4", "section": "Results", "text": "Citance-abstract pairs provide comparable in-context supervision to claim-abstract pairs for GPT-4, suggesting claim rewriting may be unnecessary when generalizing to other domains.", "answers_QUE": ["Q2", "Q4"], "supports": ["F6", "F7", "F12"], "span": {"text": "Nonetheless, these results suggest that citance-abstract relationships may provide comparable in-context supervision to claim-abstract relationships (as shown in GPT-4 results), and claim rewriting may be unnecessary when generalizing these methods to other domains.", "pdf_page": 4}},
+  {"id": "C5", "section": "Results", "text": "Automatic negation generation did not introduce significant exploitable biases into SCitance for LLM-based claim verification.", "answers_QUE": ["Q1", "Q4"], "supports": ["F13", "F14", "F15", "F16", "F17"], "span": {"text": "Low F1-scores associated with citance-only settings indicate that negation generation did not introduce significant biases into the data that can be exploited by LLMs for claim verification.", "pdf_page": 4}}
+ ],
+ "not_reported": [
+  "DOI of the paper",
+  "Dates when API experiments and data collection were conducted",
+  "Inference time, latency, token usage, and monetary API costs",
+  "SciFact test set sample size and label distribution",
+  "Whether Table 3 F1 scores on SciFact are micro-F1 or macro-F1, and sentence-level evidence selection scores",
+  "Inter-run variance or sensitivity to random selection of few-shot ICL examples",
+  "Statistical significance tests comparing model performance in Tables 2 and 3",
+  "Per-class (Support, Refute, NEI) precision, recall, and F1 scores",
+  "Quantitative scores for the 6-prompt negation evaluation on 20 citances and rejection rates from the ±10% length filter and GPT-4 negation verification",
+  "Evaluation of the generated explanations/rationales requested in the prompts"
+ ]
+}

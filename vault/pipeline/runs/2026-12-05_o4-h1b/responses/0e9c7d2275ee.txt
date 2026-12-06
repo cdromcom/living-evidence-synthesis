@@ -1,0 +1,302 @@
+{
+  "findings": [
+    {
+      "id": "F1",
+      "found": true,
+      "P": "70 publicly available prediction model papers yielding 89 study-type assessments per model (PDF page 3).",
+      "I": "Gemini-2.5-pro",
+      "R": "Manual TRIPOD subitem scores from two reviewers.",
+      "D": "Whether an applicable original TRIPOD subitem was reported.",
+      "T": "Not reported",
+      "context": "Results, section 3.1 (PDF page 4); Table 1 (PDF page 6). The statistics summarize performance across checklist subitems.",
+      "statement": "Gemini-2.5-pro had a mean F1-score of 0.74, a median F1-score of 0.80, a mean sensitivity of 0.77, and a median sensitivity of 0.90 (PDF page 6).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Mean F1-score", "value": "0.74", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "F1-score — Mean (range)"},
+        {"outcome": "accuracy", "measure": "Median F1-score", "value": "0.80", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "F1-score — Median (IQR)"},
+        {"outcome": "accuracy", "measure": "Mean sensitivity", "value": "0.77", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "Sensitivity — Mean (range)"},
+        {"outcome": "accuracy", "measure": "Median sensitivity", "value": "0.90", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "Sensitivity — Median (IQR)"}
+      ],
+      "numbers": [
+        {"label": "Mean F1-score", "value": "0.74", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "F1-score — Mean (range)"},
+        {"label": "Median F1-score", "value": "0.80", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "F1-score — Median (IQR)"},
+        {"label": "Mean sensitivity", "value": "0.77", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "Sensitivity — Mean (range)"},
+        {"label": "Median sensitivity", "value": "0.90", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Gemini-2.5-pro", "column": "Sensitivity — Median (IQR)"}
+      ],
+      "spans": [
+        {"text": "Gemini-2.5-pro 0.77 (0.00—1.00) 0.90 (0.66—0.95) 0.73 (0.00—1.00) 0.78 (0.61—0.93) 0.74 (0.00—1.00) 0.80 (0.66—0.91)", "pdf_page": 6}
+      ],
+      "notes": "The Results prose gives the mean F1-score alongside the IQR; Table 1 separates the mean (range) from the median (IQR)."
+    },
+    {
+      "id": "F4",
+      "found": true,
+      "P": "70 publicly available prediction model papers yielding 89 study-type assessments per model (PDF page 3).",
+      "I": "Llama3.2",
+      "R": "Manual TRIPOD subitem scores from two reviewers.",
+      "D": "Whether an applicable original TRIPOD subitem was reported.",
+      "T": "Not reported",
+      "context": "Results, section 3.1 (PDF page 4); Table 1 (PDF page 6). The statistics summarize performance across checklist subitems.",
+      "statement": "Llama3.2 had a mean F1-score of 0.50, a median F1-score of 0.52, a mean sensitivity of 0.46, and a median sensitivity of 0.45 (PDF page 6).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Mean F1-score", "value": "0.50", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "F1-score — Mean (range)"},
+        {"outcome": "accuracy", "measure": "Median F1-score", "value": "0.52", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "F1-score — Median (IQR)"},
+        {"outcome": "accuracy", "measure": "Mean sensitivity", "value": "0.46", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "Sensitivity — Mean (range)"},
+        {"outcome": "accuracy", "measure": "Median sensitivity", "value": "0.45", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "Sensitivity — Median (IQR)"}
+      ],
+      "numbers": [
+        {"label": "Mean F1-score", "value": "0.50", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "F1-score — Mean (range)"},
+        {"label": "Median F1-score", "value": "0.52", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "F1-score — Median (IQR)"},
+        {"label": "Mean sensitivity", "value": "0.46", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "Sensitivity — Mean (range)"},
+        {"label": "Median sensitivity", "value": "0.45", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Llama3.2", "column": "Sensitivity — Median (IQR)"}
+      ],
+      "spans": [
+        {"text": "Llama3.2 0.46 (0.00—1.00) 0.45 (0.30—0.62) 0.62 (0.00—1.00) 0.65 (0.48—0.87) 0.50 (0.00—1.00) 0.52 (0.36—0.62)", "pdf_page": 6}
+      ],
+      "notes": "The Results prose gives the mean F1-score alongside the IQR; Table 1 separates the mean (range) from the median (IQR)."
+    },
+    {
+      "id": "F6",
+      "found": true,
+      "P": "70 publicly available prediction model papers yielding 89 study-type assessments per model (PDF page 3).",
+      "I": "Prevalence-based proportional random baseline.",
+      "R": "Manual TRIPOD subitem scores from two reviewers.",
+      "D": "Whether an applicable original TRIPOD subitem was reported.",
+      "T": "Not reported",
+      "context": "Results, section 3.1 (PDF page 4); Table 1 (PDF page 6). The statistics summarize performance across checklist subitems.",
+      "statement": "The random baseline had a mean F1-score of 0.58, a median F1-score of 0.62, a mean sensitivity of 0.58, and a median sensitivity of 0.64 (PDF page 6).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Mean F1-score", "value": "0.58", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "F1-score — Mean (range)"},
+        {"outcome": "accuracy", "measure": "Median F1-score", "value": "0.62", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "F1-score — Median (IQR)"},
+        {"outcome": "accuracy", "measure": "Mean sensitivity", "value": "0.58", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "Sensitivity — Mean (range)"},
+        {"outcome": "accuracy", "measure": "Median sensitivity", "value": "0.64", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "Sensitivity — Median (IQR)"}
+      ],
+      "numbers": [
+        {"label": "Mean F1-score", "value": "0.58", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "F1-score — Mean (range)"},
+        {"label": "Median F1-score", "value": "0.62", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "F1-score — Median (IQR)"},
+        {"label": "Mean sensitivity", "value": "0.58", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "Sensitivity — Mean (range)"},
+        {"label": "Median sensitivity", "value": "0.64", "unit": "score", "pdf_page": 6, "table_or_figure": "Table 1", "row": "Baseline", "column": "Sensitivity — Median (IQR)"}
+      ],
+      "spans": [
+        {"text": "Baseline 0.58 (0.00—1.00) 0.64 (0.39—0.82) 0.59 (0.00—1.00) 0.62 (0.38—0.81) 0.58 (0.00—1.00) 0.62 (0.39—0.79)", "pdf_page": 6}
+      ],
+      "notes": "The baseline ignores the paper text and assigns positive labels randomly according to each subitem’s observed reporting prevalence (PDF page 3). The Results prose gives the mean F1-score alongside the IQR; Table 1 separates the mean (range) from the median (IQR)."
+    },
+    {
+      "id": "F7",
+      "found": true,
+      "P": "Seven prediction model papers with manual reference quotes (PDF page 3).",
+      "I": "Gemini-2.5-pro supporting quote retrieval.",
+      "R": "Manual reference quotes; human adjudication of non-exact matches for Gemini-2.5-pro.",
+      "D": "Whether a retrieved quote correctly supports a TRIPOD subitem classified as reported.",
+      "T": "Not reported",
+      "context": "Results, section 3.2 (PDF page 4); Table 2 (PDF page 7). Quote correctness was evaluated only for correctly predicted reported subitems with an available reference quote.",
+      "statement": "Gemini-2.5-pro quote correctness ranged from 0.21 to 0.73 by automatic evaluation and from 0.80 to 0.97 by manual evaluation (PDF page 7).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Minimum automatic quote correctness", "value": "0.21", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "Gemini-2.5-pro — Percentage correct (automatic)"},
+        {"outcome": "accuracy", "measure": "Maximum automatic quote correctness", "value": "0.73", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Anderson (validation)", "column": "Gemini-2.5-pro — Percentage correct (automatic)"},
+        {"outcome": "accuracy", "measure": "Minimum manual quote correctness", "value": "0.80", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Anderson (validation)", "column": "Gemini-2.5-pro — Percentage correct (manual)"},
+        {"outcome": "accuracy", "measure": "Maximum manual quote correctness", "value": "0.97", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Artero (validation)", "column": "Gemini-2.5-pro — Percentage correct (manual)"}
+      ],
+      "numbers": [
+        {"label": "Minimum automatic quote correctness", "value": "0.21", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "Gemini-2.5-pro — Percentage correct (automatic)"},
+        {"label": "Maximum automatic quote correctness", "value": "0.73", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Anderson (validation)", "column": "Gemini-2.5-pro — Percentage correct (automatic)"},
+        {"label": "Minimum manual quote correctness", "value": "0.80", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Anderson (validation)", "column": "Gemini-2.5-pro — Percentage correct (manual)"},
+        {"label": "Maximum manual quote correctness", "value": "0.97", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Artero (validation)", "column": "Gemini-2.5-pro — Percentage correct (manual)"}
+      ],
+      "spans": [
+        {"text": "Abbas\n(development)\n19 0.21 0.89", "pdf_page": 7},
+        {"text": "Anderson\n(validation)\n30 0.73 0.80", "pdf_page": 7},
+        {"text": "Artero\n(validation)\n30 0.67 0.97", "pdf_page": 7}
+      ],
+      "notes": "The extrema come from the paper-by-study-type rows in Table 2. Its caption describes the automatic column as based on exact matching; the Methods also describe checking whether the reference quote was fully contained in the model quote (PDF page 4)."
+    },
+    {
+      "id": "F8",
+      "found": true,
+      "P": "Seven prediction model papers with manual reference quotes (PDF page 3).",
+      "I": "GPT-5 supporting quote retrieval.",
+      "R": "Manual reference quotes compared automatically with the model’s quotes.",
+      "D": "Whether a retrieved supporting quote matches the reference quote for a correctly predicted reported TRIPOD subitem.",
+      "T": "Not reported",
+      "context": "Results, Table 2 (PDF page 7). The extrema are across paper-by-study-type rows.",
+      "statement": "GPT-5 automatic quote correctness ranged from 0.31 to 0.76 (PDF page 7).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Minimum automatic quote correctness", "value": "0.31", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "GPT-5 — Percentage correct (automatic)"},
+        {"outcome": "accuracy", "measure": "Maximum automatic quote correctness", "value": "0.76", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Artero (validation)", "column": "GPT-5 — Percentage correct (automatic)"}
+      ],
+      "numbers": [
+        {"label": "Minimum automatic quote correctness", "value": "0.31", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "GPT-5 — Percentage correct (automatic)"},
+        {"label": "Maximum automatic quote correctness", "value": "0.76", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Artero (validation)", "column": "GPT-5 — Percentage correct (automatic)"}
+      ],
+      "spans": [
+        {"text": "Abbas\n(development)\n19 0.21 0.89 17 0.06 16 0.31 2 0.00 3 0.00", "pdf_page": 7},
+        {"text": "Artero\n(validation)\n30 0.67 0.97 22 0.27 29 0.76 18 0.56 18 0.33", "pdf_page": 7}
+      ],
+      "notes": "Manual quote correctness for GPT-5: Not reported."
+    },
+    {
+      "id": "F9",
+      "found": true,
+      "P": "Seven prediction model papers with manual reference quotes (PDF page 3).",
+      "I": "Gemma3 supporting quote retrieval.",
+      "R": "Manual reference quotes compared automatically with the model’s quotes.",
+      "D": "Whether a retrieved supporting quote matches the reference quote for a correctly predicted reported TRIPOD subitem.",
+      "T": "Not reported",
+      "context": "Results, Table 2 (PDF page 7). The extrema are across paper-by-study-type rows.",
+      "statement": "Gemma3 automatic quote correctness ranged from 0.06 to 0.32 (PDF page 7).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Minimum automatic quote correctness", "value": "0.06", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "Gemma3 — Percentage correct (automatic)"},
+        {"outcome": "accuracy", "measure": "Maximum automatic quote correctness", "value": "0.32", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Arvind (development)", "column": "Gemma3 — Percentage correct (automatic)"}
+      ],
+      "numbers": [
+        {"label": "Minimum automatic quote correctness", "value": "0.06", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "Gemma3 — Percentage correct (automatic)"},
+        {"label": "Maximum automatic quote correctness", "value": "0.32", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Arvind (development)", "column": "Gemma3 — Percentage correct (automatic)"}
+      ],
+      "spans": [
+        {"text": "Abbas\n(development)\n19 0.21 0.89 17 0.06 16 0.31 2 0.00 3 0.00", "pdf_page": 7},
+        {"text": "Arvind\n(development)\n38 0.58 0.92 41 0.32 38 0.55 14 0.43 22 0.27", "pdf_page": 7}
+      ],
+      "notes": "Manual quote correctness for Gemma3: Not reported."
+    },
+    {
+      "id": "F10",
+      "found": true,
+      "P": "Seven prediction model papers with manual reference quotes (PDF page 3).",
+      "I": "Granite3.3 supporting quote retrieval.",
+      "R": "Manual reference quotes compared automatically with the model’s quotes.",
+      "D": "Whether a retrieved supporting quote matches the reference quote for a correctly predicted reported TRIPOD subitem.",
+      "T": "Not reported",
+      "context": "Results, Table 2 (PDF page 7). The extrema are across paper-by-study-type rows.",
+      "statement": "Granite3.3 automatic quote correctness ranged from 0.00 to 0.56 (PDF page 7).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Minimum automatic quote correctness", "value": "0.00", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development); Anderson (validation)", "column": "Granite3.3 — Percentage correct (automatic)"},
+        {"outcome": "accuracy", "measure": "Maximum automatic quote correctness", "value": "0.56", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Artero (validation)", "column": "Granite3.3 — Percentage correct (automatic)"}
+      ],
+      "numbers": [
+        {"label": "Minimum automatic quote correctness", "value": "0.00", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development); Anderson (validation)", "column": "Granite3.3 — Percentage correct (automatic)"},
+        {"label": "Maximum automatic quote correctness", "value": "0.56", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Artero (validation)", "column": "Granite3.3 — Percentage correct (automatic)"}
+      ],
+      "spans": [
+        {"text": "Abbas\n(development)\n19 0.21 0.89 17 0.06 16 0.31 2 0.00 3 0.00", "pdf_page": 7},
+        {"text": "Anderson\n(validation)\n30 0.73 0.80 31 0.16 28 0.75 9 0.00 19 0.05", "pdf_page": 7},
+        {"text": "Artero\n(validation)\n30 0.67 0.97 22 0.27 29 0.76 18 0.56 18 0.33", "pdf_page": 7}
+      ],
+      "notes": "Two rows tie for the minimum. Manual quote correctness for Granite3.3: Not reported."
+    },
+    {
+      "id": "F11",
+      "found": true,
+      "P": "Seven prediction model papers with manual reference quotes (PDF page 3).",
+      "I": "Llama3.2 supporting quote retrieval.",
+      "R": "Manual reference quotes compared automatically with the model’s quotes.",
+      "D": "Whether a retrieved supporting quote matches the reference quote for a correctly predicted reported TRIPOD subitem.",
+      "T": "Not reported",
+      "context": "Results, Table 2 (PDF page 7). The extrema are across paper-by-study-type rows.",
+      "statement": "Llama3.2 automatic quote correctness ranged from 0.00 to 0.46 (PDF page 7).",
+      "metrics": [
+        {"outcome": "accuracy", "measure": "Minimum automatic quote correctness", "value": "0.00", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "Llama3.2 — Percentage correct (automatic)"},
+        {"outcome": "accuracy", "measure": "Maximum automatic quote correctness", "value": "0.46", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Arnold (development)", "column": "Llama3.2 — Percentage correct (automatic)"}
+      ],
+      "numbers": [
+        {"label": "Minimum automatic quote correctness", "value": "0.00", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Abbas (development)", "column": "Llama3.2 — Percentage correct (automatic)"},
+        {"label": "Maximum automatic quote correctness", "value": "0.46", "unit": "proportion", "pdf_page": 7, "table_or_figure": "Table 2", "row": "Arnold (development)", "column": "Llama3.2 — Percentage correct (automatic)"}
+      ],
+      "spans": [
+        {"text": "Abbas\n(development)\n19 0.21 0.89 17 0.06 16 0.31 2 0.00 3 0.00", "pdf_page": 7},
+        {"text": "Arnold\n(development)\n39 0.59 0.85 39 0.23 35 0.63 16 0.38 24 0.46", "pdf_page": 7}
+      ],
+      "notes": "Manual quote correctness for Llama3.2: Not reported."
+    },
+    {
+      "id": "F14",
+      "found": true,
+      "P": "Gemini-2.5-pro quotes examined manually in the subset of prediction model papers with reference quotes.",
+      "I": "Gemini-2.5-pro supporting quote retrieval.",
+      "R": "The original paper text.",
+      "D": "Whether a retrieved quote was hallucinated rather than present in the original paper.",
+      "T": "Not reported",
+      "context": "Results, section 3.2 (PDF page 4). Table 2 on PDF page 7 reports quote correctness, not hallucination rates.",
+      "statement": "The authors reported finding no hallucinated quotes during manual evaluation of Gemini-2.5-pro (PDF page 4).",
+      "metrics": [],
+      "numbers": [],
+      "spans": [
+        {"text": "manual evaluation of the quotes retrieved by Gemini-2.5-pro revealed no hallucinations, meaning that the retrieved quotes were genuinely present in the original paper.", "pdf_page": 4}
+      ],
+      "notes": "Numerical hallucination metric: Not reported. This qualitative observation applies to the Gemini-2.5-pro quotes examined manually, not to all quotes or all models."
+    },
+    {
+      "id": "F15",
+      "found": true,
+      "P": "89 study-type assessments of 70 publicly available prediction model papers (PDF pages 3 and 8).",
+      "I": "Gemini-2.5-pro",
+      "R": "Not reported",
+      "D": "Not applicable; this finding measures assessment runtime and financial cost.",
+      "T": "Input plus output time for one complete checklist assessment (PDF page 4).",
+      "context": "Results, section 3.3 (PDF page 4); Table 3 (PDF page 8).",
+      "statement": "Gemini-2.5-pro averaged 18.8 minutes and 1.34 USD per assessment, with a median runtime of 18.4 minutes and a total cost of 119 USD (PDF page 8).",
+      "metrics": [
+        {"outcome": "time", "measure": "Mean time per assessment", "value": "18.8", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Time investment in minutes — Mean (range)"},
+        {"outcome": "time", "measure": "Median time per assessment", "value": "18.4", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Time investment in minutes — Median (IQR)"},
+        {"outcome": "cost", "measure": "Mean financial cost per assessment", "value": "1.34", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Financial costs in dollars — Mean"},
+        {"outcome": "cost", "measure": "Total financial cost", "value": "119", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Financial costs in dollars — Total"}
+      ],
+      "numbers": [
+        {"label": "Mean time per assessment", "value": "18.8", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Time investment in minutes — Mean (range)"},
+        {"label": "Median time per assessment", "value": "18.4", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Time investment in minutes — Median (IQR)"},
+        {"label": "Mean financial cost per assessment", "value": "1.34", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Financial costs in dollars — Mean"},
+        {"label": "Total financial cost", "value": "119", "unit": "USD", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemini-2.5-pro", "column": "Financial costs in dollars — Total"}
+      ],
+      "spans": [
+        {"text": "Gemini-2.5-pro 18.8 (14.3—23.9) 18.4 (17.3—20.2) 119 1.34", "pdf_page": 8}
+      ],
+      "notes": "The total cost is for the full set of assessments, not for one assessment."
+    },
+    {
+      "id": "F17",
+      "found": true,
+      "P": "89 study-type assessments of 70 publicly available prediction model papers (PDF pages 3 and 8).",
+      "I": "Llama3.2 run locally.",
+      "R": "Not reported",
+      "D": "Not applicable; this finding measures assessment runtime.",
+      "T": "Input plus output time for one complete checklist assessment (PDF page 4).",
+      "context": "Results, section 3.3 (PDF page 4); Table 3 (PDF page 8).",
+      "statement": "Llama3.2 took a mean of 19.9 minutes and a median of 18.6 minutes per assessment (PDF page 8).",
+      "metrics": [
+        {"outcome": "time", "measure": "Mean time per assessment", "value": "19.9", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Llama3.2", "column": "Time investment in minutes — Mean (range)"},
+        {"outcome": "time", "measure": "Median time per assessment", "value": "18.6", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Llama3.2", "column": "Time investment in minutes — Median (IQR)"}
+      ],
+      "numbers": [
+        {"label": "Mean time per assessment", "value": "19.9", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Llama3.2", "column": "Time investment in minutes — Mean (range)"},
+        {"label": "Median time per assessment", "value": "18.6", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Llama3.2", "column": "Time investment in minutes — Median (IQR)"}
+      ],
+      "spans": [
+        {"text": "Llama3.2 19.9 (10.1—37.2) 18.6 (16.0—22.0) NA NA", "pdf_page": 8}
+      ],
+      "notes": "Table 3 marks the financial cost columns as NA for this locally run model."
+    },
+    {
+      "id": "F19",
+      "found": true,
+      "P": "89 study-type assessments of 70 publicly available prediction model papers (PDF pages 3 and 8).",
+      "I": "Gemma3 run locally.",
+      "R": "Not reported",
+      "D": "Not applicable; this finding measures assessment runtime.",
+      "T": "Input plus output time for one complete checklist assessment (PDF page 4).",
+      "context": "Results, section 3.3 (PDF page 4); Table 3 (PDF page 8).",
+      "statement": "Gemma3 took a mean of 34.2 minutes and a median of 32.8 minutes per assessment (PDF page 8).",
+      "metrics": [
+        {"outcome": "time", "measure": "Mean time per assessment", "value": "34.2", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemma3", "column": "Time investment in minutes — Mean (range)"},
+        {"outcome": "time", "measure": "Median time per assessment", "value": "32.8", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemma3", "column": "Time investment in minutes — Median (IQR)"}
+      ],
+      "numbers": [
+        {"label": "Mean time per assessment", "value": "34.2", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemma3", "column": "Time investment in minutes — Mean (range)"},
+        {"label": "Median time per assessment", "value": "32.8", "unit": "minutes", "pdf_page": 8, "table_or_figure": "Table 3", "row": "Gemma3", "column": "Time investment in minutes — Median (IQR)"}
+      ],
+      "spans": [
+        {"text": "Gemma3 34.2 (25.4—69.8) 32.8 (30.1—35.1) NA NA", "pdf_page": 8},
+        {"text": "The LLMs took 20 to 30 minutes to conduct one complete checklist assessment.", "pdf_page": 1}
+      ],
+      "notes": "The model-specific values in Table 3 take precedence over the abstract’s general 20-to-30-minute summary (PDF page 1). The Results prose agrees with the table’s mean."
+    }
+  ]
+}

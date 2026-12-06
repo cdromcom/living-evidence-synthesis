@@ -1,0 +1,366 @@
+```json
+{
+  "ratings": [
+    {
+      "signal": "tripod-1",
+      "rating": "partial",
+      "page": 1,
+      "quote_start": "PaperAudit-Bench: Benchmarking Error Detection in Research Papers",
+      "quote_end": "in Research Papers for Critical Automated Peer Review",
+      "locator": "Title",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3a",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "Although peer-review resources such as NLPeer support computational",
+      "quote_end": "study of how detection affects downstream review quality.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-3b",
+      "rating": "fully",
+      "page": 2,
+      "quote_start": "Overall, we aim to support, rather than replace,",
+      "quote_end": "human reviewers with evidence-grounded automated auditing.",
+      "locator": "Section 1 Introduction",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-4",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "We evaluate PaperAudit along three progressively connected research",
+      "quote_end": "Can PaperAudit-Dataset support training lightweight detectors?",
+      "locator": "Section 5 Evaluation",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5a",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Papers are collected from OpenReview and filtered using",
+      "quote_end": "67 ICML, and 46 NeurIPS papers in PDF format.",
+      "locator": "Section 3.1 Paper Collection and Preprocessing",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5b",
+      "rating": "fully",
+      "page": 4,
+      "quote_start": "The dataset comprises 220 papers: 107 from ICLR,",
+      "quote_end": "are retained after filtering and quality control.",
+      "locator": "Section 3.3 Dataset Characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5c",
+      "rating": "partial",
+      "page": 2,
+      "quote_start": "PaperAudit-Dataset is constructed from research papers accepted at",
+      "quote_end": "top AI conferences: ICLR, ICML, and NeurIPS in 2025.",
+      "locator": "Section 3.1 Paper Collection and Preprocessing",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-5d",
+      "rating": "fully",
+      "page": 18,
+      "quote_start": "Following (Son et al., 2025), each retained PDF",
+      "quote_end": "while preserving mathematical expressions and LaTeX-style notation.",
+      "locator": "Appendix C.1 Origin Data Preprocessing",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-5e",
+      "rating": "partial",
+      "page": 18,
+      "quote_start": "Before parsing, we apply a lightweight page-count filter",
+      "quote_end": "to ensure consistent and reliable downstream processing.",
+      "locator": "Appendix C.1 Origin Data Preprocessing",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-6a",
+      "rating": "partial",
+      "page": 8,
+      "quote_start": "To complement the controlled synthetic benchmark, we conduct",
+      "quote_end": "using GPT-5-2025-08-07 as the detector.",
+      "locator": "Section 5.1 Q1: Error Detectability across Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6b",
+      "rating": "fully",
+      "page": 5,
+      "quote_start": "We further train compact detectors with a two-stage",
+      "quote_end": "learning both error reasoning and output-format control.",
+      "locator": "Section 4.2 Training Lightweight Detectors",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6c",
+      "rating": "partial",
+      "page": 24,
+      "quote_start": "Tables 19–29 summarize all prompt templates used in",
+      "quote_end": "preserving their original constraints and operational semantics.",
+      "locator": "Appendix E Prompts",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6d",
+      "rating": "fully",
+      "page": 19,
+      "quote_start": "Given a synthesized paper represented as a section-aware",
+      "quote_end": "reviewer-style findings under a strict JSON schema.",
+      "locator": "Appendix C.3 Error Detection Pipeline",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-6e",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-7a",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "We evaluate error detection using three complementary paper-level",
+      "quote_end": "reported findings correspond to injected errors, defined as:",
+      "locator": "Section 5.1 Q1: Error Detectability across Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7b",
+      "rating": "fully",
+      "page": 16,
+      "quote_start": "Together, these metrics provide complementary perspectives on alignment.",
+      "quote_end": "substantially across both human and automated reviewers.",
+      "locator": "Appendix B.5 Metric for Human-Agent Alignment",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7c",
+      "rating": "fully",
+      "page": 21,
+      "quote_start": "For evaluation, we adopt an LLM-as-a-Judge protocol to",
+      "quote_end": "allowing paraphrasing and partial span overlap.",
+      "locator": "Appendix C.3 Error Detection Pipeline",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7d",
+      "rating": "fully",
+      "page": 6,
+      "quote_start": "Here, matched errors and findings are identified via",
+      "quote_end": "supporting rank stability across judges (Appendix B.2).",
+      "locator": "Section 5.1 Q1: Error Detectability across Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-7e",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Following Section 4.3, we refine a standard AI-reviewing",
+      "quote_end": "(Zhu et al., 2025b) serves as a multi-perspective comparison.",
+      "locator": "Section 5.2 Q2: Error-Aware AI Peer Review",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8a",
+      "rating": "partial",
+      "page": 14,
+      "quote_start": "Your task is to judge whether the tampered",
+      "quote_end": "paper context, without relying on external knowledge.",
+      "locator": "Appendix B.1 Human Verification Study Protocol",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-8b",
+      "rating": "partial",
+      "page": 13,
+      "quote_start": "The study involved five PhD students with relevant",
+      "quote_end": "recruited as expert annotators through academic contacts.",
+      "locator": "Appendix B.1 Human Verification Study Protocol",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-8c",
+      "rating": "fully",
+      "page": 8,
+      "quote_start": "Five PhD students with ML/NLP research backgrounds judged",
+      "quote_end": "original paper context, without external knowledge.",
+      "locator": "Section 5.1 Q1: Error Detectability across Models",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9a",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "Tables 19–29 summarize all prompt templates used in",
+      "quote_end": "full specifications are available in the released code.",
+      "locator": "Appendix E Prompts",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-9b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-10",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "low"
+    },
+    {
+      "signal": "tripod-11",
+      "rating": "fully",
+      "page": 21,
+      "quote_start": "For SFT, we use batch size 2, learning",
+      "quote_end": "and KL coefficient β = 0.3.",
+      "locator": "Appendix C.4 Training Details of Lightweight Detectors",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-12",
+      "rating": "fully",
+      "page": 21,
+      "quote_start": "SFT was conducted on 4 NVIDIA H100 GPUs",
+      "quote_end": "8 H100 GPUs (2h / 4h / 7h).",
+      "locator": "Appendix C.4 Training Details of Lightweight Detectors",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-13",
+      "rating": "fully",
+      "page": 14,
+      "quote_start": "No ethics review board approval was obtained. The",
+      "quote_end": "publicly available scientific papers and synthetic edits.",
+      "locator": "Appendix B.1 Human Verification Study Protocol",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14a",
+      "rating": "fully",
+      "page": 10,
+      "quote_start": "This work is supported by the Beijing Nova",
+      "quote_end": "Chinese Academy of Sciences under Grant XDA0480302.",
+      "locator": "Acknowledgments",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14b",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14d",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14e",
+      "rating": "fully",
+      "page": 1,
+      "quote_start": "A PubPeer transfer study and deployment in ScienceOne,",
+      "quote_end": "practical applicability. Code and Dataset Page: https://github.com/TU2021/PaperAudit.",
+      "locator": "Abstract",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-14f",
+      "rating": "fully",
+      "page": 24,
+      "quote_start": "Complete prompt implementations and full specifications are available",
+      "quote_end": "specifications are available in the released code.",
+      "locator": "Appendix E Prompts",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-15",
+      "rating": "not-applicable",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-16a",
+      "rating": "partial",
+      "page": 4,
+      "quote_start": "Each paper contains approximately 15 injected errors on",
+      "quote_end": "are retained after filtering and quality control.",
+      "locator": "Section 3.3 Dataset Characteristics",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16b",
+      "rating": "fully",
+      "page": 3,
+      "quote_start": "Figure 2: Statistics of PaperAudit-Dataset. (a) Distribution of",
+      "quote_end": "tokens, computed from GPT-5-generated corrupted papers.",
+      "locator": "Section 3.1, Figure 2",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16c",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    },
+    {
+      "signal": "tripod-16d",
+      "rating": "fully",
+      "page": 7,
+      "quote_start": "The full evaluation grid contains 10 × 8",
+      "quote_end": "detector runs and 3,680 GPT-5.1 adjudication calls.",
+      "locator": "Section 5.1 Q1: Error Detectability across Models",
+      "confidence": "medium"
+    },
+    {
+      "signal": "tripod-18",
+      "rating": "not-reported",
+      "page": null,
+      "quote_start": "none",
+      "quote_end": "",
+      "locator": "",
+      "confidence": "high"
+    }
+  ]
+}
+```

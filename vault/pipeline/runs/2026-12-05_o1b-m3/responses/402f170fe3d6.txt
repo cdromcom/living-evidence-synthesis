@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "id": "F31",
+      "whole_quote": true,
+      "quote_matches": true,
+      "numbers_match": true,
+      "direction_right": true,
+      "overall": "pass",
+      "unseen": "The crop does not show the column headers, the F1-macro metric label, the BERT fine-tuning setup, the GPT-3 175B model size, or the chance baseline.",
+      "reason": "The full highlighted BERT row matches the quote, and its last three scores are 52.44, 50.89, and 52.59, all close to 50%."
+    }
+  ]
+}
