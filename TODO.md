@@ -1,5 +1,27 @@
 # Lagging tasks
 
+## Batch 03 follow-ups: reproducing the process and the site look (2026-12-06)
+
+Added after the overnight batch set (29 papers, 7 runs). Items 1 to 8 are what a person needs to reproduce the process later; items 9 to 14 are site polish found by reading the live pages.
+
+**Reproducing the process**
+1. Record the repo commit with every run. Run manifests now say `prompt_commit: null` and "not in a git repository", so the exact prompt and script version cannot be recovered. Store the commit hash of the GitHub repo in each manifest and in `calls.jsonl`.
+2. Write a runbook for one batch set and save the scripts it used. The session ran, in order: `pangram_plan.py`, `qs_export.py --checks-only`, `signals_table_to_gsheet.py --batch NN`, `write_src.py RUN --cap-usd 3.0`, `write_nodes.py` for every paper, `build_dgraph_nested.py`. The loop that ran `write_nodes.py` for all 29 papers (`nodes_all.sh`) exists only in the session scratchpad; save it as `pipeline/scripts/write_nodes_all.sh`.
+3. Log JP's time. Add a start and end time for each human stop (node names, question merges, links, content verification, spot checks) so the cost section in `Welcome.md` can give hours, not only money and stops.
+4. Archive the session transcript for each batch (the Claude Code `.jsonl` file) next to its log. `LOG-batch03.md` summarizes outputs; the full transcript is a local file only.
+5. Keep provider invoices or balance screenshots for each batch (Anthropic, OpenAI, Google, Pangram). The costs in the log are estimates from `calls.jsonl`. Gemini usage shows hours late on a personal account.
+6. Write down what a reproducer needs that is not public: the paper list with DOIs, access to the private readings repo `cdromcom/living-evidence-synthesis-readings` for PDFs, the API key names in `SETUP.md`, and the check of all four balances before a batch set (Anthropic ran out in batch 03 and stopped 3 of 7 SRC runs).
+7. Fix the `write_nodes.py` docstring: it says "No model call and no network", but `node_task.py` sends a model batch for node classification.
+8. Finish the open batch 03 items: Pangram for the 18 papers without a result and plagiarism checks (TODO 0-J in `TODO-JP.md`), and the `chenAutoReporterDevelopmentArtificial2025.md` page, which lacks the "test, not validated" mark.
+
+**Site polish (from reading `https://living-evidence-synthesis.vercel.app/nodes/SRC-031`; not looked at in a browser)**
+9. The citation line prints "not available" as data (for example "medRxiv, not available, Article not available."); the page text contains the phrase 49 times. Hide missing volume, issue and article number, and show a dash in tables.
+10. The summary callout is headed "Success:" because the callout type is `success`. Give it the title "Summary".
+11. Section order on a source page is Questions, Methods, Evidence, Claims, Caveats. Use the order of the graph: Questions, Claims, Evidence, Caveats, then Methods.
+12. Remove the emoji from the "On this page" list and section headings, or use one set of small icons. Node colours (question gold #856404, evidence red #c0392b, caveat orange #b45309) are close in hue; all pass the 4.5 contrast ratio on the cream background (lowest is caveat, 4.69), but add a letter or shape beside the colour for colour-blind readers.
+13. The page is long (505 KB of HTML, 9 tables, 1,679 text lines). Fold the Quality signals, Quality appraisal and TRIPOD-LLM tables by default, and keep the summary and the node lists open.
+14. Review the type scale: body is Inter with Source Serif 4 for headings and JetBrains Mono for code, with line height 1.65. Check the width of the text column on wide screens and the size of the "Test, not validated" badge on phones.
+
 ## Bottom-up claims (JP, 2026-11-29)
 
 Claims are drafted top-down today: the model reads the paper and states its conclusions as claims (CLM), each with a verbatim quote. Several of those turned out to be evidence items in disguise (Sarol C-C1, C-C2, Tyser C-C2). JP will try the other direction later: propose a claim only when at least two EVDs (from one paper or several) support it, keeping a grounding quote. Needs a change to the draft prompt and one check in `writing_rules`. Not started.
