@@ -23,6 +23,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/sarolAssessingCitationIntegrity2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/partial"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/prompt-engineering/partial"
+  - "rigor/confidence-intervals/not-addressed"
+  - "rigor/chance-corrected-metrics/partial"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/partial"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/partial"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/partial"
+  - "top/repository-check/addressed"
+  - "task/claim-verification-and-conclusion-judging"
 page: "6"
 check_detail_check: "minor (supported, partly, supported; by another model)"
 check_decision_model_score: 0.74
@@ -30,6 +57,11 @@ check_writing_rules: "pass"
 check_review_status: "pass with notes"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L0-M9-H2
+tripod_llm_pct: 69pct
+taskType: "Claim verification and conclusion judging"
 ---
 
 ## Source
@@ -40,7 +72,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring higher overall than MultiVerS (F1 score: 0.65 overall; 0.80 accurate; 0.09 not accurate; 0.48 irrelevant).
 
-> "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48" (Sarol et al., 2024, p. 6, Results)
+> "GPT-4 ACC 0.80 N_ACC 0.09 0.65/0.45 IRR 0.48"<span class="cite" data-cite="Sarol et al., 2024, p. 6, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Sarol et al., 2024, p. 6, Results, highlighted on the page.
@@ -131,3 +163,41 @@ GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 used 4-shot prompting to check biomedical citations from a corpus of 3063 with 5 retrieved sentences, scoring higher overall than MultiVerS (F1 score: 0.65 overall; 0.80 accurate; 0.09 not accurate; 0.48 irrelevant). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates generative LLM (GPT-4) few-shot in-context learning on three-way citation accuracy classification against MultiVerS models. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale/QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]; [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale/QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]; [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale/QUE Q-Q3 - How well can NLP models screen research reports for citation errors]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22514-aab9-737a-8253-e28ed13a2753 |
+| `draftID` | E-F6 |
+| `title` | GPT-4 scored higher overall but missed errors |
+| `summary` | GPT-4 scored higher overall but missed errors. (primary; Table 4, p. 6). With five retrieved sentences, GPT-4 scored 0.65 micro-F1 and 0.45 macro-F1, versus 0.59 and 0.52 for top-20 MultiVerS (Table 4, p. 6). GPT-4 beat MultiVerS for accurate and irrelevant citations, scoring 0.80 versus 0.69 and 0.48 versus 0.42 F1, respectively (Table 4, p. 6). For not accurate, GPT-4 scored 0.09 F1 versus 0.43 ... |
+| `source` | [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024/Sarol et al. 2024]] |
+| `citekey` | sarolAssessingCitationIntegrity2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/sarolAssessingCitationIntegrity2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/prompt-engineering/partial; rigor/confidence-intervals/not-addressed; rigor/chance-corrected-metrics/partial; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/partial; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/partial; top/repository-check/addressed; task/claim-verification-and-conclusion-judging |
+| `page` | 6 |
+| `check_detail_check` | minor (supported, partly, supported; by another model) |
+| `check_decision_model_score` | 0.74 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass with notes |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L0-M9-H2 |
+| `tripod_llm_pct` | 69pct |
+| `taskType` | Claim verification and conclusion judging |
+
+</details>

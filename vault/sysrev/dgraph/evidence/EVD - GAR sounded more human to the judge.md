@@ -21,6 +21,25 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "15"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.89
@@ -28,6 +47,11 @@ check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
+taskType: "Review generation and recommendation"
 ---
 
 ## Source
@@ -38,7 +62,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o ratings (5-point scale: 3.89 for NeurIPS; 4.02 for ICLR 22; 3.99 for ICLR 23).
 
-> "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*" (Bougie and Watanabe, 2024, p. 15, Results)
+> "GAR 3.89 ± 0.11* 4.02 ± 0.10* 3.99 ± 0.09*"<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 15, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 15
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 15, Results, highlighted on the page.
@@ -130,3 +154,41 @@ GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GAR reviewing NeurIPS and ICLR research reports scored higher for human-likeness than all four AI baselines in GPT-4o ratings (5-point scale: 3.89 for NeurIPS; 4.02 for ICLR 22; 3.99 for ICLR 23). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly assesses how closely GAR-generated reviews resemble human reviewer style and consistency compared with LLM baselines. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality/QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22515-1442-798d-b32e-2933baef440c |
+| `draftID` | E-F14 |
+| `title` | GAR sounded more human to the judge |
+| `summary` | GAR sounded more human to the judge. Using GPT-4o as judge, GAR’s human-likeness ratings on a five-point scale were 3.89 at NeurIPS, 4.02 at ICLR 2022, and 3.99 at ICLR 2023 (Table 7, p. 15). GAR led every automated baseline on this style measure, which did not test whether the feedback was correct. |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 15 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.89 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+| `taskType` | Review generation and recommendation |
+
+</details>

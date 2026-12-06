@@ -401,6 +401,55 @@ flowchart TB
 
 ---
 
+## 💰 What a batch costs: time, money and human attention (measured 2026-12-06)
+
+> [!info] Source and status
+> Measured on the first full batch set (`overnight-2026-12-06`): 7 runs, 29 open-data papers, run on 2026-12-05 and 2026-12-06. Times come from each run's `manifest.json` stage log, costs from the manifests and from `calls.jsonl` (estimates, not provider invoices). Written by Claude Sonnet 5.5 from those logs; JP has not checked this section.
+
+**Money per paper (USD)**
+
+| Part of the pipeline | Per paper | This batch (29 papers) | Notes |
+| --- | --- | --- | --- |
+| Extraction through verification (manifest `spent_usd`) | $2.54 on average (runs ranged $2.01 to $3.21) | $73.69 | PIRD extraction, quote checks, drafts, quality signals with two raters, content verification checks |
+| SRC page and node pages | about $0.48 | $14.02 (call-log estimate) | OpenAI writer $4.76, Google judge $4.12, Anthropic $5.14 |
+| Pangram AI-writing check (optional) | $3.11 on average at the bulk rate over the 9 papers checked; the longest, Tu 2026 (19,387 words), cost $7.76 | $33.01 for 9 papers | $0.04 per 100 words on the bulk route; priced per word, so long papers cost most |
+| **Total for papers that got every step** | **about $6 per paper with Pangram, $3 without** | **$120.72 for what was run** | The 18 papers without a Pangram result are not in the total |
+
+Money that was spent without adding to the result: $5.05 more than needed on 8 Pangram checks sent on the standard route (bulk is 20% cheaper), and $2.95 on a run that was stopped and replaced (`2026-12-05_o5-h1c-h2a`). Screening, search and the 2026-11-28 pilot are not in these numbers.
+
+**Elapsed time** (stage times are from the manifests of runs `o5b-h2a` (4 papers) and `o6-h2b` (5 papers) only; the other five runs were not compared)
+
+| Stage | Time measured | Notes |
+| --- | --- | --- |
+| Extraction batch per run | 10 to 15 minutes | 2 to 5 papers per run |
+| Quote check, recheck, adjudication | 6 to 11 minutes per run | |
+| Drafting and draft checks | 28 to 39 minutes per run | |
+| Quality signals (two raters and adjudicator) | 15 to 24 minutes per run | |
+| Content verification checks | 5 to 6 minutes per run | |
+| SRC pages | 21 to 22 minutes per run when it ran without a failure | Model batches; most of the time is waiting |
+| Node pages | about 1.5 minutes per paper, run one paper after another | 29 papers took about 45 minutes |
+| Pangram | about 0.9 seconds per 1,000 words | The whole `qs_export --checks-only` step took about 7 minutes for 5 runs, mostly provenance link checks |
+
+The first run started at 23:40 on 2026-12-05 and the last node page was written at 17:05 on 2026-12-06, which is 17 hours 25 minutes on the clock. Most of that time was the pipeline waiting for JP at the human check stops listed below, not computing.
+
+**Human attention (measured in stops, not hours)**
+
+JP's hours were **not** logged for this batch, so we cannot give a figure. What the pipeline asks for, per batch set:
+- reading and approving the node names, question merges, link stances and content verification sheet (one sheet per run, content verification approved by JP on 2026-12-06),
+- spot-checking rows in the quality-signal workbooks (JP checked the o1a-e3 workbook and read back all 18 rewritten AI-writing rows),
+- reporting the balance of each API account before a batch, and accepting or changing the Pangram plan,
+- checking the finished pages (the node and SRC pages carry "test, not validated" until a person has read them).
+
+The pipeline sounds an alarm at each stop. Plan to be reachable at those times; the pipeline waits and spends nothing while it waits.
+
+**Lessons about investment**
+- **Fund every account before a batch set.** On 2026-12-06 the Anthropic balance ran out while 7 SRC runs were running. 3 of the 7 stopped (`o2-e4a`, `o4-h1b`, `o6-h2b`), and the node-page script failed once with the same error. After a top-up of $39.71 the three runs were started again and reused their saved answers, so the repeat cost little. Check Anthropic, OpenAI, Google and Pangram balances first. Google's usage can take hours to appear on a personal account, so keep a margin.
+- **Plan Pangram first.** `pangram_plan.py --balance USD` prints the papers, predicted cost and time for your balance before any word is sent. The bulk route is always used.
+- **Budget about $3 per paper, plus Pangram.** For 29 papers that is about $88 without Pangram, and about $120 for what this batch ran (9 of 29 papers checked with Pangram).
+- **Not yet measured:** JP's hours per batch, the cost of re-checking pages by hand, plagiarism checks (still to do by hand for 19 papers), and the energy or attention cost of waiting for stops overnight.
+
+---
+
 ## 📚 Further reading
 
 - **[[dgraph]]** — the comprehensive nested index.

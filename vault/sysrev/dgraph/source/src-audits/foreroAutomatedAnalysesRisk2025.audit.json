@@ -1,0 +1,2686 @@
+{
+ "status": "test, not validated",
+ "citekey": "foreroAutomatedAnalysesRisk2025",
+ "citekey_resolution": {
+  "citekey": "foreroAutomatedAnalysesRisk2025",
+  "how": "generated",
+  "doi": "10.1093/jamia/ocaf117",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.1093/jamia/ocaf117",
+   "arxiv_id": null,
+   "first_author": "forero",
+   "title": "Automated analyses of risk of bias and critical appraisal of systematic reviews (ROBIS and AMSTAR 2): a comparison of the performance of 4 large language models",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-06_o5b-h2a",
+ "paper_folder": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H2-risk-of-bias-and-appraisal/Forero et al. - 2025 - Automated analyses of risk of bias and critical appraisal of systematic reviews (ROBIS and AMSTAR.pdf",
+  "sha256": "ed5c9df769ba17a499d115ecbc089bd8d57feb497f7212435e1c6f4273f3dfcf"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 17,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 44117,
+  "tokens_out": 3414,
+  "usd_batch_price": 0.0612,
+  "judge_usd_batch_price": 0.0811,
+  "tools_usd_batch_price": 0.0019,
+  "seconds_submit_to_answer": 124.6
+ },
+ "date_utc": "2026-12-06T20:48:42+00:00",
+ "summary": {
+  "flags_for_human_examination": 40,
+  "numbers": {
+   "found_in_paper": 107
+  },
+  "quotes": {
+   "located": 5
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "matched": 5,
+    "cells": 5
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 11,
+   "not_on_cited_page": 25
+  },
+  "copied_tables": 1,
+  "summary_words": 114,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 6
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2a",
+   "C-C2b",
+   "C-C3a",
+   "C-C3b",
+   "C-C4",
+   "C-C6",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5"
+  ],
+  "left_out": [
+   "C-C5a",
+   "C-C5b",
+   "C-C7",
+   "E-F17"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 4,
+   "Instruments & Guidelines": 2,
+   "Other": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word QWEN"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word ROBIS"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.0'] has no table, figure or page citation",
+   "context": "**Tools.** Gemini (2.0 Flash), a free web chatbot (Methods, p. 1471)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.5'] has no table, figure or page citation",
+   "context": "**Tools.** QWEN (2.5 Max), a free web chatbot (Methods, p. 1471)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2'] has no table, figure or page citation",
+   "context": "**Tools.** AMSTAR 2 appraises review methods and rates overall confidence in the results as high, moderate, low, or critically low (Methods, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['20'] has no table, figure or page citation",
+   "context": "The final samples contained 20 systematic reviews per tool (Methods, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2'] has no table, figure or page citation",
+   "context": "AMSTAR 2 reviews came from datasets by Minozzi, Matthias, and Bojcic and colleagues (Methods, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2025'] has no table, figure or page citation",
+   "context": "Upload each review file to each chatbot’s web interface in March 2025 (Methods, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2'] has no table, figure or page citation",
+   "context": "Calculate percent agreement with expert ratings for AMSTAR 2 critical items and overall confidence (Methods, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['58'] not printed in ['Table 1, p. 1472']",
+   "context": "Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['25', '55', '55', '55'] not printed in ['Table 1, p. 1472']",
+   "context": "Agreement on ROBIS domains 1 through 4 was 25%, 55%, 55%, and 55%, respectively (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['38'] not printed in ['Table 1, p. 1472']",
+   "context": "ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['15', '50', '25', '25'] not printed in ['Table 1, p. 1472']",
+   "context": "Agreement on ROBIS domains 1 through 4 was 15%, 50%, 25%, and 25%, respectively (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['10'] not printed in ['Table 1, p. 1472']",
+   "context": "DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['25', '55', '10', '15'] not printed in ['Table 1, p. 1472']",
+   "context": "Agreement on ROBIS domains 1 through 4 was 25%, 55%, 10%, and 15%, respectively (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0'] not printed in ['Table 1, p. 1472']",
+   "context": "QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['20', '15', '25', '35'] not printed in ['Table 1, p. 1472']",
+   "context": "Agreement on ROBIS domains 1 through 4 was 20%, 15%, 25%, and 35%, respectively (Table 1, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.297', '0.308'] not printed in ['Table 3, p. 1473']",
+   "context": "For overall ROBIS ratings against experts, Gemini’s kappa was 0.297 and its alpha was 0.308 (Table 3, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.186', '0.047'] not printed in ['Table 3, p. 1473']",
+   "context": "For overall ROBIS ratings against experts, ChatGPT’s kappa was 0.186 and its alpha was 0.047 (Table 3, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.034', '0.176'] not printed in ['Table 3, p. 1473']",
+   "context": "For overall ROBIS ratings against experts, DeepSeek’s kappa was 0.034 and its alpha was −0.176 (Table 3, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.042', '0.423'] not printed in ['Table 3, p. 1473']",
+   "context": "For overall ROBIS ratings against experts, QWEN’s kappa was −0.042 and its alpha was −0.423 (Table 3, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['70'] not printed in ['Table 2, p. 1473']",
+   "context": "Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['7,', '9,', '11,', '13,', '15'] not printed in ['Table 2, p. 1473']",
+   "context": "The table lists AMSTAR 2 critical items in this order: 2, 4, 7, 9, 11, 13, and 15 (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['70', '40', '45', '70', '70', '75', '60'] not printed in ['Table 2, p. 1473']",
+   "context": "In that order, Gemini’s AMSTAR 2 item agreement with experts was 70%, 40%, 45%, 70%, 70%, 75%, and 60% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['70'] not printed in ['Table 2, p. 1473']",
+   "context": "QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['65', '50', '60', '90', '55', '85', '30'] not printed in ['Table 2, p. 1473']",
+   "context": "In table order, QWEN’s AMSTAR 2 item agreement with experts was 65%, 50%, 60%, 90%, 55%, 85%, and 30% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['58'] not printed in ['Table 2, p. 1473']",
+   "context": "ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['75', '40', '65', '70', '55', '45', '65'] not printed in ['Table 2, p. 1473']",
+   "context": "In table order, ChatGPT’s AMSTAR 2 item agreement with experts was 75%, 40%, 65%, 70%, 55%, 45%, and 65% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['30'] not printed in ['Table 2, p. 1473']",
+   "context": "DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement on every critical item (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['65', '50', '45', '75', '75', '80', '80'] not printed in ['Table 2, p. 1473']",
+   "context": "In table order, DeepSeek’s AMSTAR 2 item agreement with experts was 65%, 50%, 45%, 75%, 75%, 80%, and 80% (Table 2, p. 1473)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.560', '0.566'] not printed in ['Table 4, p. 1474']",
+   "context": "For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its alpha was 0.566 (Table 4, p. 1474)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.605', '0.597'] not printed in ['Table 4, p. 1474']",
+   "context": "For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and its alpha was 0.597 (Table 4, p. 1474)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.470', '0.465'] not printed in ['Table 4, p. 1474']",
+   "context": "For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and its alpha was 0.465 (Table 4, p. 1474)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.169', '0.060'] not printed in ['Table 4, p. 1474']",
+   "context": "For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its alpha was 0.060 (Table 4, p. 1474)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['90'] has no table, figure or page citation",
+   "context": "QWEN used “moderate,” an invalid overall ROBIS label, in 90% of its answers (Results, p. 1472)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2', '2,', '4,'] has no table, figure or page citation",
+   "context": "[[C-C1b]] Gemini shared the lead in overall AMSTAR 2 accuracy but did not lead on either chance-adjusted agreement measure (Table 2, p. 1473; Table 4, p. 1474)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['20'] has no table, figure or page citation",
+   "context": "[[V-V1]] **Small, narrow samples.** The benchmark used 20 reviews per tool and tested only free chatbot versions (Methods, p. 1472; Discussion, p. 1474)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,', '2,'] has no table, figure or page citation",
+   "context": "**Partial credit is unclear.** The figures distinguish partially correct ratings, but the PDF text does not specify how those ratings contributed to reported accuracy (Fi"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F9: judged partly",
+   "reason": "All AMSTAR 2 numbers and Table 2 p. 1473 citations match, but the bullet adds \"The item-to-score mapping is not yet confirmed by a human,\" which is not stated in the material and conflicts with the node's \"content verified by JP\" status.",
+   "bullet": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table "
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "QWEN",
+    "ROBIS"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2a",
+    "C-C2b",
+    "C-C3a",
+    "C-C3b",
+    "C-C4",
+    "C-C6",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F18",
+    "E-F19",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- **Tools.** ChatGPT (GPT-4o), a free web chatbot (Methods, p. 1471)."
+   },
+   {
+    "number": "2.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- **Tools.** Gemini (2.0 Flash), a free web chatbot (Methods, p. 1471)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **Tools.** QWEN (2.5 Max), a free web chatbot (Methods, p. 1471)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- **Tools.** AMSTAR 2 appraises review methods and rates overall confidence in the results as high, moderate, low, or critically low (Methods, p. 1472)."
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5
+    ],
+    "context": "- **Sample.** Starting pool sizes and exclusion counts are not reported. The final samples contained 20 systematic reviews per tool (Methods, p. 1472)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- **Sample.** ROBIS reviews came from Innocenti and colleagues’ rehabilitation journal dataset (Methods, p. 1472). AMSTAR 2 reviews came from datasets by Minozzi, Matthia"
+   },
+   {
+    "number": "2025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "3. Upload each review file to each chatbot’s web interface in March 2025 (Methods, p. 1472)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "7. Calculate percent agreement with expert ratings for AMSTAR 2 critical items and overall confidence (Methods, p. 1472)."
+   },
+   {
+    "number": "58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F1]] **Gemini led on overall ROBIS accuracy.** Primary evidence. Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROB"
+   },
+   {
+    "number": "38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     6
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **ChatGPT ranked second on overall ROBIS accuracy.** Primary evidence. ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agre"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **DeepSeek tied Gemini on two ROBIS domains.** Primary evidence. DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS"
+   },
+   {
+    "number": "0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "35",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     6
+    ],
+    "context": "- [[E-F4]] **QWEN matched no overall ROBIS ratings.** Primary evidence. QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains "
+   },
+   {
+    "number": "0.297",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F5]] **Gemini led on chance-adjusted ROBIS agreement.** Primary evidence. For overall ROBIS ratings against experts, Gemini’s kappa was 0.297 and its alpha was 0.30"
+   },
+   {
+    "number": "0.308",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F5]] **Gemini led on chance-adjusted ROBIS agreement.** Primary evidence. For overall ROBIS ratings against experts, Gemini’s kappa was 0.297 and its alpha was 0.30"
+   },
+   {
+    "number": "0.186",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F6]] **ChatGPT showed low chance-adjusted ROBIS agreement.** Primary evidence. For overall ROBIS ratings against experts, ChatGPT’s kappa was 0.186 and its alpha wa"
+   },
+   {
+    "number": "0.047",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F6]] **ChatGPT showed low chance-adjusted ROBIS agreement.** Primary evidence. For overall ROBIS ratings against experts, ChatGPT’s kappa was 0.186 and its alpha wa"
+   },
+   {
+    "number": "0.034",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3
+    ],
+    "context": "- [[E-F7]] **DeepSeek’s ROBIS agreement was near chance.** Primary evidence. For overall ROBIS ratings against experts, DeepSeek’s kappa was 0.034 and its alpha was −0.17"
+   },
+   {
+    "number": "0.176",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F7]] **DeepSeek’s ROBIS agreement was near chance.** Primary evidence. For overall ROBIS ratings against experts, DeepSeek’s kappa was 0.034 and its alpha was −0.17"
+   },
+   {
+    "number": "0.042",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3
+    ],
+    "context": "- [[E-F8]] **QWEN’s ROBIS agreement fell below chance.** Primary evidence. For overall ROBIS ratings against experts, QWEN’s kappa was −0.042 and its alpha was −0.423 (Ta"
+   },
+   {
+    "number": "0.423",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F8]] **QWEN’s ROBIS agreement fell below chance.** Primary evidence. For overall ROBIS ratings against experts, QWEN’s kappa was −0.042 and its alpha was −0.423 (Ta"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "2,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "7,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "9,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "11,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "13,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F9]] **Gemini tied for highest confidence-rating accuracy.** Primary evidence. Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "85",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F10]] **QWEN shared the highest confidence-rating accuracy.** Primary evidence. QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F11]] **ChatGPT trailed both leaders on confidence.** Primary evidence. ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F12]] **DeepSeek scored better on individual items.** Primary evidence. DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement o"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F13]] **Gemini trailed QWEN after chance adjustment.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its a"
+   },
+   {
+    "number": "0.560",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4
+    ],
+    "context": "- [[E-F13]] **Gemini trailed QWEN after chance adjustment.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its a"
+   },
+   {
+    "number": "0.566",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F13]] **Gemini trailed QWEN after chance adjustment.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its a"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F14]] **QWEN led on chance-adjusted confidence agreement.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and it"
+   },
+   {
+    "number": "0.605",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4
+    ],
+    "context": "- [[E-F14]] **QWEN led on chance-adjusted confidence agreement.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and it"
+   },
+   {
+    "number": "0.597",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F14]] **QWEN led on chance-adjusted confidence agreement.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and it"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F15]] **ChatGPT showed moderate agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and "
+   },
+   {
+    "number": "0.470",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F15]] **ChatGPT showed moderate agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and "
+   },
+   {
+    "number": "0.465",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F15]] **ChatGPT showed moderate agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F16]] **DeepSeek showed low agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its"
+   },
+   {
+    "number": "0.169",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F16]] **DeepSeek showed low agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its"
+   },
+   {
+    "number": "0.060",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F16]] **DeepSeek showed low agreement on confidence.** Primary evidence. For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its"
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4
+    ],
+    "context": "- [[E-F18]] **Some chatbots understated risk of bias.** Secondary evidence. Some chatbots rated overall ROBIS risk lower than the experts did. QWEN used “moderate,” an in"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- [[C-C1b]] Gemini shared the lead in overall AMSTAR 2 accuracy but did not lead on either chance-adjusted agreement measure (Table 2, p. 1473; Table 4, p. 1474)."
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5
+    ],
+    "context": "- [[V-V1]] **Small, narrow samples.** The benchmark used 20 reviews per tool and tested only free chatbot versions (Methods, p. 1472; Discussion, p. 1474). \"Limitations o"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "Limitations of the current study include the homogenous nature and relatively small sample size of the included studies",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "1474"
+    ],
+    "cited_printed": "1474",
+    "page_ok": true
+   },
+   {
+    "quote": "Another key use for future studies is to examine the test–retest reliability of the outputs generated by LLMs",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "1474"
+    ],
+    "cited_printed": "1474",
+    "page_ok": true
+   },
+   {
+    "quote": "the information of their training is not transparent and publicly available.",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "1474"
+    ],
+    "cited_printed": "1474",
+    "page_ok": true
+   },
+   {
+    "quote": "such as those synthesizing results from omics studies, which have other challenges.",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "1474"
+    ],
+    "cited_printed": "1474",
+    "page_ok": true
+   },
+   {
+    "quote": "we did not use analyses traditionally based on dichotomic responses, such as precision or F1 scores.",
+    "found": true,
+    "pdf_pages": [
+     2
+    ],
+    "printed_pages": [
+     "1472"
+    ],
+    "cited_printed": "1472",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 114,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 2,
+    "printed_page": "1472",
+    "cells": 5,
+    "matched": 5,
+    "by_result": {
+     "exact": 3,
+     "match_in_merged_cell": 2
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.0"
+    ],
+    "sentence": "**Tools.** Gemini (2.0 Flash), a free web chatbot (Methods, p. 1471)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.5"
+    ],
+    "sentence": "**Tools.** QWEN (2.5 Max), a free web chatbot (Methods, p. 1471)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2"
+    ],
+    "sentence": "**Tools.** AMSTAR 2 appraises review methods and rates overall confidence in the results as high, moderate, low, or critically low (Methods, p. 1472)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "20"
+    ],
+    "sentence": "The final samples contained 20 systematic reviews per tool (Methods, p. 1472)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2"
+    ],
+    "sentence": "AMSTAR 2 reviews came from datasets by Minozzi, Matthias, and Bojcic and colleagues (Methods, p. 1472)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2025"
+    ],
+    "sentence": "Upload each review file to each chatbot’s web interface in March 2025 (Methods, p. 1472)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2"
+    ],
+    "sentence": "Calculate percent agreement with expert ratings for AMSTAR 2 critical items and overall confidence (Methods, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "58"
+    ],
+    "missing": [
+     "58"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1",
+     "4",
+     "25",
+     "55",
+     "55",
+     "55"
+    ],
+    "missing": [
+     "25",
+     "55",
+     "55",
+     "55"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "Agreement on ROBIS domains 1 through 4 was 25%, 55%, 55%, and 55%, respectively (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "38"
+    ],
+    "missing": [
+     "38"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1",
+     "4",
+     "15",
+     "50",
+     "25",
+     "25"
+    ],
+    "missing": [
+     "15",
+     "50",
+     "25",
+     "25"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "Agreement on ROBIS domains 1 through 4 was 15%, 50%, 25%, and 25%, respectively (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "10"
+    ],
+    "missing": [
+     "10"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1",
+     "4",
+     "25",
+     "55",
+     "10",
+     "15"
+    ],
+    "missing": [
+     "25",
+     "55",
+     "10",
+     "15"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "Agreement on ROBIS domains 1 through 4 was 25%, 55%, 10%, and 15%, respectively (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0"
+    ],
+    "missing": [
+     "0"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1",
+     "4",
+     "20",
+     "15",
+     "25",
+     "35"
+    ],
+    "missing": [
+     "20",
+     "15",
+     "25",
+     "35"
+    ],
+    "cited": [
+     "Table 1, p. 1472"
+    ],
+    "sentence": "Agreement on ROBIS domains 1 through 4 was 20%, 15%, 25%, and 35%, respectively (Table 1, p. 1472)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.297",
+     "0.308"
+    ],
+    "missing": [
+     "0.297",
+     "0.308"
+    ],
+    "cited": [
+     "Table 3, p. 1473"
+    ],
+    "sentence": "For overall ROBIS ratings against experts, Gemini’s kappa was 0.297 and its alpha was 0.308 (Table 3, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.186",
+     "0.047"
+    ],
+    "missing": [
+     "0.186",
+     "0.047"
+    ],
+    "cited": [
+     "Table 3, p. 1473"
+    ],
+    "sentence": "For overall ROBIS ratings against experts, ChatGPT’s kappa was 0.186 and its alpha was 0.047 (Table 3, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.034",
+     "0.176"
+    ],
+    "missing": [
+     "0.034",
+     "0.176"
+    ],
+    "cited": [
+     "Table 3, p. 1473"
+    ],
+    "sentence": "For overall ROBIS ratings against experts, DeepSeek’s kappa was 0.034 and its alpha was −0.176 (Table 3, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.042",
+     "0.423"
+    ],
+    "missing": [
+     "0.042",
+     "0.423"
+    ],
+    "cited": [
+     "Table 3, p. 1473"
+    ],
+    "sentence": "For overall ROBIS ratings against experts, QWEN’s kappa was −0.042 and its alpha was −0.423 (Table 3, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "70"
+    ],
+    "missing": [
+     "70"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "2,",
+     "4,",
+     "7,",
+     "9,",
+     "11,",
+     "13,",
+     "15"
+    ],
+    "missing": [
+     "7,",
+     "9,",
+     "11,",
+     "13,",
+     "15"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "The table lists AMSTAR 2 critical items in this order: 2, 4, 7, 9, 11, 13, and 15 (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "70",
+     "40",
+     "45",
+     "70",
+     "70",
+     "75",
+     "60"
+    ],
+    "missing": [
+     "70",
+     "40",
+     "45",
+     "70",
+     "70",
+     "75",
+     "60"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "In that order, Gemini’s AMSTAR 2 item agreement with experts was 70%, 40%, 45%, 70%, 70%, 75%, and 60% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "70"
+    ],
+    "missing": [
+     "70"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "65",
+     "50",
+     "60",
+     "90",
+     "55",
+     "85",
+     "30"
+    ],
+    "missing": [
+     "65",
+     "50",
+     "60",
+     "90",
+     "55",
+     "85",
+     "30"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "In table order, QWEN’s AMSTAR 2 item agreement with experts was 65%, 50%, 60%, 90%, 55%, 85%, and 30% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "58"
+    ],
+    "missing": [
+     "58"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "75",
+     "40",
+     "65",
+     "70",
+     "55",
+     "45",
+     "65"
+    ],
+    "missing": [
+     "75",
+     "40",
+     "65",
+     "70",
+     "55",
+     "45",
+     "65"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "In table order, ChatGPT’s AMSTAR 2 item agreement with experts was 75%, 40%, 65%, 70%, 55%, 45%, and 65% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "30"
+    ],
+    "missing": [
+     "30"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement on every critical item (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "65",
+     "50",
+     "45",
+     "75",
+     "75",
+     "80",
+     "80"
+    ],
+    "missing": [
+     "65",
+     "50",
+     "45",
+     "75",
+     "75",
+     "80",
+     "80"
+    ],
+    "cited": [
+     "Table 2, p. 1473"
+    ],
+    "sentence": "In table order, DeepSeek’s AMSTAR 2 item agreement with experts was 65%, 50%, 45%, 75%, 75%, 80%, and 80% (Table 2, p. 1473)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "0.560",
+     "0.566"
+    ],
+    "missing": [
+     "0.560",
+     "0.566"
+    ],
+    "cited": [
+     "Table 4, p. 1474"
+    ],
+    "sentence": "For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its alpha was 0.566 (Table 4, p. 1474)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "0.605",
+     "0.597"
+    ],
+    "missing": [
+     "0.605",
+     "0.597"
+    ],
+    "cited": [
+     "Table 4, p. 1474"
+    ],
+    "sentence": "For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and its alpha was 0.597 (Table 4, p. 1474)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "0.470",
+     "0.465"
+    ],
+    "missing": [
+     "0.470",
+     "0.465"
+    ],
+    "cited": [
+     "Table 4, p. 1474"
+    ],
+    "sentence": "For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and its alpha was 0.465 (Table 4, p. 1474)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "0.169",
+     "0.060"
+    ],
+    "missing": [
+     "0.169",
+     "0.060"
+    ],
+    "cited": [
+     "Table 4, p. 1474"
+    ],
+    "sentence": "For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its alpha was 0.060 (Table 4, p. 1474)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "90"
+    ],
+    "sentence": "QWEN used “moderate,” an invalid overall ROBIS label, in 90% of its answers (Results, p. 1472)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2",
+     "2,",
+     "4,"
+    ],
+    "sentence": "[[C-C1b]] Gemini shared the lead in overall AMSTAR 2 accuracy but did not lead on either chance-adjusted agreement measure (Table 2, p. 1473; Table 4, p. 1474)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "20"
+    ],
+    "sentence": "[[V-V1]] **Small, narrow samples.** The benchmark used 20 reviews per tool and tested only free chatbot versions (Methods, p. 1472; Discussion, p. 1474)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,",
+     "2,"
+    ],
+    "sentence": "**Partial credit is unclear.** The figures distinguish partially correct ratings, but the PDF text does not specify how those ratings contributed to reported accuracy (Fi"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All ROBIS accuracy figures (58% overall and 25%, 55%, 55%, 55% for domains 1 to 4), the table and page citation, and Gemini's top overall ranking match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "ChatGPT's overall ROBIS accuracy (38%), domain accuracies (15%, 50%, 25%, 25%), Table 1 p. 1472 citation, and second-place overall standing match the extracted material."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "DeepSeek's overall ROBIS accuracy (10%), domain accuracies (25%, 55%, 10%, 15%), Table 1 p. 1472 citation, and tie with Gemini on domains 1 and 2 match the numbers list and reviewer note."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "QWEN's 0% overall ROBIS accuracy, domain accuracies (20%, 15%, 25%, 35%), and Table 1 p. 1472 citation match the node, numbers list, and span."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "Gemini's ROBIS Cohen's kappa (0.297), Krippendorff's alpha (0.308), Table 3 p. 1473 citation, and leading interrater reliability match the numbers list and reviewer note."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "ChatGPT's ROBIS Cohen's kappa (0.186), Krippendorff's alpha (0.047), Table 3 p. 1473 citation, and characterization as low agreement match the node and numbers list."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "DeepSeek's ROBIS Cohen's kappa (0.034), Krippendorff's alpha (-0.176), and Table 3 p. 1473 citation match the node, numbers list, and span."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "QWEN's ROBIS Cohen's kappa (-0.042), Krippendorff's alpha (-0.423), Table 3 p. 1473 citation, and below-chance characterization match the node and numbers list."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "partly",
+     "reason": "All AMSTAR 2 numbers and Table 2 p. 1473 citations match, but the bullet adds \"The item-to-score mapping is not yet confirmed by a human,\" which is not stated in the material and conflicts with the node's \"content verified by JP\" status."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "QWEN's overall AMSTAR 2 accuracy (70%), critical-item accuracies (65%, 50%, 60%, 90%, 55%, 85%, 30%), Table 2 p. 1473 citation, and tie for highest overall accuracy match the numbers list and reviewer note."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "ChatGPT's overall AMSTAR 2 accuracy (58%), critical-item accuracies (75%, 40%, 65%, 70%, 55%, 45%, 65%), Table 2 p. 1473 citation, and position behind the two 70% leaders match the extracted material."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "DeepSeek's overall AMSTAR 2 accuracy (30%), critical-item accuracies (65%, 50%, 45%, 75%, 75%, 80%, 80%), Table 2 p. 1473 citation, and comparison showing overall accuracy below every critical item match the numbers list and span."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "Gemini's AMSTAR 2 Cohen's kappa (0.560), Krippendorff's alpha (0.566), Table 4 p. 1474 citation, and second-place ranking behind QWEN match the numbers list and reviewer note."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "QWEN's AMSTAR 2 Cohen's kappa (0.605), Krippendorff's alpha (0.597), Table 4 p. 1474 citation, and leading chance-adjusted agreement match the node, numbers list, and reviewer note."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "supported",
+     "reason": "ChatGPT's AMSTAR 2 Cohen's kappa (0.470), Krippendorff's alpha (0.465), Table 4 p. 1474 citation, and moderate-agreement characterization match the node and numbers list."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "DeepSeek's AMSTAR 2 Cohen's kappa (0.169), Krippendorff's alpha (0.060), Table 4 p. 1474 citation, and low-agreement characterization match the node and numbers list."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "The secondary-evidence tier, underestimation of overall ROBIS risk of bias by some chatbots, and QWEN's 90% use of the invalid label \"moderate\" on p. 1472 match the node, numbers list, spans, and reviewer note."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The secondary-evidence tier and the claims that some chatbots gave higher overall confidence ratings than experts and showed nearly fixed ratings match the node and span."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How accurately can LLMs judge the methodological rigor of systematic reviews",
+    "prose": "How accurately do chatbots judge the methodological rigor of systematic reviews compared with human experts?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q2 - How accurately can LLMs judge the methodological rigor of systematic reviews",
+    "prose": "How closely do chatbot ratings match experts on overall judgments and on individual parts of each appraisal tool?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Gemini led on overall ROBIS accuracy",
+    "label": "EVD E-F1 - Gemini 2.0 Flash assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy 58% overall; 25%, 55%, 55%, 55% by domain in order).",
+    "headline": "Gemini led on overall ROBIS accuracy",
+    "level": "Primary evidence",
+    "result": "Gemini’s reported overall ROBIS agreement with experts was 58% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 25%, 55%, 55%, and 55%, respectively (Table 1, p. 1472)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT ranked second on overall ROBIS accuracy",
+    "label": "EVD E-F2 - ChatGPT (GPT-4o) assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy 38% overall; 15%, 50%, 25%, 25% by domain in order).",
+    "headline": "ChatGPT ranked second on overall ROBIS accuracy",
+    "level": "Primary evidence",
+    "result": "ChatGPT’s reported overall ROBIS agreement with experts was 38% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 15%, 50%, 25%, and 25%, respectively (Table 1, p. 1472)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek tied Gemini on two ROBIS domains",
+    "label": "EVD E-F3 - DeepSeek V3 assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy 10% overall; 25%, 55%, 10%, 15% by domain in order).",
+    "headline": "DeepSeek tied Gemini on two ROBIS domains",
+    "level": "Primary evidence",
+    "result": "DeepSeek’s overall ROBIS agreement with experts was 10% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 25%, 55%, 10%, and 15%, respectively (Table 1, p. 1472)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - QWEN matched no overall ROBIS ratings",
+    "label": "EVD E-F4 - QWEN 2.5 Max assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS against human experts (accuracy 0% overall; 20%, 15%, 25%, 35% by domain in order).",
+    "headline": "QWEN matched no overall ROBIS ratings",
+    "level": "Primary evidence",
+    "result": "QWEN’s overall ROBIS agreement with experts was 0% (Table 1, p. 1472). Agreement on ROBIS domains 1 through 4 was 20%, 15%, 25%, and 35%, respectively (Table 1, p. 1472)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Gemini led on chance-adjusted ROBIS agreement",
+    "label": "EVD E-F5 - Gemini 2.0 Flash assessed 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. with ROBIS and showed limited agreement with human experts on overall risk of bias (Cohen's kappa = 0.297; Krippendorff's alpha = 0.308).",
+    "headline": "Gemini led on chance-adjusted ROBIS agreement",
+    "level": "Primary evidence",
+    "result": "For overall ROBIS ratings against experts, Gemini’s kappa was 0.297 and its alpha was 0.308 (Table 3, p. 1473)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT showed low chance-adjusted ROBIS agreement",
+    "label": "EVD E-F6 - ChatGPT (GPT-4o) rated overall risk of bias with ROBIS in 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. and showed low agreement with human experts (Cohen's kappa = 0.186; Krippendorff's alpha = 0.047).",
+    "headline": "ChatGPT showed low chance-adjusted ROBIS agreement",
+    "level": "Primary evidence",
+    "result": "For overall ROBIS ratings against experts, ChatGPT’s kappa was 0.186 and its alpha was 0.047 (Table 3, p. 1473)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek’s ROBIS agreement was near chance",
+    "label": "EVD E-F7 - DeepSeek V3 rated overall risk of bias with ROBIS in 20 systematic reviews from rehabilitation journals sampled from Innocenti et al. and showed low agreement with human experts (Cohen's kappa = 0.034; Krippendorff's alpha = -0.176).",
+    "headline": "DeepSeek’s ROBIS agreement was near chance",
+    "level": "Primary evidence",
+    "result": "For overall ROBIS ratings against experts, DeepSeek’s kappa was 0.034 and its alpha was −0.176 (Table 3, p. 1473)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - QWEN’s ROBIS agreement fell below chance",
+    "label": "EVD E-F8 - QWEN 2.5 Max rated overall risk of bias with ROBIS in 20 systematic reviews from Innocenti et al.'s rehabilitation journal sample and agreed with experts less than expected by chance (Cohen's kappa = -0.042; Krippendorff's alpha = -0.423).",
+    "headline": "QWEN’s ROBIS agreement fell below chance",
+    "level": "Primary evidence",
+    "result": "For overall ROBIS ratings against experts, QWEN’s kappa was −0.042 and its alpha was −0.423 (Table 3, p. 1473)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Gemini tied for highest confidence-rating accuracy",
+    "label": "EVD E-F9 - Gemini 2.0 Flash appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy 70% overall; 70%, 40%, 45%, 70%, 70%, 75%, 60% by critical item in table order).",
+    "headline": "Gemini tied for highest confidence-rating accuracy",
+    "level": "Primary evidence",
+    "result": "Gemini’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473). The table lists AMSTAR 2 critical items in this order: 2, 4, 7, 9, 11, 13, and 15 (Table 2, p. 1473). In that order, Gemini’s AMSTAR 2 item agreement with experts was 70%, 40%, 45%, 70%, 70%, 75%, and 60% (Table 2, p. 1473). The item-to-score mapping is not yet confirmed by a human."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - QWEN shared the highest confidence-rating accuracy",
+    "label": "EVD E-F10 - QWEN 2.5 Max appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy 70% overall; 65%, 50%, 60%, 90%, 55%, 85%, 30% by critical item in table order).",
+    "headline": "QWEN shared the highest confidence-rating accuracy",
+    "level": "Primary evidence",
+    "result": "QWEN’s overall AMSTAR 2 confidence agreement with experts was 70% (Table 2, p. 1473). In table order, QWEN’s AMSTAR 2 item agreement with experts was 65%, 50%, 60%, 90%, 55%, 85%, and 30% (Table 2, p. 1473)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT trailed both leaders on confidence",
+    "label": "EVD E-F11 - ChatGPT (GPT-4o) appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy 58% overall; 75%, 40%, 65%, 70%, 55%, 45%, 65% by critical item in table order).",
+    "headline": "ChatGPT trailed both leaders on confidence",
+    "level": "Primary evidence",
+    "result": "ChatGPT’s reported overall AMSTAR 2 confidence agreement with experts was 58% (Table 2, p. 1473). In table order, ChatGPT’s AMSTAR 2 item agreement with experts was 75%, 40%, 65%, 70%, 55%, 45%, and 65% (Table 2, p. 1473)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek scored better on individual items",
+    "label": "EVD E-F12 - DeepSeek V3 appraised 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic with AMSTAR 2 against human experts (accuracy 30% overall; 65%, 50%, 45%, 75%, 75%, 80%, 80% by critical item in table order).",
+    "headline": "DeepSeek scored better on individual items",
+    "level": "Primary evidence",
+    "result": "DeepSeek’s overall AMSTAR 2 confidence agreement with experts was 30%, below its agreement on every critical item (Table 2, p. 1473). In table order, DeepSeek’s AMSTAR 2 item agreement with experts was 65%, 50%, 45%, 75%, 75%, 80%, and 80% (Table 2, p. 1473)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Gemini trailed QWEN after chance adjustment",
+    "label": "EVD E-F13 - Gemini 2.0 Flash rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed moderate agreement with human experts (Cohen's kappa = 0.560; Krippendorff's alpha = 0.566).",
+    "headline": "Gemini trailed QWEN after chance adjustment",
+    "level": "Primary evidence",
+    "result": "For overall AMSTAR 2 confidence ratings against experts, Gemini’s kappa was 0.560 and its alpha was 0.566 (Table 4, p. 1474)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - QWEN led on chance-adjusted confidence agreement",
+    "label": "EVD E-F14 - QWEN 2.5 Max rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed the most agreement with human experts (Cohen's kappa = 0.605; Krippendorff's alpha = 0.597).",
+    "headline": "QWEN led on chance-adjusted confidence agreement",
+    "level": "Primary evidence",
+    "result": "For overall AMSTAR 2 confidence ratings against experts, QWEN’s kappa was 0.605 and its alpha was 0.597 (Table 4, p. 1474)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT showed moderate agreement on confidence",
+    "label": "EVD E-F15 - ChatGPT (GPT-4o) rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed moderate agreement with human experts (Cohen's kappa = 0.470; Krippendorff's alpha = 0.465).",
+    "headline": "ChatGPT showed moderate agreement on confidence",
+    "level": "Primary evidence",
+    "result": "For overall AMSTAR 2 confidence ratings against experts, ChatGPT’s kappa was 0.470 and its alpha was 0.465 (Table 4, p. 1474)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek showed low agreement on confidence",
+    "label": "EVD E-F16 - DeepSeek V3 rated overall confidence with AMSTAR 2 in 20 health sciences systematic reviews from Minozzi, Matthias and Bojcic and showed low agreement with human experts (Cohen's kappa = 0.169; Krippendorff's alpha = 0.060).",
+    "headline": "DeepSeek showed low agreement on confidence",
+    "level": "Primary evidence",
+    "result": "For overall AMSTAR 2 confidence ratings against experts, DeepSeek’s kappa was 0.169 and its alpha was 0.060 (Table 4, p. 1474)."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Some chatbots understated risk of bias",
+    "label": "EVD E-F18 - GPT-4o, Gemini 2.0 Flash, DeepSeek V3, and QWEN 2.5 Max assessed 20 health sciences systematic reviews from Innocenti et al. with ROBIS; some rated bias lower than experts, and QWEN 2.5 Max used an invalid label (moderate 90%).",
+    "headline": "Some chatbots understated risk of bias",
+    "level": "Secondary evidence",
+    "result": "Some chatbots rated overall ROBIS risk lower than the experts did. QWEN used “moderate,” an invalid overall ROBIS label, in 90% of its answers (Results, p. 1472)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Some chatbots overstated confidence in results",
+    "label": "EVD E-F19 - GPT-4o, Gemini 2.0 Flash, DeepSeek V3, and QWEN 2.5 Max assessed 20 health sciences systematic reviews from Minozzi, Matthias, and Bojcic et al. with AMSTAR 2; some rated confidence higher than experts or gave nearly fixed ratings.",
+    "headline": "Some chatbots overstated confidence in results",
+    "level": "Secondary evidence",
+    "result": "Some chatbots gave higher overall confidence ratings than experts did. The paper also describes nearly fixed ratings."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A chatbot can lead its peers in both accuracy and agreement with experts on review risk of bias",
+    "label": "CLM C-C1a - A chatbot can lead its peers in both accuracy and agreement with experts on review risk of bias.",
+    "prose": "Gemini led the tested chatbots on both overall ROBIS accuracy and chance-adjusted agreement with experts, but even its agreement was limited."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A chatbot can tie for best accuracy without leading in reliability on review confidence ratings",
+    "label": "CLM C-C1b - A chatbot can tie for best accuracy without leading in reliability on review confidence ratings.",
+    "prose": "Gemini shared the lead in overall AMSTAR 2 accuracy but did not lead on either chance-adjusted agreement measure (Table 2, p. 1473; Table 4, p. 1474)."
+   },
+   "C-C2a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A chatbot can rank just below the leader on both accuracy and expert agreement for review risk of bias",
+    "label": "CLM C-C2a - A chatbot can rank just below the leader on both accuracy and expert agreement for review risk of bias.",
+    "prose": "ChatGPT ranked second on overall ROBIS accuracy and chance-adjusted agreement with experts."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Interrater reliability can distinguish chatbots with equal accuracy on review confidence ratings",
+    "label": "CLM C-C2b - Interrater reliability can distinguish chatbots with equal accuracy on review confidence ratings.",
+    "prose": "Equal accuracy did not mean equal agreement beyond chance: QWEN scored higher than Gemini on both chance-adjusted measures for overall confidence."
+   },
+   "C-C3a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Some chatbots judge systematic reviews to be at lower risk of bias than human experts do",
+    "label": "CLM C-C3a - Some chatbots judge systematic reviews to be at lower risk of bias than human experts do.",
+    "prose": "Some chatbots judged reviews to be at lower risk of bias than human experts did."
+   },
+   "C-C3b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Some chatbots rate confidence in systematic review results higher than human experts do",
+    "label": "CLM C-C3b - Some chatbots rate confidence in systematic review results higher than human experts do.",
+    "prose": "Some chatbots rated confidence in review results higher than human experts did."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Some chatbots may favor middle ratings over more definite judgments when appraising systematic reviews",
+    "label": "CLM C-C4 - Some chatbots may favor middle ratings over more definite judgments when appraising systematic reviews.",
+    "prose": "The authors suggest that some chatbots may favor middle ratings. The benchmark shows the response pattern but does not establish its cause."
+   },
+   "C-C6": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Errors in chatbot appraisals limit their broad use in health sciences research",
+    "label": "CLM C-C6 - Errors in chatbot appraisals limit their broad use in health sciences research.",
+    "prose": "Appraisal errors limit what researchers can delegate to these chatbots. In practice, keep expert review of the final judgments."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Small, narrow samples",
+    "label": "CVT V-V1 - The small sample of 20 systematic reviews per appraisal tool limits how broadly the findings apply.",
+    "quote": "\"Limitations of the current study include the homogenous nature and relatively small sample size of the included studies\" (p. 1474)",
+    "headline": "Small, narrow samples",
+    "prose": "The benchmark used 20 reviews per tool and tested only free chatbot versions (Methods, p. 1472; Discussion, p. 1474)."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - No repeat-run test",
+    "label": "CVT V-V2 - The study did not repeat prompts to test whether chatbots gave the same ratings across runs.",
+    "quote": "\"Another key use for future studies is to examine the test–retest reliability of the outputs generated by LLMs\" (p. 1474)",
+    "headline": "No repeat-run test",
+    "prose": "Agreement with experts does not tell us whether a chatbot would give the same rating on another run."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Unclear causes of errors",
+    "label": "CVT V-V3 - Limited access to model training details makes it hard to explain why chatbots gave erroneous ratings.",
+    "quote": "\"the information of their training is not transparent and publicly available.\" (p. 1474)",
+    "headline": "Unclear causes of errors",
+    "prose": "Limited information about model training makes it difficult to explain why chatbots gave erroneous ratings."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Other review types remain untested",
+    "label": "CVT V-V4 - The benchmark did not test whether its findings extend to other review types, such as omics reviews.",
+    "quote": "\"such as those synthesizing results from omics studies, which have other challenges.\" (p. 1474)",
+    "headline": "Other review types remain untested",
+    "prose": "The findings do not establish whether the chatbots perform similarly on reviews of omics studies."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Limited accuracy measures",
+    "label": "CVT V-V5 - The study did not report precision or F1 scores for the appraisal scales with multiple rating categories.",
+    "quote": "\"we did not use analyses traditionally based on dichotomic responses, such as precision or F1 scores.\" (p. 1472)",
+    "headline": "Limited accuracy measures",
+    "prose": "The paper did not report precision or F1, a measure that combines precision and recall (Methods, p. 1472)."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "foreroAutomatedAnalysesRisk2025-src-table1-p2.png",
+    "pdf_page": 2,
+    "bbox": [
+     297.8,
+     634.2,
+     553.1,
+     750.9
+    ],
+    "caption": "Table 1. Accuracy, shown as percent, of the identification of risk of bias, using the ROBIS tool, for 4 LLM chatbots for a sample of systematic reviews (in comparison with human experts).",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     710,
+     325
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "foreroAutomatedAnalysesRisk2025-src-table2-p3.png",
+    "pdf_page": 3,
+    "bbox": [
+     42.2,
+     393.0,
+     291.2,
+     519.6
+    ],
+    "caption": "Table 2. Accuracy, shown as percent, of the critical appraisal, using the AMSTAR 2 tool, for 4 LLM chatbots for a sample of systematic reviews (in comparison with human experts).",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     692,
+     353
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "foreroAutomatedAnalysesRisk2025-src-table3-p3.png",
+    "pdf_page": 3,
+    "bbox": [
+     42.2,
+     531.0,
+     299.1,
+     632.0
+    ],
+    "caption": "Table 3. Statistical analysis of the interrater reliability for the overall risk of bias, comparing the outputs of the LLM chatbots for ROBIS to the human experts (Krippendorff’s alpha and Cohen’s kappa).",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     714,
+     281
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "foreroAutomatedAnalysesRisk2025-src-table4-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     36.5,
+     407.2,
+     291.8,
+     517.9
+    ],
+    "caption": "Table 4. Statistical analysis of the interrater reliability for the overall confidence in the results, comparing the outputs of the LLM chatbots for AMSTAR 2 to the human experts (Krippendorff’s alpha and Cohen’s kappa).",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     710,
+     309
+    ]
+   },
+   {
+    "cited": "figure 1",
+    "file": "foreroAutomatedAnalysesRisk2025-src-figure1-p3.png",
+    "pdf_page": 3,
+    "bbox": [
+     42.2,
+     48.4,
+     555.3,
+     383.8
+    ],
+    "caption": "Figure 1. Overview of the performance of 4 free LLM chatbots for the automated analysis of risk of bias in systematic reviews, using the ROBIS tool. In comparison to results from human experts, green, red, and yellow colors highlight correct, incorrect, and partially correct responses, respectively.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1426,
+     933
+    ]
+   },
+   {
+    "cited": "figure 2",
+    "file": "foreroAutomatedAnalysesRisk2025-src-figure2-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     36.5,
+     48.4,
+     550.3,
+     402.1
+    ],
+    "caption": "Figure 2. Overview of the performance of 4 free LLM chatbots for the automated analysis of critical appraisal in systematic reviews, using the AMSTAR 2 tool. In comparison to results from human experts, green, red, and yellow colors highlight correct, incorrect, and partially correct responses, respectively.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1428,
+     984
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4",
+   "figure 1",
+   "figure 2"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "foreroAutomatedAnalysesRisk2025-src-table1-p2.png",
+    "found": true
+   },
+   {
+    "embed": "foreroAutomatedAnalysesRisk2025-src-table3-p3.png",
+    "found": true
+   },
+   {
+    "embed": "foreroAutomatedAnalysesRisk2025-src-table2-p3.png",
+    "found": true
+   },
+   {
+    "embed": "foreroAutomatedAnalysesRisk2025-src-table4-p4.png",
+    "found": true
+   },
+   {
+    "embed": "foreroAutomatedAnalysesRisk2025-src-figure2-p4.png",
+    "found": true
+   },
+   {
+    "embed": "foreroAutomatedAnalysesRisk2025-src-figure1-p3.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 124.6,
+  "src_judge_wait": 205.3,
+  "src_local": 8.1,
+  "src_paper": 338.0
+ }
+}

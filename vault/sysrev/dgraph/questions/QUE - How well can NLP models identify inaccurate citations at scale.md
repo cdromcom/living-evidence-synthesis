@@ -18,11 +18,47 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/que"
   - "paper/sarolAssessingCitationIntegrity2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/partial"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/prompt-engineering/partial"
+  - "rigor/confidence-intervals/not-addressed"
+  - "rigor/chance-corrected-metrics/partial"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/partial"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/partial"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/partial"
+  - "top/repository-check/addressed"
+  - "task/claim-verification-and-conclusion-judging"
 page: "2"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+summary: "How well can NLP models identify inaccurate citations at scale?"
+cssclasses:
+  - dg-node
+appraisal_overall: L0-M9-H2
+tripod_llm_pct: 69pct
+que_tier: primary
+que_tier_reason: "accuracy of NLP models on citation checking"
+answers_RQ: "P, I, O"
+taskType: "Claim verification and conclusion judging"
 ---
 
 ## Question
@@ -45,7 +81,7 @@ How well can NLP models identify inaccurate citations at scale?
 
 > [!info] Quotes
 >
-> "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner." (Sarol et al., 2024, p. 2, Introduction)
+> "In this article, we pose the question of whether natural language processing (NLP) techniques can help address the problem of inaccurate citations in a scalable manner."<span class="cite" data-cite="Sarol et al., 2024, p. 2, Introduction">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Sarol et al., 2024, p. 2, Introduction, highlighted on the page.
@@ -57,7 +93,7 @@ How well can NLP models identify inaccurate citations at scale?
 
 > [!info] Quotes
 >
-> "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications." (Sarol et al., 2024, p. 1, Abstract)
+> "We construct a corpus and propose natural language processing (NLP) methods to identify such errors in biomedical publications."<span class="cite" data-cite="Sarol et al., 2024, p. 1, Abstract">2</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Sarol et al., 2024, p. 1, Abstract, highlighted on the page.
@@ -69,7 +105,7 @@ How well can NLP models identify inaccurate citations at scale?
 
 > [!info] Quotes
 >
-> "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening." (Sarol et al., 2024, p. 2, Introduction)
+> "In this study, we aim to address this gap by developing an annotated corpus and NLP models toward automating citation integrity screening."<span class="cite" data-cite="Sarol et al., 2024, p. 2, Introduction">3</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Sarol et al., 2024, p. 2, Introduction, highlighted on the page.
@@ -115,3 +151,39 @@ None recorded. The extraction does not yet say whether an evidence item supports
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | QUE - How well can NLP models identify inaccurate citations at scale?; QUE - How well can NLP models identify citation errors in biomedical research reports?; QUE - How well can NLP models screen research reports for citation errors? |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22514-b187-7612-a178-294f1f0b855d |
+| `draftID` | Q-Q2 |
+| `title` | How well can NLP models identify inaccurate citations at scale? |
+| `source` | [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024/Sarol et al. 2024]] |
+| `citekey` | sarolAssessingCitationIntegrity2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/que; paper/sarolAssessingCitationIntegrity2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/prompt-engineering/partial; rigor/confidence-intervals/not-addressed; rigor/chance-corrected-metrics/partial; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/partial; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/partial; top/repository-check/addressed; task/claim-verification-and-conclusion-judging |
+| `page` | 2 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `summary` | How well can NLP models identify inaccurate citations at scale? |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L0-M9-H2 |
+| `tripod_llm_pct` | 69pct |
+| `que_tier` | primary |
+| `que_tier_reason` | accuracy of NLP models on citation checking |
+| `answers_RQ` | P, I, O |
+| `taskType` | Claim verification and conclusion judging |
+
+</details>

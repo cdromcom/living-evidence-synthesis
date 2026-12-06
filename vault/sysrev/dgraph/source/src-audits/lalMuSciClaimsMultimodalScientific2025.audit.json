@@ -1,0 +1,2245 @@
+{
+ "status": "test, not validated",
+ "citekey": "lalMuSciClaimsMultimodalScientific2025",
+ "citekey_resolution": {
+  "citekey": "lalMuSciClaimsMultimodalScientific2025",
+  "how": "generated",
+  "doi": "10.18653/v1/2025.ijcnlp-long.175",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/v1/2025.ijcnlp-long.175",
+   "arxiv_id": null,
+   "first_author": "lal",
+   "title": "MuSciClaims: Multimodal Scientific Claim Verification",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-05_o2-e4a",
+ "paper_folder": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Lal et al. - 2025 - MuSciClaims Multimodal Scientific Claim Verification.pdf",
+  "sha256": "fb177eb7c5e7b707128a81beee27a3f89ea0824d64f8f1f3e5f2a83a8e3ee657"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 7,
+   "partly": 4
+  }
+ },
+ "cost": {
+  "tokens_in": 76372,
+  "tokens_out": 3810,
+  "usd_batch_price": 0.0954,
+  "judge_usd_batch_price": 0.086,
+  "tools_usd_batch_price": 0.0015,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:17:18+00:00",
+ "summary": {
+  "flags_for_human_examination": 33,
+  "numbers": {
+   "found_in_paper": 66,
+   "not_found": 1
+  },
+  "quotes": {
+   "located": 7
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 49,
+    "status": "checked",
+    "matched": 28,
+    "cells": 28
+   }
+  ],
+  "style_flags": 2,
+  "cited_numbers": {
+   "uncited": 4,
+   "ok": 4,
+   "not_on_cited_page": 17
+  },
+  "copied_tables": 1,
+  "summary_words": 108,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 4
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C3",
+   "C-C4",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F14",
+   "E-F16",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q3",
+   "Q-Q4",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "E-F12",
+   "E-F13",
+   "E-F15",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F5",
+   "E-F6",
+   "Q-Q2"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 12,
+   "Scripts & Packages": 3
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "number",
+   "what": "3.5 not found in the paper text or tables",
+   "context": "- Claude 3.5 Sonnet, an Anthropic vision-language model (Appendix A, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['13'] has no table, figure or page citation",
+   "context": "DeepSeek-VL2-small, a model designed to read text, tables, and charts in images (Appendix A, pp. 12–13)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.70', '0.64', '0.63'] not printed in ['Table 1, p. 6']",
+   "context": "InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at 0.63 (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.33'] not printed in ['Table 1, p. 6']",
+   "context": "Llava-Next scored lowest at 0.33 (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.72', '0.70'] not printed in ['Table 1, p. 6']",
+   "context": "[[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (Tab"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.70', '0.69'] not printed in ['Table 1, p. 6']",
+   "context": "On contradiction, o3 scored 0.70 F1 and o4-mini scored 0.69 (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.01', '0.53'] not printed in ['Table 1, p. 6']",
+   "context": "With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on support (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.67', '0.70'] not printed in ['Table 1, p. 6']",
+   "context": "InternVL3 showed a smaller gap, scoring 0.67 on contradiction versus 0.70 on support (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.57', '0.72', '0.77'] not printed in ['Table 6, p. 16']",
+   "context": "The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology (Table 6, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.46', '0.40', '0.56', '0.47'] not printed in ['Table 2, p. 7']",
+   "context": "On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to 0.40 for GPT-4o-mini and from 0.56 to 0.47 for GPT-4o (Table 2, p. 7"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.70', '0.58'] not printed in ['Table 2, p. 7']",
+   "context": "Sonnet stayed at 0.70 and InternVL3 at 0.58 (Table 2, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.70', '0.61', '0.55', '0.50'] not printed in ['Table 3, p. 7']",
+   "context": "Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by GPT-4o at 0.61, InternVL3 at 0.55, and GPT-4o-mini at 0.50 (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.46', '0.42'] not printed in ['Table 4, p. 8']",
+   "context": "GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct biology judgments (Table 4, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.50', '0.46'] not printed in ['Table 4, p. 8']",
+   "context": "With reasoning first, it scored 0.50 versus 0.46 (Table 4, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.70', '0.64', '0.51'] not printed in ['Table 4, p. 8']",
+   "context": "Sonnet showed the opposite pattern with reasoning: 0.70 with both inputs, versus 0.64 with the figure alone and 0.51 with the caption alone (Table 4, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['50', '0'] not printed in ['Table 5, p. 8']",
+   "context": "When edits changed both the observation and inference, only direct-judgment InternVL3 changed any labels, at 50% versus 0% in the other settings (Table 5, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.51', '0.55', '0.33', '0.38'] not printed in ['Table 1, p. 6']",
+   "context": "Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava-Next (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.70', '0.55'] not printed in ['Table 1, p. 6']",
+   "context": "They lowered InternVL3’s score from 0.70 to 0.55 (Table 1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['100', '27', '23'] has no table, figure or page citation",
+   "context": "Among 100 sampled o3 verification errors, the authors attributed 27% to domain expertise, compared with 23% each to visual understanding and visual perception (Appendix F"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['17', '10'] has no table, figure or page citation",
+   "context": "They attributed 17% to combining figure and caption information and 10% to other causes (Appendix F, p. 17)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.71', '0.70', '10,', '9,'] has no table, figure or page citation",
+   "context": "With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merged, compared with 0.70 on the original biology task (Table 10, p. 19; Table 9, p. 1"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.58', '0.95'] not printed in ['Table 10, p. 19']",
+   "context": "In the merged task, Sonnet recalled 0.58 of nonsupport cases versus 0.95 of support cases (Table 10, p. 19)."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F2: judged partly",
+   "reason": "The o3 and o4-mini scores (0.72 overall macro F1; 0.70 and 0.69 contradiction F1) match the node and spans, but the bullet's comparator \"InternVL3's best direct-judgment score of 0.70\" is not in E-F2's node, numbers list, or spans.",
+   "bullet": "- [[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score "
+  },
+  {
+   "kind": "judge",
+   "what": "E-F7: judged partly",
+   "reason": "All four models' F1 values match Table 2 (p. 7), but the bullet's phrase \"asking models to select panels before judging lowered verification F1\" leaves out the baseline comparator stated in the finding, \"reasoning over the entire figure (R→D)\".",
+   "bullet": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 fro"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F9: judged partly",
+   "reason": "The 101-item biology sample, panel-hint comparisons, and Sonnet exception match Figure 2 (p. 7) and the finding, but the bullet says \"improved verification\" and \"plotted score\" without naming the metric (\"weighted F1\" in the finding).",
+   "bullet": "- [[E-F9]] **Correct panel hints improved claim judgments.** Secondary evidence. On a sample of 101 biology items, giving the correct panel names improved verif"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F16: judged partly",
+   "reason": "Sonnet's merged-task macro F1 (0.71) and recall scores (0.58 nonsupport, 0.95 support) match Table 10 (p. 19) and the span, but the bullet's comparator \"0.70 on the original biology task\" is not explicitly attributed to Sonnet in E-F16's material, whose notes only cite a \"Table 9 three-class Biology F1 scores (0.42-0.70)\" range.",
+   "bullet": "- [[E-F16]] **Merging labels did not eliminate missed cases.** Secondary evidence. With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 2: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 4: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 5: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 9: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 10: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C3",
+    "C-C4",
+    "C-C5",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F14",
+    "E-F16",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q3",
+    "Q-Q4",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- GPT-4o-mini, a smaller OpenAI vision-language model (Appendix A, p. 12)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- GPT-4o, an OpenAI model that accepts text and images (Appendix A, p. 12)."
+   },
+   {
+    "number": "3.5",
+    "status": "not_found",
+    "pdf_pages": [],
+    "context": "- Claude 3.5 Sonnet, an Anthropic vision-language model (Appendix A, p. 12)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- Phi-4 Multimodal Instruct, a model that accepts images, text, and audio (Appendix A, p. 12)."
+   },
+   {
+    "number": "3.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     6,
+     12,
+     16,
+     17,
+     18,
+     19
+    ],
+    "context": "- Llama-3.2 Vision Instruct, a Llama model adapted to analyze images (Appendix A, p. 12)."
+   },
+   {
+    "number": "1,515",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5
+    ],
+    "context": "- The final dataset contained 1,515 claim and figure pairs: 918 from biology, 309 from chemistry, and 288 from physics (Section 3.4, p. 5)."
+   },
+   {
+    "number": "918",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- The final dataset contained 1,515 claim and figure pairs: 918 from biology, 309 from chemistry, and 288 from physics (Section 3.4, p. 5)."
+   },
+   {
+    "number": "309",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- The final dataset contained 1,515 claim and figure pairs: 918 from biology, 309 from chemistry, and 288 from physics (Section 3.4, p. 5)."
+   },
+   {
+    "number": "288",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- The final dataset contained 1,515 claim and figure pairs: 918 from biology, 309 from chemistry, and 288 from physics (Section 3.4, p. 5)."
+   },
+   {
+    "number": "505",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- Each label had 505 pairs: support, contradict, and neutral (Section 3.4, p. 5)."
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F1]] **Direct judgments varied widely across models.** Primary evidence. InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F1]] **Direct judgments varied widely across models.** Primary evidence. InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at"
+   },
+   {
+    "number": "0.63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F1]] **Direct judgments varied widely across models.** Primary evidence. InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at"
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16,
+     17,
+     19
+    ],
+    "context": "- [[E-F1]] **Direct judgments varied widely across models.** Primary evidence. InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at"
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (T"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (T"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (T"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (T"
+   },
+   {
+    "number": "0.01",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     19
+    ],
+    "context": "- [[E-F3]] **Contradictions were harder to detect than support.** Primary evidence. With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on suppo"
+   },
+   {
+    "number": "0.53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F3]] **Contradictions were harder to detect than support.** Primary evidence. With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on suppo"
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F3]] **Contradictions were harder to detect than support.** Primary evidence. With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on suppo"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F3]] **Contradictions were harder to detect than support.** Primary evidence. With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on suppo"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- **Top scores differed across scientific fields.** Primary evidence. The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology (Table 6, p. 16). The "
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- **Top scores differed across scientific fields.** Primary evidence. The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology (Table 6, p. 16). The "
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     19,
+     20
+    ],
+    "context": "- **Top scores differed across scientific fields.** Primary evidence. The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology (Table 6, p. 16). The "
+   },
+   {
+    "number": "0.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "0.40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "0.56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "0.47",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F7]] **Picking panels first did not help.** Primary evidence. On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to "
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by G"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by G"
+   },
+   {
+    "number": "0.61",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by G"
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by G"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by G"
+   },
+   {
+    "number": "0.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F8]] **Models selected too many irrelevant panels.** Primary evidence. Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by G"
+   },
+   {
+    "number": "78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F10]] **Even the best model misread figures.** Primary evidence. Sonnet led the tested models, matching the reference answers on about 78% of basic biology figure q"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "0.51",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F11]] **Captions alone sometimes beat both inputs.** Primary evidence. GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct b"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Models often kept their original judgment.** Primary evidence. When edits changed both the observation and inference, only direct-judgment InternVL3 changed any label"
+   },
+   {
+    "number": "0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     17,
+     18,
+     20
+    ],
+    "context": "- **Models often kept their original judgment.** Primary evidence. When edits changed both the observation and inference, only direct-judgment InternVL3 changed any label"
+   },
+   {
+    "number": "0.51",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16,
+     17,
+     19
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "0.38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F4]] **Asking for reasoning helped some models.** Secondary evidence. Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava"
+   },
+   {
+    "number": "101",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F9]] **Correct panel hints improved claim judgments.** Secondary evidence. On a sample of 101 biology items, giving the correct panel names improved verification co"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     17,
+     22
+    ],
+    "context": "- [[E-F14]] **Domain knowledge was the largest error category.** Secondary evidence. Among 100 sampled o3 verification errors, the authors attributed 27% to domain expert"
+   },
+   {
+    "number": "27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     17
+    ],
+    "context": "- [[E-F14]] **Domain knowledge was the largest error category.** Secondary evidence. Among 100 sampled o3 verification errors, the authors attributed 27% to domain expert"
+   },
+   {
+    "number": "23",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     17
+    ],
+    "context": "- [[E-F14]] **Domain knowledge was the largest error category.** Secondary evidence. Among 100 sampled o3 verification errors, the authors attributed 27% to domain expert"
+   },
+   {
+    "number": "17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F14]] **Domain knowledge was the largest error category.** Secondary evidence. Among 100 sampled o3 verification errors, the authors attributed 27% to domain expert"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     16,
+     17,
+     19,
+     21
+    ],
+    "context": "- [[E-F14]] **Domain knowledge was the largest error category.** Secondary evidence. Among 100 sampled o3 verification errors, the authors attributed 27% to domain expert"
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F16]] **Merging labels did not eliminate missed cases.** Secondary evidence. With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merg"
+   },
+   {
+    "number": "0.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F16]] **Merging labels did not eliminate missed cases.** Secondary evidence. With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merg"
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "context": "- [[E-F16]] **Merging labels did not eliminate missed cases.** Secondary evidence. With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merg"
+   },
+   {
+    "number": "0.95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19,
+     20
+    ],
+    "context": "- [[E-F16]] **Merging labels did not eliminate missed cases.** Secondary evidence. With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merg"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "we are unable to train models for this task.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "But our dataset is limited to using captions as the textual part of the input to models.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "Such evaluation requires experts with incredibly specific domain expertise.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "Our work only investigates English-language documents and this limits the generalizability of our findings to other languages",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "we are unable to analyze it across the full spectrum of our diagnostics.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "Our annotators are graduate students who are experts at reading figures but have limited domain knowledge.",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 108,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 49,
+    "status": "checked",
+    "table": "13",
+    "pdf_page": 20,
+    "printed_page": "20",
+    "cells": 28,
+    "matched": 28,
+    "by_result": {
+     "exact": 28
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "sentence_over_25_words",
+    "line": 60,
+    "detail": "27 words: On biology claims, asking models to select panels before judging lowered verific"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 61,
+    "detail": "26 words: Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, "
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "13"
+    ],
+    "sentence": "DeepSeek-VL2-small, a model designed to read text, tables, and charts in images (Appendix A, pp. 12–13)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1,515",
+     "918",
+     "309",
+     "288"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.4, p. 5"
+    ],
+    "sentence": "The final dataset contained 1,515 claim and figure pairs: 918 from biology, 309 from chemistry, and 288 from physics (Section 3.4, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "505"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.4, p. 5"
+    ],
+    "sentence": "Each label had 505 pairs: support, contradict, and neutral (Section 3.4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.70",
+     "0.64",
+     "0.63"
+    ],
+    "missing": [
+     "0.70",
+     "0.64",
+     "0.63"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at 0.63 (Table 1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.33"
+    ],
+    "missing": [
+     "0.33"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "Llava-Next scored lowest at 0.33 (Table 1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.72",
+     "0.70"
+    ],
+    "missing": [
+     "0.72",
+     "0.70"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "[[E-F2]] **Reasoning models tied for the lead.** Primary evidence. o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (Tab"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.70",
+     "0.69"
+    ],
+    "missing": [
+     "0.70",
+     "0.69"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "On contradiction, o3 scored 0.70 F1 and o4-mini scored 0.69 (Table 1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.01",
+     "0.53"
+    ],
+    "missing": [
+     "0.01",
+     "0.53"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on support (Table 1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.67",
+     "0.70"
+    ],
+    "missing": [
+     "0.67",
+     "0.70"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "InternVL3 showed a smaller gap, scoring 0.67 on contradiction versus 0.70 on support (Table 1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.57",
+     "0.72",
+     "0.77"
+    ],
+    "missing": [
+     "0.57",
+     "0.72",
+     "0.77"
+    ],
+    "cited": [
+     "Table 6, p. 16"
+    ],
+    "sentence": "The best macro F1 was 0.57 in physics, 0.72 in chemistry, and 0.77 in biology (Table 6, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.46",
+     "0.40",
+     "0.56",
+     "0.47"
+    ],
+    "missing": [
+     "0.46",
+     "0.40",
+     "0.56",
+     "0.47"
+    ],
+    "cited": [
+     "Table 2, p. 7"
+    ],
+    "sentence": "On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to 0.40 for GPT-4o-mini and from 0.56 to 0.47 for GPT-4o (Table 2, p. 7"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.70",
+     "0.58"
+    ],
+    "missing": [
+     "0.70",
+     "0.58"
+    ],
+    "cited": [
+     "Table 2, p. 7"
+    ],
+    "sentence": "Sonnet stayed at 0.70 and InternVL3 at 0.58 (Table 2, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.70",
+     "0.61",
+     "0.55",
+     "0.50"
+    ],
+    "missing": [
+     "0.70",
+     "0.61",
+     "0.55",
+     "0.50"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by GPT-4o at 0.61, InternVL3 at 0.55, and GPT-4o-mini at 0.50 (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "78"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 3, p. 8"
+    ],
+    "sentence": "Sonnet led the tested models, matching the reference answers on about 78% of basic biology figure questions (Figure 3, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.46",
+     "0.42"
+    ],
+    "missing": [
+     "0.46",
+     "0.42"
+    ],
+    "cited": [
+     "Table 4, p. 8"
+    ],
+    "sentence": "GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct biology judgments (Table 4, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.50",
+     "0.46"
+    ],
+    "missing": [
+     "0.50",
+     "0.46"
+    ],
+    "cited": [
+     "Table 4, p. 8"
+    ],
+    "sentence": "With reasoning first, it scored 0.50 versus 0.46 (Table 4, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.70",
+     "0.64",
+     "0.51"
+    ],
+    "missing": [
+     "0.70",
+     "0.64",
+     "0.51"
+    ],
+    "cited": [
+     "Table 4, p. 8"
+    ],
+    "sentence": "Sonnet showed the opposite pattern with reasoning: 0.70 with both inputs, versus 0.64 with the figure alone and 0.51 with the caption alone (Table 4, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "50",
+     "0"
+    ],
+    "missing": [
+     "50",
+     "0"
+    ],
+    "cited": [
+     "Table 5, p. 8"
+    ],
+    "sentence": "When edits changed both the observation and inference, only direct-judgment InternVL3 changed any labels, at 50% versus 0% in the other settings (Table 5, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.51",
+     "0.55",
+     "0.33",
+     "0.38"
+    ],
+    "missing": [
+     "0.51",
+     "0.55",
+     "0.33",
+     "0.38"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava-Next (Table 1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.70",
+     "0.55"
+    ],
+    "missing": [
+     "0.70",
+     "0.55"
+    ],
+    "cited": [
+     "Table 1, p. 6"
+    ],
+    "sentence": "They lowered InternVL3’s score from 0.70 to 0.55 (Table 1, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "101"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 2, p. 7"
+    ],
+    "sentence": "On a sample of 101 biology items, giving the correct panel names improved verification compared with asking models to locate panels themselves (Figure 2, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "100",
+     "27",
+     "23"
+    ],
+    "sentence": "Among 100 sampled o3 verification errors, the authors attributed 27% to domain expertise, compared with 23% each to visual understanding and visual perception (Appendix F"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "17",
+     "10"
+    ],
+    "sentence": "They attributed 17% to combining figure and caption information and 10% to other causes (Appendix F, p. 17)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.71",
+     "0.70",
+     "10,",
+     "9,"
+    ],
+    "sentence": "With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merged, compared with 0.70 on the original biology task (Table 10, p. 19; Table 9, p. 1"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.58",
+     "0.95"
+    ],
+    "missing": [
+     "0.58",
+     "0.95"
+    ],
+    "cited": [
+     "Table 10, p. 19"
+    ],
+    "sentence": "In the merged task, Sonnet recalled 0.58 of nonsupport cases versus 0.95 of support cases (Table 10, p. 19)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All models, macro F1 scores (0.70, 0.64, 0.63, 0.33), direct-judgment setting, and Table 1 (p. 6) citations match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "partly",
+     "reason": "The o3 and o4-mini scores (0.72 overall macro F1; 0.70 and 0.69 contradiction F1) match the node and spans, but the bullet's comparator \"InternVL3's best direct-judgment score of 0.70\" is not in E-F2's node, numbers list, or spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "Both models' direct-judgment F1 scores on contradiction and support (0.01 vs. 0.53 for Llava-Next; 0.67 vs. 0.70 for InternVL3) and the Table 1 (p. 6) citation match the node and finding."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "partly",
+     "reason": "All four models' F1 values match Table 2 (p. 7), but the bullet's phrase \"asking models to select panels before judging lowered verification F1\" leaves out the baseline comparator stated in the finding, \"reasoning over the entire figure (R→D)\"."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "The four panel-selection F1 scores (0.70, 0.61, 0.55, 0.50), the observation that precision was lower than recall for every model, and the Table 3 (p. 7) citation match the numbers list and spans."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "Sonnet's lead and approximate 78% accuracy on basic biology figure questions match the node quote (\"correctly answering ∼78% of the questions\") and the Figure 3 (p. 8) numbers."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "All reported macro F1 scores for GPT-4o-mini (0.46 vs. 0.42 direct; 0.50 vs. 0.46 with reasoning) and Sonnet with reasoning (0.70, 0.64, 0.51) match Table 4 (p. 8) and the finding notes."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The macro F1 changes for GPT-4o (0.51 to 0.55), Llava-Next (0.33 to 0.38), and InternVL3 (0.70 to 0.55) with reasoning prompts match Table 1 (p. 6) and the finding statement."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "partly",
+     "reason": "The 101-item biology sample, panel-hint comparisons, and Sonnet exception match Figure 2 (p. 7) and the finding, but the bullet says \"improved verification\" and \"plotted score\" without naming the metric (\"weighted F1\" in the finding)."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "The 100-error o3 sample and all five error category shares (27%, 23%, 23%, 17%, 10%) on p. 17 match the node, numbers list, and spans."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "partly",
+     "reason": "Sonnet's merged-task macro F1 (0.71) and recall scores (0.58 nonsupport, 0.95 support) match Table 10 (p. 19) and the span, but the bullet's comparator \"0.70 on the original biology task\" is not explicitly attributed to Sonnet in E-F16's material, whose notes only cite a \"Table 9 three-class Biology F1 scores (0.42-0.70)\" range."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs check whether figures and captions support claims in research reports",
+    "label": "QUE Q-Q1 - How accurately can LLMs check whether figures and captions support claims in research reports",
+    "prose": "How accurately can models tell whether a research figure and its caption support a scientific claim?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs check claims against figures in research reports",
+    "label": "QUE Q-Q3 - How accurately can LLMs check claims against figures in research reports",
+    "prose": "How accurately can models check scientific claims against figures from research reports?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can vision-language models interpret scientific figures as evidence for a claim",
+    "label": "QUE Q-Q4 - How well can vision-language models interpret scientific figures as evidence for a claim",
+    "prose": "How well can vision-language models find, read, and interpret the parts of a figure that matter for a claim?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Direct judgments varied widely across models",
+    "label": "EVD E-F1 - InternVL3, Sonnet, Qwen2.5, and Llava-Next gave zero-shot direct judgments on 1,515 MuSciClaims claim and figure pairs in physics, chemistry, and biology; InternVL3 scored highest and Llava-Next lowest (F1 scores 0.70 vs. 0.64, 0.63, 0.33).",
+    "headline": "Direct judgments varied widely across models",
+    "level": "Primary evidence",
+    "result": "InternVL3 led on verification with macro F1 of 0.70, ahead of Sonnet at 0.64 and Qwen2.5 at 0.63 (Table 1, p. 6). Llava-Next scored lowest at 0.33 (Table 1, p. 6). The full extracted comparison is not yet confirmed by a human."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Reasoning models tied for the lead",
+    "label": "EVD E-F2 - o3 and o4-mini reasoned zero-shot before judging 1,515 MuSciClaims physics, chemistry, and biology claims and tied for first (F1 scores overall 0.72 each; support 0.71 each; neutral 0.74 vs. 0.76; contradict 0.70 vs. 0.69).",
+    "headline": "Reasoning models tied for the lead",
+    "level": "Primary evidence",
+    "result": "o3 and o4-mini tied at 0.72 macro F1, compared with InternVL3’s best direct-judgment score of 0.70 (Table 1, p. 6). On contradiction, o3 scored 0.70 F1 and o4-mini scored 0.69 (Table 1, p. 6)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Contradictions were harder to detect than support",
+    "label": "EVD E-F3 - Llava-Next and InternVL3 judged 1,515 MuSciClaims physics, chemistry, and biology claims zero-shot without reasoning; Llava-Next fared worst on contradictions (F1 scores overall 0.33 vs. 0.70; support 0.53 vs. 0.70; contradict 0.01 vs. 0.67).",
+    "headline": "Contradictions were harder to detect than support",
+    "level": "Primary evidence",
+    "result": "With direct judgments, Llava-Next scored 0.01 F1 on contradiction versus 0.53 on support (Table 1, p. 6). InternVL3 showed a smaller gap, scoring 0.67 on contradiction versus 0.70 on support (Table 1, p. 6)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Picking panels first did not help",
+    "label": "EVD E-F7 - 4o-mini, 4o, Sonnet, and InternVL3 judged 918 MuSciClaims biology claims; picking panels before reasoning lowered F1 scores for the first two but not the others (full figure vs. panel first 0.46 vs. 0.40; 0.56 vs. 0.47; 0.70 each; 0.58 each).",
+    "headline": "Picking panels first did not help",
+    "level": "Primary evidence",
+    "result": "On biology claims, asking models to select panels before judging lowered verification F1 from 0.46 to 0.40 for GPT-4o-mini and from 0.56 to 0.47 for GPT-4o (Table 2, p. 7). Sonnet stayed at 0.70 and InternVL3 at 0.58 (Table 2, p. 7). The full extracted comparison is not yet confirmed by a human."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models selected too many irrelevant panels",
+    "label": "EVD E-F8 - Sonnet, 4o, InternVL3, and 4o-mini picked relevant figure panels for 918 MuSciClaims biology claims; Sonnet matched the gold panel labels best (F1 scores 0.70 vs. 0.61, 0.55, 0.50).",
+    "headline": "Models selected too many irrelevant panels",
+    "level": "Primary evidence",
+    "result": "Against the reference panel labels, Sonnet led with panel selection F1 of 0.70, followed by GPT-4o at 0.61, InternVL3 at 0.55, and GPT-4o-mini at 0.50 (Table 3, p. 7). For every model, panel selection precision was lower than recall (Table 3, p. 7). The full extracted comparison is not yet confirmed by a human."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Even the best model misread figures",
+    "label": "EVD E-F10 - Sonnet, InternVL3, GPT-4o, and 4o-mini answered basic questions about MuSciClaims biology figures; Sonnet matched the human-written answers most often (exact match accuracy 78.65% vs. 68.41%, 54.90%, 42.27%).",
+    "headline": "Even the best model misread figures",
+    "level": "Primary evidence",
+    "result": "Sonnet led the tested models, matching the reference answers on about 78% of basic biology figure questions (Figure 3, p. 8). The full extracted comparison is not yet confirmed by a human."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Captions alone sometimes beat both inputs",
+    "label": "EVD E-F11 - 4o-mini judged 918 MuSciClaims biology claims better with captions alone than with figures and captions, both directly and after reasoning (F1 scores direct 0.46 vs. 0.42; after reasoning 0.50 vs. 0.46).",
+    "headline": "Captions alone sometimes beat both inputs",
+    "level": "Primary evidence",
+    "result": "GPT-4o-mini scored 0.46 macro F1 with captions alone versus 0.42 with both inputs on direct biology judgments (Table 4, p. 8). With reasoning first, it scored 0.50 versus 0.46 (Table 4, p. 8). Sonnet showed the opposite pattern with reasoning: 0.70 with both inputs, versus 0.64 with the figure alone and 0.51 with the caption alone (Table 4, p. 8)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Asking for reasoning helped some models",
+    "label": "EVD E-F4 - On MuSciClaims, zero-shot reasoning before judging improved claim verification over direct judgments for closed-source models and Llava-Next but hurt the other open-source models (F1 score gains 0.02-0.04 and 0.05; losses 0.04-0.15).",
+    "headline": "Asking for reasoning helped some models",
+    "level": "Secondary evidence",
+    "result": "Reasoning prompts raised macro F1 from 0.51 to 0.55 for GPT-4o and from 0.33 to 0.38 for Llava-Next (Table 1, p. 6). They lowered InternVL3’s score from 0.70 to 0.55 (Table 1, p. 6). The full extracted comparison is not yet confirmed by a human."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Correct panel hints improved claim judgments",
+    "label": "EVD E-F9 - 4o-mini, GPT-4o, Sonnet, and InternVL3 checked 101 MuSciClaims biology items with higher F1 scores using correct panel names than without hints; cropping to the right panel helped more except for Sonnet, whose score dipped slightly.",
+    "headline": "Correct panel hints improved claim judgments",
+    "level": "Secondary evidence",
+    "result": "On a sample of 101 biology items, giving the correct panel names improved verification compared with asking models to locate panels themselves (Figure 2, p. 7). Showing only the relevant panels generally helped more, although Sonnet’s plotted score appears slightly lower than with panel names (Figure 2, p. 7)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Domain knowledge was the largest error category",
+    "label": "EVD E-F14 - o3's 100 sampled errors from zero-shot MuSciClaims verification were most often due to lack of domain expertise (27% vs. 23% each for visual understanding and perception, 17% for combining figure and caption information, and 10% other).",
+    "headline": "Domain knowledge was the largest error category",
+    "level": "Secondary evidence",
+    "result": "Among 100 sampled o3 verification errors, the authors attributed 27% to domain expertise, compared with 23% each to visual understanding and visual perception (Appendix F, p. 17). They attributed 17% to combining figure and caption information and 10% to other causes (Appendix F, p. 17). The full extracted comparison is not yet confirmed by a human."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Merging labels did not eliminate missed cases",
+    "label": "EVD E-F16 - 4o-mini, 4o, and Sonnet zero-shot checking MuSciClaims biology claims scored similarly after merging neutral and contradict into nonsupport (binary F1 score 0.37-0.71; Sonnet after reasoning 0.68 support, 0.72 nonsupport).",
+    "headline": "Merging labels did not eliminate missed cases",
+    "level": "Secondary evidence",
+    "result": "With reasoning first, Sonnet scored 0.71 macro F1 when neutral and contradict were merged, compared with 0.70 on the original biology task (Table 10, p. 19; Table 9, p. 19). In the merged task, Sonnet recalled 0.58 of nonsupport cases versus 0.95 of support cases (Table 10, p. 19). The full extracted comparison is not yet confirmed by a human."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Most vision-language models struggle to verify scientific claims against figures without task-specific training",
+    "label": "CLM C-C1a - Most vision-language models struggle to verify scientific claims against figures without task-specific training.",
+    "prose": "Most tested vision-language models struggled to verify scientific claims from figures and captions without task-specific training."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Asking vision-language models to reason before verifying scientific claims yields at best modest gains",
+    "label": "CLM C-C1b - Asking vision-language models to reason before verifying scientific claims yields at best modest gains.",
+    "prose": "Asking models to reason before judging yielded modest gains at best and made some models worse."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence",
+    "label": "CLM C-C2 - Vision-language models recognize supporting figure evidence more easily than contradicting or unrelated evidence.",
+    "prose": "Models generally detected supporting evidence more readily than contradicting or unrelated evidence."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Vision-language models often miss the figure panel they need to verify a scientific claim",
+    "label": "CLM C-C3 - Vision-language models often miss the figure panel they need to verify a scientific claim.",
+    "prose": "Models struggled to isolate the relevant panels. They often included irrelevant panels rather than selecting only the evidence they needed."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Vision-language models struggle to combine figures and captions when verifying scientific claims",
+    "label": "CLM C-C4 - Vision-language models struggle to combine figures and captions when verifying scientific claims.",
+    "prose": "Models did not consistently gain much from seeing figures and captions together compared with seeing just one of them."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Vision-language models can misread basic features of figures used to support scientific claims",
+    "label": "CLM C-C5 - Vision-language models can misread basic features of figures used to support scientific claims.",
+    "prose": "Models sometimes misread basic visual features needed to judge a claim, even when the reading task required no complex reasoning."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Limited model coverage",
+    "label": "CVT V-V1 - The model comparison covers only 12 vision-language models.",
+    "quote": "\"However, we acknowledge that we can try more models across a spectrum of architectures, training paradigms and sizes.\" (p. 9)",
+    "headline": "Limited model coverage",
+    "prose": "The comparison does not establish how models with different designs or training would perform."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - No task-specific training",
+    "label": "CVT V-V2 - The study did not test models trained specifically for claim verification.",
+    "quote": "\"we are unable to train models for this task.\" (p. 9)",
+    "headline": "No task-specific training",
+    "prose": "The study tested prompting, not whether training on this task would improve verification."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Captions only",
+    "label": "CVT V-V3 - Models received figure captions but no other text from the research reports.",
+    "quote": "\"But our dataset is limited to using captions as the textual part of the input to models.\" (p. 9)",
+    "headline": "Captions only",
+    "prose": "Models did not receive the methods or other parts of the research reports as evidence."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Limited review of model reasoning",
+    "label": "CVT V-V4 - The study could not review model reasoning at scale because that requires expertise in narrow scientific subfields.",
+    "quote": "\"Such evaluation requires experts with incredibly specific domain expertise.\" (p. 9)",
+    "headline": "Limited review of model reasoning",
+    "prose": "The authors did not assess the quality of the explanations at scale."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - English only",
+    "label": "CVT V-V5 - The benchmark used only English-language research reports.",
+    "quote": "\"Our work only investigates English-language documents and this limits the generalizability of our findings to other languages\" (p. 9)",
+    "headline": "English only",
+    "prose": "The results do not show how models would handle research reports in other languages."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Narrow diagnostic coverage",
+    "label": "CVT V-V6 - High API costs kept o3 and o4-mini out of the full diagnostic suite.",
+    "quote": "\"we are unable to analyze it across the full spectrum of our diagnostics.\" (p. 9)",
+    "headline": "Narrow diagnostic coverage",
+    "prose": "The main diagnostics used biology items, and cost kept the top-scoring models from completing the full suite."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Annotation expertise",
+    "label": "CVT V-V7 - Graduate students with limited domain knowledge created the contradicted claims used as reference labels.",
+    "quote": "\"Our annotators are graduate students who are experts at reading figures but have limited domain knowledge.\" (p. 13)",
+    "headline": "Annotation expertise",
+    "prose": "Graduate students created the contradiction examples and avoided edits that required more subject knowledge than they had."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 4",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 5",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 6",
+    "file": "lalMuSciClaimsMultimodalScientific2025-src-table6-p16.png",
+    "pdf_page": 16,
+    "bbox": [
+     64.6,
+     399.6,
+     530.4,
+     557.0
+    ],
+    "caption": "Table 6: Model performance on the claim verification task of MUSCICLAIMS by the scientific domain of the claims when prompted to simply generate the decision (D), and when asked to reason and then generating the decision (R→D).",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1295,
+     439
+    ]
+   },
+   {
+    "cited": "table 9",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 10",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 13",
+    "file": "lalMuSciClaimsMultimodalScientific2025-src-table13-p20.png",
+    "pdf_page": 20,
+    "bbox": [
+     64.6,
+     563.1,
+     530.4,
+     761.7
+    ],
+    "caption": "Table 13: Comparison of MUSCICLAIMS against related work benchmarks across different desired characteristics for a multimodal claim verification task.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1295,
+     552
+    ]
+   },
+   {
+    "cited": "figure 2",
+    "file": "lalMuSciClaimsMultimodalScientific2025-src-figure2-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     299.8,
+     278.2,
+     532.2,
+     553.5
+    ],
+    "caption": "Figure 2: Model performance on CLAIMVERIFICATION when prompted for (or provided) localization. Providing models with hints about the relevant panels of figures im- proves their claim verification. Textual hints (TH) guide models to focus on the correct part of the full figure, showing higher performance than R→D and I→R→D. Models using visual hints (VH; relevant panel as visual input instead of full figure) perform even better. This indicates that localizing to the relevant knowledge has the potential to improve models.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     647,
+     766
+    ]
+   },
+   {
+    "cited": "figure 3",
+    "file": "lalMuSciClaimsMultimodalScientific2025-src-figure3-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     64.9,
+     238.3,
+     296.8,
+     429.9
+    ],
+    "caption": "Figure 3: Model performance on BASICVISUALUN- DERSTANDING. Models fail to answer basic questions about components of figures associated with claims.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     645,
+     534
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 6",
+   "table 13",
+   "figure 2",
+   "figure 3"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "lalMuSciClaimsMultimodalScientific2025-src-table13-p20.png",
+    "found": true
+   },
+   {
+    "embed": "lalMuSciClaimsMultimodalScientific2025-src-table6-p16.png",
+    "found": true
+   },
+   {
+    "embed": "lalMuSciClaimsMultimodalScientific2025-src-figure3-p8.png",
+    "found": true
+   },
+   {
+    "embed": "lalMuSciClaimsMultimodalScientific2025-src-figure2-p7.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 205.3,
+  "src_local": 83.2,
+  "src_paper": 288.5
+ }
+}

@@ -1,0 +1,1451 @@
+{
+ "status": "test, not validated",
+ "citekey": "lettnerNewPeerReviewer2026",
+ "citekey_resolution": {
+  "citekey": "lettnerNewPeerReviewer2026",
+  "how": "generated",
+  "doi": "10.17219/acem/216070",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.17219/acem/216070",
+   "arxiv_id": null,
+   "first_author": "lettner",
+   "title": "A new peer reviewer? Comparing AI with human performance in randomized controlled trial risk-of-bias assessment",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-06_o5b-h2a",
+ "paper_folder": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+ "source_pdf": {
+  "file": "pipeline/runs/2026-12-06_o5b-h2a/Lettner-et-al-2026-A-new-peer-reviewer-Comparing/combined.pdf",
+  "sha256": "1176adca7065a5eee47d7dde1932faaf31eb294c4dda1034e7aefd360df49cdf"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 8,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 56764,
+  "tokens_out": 3900,
+  "usd_batch_price": 0.0763,
+  "judge_usd_batch_price": 0.0592,
+  "tools_usd_batch_price": 0.0009,
+  "seconds_submit_to_answer": 124.6
+ },
+ "date_utc": "2026-12-06T20:48:43+00:00",
+ "summary": {
+  "flags_for_human_examination": 9,
+  "numbers": {
+   "found_in_paper": 39
+  },
+  "quotes": {
+   "located": 11
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 32,
+    "status": "checked",
+    "matched": 9,
+    "cells": 9
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 6,
+   "ok": 14
+  },
+  "copied_tables": 1,
+  "summary_words": 111,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 5
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C2",
+   "C-C3",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q4",
+   "V-V1",
+   "V-V10",
+   "V-V11",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8",
+   "V-V9"
+  ],
+  "left_out": [
+   "C-C4",
+   "E-F11",
+   "E-F12",
+   "E-F6"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 2,
+   "Instruments & Guidelines": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['13'] has no table, figure or page citation",
+   "context": "The final sample contained 13 English-language orthopedic trials with full text and clear reporting of randomization and blinding (Study design and Study selection, p. 14"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '4,', '2'] has no table, figure or page citation",
+   "context": "They matched each other on every Q3 rating, yet each differed from the expert on five Q3 ratings (Tables 3 and 4, pp. 1448 and 2)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.792', '0.787'] has no table, figure or page citation",
+   "context": "For JBI ratings, tau was 0.792 for the human pair and 0.787 for the model pair (Correlation of reviewer pairs, p. 1448)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.612', '0.706'] has no table, figure or page citation",
+   "context": "All model–human pairs had lower JBI tau values, ranging from 0.612 to 0.706 (Correlation of reviewer pairs, p. 1448)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['15', '169', '13'] has no table, figure or page citation",
+   "context": "JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for ChatGPT and 13 for DeepSeek (Magnitude of discrepancies, p. 2)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4', '169'] has no table, figure or page citation",
+   "context": "The less experienced reviewer reversed the expert’s JBI judgment on 4 of 169 items (Magnitude of discrepancies, p. 2)."
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "All deviation percentages match Table 3, but the bullet names \"allocation concealment and trial design adequacy\" without domain codes, whereas the E-F5 material only identifies those items as \"Q2 and Q13\" and does not state their domain names.",
+   "bullet": "- [[E-F5]] **The less experienced reviewer differed less often.** Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.6"
+  },
+  {
+   "kind": "quote",
+   "what": "S-30 (tripod-6c): quality-signal quote not located in the PDF text",
+   "quote": "In both systems, all deep reasoning functionalities (i.e., ... and DeepThink in DS) were enabled."
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C2",
+    "C-C3",
+    "C-C5",
+    "E-F1",
+    "E-F10",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q4",
+    "V-V1",
+    "V-V10",
+    "V-V11",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8",
+    "V-V9"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "context": "- **Tools.** ChatGPT, a large language model identified as GPT-4 in the software table (Table 1, p. 1447)."
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "context": "- **Sample.** Initial and excluded counts were not reported. The final sample contained 13 English-language orthopedic trials with full text and clear reporting of random"
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "context": "- [[E-F1]] **All raters matched on some checklist items.** Primary finding. On the JBI appraisal, the models and both humans gave identical ratings on Q8 and Q9 for all 1"
+   },
+   {
+    "number": "92.30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5
+    ],
+    "context": "- [[E-F1]] **All raters matched on some checklist items.** Primary finding. On the JBI appraisal, the models and both humans gave identical ratings on Q8 and Q9 for all 1"
+   },
+   {
+    "number": "84.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5
+    ],
+    "context": "- [[E-F1]] **All raters matched on some checklist items.** Primary finding. On the JBI appraisal, the models and both humans gave identical ratings on Q8 and Q9 for all 1"
+   },
+   {
+    "number": "38.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F2]] **Trial design drew the least agreement.** Primary finding. All four raters matched least often on JBI trial design adequacy, Q13, at 38.46% (Table 2, p. 1448)"
+   },
+   {
+    "number": "46.15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F2]] **Trial design drew the least agreement.** Primary finding. All four raters matched least often on JBI trial design adequacy, Q13, at 38.46% (Table 2, p. 1448)"
+   },
+   {
+    "number": "53.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4
+    ],
+    "context": "- [[E-F2]] **Trial design drew the least agreement.** Primary finding. All four raters matched least often on JBI trial design adequacy, Q13, at 38.46% (Table 2, p. 1448)"
+   },
+   {
+    "number": "17.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F3]] **ChatGPT differed from the expert on key items.** Primary finding. ChatGPT’s mean JBI rating deviation from the expert was 17.77% (Table 3, p. 1448). Its JBI "
+   },
+   {
+    "number": "38.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4
+    ],
+    "context": "- [[E-F3]] **ChatGPT differed from the expert on key items.** Primary finding. ChatGPT’s mean JBI rating deviation from the expert was 17.77% (Table 3, p. 1448). Its JBI "
+   },
+   {
+    "number": "17.18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F4]] **DeepSeek showed a similar pattern of disagreement.** Primary finding. DeepSeek’s mean JBI rating deviation from the expert was 17.18% (Table 3, p. 1448). Its"
+   },
+   {
+    "number": "38.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4
+    ],
+    "context": "- [[E-F4]] **DeepSeek showed a similar pattern of disagreement.** Primary finding. DeepSeek’s mean JBI rating deviation from the expert was 17.18% (Table 3, p. 1448). Its"
+   },
+   {
+    "number": "30.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F4]] **DeepSeek showed a similar pattern of disagreement.** Primary finding. DeepSeek’s mean JBI rating deviation from the expert was 17.18% (Table 3, p. 1448). Its"
+   },
+   {
+    "number": "154",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They "
+   },
+   {
+    "number": "169",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They "
+   },
+   {
+    "number": "91.12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     8
+    ],
+    "context": "- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They "
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "context": "- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- **The models agreed with each other more often.** Primary finding. ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2). They "
+   },
+   {
+    "number": "0.792",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F8]] **Human and model pairs ranked items similarly.** Primary finding. Kendall’s tau measures how similarly raters order items. For JBI ratings, tau was 0.792 for "
+   },
+   {
+    "number": "0.787",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F8]] **Human and model pairs ranked items similarly.** Primary finding. Kendall’s tau measures how similarly raters order items. For JBI ratings, tau was 0.792 for "
+   },
+   {
+    "number": "0.612",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F8]] **Human and model pairs ranked items similarly.** Primary finding. Kendall’s tau measures how similarly raters order items. For JBI ratings, tau was 0.792 for "
+   },
+   {
+    "number": "0.706",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F8]] **Human and model pairs ranked items similarly.** Primary finding. Kendall’s tau measures how similarly raters order items. For JBI ratings, tau was 0.792 for "
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F9]] **Model ratings correlated most strongly with each other.** Primary finding. Pearson’s r measures linear association, not exact agreement. For coded JBI rating"
+   },
+   {
+    "number": "0.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F9]] **Model ratings correlated most strongly with each other.** Primary finding. Pearson’s r measures linear association, not exact agreement. For coded JBI rating"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F9]] **Model ratings correlated most strongly with each other.** Primary finding. Pearson’s r measures linear association, not exact agreement. For coded JBI rating"
+   },
+   {
+    "number": "0.76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F9]] **Model ratings correlated most strongly with each other.** Primary finding. Pearson’s r measures linear association, not exact agreement. For coded JBI rating"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     8
+    ],
+    "context": "- [[E-F10]] **Models more often gave the opposite answer.** Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for C"
+   },
+   {
+    "number": "169",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- [[E-F10]] **Models more often gave the opposite answer.** Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for C"
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "context": "- [[E-F10]] **Models more often gave the opposite answer.** Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for C"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9
+    ],
+    "context": "- [[E-F10]] **Models more often gave the opposite answer.** Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for C"
+   },
+   {
+    "number": "169",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- [[E-F10]] **Models more often gave the opposite answer.** Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for C"
+   },
+   {
+    "number": "10.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F5]] **The less experienced reviewer differed less often.** Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compar"
+   },
+   {
+    "number": "17.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F5]] **The less experienced reviewer differed less often.** Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compar"
+   },
+   {
+    "number": "17.18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F5]] **The less experienced reviewer differed less often.** Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compar"
+   },
+   {
+    "number": "23.10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F5]] **The less experienced reviewer differed less often.** Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compar"
+   },
+   {
+    "number": "151",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F7]] **The human pair matched on most items.** Secondary finding. The experienced and less experienced reviewers gave identical JBI ratings on 151 of 169 items, or "
+   },
+   {
+    "number": "169",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- [[E-F7]] **The human pair matched on most items.** Secondary finding. The experienced and less experienced reviewers gave identical JBI ratings on 151 of 169 items, or "
+   },
+   {
+    "number": "89.34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F7]] **The human pair matched on most items.** Secondary finding. The experienced and less experienced reviewers gave identical JBI ratings on 151 of 169 items, or "
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "Instead, they tended to default to a more general, study-level interpretation",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "1450"
+    ],
+    "cited_printed": "1450",
+    "page_ok": true
+   },
+   {
+    "quote": "AI systems were more likely to overlook or misinterpret these cues",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "1450"
+    ],
+    "cited_printed": "1450",
+    "page_ok": true
+   },
+   {
+    "quote": "even when outputs appear accurate, the underlying reasoning is often not accessible.",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "1450"
+    ],
+    "cited_printed": "1450",
+    "page_ok": true
+   },
+   {
+    "quote": "the tendency of users to accept AI-generated outputs uncritically, even when they may conflict with expert judgement.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "may not fully capture the heterogeneity of reporting practices across medical disciplines.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "an experimental framework for comparing models but may not fully reflect",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "the use of a single expert reviewer as the reference standard",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "the study did not evaluate practical workflow metrics, such as appraisal time, resource utilization, or user satisfaction",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "given the rapid evolution of AI systems and the growing landscape of open-source alternatives",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "each model was queried only once per article, and prompts were not repeated",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   },
+   {
+    "quote": "this apparent self-verification does not necessarily ensure that the tool was applied accurately",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "1451"
+    ],
+    "cited_printed": "1451",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 111,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 32,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 3,
+    "printed_page": "1447",
+    "cells": 9,
+    "matched": 9,
+    "by_result": {
+     "exact": 9
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "13"
+    ],
+    "sentence": "The final sample contained 13 English-language orthopedic trials with full text and clear reporting of randomization and blinding (Study design and Study selection, p. 14"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "13"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 1448"
+    ],
+    "sentence": "On the JBI appraisal, the models and both humans gave identical ratings on Q8 and Q9 for all 13 trials (Table 2, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "92.30",
+     "84.60"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 1448"
+    ],
+    "sentence": "Four-rater JBI agreement was 92.30% on Q6 and 84.60% each on Q1, Q10, and Q12 (Table 2, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "38.46"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 1448"
+    ],
+    "sentence": "All four raters matched least often on JBI trial design adequacy, Q13, at 38.46% (Table 2, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "46.15",
+     "53.80"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 1448"
+    ],
+    "sentence": "Four-rater JBI agreement was also low on Q7 at 46.15% and baseline comparability, Q3, at 53.80% (Table 2, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "17.77"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 1448"
+    ],
+    "sentence": "ChatGPT’s mean JBI rating deviation from the expert was 17.77% (Table 3, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "38.50"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 1448"
+    ],
+    "sentence": "Its JBI ratings differed from the expert’s on 38.50% of trials each for Q2, Q3, Q7, and Q13 (Table 3, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "17.18"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 1448"
+    ],
+    "sentence": "DeepSeek’s mean JBI rating deviation from the expert was 17.18% (Table 3, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "38.50",
+     "30.80"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 1448"
+    ],
+    "sentence": "Its JBI ratings differed from the expert’s on 38.50% of trials each for Q2, Q3, and Q7, and 30.80% for Q13 (Table 3, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "154",
+     "169",
+     "91.12"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 2"
+    ],
+    "sentence": "ChatGPT and DeepSeek gave identical JBI ratings on 154 of 169 items, or 91.12% (Table 4, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "4,",
+     "2"
+    ],
+    "sentence": "They matched each other on every Q3 rating, yet each differed from the expert on five Q3 ratings (Tables 3 and 4, pp. 1448 and 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.792",
+     "0.787"
+    ],
+    "sentence": "For JBI ratings, tau was 0.792 for the human pair and 0.787 for the model pair (Correlation of reviewer pairs, p. 1448)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.612",
+     "0.706"
+    ],
+    "sentence": "All model–human pairs had lower JBI tau values, ranging from 0.612 to 0.706 (Correlation of reviewer pairs, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.91",
+     "0.89"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 5, p. 2"
+    ],
+    "sentence": "For coded JBI ratings, Pearson’s r was 0.91 between models and 0.89 between humans (Table 5, p. 2)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.64",
+     "0.76"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 5, p. 2"
+    ],
+    "sentence": "For model–human pairs, Pearson’s r on coded JBI ratings ranged from 0.64 to 0.76 (Table 5, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "15",
+     "169",
+     "13"
+    ],
+    "sentence": "JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for ChatGPT and 13 for DeepSeek (Magnitude of discrepancies, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4",
+     "169"
+    ],
+    "sentence": "The less experienced reviewer reversed the expert’s JBI judgment on 4 of 169 items (Magnitude of discrepancies, p. 2)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "10.66",
+     "17.77",
+     "17.18"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 1448"
+    ],
+    "sentence": "The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compared with 17.77% for ChatGPT and 17.18% for DeepSeek (Table 3, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "23.10"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 1448"
+    ],
+    "sentence": "That reviewer’s highest JBI deviation from the expert was 23.10%, on both allocation concealment and trial design adequacy (Table 3, p. 1448)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "151",
+     "169",
+     "89.34"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 2"
+    ],
+    "sentence": "The experienced and less experienced reviewers gave identical JBI ratings on 151 of 169 items, or 89.34% (Table 4, p. 2)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All numbers, domains, rater counts, and Table 2 page references match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "All agreement percentages, JBI domain labels, and Table 2 page references match the node, numbers list, and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All deviation percentages, zero-deviation domains, and Table 3 page references for ChatGPT match the provided material."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "All deviation percentages, zero-deviation domains, and Table 3 page references for DeepSeek match the provided material."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "All Kendall's tau values, pair comparisons, and page references match the node, numbers list, and spans."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "All Pearson's r values, pair comparisons, and Table 5 page references match the provided material."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "All binary reversal counts out of 169 items for ChatGPT, DeepSeek, and the less experienced reviewer match the numbers list and spans."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "All deviation percentages match Table 3, but the bullet names \"allocation concealment and trial design adequacy\" without domain codes, whereas the E-F5 material only identifies those items as \"Q2 and Q13\" and does not state their domain names."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The overall agreement count, percentage, perfect-match domains, and Table 4 page references all match the provided material."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How accurately can LLMs assess the methodological rigor of randomized trial reports",
+    "prose": "How accurately can large language models judge the methods described in randomized trial reports?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q2 - How well can LLMs match expert reviewers' judgments about risk of bias in randomized trials",
+    "prose": "How closely do model ratings of risk of bias match an expert reviewer’s ratings?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q3 - How accurately can LLMs assess the methodological rigor of randomized trial reports",
+    "prose": "How well do model and human appraisals of randomized trials match when both use the same checklist?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - On which risk-of-bias criteria do LLMs agree or disagree with expert reviewers of randomized trials",
+    "label": "QUE Q-Q4 - On which risk-of-bias criteria do LLMs agree or disagree with expert reviewers of randomized trials",
+    "prose": "On which checklist items do models agree or disagree with an expert reviewer?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - All raters matched on some checklist items",
+    "label": "EVD E-F1 - ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and agreed with both human raters most on Q8 and Q9 (100%; Q6 92.3%; Q1, Q10 and Q12 84.6%).",
+    "headline": "All raters matched on some checklist items",
+    "level": null,
+    "result": "Primary finding. On the JBI appraisal, the models and both humans gave identical ratings on Q8 and Q9 for all 13 trials (Table 2, p. 1448). Four-rater JBI agreement was 92.30% on Q6 and 84.60% each on Q1, Q10, and Q12 (Table 2, p. 1448)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Trial design drew the least agreement",
+    "label": "EVD E-F2 - ChatGPT-4 and DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and agreed with both human raters least on Q13, Q7 and Q3 (38.5%, 46.2% and 53.8%, respectively).",
+    "headline": "Trial design drew the least agreement",
+    "level": null,
+    "result": "Primary finding. All four raters matched least often on JBI trial design adequacy, Q13, at 38.46% (Table 2, p. 1448). Four-rater JBI agreement was also low on Q7 at 46.15% and baseline comparability, Q3, at 53.80% (Table 2, p. 1448)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT differed from the expert on key items",
+    "label": "EVD E-F3 - ChatGPT-4 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and differed from the expert (mean deviation 17.77%; Q8, Q9 and Q11 0%; Q2, Q3, Q7 and Q13 38.5%).",
+    "headline": "ChatGPT differed from the expert on key items",
+    "level": null,
+    "result": "Primary finding. ChatGPT’s mean JBI rating deviation from the expert was 17.77% (Table 3, p. 1448). Its JBI ratings differed from the expert’s on 38.50% of trials each for Q2, Q3, Q7, and Q13 (Table 3, p. 1448). ChatGPT matched the expert on every JBI rating for Q8, Q9, and Q11 (Table 3, p. 1448)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek showed a similar pattern of disagreement",
+    "label": "EVD E-F4 - DeepSeek-R1 appraised 13 orthopedic trials from KSSTA and the Journal of Experimental Orthopaedics with the JBI checklist and differed from the expert (mean deviation 17.18%; Q8, Q9, Q11 and Q12 0%; Q2, Q3 and Q7 38.5%).",
+    "headline": "DeepSeek showed a similar pattern of disagreement",
+    "level": null,
+    "result": "Primary finding. DeepSeek’s mean JBI rating deviation from the expert was 17.18% (Table 3, p. 1448). Its JBI ratings differed from the expert’s on 38.50% of trials each for Q2, Q3, and Q7, and 30.80% for Q13 (Table 3, p. 1448). DeepSeek matched the expert on every JBI rating for Q8, Q9, Q11, and Q12 (Table 3, p. 1448)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Human and model pairs ranked items similarly",
+    "label": "EVD E-F8 - ChatGPT-4 and DeepSeek-R1 gave 169 JBI ratings of orthopedic trials and lined up more closely with each other than either did with either human reviewer (Kendall's tau 0.787 vs. 0.612-0.706; human pair 0.792).",
+    "headline": "Human and model pairs ranked items similarly",
+    "level": null,
+    "result": "Primary finding. Kendall’s tau measures how similarly raters order items. For JBI ratings, tau was 0.792 for the human pair and 0.787 for the model pair (Correlation of reviewer pairs, p. 1448). All model–human pairs had lower JBI tau values, ranging from 0.612 to 0.706 (Correlation of reviewer pairs, p. 1448)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model ratings correlated most strongly with each other",
+    "label": "EVD E-F9 - ChatGPT-4 and DeepSeek-R1 gave 169 JBI ratings of orthopedic trials, and their ratings correlated more strongly with each other than any pair involving a human reviewer (Pearson's r 0.91 vs. 0.64-0.76 for mixed pairs and 0.89 for humans).",
+    "headline": "Model ratings correlated most strongly with each other",
+    "level": null,
+    "result": "Primary finding. Pearson’s r measures linear association, not exact agreement. For coded JBI ratings, Pearson’s r was 0.91 between models and 0.89 between humans (Table 5, p. 2). For model–human pairs, Pearson’s r on coded JBI ratings ranged from 0.64 to 0.76 (Table 5, p. 2)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models more often gave the opposite answer",
+    "label": "EVD E-F10 - ChatGPT-4 and DeepSeek-R1 appraised orthopedic trials with the JBI checklist and reversed the expert's yes or no judgments more often than the novice did across 169 ratings (8.9% and 7.7% vs. 2.4%).",
+    "headline": "Models more often gave the opposite answer",
+    "level": null,
+    "result": "Primary finding. JBI Yes-to-No or No-to-Yes reversals relative to the expert occurred on 15 of 169 items for ChatGPT and 13 for DeepSeek (Magnitude of discrepancies, p. 2). The less experienced reviewer reversed the expert’s JBI judgment on 4 of 169 items (Magnitude of discrepancies, p. 2)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The less experienced reviewer differed less often",
+    "label": "EVD E-F5 - Novice reviewer R2 appraised 13 orthopedic randomized trials with the revised JBI checklist and provided a human benchmark by differing from expert R1 (mean deviation 10.66%; domain range 0-23.10%).",
+    "headline": "The less experienced reviewer differed less often",
+    "level": null,
+    "result": "Secondary finding. The less experienced reviewer’s mean JBI deviation from the expert was 10.66%, compared with 17.77% for ChatGPT and 17.18% for DeepSeek (Table 3, p. 1448). That reviewer’s highest JBI deviation from the expert was 23.10%, on both allocation concealment and trial design adequacy (Table 3, p. 1448)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The human pair matched on most items",
+    "label": "EVD E-F7 - Novice reviewer R2 and expert R1 appraised 13 orthopedic randomized trials with the revised JBI checklist and set a human benchmark for agreement (89.34% overall; 151 of 169 ratings; domain range 76.90-100%).",
+    "headline": "The human pair matched on most items",
+    "level": null,
+    "result": "Secondary finding. The experienced and less experienced reviewers gave identical JBI ratings on 151 of 169 items, or 89.34% (Table 4, p. 2). Their JBI ratings matched on every item for Q8, Q9, Q10, and Q12 (Table 4, p. 2)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can reliably assess risk of bias when checklist criteria are clear and predictable",
+    "label": "CLM C-C1 - LLMs can reliably assess risk of bias when checklist criteria are clear and predictable.",
+    "prose": "The authors argue that models can handle clear, predictable checklist items. The observed matches show agreement in this sample, not that the models applied the checklist correctly."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can reverse expert judgments, casting doubt on standalone appraisal of risk of bias",
+    "label": "CLM C-C2 - LLMs can reverse expert judgments, casting doubt on standalone appraisal of risk of bias.",
+    "prose": "Both models sometimes gave the opposite risk-of-bias judgment from the expert. Those reversals argue against using either model as a standalone reviewer."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Moderately trained human reviewers may outperform LLMs when risk-of-bias judgments require interpretation",
+    "label": "CLM C-C3 - Moderately trained human reviewers may outperform LLMs when risk-of-bias judgments require interpretation.",
+    "prose": "The less experienced reviewer matched the expert more closely than either model did, including on several items that required interpretation. That comparison does not establish a general advantage for human reviewers."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs may complement human appraisal by screening objective criteria while reviewers make interpretive judgments",
+    "label": "CLM C-C5 - LLMs may complement human appraisal by screening objective criteria while reviewers make interpretive judgments.",
+    "prose": "The authors propose using models to screen objective criteria while trained reviewers make interpretive judgments. The study did not test whether that workflow saves time."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Whole-trial ratings can miss outcome differences",
+    "label": "CVT V-V1 - Both models tended to judge risk of bias for whole trials rather than for individual outcomes as the revised checklist required.",
+    "quote": "\"Instead, they tended to default to a more general, study-level interpretation\" (p. 1450)",
+    "headline": "Whole-trial ratings can miss outcome differences",
+    "prose": "The models often rated the trial as a whole instead of judging bias separately for each outcome."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Evidence scattered across reports was harder to use",
+    "label": "CVT V-V2 - The models sometimes missed or misread trial methods described indirectly or scattered across the report.",
+    "quote": "\"AI systems were more likely to overlook or misinterpret these cues\" (p. 1450)",
+    "headline": "Evidence scattered across reports was harder to use",
+    "prose": "The authors describe models overlooking or misreading methods reported indirectly or in different parts of a report."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Matching ratings can be hard to audit",
+    "label": "CVT V-V3 - The models' underlying reasoning was often inaccessible, making individual risk-of-bias judgments hard to audit.",
+    "quote": "\"even when outputs appear accurate, the underlying reasoning is often not accessible.\" (p. 1450)",
+    "headline": "Matching ratings can be hard to audit",
+    "prose": "A model can match the expert without showing which passages support its judgment."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Reviewers may accept model ratings without checking",
+    "label": "CVT V-V4 - Reviewers may accept AI risk-of-bias judgments without checking them against expert judgment.",
+    "quote": "\"the tendency of users to accept AI-generated outputs uncritically, even when they may conflict with expert judgement.\" (p. 1451)",
+    "headline": "Reviewers may accept model ratings without checking",
+    "prose": "The authors flag automation bias as a risk, not a measured outcome."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The sample was narrow",
+    "label": "CVT V-V5 - The small sample of orthopedic randomized trials limits how well the results generalize to other medical fields.",
+    "quote": "\"may not fully capture the heterogeneity of reporting practices across medical disciplines.\" (p. 1451)",
+    "headline": "The sample was narrow",
+    "prose": "The study selected recent orthopedic trials with clear reporting of randomization and blinding. The results"
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The reasoning setup is unclear",
+    "label": "CVT V-V6 - The study's deep-reasoning setup may not reflect how the models perform in other configurations.",
+    "quote": "\"an experimental framework for comparing models but may not fully reflect\" (p. 1451)",
+    "headline": "The reasoning setup is unclear",
+    "prose": "The Methods prose says DeepThink was enabled, while the software table describes a flag to deactivate it. The authors describe"
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - One expert is not a consensus benchmark",
+    "label": "CVT V-V7 - The benchmark used a single expert's judgments rather than a consensus or an adjudicated reference.",
+    "quote": "\"the use of a single expert reviewer as the reference standard\" (p. 1451)",
+    "headline": "One expert is not a consensus benchmark",
+    "prose": "Disagreement with the expert does not by itself establish that the model was wrong."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The study did not measure workflow effects",
+    "label": "CVT V-V8 - The study did not measure workflow outcomes such as appraisal time, resource use or user satisfaction.",
+    "quote": "\"the study did not evaluate practical workflow metrics, such as appraisal time, resource utilization, or user satisfaction\" (p. 1451)",
+    "headline": "The study did not measure workflow effects",
+    "prose": "The comparison cannot show whether a model saves work after reviewers check and correct its ratings."
+   },
+   "V-V9": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The results apply to the versions tested",
+    "label": "CVT V-V9 - The findings reflect the model versions tested and may not hold as AI systems change.",
+    "quote": "\"given the rapid evolution of AI systems and the growing landscape of open-source alternatives\" (p. 1451)",
+    "headline": "The results apply to the versions tested",
+    "prose": "Newer model versions may produce different ratings."
+   },
+   "V-V10": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The study did not test repeatability",
+    "label": "CVT V-V10 - Each model rated each report only once, so the study could not assess run-to-run reproducibility.",
+    "quote": "\"each model was queried only once per article, and prompts were not repeated\" (p. 1451)",
+    "headline": "The study did not test repeatability",
+    "prose": "Agreement between the models does not tell us whether either model would give the same ratings again."
+   },
+   "V-V11": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Naming the right checklist is not enough",
+    "label": "CVT V-V11 - The models' claims that they used the revised checklist did not verify that they applied it correctly.",
+    "quote": "\"this apparent self-verification does not necessarily ensure that the tool was applied accurately\" (p. 1451)",
+    "headline": "Naming the right checklist is not enough",
+    "prose": "Both models identified the revised tool, but that did not show they applied it as intended."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "lettnerNewPeerReviewer2026-src-table1-p3.png",
+    "pdf_page": 3,
+    "bbox": [
+     39.4,
+     71.7,
+     550.0,
+     210.3
+    ],
+    "caption": "Table 1. Software specifications",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1419,
+     386
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "lettnerNewPeerReviewer2026-src-table2-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     45.0,
+     71.2,
+     294.9,
+     302.6
+    ],
+    "caption": "Table 2. Inter-reviewer agreement",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     695,
+     644
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "lettnerNewPeerReviewer2026-src-table3-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     45.0,
+     531.4,
+     555.7,
+     781.9
+    ],
+    "caption": "Table 3. Deviation rates from R1",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1419,
+     696
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "lettnerNewPeerReviewer2026-src-table4-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     39.4,
+     71.2,
+     289.2,
+     331.3
+    ],
+    "caption": "Table 4. Pairwise agreement between human reviewers and AI models",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     695,
+     724
+    ]
+   },
+   {
+    "cited": "table 5",
+    "file": "lettnerNewPeerReviewer2026-src-table5-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     39.4,
+     559.7,
+     550.0,
+     628.1
+    ],
+    "caption": "Table 5. Inter-rater correlation (Pearson’s correlation coefficient)",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1419,
+     191
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4",
+   "table 5"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-30",
+     "signal": "tripod-6c",
+     "quote": "In both systems, all deep reasoning functionalities (i.e., ... and DeepThink in DS) were enabled."
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "lettnerNewPeerReviewer2026-src-table1-p3.png",
+    "found": true
+   },
+   {
+    "embed": "lettnerNewPeerReviewer2026-src-table2-p4.png",
+    "found": true
+   },
+   {
+    "embed": "lettnerNewPeerReviewer2026-src-table3-p4.png",
+    "found": true
+   },
+   {
+    "embed": "lettnerNewPeerReviewer2026-src-table5-p5.png",
+    "found": true
+   },
+   {
+    "embed": "lettnerNewPeerReviewer2026-src-table4-p5.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 124.6,
+  "src_judge_wait": 205.3,
+  "src_local": 10.0,
+  "src_paper": 339.9
+ }
+}

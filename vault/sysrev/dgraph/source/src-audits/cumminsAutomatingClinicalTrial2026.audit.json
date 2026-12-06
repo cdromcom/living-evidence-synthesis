@@ -1,0 +1,2838 @@
+{
+ "status": "test, not validated",
+ "citekey": "cumminsAutomatingClinicalTrial2026",
+ "citekey_resolution": {
+  "citekey": "cumminsAutomatingClinicalTrial2026",
+  "how": "generated",
+  "doi": "10.64898/2026.07.30.26358885",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.64898/2026.07.30.26358885",
+   "arxiv_id": null,
+   "first_author": "cummins",
+   "title": "Automating clinical trial outcome identification and misreporting detection using RegCheck",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_o3-e4b-h1a",
+ "paper_folder": "Cummins-et-al-2026-Automating-clinical-trial-out",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H1-reporting-guidelines-and-misreporting/Cummins et al. - 2026 - Automating clinical trial outcome identification and misreporting detection using RegCheck.pdf",
+  "sha256": "724258504056485bf03dafb57d449a6c2e1bab5b7bec6b48be542059fad10cb8"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 3,
+   "partly": 3
+  }
+ },
+ "cost": {
+  "tokens_in": 39868,
+  "tokens_out": 3144,
+  "usd_batch_price": 0.0556,
+  "judge_usd_batch_price": 0.0705,
+  "tools_usd_batch_price": 0.0015,
+  "seconds_submit_to_answer": 148.3
+ },
+ "date_utc": "2026-12-06T20:48:44+00:00",
+ "summary": {
+  "flags_for_human_examination": 72,
+  "numbers": {
+   "found_in_paper": 110
+  },
+  "quotes": {
+   "located": 4,
+   "not_located": 7
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 44,
+    "status": "checked",
+    "matched": 7,
+    "cells": 8
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 10,
+   "not_on_cited_page": 15
+  },
+  "copied_tables": 1,
+  "summary_words": 104,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C3",
+   "C-C4",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F2",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q10",
+   "Q-Q4",
+   "Q-Q5",
+   "Q-Q6",
+   "Q-Q9",
+   "V-V1",
+   "V-V10",
+   "V-V11",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8",
+   "V-V9"
+  ],
+  "left_out": [
+   "C-C2a",
+   "C-C2b",
+   "E-F13",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q7",
+   "Q-Q8"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Scripts & Packages": 2,
+   "Platforms & Apps": 2,
+   "PLMs": 1,
+   "LLMs": 1,
+   "Instruments & Guidelines": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word GROBID"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2010'] has no table, figure or page citation",
+   "context": "**CONSORT 2010:** Reporting guidance used to judge outcome reporting (Strengths and Limitations, p. 353)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['67', '5', '62'] has no table, figure or page citation",
+   "context": "**Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2', '1', '236'] has no table, figure or page citation",
+   "context": "They excluded 2 for late prespecification and 1 for a Letter-format parsing problem, and omitted part of another trial after a protocol ingestion problem (Sample Characte"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['59', '40', '19'] has no table, figure or page citation",
+   "context": "The final sample included 59 trials, with 40 checked against registrations and 19 against protocols (Sample Characteristics, p. 236)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.2', '1,195', '1,311', '95', '86.8', '94.9'] not printed in ['Table 1, p. 257']",
+   "context": "Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95% confidence interval [CI], 86.8% to 94.9%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['116'] has no table, figure or page citation",
+   "context": "RegCheck missed 116 COMPare outcomes (RQ1: Outcome Extraction Accuracy, p. 236)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['83.6', '999', '1,195', '95', '73.8', '93.0'] not printed in ['Table 1, p. 257']",
+   "context": "Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-prespecified labels in 83.6% of cases (999 of 1,195; 95% CI, 73.8% to 93.0%) (Table 1, p. 257"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['77.6', '589', '759', '95', '64.4', '92.5'] not printed in ['Table 3, p. 273']",
+   "context": "Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI, 64.4% to 92.5%) (Table 3, p. 273)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['93.3', '83', '89', '95', '84.3', '100.0'] not printed in ['Table 3, p. 273']",
+   "context": "It correctly classified 93.3% of primary outcomes (83 of 89; 95% CI, 84.3% to 100.0%) (Table 3, p. 273)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['94.2', '327', '347', '95', '89.5', '97.7'] not printed in ['Table 3, p. 273']",
+   "context": "It correctly classified 94.2% of non-prespecified outcomes (327 of 347; 95% CI, 89.5% to 97.7%) (Table 3, p. 273)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['85.6', '855', '999', '95', '81.6', '89.2'] not printed in ['Table 1, p. 257']",
+   "context": "RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly identified and classified outcomes (855 of 999; 95% CI, 81.6% to 89.2%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['90.6', '481', '531', '95', '85.3', '94.7'] not printed in ['Table 1, p. 257']",
+   "context": "Sensitivity, the share of COMPare misreporting cases RegCheck flagged, was 90.6% (481 of 531; 95% CI, 85.3% to 94.7%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['79.9', '374', '468', '95', '73.7', '85.5'] not printed in ['Table 1, p. 257']",
+   "context": "Specificity, the share of COMPare accurate-reporting cases RegCheck cleared, was 79.9% (374 of 468; 95% CI, 73.7% to 85.5%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['94', '50'] not printed in ['Table 4, p. 308']",
+   "context": "Against COMPare, RegCheck made 94 false flags and missed 50 misreporting cases (Table 4, p. 308)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['94.8', '947', '999', '95', '92.5', '96.8'] not printed in ['Table 1, p. 257']",
+   "context": "Against the revised benchmark, RegCheck’s misreporting accuracy was 94.8% (947 of 999; 95% CI, 92.5% to 96.8%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['97.3', '538', '553', '95', '94.7', '99.3'] not printed in ['Table 1, p. 257']",
+   "context": "Misreporting sensitivity rose to 97.3% (538 of 553; 95% CI, 94.7% to 99.3%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.7', '409', '446', '95', '88.0', '95.1'] not printed in ['Table 1, p. 257']",
+   "context": "Specificity for accurate reporting rose to 91.7% (409 of 446; 95% CI, 88.0% to 95.1%) (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['5.94', '59'] not printed in ['Table 1, p. 257']",
+   "context": "The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. 257)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['351.55', '187.59', '163.96'] has no table, figure or page citation",
+   "context": "They reported $351.55 in total costs, with $187.59 for model-related costs and $163.96 for protocol parsing (RQ4: Cost, p. 287)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['95.3', '95', '91.4', '98.1', '69.0', '95', '54.5', '86.8'] has no table, figure or page citation",
+   "context": "Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 91.4% to 98.1%) and 69.0% for protocols (95% CI, 54.5% to 86.8%) (RQ2: Outcome Cl"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['37.1', '197', '3', '87.8', '335', '16'] has no table, figure or page citation",
+   "context": "Accuracy was 37.1% across 197 outcomes from 3 protocols, versus 87.8% across 335 outcomes from the other 16 protocols (RQ2: Outcome Classification Accuracy, p. 259)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['161'] not printed in ['Table 2, p. 259']",
+   "context": "The most common error was labeling 161 COMPare secondary outcomes as non-prespecified (Table 2, p. 259)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['92', '134', '68.7', '42'] not printed in ['Table 4, p. 308']",
+   "context": "They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and the original COMPare judgments in 42 (Table 4, p. 308)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['144', '4,'] has no table, figure or page citation",
+   "context": "The text reports 144 total disagreements without explaining why the adjudicated count was lower (RQ3: Misreporting Detection Accuracy, p. 273; Table 4, p. 308)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2025'] has no table, figure or page citation",
+   "context": "[[V-V6]] **Earlier reporting guidance.** The outcome checks do not establish accuracy under CONSORT 2025 (Strengths and Limitations, p. 375)."
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "this analysis was restricted to outcomes that had been correctly identified"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "Future work must also tackle the ingestion issues which appear to arise in the case of a small number of protocols"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "may not necessarily reflect how outcomes are reported and discussed today"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "COMPare (and thus RegCheck) focused specifically on adherence to CONSORT 2010 guidance"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "the sample was restricted to a specific corpus of trials from high impact journals"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "the results reported here are specifically applicable to the use of GPT-5.1 on high reasoning effort"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "the deployment of such a solution should not, under any circumstances, be used in place of human judgement."
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 257) row 0 col 1: copy 'Point estimate' vs source 'estimate' (text_differs)"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F2: judged partly",
+   "reason": "The classification figures match Table 1, but the headline claim that 'Outcome classification was less reliable than extraction' is not stated in the material, which only reports '83.6% overall classification accuracy' without comparing it to extraction.",
+   "bullet": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, "
+  },
+  {
+   "kind": "judge",
+   "what": "E-F11: judged partly",
+   "reason": "All revised metrics and confidence intervals match Table 1, but referring to 'the revised benchmark' omits the node's key qualifier that COMPare judgments were 'revised after review of disagreements only' and the note's warning about upward discrepant analysis bias.",
+   "bullet": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s mi"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F10: judged partly",
+   "reason": "The adjudication counts, percentage, and 144 total disagreements match the material, but the bullet cites 'RQ3: Misreporting Detection Accuracy, p. 273' whereas the notes cite 'prose on p. 16' and page 273 does not appear in the material.",
+   "bullet": "- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (6"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "quote",
+   "what": "S-01 (construct-validity): quality-signal quote not located in the PDF text",
+   "quote": "For RQ1, we estimated the proportion of COMPare ... classification cannot be assessed for missed outcomes."
+  },
+  {
+   "kind": "quote",
+   "what": "S-03 (external-validity): quality-signal quote not located in the PDF text",
+   "quote": "Another limitation was that the sample was restricted ... effort, and should not be generalized beyond this."
+  },
+  {
+   "kind": "quote",
+   "what": "S-03 (external-validity): quality-signal quote not located in the PDF text",
+   "quote": "Another limitation was that the sample was restricted ... may not fully represent the broader clinical trial literature."
+  },
+  {
+   "kind": "quote",
+   "what": "S-06 (data-leakage): quality-signal quote not located in the PDF text",
+   "quote": "As registered, we used five trials as material ... validation sample of 62 trials for the main analysis."
+  },
+  {
+   "kind": "quote",
+   "what": "S-14 (spin): quality-signal quote not located in the PDF text",
+   "quote": "For detection of outcome misreporting, RegCheck’s overall accuracy ... revised accuracy for outcome misreporting detecti"
+  },
+  {
+   "kind": "quote",
+   "what": "S-14 (spin): quality-signal quote not located in the PDF text",
+   "quote": "Adjudication of discrepant judgements suggested that RegCheck frequently ... issues not captured in the reference standa"
+  },
+  {
+   "kind": "quote",
+   "what": "S-16 (ablation-experiments): quality-signal quote not located in the PDF text",
+   "quote": "We noted that most of the observed disagreements ... and 63) with a substantial number of outcomes."
+  },
+  {
+   "kind": "quote",
+   "what": "S-20 (tripod-3a): quality-signal quote not located in the PDF text",
+   "quote": "This work was methodologically influential, but it also highlighted ... difficult to sustain using human labour alone."
+  },
+  {
+   "kind": "quote",
+   "what": "S-21 (tripod-3b): quality-signal quote not located in the PDF text",
+   "quote": "In principle, such an LLM-based workflow could provide rapid ... further review by editors, reviewers, or authors."
+  },
+  {
+   "kind": "quote",
+   "what": "S-21 (tripod-3b): quality-signal quote not located in the PDF text",
+   "quote": "In principle, such an LLM-based workflow could provide rapid ... for further review by editors, reviewers, or authors."
+  },
+  {
+   "kind": "quote",
+   "what": "S-22 (tripod-4): quality-signal quote not located in the PDF text",
+   "quote": "We focused on four research questions: how accurately RegCheck ... how much it cost to run per paper."
+  },
+  {
+   "kind": "quote",
+   "what": "S-22 (tripod-4): quality-signal quote not located in the PDF text",
+   "quote": "We focused on four research questions: how accurately RegCheck ... and how much it cost to run per paper."
+  },
+  {
+   "kind": "quote",
+   "what": "S-25 (tripod-5c): quality-signal quote not located in the PDF text",
+   "quote": "First, COMPare, although highly rigorous, was conducted on trials ... reflect how outcomes are reported and discussed to"
+  },
+  {
+   "kind": "quote",
+   "what": "S-25 (tripod-5c): quality-signal quote not located in the PDF text",
+   "quote": "Specifically, they examined the accuracy of outcome-reporting in all trials ... leading medical journals which endorsed "
+  },
+  {
+   "kind": "quote",
+   "what": "S-26 (tripod-5d): quality-signal quote not located in the PDF text",
+   "quote": "Second, the published trial report was ingested from the ... most relevant excerpts were retrieved for downstream querie"
+  },
+  {
+   "kind": "quote",
+   "what": "S-27 (tripod-5e): quality-signal quote not located in the PDF text",
+   "quote": "Issues with four trials in the validation sample arose ... the protocol document could not be ingested successfully."
+  },
+  {
+   "kind": "quote",
+   "what": "S-30 (tripod-6c): quality-signal quote not located in the PDF text",
+   "quote": "Third, both prespecification and publication documents were prepared for ... the most relevant excerpts were retrieved f"
+  },
+  {
+   "kind": "quote",
+   "what": "S-31 (tripod-6d): quality-signal quote not located in the PDF text",
+   "quote": "Fifth, each extracted prespecified outcome was classified as ... once again using distinct calls to the LLM."
+  },
+  {
+   "kind": "quote",
+   "what": "S-33 (tripod-7a): quality-signal quote not located in the PDF text",
+   "quote": "For RQ1, we estimated the proportion of COMPare outcomes ... categories: primary, secondary, and non-prespecified."
+  },
+  {
+   "kind": "quote",
+   "what": "S-34 (tripod-7b): quality-signal quote not located in the PDF text",
+   "quote": "This is encouraging because these tasks form the foundation ... prespecified status, it cannot meaningfully assess repor"
+  },
+  {
+   "kind": "quote",
+   "what": "S-34 (tripod-7b): quality-signal quote not located in the PDF text",
+   "quote": "This is encouraging because these tasks form the foundation ... cannot meaningfully assess reporting accuracy."
+  },
+  {
+   "kind": "quote",
+   "what": "S-38 (tripod-8a): quality-signal quote not located in the PDF text",
+   "quote": "Each RegCheck outcome was reviewed alongside the corresponding COMPare outcome ... they could be directly compared in ou"
+  },
+  {
+   "kind": "quote",
+   "what": "S-39 (tripod-8b): quality-signal quote not located in the PDF text",
+   "quote": "Thereafter, one of two other authors (HD or NJD) ... and provided their own additional judgement."
+  },
+  {
+   "kind": "quote",
+   "what": "S-42 (tripod-9b): quality-signal quote not located in the PDF text",
+   "quote": "As registered, we used five trials as material for ... validation sample of 62 trials for the main analysis."
+  },
+  {
+   "kind": "quote",
+   "what": "S-42 (tripod-9b): quality-signal quote not located in the PDF text",
+   "quote": "As registered, we used five trials as material for ... leaving a validation sample of 62 trials for the main analysis."
+  },
+  {
+   "kind": "quote",
+   "what": "S-45 (tripod-12): quality-signal quote not located in the PDF text",
+   "quote": "As such, the total cost was 351.55 USD, which ... average cost of approximately 5.94 USD per paper."
+  },
+  {
+   "kind": "quote",
+   "what": "S-49 (tripod-14c): quality-signal quote not located in the PDF text",
+   "quote": "The study followed a registered analysis plan, with COMPare ... treated as an alloyed gold standard."
+  },
+  {
+   "kind": "quote",
+   "what": "S-54 (tripod-16a): quality-signal quote not located in the PDF text",
+   "quote": "We therefore also excluded these two trials from our analyses. ... consisted of a total of 59 clinical trials."
+  },
+  {
+   "kind": "quote",
+   "what": "S-55 (tripod-16b): quality-signal quote not located in the PDF text",
+   "quote": "Across these trials, prespecification sources varied as either being ... and 19 reports were based on the study protocol"
+  },
+  {
+   "kind": "quote",
+   "what": "S-59 (ablation-experiments): quality-signal quote not located in the PDF text",
+   "quote": "We noted that most of the observed disagreements ... and 63) with a substantial number of outcomes."
+  },
+  {
+   "kind": "quote",
+   "what": "S-65 (spin): quality-signal quote not located in the PDF text",
+   "quote": "For detection of outcome misreporting, RegCheck’s overall accuracy ... revised accuracy for outcome misreporting detecti"
+  },
+  {
+   "kind": "quote",
+   "what": "S-65 (spin): quality-signal quote not located in the PDF text",
+   "quote": "Adjudication of discrepant judgements suggested that RegCheck frequently ... issues not captured in the reference standa"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "GROBID"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C3",
+    "C-C4",
+    "C-C5",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F2",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q10",
+    "Q-Q4",
+    "Q-Q5",
+    "Q-Q6",
+    "Q-Q9",
+    "V-V1",
+    "V-V10",
+    "V-V11",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8",
+    "V-V9"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "context": "- **LandingAI DPT-2:** Converts protocol documents to text (RegCheck Workflow, p. 140)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     8,
+     15,
+     16,
+     26,
+     27,
+     28
+    ],
+    "context": "- **OpenAI text-embedding-3-large:** Helps retrieve relevant passages for the model, an approach called retrieval-augmented generation (RAG) (RegCheck Workflow, p. 140)."
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     22
+    ],
+    "context": "- **gpt-5.1-2025-11-13:** Language model run at high reasoning effort (RegCheck Workflow, p. 140; Strengths and Limitations, p. 375)."
+   },
+   {
+    "number": "2025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     22,
+     26,
+     27
+    ],
+    "context": "- **gpt-5.1-2025-11-13:** Language model run at high reasoning effort (RegCheck Workflow, p. 140; Strengths and Limitations, p. 375)."
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     8,
+     11,
+     27,
+     28
+    ],
+    "context": "- **gpt-5.1-2025-11-13:** Language model run at high reasoning effort (RegCheck Workflow, p. 140; Strengths and Limitations, p. 375)."
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7,
+     8,
+     13,
+     28
+    ],
+    "context": "- **gpt-5.1-2025-11-13:** Language model run at high reasoning effort (RegCheck Workflow, p. 140; Strengths and Limitations, p. 375)."
+   },
+   {
+    "number": "2010",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     21,
+     22,
+     26
+    ],
+    "context": "- **CONSORT 2010:** Reporting guidance used to judge outcome reporting (Strengths and Limitations, p. 353)."
+   },
+   {
+    "number": "67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     7,
+     26,
+     28,
+     29
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     12,
+     28
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     10,
+     12,
+     13,
+     14,
+     17,
+     26,
+     27,
+     28
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     13,
+     14
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     13,
+     27
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     13,
+     19,
+     27,
+     29
+    ],
+    "context": "- **Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120). They excluded 2 for late prespecification and 1 f"
+   },
+   {
+    "number": "91.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     13,
+     14,
+     19
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "1,195",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "1,311",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "86.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "94.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "116",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     13
+    ],
+    "context": "- [[E-F1]] **RegCheck found most COMPare trial outcomes.** Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95"
+   },
+   {
+    "number": "83.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     13,
+     14,
+     16,
+     19
+    ],
+    "context": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-pre"
+   },
+   {
+    "number": "999",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-pre"
+   },
+   {
+    "number": "1,195",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-pre"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-pre"
+   },
+   {
+    "number": "73.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-pre"
+   },
+   {
+    "number": "93.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F2]] **Outcome classification was less reliable than extraction.** Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-pre"
+   },
+   {
+    "number": "77.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "589",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "759",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "64.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "92.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     17
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "93.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "83",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     15,
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "84.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "100.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16,
+     21
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "94.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "327",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16,
+     19
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "347",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16,
+     20
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "89.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "97.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Secondary outcomes were hardest to classify.** Primary finding. Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI,"
+   },
+   {
+    "number": "85.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     14,
+     16,
+     18,
+     19
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "855",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "999",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "81.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "89.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "90.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "481",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     18,
+     27
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "531",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "85.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "94.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "79.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "374",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     18,
+     21
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "468",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     26
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "73.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "85.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     18
+    ],
+    "context": "- [[E-F9]] **Misreporting checks matched most original judgments.** Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly ident"
+   },
+   {
+    "number": "94.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     14,
+     17,
+     19,
+     23
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "947",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "999",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "92.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "96.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "97.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "538",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "553",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "94.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "99.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "91.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "409",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     23
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "446",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     25
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "88.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     14,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "95.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     17
+    ],
+    "context": "- [[E-F11]] **Revising the benchmark raised misreporting scores.** Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting"
+   },
+   {
+    "number": "5.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     14,
+     17,
+     19
+    ],
+    "context": "- [[E-F12]] **The automated workflow had modest running costs.** Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. "
+   },
+   {
+    "number": "59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     13,
+     14
+    ],
+    "context": "- [[E-F12]] **The automated workflow had modest running costs.** Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. "
+   },
+   {
+    "number": "351.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **The automated workflow had modest running costs.** Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. "
+   },
+   {
+    "number": "187.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **The automated workflow had modest running costs.** Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. "
+   },
+   {
+    "number": "163.96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **The automated workflow had modest running costs.** Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. "
+   },
+   {
+    "number": "95.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     19
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "91.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "98.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "69.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     15,
+     19
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "54.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "86.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     15
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "37.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     20
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "197",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     15,
+     20
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     8,
+     15,
+     16,
+     26,
+     27,
+     28
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "87.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     20
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "335",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     20
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     15,
+     16,
+     21,
+     27,
+     28
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "161",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     15
+    ],
+    "context": "- **Classification worked better with trial registrations.** Secondary finding. Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 9"
+   },
+   {
+    "number": "92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     17,
+     18
+    ],
+    "context": "- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and "
+   },
+   {
+    "number": "134",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18
+    ],
+    "context": "- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and "
+   },
+   {
+    "number": "68.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17,
+     18
+    ],
+    "context": "- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and "
+   },
+   {
+    "number": "42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     17,
+     18
+    ],
+    "context": "- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and "
+   },
+   {
+    "number": "144",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     16
+    ],
+    "context": "- [[E-F10]] **Adjudicators favored RegCheck in most reviewed disagreements.** Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and "
+   },
+   {
+    "number": "2025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     22,
+     26,
+     27
+    ],
+    "context": "- [[V-V6]] **Earlier reporting guidance.** The outcome checks do not establish accuracy under CONSORT 2025 (Strengths and Limitations, p. 375). \"COMPare (and thus RegChec"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "Note: this is a working paper. Results are subject to change.",
+    "found": true,
+    "pdf_pages": [
+     1
+    ],
+    "printed_pages": [
+     "3"
+    ],
+    "cited_printed": "3",
+    "page_ok": true
+   },
+   {
+    "quote": "this represents an instance of “discrepant analysis”, which is known to upwardly bias estimates of a tool’s accuracy",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "204"
+    ],
+    "cited_printed": "204",
+    "page_ok": true
+   },
+   {
+    "quote": "this analysis was restricted to outcomes that had been correctly identified",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "204",
+    "page_ok": null
+   },
+   {
+    "quote": "Future work must also tackle the ingestion issues which appear to arise in the case of a small number of protocols",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "396",
+    "page_ok": null
+   },
+   {
+    "quote": "may not necessarily reflect how outcomes are reported and discussed today",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "353",
+    "page_ok": null
+   },
+   {
+    "quote": "COMPare (and thus RegCheck) focused specifically on adherence to CONSORT 2010 guidance",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "353",
+    "page_ok": null
+   },
+   {
+    "quote": "the sample was restricted to a specific corpus of trials from high impact journals",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "375",
+    "page_ok": null
+   },
+   {
+    "quote": "the results reported here are specifically applicable to the use of GPT-5.1 on high reasoning effort",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "375",
+    "page_ok": null
+   },
+   {
+    "quote": "we do not have a breakdown of the specific per-paper costs",
+    "found": true,
+    "pdf_pages": [
+     17
+    ],
+    "printed_pages": [
+     "287"
+    ],
+    "cited_printed": "287",
+    "page_ok": true
+   },
+   {
+    "quote": "the deployment of such a solution should not, under any circumstances, be used in place of human judgement.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "375",
+    "page_ok": null
+   },
+   {
+    "quote": "JC is the developer of RegCheck. All other authors declare no conflict of interest.",
+    "found": true,
+    "pdf_pages": [
+     24
+    ],
+    "printed_pages": [
+     "417"
+    ],
+    "cited_printed": "417",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 104,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 44,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 14,
+    "printed_page": "257",
+    "cells": 8,
+    "matched": 7,
+    "by_result": {
+     "exact": 7,
+     "text_differs": 1
+    },
+    "mismatches": [
+     {
+      "row": 0,
+      "col": 1,
+      "copy": "Point estimate",
+      "source": "estimate",
+      "result": "text_differs",
+      "parser": "mineru"
+     }
+    ],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "2010"
+    ],
+    "sentence": "**CONSORT 2010:** Reporting guidance used to judge outcome reporting (Strengths and Limitations, p. 353)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "67",
+     "5",
+     "62"
+    ],
+    "sentence": "**Sample.** Of 67 COMPare trials, the authors used 5 for development and set aside 62 for validation (Sample, p. 120)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2",
+     "1",
+     "236"
+    ],
+    "sentence": "They excluded 2 for late prespecification and 1 for a Letter-format parsing problem, and omitted part of another trial after a protocol ingestion problem (Sample Characte"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "59",
+     "40",
+     "19"
+    ],
+    "sentence": "The final sample included 59 trials, with 40 checked against registrations and 19 against protocols (Sample Characteristics, p. 236)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.2",
+     "1,195",
+     "1,311",
+     "95",
+     "86.8",
+     "94.9"
+    ],
+    "missing": [
+     "91.2",
+     "1,195",
+     "1,311",
+     "95",
+     "86.8",
+     "94.9"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95% confidence interval [CI], 86.8% to 94.9%) (Table 1, p. 257)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "116"
+    ],
+    "sentence": "RegCheck missed 116 COMPare outcomes (RQ1: Outcome Extraction Accuracy, p. 236)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "83.6",
+     "999",
+     "1,195",
+     "95",
+     "73.8",
+     "93.0"
+    ],
+    "missing": [
+     "83.6",
+     "999",
+     "1,195",
+     "95",
+     "73.8",
+     "93.0"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-prespecified labels in 83.6% of cases (999 of 1,195; 95% CI, 73.8% to 93.0%) (Table 1, p. 257"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "77.6",
+     "589",
+     "759",
+     "95",
+     "64.4",
+     "92.5"
+    ],
+    "missing": [
+     "77.6",
+     "589",
+     "759",
+     "95",
+     "64.4",
+     "92.5"
+    ],
+    "cited": [
+     "Table 3, p. 273"
+    ],
+    "sentence": "Against COMPare labels, RegCheck correctly classified 77.6% of secondary outcomes (589 of 759; 95% CI, 64.4% to 92.5%) (Table 3, p. 273)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "93.3",
+     "83",
+     "89",
+     "95",
+     "84.3",
+     "100.0"
+    ],
+    "missing": [
+     "93.3",
+     "83",
+     "89",
+     "95",
+     "84.3",
+     "100.0"
+    ],
+    "cited": [
+     "Table 3, p. 273"
+    ],
+    "sentence": "It correctly classified 93.3% of primary outcomes (83 of 89; 95% CI, 84.3% to 100.0%) (Table 3, p. 273)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "94.2",
+     "327",
+     "347",
+     "95",
+     "89.5",
+     "97.7"
+    ],
+    "missing": [
+     "94.2",
+     "327",
+     "347",
+     "95",
+     "89.5",
+     "97.7"
+    ],
+    "cited": [
+     "Table 3, p. 273"
+    ],
+    "sentence": "It correctly classified 94.2% of non-prespecified outcomes (327 of 347; 95% CI, 89.5% to 97.7%) (Table 3, p. 273)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "85.6",
+     "855",
+     "999",
+     "95",
+     "81.6",
+     "89.2"
+    ],
+    "missing": [
+     "85.6",
+     "855",
+     "999",
+     "95",
+     "81.6",
+     "89.2"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly identified and classified outcomes (855 of 999; 95% CI, 81.6% to 89.2%) (Table 1, p. 257)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "90.6",
+     "481",
+     "531",
+     "95",
+     "85.3",
+     "94.7"
+    ],
+    "missing": [
+     "90.6",
+     "481",
+     "531",
+     "95",
+     "85.3",
+     "94.7"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Sensitivity, the share of COMPare misreporting cases RegCheck flagged, was 90.6% (481 of 531; 95% CI, 85.3% to 94.7%) (Table 1, p. 257)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "79.9",
+     "374",
+     "468",
+     "95",
+     "73.7",
+     "85.5"
+    ],
+    "missing": [
+     "79.9",
+     "374",
+     "468",
+     "95",
+     "73.7",
+     "85.5"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Specificity, the share of COMPare accurate-reporting cases RegCheck cleared, was 79.9% (374 of 468; 95% CI, 73.7% to 85.5%) (Table 1, p. 257)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "94",
+     "50"
+    ],
+    "missing": [
+     "94",
+     "50"
+    ],
+    "cited": [
+     "Table 4, p. 308"
+    ],
+    "sentence": "Against COMPare, RegCheck made 94 false flags and missed 50 misreporting cases (Table 4, p. 308)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "94.8",
+     "947",
+     "999",
+     "95",
+     "92.5",
+     "96.8"
+    ],
+    "missing": [
+     "94.8",
+     "947",
+     "999",
+     "95",
+     "92.5",
+     "96.8"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Against the revised benchmark, RegCheck’s misreporting accuracy was 94.8% (947 of 999; 95% CI, 92.5% to 96.8%) (Table 1, p. 257)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "97.3",
+     "538",
+     "553",
+     "95",
+     "94.7",
+     "99.3"
+    ],
+    "missing": [
+     "97.3",
+     "538",
+     "553",
+     "95",
+     "94.7",
+     "99.3"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Misreporting sensitivity rose to 97.3% (538 of 553; 95% CI, 94.7% to 99.3%) (Table 1, p. 257)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.7",
+     "409",
+     "446",
+     "95",
+     "88.0",
+     "95.1"
+    ],
+    "missing": [
+     "91.7",
+     "409",
+     "446",
+     "95",
+     "88.0",
+     "95.1"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "Specificity for accurate reporting rose to 91.7% (409 of 446; 95% CI, 88.0% to 95.1%) (Table 1, p. 257)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "5.94",
+     "59"
+    ],
+    "missing": [
+     "5.94",
+     "59"
+    ],
+    "cited": [
+     "Table 1, p. 257"
+    ],
+    "sentence": "The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. 257)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "351.55",
+     "187.59",
+     "163.96"
+    ],
+    "sentence": "They reported $351.55 in total costs, with $187.59 for model-related costs and $163.96 for protocol parsing (RQ4: Cost, p. 287)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "95.3",
+     "95",
+     "91.4",
+     "98.1",
+     "69.0",
+     "95",
+     "54.5",
+     "86.8"
+    ],
+    "sentence": "Against COMPare, RegCheck’s classification accuracy was 95.3% for registrations (95% CI, 91.4% to 98.1%) and 69.0% for protocols (95% CI, 54.5% to 86.8%) (RQ2: Outcome Cl"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "37.1",
+     "197",
+     "3",
+     "87.8",
+     "335",
+     "16"
+    ],
+    "sentence": "Accuracy was 37.1% across 197 outcomes from 3 protocols, versus 87.8% across 335 outcomes from the other 16 protocols (RQ2: Outcome Classification Accuracy, p. 259)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "161"
+    ],
+    "missing": [
+     "161"
+    ],
+    "cited": [
+     "Table 2, p. 259"
+    ],
+    "sentence": "The most common error was labeling 161 COMPare secondary outcomes as non-prespecified (Table 2, p. 259)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "92",
+     "134",
+     "68.7",
+     "42"
+    ],
+    "missing": [
+     "92",
+     "134",
+     "68.7",
+     "42"
+    ],
+    "cited": [
+     "Table 4, p. 308"
+    ],
+    "sentence": "They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and the original COMPare judgments in 42 (Table 4, p. 308)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "144",
+     "4,"
+    ],
+    "sentence": "The text reports 144 total disagreements without explaining why the adjudicated count was lower (RQ3: Misreporting Detection Accuracy, p. 273; Table 4, p. 308)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2025"
+    ],
+    "sentence": "[[V-V6]] **Earlier reporting guidance.** The outcome checks do not establish accuracy under CONSORT 2025 (Strengths and Limitations, p. 375)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All counts, recall percentage, confidence interval, page citations, and the note that extraction precision was not reported match the node, numbers list, spans, and notes."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "partly",
+     "reason": "The classification figures match Table 1, but the headline claim that 'Outcome classification was less reliable than extraction' is not stated in the material, which only reports '83.6% overall classification accuracy' without comparing it to extraction."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "Every accuracy, sensitivity, specificity, confidence interval, and confusion-matrix count matches the node, numbers list, and spans."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "partly",
+     "reason": "All revised metrics and confidence intervals match Table 1, but referring to 'the revised benchmark' omits the node's key qualifier that COMPare judgments were 'revised after review of disagreements only' and the note's warning about upward discrepant analysis bias."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "All reported cost figures, the sample size, the arithmetic discrepancy with the reported mean, and the absence of a manual cost comparator match the node, numbers list, spans, and notes."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "partly",
+     "reason": "The adjudication counts, percentage, and 144 total disagreements match the material, but the bullet cites 'RQ3: Misreporting Detection Accuracy, p. 273' whereas the notes cite 'prose on p. 16' and page 273 does not appear in the material."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How practical are LLMs for checking outcome reporting in clinical trials",
+    "label": "QUE Q-Q1 - How practical are LLMs for checking outcome reporting in clinical trials",
+    "prose": "How practical is it to use a language model to check trial outcome reporting?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs detect misreporting or deviations in research reports",
+    "label": "QUE Q-Q4 - How accurately can LLMs detect outcome misreporting in clinical trial reports",
+    "prose": "How accurately does RegCheck detect outcome misreporting compared with the original manual assessments and with assessments revised after review?"
+   },
+   "Q-Q5": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How much does it cost per paper to run an LLM-based workflow that checks for misreporting or deviations in research",
+    "label": "QUE Q-Q5 - How much does it cost per research report to check clinical trial outcomes with LLMs",
+    "prose": "What is the average running cost of an automated check per research report?"
+   },
+   "Q-Q6": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "label": "QUE Q-Q6 - How accurately can LLMs evaluate whether clinical trial outcome reporting follows reporting guidelines",
+    "prose": "How accurately does RegCheck assess whether trial outcome reporting follows the relevant reporting guidance?"
+   },
+   "Q-Q9": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs detect misreporting or deviations in research reports",
+    "label": "QUE Q-Q9 - How accurately can LLMs detect outcome misreporting in clinical trial reports",
+    "prose": "How accurately can a language model detect outcome misreporting in clinical trial reports?"
+   },
+   "Q-Q10": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How much does it cost per paper to run an LLM-based workflow that checks for misreporting or deviations in research",
+    "label": "QUE Q-Q10 - How much does it cost per research report to check clinical trial outcomes with LLMs",
+    "prose": "How much did RegCheck cost to run per report in this study?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - RegCheck found most COMPare trial outcomes",
+    "label": "EVD E-F1 - gpt-5.1-2025-11-13 in bespoke RegCheck extracted outcomes from 59 clinical trial reports and matched records against manual COMPare extractions (recall 91.2%; 95% confidence interval 86.8-94.9%; 1,195 of 1,311 found; 116 missed).",
+    "headline": "RegCheck found most COMPare trial outcomes",
+    "level": null,
+    "result": "Primary finding. Extraction recall, the share of COMPare outcomes RegCheck found, was 91.2% (1,195 of 1,311; 95% confidence interval [CI], 86.8% to 94.9%) (Table 1, p. 257). RegCheck missed 116 COMPare outcomes (RQ1: Outcome Extraction Accuracy, p. 236). The paper did not report extraction precision, the share of RegCheck extractions that were correct."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Outcome classification was less reliable than extraction",
+    "label": "EVD E-F2 - gpt-5.1-2025-11-13 in bespoke RegCheck classified shared clinical trial outcomes as primary, secondary, or non-prespecified against manual COMPare labels (accuracy 83.6%; 999 of 1,195; 95% confidence interval 73.8-93.0%).",
+    "headline": "Outcome classification was less reliable than extraction",
+    "level": null,
+    "result": "Primary finding. Among shared outcomes, RegCheck matched COMPare’s primary, secondary, or non-prespecified labels in 83.6% of cases (999 of 1,195; 95% CI, 73.8% to 93.0%) (Table 1, p. 257)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Misreporting checks matched most original judgments",
+    "label": "EVD E-F9 - gpt-5.1-2025-11-13 in bespoke RegCheck checked 999 correctly classified clinical trial outcomes for misreporting against original COMPare judgments (accuracy 85.6%; sensitivity 90.6%; specificity 79.9%; 94 false positives; 50 false negatives).",
+    "headline": "Misreporting checks matched most original judgments",
+    "level": null,
+    "result": "Primary finding. RegCheck agreed with original COMPare reporting judgments on 85.6% of correctly identified and classified outcomes (855 of 999; 95% CI, 81.6% to 89.2%) (Table 1, p. 257). Sensitivity, the share of COMPare misreporting cases RegCheck flagged, was 90.6% (481 of 531; 95% CI, 85.3% to 94.7%) (Table 1, p. 257). Specificity, the share of COMPare accurate-reporting cases RegCheck cleared, was 79.9% (374 of 468; 95% CI, 73.7% to 85.5%) (Table 1, p. 257). Against COMPare, RegCheck made 94 false flags and missed 50 misreporting cases (Table 4, p. 308)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Revising the benchmark raised misreporting scores",
+    "label": "EVD E-F11 - gpt-5.1-2025-11-13 in bespoke RegCheck's misreporting checks on 999 correctly classified trial outcomes scored higher against COMPare judgments revised after review of disagreements only (accuracy 94.8%; sensitivity 97.3%; specificity 91.7%).",
+    "headline": "Revising the benchmark raised misreporting scores",
+    "level": null,
+    "result": "Exploratory finding outside the registered plan. Against the revised benchmark, RegCheck’s misreporting accuracy was 94.8% (947 of 999; 95% CI, 92.5% to 96.8%) (Table 1, p. 257). Misreporting sensitivity rose to 97.3% (538 of 553; 95% CI, 94.7% to 99.3%) (Table 1, p. 257). Specificity for accurate reporting rose to 91.7% (409 of 446; 95% CI, 88.0% to 95.1%) (Table 1, p. 257)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The automated workflow had modest running costs",
+    "label": "EVD E-F12 - gpt-5.1-2025-11-13 in bespoke RegCheck checked 59 COMPare clinical trial reports, with no cost comparator reported (reported mean 5.94 USD per report; total 351.55 USD; model-related 187.59 USD; protocol parsing 163.96 USD).",
+    "headline": "The automated workflow had modest running costs",
+    "level": null,
+    "result": "Primary finding. The authors reported a mean of $5.94 per research report across 59 reports (Table 1, p. 257). They reported $351.55 in total costs, with $187.59 for model-related costs and $163.96 for protocol parsing (RQ4: Cost, p. 287). The stated total and sample size do not reproduce the reported mean. The paper did not report a manual cost comparator."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Adjudicators favored RegCheck in most reviewed disagreements",
+    "label": "EVD E-F10 - gpt-5.1-2025-11-13 judged outcome misreporting in COMPare clinical trials, and adjudicators favored its calls over the original human calls more often (92 of 134 reviewed disagreements, 68.7%, vs. 42).",
+    "headline": "Adjudicators favored RegCheck in most reviewed disagreements",
+    "level": null,
+    "result": "Secondary finding. They favored RegCheck in 92 of 134 adjudicated disagreements (68.7%) and the original COMPare judgments in 42 (Table 4, p. 308). The text reports 144 total disagreements without explaining why the adjudicated count was lower (RQ3: Misreporting Detection Accuracy, p. 273; Table 4, p. 308)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM workflows can help screen whether published trial outcomes match what was registered",
+    "label": "CLM C-C1 - LLM workflows can help screen whether published trial outcomes match what was registered.",
+    "prose": "The authors conclude that RegCheck can screen published outcomes against what trial teams specified in advance. This addresses one part of reporting guideline adherence."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM workflows can sometimes judge trial outcome misreporting more accurately than human reviewers",
+    "label": "CLM C-C3 - LLM workflows can sometimes judge trial outcome misreporting more accurately than human reviewers.",
+    "prose": "Adjudicators sometimes judged RegCheck’s call more accurate than the original COMPare call. This does not establish that RegCheck outperforms human reviewers overall."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM workflows could detect clinical trial outcome misreporting accurately enough to support review",
+    "label": "CLM C-C4 - LLM workflows could detect clinical trial outcome misreporting accurately enough to support review.",
+    "prose": "The authors argue that automated misreporting checks could support editorial and peer review. Reviewers would still need to verify the flags and make the final judgment."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM workflows may cost little enough per report to support trial outcome checks at scale",
+    "label": "CLM C-C5 - LLM workflows may cost little enough per report to support trial outcome checks at scale.",
+    "prose": "The authors suggest that the measured running cost could make screening feasible at scale. The study did not measure the cost of a combined automated and human review."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Provisional results",
+    "label": "CVT V-V1 - The results come from an unreviewed working paper and may change.",
+    "quote": "\"Note: this is a working paper. Results are subject to change.\" (p. 3)",
+    "headline": "Provisional results",
+    "prose": "This working paper had not been peer reviewed."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Only disagreements were audited",
+    "label": "CVT V-V2 - The authors audited only disagreements, which could inflate the unregistered post-adjudication accuracy estimate.",
+    "quote": "\"this represents an instance of “discrepant analysis”, which is known to upwardly bias estimates of a tool’s accuracy\" (p. 204)",
+    "headline": "Only disagreements were audited",
+    "prose": "The revised estimate can rise when reviewers correct disagreements in RegCheck’s favor, without detecting errors both sides made."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Not an end-to-end accuracy score",
+    "label": "CVT V-V3 - Downstream accuracy benchmarks excluded outcomes that had already failed an earlier workflow step.",
+    "quote": "\"this analysis was restricted to outcomes that had been correctly identified\" (p. 204)",
+    "headline": "Not an end-to-end accuracy score",
+    "prose": "Classification excluded missed outcomes, and misreporting detection also excluded misclassified outcomes."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Document parsing was uneven",
+    "label": "CVT V-V4 - The workflow did not reliably read some trial protocols and could not read one Letter-format report.",
+    "quote": "\"Future work must also tackle the ingestion issues which appear to arise in the case of a small number of protocols\" (p. 396)",
+    "headline": "Document parsing was uneven",
+    "prose": "Some protocols were hard for the workflow to read, and one Letter-format report could not be processed (Sample Characteristics, p. 223; Interpretation, p. 331)."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Older trials",
+    "label": "CVT V-V5 - The benchmark used decade-old trials that may not reflect current reporting practices.",
+    "quote": "\"may not necessarily reflect how outcomes are reported and discussed today\" (p. 353)",
+    "headline": "Older trials",
+    "prose": "Current research reports may present outcomes differently from the COMPare reports."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Earlier reporting guidance",
+    "label": "CVT V-V6 - The benchmark used CONSORT 2010 rather than the current reporting guidance.",
+    "quote": "\"COMPare (and thus RegCheck) focused specifically on adherence to CONSORT 2010 guidance\" (p. 353)",
+    "headline": "Earlier reporting guidance",
+    "prose": "The outcome checks do not establish accuracy under CONSORT 2025 (Strengths and Limitations, p. 375)."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Narrow journal sample",
+    "label": "CVT V-V7 - Trials from a small set of high-impact general medical journals may not represent the wider trial literature.",
+    "quote": "\"the sample was restricted to a specific corpus of trials from high impact journals\" (p. 375)",
+    "headline": "Narrow journal sample",
+    "prose": "Results may not carry over to the wider trial literature."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Specific model setup",
+    "label": "CVT V-V8 - The findings apply to the tested GPT-5.1 workflow at high reasoning effort, not to other setups.",
+    "quote": "\"the results reported here are specifically applicable to the use of GPT-5.1 on high reasoning effort\" (p. 375)",
+    "headline": "Specific model setup",
+    "prose": "Different models, prompts, or document parsers may produce different results."
+   },
+   "V-V9": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Pooled running cost",
+    "label": "CVT V-V9 - Without a per-report cost breakdown, the average obscures the higher cost of checking trials against protocols.",
+    "quote": "\"we do not have a breakdown of the specific per-paper costs\" (p. 287)",
+    "headline": "Pooled running cost",
+    "prose": "The authors expected protocol-based checks to cost more, but did not report separate averages."
+   },
+   "V-V10": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Human review remains necessary",
+    "label": "CVT V-V10 - The benchmark does not establish that automated outcome checks can replace human judgment in editorial review.",
+    "quote": "\"the deployment of such a solution should not, under any circumstances, be used in place of human judgement.\" (p. 375)",
+    "headline": "Human review remains necessary",
+    "prose": "The study did not test whether editorial teams could safely rely on automated judgments alone."
+   },
+   "V-V11": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The developer reviewed disagreements first",
+    "label": "CVT V-V11 - The developer of the workflow conducted the initial review of misreporting disagreements.",
+    "quote": "\"JC is the developer of RegCheck. All other authors declare no conflict of interest.\" (p. 417)",
+    "headline": "The developer reviewed disagreements first",
+    "prose": "The lead author made the initial judgments before another author reviewed them and the underlying materials."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "file": "cumminsAutomatingClinicalTrial2026-src-table2-p15.png",
+    "pdf_page": 15,
+    "bbox": [
+     28.5,
+     365.1,
+     528.2,
+     421.0
+    ],
+    "caption": "Table 2. Confusion matrix for RegCheck’s outcome classification against the COMPare 269",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1389,
+     156
+    ]
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 4",
+    "file": "cumminsAutomatingClinicalTrial2026-src-table4-p18.png",
+    "pdf_page": 18,
+    "bbox": [
+     28.5,
+     66.0,
+     543.9,
+     121.9
+    ],
+    "caption": "Table 4. Outcome misreporting detection performance of RegCheck against the COMPare 308",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1432,
+     156
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 2",
+   "table 4"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-01",
+     "signal": "construct-validity",
+     "quote": "For RQ1, we estimated the proportion of COMPare ... classification cannot be assessed for missed outcomes."
+    },
+    {
+     "key": "S-03",
+     "signal": "external-validity",
+     "quote": "Another limitation was that the sample was restricted ... effort, and should not be generalized beyond this."
+    },
+    {
+     "key": "S-03",
+     "signal": "external-validity",
+     "quote": "Another limitation was that the sample was restricted ... may not fully represent the broader clinical trial literature."
+    },
+    {
+     "key": "S-06",
+     "signal": "data-leakage",
+     "quote": "As registered, we used five trials as material ... validation sample of 62 trials for the main analysis."
+    },
+    {
+     "key": "S-14",
+     "signal": "spin",
+     "quote": "For detection of outcome misreporting, RegCheck’s overall accuracy ... revised accuracy for outcome misreporting detecti"
+    },
+    {
+     "key": "S-14",
+     "signal": "spin",
+     "quote": "Adjudication of discrepant judgements suggested that RegCheck frequently ... issues not captured in the reference standa"
+    },
+    {
+     "key": "S-16",
+     "signal": "ablation-experiments",
+     "quote": "We noted that most of the observed disagreements ... and 63) with a substantial number of outcomes."
+    },
+    {
+     "key": "S-20",
+     "signal": "tripod-3a",
+     "quote": "This work was methodologically influential, but it also highlighted ... difficult to sustain using human labour alone."
+    },
+    {
+     "key": "S-21",
+     "signal": "tripod-3b",
+     "quote": "In principle, such an LLM-based workflow could provide rapid ... further review by editors, reviewers, or authors."
+    },
+    {
+     "key": "S-21",
+     "signal": "tripod-3b",
+     "quote": "In principle, such an LLM-based workflow could provide rapid ... for further review by editors, reviewers, or authors."
+    },
+    {
+     "key": "S-22",
+     "signal": "tripod-4",
+     "quote": "We focused on four research questions: how accurately RegCheck ... how much it cost to run per paper."
+    },
+    {
+     "key": "S-22",
+     "signal": "tripod-4",
+     "quote": "We focused on four research questions: how accurately RegCheck ... and how much it cost to run per paper."
+    },
+    {
+     "key": "S-25",
+     "signal": "tripod-5c",
+     "quote": "First, COMPare, although highly rigorous, was conducted on trials ... reflect how outcomes are reported and discussed to"
+    },
+    {
+     "key": "S-25",
+     "signal": "tripod-5c",
+     "quote": "Specifically, they examined the accuracy of outcome-reporting in all trials ... leading medical journals which endorsed "
+    },
+    {
+     "key": "S-26",
+     "signal": "tripod-5d",
+     "quote": "Second, the published trial report was ingested from the ... most relevant excerpts were retrieved for downstream querie"
+    },
+    {
+     "key": "S-27",
+     "signal": "tripod-5e",
+     "quote": "Issues with four trials in the validation sample arose ... the protocol document could not be ingested successfully."
+    },
+    {
+     "key": "S-30",
+     "signal": "tripod-6c",
+     "quote": "Third, both prespecification and publication documents were prepared for ... the most relevant excerpts were retrieved f"
+    },
+    {
+     "key": "S-31",
+     "signal": "tripod-6d",
+     "quote": "Fifth, each extracted prespecified outcome was classified as ... once again using distinct calls to the LLM."
+    },
+    {
+     "key": "S-33",
+     "signal": "tripod-7a",
+     "quote": "For RQ1, we estimated the proportion of COMPare outcomes ... categories: primary, secondary, and non-prespecified."
+    },
+    {
+     "key": "S-34",
+     "signal": "tripod-7b",
+     "quote": "This is encouraging because these tasks form the foundation ... prespecified status, it cannot meaningfully assess repor"
+    },
+    {
+     "key": "S-34",
+     "signal": "tripod-7b",
+     "quote": "This is encouraging because these tasks form the foundation ... cannot meaningfully assess reporting accuracy."
+    },
+    {
+     "key": "S-38",
+     "signal": "tripod-8a",
+     "quote": "Each RegCheck outcome was reviewed alongside the corresponding COMPare outcome ... they could be directly compared in ou"
+    },
+    {
+     "key": "S-39",
+     "signal": "tripod-8b",
+     "quote": "Thereafter, one of two other authors (HD or NJD) ... and provided their own additional judgement."
+    },
+    {
+     "key": "S-42",
+     "signal": "tripod-9b",
+     "quote": "As registered, we used five trials as material for ... validation sample of 62 trials for the main analysis."
+    },
+    {
+     "key": "S-42",
+     "signal": "tripod-9b",
+     "quote": "As registered, we used five trials as material for ... leaving a validation sample of 62 trials for the main analysis."
+    },
+    {
+     "key": "S-45",
+     "signal": "tripod-12",
+     "quote": "As such, the total cost was 351.55 USD, which ... average cost of approximately 5.94 USD per paper."
+    },
+    {
+     "key": "S-49",
+     "signal": "tripod-14c",
+     "quote": "The study followed a registered analysis plan, with COMPare ... treated as an alloyed gold standard."
+    },
+    {
+     "key": "S-54",
+     "signal": "tripod-16a",
+     "quote": "We therefore also excluded these two trials from our analyses. ... consisted of a total of 59 clinical trials."
+    },
+    {
+     "key": "S-55",
+     "signal": "tripod-16b",
+     "quote": "Across these trials, prespecification sources varied as either being ... and 19 reports were based on the study protocol"
+    },
+    {
+     "key": "S-59",
+     "signal": "ablation-experiments",
+     "quote": "We noted that most of the observed disagreements ... and 63) with a substantial number of outcomes."
+    },
+    {
+     "key": "S-65",
+     "signal": "spin",
+     "quote": "For detection of outcome misreporting, RegCheck’s overall accuracy ... revised accuracy for outcome misreporting detecti"
+    },
+    {
+     "key": "S-65",
+     "signal": "spin",
+     "quote": "Adjudication of discrepant judgements suggested that RegCheck frequently ... issues not captured in the reference standa"
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "cumminsAutomatingClinicalTrial2026-src-table4-p18.png",
+    "found": true
+   },
+   {
+    "embed": "cumminsAutomatingClinicalTrial2026-src-table2-p15.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 148.3,
+  "src_judge_wait": 165.1,
+  "src_local": 6.7,
+  "src_paper": 320.1
+ }
+}

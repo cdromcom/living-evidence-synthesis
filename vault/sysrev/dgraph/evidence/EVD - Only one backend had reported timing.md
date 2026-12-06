@@ -22,6 +22,25 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "9"
 check_detail_check: "pass (supported, supported, supported; by another model)"
 check_decision_model_score: 0.92
@@ -29,6 +48,11 @@ check_writing_rules: "flagged: caps_ok"
 check_review_status: "needs JP review"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
+taskType: "Review generation and recommendation"
 ---
 
 ## Source
@@ -39,7 +63,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs).
 
-> "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings." (Bougie and Watanabe, 2024, p. 9, Results)
+> "Each run on Llama-3.1 (8b) takes approximately 20 minutes, and all results reported are averaged over 20 independent runs to ensure reliability and robustness of the findings."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 9, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 9
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 9, Results, highlighted on the page.
@@ -103,3 +127,41 @@ Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 m
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - Llama-3.1 running GAR through Ollama on an NVIDIA A100 40 GB GPU took about 20 minutes per run, with no runtime reported for other backends (8b model; results averaged over 20 independent runs). |
+| `evd_tier` | secondary |
+| `evd_tier_reason` | Reports computational runtime, hardware requirements, and replication count for running open-weight Llama-3.1 (8b) experiments. |
+| `answers_QUE` |  |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - The judge favored its own model family/EVD E-F17 · The judge favored its own model family]]; [[sysrev/dgraph/evidence/EVD - The cutoff hurt the strongest backend/EVD E-F18 · The cutoff hurt the strongest backend]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22515-3394-7e94-bebf-94ce0a44469d |
+| `draftID` | E-F19 |
+| `title` | Only one backend had reported timing |
+| `summary` | Only one backend had reported timing. A Llama-3.1 (8b) run took about 20 minutes on one NVIDIA A100 40 GB GPU (Section 5, p. 9). The authors report averaging results over 20 independent runs but give no timing figures for the other backends (Section 5, p. 9). |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 9 |
+| `check_detail_check` | pass (supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.92 |
+| `check_writing_rules` | flagged: caps_ok |
+| `check_review_status` | needs JP review |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+| `taskType` | Review generation and recommendation |
+
+</details>

@@ -21,12 +21,42 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/cvt"
   - "paper/sarolAssessingCitationIntegrity2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/partial"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/prompt-engineering/partial"
+  - "rigor/confidence-intervals/not-addressed"
+  - "rigor/chance-corrected-metrics/partial"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/partial"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/partial"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/partial"
+  - "top/repository-check/addressed"
 page: "7"
 check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L0-M9-H2
+tripod_llm_pct: 69pct
 ---
 
 ## Source
@@ -41,7 +71,7 @@ The model evaluation used only three broad classes rather than testing whether m
 
 > [!info] Quotes
 >
-> "The performance of our models on citation errors was low, although this is not entirely surprising given the challenging nature of the task even for humans. We focused on a three-way classification, whereas our annotation consists of fine-grained labels." (Sarol et al., 2024, p. 7, Discussion)
+> "The performance of our models on citation errors was low, although this is not entirely surprising given the challenging nature of the task even for humans. We focused on a three-way classification, whereas our annotation consists of fine-grained labels."<span class="cite" data-cite="Sarol et al., 2024, p. 7, Discussion">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Discussion, highlighted on the page.
@@ -69,3 +99,36 @@ The model evaluation used only three broad classes rather than testing whether m
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | CVT - The model evaluation used only three broad classes rather than testing whether models could distinguish specific citation errors. |
+| `appliesTo` | [[sysrev/dgraph/evidence/EVD - Retrieved evidence raised MultiVerS scores numerically/EVD E-F4 · Retrieved evidence raised MultiVerS scores numerically]]; [[sysrev/dgraph/evidence/EVD - Other evidence setups did not improve MultiVerS/EVD E-F5 · Other evidence setups did not improve MultiVerS]]; [[sysrev/dgraph/evidence/EVD - GPT-4 scored higher overall but missed errors/EVD E-F6 · GPT-4 scored higher overall but missed errors]]; [[sysrev/dgraph/evidence/EVD - The smaller prompted model rarely detected errors/EVD E-F7 · The smaller prompted model rarely detected errors]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22514-b77c-7edf-bdf7-2ecb9d604c39 |
+| `draftID` | V-V4 |
+| `title` | The model labels were broad |
+| `summary` | The model labels were broad. The evaluation did not test whether models could distinguish specific errors such as misquotes and contradictions. |
+| `source` | [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024/Sarol et al. 2024]] |
+| `citekey` | sarolAssessingCitationIntegrity2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/cvt; paper/sarolAssessingCitationIntegrity2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/prompt-engineering/partial; rigor/confidence-intervals/not-addressed; rigor/chance-corrected-metrics/partial; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/partial; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/partial; top/repository-check/addressed |
+| `page` | 7 |
+| `check_detail_check` | pass (supported; by another model) |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L0-M9-H2 |
+| `tripod_llm_pct` | 69pct |
+
+</details>

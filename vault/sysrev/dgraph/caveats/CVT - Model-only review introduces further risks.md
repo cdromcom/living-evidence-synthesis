@@ -23,12 +23,34 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/cvt"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
 page: "42"
 check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
 ---
 
 ## Source
@@ -43,7 +65,7 @@ Relying on LLMs alone for peer review risks bias against some user groups, favor
 
 > [!info] Quotes
 >
-> "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations." (Tyser et al., 2024, p. 42, Appendix Q)
+> "Problems with solely using LLMs include evaluation bias, the risk of LLMs favoring results from similar LLMs, potential bias against specific user groups, misinformation, and hallucinations."<span class="cite" data-cite="Tyser et al., 2024, p. 42, Appendix Q">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 42
 > **Caption:** The quote from Tyser et al., 2024, p. 42, Appendix Q, highlighted on the page.
@@ -80,3 +102,36 @@ Relying on LLMs alone for peer review risks bias against some user groups, favor
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | CVT - Relying on LLMs alone for peer review risks bias against some user groups, favoritism toward outputs from similar models, and false or fabricated information. |
+| `appliesTo` | [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall/EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]; [[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks/EVD E-F3 · The model judge matched the top ranks]]; [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews explained scores better/EVD E-F9 · Judges differed on which reviews explained scores better]]; [[sysrev/dgraph/evidence/EVD - Both judges rated model revision guidance higher/EVD E-F10 · Both judges rated model revision guidance higher]]; [[sysrev/dgraph/evidence/EVD - Judges differed on which reviews were more specific/EVD E-F11 · Judges differed on which reviews were more specific]]; [[sysrev/dgraph/evidence/EVD - The model found more shared points with humans/EVD E-F15 · The model found more shared points with humans]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-8a6a-7843-8e4e-405b7373ac75 |
+| `draftID` | V-V7 |
+| `title` | Model-only review introduces further risks |
+| `summary` | Model-only review introduces further risks. The authors warn about false information and favoritism when models review without human oversight. |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/cvt; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed |
+| `page` | 42 |
+| `check_detail_check` | pass (supported; by another model) |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+
+</details>

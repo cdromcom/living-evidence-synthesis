@@ -22,6 +22,25 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/evd"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/error-detection"
 page: "15"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.92
@@ -29,6 +48,11 @@ check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+taskType: "Error detection"
 ---
 
 ## Source
@@ -39,7 +63,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for deleting related work, removing citations or changing equations; 4 for removing baseline comparisons; 3 for overclaiming).
 
-> "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3)." (Tyser et al., 2024, p. 15, Appendix G)
+> "Figures 18, 19, 20, 21, 22, 23, 24, 25, 26 show side-by-side examples of an original paper (which received a review score of 7) and edits deleting related work (reducing the score to 5), removing baseline comparisons (reducing the score to 4), removing citations (reducing the score to 5), modifying equations (reducing the score to 5), and over-claiming (reducing the score to 3)."<span class="cite" data-cite="Tyser et al., 2024, p. 15, Appendix G">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 15
 > **Caption:** The quote from Tyser et al., 2024, p. 15, Appendix G, highlighted on the page.
@@ -121,3 +145,41 @@ GPT-4 reviewing one research report flagged a flipped inequality and scored edit
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 reviewing one research report flagged a flipped inequality and scored edits below the original (7 vs. 5 for deleting related work, removing citations or changing equations; 4 for removing baseline comparisons; 3 for overclaiming). |
+| `evd_tier` | secondary |
+| `evd_tier_reason` | Provides concrete single-paper quantitative score drops illustrating how GPT-4 reacts to specific error edits in F13. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports/QUE Q-Q4 - How well can LLMs identify errors in research reports]] |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - Overclaiming drew larger penalties than technical errors/EVD E-F13 · Overclaiming drew larger penalties than technical errors]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-188a-787e-b39f-6041b007d3cc |
+| `draftID` | E-F14 |
+| `title` | The model spotted a flipped inequality |
+| `summary` | The model spotted a flipped inequality. For one report, the model gave the original 7, the version with changed equations 5, and the version with overclaiming 3 (Appendix G, p. 15). The review flagged the reversed inequality in the changed proof. |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/evd; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/error-detection |
+| `page` | 15 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.92 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `taskType` | Error detection |
+
+</details>

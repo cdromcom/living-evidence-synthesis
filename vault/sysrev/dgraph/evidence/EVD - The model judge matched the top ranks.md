@@ -22,6 +22,25 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/evd"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "5"
 check_detail_check: "pass (supported, supported, supported, supported; by another model)"
 check_decision_model_score: 0.80
@@ -29,6 +48,11 @@ check_writing_rules: "pass"
 check_review_status: "pass (reworked by gemini-4-neon)"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+taskType: "Review generation and recommendation"
 ---
 
 ## Source
@@ -39,7 +63,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro (Bard), and Command R+ (Bradley-Terry scores: 0.179, 0.119, 0.000, -0.819, and -1.267).
 
-> "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2." (Tyser et al., 2024, p. 5, Results)
+> "Inspired by autoevaluation we repeat our evaluation using GPT-4 for providing preferences. Figure 5 and in Table 2."<span class="cite" data-cite="Tyser et al., 2024, p. 5, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Tyser et al., 2024, p. 5, Results, highlighted on the page.
@@ -135,3 +159,41 @@ GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself abo
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports ranked itself above humans, Claude 3 Opus, Gemini Pro (Bard), and Command R+ (Bradley-Terry scores: 0.179, 0.119, 0.000, -0.819, and -1.267). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates automatic LLM-based pairwise ranking of peer reviews against human rankings. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews/QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]; [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports/QUE Q-Q6 - How well can LLMs review research reports]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22515-b8fd-7478-ad8d-39800539f608 |
+| `draftID` | E-F3 |
+| `title` | The model judge matched the top ranks |
+| `summary` | The model judge matched the top ranks. GPT-4 Turbo and humans ranked first and second with both judges, but Command R+ moved from third with experts to last with the model (Tables 1 and 2, p. 5). |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/evd; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 5 |
+| `check_detail_check` | pass (supported, supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.8 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass (reworked by gemini-4-neon) |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `taskType` | Review generation and recommendation |
+
+</details>

@@ -1,0 +1,3401 @@
+{
+ "status": "test, not validated",
+ "citekey": "abdallaBenchmarkDatasetDistinguish2023",
+ "citekey_resolution": {
+  "citekey": "abdallaBenchmarkDatasetDistinguish2023",
+  "how": "generated",
+  "doi": "10.3390/info14100522",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.3390/info14100522",
+   "arxiv_id": null,
+   "first_author": "abdalla",
+   "title": "A Benchmark Dataset to Distinguish Human-Written and Machine-Generated Scientific Papers",
+   "year": "2023"
+  }
+ },
+ "run_id": "2026-12-05_o1b-m3",
+ "paper_folder": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/M3-plagiarism-and-ai-text-detection/Abdalla et al. - 2023 - A Benchmark Dataset to Distinguish Human-Written and Machine-Generated Scientific Papers.pdf",
+  "sha256": "783add2f5be08421ff0810129481c7b57b26fc8a9181611d4683779ef1ea36cd"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 5,
+   "partly": 11
+  }
+ },
+ "cost": {
+  "tokens_in": 82774,
+  "tokens_out": 3985,
+  "usd_batch_price": 0.1027,
+  "judge_usd_batch_price": 0.1158,
+  "tools_usd_batch_price": 0.0043,
+  "seconds_submit_to_answer": 124.7
+ },
+ "date_utc": "2026-12-06T20:35:51+00:00",
+ "summary": {
+  "flags_for_human_examination": 54,
+  "numbers": {
+   "found_in_paper": 117
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 3,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 35,
+    "status": "checked",
+    "matched": 39,
+    "cells": 39
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "not_on_cited_page": 35,
+   "uncited": 1
+  },
+  "copied_tables": 1,
+  "summary_words": 115,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C3a",
+   "C-C3b",
+   "C-C6",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6"
+  ],
+  "left_out": [
+   "C-C2a",
+   "C-C2b",
+   "C-C4",
+   "C-C5",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F20",
+   "E-F21",
+   "E-F22",
+   "E-F23",
+   "E-F24",
+   "E-F25",
+   "E-F26",
+   "E-F27",
+   "E-F28",
+   "E-F29",
+   "E-F30",
+   "E-F31",
+   "E-F32",
+   "E-F33",
+   "E-F34",
+   "E-F35",
+   "E-F36",
+   "E-F37",
+   "E-F38",
+   "E-F39",
+   "E-F40",
+   "E-F41",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q4",
+   "Q-Q5"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 2,
+   "PLMs": 2,
+   "Scripts & Packages": 5
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word LIME"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word LLMFE"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word SHAP"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2022'] not printed in ['Section 3.1, p. 5']",
+   "context": "**Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['16', '13', '4'] not printed in ['Table 1, p. 4']",
+   "context": "The benchmark reports 16 k human-labeled, 13 k generated, and 4 k co-created records (Table 1, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.3', '4.0', '7.8'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unseen "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['94.6', '96.1'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 94.6% on human-only reports and 96.1% on ChatGPT-only reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['86.5', '13.7'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% on "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['94.6', '86.2', '97.8'] not printed in ['Table 3, p. 12']",
+   "context": "Authorship accuracy was 94.6% on the mixed test, 86.2% on human-only reports, and 97.8% on ChatGPT-only reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['86.6', '32.6', '0.8'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-only"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['97.8', '1.2'] not printed in ['Table 3, p. 12']",
+   "context": "It correctly labeled 97.8% of human-only reports but detected only 1.2% of co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['94.8', '100.0', '24.7'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports, "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['87.3', '8.1'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 87.3% on human-only reports and 8.1% on co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.0', '100.0', '15.1'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports, v"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.7', '69.3'] not printed in ['Table 3, p. 12']",
+   "context": "Authorship accuracy was 91.7% on the mixed test and 69.3% on human-only reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['97.6', '57.0'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus 57"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.0', '7.0', '1.7'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 95.0% on human-only reports, 7.0% on GPT-3 reports, and 1.7% on co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['98.4', '25.9', '6.8'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6.8"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.5', '84.0'] not printed in ['Table 3, p. 12']",
+   "context": "Galactica scored 95.5% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.2', '12.0', '98.5'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created re"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.1', '84.0'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 95.1% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['96.4', '97.6'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-on"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['61.3', '12.4', '2.4'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 61.3% on ChatGPT-only reports, 12.4% on GPT-3 reports, and 2.4% on co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['100.0', '50.0', '55.5'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on human-"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.3', '63.5'] not printed in ['Table 3, p. 12']",
+   "context": "RoBERTa scored 72.3% on the mixed test and 63.5% on co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['75.0', '100.0', '29.1'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only set"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['65.7', '72.3'] not printed in ['Table 3, p. 12']",
+   "context": "Its mixed-test accuracy was 65.7%, below the standard-training run’s 72.3% (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['92.5', '86.0'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports versu"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['76.5', '2.0', '9.2'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 76.5% on ChatGPT-only reports, 2.0% on GPT-3 reports, and 9.2% on co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['100.0', '25.9'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3 C"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['99.0'] not printed in ['Table 3, p. 12']",
+   "context": "It correctly labeled 99.0% of human-only reports and had no reported score on co-created reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['99.9', '0.0'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 report"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['61.5', '68.7'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 61.5% on the mixed test and 68.7% on ChatGPT-only reports, with no co-created score reported (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['100', '89.0', '0.0', '3.0'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0.0%"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['69.0', '49.0'] not printed in ['Table 3, p. 12']",
+   "context": "It scored 69.0% on the mixed test and 49.0% on GPT-3 reports (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['90.0', '33.0', '70.0', '0.0', '3.0', '89.0'] not printed in ['Table 3, p. 12']",
+   "context": "[[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only r"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['80.0', '62.0', '69.0', '49.0'] not printed in ['Table 3, p. 12']",
+   "context": "On the mixed and GPT-3 tests it scored 80.0% and 62.0%, versus 69.0% and 49.0% for direct prompting (Table 3, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '4.2'] has no table, figure or page citation",
+   "context": "The training split is not yet confirmed by a human: the table lists training with GPT-3, but the methods describe the standard split (Table 3 and Section 4.2.7, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['100'] not printed in ['Table 3, p. 12']",
+   "context": "[[V-V3]] **Prompted and feature-based tests used samples.** API limits restricted both direct ChatGPT and LLMFE results to 100 sampled reports per test set (Table 3, p. 1"
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 5",
+   "quote": "it is still possible that some of the remaining papers were machine-generated"
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 12",
+   "quote": "We exclude experiments entailing training GPT-3 on TRAIN + GPT3 and TRAIN-CG due to limited OpenAI API credits."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 10",
+   "quote": "we classify only 100 randomly sampled papers from each test set using each of the four prompting styles"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F2: judged partly",
+   "reason": "All five accuracy percentages match the numbers list, but the heading \"GPT-3 examples improved logistic regression detection\" makes a comparative claim without a baseline comparator in the bullet or in the material, which only reports \"TRAIN + GPT3\" scores.",
+   "bullet": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports b"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "All five accuracy percentages match the numbers list, but the heading \"GPT-3 examples helped random forest unevenly\" implies a comparison to a baseline that is left out of the bullet and absent from the material, which only reports \"TRAIN + GPT3\" results.",
+   "bullet": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-onl"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F6: judged partly",
+   "reason": "All five percentages match the numbers list, but the bullet only states \"scored 97.6%\" and \"scored 95.0%\" without naming the metric, whereas the material specifies \"accuracy\".",
+   "bullet": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed te"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F8: judged partly",
+   "reason": "All five percentages match the numbers list, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading \"Adding GPT-3 examples helped Galactica detect them\" implies a baseline comparison not present in the \"TRAIN + GPT3\" material.",
+   "bullet": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on c"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F9: judged partly",
+   "reason": "All five percentages match the numbers list, but the bullet only says \"scored 96.4%\" and \"scored 61.3%\" without naming the metric, whereas the material specifies \"accuracy\".",
+   "bullet": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6%"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F11: judged partly",
+   "reason": "The five \"TRAIN + GPT3\" accuracy percentages and the note on high-recall bias match the material, but \"below the standard-training run's 72.3%\" and \"caught more edits\" rely on baseline figures not present in this bullet's node, numbers list, or spans.",
+   "bullet": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both genera"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F12: judged partly",
+   "reason": "All five percentages match the numbers list, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading \"recognized more human reports without ChatGPT examples\" implies a baseline comparison absent from the \"TRAIN-CG\" material.",
+   "bullet": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only r"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F13: judged partly",
+   "reason": "The four percentages and missing co-created score match the material, but the bullet names \"Curie\" and \"GPT-3 Curie reports\", whereas the material only refers to \"OOD-GPT3\" and \"held-out GPT-3 reports\".",
+   "bullet": "- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on un"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F14: judged partly",
+   "reason": "The four percentages and missing co-created score match the material, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading mentions \"Curie\", whereas the material only refers to \"OOD-GPT3\" and \"GPT-3\".",
+   "bullet": "- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on "
+  },
+  {
+   "kind": "judge",
+   "what": "E-F15: judged partly",
+   "reason": "The sample size of 100 and all five percentages match the material, but the bullet only says \"scored 89.0%\" and \"scored 69.0%\" without naming the metric, whereas the material specifies \"accuracy\".",
+   "bullet": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F16: judged partly",
+   "reason": "All five LLMFE percentages match the numbers list, but the bullet does not name the \"accuracy\" metric, cites direct-prompting percentages not in this bullet's material, and claims \"The training split is not yet confirmed by a human\" despite the node's \"content verified by JP\" status.",
+   "bullet": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on "
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "LIME",
+    "LLMFE",
+    "SHAP"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C3a",
+    "C-C3b",
+    "C-C6",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     19,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Tools.** SCIgen generated reports from a grammar; GPT-2 generated sections with separately tuned models; Galactica and GPT-3 generated sections in sequence (Section 3"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- **Tools.** SCIgen generated reports from a grammar; GPT-2 generated sections with separately tuned models; Galactica and GPT-3 generated sections in sequence (Section 3"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- **Tools.** GPT-3 Ada served as a fine-tuned binary detector (Section 4.2.2, p. 9)."
+   },
+   {
+    "number": "2022",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5). The benchmark re"
+   },
+   {
+    "number": "16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     16,
+     31,
+     32
+    ],
+    "context": "- **Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5). The benchmark re"
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     13,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5). The benchmark re"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     25,
+     30,
+     31
+    ],
+    "context": "- **Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5). The benchmark re"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "4. Train supervised detectors on the standard split or variants that add GPT-3 examples, omit ChatGPT examples, or use a smaller standard sample (Table 2, p. 8)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- **Test sets.** The standard test mixes human and generated text. Separate sets contain only GPT-3 outputs, differently parsed human reports, ChatGPT outputs, or co-crea"
+   },
+   {
+    "number": "95.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unsee"
+   },
+   {
+    "number": "4.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14,
+     25,
+     30,
+     31
+    ],
+    "context": "- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unsee"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unsee"
+   },
+   {
+    "number": "7.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unsee"
+   },
+   {
+    "number": "94.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unsee"
+   },
+   {
+    "number": "96.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unsee"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "86.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "13.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "94.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "86.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "97.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% o"
+   },
+   {
+    "number": "86.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-on"
+   },
+   {
+    "number": "32.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-on"
+   },
+   {
+    "number": "0.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-on"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-on"
+   },
+   {
+    "number": "97.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-on"
+   },
+   {
+    "number": "1.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     12,
+     25
+    ],
+    "context": "- [[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-on"
+   },
+   {
+    "number": "94.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports"
+   },
+   {
+    "number": "100.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports"
+   },
+   {
+    "number": "24.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports"
+   },
+   {
+    "number": "87.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports"
+   },
+   {
+    "number": "8.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "95.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "100.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "15.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "91.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "69.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports,"
+   },
+   {
+    "number": "97.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus "
+   },
+   {
+    "number": "57.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     12,
+     25,
+     26,
+     32
+    ],
+    "context": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus "
+   },
+   {
+    "number": "95.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus "
+   },
+   {
+    "number": "7.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     7,
+     11,
+     12,
+     15,
+     16,
+     23,
+     25,
+     26,
+     30,
+     32,
+     33
+    ],
+    "context": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus "
+   },
+   {
+    "number": "1.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus "
+   },
+   {
+    "number": "98.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6"
+   },
+   {
+    "number": "25.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6"
+   },
+   {
+    "number": "6.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6"
+   },
+   {
+    "number": "95.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6"
+   },
+   {
+    "number": "84.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "71.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "12.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     12,
+     23,
+     25,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "98.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "95.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "84.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created "
+   },
+   {
+    "number": "96.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-"
+   },
+   {
+    "number": "97.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-"
+   },
+   {
+    "number": "61.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-"
+   },
+   {
+    "number": "12.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-"
+   },
+   {
+    "number": "2.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     12
+    ],
+    "context": "- [[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-"
+   },
+   {
+    "number": "100.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on huma"
+   },
+   {
+    "number": "50.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     12,
+     32
+    ],
+    "context": "- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on huma"
+   },
+   {
+    "number": "55.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on huma"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on huma"
+   },
+   {
+    "number": "72.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on huma"
+   },
+   {
+    "number": "63.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on huma"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only s"
+   },
+   {
+    "number": "75.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only s"
+   },
+   {
+    "number": "100.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only s"
+   },
+   {
+    "number": "29.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only s"
+   },
+   {
+    "number": "65.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only s"
+   },
+   {
+    "number": "72.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only s"
+   },
+   {
+    "number": "92.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports ver"
+   },
+   {
+    "number": "86.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports ver"
+   },
+   {
+    "number": "76.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports ver"
+   },
+   {
+    "number": "2.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     19,
+     21,
+     22,
+     23,
+     25,
+     26,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports ver"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports ver"
+   },
+   {
+    "number": "9.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports ver"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3"
+   },
+   {
+    "number": "100.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3"
+   },
+   {
+    "number": "25.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3"
+   },
+   {
+    "number": "99.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3"
+   },
+   {
+    "number": "99.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 repo"
+   },
+   {
+    "number": "0.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     25,
+     26
+    ],
+    "context": "- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 repo"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 repo"
+   },
+   {
+    "number": "61.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 repo"
+   },
+   {
+    "number": "68.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 repo"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "89.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     26
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "0.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     25,
+     26
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "3.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "69.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     14,
+     26,
+     33
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "49.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     12,
+     26,
+     32,
+     33
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0."
+   },
+   {
+    "number": "90.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     25
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "33.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "70.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     14,
+     26,
+     33
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "0.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     25,
+     26
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "3.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "89.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     26
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "80.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "62.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     12,
+     32
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "69.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     14,
+     26,
+     33
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "49.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     12,
+     26,
+     32,
+     33
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "3,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     22,
+     25,
+     26,
+     30,
+     31,
+     32
+    ],
+    "context": "- [[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11,
+     12,
+     13,
+     25,
+     26
+    ],
+    "context": "- [[V-V3]] **Prompted and feature-based tests used samples.** API limits restricted both direct ChatGPT and LLMFE results to 100 sampled reports per test set (Table 3, p."
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "it is still possible that some of the remaining papers were machine-generated",
+    "found": true,
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "5",
+    "page_ok": false
+   },
+   {
+    "quote": "We exclude experiments entailing training GPT-3 on TRAIN + GPT3 and TRAIN-CG due to limited OpenAI API credits.",
+    "found": true,
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "12",
+    "page_ok": false
+   },
+   {
+    "quote": "we classify only 100 randomly sampled papers from each test set using each of the four prompting styles",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "10",
+    "page_ok": false
+   },
+   {
+    "quote": "Moreover, processing entire publications would require substantial computational efforts.",
+    "found": true,
+    "pdf_pages": [
+     16
+    ],
+    "printed_pages": [
+     "100"
+    ],
+    "cited_printed": "100",
+    "page_ok": true
+   },
+   {
+    "quote": "such solutions are not available for experiments at scale.",
+    "found": true,
+    "pdf_pages": [
+     16
+    ],
+    "printed_pages": [
+     "100"
+    ],
+    "cited_printed": "100",
+    "page_ok": true
+   },
+   {
+    "quote": "It is essential to develop robust countermeasures and strive for a diverse, representative dataset.",
+    "found": true,
+    "pdf_pages": [
+     16
+    ],
+    "printed_pages": [
+     "100"
+    ],
+    "cited_printed": "100",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 115,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 35,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 4,
+    "printed_page": null,
+    "cells": 39,
+    "matched": 39,
+    "by_result": {
+     "exact": 39
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2022"
+    ],
+    "missing": [
+     "2022"
+    ],
+    "cited": [
+     "Section 3.1, p. 5"
+    ],
+    "sentence": "**Sample.** The authors excluded arXiv reports posted after November 2022 and discarded reports whose sections could not be parsed (Section 3.1, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "16",
+     "13",
+     "4"
+    ],
+    "missing": [
+     "16",
+     "13",
+     "4"
+    ],
+    "cited": [
+     "Table 1, p. 4"
+    ],
+    "sentence": "The benchmark reports 16 k human-labeled, 13 k generated, and 4 k co-created records (Table 1, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.3",
+     "4.0",
+     "7.8"
+    ],
+    "missing": [
+     "95.3",
+     "4.0",
+     "7.8"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F1]] **Logistic regression struggled with unfamiliar writing.** Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unseen "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "94.6",
+     "96.1"
+    ],
+    "missing": [
+     "94.6",
+     "96.1"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 94.6% on human-only reports and 96.1% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "86.5",
+     "13.7"
+    ],
+    "missing": [
+     "86.5",
+     "13.7"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F2]] **GPT-3 examples improved logistic regression detection.** Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% on "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "94.6",
+     "86.2",
+     "97.8"
+    ],
+    "missing": [
+     "94.6",
+     "86.2",
+     "97.8"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Authorship accuracy was 94.6% on the mixed test, 86.2% on human-only reports, and 97.8% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "86.6",
+     "32.6",
+     "0.8"
+    ],
+    "missing": [
+     "86.6",
+     "32.6",
+     "0.8"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F3]] **Logistic regression missed most unseen outputs.** Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-only"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "97.8",
+     "1.2"
+    ],
+    "missing": [
+     "97.8",
+     "1.2"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It correctly labeled 97.8% of human-only reports but detected only 1.2% of co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "94.8",
+     "100.0",
+     "24.7"
+    ],
+    "missing": [
+     "94.8",
+     "100.0",
+     "24.7"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F4]] **Random forest recognized familiar generated reports.** Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports, "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "87.3",
+     "8.1"
+    ],
+    "missing": [
+     "87.3",
+     "8.1"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 87.3% on human-only reports and 8.1% on co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.0",
+     "100.0",
+     "15.1"
+    ],
+    "missing": [
+     "95.0",
+     "100.0",
+     "15.1"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F5]] **GPT-3 examples helped random forest unevenly.** Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports, v"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.7",
+     "69.3"
+    ],
+    "missing": [
+     "91.7",
+     "69.3"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Authorship accuracy was 91.7% on the mixed test and 69.3% on human-only reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "97.6",
+     "57.0"
+    ],
+    "missing": [
+     "97.6",
+     "57.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F6]] **Random forest transferred poorly without ChatGPT examples.** Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus 57"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.0",
+     "7.0",
+     "1.7"
+    ],
+    "missing": [
+     "95.0",
+     "7.0",
+     "1.7"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 95.0% on human-only reports, 7.0% on GPT-3 reports, and 1.7% on co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "98.4",
+     "25.9",
+     "6.8"
+    ],
+    "missing": [
+     "98.4",
+     "25.9",
+     "6.8"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F7]] **Galactica performed best on the mixed test.** Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6.8"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.5",
+     "84.0"
+    ],
+    "missing": [
+     "95.5",
+     "84.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Galactica scored 95.5% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.2",
+     "12.0",
+     "98.5"
+    ],
+    "missing": [
+     "71.2",
+     "12.0",
+     "98.5"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F8]] **Adding GPT-3 examples helped Galactica detect them.** Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created re"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.1",
+     "84.0"
+    ],
+    "missing": [
+     "95.1",
+     "84.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 95.1% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "96.4",
+     "97.6"
+    ],
+    "missing": [
+     "96.4",
+     "97.6"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F9]] **Galactica missed most co-created research reports.** Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-on"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "61.3",
+     "12.4",
+     "2.4"
+    ],
+    "missing": [
+     "61.3",
+     "12.4",
+     "2.4"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 61.3% on ChatGPT-only reports, 12.4% on GPT-3 reports, and 2.4% on co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "100.0",
+     "50.0",
+     "55.5"
+    ],
+    "missing": [
+     "100.0",
+     "50.0",
+     "55.5"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F10]] **RoBERTa favored ChatGPT detection over human recognition.** Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on human-"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.3",
+     "63.5"
+    ],
+    "missing": [
+     "72.3",
+     "63.5"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "RoBERTa scored 72.3% on the mixed test and 63.5% on co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "75.0",
+     "100.0",
+     "29.1"
+    ],
+    "missing": [
+     "75.0",
+     "100.0",
+     "29.1"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F11]] **RoBERTa caught more edits but flagged humans.** Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only set"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "65.7",
+     "72.3"
+    ],
+    "missing": [
+     "65.7",
+     "72.3"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "Its mixed-test accuracy was 65.7%, below the standard-training run’s 72.3% (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "92.5",
+     "86.0"
+    ],
+    "missing": [
+     "92.5",
+     "86.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F12]] **RoBERTa recognized more human reports without ChatGPT examples.** Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports versu"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "76.5",
+     "2.0",
+     "9.2"
+    ],
+    "missing": [
+     "76.5",
+     "2.0",
+     "9.2"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 76.5% on ChatGPT-only reports, 2.0% on GPT-3 reports, and 9.2% on co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "100.0",
+     "25.9"
+    ],
+    "missing": [
+     "100.0",
+     "25.9"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F13]] **Fine-tuned Ada did not generalize to Curie.** Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3 C"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "99.0"
+    ],
+    "missing": [
+     "99.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It correctly labeled 99.0% of human-only reports and had no reported score on co-created reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "99.9",
+     "0.0"
+    ],
+    "missing": [
+     "99.9",
+     "0.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F14]] **DetectGPT recognized humans but missed Curie.** Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 report"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "61.5",
+     "68.7"
+    ],
+    "missing": [
+     "61.5",
+     "68.7"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 61.5% on the mixed test and 68.7% on ChatGPT-only reports, with no co-created score reported (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "100",
+     "89.0",
+     "0.0",
+     "3.0"
+    ],
+    "missing": [
+     "100",
+     "89.0",
+     "0.0",
+     "3.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F15]] **Direct ChatGPT prompting rarely spotted machine involvement.** Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0.0%"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "69.0",
+     "49.0"
+    ],
+    "missing": [
+     "69.0",
+     "49.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "It scored 69.0% on the mixed test and 49.0% on GPT-3 reports (Table 3, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "90.0",
+     "33.0",
+     "70.0",
+     "0.0",
+     "3.0",
+     "89.0"
+    ],
+    "missing": [
+     "90.0",
+     "33.0",
+     "70.0",
+     "0.0",
+     "3.0",
+     "89.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[E-F16]] **Feature extraction improved on direct prompting.** Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only r"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "80.0",
+     "62.0",
+     "69.0",
+     "49.0"
+    ],
+    "missing": [
+     "80.0",
+     "62.0",
+     "69.0",
+     "49.0"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "On the mixed and GPT-3 tests it scored 80.0% and 62.0%, versus 69.0% and 49.0% for direct prompting (Table 3, p. 12)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "4.2"
+    ],
+    "sentence": "The training split is not yet confirmed by a human: the table lists training with GPT-3, but the methods describe the standard split (Table 3 and Section 4.2.7, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "100"
+    ],
+    "missing": [
+     "100"
+    ],
+    "cited": [
+     "Table 3, p. 12"
+    ],
+    "sentence": "[[V-V3]] **Prompted and feature-based tests used samples.** API limits restricted both direct ChatGPT and LLMFE results to 100 sampled reports per test set (Table 3, p. 1"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All five accuracy percentages, the logistic regression model under standard training, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "partly",
+     "reason": "All five accuracy percentages match the numbers list, but the heading \"GPT-3 examples improved logistic regression detection\" makes a comparative claim without a baseline comparator in the bullet or in the material, which only reports \"TRAIN + GPT3\" scores."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All five accuracy percentages, the logistic regression model trained without ChatGPT examples, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "All five accuracy percentages, the random forest model under standard training, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "All five accuracy percentages match the numbers list, but the heading \"GPT-3 examples helped random forest unevenly\" implies a comparison to a baseline that is left out of the bullet and absent from the material, which only reports \"TRAIN + GPT3\" results."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "partly",
+     "reason": "All five percentages match the numbers list, but the bullet only states \"scored 97.6%\" and \"scored 95.0%\" without naming the metric, whereas the material specifies \"accuracy\"."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "All five accuracy percentages, the Galactica model under standard training, and the comparison showing its highest score on the mixed test match the node, numbers list, and spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "partly",
+     "reason": "All five percentages match the numbers list, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading \"Adding GPT-3 examples helped Galactica detect them\" implies a baseline comparison not present in the \"TRAIN + GPT3\" material."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "partly",
+     "reason": "All five percentages match the numbers list, but the bullet only says \"scored 96.4%\" and \"scored 61.3%\" without naming the metric, whereas the material specifies \"accuracy\"."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "All five accuracy percentages, the RoBERTa model under standard training, and the Table 3 p. 12 citation match the node, numbers list, and spans."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "partly",
+     "reason": "The five \"TRAIN + GPT3\" accuracy percentages and the note on high-recall bias match the material, but \"below the standard-training run's 72.3%\" and \"caught more edits\" rely on baseline figures not present in this bullet's node, numbers list, or spans."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "partly",
+     "reason": "All five percentages match the numbers list, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading \"recognized more human reports without ChatGPT examples\" implies a baseline comparison absent from the \"TRAIN-CG\" material."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "partly",
+     "reason": "The four percentages and missing co-created score match the material, but the bullet names \"Curie\" and \"GPT-3 Curie reports\", whereas the material only refers to \"OOD-GPT3\" and \"held-out GPT-3 reports\"."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "partly",
+     "reason": "The four percentages and missing co-created score match the material, but the bullet never names the \"accuracy\" metric (saying only \"scored\") and the heading mentions \"Curie\", whereas the material only refers to \"OOD-GPT3\" and \"GPT-3\"."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "partly",
+     "reason": "The sample size of 100 and all five percentages match the material, but the bullet only says \"scored 89.0%\" and \"scored 69.0%\" without naming the metric, whereas the material specifies \"accuracy\"."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "partly",
+     "reason": "All five LLMFE percentages match the numbers list, but the bullet does not name the \"accuracy\" metric, cites direct-prompting percentages not in this bullet's material, and claims \"The training split is not yet confirmed by a human\" despite the node's \"content verified by JP\" status."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can different detectors distinguish human-written from machine-generated research reports",
+    "label": "QUE Q-Q1 - How accurately can detectors distinguish human-written from machine-generated research reports",
+    "prose": "How accurately can detectors tell human-written research reports from machine-generated ones?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Logistic regression struggled with unfamiliar writing",
+    "label": "EVD E-F1 - Logistic regression checked arXiv research reports against authorship labels and did better on the main test set than on held-out GPT-3 or paraphrased reports (accuracy 95.3% vs. 4.0% and 7.8%).",
+    "headline": "Logistic regression struggled with unfamiliar writing",
+    "level": null,
+    "result": "Primary: Standard training yielded 95.3% authorship accuracy on the mixed test, versus 4.0% on unseen GPT-3 reports and 7.8% on co-created reports (Table 3, p. 12). It scored 94.6% on human-only reports and 96.1% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-3 examples improved logistic regression detection",
+    "label": "EVD E-F2 - Logistic regression trained with GPT-3 examples checked arXiv research reports against authorship labels and did better on GPT-3 reports than on paraphrased reports (accuracy 86.5% vs. 13.7%).",
+    "headline": "GPT-3 examples improved logistic regression detection",
+    "level": null,
+    "result": "Primary: With GPT-3 training examples, logistic regression scored 86.5% on GPT-3 reports but 13.7% on co-created reports (Table 3, p. 12). Authorship accuracy was 94.6% on the mixed test, 86.2% on human-only reports, and 97.8% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Logistic regression missed most unseen outputs",
+    "label": "EVD E-F3 - Logistic regression trained without ChatGPT examples checked arXiv research reports against authorship labels and did better on held-out human reports than on GPT-3 reports (accuracy 97.8% vs. 0.8%).",
+    "headline": "Logistic regression missed most unseen outputs",
+    "level": null,
+    "result": "Primary: Without ChatGPT training examples, accuracy was 86.6% on the mixed test versus 32.6% on ChatGPT-only reports and 0.8% on GPT-3 reports (Table 3, p. 12). It correctly labeled 97.8% of human-only reports but detected only 1.2% of co-created reports (Table 3, p. 12)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Random forest recognized familiar generated reports",
+    "label": "EVD E-F4 - Random forest checked arXiv research reports against authorship labels and did better on ChatGPT-generated reports than on held-out GPT-3 or paraphrased reports (accuracy 100.0% vs. 24.7% and 8.1%).",
+    "headline": "Random forest recognized familiar generated reports",
+    "level": null,
+    "result": "Primary: Standard training yielded 94.8% accuracy on the mixed test and 100.0% on ChatGPT-only reports, versus 24.7% on unseen GPT-3 reports (Table 3, p. 12). It scored 87.3% on human-only reports and 8.1% on co-created reports (Table 3, p. 12)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-3 examples helped random forest unevenly",
+    "label": "EVD E-F5 - Random forest trained with GPT-3 examples checked arXiv research reports against authorship labels and did better on GPT-3 reports than on held-out human or paraphrased reports (accuracy 95.0% vs. 69.3% and 15.1%).",
+    "headline": "GPT-3 examples helped random forest unevenly",
+    "level": null,
+    "result": "Primary: With GPT-3 examples, random forest scored 95.0% on GPT-3 reports and 100.0% on ChatGPT-only reports, versus 15.1% on co-created reports (Table 3, p. 12). Authorship accuracy was 91.7% on the mixed test and 69.3% on human-only reports (Table 3, p. 12)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Random forest transferred poorly without ChatGPT examples",
+    "label": "EVD E-F6 - Random forest trained without ChatGPT examples checked arXiv research reports against authorship labels and did better on the main test set than on ChatGPT-generated or paraphrased reports (accuracy 97.6% vs. 57.0% and 1.7%).",
+    "headline": "Random forest transferred poorly without ChatGPT examples",
+    "level": null,
+    "result": "Primary: Without ChatGPT training examples, random forest scored 97.6% on the mixed test versus 57.0% on ChatGPT-only reports (Table 3, p. 12). It scored 95.0% on human-only reports, 7.0% on GPT-3 reports, and 1.7% on co-created reports (Table 3, p. 12)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Galactica performed best on the mixed test",
+    "label": "EVD E-F7 - Fine-tuned Galactica-mini checked arXiv research reports against authorship labels and did better on the main test set than on held-out GPT-3 or paraphrased reports (accuracy 98.4% vs. 25.9% and 6.8%).",
+    "headline": "Galactica performed best on the mixed test",
+    "level": null,
+    "result": "Primary: Standard training yielded 98.4% accuracy on the mixed test, versus 25.9% on unseen GPT-3 reports and 6.8% on co-created reports (Table 3, p. 12). Galactica scored 95.5% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Adding GPT-3 examples helped Galactica detect them",
+    "label": "EVD E-F8 - Galactica-mini fine-tuned with GPT-3 examples checked arXiv research reports against authorship labels and did better on the main test set than on GPT-3 or paraphrased reports (accuracy 98.5% vs. 71.2% and 12.0%).",
+    "headline": "Adding GPT-3 examples helped Galactica detect them",
+    "level": null,
+    "result": "Primary: With GPT-3 training examples, Galactica scored 71.2% on GPT-3 reports and 12.0% on co-created reports, below its 98.5% on the mixed test (Table 3, p. 12). It scored 95.1% on human-only reports and 84.0% on ChatGPT-only reports (Table 3, p. 12)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Galactica missed most co-created research reports",
+    "label": "EVD E-F9 - Galactica-mini fine-tuned without ChatGPT examples checked arXiv research reports against authorship labels and did better on held-out human reports than on ChatGPT-generated or paraphrased reports (accuracy 97.6% vs. 61.3% and 2.4%).",
+    "headline": "Galactica missed most co-created research reports",
+    "level": null,
+    "result": "Primary: Without ChatGPT training examples, Galactica scored 96.4% on the mixed test and 97.6% on human-only reports (Table 3, p. 12). It scored 61.3% on ChatGPT-only reports, 12.4% on GPT-3 reports, and 2.4% on co-created reports (Table 3, p. 12)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - RoBERTa favored ChatGPT detection over human recognition",
+    "label": "EVD E-F10 - Fine-tuned RoBERTa-base checked arXiv research reports against authorship labels and did better on ChatGPT-generated reports than on held-out GPT-3 or human reports (accuracy 100.0% vs. 55.5% and 50.0%).",
+    "headline": "RoBERTa favored ChatGPT detection over human recognition",
+    "level": null,
+    "result": "Primary: Standard training yielded 100.0% accuracy on ChatGPT-only reports, versus 50.0% on human-only reports and 55.5% on unseen GPT-3 reports (Table 3, p. 12). RoBERTa scored 72.3% on the mixed test and 63.5% on co-created reports (Table 3, p. 12)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - RoBERTa caught more edits but flagged humans",
+    "label": "EVD E-F11 - RoBERTa-base fine-tuned with GPT-3 examples checked arXiv research reports against authorship labels and did better on GPT-3 reports than on held-out human or paraphrased reports (accuracy 100.0% vs. 29.1% and 75.0%).",
+    "headline": "RoBERTa caught more edits but flagged humans",
+    "level": null,
+    "result": "Primary: With GPT-3 examples, RoBERTa scored 75.0% on co-created reports and 100.0% on both generator-only sets, versus 29.1% on human-only reports (Table 3, p. 12). Its mixed-test accuracy was 65.7%, below the standard-training run’s 72.3% (Table 3, p. 12). The authors suggest that RoBERTa’s tendency to call reports machine-generated helped its co-created score."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - RoBERTa recognized more human reports without ChatGPT examples",
+    "label": "EVD E-F12 - RoBERTa-base fine-tuned without ChatGPT examples checked arXiv research reports against authorship labels and did better on held-out human reports than on GPT-3 or paraphrased reports (accuracy 92.5% vs. 2.0% and 9.2%).",
+    "headline": "RoBERTa recognized more human reports without ChatGPT examples",
+    "level": null,
+    "result": "Primary: Without ChatGPT training examples, RoBERTa scored 92.5% on human-only reports versus 86.0% on the mixed test (Table 3, p. 12). It scored 76.5% on ChatGPT-only reports, 2.0% on GPT-3 reports, and 9.2% on co-created reports (Table 3, p. 12)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Fine-tuned Ada did not generalize to Curie",
+    "label": "EVD E-F13 - Fine-tuned GPT-3 Ada checked arXiv research reports against authorship labels and did better on the main test set and ChatGPT-generated reports than on held-out GPT-3 reports (accuracy 100.0% on both vs. 25.9%).",
+    "headline": "Fine-tuned Ada did not generalize to Curie",
+    "level": null,
+    "result": "Primary: GPT-3 Ada scored 100.0% on both the mixed test and ChatGPT-only reports, versus 25.9% on unseen GPT-3 Curie reports (Table 3, p. 12). It correctly labeled 99.0% of human-only reports and had no reported score on co-created reports (Table 3, p. 12)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DetectGPT recognized humans but missed Curie",
+    "label": "EVD E-F14 - DetectGPT zero-shot checked arXiv research reports against authorship labels and did better on held-out human reports than on GPT-3 or ChatGPT-generated reports (accuracy 99.9% vs. 0.0% and 68.7%).",
+    "headline": "DetectGPT recognized humans but missed Curie",
+    "level": null,
+    "result": "Primary: Without task-specific training, DetectGPT scored 99.9% on human-only reports and 0.0% on GPT-3 reports (Table 3, p. 12). It scored 61.5% on the mixed test and 68.7% on ChatGPT-only reports, with no co-created score reported (Table 3, p. 12)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Direct ChatGPT prompting rarely spotted machine involvement",
+    "label": "EVD E-F15 - ChatGPT zero-shot checked 100 arXiv research reports per set against authorship labels and did better on held-out human reports than on ChatGPT-generated or paraphrased reports (accuracy 89.0% vs. 0.0% and 3.0%).",
+    "headline": "Direct ChatGPT prompting rarely spotted machine involvement",
+    "level": null,
+    "result": "Primary: On 100 sampled reports per set, ChatGPT scored 89.0% on human-only reports versus 0.0% on ChatGPT-only reports and 3.0% on co-created reports (Table 3, p. 12). It scored 69.0% on the mixed test and 49.0% on GPT-3 reports (Table 3, p. 12)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Feature extraction improved on direct prompting",
+    "label": "EVD E-F16 - Bespoke LLMFE checked 100 arXiv research reports per set against authorship labels and did better on ChatGPT-generated reports than on held-out human or paraphrased reports (accuracy 90.0% vs. 70.0% and 33.0%).",
+    "headline": "Feature extraction improved on direct prompting",
+    "level": null,
+    "result": "Primary: LLMFE scored 90.0% on ChatGPT-only reports, 33.0% on co-created reports, and 70.0% on human-only reports, versus 0.0%, 3.0%, and 89.0% for direct prompting (Table 3, p. 12). On the mixed and GPT-3 tests it scored 80.0% and 62.0%, versus 69.0% and 49.0% for direct prompting (Table 3, p. 12). The training split is not yet confirmed by a human: the table lists training with GPT-3, but the methods describe the standard split (Table 3 and Section 4.2.7, p. 12)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Authorship detectors perform well on research reports like those they trained on but lose accuracy on unfamiliar",
+    "label": "CLM C-C1 - Authorship detectors perform well on research reports like those they trained on but lose accuracy on unfamiliar reports.",
+    "prose": "Detectors often classified familiar types of report accurately but lost accuracy when tested on outputs from an unseen generator."
+   },
+   "C-C3a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Detectors without task-specific fine-tuning identify machine-generated research reports less accurately than fine-tuned",
+    "label": "CLM C-C3a - Detectors without task-specific fine-tuning identify machine-generated research reports less accurately than fine-tuned detectors.",
+    "prose": "DetectGPT and direct ChatGPT prompting scored below several task-trained detectors on the mixed test. That ordering did not hold across every test set."
+   },
+   "C-C3b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM-based detectors that extract features can outperform direct prompting, though not on every test set",
+    "label": "CLM C-C3b - LLM-based detectors that extract features can outperform direct prompting, though not on every test set.",
+    "prose": "Extracting and scoring features improved on direct ChatGPT prompting on most test sets, but it reduced accuracy on the human-only set."
+   },
+   "C-C6": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Authorship detectors can work well on familiar research reports without generalizing well to unfamiliar reports",
+    "label": "CLM C-C6 - Authorship detectors can work well on familiar research reports without generalizing well to unfamiliar reports.",
+    "prose": "Strong performance on familiar reports did not reliably carry over to unfamiliar or co-created reports. A high benchmark score alone is not enough to treat an individual detector verdict as proof of authorship."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Human labels could contain errors",
+    "label": "CVT V-V1 - Some arXiv reports published by November 2022 may have contained machine-generated text despite being labeled human-written.",
+    "quote": "\"it is still possible that some of the remaining papers were machine-generated\" (p. 5)",
+    "headline": "Human labels could contain errors",
+    "prose": "The date cutoff reduced the risk of including generated text in the human class but did not verify authorship."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Some training comparisons were unavailable",
+    "label": "CVT V-V2 - Limited OpenAI API credits prevented the study from fine-tuning GPT-3 on additional training sets.",
+    "quote": "\"We exclude experiments entailing training GPT-3 on TRAIN + GPT3 and TRAIN-CG due to limited OpenAI API credits.\" (p. 12)",
+    "headline": "Some training comparisons were unavailable",
+    "prose": "Limited application programming interface (API) credits prevented testing the Ada detector with the augmented or ChatGPT-excluded training sets."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prompted and feature-based tests used samples",
+    "label": "CVT V-V3 - API limits restricted ChatGPT prompting and its feature-based detector to 100 sampled research reports per test set.",
+    "quote": "\"we classify only 100 randomly sampled papers from each test set using each of the four prompting styles\" (p. 10)",
+    "headline": "Prompted and feature-based tests used samples",
+    "prose": "API limits restricted both direct ChatGPT and LLMFE results to 100 sampled reports per test set (Table 3, p. 12)."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The benchmark did not cover full reports",
+    "label": "CVT V-V4 - PDF parsing and computing constraints restricted the benchmark to abstracts, introductions, and conclusions rather than full reports.",
+    "quote": "\"Moreover, processing entire publications would require substantial computational efforts.\" (p. 100)",
+    "headline": "The benchmark did not cover full reports",
+    "prose": "Parsing and computing constraints limited the evaluation to abstracts, introductions, and conclusions."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Other zero-shot detectors were not tested at scale",
+    "label": "CVT V-V5 - The study could not test other zero-shot detectors such as GPTZero at benchmark scale.",
+    "quote": "\"such solutions are not available for experiments at scale.\" (p. 100)",
+    "headline": "Other zero-shot detectors were not tested at scale",
+    "prose": "The DetectGPT result does not establish how GPTZero or other untested detectors would perform."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Benchmark results may not transfer",
+    "label": "CVT V-V6 - Potential dataset bias limits how far detection results generalize beyond the benchmark.",
+    "quote": "\"It is essential to develop robust countermeasures and strive for a diverse, representative dataset.\" (p. 100)",
+    "headline": "Benchmark results may not transfer",
+    "prose": "The selected sources and generation methods may reward cues specific to this dataset rather than cues that hold across scientific writing."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "file": "abdallaBenchmarkDatasetDistinguish2023-src-table2-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     160.1,
+     91.3,
+     565.3,
+     241.7
+    ],
+    "caption": "Table 2. Overview of the datasets used to train and evaluate the classiﬁers. Each column represents the number of papers used per source. Concerning real papers, unless indicated, we use samples extracted with parsing 1 (see Section 3.1).",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1127,
+     419
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "abdallaBenchmarkDatasetDistinguish2023-src-table3-p12.png",
+    "pdf_page": 12,
+    "bbox": [
+     159.9,
+     280.5,
+     566.8,
+     516.3
+    ],
+    "caption": "Table 3. Experiment results reported with accuracy metric. Out-of-domain experiments, i.e., evalu- ation on unseen generators, are highlighted in blue. Highest values per test set are highlighted in bold. (*) ChatGPT-IO and LLMFE accuracies have been evaluated on randomly sampled subsets of 100 scientiﬁc papers per test set due to API limits.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1131,
+     656
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 2",
+   "table 3"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "abdallaBenchmarkDatasetDistinguish2023-src-table2-p8.png",
+    "found": true
+   },
+   {
+    "embed": "abdallaBenchmarkDatasetDistinguish2023-src-table3-p12.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 124.7,
+  "src_judge_wait": 205.1,
+  "src_local": 18.1,
+  "src_paper": 347.9
+ }
+}

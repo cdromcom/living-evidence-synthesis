@@ -1,0 +1,1738 @@
+{
+ "status": "test, not validated",
+ "citekey": "javajiCanAIValidate2025",
+ "citekey_resolution": {
+  "citekey": "javajiCanAIValidate2025",
+  "how": "generated",
+  "doi": "10.18653/v1/2025.ijcnlp-long.127",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/v1/2025.ijcnlp-long.127",
+   "arxiv_id": null,
+   "first_author": "javaji",
+   "title": "Can AI Validate Science? Benchmarking LLMs on Claim →Evidence Reasoning in AI Papers",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-05_o2-e4a",
+ "paper_folder": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Javaji et al. - 2025 - Can AI Validate Science Benchmarking LLMs on Claim Evidence Reasoning in AI Papers.pdf",
+  "sha256": "67eb7c07dee6dcd95d0a2745eb9a7b781a68f4c01f0594426912045d171589a1"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 6,
+   "partly": 2
+  }
+ },
+ "cost": {
+  "tokens_in": 54147,
+  "tokens_out": 3057,
+  "usd_batch_price": 0.0694,
+  "judge_usd_batch_price": 0.067,
+  "tools_usd_batch_price": 0.0013,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:16:54+00:00",
+ "summary": {
+  "flags_for_human_examination": 26,
+  "numbers": {
+   "found_in_paper": 54,
+   "found_in_extraction_only": 6
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 41,
+    "status": "checked",
+    "matched": 12,
+    "cells": 12
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 2,
+   "not_on_cited_page": 11,
+   "ok": 4
+  },
+  "copied_tables": 1,
+  "summary_words": 112,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 4
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2a",
+   "C-C2b",
+   "C-C3a",
+   "C-C3b",
+   "C-C4a",
+   "C-C4b",
+   "E-F1",
+   "E-F11",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F8",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q4",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6"
+  ],
+  "left_out": [
+   "E-F10",
+   "E-F7",
+   "E-F9"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Datasets": 1,
+   "Platforms & Apps": 1,
+   "LLMs": 7
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "number",
+   "what": "2230 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 222"
+  },
+  {
+   "kind": "number",
+   "what": "2228 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 222"
+  },
+  {
+   "kind": "number",
+   "what": "82.0 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 222"
+  },
+  {
+   "kind": "number",
+   "what": "145 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+  },
+  {
+   "kind": "number",
+   "what": "250 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+  },
+  {
+   "kind": "number",
+   "what": "250 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['100', '2024', '20', '1', '3.1'] has no table, figure or page citation",
+   "context": "The final sample contained 100 reports, with selection favoring 2024 publications under 20 pages without heavy mathematics (Table 1 and Section 3.1, p. 2357)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.59', '0.58', '0.48'] not printed in ['Table 2, p. 2361']",
+   "context": "Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0.48 in the best-performance table (Table 2, p. 2361)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.66', '0.72'] not printed in ['Table 2, p. 2361']",
+   "context": "In that table, GPT-4-Turbo had the highest claim precision at 0.66, while Phi-3.5-MoE had the highest claim recall at 0.72 (Table 2, p. 2361)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.47', '0.56', '0.35', '0.50'] not printed in ['Table 2, p. 2361']",
+   "context": "Against human annotations, GPT-4-Turbo scored 0.47 for evidence versus 0.56 for claims, while Phi-3.5-MoE scored 0.35 versus 0.50 (Table 2, p. 2361)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.42', '0.34'] not printed in ['Table 2, p. 2361']",
+   "context": "LLaMA-70B had higher evidence precision than GPT-4-Turbo, at 0.42 versus 0.34 (Table 2, p. 2361)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2230', '2228'] not printed in ['Figure 8, p. 2379']",
+   "context": "With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 2228 sentences, respectively (Figure 8, p. 2379)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['82.0'] not printed in ['Figure 4, p. 2360']",
+   "context": "The median gap for human annotations was 82.0 sentences (Figure 4, p. 2360)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['145', '659', '250', '639'] not printed in ['Figure 8, p. 2379']",
+   "context": "The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p. 2379)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['174', '250'] not printed in ['Figure 8, p. 2379']",
+   "context": "Three-Pass produced fewer pairs than Single-Pass for Claude, at 174 versus 250 (Figure 8, p. 2379)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['37.3', '23.6'] not printed in ['Table 3, p. 2362']",
+   "context": "Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections (Table 3, p. 2362)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['19.7', '42.1'] not printed in ['Table 3, p. 2362']",
+   "context": "Methodological claims made up 19.7% of Claude’s selections in that run versus 42.1% of human selections (Table 3, p. 2362)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['1.2', '12.2', '13.9'] not printed in ['Table 5, p. 2377']",
+   "context": "Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2% to 12.2% of model selections versus 13.9% of human selections (Table 5, p. 2377)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['30', '0.66', '0.30'] has no table, figure or page citation",
+   "context": "On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences and 0.30 for evidence sentences, using Cohen’s kappa (Appendix B.3, p. 237"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F2: judged partly",
+   "reason": "The bullet writes 'GPT-4-Turbo scored 0.47 for evidence versus 0.56 for claims, while Phi-3.5-MoE scored 0.35 versus 0.50' right after mentioning both F1 and precision without naming F1 for those four scores, whereas the EVD node specifies 'best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50'.",
+   "bullet": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for cl"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F8: judged partly",
+   "reason": "The Table 5 percentages (1.2% to 12.2% versus 13.9%) and comparative evidence direction match the material, but the bullet describes expert evidence as 'the authors’ synthesis or interpretation' and 'the authors’ interpretation', which is not stated in the EVD node, numbers list, or spans that only label it 'expert evidence'.",
+   "bullet": "- [[E-F8]] **Models selected less of the authors’ interpretation.** Primary result. Expert evidence, which includes the authors’ synthesis or interpretation, ma"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 2: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 6: crop not made (no image or drawing found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 7: crop not made (no image or drawing found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2a",
+    "C-C2b",
+    "C-C3a",
+    "C-C3b",
+    "C-C4a",
+    "C-C4b",
+    "E-F1",
+    "E-F11",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F8",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q4",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     20
+    ],
+    "context": "> The authors built Claim-Bench from 100 artificial intelligence and machine learning reports and compared model outputs with human annotations under different prompting "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- **Tools.** GPT-4-Turbo, a proprietary model accessed through its provider (Section 4, p. 2359)."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     21
+    ],
+    "context": "- **Tools.** Claude 3.5 Sonnet, a proprietary model that also categorized the extracted passages (Section C.1, p. 2376)."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     21
+    ],
+    "context": "- **Tools.** LLaMA-70B, an open-source model tuned to follow instructions (Section 4, pp. 2358–2359)."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     20,
+     21,
+     25
+    ],
+    "context": "- **Tools.** Ministral-8B, an open-source model tuned to follow instructions (Section 4, pp. 2358–2359)."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     21
+    ],
+    "context": "- **Tools.** Phi-3.5-MoE, an open-source model tuned to follow instructions (Section 4, pp. 2358–2359)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     18,
+     23
+    ],
+    "context": "- **Tools.** Gemini 2.5, the model used to automate calculations of agreement between human annotators (Appendix B.3, p. 2372)."
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     20
+    ],
+    "context": "- **Sample.** The paper gives no initial pool size or exclusion count. The final sample contained 100 reports, with selection favoring 2024 publications under 20 pages wi"
+   },
+   {
+    "number": "2024",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     9,
+     10,
+     11,
+     17,
+     22
+    ],
+    "context": "- **Sample.** The paper gives no initial pool size or exclusion count. The final sample contained 100 reports, with selection favoring 2024 publications under 20 pages wi"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     17,
+     20,
+     21
+    ],
+    "context": "- **Sample.** The paper gives no initial pool size or exclusion count. The final sample contained 100 reports, with selection favoring 2024 publications under 20 pages wi"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     21
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "0.59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     21
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     20,
+     21,
+     25
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "0.48",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     21
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     21
+    ],
+    "context": "- [[E-F1]] **Claude had the highest claim F1.** Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.47",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     21
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.35",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     21
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F2]] **Evidence matched human annotations less well.** Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Agai"
+   },
+   {
+    "number": "0.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Higher recall often came with lower precision.** Primary result. The authors described proprietary models as generally balancing precision and recall better "
+   },
+   {
+    "number": "2230",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 222"
+   },
+   {
+    "number": "2228",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 222"
+   },
+   {
+    "number": "82.0",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F4]] **Some model links spanned long distances.** Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 222"
+   },
+   {
+    "number": "145",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+   },
+   {
+    "number": "659",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+   },
+   {
+    "number": "250",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+   },
+   {
+    "number": "639",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+   },
+   {
+    "number": "174",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+   },
+   {
+    "number": "250",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F5]] **One-by-One produced more pairs than Single-Pass.** Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p."
+   },
+   {
+    "number": "0.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     7,
+     21
+    ],
+    "context": "- [[E-F6]] **One-by-One kept recall steadier across lengths.** Primary result. Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports"
+   },
+   {
+    "number": "0.40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     21
+    ],
+    "context": "- [[E-F6]] **One-by-One kept recall steadier across lengths.** Primary result. Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports"
+   },
+   {
+    "number": "0.76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     21
+    ],
+    "context": "- [[E-F6]] **One-by-One kept recall steadier across lengths.** Primary result. Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports"
+   },
+   {
+    "number": "0.78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     21
+    ],
+    "context": "- [[E-F6]] **One-by-One kept recall steadier across lengths.** Primary result. Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports"
+   },
+   {
+    "number": "37.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections"
+   },
+   {
+    "number": "23.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8,
+     23
+    ],
+    "context": "- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections"
+   },
+   {
+    "number": "19.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     23
+    ],
+    "context": "- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections"
+   },
+   {
+    "number": "42.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Claude emphasized comparisons more than humans.** Primary result. Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections"
+   },
+   {
+    "number": "1.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     23
+    ],
+    "context": "- [[E-F8]] **Models selected less of the authors’ interpretation.** Primary result. Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2%"
+   },
+   {
+    "number": "12.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     23
+    ],
+    "context": "- [[E-F8]] **Models selected less of the authors’ interpretation.** Primary result. Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2%"
+   },
+   {
+    "number": "13.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     23
+    ],
+    "context": "- [[E-F8]] **Models selected less of the authors’ interpretation.** Primary result. Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2%"
+   },
+   {
+    "number": "30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     18,
+     23
+    ],
+    "context": "- **Annotators agreed more on claims than evidence.** Secondary result. On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences an"
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- **Annotators agreed more on claims than evidence.** Secondary result. On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences an"
+   },
+   {
+    "number": "0.30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     18
+    ],
+    "context": "- **Annotators agreed more on claims than evidence.** Secondary result. On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences an"
+   },
+   {
+    "number": "31",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     10,
+     23,
+     24
+    ],
+    "context": "- [[E-F11]] **Single-Pass usually took less time.** Secondary result. Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 v"
+   },
+   {
+    "number": "682",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     24
+    ],
+    "context": "- [[E-F11]] **Single-Pass usually took less time.** Secondary result. Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 v"
+   },
+   {
+    "number": "46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     24
+    ],
+    "context": "- [[E-F11]] **Single-Pass usually took less time.** Secondary result. Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 v"
+   },
+   {
+    "number": "303",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     24
+    ],
+    "context": "- [[E-F11]] **Single-Pass usually took less time.** Secondary result. Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 v"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     10,
+     23,
+     24
+    ],
+    "context": "- [[V-V6]] **Incomplete sentence-distance comparison.** The distance analysis omits One-by-One results for Gemini and Ministral, although both have One-by-One entries in "
+   },
+   {
+    "number": "8,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     20,
+     21,
+     25
+    ],
+    "context": "- [[V-V6]] **Incomplete sentence-distance comparison.** The distance analysis omits One-by-One results for Gemini and Ministral, although both have One-by-One entries in "
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "The selection criteria for papers were designed to focus the benchmark on text-based reasoning",
+    "found": true,
+    "pdf_pages": [
+     3
+    ],
+    "printed_pages": [
+     "2357"
+    ],
+    "cited_printed": "2357",
+    "page_ok": true
+   },
+   {
+    "quote": "Second, the evaluation relies on existing LLM architectures.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "2363"
+    ],
+    "cited_printed": "2363",
+    "page_ok": true
+   },
+   {
+    "quote": "Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement.",
+    "found": true,
+    "pdf_pages": [
+     18
+    ],
+    "printed_pages": [
+     "2372"
+    ],
+    "cited_printed": "2372",
+    "page_ok": true
+   },
+   {
+    "quote": "The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.",
+    "found": true,
+    "pdf_pages": [
+     22
+    ],
+    "printed_pages": [
+     "2376"
+    ],
+    "cited_printed": "2376",
+    "page_ok": true
+   },
+   {
+    "quote": "fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting.",
+    "found": true,
+    "pdf_pages": [
+     24
+    ],
+    "printed_pages": [
+     "2378"
+    ],
+    "cited_printed": "2378",
+    "page_ok": true
+   },
+   {
+    "quote": "“N/A” indicates the model-strategy combination was not executed.",
+    "found": true,
+    "pdf_pages": [
+     25
+    ],
+    "printed_pages": [
+     "2379"
+    ],
+    "cited_printed": "2379",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 112,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 41,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 3,
+    "printed_page": "2357",
+    "cells": 12,
+    "matched": 12,
+    "by_result": {
+     "exact": 12
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "100",
+     "2024",
+     "20",
+     "1",
+     "3.1"
+    ],
+    "sentence": "The final sample contained 100 reports, with selection favoring 2024 publications under 20 pages without heavy mathematics (Table 1 and Section 3.1, p. 2357)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.59",
+     "0.58",
+     "0.48"
+    ],
+    "missing": [
+     "0.59",
+     "0.58",
+     "0.48"
+    ],
+    "cited": [
+     "Table 2, p. 2361"
+    ],
+    "sentence": "Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0.48 in the best-performance table (Table 2, p. 2361)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.66",
+     "0.72"
+    ],
+    "missing": [
+     "0.66",
+     "0.72"
+    ],
+    "cited": [
+     "Table 2, p. 2361"
+    ],
+    "sentence": "In that table, GPT-4-Turbo had the highest claim precision at 0.66, while Phi-3.5-MoE had the highest claim recall at 0.72 (Table 2, p. 2361)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.47",
+     "0.56",
+     "0.35",
+     "0.50"
+    ],
+    "missing": [
+     "0.47",
+     "0.56",
+     "0.35",
+     "0.50"
+    ],
+    "cited": [
+     "Table 2, p. 2361"
+    ],
+    "sentence": "Against human annotations, GPT-4-Turbo scored 0.47 for evidence versus 0.56 for claims, while Phi-3.5-MoE scored 0.35 versus 0.50 (Table 2, p. 2361)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.42",
+     "0.34"
+    ],
+    "missing": [
+     "0.42",
+     "0.34"
+    ],
+    "cited": [
+     "Table 2, p. 2361"
+    ],
+    "sentence": "LLaMA-70B had higher evidence precision than GPT-4-Turbo, at 0.42 versus 0.34 (Table 2, p. 2361)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.7"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 3, p. 2360"
+    ],
+    "sentence": "Most plotted claim and evidence extraction results against human annotations were below an F1 of 0.7 (Figure 3, p. 2360)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2230",
+     "2228"
+    ],
+    "missing": [
+     "2230",
+     "2228"
+    ],
+    "cited": [
+     "Figure 8, p. 2379"
+    ],
+    "sentence": "With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 2228 sentences, respectively (Figure 8, p. 2379)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "82.0"
+    ],
+    "missing": [
+     "82.0"
+    ],
+    "cited": [
+     "Figure 4, p. 2360"
+    ],
+    "sentence": "The median gap for human annotations was 82.0 sentences (Figure 4, p. 2360)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "145",
+     "659",
+     "250",
+     "639"
+    ],
+    "missing": [
+     "145",
+     "659",
+     "250",
+     "639"
+    ],
+    "cited": [
+     "Figure 8, p. 2379"
+    ],
+    "sentence": "The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p. 2379)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "174",
+     "250"
+    ],
+    "missing": [
+     "174",
+     "250"
+    ],
+    "cited": [
+     "Figure 8, p. 2379"
+    ],
+    "sentence": "Three-Pass produced fewer pairs than Single-Pass for Claude, at 174 versus 250 (Figure 8, p. 2379)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.60",
+     "0.40"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 6, p. 2375"
+    ],
+    "sentence": "Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports to about 0.40 on large reports (Figure 6, p. 2375)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.76",
+     "0.78"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 6, p. 2375"
+    ],
+    "sentence": "With One-by-One, its recall was about 0.76 on small reports and 0.78 on large reports (Figure 6, p. 2375)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "37.3",
+     "23.6"
+    ],
+    "missing": [
+     "37.3",
+     "23.6"
+    ],
+    "cited": [
+     "Table 3, p. 2362"
+    ],
+    "sentence": "Comparative claims made up 37.3% of Claude’s Single-Pass selections versus 23.6% of human selections (Table 3, p. 2362)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "19.7",
+     "42.1"
+    ],
+    "missing": [
+     "19.7",
+     "42.1"
+    ],
+    "cited": [
+     "Table 3, p. 2362"
+    ],
+    "sentence": "Methodological claims made up 19.7% of Claude’s selections in that run versus 42.1% of human selections (Table 3, p. 2362)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1.2",
+     "12.2",
+     "13.9"
+    ],
+    "missing": [
+     "1.2",
+     "12.2",
+     "13.9"
+    ],
+    "cited": [
+     "Table 5, p. 2377"
+    ],
+    "sentence": "Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2% to 12.2% of model selections versus 13.9% of human selections (Table 5, p. 2377)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "30",
+     "0.66",
+     "0.30"
+    ],
+    "sentence": "On 30 double-annotated reports, agreement between human annotators was 0.66 for claim sentences and 0.30 for evidence sentences, using Cohen’s kappa (Appendix B.3, p. 237"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "7",
+     "31",
+     "682",
+     "46",
+     "303"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 7, p. 2378"
+    ],
+    "sentence": "Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 versus 303 for Three-Pass (Figure 7, p. 2378)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "Every model, metric, direction, and Table 2 value (0.59, 0.58, 0.48, 0.66, 0.72) matches the EVD node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "partly",
+     "reason": "The bullet writes 'GPT-4-Turbo scored 0.47 for evidence versus 0.56 for claims, while Phi-3.5-MoE scored 0.35 versus 0.50' right after mentioning both F1 and precision without naming F1 for those four scores, whereas the EVD node specifies 'best F1 scores, evidence vs. claims: 0.47 vs. 0.56; 0.35 vs. 0.50'."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The precision-recall trade-off, proprietary versus open-source comparison, and Figure 3 F1 ceiling below 0.7 all match the EVD node, numbers list, and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The One-by-One maximum gaps for Claude (2230) and LLaMA (2228), the human median (82.0), and the distribution caveat all match the EVD node, numbers list, and spans."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "All pair counts for LLaMA (145 to 659) and Claude (250 to 639, and 174 for Three-Pass) and their directions match the EVD node and numbers list."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "All four approximate LLaMA recall figures (0.60 and 0.40 for Single-Pass; 0.76 and 0.78 for One-by-One) and their directions across report lengths match the EVD node, numbers list, and spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "partly",
+     "reason": "The Table 5 percentages (1.2% to 12.2% versus 13.9%) and comparative evidence direction match the material, but the bullet describes expert evidence as 'the authors’ synthesis or interpretation' and 'the authors’ interpretation', which is not stated in the EVD node, numbers list, or spans that only label it 'expert evidence'."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "The Figure 7 execution times for Claude and Gemini in Single-Pass (31 versus 682 seconds) and Three-Pass (46 versus 303 seconds) and the speed direction match the EVD node, numbers list, and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs trace claims to their supporting evidence in research reports",
+    "label": "QUE Q-Q1 - How well can LLMs trace claims to their supporting evidence in research reports",
+    "prose": "How well can LLMs trace claims to their supporting evidence in research reports?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs follow the reasoning in research reports beyond matching words and phrases",
+    "label": "QUE Q-Q2 - How well can LLMs follow the reasoning in research reports beyond matching words and phrases",
+    "prose": "How well can LLMs follow an argument rather than just match words and phrases?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs judge whether the evidence in a research report supports a claim",
+    "label": "QUE Q-Q3 - How accurately can LLMs judge whether the evidence in a research report supports a claim",
+    "prose": "How accurately can LLMs judge whether the evidence in a report supports a claim?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs find support for claims when the evidence is scattered across a research report",
+    "label": "QUE Q-Q4 - How well can LLMs find support for claims when the evidence is scattered across a research report",
+    "prose": "How well can LLMs find evidence when it is scattered across a report?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Claude had the highest claim F1",
+    "label": "EVD E-F1 - Claude 3.5 and Ministral-8B extracted claims from 100 AI and machine learning research reports, with Claude 3.5 matching human annotations better (best F1 score 0.59 vs. 0.48).",
+    "headline": "Claude had the highest claim F1",
+    "level": null,
+    "result": "Primary result. Against human claim annotations, Claude 3.5 scored 0.59, LLaMA-70B scored 0.58, and Ministral-8B scored 0.48 in the best-performance table (Table 2, p. 2361). In that table, GPT-4-Turbo had the highest claim precision at 0.66, while Phi-3.5-MoE had the highest claim recall at 0.72 (Table 2, p. 2361)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Evidence matched human annotations less well",
+    "label": "EVD E-F2 - GPT-4-Turbo and Phi-3.5-MoE matched human annotations less well for evidence than for claims in AI and machine learning research reports (best F1 scores, evidence vs. claims 0.47 vs. 0.56; 0.35 vs. 0.50).",
+    "headline": "Evidence matched human annotations less well",
+    "level": null,
+    "result": "Primary result. Every model had lower best F1 and lower reported precision for evidence than for claims. Against human annotations, GPT-4-Turbo scored 0.47 for evidence versus 0.56 for claims, while Phi-3.5-MoE scored 0.35 versus 0.50 (Table 2, p. 2361). LLaMA-70B had higher evidence precision than GPT-4-Turbo, at 0.42 versus 0.34 (Table 2, p. 2361)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Higher recall often came with lower precision",
+    "label": "EVD E-F3 - Closed-source models balanced finding more claims and evidence with avoiding extra passages better than open-source models on AI and machine learning research reports (most F1 scores below 0.7).",
+    "headline": "Higher recall often came with lower precision",
+    "level": null,
+    "result": "Primary result. The authors described proprietary models as generally balancing precision and recall better than open-source models. Most plotted claim and evidence extraction results against human annotations were below an F1 of 0.7 (Figure 3, p. 2360)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Some model links spanned long distances",
+    "label": "EVD E-F4 - Claude 3.5 and LLaMA-70B linked far-apart claims and evidence in AI and machine learning research reports (One-by-One maxima 2230 and 2228 sentences; human median 82 sentences).",
+    "headline": "Some model links spanned long distances",
+    "level": null,
+    "result": "Primary result. With One-by-One prompting, Claude and LLaMA reached maximum claim-to-evidence gaps of 2230 and 2228 sentences, respectively (Figure 8, p. 2379). The median gap for human annotations was 82.0 sentences (Figure 4, p. 2360). The model maxima and human median describe different parts of the distribution, and distance alone does not establish valid support."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - One-by-One produced more pairs than Single-Pass",
+    "label": "EVD E-F5 - LLaMA-70B and Claude 3.5 retrieved more claim and evidence pairs from AI and machine learning research reports with One-by-One than with Single-Pass, but Claude 3.5 retrieved fewer with Three-Pass (659 vs. 145; 639 vs. 250; 174 vs. 250).",
+    "headline": "One-by-One produced more pairs than Single-Pass",
+    "level": null,
+    "result": "Primary result. The pair count rose from 145 to 659 for LLaMA and from 250 to 639 for Claude (Figure 8, p. 2379). Three-Pass produced fewer pairs than Single-Pass for Claude, at 174 versus 250 (Figure 8, p. 2379). These counts do not show how often the evidence justified the claim."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - One-by-One kept recall steadier across lengths",
+    "label": "EVD E-F6 - LLaMA-70B's recall fell from small to large AI and machine learning research reports with Single-Pass but held steady with One-by-One (about 0.60 vs. 0.40 for Single-Pass; 0.76 vs. 0.78 for One-by-One).",
+    "headline": "One-by-One kept recall steadier across lengths",
+    "level": null,
+    "result": "Primary result. Against human annotations, LLaMA’s Single-Pass recall fell from about 0.60 on small reports to about 0.40 on large reports (Figure 6, p. 2375). With One-by-One, its recall was about 0.76 on small reports and 0.78 on large reports (Figure 6, p. 2375)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models selected less of the authors’ interpretation",
+    "label": "EVD E-F8 - Models from Claude 3.5 to Ministral-8B extracted a smaller share of expert evidence than human annotators did from AI and machine learning research reports (1.2-12.2% vs. 13.9%).",
+    "headline": "Models selected less of the authors’ interpretation",
+    "level": null,
+    "result": "Primary result. Expert evidence, which includes the authors’ synthesis or interpretation, made up 1.2% to 12.2% of model selections versus 13.9% of human selections (Table 5, p. 2377). Most model settings selected a greater share of comparative evidence than human annotators did."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Single-Pass usually took less time",
+    "label": "EVD E-F11 - Claude 3.5 Sonnet took less time than Gemini-Exp_1114 to extract and link claims and evidence in 100 CLAIM-BENCH research reports in artificial intelligence and machine learning (Single-Pass 31 vs. 682 seconds; Three-Pass 46 vs. 303 seconds).",
+    "headline": "Single-Pass usually took less time",
+    "level": null,
+    "result": "Secondary result. Figure 7 labels Claude’s end-to-end time at 31 seconds versus Gemini’s 682 for Single-Pass, and 46 versus 303 for Three-Pass (Figure 7, p. 2378). The highest One-by-One times are not yet confirmed by a human."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs that find more evidence also propose plausible links that do not support the claim",
+    "label": "CLM C-C1a - LLMs that find more evidence also propose plausible links that do not support the claim.",
+    "prose": "The authors report that models with high recall sometimes proposed plausible links that did not support the claim. The extraction scores do not isolate this error from other mismatches."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports",
+    "label": "CLM C-C1b - Smaller LLMs and single-pass prompts can miss evidence far from the claims it supports.",
+    "prose": "Smaller models and Single-Pass prompts can miss evidence far from the claim. The authors describe cases where models missed a result in a later section that supported an introductory claim."
+   },
+   "C-C2a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs identify clearly stated claims more precisely than they identify supporting evidence",
+    "label": "CLM C-C2a - LLMs identify clearly stated claims more precisely than they identify supporting evidence.",
+    "prose": "Models identified claims more precisely than supporting evidence. Every tested model showed that pattern in the best-performance table."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs make more incorrect selections when they try to retrieve more scattered evidence",
+    "label": "CLM C-C2b - LLMs make more incorrect selections when they try to retrieve more scattered evidence.",
+    "prose": "The authors argue that broader searches can pick up more irrelevant evidence. The reported results do not separate the effect of evidence distance from the effect of selecting more passages."
+   },
+   "C-C3a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Prompting strategies trade speed for output quality when LLMs trace claims to evidence",
+    "label": "CLM C-C3a - Prompting strategies trade speed for output quality when LLMs trace claims to evidence.",
+    "prose": "Searching one claim at a time can improve coverage or preserve recall on longer reports, but it generally takes longer. More pairs do not by themselves show better judgments."
+   },
+   "C-C3b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence",
+    "label": "CLM C-C3b - Proprietary LLMs are generally more consistent than open-source LLMs at tracing claims to evidence.",
+    "prose": "The authors describe proprietary models as generally more consistent. That pattern was not uniform: both proprietary Claude and open-source LLaMA produced sharply different pair counts across prompting strategies."
+   },
+   "C-C4a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can pull isolated facts from research reports",
+    "label": "CLM C-C4a - LLMs can pull isolated facts from research reports.",
+    "prose": "Models can extract some stated findings from reports. That shows they can locate passages, not that they can follow the full argument."
+   },
+   "C-C4b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs struggle to connect reported data to the conclusions that authors draw from them",
+    "label": "CLM C-C4b - LLMs struggle to connect reported data to the conclusions that authors draw from them.",
+    "prose": "The authors interpret the smaller share of expert evidence as a sign that models struggle to connect data to conclusions. The study does not report a direct score for that judgment."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Narrow selection of reports",
+    "label": "CVT V-V1 - The benchmark mainly used recent, short reports in artificial intelligence and machine learning that were not math-intensive, limiting generalizability.",
+    "quote": "\"The selection criteria for papers were designed to focus the benchmark on text-based reasoning\" (p. 2357)",
+    "headline": "Narrow selection of reports",
+    "prose": "Results may not carry over to longer reports, math-heavy work, or other fields."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - No specialized reasoning architectures",
+    "label": "CVT V-V2 - The study did not test architectures designed specifically for reasoning across long research reports.",
+    "quote": "\"Second, the evaluation relies on existing LLM architectures.\" (p. 2363)",
+    "headline": "No specialized reasoning architectures",
+    "prose": "The comparison does not establish how models built for long scientific arguments would perform."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Human evidence labels varied",
+    "label": "CVT V-V3 - Human raters often marked different supporting sentences, making the evidence reference less reliable.",
+    "quote": "\"Minor boundary discrepancies or multiple valid evidence spans legitimately lowered agreement.\" (p. 2372)",
+    "headline": "Human evidence labels varied",
+    "prose": "A model can find relevant evidence without matching the passage a human annotator selected."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - A tested model also categorized outputs",
+    "label": "CVT V-V4 - One of the evaluated models, Claude 3.5 Sonnet, also categorized the outputs used in the qualitative comparisons.",
+    "quote": "\"The categorization of the outputs themselves was automated using the claude-3-5-sonnet-20241022 model to ensure consistency.\" (p. 2376)",
+    "headline": "A tested model also categorized outputs",
+    "prose": "Claude assigned claim and evidence categories while also contributing outputs to the comparison (Section C.1, p. 2376)."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Timing includes service delays",
+    "label": "CVT V-V5 - Gemini's measured runtime included delays from the API and rate limiting.",
+    "quote": "\"fluctuations in API response latency during our experiments, combined with the necessary sleep() intervals implemented for rate limiting.\" (p. 2378)",
+    "headline": "Timing includes service delays",
+    "prose": "Gemini’s measured time reflects rate limiting as well as model processing."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Incomplete sentence-distance comparison",
+    "label": "CVT V-V6 - The sentence distance analysis omitted One-by-One prompting for Gemini and Ministral.",
+    "quote": "\"“N/A” indicates the model-strategy combination was not executed.\" (p. 2379)",
+    "headline": "Incomplete sentence-distance comparison",
+    "prose": "The distance analysis omits One-by-One results for Gemini and Ministral, although both have One-by-One entries in the timing plot (Figures 7 and 8, pp. 2378–2379)."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 5",
+    "file": "javajiCanAIValidate2025-src-table5-p23.png",
+    "pdf_page": 23,
+    "bbox": [
+     65.2,
+     250.8,
+     527.3,
+     679.1
+    ],
+    "caption": "Table 5: Evidence Categorization: Percentage (and Rank) across Models and Strategies",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1284,
+     1191
+    ]
+   },
+   {
+    "cited": "figure 3",
+    "file": "javajiCanAIValidate2025-src-figure3-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.9,
+     350.0,
+     530.6,
+     399.1
+    ],
+    "caption": "Figure 3: Precision vs. Recall for claim (solid markers) and evidence (transparent markers) identification across models and strategies (shapes: Single-Pass •, Three-Pass ▲, One-by-One ■). Models show higher precision for claims, higher recall for evidence, with most results below F1 = 0.7.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1294,
+     137
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "file": "javajiCanAIValidate2025-src-figure4-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.5,
+     398.7,
+     530.8,
+     694.4
+    ],
+    "caption": "Figure 4: Sentence distance distribution (box plots) between claims and linked evidence vs. Human baseline (leftmost). LLMs, especially with iterative strategies, link over longer distances than humans, showing capability but potential noise.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1296,
+     822
+    ]
+   },
+   {
+    "cited": "figure 6",
+    "error": "no image or drawing found next to the caption"
+   },
+   {
+    "cited": "figure 7",
+    "error": "no image or drawing found next to the caption"
+   },
+   {
+    "cited": "figure 8",
+    "file": "javajiCanAIValidate2025-src-figure8-p25.png",
+    "pdf_page": 25,
+    "bbox": [
+     64.5,
+     93.9,
+     531.7,
+     349.7
+    ],
+    "caption": "Figure 8: Aggregated statistics of the sentence_gap metric Count, Max, Mean, and Variance (Var)—for each model under the three prompting strategies (Three-Pass, One-pass, and One-by-One). Larger counts and wider gaps (e.g., Claude and LLaMA exceeding 2,200-sentence links in One-by-One) reflect broader retrieval, whereas smaller models such as Ministral keep distances short and variance low. “N/A” indicates the model-strategy combination was not executed.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1298,
+     712
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 5",
+   "figure 3",
+   "figure 4",
+   "figure 8"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "javajiCanAIValidate2025-src-figure3-p6.png",
+    "found": true
+   },
+   {
+    "embed": "javajiCanAIValidate2025-src-figure8-p25.png",
+    "found": true
+   },
+   {
+    "embed": "javajiCanAIValidate2025-src-figure4-p6.png",
+    "found": true
+   },
+   {
+    "embed": "javajiCanAIValidate2025-src-table5-p23.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 205.3,
+  "src_local": 4.4,
+  "src_paper": 209.7
+ }
+}

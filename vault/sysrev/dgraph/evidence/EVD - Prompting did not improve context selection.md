@@ -23,6 +23,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/sarolAssessingCitationIntegrity2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/partial"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/prompt-engineering/partial"
+  - "rigor/confidence-intervals/not-addressed"
+  - "rigor/chance-corrected-metrics/partial"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/partial"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/partial"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/partial"
+  - "top/repository-check/addressed"
+  - "task/claim-verification-and-conclusion-judging"
 page: "6"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.85
@@ -30,6 +57,11 @@ check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L0-M9-H2
+tripod_llm_pct: 69pct
+taskType: "Claim verification and conclusion judging"
 ---
 
 ## Source
@@ -40,7 +72,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored below the baseline that selected only the citation sentence (F1 score: 0.89 vs. 0.94).
 
-> "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score)." (Sarol et al., 2024, p. 6, Discussion)
+> "An additional experiment of 5-shot in-context learning with GPT-3.5-turbo also did not improve results over baseline (0.89 F1 score)."<span class="cite" data-cite="Sarol et al., 2024, p. 6, Discussion">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 6
 > **Caption:** The quote from Sarol et al., 2024, p. 6, Discussion, highlighted on the page.
@@ -113,3 +145,41 @@ GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biom
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-3.5-turbo used 5-shot prompting to identify citation contexts in PMC-OA biomedical research reports but scored below the baseline that selected only the citation sentence (F1 score: 0.89 vs. 0.94). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates few-shot LLM performance on citation context identification against the citance baseline. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale/QUE Q-Q1 - How well can NLP models identify citation errors in biomedical research reports]]; [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale/QUE Q-Q2 - How well can NLP models identify inaccurate citations at scale]]; [[sysrev/dgraph/questions/QUE - How well can NLP models identify inaccurate citations at scale/QUE Q-Q3 - How well can NLP models screen research reports for citation errors]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22514-a920-7e03-8fe9-d39fe5db195b |
+| `draftID` | E-F2 |
+| `title` | Prompting did not improve context selection |
+| `summary` | Prompting did not improve context selection. (primary). With five examples in its prompt, GPT-3.5-turbo reached 0.89 F1 on citation context selection (Section 4.2, p. 6). The citance-only rule scored higher at 0.94 F1 (Table 2, p. 5). |
+| `source` | [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024/Sarol et al. 2024]] |
+| `citekey` | sarolAssessingCitationIntegrity2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/sarolAssessingCitationIntegrity2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/prompt-engineering/partial; rigor/confidence-intervals/not-addressed; rigor/chance-corrected-metrics/partial; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/partial; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/partial; top/repository-check/addressed; task/claim-verification-and-conclusion-judging |
+| `page` | 6 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.85 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L0-M9-H2 |
+| `tripod_llm_pct` | 69pct |
+| `taskType` | Claim verification and conclusion judging |
+
+</details>

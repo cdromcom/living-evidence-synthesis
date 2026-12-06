@@ -1,0 +1,2112 @@
+{
+ "status": "test, not validated",
+ "citekey": "koechliLargeLanguageModels2025",
+ "citekey_resolution": {
+  "citekey": "koechliLargeLanguageModels2025",
+  "how": "generated",
+  "doi": "10.2196/78221",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.2196/78221",
+   "arxiv_id": null,
+   "first_author": "koechli",
+   "title": "Large Language Models for Supporting Clear Writing and Detecting Spin in Randomized Controlled Trials in Oncology: Comparative Analysis of GPT Models and Prompts",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-05_o2-e4a",
+ "paper_folder": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Koechli et al. - 2026 - Large Language Models for Supporting Clear Writing and Detecting Spin in Randomized Controlled.pdf",
+  "sha256": "944abb26e97d1c6fee2a6fa88c479833fdc3261c72c519d7d3e0cdd55a9f35cb"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "partly": 7,
+   "supported": 6
+  }
+ },
+ "cost": {
+  "tokens_in": 50749,
+  "tokens_out": 3377,
+  "usd_batch_price": 0.0676,
+  "judge_usd_batch_price": 0.0851,
+  "tools_usd_batch_price": 0.0009,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:16:55+00:00",
+ "summary": {
+  "flags_for_human_examination": 40,
+  "numbers": {
+   "found_in_paper": 83
+  },
+  "quotes": {
+   "located": 5
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 33,
+    "status": "checked",
+    "matched": 9,
+    "cells": 9
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 7,
+   "not_on_cited_page": 24
+  },
+  "copied_tables": 1,
+  "summary_words": 107,
+  "writing_rules_pass": true,
+  "embeds": {}
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C2",
+   "C-C3",
+   "C-C4",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5"
+  ],
+  "left_out": [
+   "E-F14",
+   "E-F15"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 3
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2005', '2023'] has no table, figure or page citation",
+   "context": "**Sample.** The authors randomly sampled oncology trials published in seven major medical journals from 2005 to 2023 (Methods, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['250'] has no table, figure or page citation",
+   "context": "They retained 250 reports with two arms and one primary endpoint (Methods, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.87', '0.89'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.86', '0.93'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.86 and recall was 0.93 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.87', '0.89'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.91', '0.87'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.91 and recall was 0.87 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.92', '0.93'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F3]] **o1 led with the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.92', '0.95'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.92 and recall was 0.95 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.92'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.94'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.90 and recall was 0.94 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.91'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.94', '0.88'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.94 and recall was 0.88 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.95', '0.96'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F6]] **o1 using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.95', '0.97'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.95 and recall was 0.97 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.91'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.91', '0.91'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.91 and recall was 0.91 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.94', '0.94'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.99', '0.98', '0.90'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.99, above o1’s 0.98, while recall was 0.90 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.97', '0.98'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F9]] **o1 reached its highest F1 with results.** Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint la"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.98', '0.97'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.98 and recall was 0.97 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.91'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.90', '0.92'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.90 and recall was 0.92 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.93', '0.94'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.96', '0.91'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.96 and recall was 0.91 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.97', '0.97'] not printed in ['Table 1, p. 11']",
+   "context": "[[E-F12]] **o1 using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.98', '0.97'] not printed in ['Table 1, p. 11']",
+   "context": "Precision was 0.98 and recall was 0.97 for the same task (Table 1, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['10'] has no table, figure or page citation",
+   "context": "[[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but cor"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['6', '1', '1'] has no table, figure or page citation",
+   "context": "Of these, 6 conclusions omitted the primary endpoint, 1 cited a subgroup improvement, and 1 blurred the distinction between primary and secondary endpoints (Results, p. 9"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2'] has no table, figure or page citation",
+   "context": "The other 2 named the better-performing treatment without identifying it as the control (Results, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['7', '2.8'] has no table, figure or page citation",
+   "context": "**Annotators resolved their initial disagreements.** Secondary result: the human annotators initially differed on 7 trial endpoint labels (2.8%) and resolved all disagree"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['146', '58.4', '104', '41.6'] has no table, figure or page citation",
+   "context": "**More trials met their primary endpoint.** Secondary result: the human consensus labels included 146 positive trials (58.4%) and 104 negative trials (41.6%) (Results, p."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F1: judged partly",
+   "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not stated in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and marks review status as \"content verified by JP\".",
+   "bullet": "- [[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Prec"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F2: judged partly",
+   "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead states that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\".",
+   "bullet": "- [[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision w"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F4: judged partly",
+   "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\".",
+   "bullet": "- [[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Pr"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead states that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\".",
+   "bullet": "- [[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F7: judged partly",
+   "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not stated in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\".",
+   "bullet": "- [[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, "
+  },
+  {
+   "kind": "judge",
+   "what": "E-F8: judged partly",
+   "reason": "The Table 1 metrics and comparison to o1 precision match the numbers list and notes, but the bullet's claim that \"The cropped label differs from the full table heading, which includes methods\" does not appear anywhere in the node, numbers list, spans, or notes.",
+   "bullet": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11)."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F11: judged partly",
+   "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\".",
+   "bullet": "- [[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precisi"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 2: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C2",
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7
+    ],
+    "context": "> They compared model classifications from different abstract sections with human judgments for 250 oncology trials."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ],
+    "context": "- **Tools.** GPT-3.5 Turbo, an OpenAI language model, used snapshot `gpt-3.5-turbo-0125` (Methods, p. 7)."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ],
+    "context": "- **Tools.** GPT-3.5 Turbo, an OpenAI language model, used snapshot `gpt-3.5-turbo-0125` (Methods, p. 7)."
+   },
+   {
+    "number": "0125",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Tools.** GPT-3.5 Turbo, an OpenAI language model, used snapshot `gpt-3.5-turbo-0125` (Methods, p. 7)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- **Tools.** GPT-4o, an OpenAI language model, used snapshot `gpt-4o-2024-11-20` (Methods, p. 7)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- **Tools.** GPT-4o, an OpenAI language model, used snapshot `gpt-4o-2024-11-20` (Methods, p. 7)."
+   },
+   {
+    "number": "2024",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Tools.** GPT-4o, an OpenAI language model, used snapshot `gpt-4o-2024-11-20` (Methods, p. 7)."
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- **Tools.** GPT-4o, an OpenAI language model, used snapshot `gpt-4o-2024-11-20` (Methods, p. 7)."
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Tools.** GPT-4o, an OpenAI language model, used snapshot `gpt-4o-2024-11-20` (Methods, p. 7)."
+   },
+   {
+    "number": "2024",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Tools.** o1, an OpenAI language model, used snapshot `o1-2024-12-17` (Methods, p. 7)."
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- **Tools.** o1, an OpenAI language model, used snapshot `o1-2024-12-17` (Methods, p. 7)."
+   },
+   {
+    "number": "17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     17
+    ],
+    "context": "- **Tools.** o1, an OpenAI language model, used snapshot `o1-2024-12-17` (Methods, p. 7)."
+   },
+   {
+    "number": "2005",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     16,
+     17
+    ],
+    "context": "- **Sample.** The authors randomly sampled oncology trials published in seven major medical journals from 2005 to 2023 (Methods, p. 7). They retained 250 reports with two"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     16
+    ],
+    "context": "- **Sample.** The authors randomly sampled oncology trials published in seven major medical journals from 2005 to 2023 (Methods, p. 7). They retained 250 reports with two"
+   },
+   {
+    "number": "250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7
+    ],
+    "context": "- **Sample.** The authors randomly sampled oncology trials published in seven major medical journals from 2005 to 2023 (Methods, p. 7). They retained 250 reports with two"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was "
+   },
+   {
+    "number": "0.87",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was "
+   },
+   {
+    "number": "0.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was "
+   },
+   {
+    "number": "0.86",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was "
+   },
+   {
+    "number": "0.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.91 an"
+   },
+   {
+    "number": "0.87",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.91 an"
+   },
+   {
+    "number": "0.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.91 an"
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.91 an"
+   },
+   {
+    "number": "0.87",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.91 an"
+   },
+   {
+    "number": "0.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F3]] **o1 led with the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11). Precision was 0.92 and"
+   },
+   {
+    "number": "0.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **o1 led with the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11). Precision was 0.92 and"
+   },
+   {
+    "number": "0.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F3]] **o1 led with the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11). Precision was 0.92 and"
+   },
+   {
+    "number": "0.95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **o1 led with the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11). Precision was 0.92 and"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Precision wa"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Precision wa"
+   },
+   {
+    "number": "0.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Precision wa"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Precision wa"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Precision wa"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.94 "
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.94 "
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.94 "
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.94 "
+   },
+   {
+    "number": "0.88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.94 "
+   },
+   {
+    "number": "0.95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **o1 using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11). Precision was 0.95 and "
+   },
+   {
+    "number": "0.96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F6]] **o1 using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11). Precision was 0.95 and "
+   },
+   {
+    "number": "0.95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **o1 using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11). Precision was 0.95 and "
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F6]] **o1 using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11). Precision was 0.95 and "
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Pr"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Pr"
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Pr"
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Pr"
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Pr"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision"
+   },
+   {
+    "number": "0.99",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision"
+   },
+   {
+    "number": "0.98",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision"
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **o1 reached its highest F1 with results.** Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint "
+   },
+   {
+    "number": "0.98",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **o1 reached its highest F1 with results.** Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint "
+   },
+   {
+    "number": "0.98",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **o1 reached its highest F1 with results.** Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint "
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F9]] **o1 reached its highest F1 with results.** Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint "
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ],
+    "context": "- [[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision "
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision "
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision "
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision "
+   },
+   {
+    "number": "0.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precision was 0.9"
+   },
+   {
+    "number": "0.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precision was 0.9"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precision was 0.9"
+   },
+   {
+    "number": "0.96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precision was 0.9"
+   },
+   {
+    "number": "0.91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11
+    ],
+    "context": "- [[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precision was 0.9"
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F12]] **o1 using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11). Precision was 0.98 an"
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F12]] **o1 using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11). Precision was 0.98 an"
+   },
+   {
+    "number": "0.98",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F12]] **o1 using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11). Precision was 0.98 an"
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     11
+    ],
+    "context": "- [[E-F12]] **o1 using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11). Precision was 0.98 an"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but c"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but c"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11,
+     16,
+     17
+    ],
+    "context": "- [[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but c"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     9,
+     10,
+     11,
+     16,
+     17
+    ],
+    "context": "- [[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but c"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but c"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     16
+    ],
+    "context": "- **Annotators resolved their initial disagreements.** Secondary result: the human annotators initially differed on 7 trial endpoint labels (2.8%) and resolved all disagr"
+   },
+   {
+    "number": "2.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Annotators resolved their initial disagreements.** Secondary result: the human annotators initially differed on 7 trial endpoint labels (2.8%) and resolved all disagr"
+   },
+   {
+    "number": "146",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9
+    ],
+    "context": "- **More trials met their primary endpoint.** Secondary result: the human consensus labels included 146 positive trials (58.4%) and 104 negative trials (41.6%) (Results, "
+   },
+   {
+    "number": "58.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9
+    ],
+    "context": "- **More trials met their primary endpoint.** Secondary result: the human consensus labels included 146 positive trials (58.4%) and 104 negative trials (41.6%) (Results, "
+   },
+   {
+    "number": "104",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9
+    ],
+    "context": "- **More trials met their primary endpoint.** Secondary result: the human consensus labels included 146 positive trials (58.4%) and 104 negative trials (41.6%) (Results, "
+   },
+   {
+    "number": "41.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     9
+    ],
+    "context": "- **More trials met their primary endpoint.** Secondary result: the human consensus labels included 146 positive trials (58.4%) and 104 negative trials (41.6%) (Results, "
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "While there is no ground truth of what constitutes spin",
+    "found": true,
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     "14"
+    ],
+    "cited_printed": "14",
+    "page_ok": true
+   },
+   {
+    "quote": "the LLM did not know which arm was the intervention and which arm was the control",
+    "found": true,
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     "14"
+    ],
+    "cited_printed": "14",
+    "page_ok": true
+   },
+   {
+    "quote": "Therefore, our approach is likely not suitable as a fully automated solution.",
+    "found": true,
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     "14"
+    ],
+    "cited_printed": "14",
+    "page_ok": true
+   },
+   {
+    "quote": "A limitation of this study is that it is limited to RCTs with two arms and one endpoint.",
+    "found": true,
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     "15"
+    ],
+    "cited_printed": "15",
+    "page_ok": true
+   },
+   {
+    "quote": "this study did not include designs other than standard hypothesis testing, such as Bayesian approaches",
+    "found": true,
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     "15"
+    ],
+    "cited_printed": "15",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 107,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 33,
+    "status": "checked",
+    "table": "2",
+    "pdf_page": 12,
+    "printed_page": "12",
+    "cells": 9,
+    "matched": 9,
+    "by_result": {
+     "exact": 9
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "2005",
+     "2023"
+    ],
+    "sentence": "**Sample.** The authors randomly sampled oncology trials published in seven major medical journals from 2005 to 2023 (Methods, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "250"
+    ],
+    "sentence": "They retained 250 reports with two arms and one primary endpoint (Methods, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.87",
+     "0.89"
+    ],
+    "missing": [
+     "0.87",
+     "0.89"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F1]] **GPT-3.5 Turbo using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.86",
+     "0.93"
+    ],
+    "missing": [
+     "0.86",
+     "0.93"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.86 and recall was 0.93 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.87",
+     "0.89"
+    ],
+    "missing": [
+     "0.87",
+     "0.89"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F2]] **GPT-4o using the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.91",
+     "0.87"
+    ],
+    "missing": [
+     "0.91",
+     "0.87"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.91 and recall was 0.87 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.92",
+     "0.93"
+    ],
+    "missing": [
+     "0.92",
+     "0.93"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F3]] **o1 led with the conclusion alone.** Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.92",
+     "0.95"
+    ],
+    "missing": [
+     "0.92",
+     "0.95"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.92 and recall was 0.95 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "0.92"
+    ],
+    "missing": [
+     "0.90",
+     "0.92"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F4]] **GPT-3.5 Turbo using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "0.94"
+    ],
+    "missing": [
+     "0.90",
+     "0.94"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.90 and recall was 0.94 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "0.91"
+    ],
+    "missing": [
+     "0.90",
+     "0.91"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F5]] **GPT-4o using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.94",
+     "0.88"
+    ],
+    "missing": [
+     "0.94",
+     "0.88"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.94 and recall was 0.88 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.95",
+     "0.96"
+    ],
+    "missing": [
+     "0.95",
+     "0.96"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F6]] **o1 using methods and conclusion.** Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.95",
+     "0.97"
+    ],
+    "missing": [
+     "0.95",
+     "0.97"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.95 and recall was 0.97 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "0.91"
+    ],
+    "missing": [
+     "0.90",
+     "0.91"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F7]] **GPT-3.5 Turbo using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.91",
+     "0.91"
+    ],
+    "missing": [
+     "0.91",
+     "0.91"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.91 and recall was 0.91 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.94",
+     "0.94"
+    ],
+    "missing": [
+     "0.94",
+     "0.94"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F8]] **GPT-4o using methods, results, and conclusion.** Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.99",
+     "0.98",
+     "0.90"
+    ],
+    "missing": [
+     "0.99",
+     "0.98",
+     "0.90"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.99, above o1’s 0.98, while recall was 0.90 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.97",
+     "0.98"
+    ],
+    "missing": [
+     "0.97",
+     "0.98"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F9]] **o1 reached its highest F1 with results.** Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint la"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.98",
+     "0.97"
+    ],
+    "missing": [
+     "0.98",
+     "0.97"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.98 and recall was 0.97 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "0.91"
+    ],
+    "missing": [
+     "0.90",
+     "0.91"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F10]] **GPT-3.5 Turbo using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.90",
+     "0.92"
+    ],
+    "missing": [
+     "0.90",
+     "0.92"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.90 and recall was 0.92 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.93",
+     "0.94"
+    ],
+    "missing": [
+     "0.93",
+     "0.94"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F11]] **GPT-4o using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.96",
+     "0.91"
+    ],
+    "missing": [
+     "0.96",
+     "0.91"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.96 and recall was 0.91 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.97",
+     "0.97"
+    ],
+    "missing": [
+     "0.97",
+     "0.97"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "[[E-F12]] **o1 using title and full abstract.** Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.98",
+     "0.97"
+    ],
+    "missing": [
+     "0.98",
+     "0.97"
+    ],
+    "cited": [
+     "Table 1, p. 11"
+    ],
+    "sentence": "Precision was 0.98 and recall was 0.97 for the same task (Table 1, p. 11)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "10"
+    ],
+    "sentence": "[[E-F13]] **Conclusion-only errors had several possible explanations.** Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but cor"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "6",
+     "1",
+     "1"
+    ],
+    "sentence": "Of these, 6 conclusions omitted the primary endpoint, 1 cited a subgroup improvement, and 1 blurred the distinction between primary and secondary endpoints (Results, p. 9"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2"
+    ],
+    "sentence": "The other 2 named the better-performing treatment without identifying it as the control (Results, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "7",
+     "2.8"
+    ],
+    "sentence": "**Annotators resolved their initial disagreements.** Secondary result: the human annotators initially differed on 7 trial endpoint labels (2.8%) and resolved all disagree"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "146",
+     "58.4",
+     "104",
+     "41.6"
+    ],
+    "sentence": "**More trials met their primary endpoint.** Secondary result: the human consensus labels included 146 positive trials (58.4%) and 104 negative trials (41.6%) (Results, p."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "partly",
+     "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not stated in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and marks review status as \"content verified by JP\"."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "partly",
+     "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead states that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\"."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All four Table 1 metrics on page 11 and the statement that o1 led with the conclusion alone match the numbers list and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "partly",
+     "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\"."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead states that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\"."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "Every metric, model name, input condition, and Table 1 page 11 citation matches the EVD node, numbers list, and spans."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "partly",
+     "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not stated in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\"."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "partly",
+     "reason": "The Table 1 metrics and comparison to o1 precision match the numbers list and notes, but the bullet's claim that \"The cropped label differs from the full table heading, which includes methods\" does not appear anywhere in the node, numbers list, spans, or notes."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "All four Table 1 metrics on page 11 and the claim that o1 reached its highest F1 with methods, results, and conclusion match the EVD node, numbers list, and finding statement."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "All four Table 1 metrics on page 11, the model, and the title and full abstract condition match the EVD node, numbers list, and spans."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "partly",
+     "reason": "All Table 1 metrics match, but the bullet's claim that \"The underlying counts of correct and incorrect labels are not yet confirmed by a human\" is not in the material, which instead notes that the counts \"agree exactly with Table 1 metrics on page 11\" and lists review status as \"content verified by JP\"."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "All four Table 1 metrics on page 11, the model, and the title and full abstract condition match the EVD node, numbers list, and spans."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "The count of 10 discrepant trials, the breakdown into 6, 1, 1, and 2 trials, the explanations, and the page 9 citations all match the EVD node, numbers list, and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs judge from different parts of an research report whether a trial met its primary endpoint",
+    "label": "QUE Q-Q1 - How accurately can LLMs judge from different parts of an research report whether a trial met its primary endpoint",
+    "prose": "How accurately can LLMs tell whether an oncology trial met its primary endpoint when given different parts of its abstract?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions",
+    "label": "QUE Q-Q2 - How well can LLMs flag spin in research conclusions",
+    "prose": "Can LLMs flag potentially misleading wording in trial conclusions?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs flag spin in research conclusions",
+    "label": "QUE Q-Q3 - How well can LLMs flag spin in research conclusions",
+    "prose": "Does a trial conclusion show signs of spin when it makes a negative trial sound positive to the model?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using the conclusion alone",
+    "label": "EVD E-F1 - GPT-3.5 Turbo judged from abstract conclusions alone whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.89, 95% CI 0.86-0.93; accuracy 0.87).",
+    "headline": "GPT-3.5 Turbo using the conclusion alone",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.86 and recall was 0.93 for the same task (Table 1, p. 11). The underlying counts of correct and incorrect labels are not yet confirmed by a human."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4o using the conclusion alone",
+    "label": "EVD E-F2 - GPT-4o judged from abstract conclusions alone whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.89, 95% CI 0.85-0.93; accuracy 0.87).",
+    "headline": "GPT-4o using the conclusion alone",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.87 and F1 was 0.89 (Table 1, p. 11). Precision was 0.91 and recall was 0.87 for the same task (Table 1, p. 11). The underlying counts of correct and incorrect labels are not yet confirmed by a human."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - o1 led with the conclusion alone",
+    "label": "EVD E-F3 - o1 judged from abstract conclusions alone whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.93, 95% CI 0.90-0.96; accuracy 0.92).",
+    "headline": "o1 led with the conclusion alone",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.92 and F1 was 0.93 (Table 1, p. 11). Precision was 0.92 and recall was 0.95 for the same task (Table 1, p. 11)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using methods and conclusion",
+    "label": "EVD E-F4 - GPT-3.5 Turbo judged from abstract methods and conclusions whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.92, 95% CI 0.88-0.95; accuracy 0.90).",
+    "headline": "GPT-3.5 Turbo using methods and conclusion",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.92 (Table 1, p. 11). Precision was 0.90 and recall was 0.94 for the same task (Table 1, p. 11). The underlying counts of correct and incorrect labels are not yet confirmed by a human."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4o using methods and conclusion",
+    "label": "EVD E-F5 - GPT-4o judged from abstract methods and conclusions whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.91, 95% CI 0.88-0.95; accuracy 0.90).",
+    "headline": "GPT-4o using methods and conclusion",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.94 and recall was 0.88 for the same task (Table 1, p. 11). The underlying counts of correct and incorrect labels are not yet confirmed by a human."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - o1 using methods and conclusion",
+    "label": "EVD E-F6 - o1 judged from abstract methods and conclusions whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.96, 95% CI 0.93-0.98; accuracy 0.95).",
+    "headline": "o1 using methods and conclusion",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.95 and F1 was 0.96 (Table 1, p. 11). Precision was 0.95 and recall was 0.97 for the same task (Table 1, p. 11)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using methods, results, and conclusion",
+    "label": "EVD E-F7 - GPT-3.5 Turbo judged from abstract methods, results, and conclusions whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.91, 95% CI 0.88-0.95; accuracy 0.90).",
+    "headline": "GPT-3.5 Turbo using methods, results, and conclusion",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.91 and recall was 0.91 for the same task (Table 1, p. 11). The underlying counts of correct and incorrect labels are not yet confirmed by a human."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4o using methods, results, and conclusion",
+    "label": "EVD E-F8 - GPT-4o judged from abstract methods, results, and conclusions whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.94, 95% CI 0.91-0.97; accuracy 0.94).",
+    "headline": "GPT-4o using methods, results, and conclusion",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.94 and F1 was 0.94 (Table 1, p. 11). Precision was 0.99, above o1’s 0.98, while recall was 0.90 for the same task (Table 1, p. 11). The cropped label differs from the full table heading, which includes methods (Table 1, p. 11)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - o1 reached its highest F1 with results",
+    "label": "EVD E-F9 - o1 judged from abstract methods, results, and conclusions whether 250 randomized oncology trials met their primary endpoints and had the best F1 score against human consensus (F1 score 0.98, 95% CI 0.96-0.99; accuracy 0.97).",
+    "headline": "o1 reached its highest F1 with results",
+    "level": null,
+    "result": "Primary result: with methods, results, and conclusion, o1 reached 0.97 accuracy and 0.98 F1 against human endpoint labels (Table 1, p. 11). Precision was 0.98 and recall was 0.97 for the same task (Table 1, p. 11)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-3.5 Turbo using title and full abstract",
+    "label": "EVD E-F10 - GPT-3.5 Turbo judged from titles and full abstracts whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.91, 95% CI 0.88-0.95; accuracy 0.90).",
+    "headline": "GPT-3.5 Turbo using title and full abstract",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.90 and F1 was 0.91 (Table 1, p. 11). Precision was 0.90 and recall was 0.92 for the same task (Table 1, p. 11)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4o using title and full abstract",
+    "label": "EVD E-F11 - GPT-4o judged from titles and full abstracts whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.94, 95% CI 0.91-0.97; accuracy 0.93).",
+    "headline": "GPT-4o using title and full abstract",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.93 and F1 was 0.94 (Table 1, p. 11). Precision was 0.96 and recall was 0.91 for the same task (Table 1, p. 11). The underlying counts of correct and incorrect labels are not yet confirmed by a human."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - o1 using title and full abstract",
+    "label": "EVD E-F12 - o1 judged from titles and full abstracts whether 250 randomized oncology trials met their primary endpoints and scored against human consensus (F1 score 0.97, 95% CI 0.95-0.99; accuracy 0.97).",
+    "headline": "o1 using title and full abstract",
+    "level": null,
+    "result": "Primary result: against human endpoint labels, accuracy was 0.97 and F1 was 0.97 (Table 1, p. 11). Precision was 0.98 and recall was 0.97 for the same task (Table 1, p. 11)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Conclusion-only errors had several possible explanations",
+    "label": "EVD E-F13 - o1 matched human consensus on 10 negative oncology trials with titles and full abstracts but not with conclusions alone (6 omitted the primary endpoint; 1 cited subgroup gains; 1 blurred endpoints; 2 did not identify the winning arm as control).",
+    "headline": "Conclusion-only errors had several possible explanations",
+    "level": null,
+    "result": "Primary result: o1 called 10 human-labeled negative trials positive from conclusions alone but correctly called them negative with titles and full abstracts (Results, p. 9). Of these, 6 conclusions omitted the primary endpoint, 1 cited a subgroup improvement, and 1 blurred the distinction between primary and secondary endpoints (Results, p. 9). The other 2 named the better-performing treatment without identifying it as the control (Results, p. 9)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can accurately judge whether cancer trials meet their primary endpoints from limited abstract text",
+    "label": "CLM C-C1 - LLMs can accurately judge whether cancer trials meet their primary endpoints from limited abstract text.",
+    "prose": "The tested LLMs generally agreed with human judgments about whether the sampled oncology trials met their primary endpoint, even from conclusions alone."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Negative trial conclusions often contain possible spin when LLMs misread them as positive despite the abstract",
+    "label": "CLM C-C2 - Negative trial conclusions often contain possible spin when LLMs misread them as positive despite the abstract.",
+    "prose": "Several negative trials that o1 misread from the conclusion alone omitted the primary endpoint or gave prominence to subgroup or secondary results."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can flag possible spin or unclear wording in trial conclusions for human review",
+    "label": "CLM C-C3 - LLMs can flag possible spin or unclear wording in trial conclusions for human review.",
+    "prose": "A model discrepancy can prompt an editor to check whether the conclusion states the primary result clearly. The flag does not establish that the conclusion misleads."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can flag possible spin in cancer trials when judgments from conclusions and full abstracts disagree",
+    "label": "CLM C-C4 - LLMs can flag possible spin in cancer trials when judgments from conclusions and full abstracts disagree.",
+    "prose": "The study supports comparing model judgments across inputs to flag possible spin. It measured accuracy for endpoint classification, not for spin detection."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - No reference standard for spin",
+    "label": "CVT V-V1 - Without a definitive standard for spin, deciding whether a flagged conclusion contains spin depends on judgment.",
+    "quote": "\"While there is no ground truth of what constitutes spin\" (p. 14)",
+    "headline": "No reference standard for spin",
+    "prose": "Human labels established endpoint achievement, not whether each conclusion contained spin."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Control-arm confusion can trigger a flag",
+    "label": "CVT V-V2 - Even a clear conclusion can trigger a false flag when the model mistakes the better-performing control arm for the intervention.",
+    "quote": "\"the LLM did not know which arm was the intervention and which arm was the control\" (p. 14)",
+    "headline": "Control-arm confusion can trigger a flag",
+    "prose": "The model could mistake a clearly named winning treatment for the intervention when it was actually the control."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Flags need human review",
+    "label": "CVT V-V3 - The approach is likely unsuitable for fully automated spin detection because it can flag conclusions that do not mislead.",
+    "quote": "\"Therefore, our approach is likely not suitable as a fully automated solution.\" (p. 14)",
+    "headline": "Flags need human review",
+    "prose": "The study reviewed selected discrepancies, so it does not establish how often the method misses spin."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The benchmark excluded more complex trials",
+    "label": "CVT V-V4 - The benchmark included only two-arm cancer trials with a single primary endpoint.",
+    "quote": "\"A limitation of this study is that it is limited to RCTs with two arms and one endpoint.\" (p. 15)",
+    "headline": "The benchmark excluded more complex trials",
+    "prose": "The results do not establish performance for trials with multiple primary endpoints or more arms."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The benchmark used standard hypothesis testing",
+    "label": "CVT V-V5 - The benchmark excluded trials that used approaches other than standard hypothesis testing, such as Bayesian designs.",
+    "quote": "\"this study did not include designs other than standard hypothesis testing, such as Bayesian approaches\" (p. 15)",
+    "headline": "The benchmark used standard hypothesis testing",
+    "prose": "The results do not establish performance on trials with Bayesian designs."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "error": "no table box found next to the caption"
+   }
+  ],
+  "grounding_placed": [],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": []
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 205.3,
+  "src_local": 1.8,
+  "src_paper": 207.1
+ }
+}

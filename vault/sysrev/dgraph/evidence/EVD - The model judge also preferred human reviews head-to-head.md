@@ -23,6 +23,25 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/evd"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "5"
 check_detail_check: "pass (supported, supported, supported; by another model)"
 check_decision_model_score: 0.85
@@ -30,6 +49,11 @@ check_writing_rules: "numbers not on the extraction card: 40, 67, 73, 80"
 check_review_status: "needs JP review"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+taskType: "Review generation and recommendation"
 ---
 
 ## Source
@@ -40,7 +64,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (own win rates: 40% vs. humans; 67%, 73%, and 80% vs. the models).
 
-> "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences." (Tyser et al., 2024, p. 5, Results)
+> "Figure 5: Win rates between five reviewers (three closed LLMs, an open LLM, and a human reviewer) based on GPT 4 Turbo preferences."<span class="cite" data-cite="Tyser et al., 2024, p. 5, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 5
 > **Caption:** The quote from Tyser et al., 2024, p. 5, Results, highlighted on the page.
@@ -125,3 +149,41 @@ GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human r
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 Turbo judging reviews of 150 OpenReview research reports preferred human reviews to its own, but preferred its own to Claude 3 Opus, Command R+, and Gemini Pro (Bard) (own win rates: 40% vs. humans; 67%, 73%, and 80% vs. the models). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Reports the pairwise win rates from GPT-4 Turbo automatic evaluation of reviews. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How closely do LLMs agree with human evaluators when ranking peer reviews/QUE Q-Q2 - How closely do LLMs agree with human evaluators when ranking peer reviews]]; [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports/QUE Q-Q6 - How well can LLMs review research reports]] |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks/EVD E-F3 · The model judge matched the top ranks]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22515-c1b8-7d37-8883-bc486ee19569 |
+| `draftID` | E-F4 |
+| `title` | The model judge also preferred human reviews head-to-head |
+| `summary` | The model judge also preferred human reviews head-to-head. In direct comparisons, GPT-4 Turbo chose human reviews 60% of the time and its own reviews 40% (Figure 5, p. 5). |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/evd; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 5 |
+| `check_detail_check` | pass (supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.85 |
+| `check_writing_rules` | numbers not on the extraction card: 40, 67, 73, 80 |
+| `check_review_status` | needs JP review |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `taskType` | Review generation and recommendation |
+
+</details>

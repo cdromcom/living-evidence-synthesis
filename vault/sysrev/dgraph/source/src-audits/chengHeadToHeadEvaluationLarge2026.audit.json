@@ -1,0 +1,1835 @@
+{
+ "status": "test, not validated",
+ "citekey": "chengHeadToHeadEvaluationLarge2026",
+ "citekey_resolution": {
+  "citekey": "chengHeadToHeadEvaluationLarge2026",
+  "how": "generated",
+  "doi": "10.1177/20552076261487043",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.1177/20552076261487043",
+   "arxiv_id": null,
+   "first_author": "cheng",
+   "title": "Head-to-head evaluation of large language models for automated risk of bias assessment in randomized controlled trials: A two-phase diagnostic study with meta-reanalysis",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-06_o5b-h2a",
+ "paper_folder": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+ "source_pdf": {
+  "file": "pipeline/runs/2026-12-06_o5b-h2a/Cheng-et-al-2026-Head-to-head-evaluation-of-larg/combined.pdf",
+  "sha256": "a318e7df26eb84bb2b4801842b9c53750888638118bbcc5878f5bb500c68815d"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "unsupported": 4,
+   "partly": 1,
+   "supported": 2
+  }
+ },
+ "cost": {
+  "tokens_in": 71273,
+  "tokens_out": 3088,
+  "usd_batch_price": 0.0867,
+  "judge_usd_batch_price": 0.0625,
+  "tools_usd_batch_price": 0.0009,
+  "seconds_submit_to_answer": 124.6
+ },
+ "date_utc": "2026-12-06T20:48:41+00:00",
+ "summary": {
+  "flags_for_human_examination": 24,
+  "numbers": {
+   "found_in_paper": 42
+  },
+  "quotes": {
+   "located": 7
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 31,
+    "status": "checked",
+    "matched": 2,
+    "cells": 6
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "ok": 3,
+   "uncited": 12,
+   "not_on_cited_page": 2
+  },
+  "copied_tables": 1,
+  "summary_words": 101,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2b",
+   "C-C3",
+   "C-C5",
+   "E-F10",
+   "E-F18",
+   "E-F21",
+   "E-F3",
+   "E-F4",
+   "E-F7",
+   "E-F8",
+   "Q-Q1",
+   "Q-Q3",
+   "Q-Q5",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "C-C2a",
+   "C-C4",
+   "E-F1",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F19",
+   "E-F2",
+   "E-F20",
+   "E-F22",
+   "E-F5",
+   "E-F6",
+   "E-F9",
+   "Q-Q2",
+   "Q-Q4"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 2,
+   "Instruments & Guidelines": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['56', '2.2', '3.1'] has no table, figure or page citation",
+   "context": "**Sample.** The authors randomly selected five reviews from the PubMed results and obtained full texts for all 56 randomized controlled trials (Section 2.2, p. 3; Section"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.836', '0.868', '1,', '2,'] has no table, figure or page citation",
+   "context": "Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.836 to 0.868 (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.707', '1,', '2,'] has no table, figure or page citation",
+   "context": "Sensitivity, the share of human at-risk ratings detected, stayed at 0.707 (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.857', '0.893', '1,', '2,'] has no table, figure or page citation",
+   "context": "Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.857 to 0.893 (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.776', '0.724', '1,', '2,'] has no table, figure or page citation",
+   "context": "Sensitivity for human at-risk ratings fell from 0.776 to 0.724 (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.829', '0.857', '1,', '2,'] has no table, figure or page citation",
+   "context": "Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.829 to 0.857 (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.531', '0.585', '1,', '2,'] has no table, figure or page citation",
+   "context": "Cohen’s kappa, which accounts for chance agreement, rose from 0.531 to 0.585 on that task (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.839', '0.875', '1,', '2,'] has no table, figure or page citation",
+   "context": "Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.839 to 0.875 (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.563', '0.624', '1,', '2,'] has no table, figure or page citation",
+   "context": "Cohen’s kappa against human ratings rose from 0.563 to 0.624 on that task (Table 1, p. 7; Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.547', '0.601'] has no table, figure or page citation",
+   "context": "On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601 (Table S8, p. 2; Table S8, p. 40)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.444', '0.333'] not printed in ['Table 2, p. 8']",
+   "context": "High-risk recall, the share of human high-risk ratings detected, was 0.444 for DeepSeek-R1 and 0.333 for ChatGPT-5 (Table 2, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['112.9', '99.3'] has no table, figure or page citation",
+   "context": "The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGPT-5 (Table S10, p. 38; Table S10, p. 25)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['5'] not printed in ['Table S10, p. 59']",
+   "context": "The fastest manual RoB-2 assessment took 5 minutes (Table S10, p. 59)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['65', '4.2'] has no table, figure or page citation",
+   "context": "**Stable pooled findings do not validate the flags.** The supplement lists different sets of persistently high-risk trials for the two models, despite the discussion’s cl"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table S4 (printed p. 13) row 0 col 0: copy 'Publication year and author(s)' vs source 'and author(s)' (text_differs)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table S4 (printed p. 13) row 0 col 1: copy 'Included studies' vs source 'studies' (text_differs)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table S4 (printed p. 13) row 0 col 2: copy 'Registration number' vs source 'number' (text_differs)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table S4 (printed p. 13) row 1 col 0: copy '2025; Zhang D, et al.' vs source 'Study1: Effectiveness 2025; Zhang D, et International' (text_differs)"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F3: judged unsupported",
+   "reason": "The bullet states accuracy \"rose from 0.836 to 0.868\" and sensitivity \"stayed at 0.707\" citing \"Table 1, p. 7\", but the material only reports post-hoc Table 2 values of \"0.868\" and \"0.707\" and does not contain the baseline value 0.836 or a prior sensitivity value.",
+   "bullet": "- [[E-F3]] **DeepSeek-R1 matched more binary domain ratings.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy r"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F4: judged unsupported",
+   "reason": "The bullet states accuracy \"rose from 0.857 to 0.893 (Table 1, p. 7; Table 2, p. 8)\", but the material only reports \"accuracy increased to ... 89.3%\" and \"0.893\" in Table 2 and does not contain the baseline accuracy 0.857 or Table 1.",
+   "bullet": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accu"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F7: judged unsupported",
+   "reason": "The bullet states Cohen's kappa \"rose from 0.531 to 0.585\", but the material only reports post-hoc \"Cohen's kappa of 0.585\" in Table 2 and does not contain the baseline value 0.531.",
+   "bullet": "- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain t"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F8: judged unsupported",
+   "reason": "The bullet states accuracy \"rose from 0.839 to 0.875\" and Cohen's kappa \"rose from 0.563 to 0.624 (Table 1, p. 7; Table 2, p. 8)\", but the material only reports post-hoc \"accuracy of 0.875\" and \"Kappa=0.624\" in Table 2 and does not contain 0.839, 0.563, or Table 1.",
+   "bullet": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain tas"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F10: judged partly",
+   "reason": "The 60-second and 16-minute timing figures match the material, but the bullet adds \"The timing comparison did not measure the full workflow with human verification\", a claim not stated in the material, which only notes \"LLMs' processing times fell within 60 seconds, saving approximately 16 minutes on average compared to manual assessment\".",
+   "bullet": "- [[E-F10]] **Model responses took less time than manual appraisal.** Primary finding. Most model RoB-2 assessments finished within 60 seconds, about 16 minutes"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2b",
+    "C-C3",
+    "C-C5",
+    "E-F10",
+    "E-F18",
+    "E-F21",
+    "E-F3",
+    "E-F4",
+    "E-F7",
+    "E-F8",
+    "Q-Q1",
+    "Q-Q3",
+    "Q-Q5",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     22,
+     26,
+     31,
+     36,
+     43,
+     55,
+     56,
+     58,
+     59,
+     70
+    ],
+    "context": "- **Tools.** ChatGPT-5, a commercial large language model (Section 2, p. 2)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- **Tools.** Cochrane Risk of Bias 2 (RoB-2), a framework for judging how trial methods may distort an estimated effect (Section 1, p. 2)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- **Tools.** Cochrane Risk of Bias 2 (RoB-2), a framework for judging how trial methods may distort an estimated effect (Section 1, p. 2)."
+   },
+   {
+    "number": "56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     9,
+     63
+    ],
+    "context": "- **Sample.** The authors randomly selected five reviews from the PubMed results and obtained full texts for all 56 randomized controlled trials (Section 2.2, p. 3; Secti"
+   },
+   {
+    "number": "0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     12,
+     55,
+     56,
+     57
+    ],
+    "context": "2. Run each assessment three times in fresh conversations in each phase, with temperature set to 0 (Section 2.5, p. 3)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F3]] **DeepSeek-R1 matched more binary domain ratings.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0"
+   },
+   {
+    "number": "0.836",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F3]] **DeepSeek-R1 matched more binary domain ratings.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0"
+   },
+   {
+    "number": "0.868",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F3]] **DeepSeek-R1 matched more binary domain ratings.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0"
+   },
+   {
+    "number": "0.707",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F3]] **DeepSeek-R1 matched more binary domain ratings.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     22,
+     26,
+     31,
+     36,
+     43,
+     55,
+     56,
+     58,
+     59,
+     70
+    ],
+    "context": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose "
+   },
+   {
+    "number": "0.857",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose "
+   },
+   {
+    "number": "0.893",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose "
+   },
+   {
+    "number": "0.776",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose "
+   },
+   {
+    "number": "0.724",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F4]] **ChatGPT-5 matched more ratings but missed more risks.** Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose f"
+   },
+   {
+    "number": "0.829",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose f"
+   },
+   {
+    "number": "0.857",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose f"
+   },
+   {
+    "number": "0.531",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose f"
+   },
+   {
+    "number": "0.585",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F7]] **DeepSeek-R1 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose f"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     22,
+     26,
+     31,
+     36,
+     43,
+     55,
+     56,
+     58,
+     59,
+     70
+    ],
+    "context": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose fro"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose fro"
+   },
+   {
+    "number": "0.839",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose fro"
+   },
+   {
+    "number": "0.875",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose fro"
+   },
+   {
+    "number": "0.563",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose fro"
+   },
+   {
+    "number": "0.624",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     10
+    ],
+    "context": "- [[E-F8]] **ChatGPT-5 improved across the full rating scale.** Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose fro"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- **The models agreed more after prompt revision.** Primary finding. On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601 (Table S8, "
+   },
+   {
+    "number": "0.547",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     56
+    ],
+    "context": "- **The models agreed more after prompt revision.** Primary finding. On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601 (Table S8, "
+   },
+   {
+    "number": "0.601",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     8,
+     57
+    ],
+    "context": "- **The models agreed more after prompt revision.** Primary finding. On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601 (Table S8, "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F10]] **Model responses took less time than manual appraisal.** Primary finding. Most model RoB-2 assessments finished within 60 seconds, about 16 minutes faster pe"
+   },
+   {
+    "number": "60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     14
+    ],
+    "context": "- [[E-F10]] **Model responses took less time than manual appraisal.** Primary finding. Most model RoB-2 assessments finished within 60 seconds, about 16 minutes faster pe"
+   },
+   {
+    "number": "16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     9,
+     10,
+     11,
+     13,
+     47,
+     55,
+     57,
+     60,
+     63,
+     73
+    ],
+    "context": "- [[E-F10]] **Model responses took less time than manual appraisal.** Primary finding. Most model RoB-2 assessments finished within 60 seconds, about 16 minutes faster pe"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F18]] **Models matched human low-risk ratings most often.** Secondary finding. Against human RoB-2 domain ratings, F1, which balances precision and recall, was high"
+   },
+   {
+    "number": "0.444",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F18]] **Models matched human low-risk ratings most often.** Secondary finding. Against human RoB-2 domain ratings, F1, which balances precision and recall, was high"
+   },
+   {
+    "number": "0.333",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F18]] **Models matched human low-risk ratings most often.** Secondary finding. Against human RoB-2 domain ratings, F1, which balances precision and recall, was high"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     22,
+     26,
+     31,
+     36,
+     43,
+     55,
+     56,
+     58,
+     59,
+     70
+    ],
+    "context": "- [[E-F18]] **Models matched human low-risk ratings most often.** Secondary finding. Against human RoB-2 domain ratings, F1, which balances precision and recall, was high"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGP"
+   },
+   {
+    "number": "112.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     62
+    ],
+    "context": "- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGP"
+   },
+   {
+    "number": "99.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     61
+    ],
+    "context": "- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGP"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     22,
+     26,
+     31,
+     36,
+     43,
+     55,
+     56,
+     58,
+     59,
+     70
+    ],
+    "context": "- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGP"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     19,
+     24,
+     25,
+     27,
+     33,
+     34,
+     38,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     53,
+     55,
+     56,
+     59,
+     64,
+     65,
+     67,
+     69
+    ],
+    "context": "- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGP"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     16,
+     22,
+     26,
+     31,
+     36,
+     43,
+     55,
+     56,
+     58,
+     59,
+     70
+    ],
+    "context": "- [[E-F21]] **Even the slowest model response was faster.** Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGP"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "both models showed limited ability to reliably distinguish “Some concerns” from “High risk” judgments",
+    "found": true,
+    "pdf_pages": [
+     1
+    ],
+    "printed_pages": [
+     "1"
+    ],
+    "cited_printed": "1",
+    "page_ok": true
+   },
+   {
+    "quote": "the scope of evaluated tools is narrow, encompassing solely the widely-used ROB-2",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "the rapid iterative development cycle inherent to LLMs introduces inherent version-specific variability",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "the reported LLM accuracy may be contingent upon imperfect reference standards",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "LLMs may incompletely parse complex scholarly format, potentially generating erroneous assessments in some instances",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "there exists a risk that evaluation outcomes have been assimilated during training",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "LLMs currently lack the tacit clinical knowledge necessary to judge the adequacy of control interventions",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 101,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 31,
+    "status": "checked",
+    "table": "S4",
+    "pdf_page": 46,
+    "printed_page": "13",
+    "cells": 6,
+    "matched": 2,
+    "by_result": {
+     "text_differs": 4,
+     "exact": 2
+    },
+    "mismatches": [
+     {
+      "row": 0,
+      "col": 0,
+      "copy": "Publication year and author(s)",
+      "source": "and author(s)",
+      "result": "text_differs",
+      "parser": "mineru"
+     },
+     {
+      "row": 0,
+      "col": 1,
+      "copy": "Included studies",
+      "source": "studies",
+      "result": "text_differs",
+      "parser": "mineru"
+     },
+     {
+      "row": 0,
+      "col": 2,
+      "copy": "Registration number",
+      "source": "number",
+      "result": "text_differs",
+      "parser": "mineru"
+     },
+     {
+      "row": 1,
+      "col": 0,
+      "copy": "2025; Zhang D, et al.",
+      "source": "Study1: Effectiveness 2025; Zhang D, et International",
+      "result": "text_differs",
+      "parser": "mineru"
+     }
+    ],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "ok",
+    "numbers": [
+     "2"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 1, p. 2"
+    ],
+    "sentence": "**Tools.** Cochrane Risk of Bias 2 (RoB-2), a framework for judging how trial methods may distort an estimated effect (Section 1, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "56",
+     "2.2",
+     "3.1"
+    ],
+    "sentence": "**Sample.** The authors randomly selected five reviews from the PubMed results and obtained full texts for all 56 randomized controlled trials (Section 2.2, p. 3; Section"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 2.5, p. 3"
+    ],
+    "sentence": "Run each assessment three times in fresh conversations in each phase, with temperature set to 0 (Section 2.5, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.836",
+     "0.868",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.836 to 0.868 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.707",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Sensitivity, the share of human at-risk ratings detected, stayed at 0.707 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.857",
+     "0.893",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.857 to 0.893 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.776",
+     "0.724",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Sensitivity for human at-risk ratings fell from 0.776 to 0.724 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.829",
+     "0.857",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.829 to 0.857 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.531",
+     "0.585",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Cohen’s kappa, which accounts for chance agreement, rose from 0.531 to 0.585 on that task (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.839",
+     "0.875",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.839 to 0.875 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.563",
+     "0.624",
+     "1,",
+     "2,"
+    ],
+    "sentence": "Cohen’s kappa against human ratings rose from 0.563 to 0.624 on that task (Table 1, p. 7; Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.547",
+     "0.601"
+    ],
+    "sentence": "On binary RoB-2 domain ratings, Cohen’s kappa between the models rose from 0.547 to 0.601 (Table S8, p. 2; Table S8, p. 40)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "60",
+     "16"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.6, p. 9"
+    ],
+    "sentence": "Most model RoB-2 assessments finished within 60 seconds, about 16 minutes faster per trial on average than manual appraisal (Section 3.6, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.444",
+     "0.333"
+    ],
+    "missing": [
+     "0.444",
+     "0.333"
+    ],
+    "cited": [
+     "Table 2, p. 8"
+    ],
+    "sentence": "High-risk recall, the share of human high-risk ratings detected, was 0.444 for DeepSeek-R1 and 0.333 for ChatGPT-5 (Table 2, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "112.9",
+     "99.3"
+    ],
+    "sentence": "The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGPT-5 (Table S10, p. 38; Table S10, p. 25)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "5"
+    ],
+    "missing": [
+     "5"
+    ],
+    "cited": [
+     "Table S10, p. 59"
+    ],
+    "sentence": "The fastest manual RoB-2 assessment took 5 minutes (Table S10, p. 59)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "65",
+     "4.2"
+    ],
+    "sentence": "**Stable pooled findings do not validate the flags.** The supplement lists different sets of persistently high-risk trials for the two models, despite the discussion’s cl"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "unsupported",
+     "reason": "The bullet states accuracy \"rose from 0.836 to 0.868\" and sensitivity \"stayed at 0.707\" citing \"Table 1, p. 7\", but the material only reports post-hoc Table 2 values of \"0.868\" and \"0.707\" and does not contain the baseline value 0.836 or a prior sensitivity value."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "unsupported",
+     "reason": "The bullet states accuracy \"rose from 0.857 to 0.893 (Table 1, p. 7; Table 2, p. 8)\", but the material only reports \"accuracy increased to ... 89.3%\" and \"0.893\" in Table 2 and does not contain the baseline accuracy 0.857 or Table 1."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "unsupported",
+     "reason": "The bullet states Cohen's kappa \"rose from 0.531 to 0.585\", but the material only reports post-hoc \"Cohen's kappa of 0.585\" in Table 2 and does not contain the baseline value 0.531."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "unsupported",
+     "reason": "The bullet states accuracy \"rose from 0.839 to 0.875\" and Cohen's kappa \"rose from 0.563 to 0.624 (Table 1, p. 7; Table 2, p. 8)\", but the material only reports post-hoc \"accuracy of 0.875\" and \"Kappa=0.624\" in Table 2 and does not contain 0.839, 0.563, or Table 1."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "partly",
+     "reason": "The 60-second and 16-minute timing figures match the material, but the bullet adds \"The timing comparison did not measure the full workflow with human verification\", a claim not stated in the material, which only notes \"LLMs' processing times fell within 60 seconds, saving approximately 16 minutes on average compared to manual assessment\"."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "The F1 ranking across risk categories and the high-risk recall values of 0.444 for DeepSeek-R1 and 0.333 for ChatGPT-5 in Table 2, p. 8 all match the node, numbers list, and spans."
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "verdict": "supported",
+     "reason": "The maximum model times of 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGPT-5 and the minimum manual time of 5 minutes all match the numbers list, spans, and Table S10 page citations."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How accurately can LLMs evaluate research reports' methodological rigor",
+    "prose": "How accurately can models assess the risk of bias in randomized trial reports?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How quickly can LLMs evaluate research reports' risk of bias",
+    "label": "QUE Q-Q3 - How quickly can LLMs evaluate research reports' risk of bias",
+    "prose": "How quickly can models assess risk of bias compared with manual reviewers?"
+   },
+   "Q-Q5": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How closely can LLMs match human reviewers' risk-of-bias judgments",
+    "label": "QUE Q-Q5 - How closely can LLMs match human reviewers' risk-of-bias judgments",
+    "prose": "How closely do model ratings match the judgments of human reviewers?"
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek-R1 matched more binary domain ratings",
+    "label": "EVD E-F3 - DeepSeek-R1 used a post-hoc RoB-2 prompt to classify bias as low or at risk in 56 clinical trials from systematic reviews, matching human ratings more often than before (F1 score 0.689; accuracy 0.868; 95% CI 0.823-0.903).",
+    "headline": "DeepSeek-R1 matched more binary domain ratings",
+    "level": null,
+    "result": "Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.836 to 0.868 (Table 1, p. 7; Table 2, p. 8). Sensitivity, the share of human at-risk ratings detected, stayed at 0.707 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT-5 matched more ratings but missed more risks",
+    "label": "EVD E-F4 - ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human binary ratings more often, but missed more at-risk ratings (F1 score 0.737; accuracy 0.893; sensitivity 0.724).",
+    "headline": "ChatGPT-5 matched more ratings but missed more risks",
+    "level": null,
+    "result": "Primary finding. Against published human RoB-2 domain ratings, low-risk versus at-risk accuracy rose from 0.857 to 0.893 (Table 1, p. 7; Table 2, p. 8). Sensitivity for human at-risk ratings fell from 0.776 to 0.724 (Table 1, p. 7; Table 2, p. 8)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - DeepSeek-R1 improved across the full rating scale",
+    "label": "EVD E-F7 - DeepSeek-R1 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.585; low-risk F1 score 0.916; accuracy 0.857).",
+    "headline": "DeepSeek-R1 improved across the full rating scale",
+    "level": null,
+    "result": "Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.829 to 0.857 (Table 1, p. 7; Table 2, p. 8). Cohen’s kappa, which accounts for chance agreement, rose from 0.531 to 0.585 on that task (Table 1, p. 7; Table 2, p. 8)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT-5 improved across the full rating scale",
+    "label": "EVD E-F8 - ChatGPT-5 used a post-hoc RoB-2 prompt on 56 clinical trials from systematic reviews and matched human bias ratings on three levels more often (Cohen's kappa 0.624; low-risk F1 score 0.933; accuracy 0.875).",
+    "headline": "ChatGPT-5 improved across the full rating scale",
+    "level": null,
+    "result": "Primary finding. Accuracy against published human ratings on the three-category RoB-2 domain task rose from 0.839 to 0.875 (Table 1, p. 7; Table 2, p. 8). Cohen’s kappa against human ratings rose from 0.563 to 0.624 on that task (Table 1, p. 7; Table 2, p. 8)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model responses took less time than manual appraisal",
+    "label": "EVD E-F10 - DeepSeek-R1 and ChatGPT-5 assessed bias with RoB-2 in 56 clinical trials from systematic reviews and typically finished faster than human raters (most runs within 60 seconds; mean savings 954.4 vs. 956.1 seconds per trial, respectively).",
+    "headline": "Model responses took less time than manual appraisal",
+    "level": null,
+    "result": "Primary finding. Most model RoB-2 assessments finished within 60 seconds, about 16 minutes faster per trial on average than manual appraisal (Section 3.6, p. 9). The timing comparison did not measure the full workflow with human verification."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models matched human low-risk ratings most often",
+    "label": "EVD E-F18 - DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with revised RoB-2 prompts and matched humans best for low risk (F1 score low risk 0.916 vs. 0.933; some concern 0.648 vs. 0.667; high risk 0.571 vs. 0.500).",
+    "headline": "Models matched human low-risk ratings most often",
+    "level": null,
+    "result": "Secondary finding. Against human RoB-2 domain ratings, F1, which balances precision and recall, was higher for low risk than for some concerns or high risk (Table 2, p. 8). High-risk recall, the share of human high-risk ratings detected, was 0.444 for DeepSeek-R1 and 0.333 for ChatGPT-5 (Table 2, p. 8)."
+   },
+   "E-F21": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Even the slowest model response was faster",
+    "label": "EVD E-F21 - DeepSeek-R1 and ChatGPT-5 appraised 56 clinical trials with RoB-2 faster than manual reviewers (time per trial 14.8-112.9 seconds and 8.6-99.3 seconds vs. 5-30 minutes).",
+    "headline": "Even the slowest model response was faster",
+    "level": null,
+    "result": "Secondary finding. The slowest RoB-2 assessment took 112.9 seconds for DeepSeek-R1 and 99.3 seconds for ChatGPT-5 (Table S10, p. 38; Table S10, p. 25). The fastest manual RoB-2 assessment took 5 minutes (Table S10, p. 59)."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs with reasoning prompts can accurately distinguish low-risk trial domains from those with bias concerns",
+    "label": "CLM C-C1a - LLMs with reasoning prompts can accurately distinguish low-risk trial domains from those with bias concerns.",
+    "prose": "With revised prompts, both models often matched human judgments when separating low-risk domains from domains with any bias concern."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs with reasoning prompts can achieve high overall accuracy across trial risk-of-bias categories",
+    "label": "CLM C-C1b - LLMs with reasoning prompts can achieve high overall accuracy across trial risk-of-bias categories.",
+    "prose": "Both models also matched human judgments often when all risk categories remained separate. Overall accuracy was stronger than performance on high-risk judgments."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can reach moderate to high agreement with human reviewers on trial risk of bias",
+    "label": "CLM C-C2b - LLMs can reach moderate to high agreement with human reviewers on trial risk of bias.",
+    "prose": "Agreement beyond chance was moderate to high against the published human ratings, but that comparison does not establish equivalence to independent human review."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can complete trial risk-of-bias assessments substantially faster than manual reviewers",
+    "label": "CLM C-C3 - LLMs can complete trial risk-of-bias assessments substantially faster than manual reviewers.",
+    "prose": "Models produced formatted assessments substantially faster than manual reviewers completed theirs. The study did not establish how much time a human-supervised workflow would save."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can assist with trial risk-of-bias appraisal but should not replace human reviewers",
+    "label": "CLM C-C5 - LLMs can assist with trial risk-of-bias appraisal but should not replace human reviewers.",
+    "prose": "The results support using models to draft or triage assessments, not to make final judgments. In practice, reviewers should check model ratings even when the model does not flag high risk."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Overall scores mask missed high-risk judgments",
+    "label": "CVT V-V1 - Both models struggled to distinguish some concern from high risk, even with post-hoc prompt refinement.",
+    "quote": "\"both models showed limited ability to reliably distinguish “Some concerns” from “High risk” judgments\" (p. 1)",
+    "headline": "Overall scores mask missed high-risk judgments",
+    "prose": "Combining the elevated categories does not test whether models can tell them apart."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Other appraisal tools remain untested",
+    "label": "CVT V-V2 - The study used only Cochrane RoB-2, so performance with other appraisal tools remains untested.",
+    "quote": "\"the scope of evaluated tools is narrow, encompassing solely the widely-used ROB-2\" (p. 11)",
+    "headline": "Other appraisal tools remain untested",
+    "prose": "These findings do not establish performance on other frameworks."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Model updates may change the results",
+    "label": "CVT V-V3 - Rapid model updates make it uncertain whether later versions will reproduce the observed ratings.",
+    "quote": "\"the rapid iterative development cycle inherent to LLMs introduces inherent version-specific variability\" (p. 11)",
+    "headline": "Model updates may change the results",
+    "prose": "Later versions may not reproduce the reported ratings."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Published human ratings are an imperfect reference",
+    "label": "CVT V-V4 - Possible misreporting in trial reports means the human reference ratings may be imperfect.",
+    "quote": "\"the reported LLM accuracy may be contingent upon imperfect reference standards\" (p. 11)",
+    "headline": "Published human ratings are an imperfect reference",
+    "prose": "Agreement measures how closely models match those reviewers, not whether either judgment is correct."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Complex layouts can hide relevant information",
+    "label": "CVT V-V5 - Complex trial report layouts can cause models to miss information needed for risk-of-bias judgments.",
+    "quote": "\"LLMs may incompletely parse complex scholarly format, potentially generating erroneous assessments in some instances\" (p. 11)",
+    "headline": "Complex layouts can hide relevant information",
+    "prose": "A model may miss evidence needed to make a rating."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prior exposure may inflate agreement",
+    "label": "CVT V-V6 - Training exposure to the published trials or reviews may have inflated agreement with human ratings.",
+    "quote": "\"there exists a risk that evaluation outcomes have been assimilated during training\" (p. 11)",
+    "headline": "Prior exposure may inflate agreement",
+    "prose": "The models may have encountered the research reports or their published ratings during training."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Clinical judgment remains necessary",
+    "label": "CVT V-V7 - Models lack the clinical judgment to tell when inadequate controls or protocol deviations matter.",
+    "quote": "\"LLMs currently lack the tacit clinical knowledge necessary to judge the adequacy of control interventions\" (p. 11)",
+    "headline": "Clinical judgment remains necessary",
+    "prose": "Models can misjudge whether a protocol deviation or a weak control matters for the outcome."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "chengHeadToHeadEvaluationLarge2026-src-table1-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     50.0,
+     66.9,
+     247.4,
+     125.2
+    ],
+    "caption": "Table 1. Data matrices for preliminary analysis.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     550,
+     163
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "chengHeadToHeadEvaluationLarge2026-src-table2-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     50.0,
+     66.9,
+     237.2,
+     125.2
+    ],
+    "caption": "Table 2. Data matrices for post-hoc analysis.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     522,
+     163
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "chengHeadToHeadEvaluationLarge2026-src-table2-p8.png",
+    "found": true
+   },
+   {
+    "embed": "chengHeadToHeadEvaluationLarge2026-src-table1-p7.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 124.6,
+  "src_judge_wait": 205.3,
+  "src_local": 10.5,
+  "src_paper": 340.4
+ }
+}

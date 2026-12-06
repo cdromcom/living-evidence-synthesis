@@ -1,0 +1,3221 @@
+{
+ "status": "test, not validated",
+ "citekey": "adamLargeLanguageModel2026",
+ "citekey_resolution": {
+  "citekey": "adamLargeLanguageModel2026",
+  "how": "generated",
+  "doi": "10.2196/99716",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.2196/99716",
+   "arxiv_id": null,
+   "first_author": "adam",
+   "title": "Large Language Model Risk of Bias Assessment for Studies in Environmental Health: Proof-of-Concept Study",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-06_o5b-h2a",
+ "paper_folder": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+ "source_pdf": {
+  "file": "pipeline/runs/2026-12-06_o5b-h2a/Adam-et-al-2026-Large-Language-Model-Risk-of-Bia/combined.pdf",
+  "sha256": "d3204f798f3683b78b1b229c1b9c92a94e3d5a078a5acba7beda6bc72e7b91f2"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "unsupported": 4,
+   "supported": 5,
+   "partly": 2
+  }
+ },
+ "cost": {
+  "tokens_in": 92971,
+  "tokens_out": 4025,
+  "usd_batch_price": 0.1131,
+  "judge_usd_batch_price": 0.0707,
+  "tools_usd_batch_price": 0.0011,
+  "seconds_submit_to_answer": 124.6
+ },
+ "date_utc": "2026-12-06T20:48:40+00:00",
+ "summary": {
+  "flags_for_human_examination": 47,
+  "numbers": {
+   "found_in_paper": 110
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 34,
+    "status": "checked",
+    "matched": 27,
+    "cells": 27
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 14,
+   "not_on_cited_page": 26
+  },
+  "copied_tables": 1,
+  "summary_words": 103,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 5
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C4",
+   "C-C5",
+   "E-F14",
+   "E-F18",
+   "E-F19",
+   "E-F20",
+   "E-F21",
+   "E-F23",
+   "E-F24",
+   "E-F25",
+   "E-F26",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "V-V1",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "C-C3",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F22",
+   "E-F27",
+   "E-F28",
+   "E-F7",
+   "V-V2",
+   "V-V8"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 2,
+   "Instruments & Guidelines": 1,
+   "PLMs": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word PFAS"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['128', '139'] has no table, figure or page citation",
+   "context": "**Sample.** The authors included 128 open-access research reports from the 139 studies in the National Academies of Sciences PFAS review (Reference Standard Creation, p. "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['12', '1,007'] has no table, figure or page citation",
+   "context": "**Sample.** Missing or misformatted passages prevented assessment in at least one domain for 12 reports, leaving 1,007 assessed report-domain pairs (Citations Assessed an"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['64.5', '1,003'] not printed in ['Table 2, p. 4']",
+   "context": "**GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 repor"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.199', '0.882', '0.311'] not printed in ['Table 2, p. 4']",
+   "context": "Against consensus, GPT-5-mini’s exact-label NavGuide scores were weighted kappa 0.199, Gwet AC2 0.882, and macro F1 0.311 (Table 2, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['50.7', '1,007'] not printed in ['Table 2, p. 4']",
+   "context": "**Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 repo"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.164', '0.891', '0.250'] not printed in ['Table 2, p. 4']",
+   "context": "Its exact-label NavGuide scores against consensus were weighted kappa 0.164, Gwet AC2 0.891, and macro F1 0.250 (Table 2, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.9', '1,003'] not printed in ['Table 3, p. 4']",
+   "context": "**GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 report-"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.241', '0.910', '0.614'] not printed in ['Table 3, p. 4']",
+   "context": "For this comparison, weighted kappa was 0.241, Gwet AC2 was 0.910, and macro F1 was 0.614 (Table 3, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['91.4'] has no table, figure or page citation",
+   "context": "The Results prose instead reports 91.4% directional agreement for GPT-5-mini against human consensus (Overall Performance, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.6', '1,007'] not printed in ['Table 3, p. 4']",
+   "context": "**Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases a"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.269', '0.954', '0.634'] not printed in ['Table 3, p. 4']",
+   "context": "For this comparison, weighted kappa was 0.269, Gwet AC2 was 0.954, and macro F1 was 0.634 (Table 3, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['28.1', '90.5'] has no table, figure or page citation",
+   "context": "**Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for outc"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['75.6', '99.2'] has no table, figure or page citation",
+   "context": "Its directional agreement with consensus ranged from 75.6% for selection bias to 99.2% for exposure assessment (Performance by Domain, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['87.5', '1,007'] not printed in ['Table 2, p. 4']",
+   "context": "[[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings across "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['97.9'] not printed in ['Table 3, p. 4']",
+   "context": "That reviewer matched consensus on NavGuide risk direction in 97.9% of cases (Table 3, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.4', '1,006'] not printed in ['Table 2, p. 4']",
+   "context": "[[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1,0"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['98.6'] not printed in ['Table 3, p. 5']",
+   "context": "That reviewer matched consensus on NavGuide risk direction in 98.6% of cases (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['81.2', '1,006'] not printed in ['Table 2, p. 4']",
+   "context": "**The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domain "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['97.5'] not printed in ['Table 3, p. 5']",
+   "context": "They agreed with each other on NavGuide risk direction in 97.5% of cases (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['32.6', '2.9'] has no table, figure or page citation",
+   "context": "[[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lower "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['93.6', '72.4'] has no table, figure or page citation",
+   "context": "**Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of pro"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['60'] has no table, figure or page citation",
+   "context": "It matched the consensus direction in 60% of probably high-risk cases (Performance by Human RoB Assessment, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['62', '90'] not printed in ['Table 4, p. 6']",
+   "context": "[[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and ma"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['32', '90'] not printed in ['Table 4, p. 6']",
+   "context": "Its exact repeatability ranged from 32% for selection bias to 90% for conflicts of interest (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['59', '95'] not printed in ['Table 4, p. 6']",
+   "context": "[[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and m"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['64', '78'] not printed in ['Table 4, p. 6']",
+   "context": "[[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least one"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['89', '94'] not printed in ['Table 4, p. 6']",
+   "context": "For NavGuide risk direction, the vote matched consensus in 89% of cases, compared with 94% for at least one run (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['54', '75'] not printed in ['Table 4, p. 6']",
+   "context": "[[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one run"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['96', '97'] not printed in ['Table 4, p. 6']",
+   "context": "For NavGuide risk direction, the vote matched consensus in 96% of cases, compared with 97% for at least one run (Table 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.92'] has no table, figure or page citation",
+   "context": "**Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on the "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['74.4', '1,006'] has no table, figure or page citation",
+   "context": "[[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide consens"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['64.5'] not printed in ['Table 2, p. 4']",
+   "context": "With human-selected passages, its exact agreement with NavGuide consensus was 64.5% (Table 2, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['92.4'] has no table, figure or page citation",
+   "context": "[[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk direc"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.9'] not printed in ['Table 3, p. 4']",
+   "context": "With human-selected passages, its directional agreement with NavGuide consensus was 91.9% (Table 3, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['85', '1,007'] not printed in ['Table 5, p. 7']",
+   "context": "[[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 cas"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['47.0', '30.6'] not printed in ['Table 5, p. 7']",
+   "context": "After reviewing both justifications, the expert exactly matched the human rating in 47.0% of those cases and the model in 30.6% (Table 5, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['22.4'] not printed in ['Table 5, p. 7']",
+   "context": "The expert chose a rating between the original labels in 22.4% of those NavGuide disagreements (Table 5, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['40'] has no table, figure or page citation",
+   "context": "[[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing information"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['52', '54'] has no table, figure or page citation",
+   "context": "For selective outcome reporting, the model rated 52 of 54 same-direction cases more strictly because it found no explicit prespecified protocol (Qualitative Assessment of"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.25', '0.011'] has no table, figure or page citation",
+   "context": "**Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gemin"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F8: judged unsupported",
+   "reason": "The bullet claims the first reviewer \"matched consensus on NavGuide risk direction in 97.9% of cases (Table 3, p. 4)\", but neither 97.9% nor Table 3 appears in the E-F8 node, numbers list, or spans, which only cover exact agreement in Table 2.",
+   "bullet": "- [[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide rat"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F9: judged unsupported",
+   "reason": "The bullet claims the second reviewer \"matched consensus on NavGuide risk direction in 98.6% of cases (Table 3, p. 5)\", which is absent from the E-F9 node, numbers list, and spans that only report Table 2 exact agreement.",
+   "bullet": "- [[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide rating"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F21: judged partly",
+   "reason": "The Table 4 numbers match, but the bullet's headline \"Voting gave Gemini-3 little benefit\" is not stated in the E-F21 material, which only compares \"5-run majority vote\" against \"at least one run\" without a single-run comparator.",
+   "bullet": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at l"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F23: judged unsupported",
+   "reason": "The bullet adds the comparator \"64.5% (Table 2, p. 4)\" and claims \"Model-selected passages yielded higher exact agreement\", whereas the E-F23 material only reports \"74.4% (748/1006)\" and describes the results as \"similar\".",
+   "bullet": "- [[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavG"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F24: judged unsupported",
+   "reason": "The bullet adds the comparator \"91.9% (Table 3, p. 4)\" for human-selected passages, which is not present in the E-F24 node, numbers list, or spans.",
+   "bullet": "- [[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus o"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F25: judged partly",
+   "reason": "All Table 5 numbers (85 of 1,007, 47.0%, 30.6%, 22.4%) match, but the bullet adds \"After reviewing both justifications\", which is not in the E-F25 material, and omits the node's qualifier that the expert was \"unblinded\".",
+   "bullet": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 "
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "PFAS"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C4",
+    "C-C5",
+    "E-F14",
+    "E-F18",
+    "E-F19",
+    "E-F20",
+    "E-F21",
+    "E-F23",
+    "E-F24",
+    "E-F25",
+    "E-F26",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "V-V1",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **Tools.** GPT-5-mini was the primary model, accessed through Azure OpenAI."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- **Tools.** Gemini-3 was a sensitivity check, not part of a formal head-to-head comparison."
+   },
+   {
+    "number": "128",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     14,
+     32,
+     50
+    ],
+    "context": "- **Sample.** The authors included 128 open-access research reports from the 139 studies in the National Academies of Sciences PFAS review (Reference Standard Creation, p"
+   },
+   {
+    "number": "139",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     14,
+     32,
+     50
+    ],
+    "context": "- **Sample.** The authors included 128 open-access research reports from the 139 studies in the National Academies of Sciences PFAS review (Reference Standard Creation, p"
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     9,
+     18,
+     36,
+     54
+    ],
+    "context": "- **Sample.** Missing or misformatted passages prevented assessment in at least one domain for 12 reports, leaving 1,007 assessed report-domain pairs (Citations Assessed "
+   },
+   {
+    "number": "1,007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     18,
+     36,
+     54
+    ],
+    "context": "- **Sample.** Missing or misformatted passages prevented assessment in at least one domain for 12 reports, leaving 1,007 assessed report-domain pairs (Citations Assessed "
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "8. Have a subject expert reconsider cases where GPT-5-mini and human consensus placed risk on opposite sides of the scale."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "64.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "1,003",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "0.199",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "0.882",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "0.311",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 rep"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "50.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "1,007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     18,
+     36,
+     54
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "0.164",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "0.891",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "0.250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 re"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "91.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "1,003",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "0.241",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "0.910",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "0.614",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "91.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 repor"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "95.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "1,007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     18,
+     36,
+     54
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "0.269",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "0.954",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "0.634",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for ou"
+   },
+   {
+    "number": "28.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for ou"
+   },
+   {
+    "number": "90.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for ou"
+   },
+   {
+    "number": "75.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for ou"
+   },
+   {
+    "number": "99.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for ou"
+   },
+   {
+    "number": "87.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- [[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings acros"
+   },
+   {
+    "number": "1,007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     18,
+     36,
+     54
+    ],
+    "context": "- [[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings acros"
+   },
+   {
+    "number": "97.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- [[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings acros"
+   },
+   {
+    "number": "91.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- [[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1"
+   },
+   {
+    "number": "1,006",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1"
+   },
+   {
+    "number": "98.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1"
+   },
+   {
+    "number": "81.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domai"
+   },
+   {
+    "number": "1,006",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6
+    ],
+    "context": "- **The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domai"
+   },
+   {
+    "number": "97.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- **The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domai"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lowe"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lowe"
+   },
+   {
+    "number": "32.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lowe"
+   },
+   {
+    "number": "2.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lowe"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of p"
+   },
+   {
+    "number": "93.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of p"
+   },
+   {
+    "number": "72.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of p"
+   },
+   {
+    "number": "60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- **Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of p"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and "
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and "
+   },
+   {
+    "number": "62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and "
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and "
+   },
+   {
+    "number": "32",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     10
+    ],
+    "context": "- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and "
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- [[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- [[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and"
+   },
+   {
+    "number": "59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least o"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least o"
+   },
+   {
+    "number": "64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least o"
+   },
+   {
+    "number": "78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least o"
+   },
+   {
+    "number": "89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least o"
+   },
+   {
+    "number": "94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least o"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one r"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one r"
+   },
+   {
+    "number": "54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one r"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one r"
+   },
+   {
+    "number": "96",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one r"
+   },
+   {
+    "number": "97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one r"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on th"
+   },
+   {
+    "number": "0.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on th"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide conse"
+   },
+   {
+    "number": "74.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide conse"
+   },
+   {
+    "number": "1,006",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6
+    ],
+    "context": "- [[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide conse"
+   },
+   {
+    "number": "64.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide conse"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk dir"
+   },
+   {
+    "number": "92.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk dir"
+   },
+   {
+    "number": "91.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4
+    ],
+    "context": "- [[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk dir"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 c"
+   },
+   {
+    "number": "85",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 c"
+   },
+   {
+    "number": "1,007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     9,
+     18,
+     36,
+     54
+    ],
+    "context": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 c"
+   },
+   {
+    "number": "47.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 c"
+   },
+   {
+    "number": "30.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 c"
+   },
+   {
+    "number": "22.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 c"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing informati"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing informati"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing informati"
+   },
+   {
+    "number": "52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing informati"
+   },
+   {
+    "number": "54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing informati"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing informati"
+   },
+   {
+    "number": "0.25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gem"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- **Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gem"
+   },
+   {
+    "number": "0.011",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gem"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- **Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gem"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[C-C4]] Full-report retrieval produced higher exact agreement for GPT-5-mini, but little change in directional agreement. The authors did not take the secondary analys"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     19,
+     24,
+     33,
+     36,
+     37,
+     42,
+     51,
+     54,
+     55,
+     60
+    ],
+    "context": "- [[V-V4]] **Possible training overlap.** The study could not rule out prior exposure to the data as a source of GPT-5-mini’s agreement with reviewers. \"However, for GPT-"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     15,
+     18,
+     19,
+     20,
+     22,
+     33,
+     36,
+     37,
+     38,
+     40,
+     51,
+     54,
+     55,
+     56,
+     58
+    ],
+    "context": "- [[V-V5]] **Not a model ranking.** Gemini-3 served as a sensitivity check, and the authors did not analyze its justifications in the same depth. \"Fifth, we did not run a"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "We are thus unable to generalize our findings to other topics or study designs.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   },
+   {
+    "quote": "Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessm",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   },
+   {
+    "quote": "However, for GPT-5-mini, there is no indication as to whether it is repeating from training data.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   },
+   {
+    "quote": "Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   },
+   {
+    "quote": "Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   },
+   {
+    "quote": "Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 103,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 34,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 3,
+    "printed_page": "3",
+    "cells": 27,
+    "matched": 27,
+    "by_result": {
+     "exact": 27
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "128",
+     "139"
+    ],
+    "sentence": "**Sample.** The authors included 128 open-access research reports from the 139 studies in the National Academies of Sciences PFAS review (Reference Standard Creation, p. "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "12",
+     "1,007"
+    ],
+    "sentence": "**Sample.** Missing or misformatted passages prevented assessment in at least one domain for 12 reports, leaving 1,007 assessed report-domain pairs (Citations Assessed an"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "64.5",
+     "1,003"
+    ],
+    "missing": [
+     "64.5",
+     "1,003"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "**GPT-5-mini matched many but not most expert labels closely.** Primary result: GPT-5-mini exactly matched human consensus on 64.5% of NavGuide ratings across 1,003 repor"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.199",
+     "0.882",
+     "0.311"
+    ],
+    "missing": [
+     "0.199",
+     "0.882",
+     "0.311"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "Against consensus, GPT-5-mini’s exact-label NavGuide scores were weighted kappa 0.199, Gwet AC2 0.882, and macro F1 0.311 (Table 2, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "50.7",
+     "1,007"
+    ],
+    "missing": [
+     "50.7",
+     "1,007"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "**Gemini-3 matched fewer exact expert labels.** Primary result, sensitivity check: Gemini-3 exactly matched human consensus on 50.7% of NavGuide ratings across 1,007 repo"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.164",
+     "0.891",
+     "0.250"
+    ],
+    "missing": [
+     "0.164",
+     "0.891",
+     "0.250"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "Its exact-label NavGuide scores against consensus were weighted kappa 0.164, Gwet AC2 0.891, and macro F1 0.250 (Table 2, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.9",
+     "1,003"
+    ],
+    "missing": [
+     "91.9",
+     "1,003"
+    ],
+    "cited": [
+     "Table 3, p. 4"
+    ],
+    "sentence": "**GPT-5-mini more often matched risk direction.** Primary result: GPT-5-mini agreed with human consensus on NavGuide risk direction in 91.9% of cases across 1,003 report-"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.241",
+     "0.910",
+     "0.614"
+    ],
+    "missing": [
+     "0.241",
+     "0.910",
+     "0.614"
+    ],
+    "cited": [
+     "Table 3, p. 4"
+    ],
+    "sentence": "For this comparison, weighted kappa was 0.241, Gwet AC2 was 0.910, and macro F1 was 0.614 (Table 3, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "91.4"
+    ],
+    "sentence": "The Results prose instead reports 91.4% directional agreement for GPT-5-mini against human consensus (Overall Performance, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.6",
+     "1,007"
+    ],
+    "missing": [
+     "95.6",
+     "1,007"
+    ],
+    "cited": [
+     "Table 3, p. 4"
+    ],
+    "sentence": "**Gemini-3 usually matched expert risk direction.** Primary result, sensitivity check: Gemini-3 agreed with human consensus on NavGuide risk direction in 95.6% of cases a"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.269",
+     "0.954",
+     "0.634"
+    ],
+    "missing": [
+     "0.269",
+     "0.954",
+     "0.634"
+    ],
+    "cited": [
+     "Table 3, p. 4"
+    ],
+    "sentence": "For this comparison, weighted kappa was 0.269, Gwet AC2 was 0.954, and macro F1 was 0.634 (Table 3, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "28.1",
+     "90.5"
+    ],
+    "sentence": "**Selection bias was hardest to match.** Primary result: GPT-5-mini’s exact NavGuide agreement with human consensus ranged from 28.1% for selection bias to 90.5% for outc"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "75.6",
+     "99.2"
+    ],
+    "sentence": "Its directional agreement with consensus ranged from 75.6% for selection bias to 99.2% for exposure assessment (Performance by Domain, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "87.5",
+     "1,007"
+    ],
+    "missing": [
+     "87.5",
+     "1,007"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "[[E-F8]] **The first reviewer matched consensus more often.** Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings across "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "97.9"
+    ],
+    "missing": [
+     "97.9"
+    ],
+    "cited": [
+     "Table 3, p. 4"
+    ],
+    "sentence": "That reviewer matched consensus on NavGuide risk direction in 97.9% of cases (Table 3, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.4",
+     "1,006"
+    ],
+    "missing": [
+     "91.4",
+     "1,006"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "[[E-F9]] **The second reviewer also matched more often.** Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1,0"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "98.6"
+    ],
+    "missing": [
+     "98.6"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "That reviewer matched consensus on NavGuide risk direction in 98.6% of cases (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "81.2",
+     "1,006"
+    ],
+    "missing": [
+     "81.2",
+     "1,006"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "**The human reviewers often agreed independently.** Secondary benchmark: The reviewers exactly matched each other on 81.2% of NavGuide ratings across 1,006 report-domain "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "97.5"
+    ],
+    "missing": [
+     "97.5"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "They agreed with each other on NavGuide risk direction in 97.5% of cases (Table 3, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "32.6",
+     "2.9"
+    ],
+    "sentence": "[[E-F14]] **GPT-5-mini usually rated mismatches more strictly.** Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lower "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "93.6",
+     "72.4"
+    ],
+    "sentence": "**Agreement dropped for less common ratings.** Secondary result: GPT-5-mini matched human consensus on NavGuide risk direction in 93.6% of low-risk cases and 72.4% of pro"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "60"
+    ],
+    "sentence": "It matched the consensus direction in 60% of probably high-risk cases (Performance by Human RoB Assessment, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "62",
+     "90"
+    ],
+    "missing": [
+     "62",
+     "90"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "[[E-F18]] **GPT-5-mini varied across repeated assessments.** Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and ma"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "32",
+     "90"
+    ],
+    "missing": [
+     "32",
+     "90"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "Its exact repeatability ranged from 32% for selection bias to 90% for conflicts of interest (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "59",
+     "95"
+    ],
+    "missing": [
+     "59",
+     "95"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "[[E-F19]] **Gemini-3 also varied across repeated assessments.** Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and m"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "64",
+     "78"
+    ],
+    "missing": [
+     "64",
+     "78"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "[[E-F20]] **Voting gave GPT-5-mini little benefit.** Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least one"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "89",
+     "94"
+    ],
+    "missing": [
+     "89",
+     "94"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "For NavGuide risk direction, the vote matched consensus in 89% of cases, compared with 94% for at least one run (Table 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "54",
+     "75"
+    ],
+    "missing": [
+     "54",
+     "75"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "[[E-F21]] **Voting gave Gemini-3 little benefit.** Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one run"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "96",
+     "97"
+    ],
+    "missing": [
+     "96",
+     "97"
+    ],
+    "cited": [
+     "Table 4, p. 6"
+    ],
+    "sentence": "For NavGuide risk direction, the vote matched consensus in 96% of cases, compared with 97% for at least one run (Table 4, p. 6)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.92"
+    ],
+    "sentence": "**Model retrieval found some similar evidence.** Secondary result: The median best-match cosine similarity between GPT-5-mini and human-selected passages was 0.92 on the "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "74.4",
+     "1,006"
+    ],
+    "sentence": "[[E-F23]] **Model-selected passages yielded higher exact agreement.** Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide consens"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "64.5"
+    ],
+    "missing": [
+     "64.5"
+    ],
+    "cited": [
+     "Table 2, p. 4"
+    ],
+    "sentence": "With human-selected passages, its exact agreement with NavGuide consensus was 64.5% (Table 2, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "92.4"
+    ],
+    "sentence": "[[E-F24]] **Directional agreement changed little after retrieval.** Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk direc"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.9"
+    ],
+    "missing": [
+     "91.9"
+    ],
+    "cited": [
+     "Table 3, p. 4"
+    ],
+    "sentence": "With human-selected passages, its directional agreement with NavGuide consensus was 91.9% (Table 3, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "85",
+     "1,007"
+    ],
+    "missing": [
+     "85",
+     "1,007"
+    ],
+    "cited": [
+     "Table 5, p. 7"
+    ],
+    "sentence": "[[E-F25]] **Expert reconsideration sometimes favored the model.** Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 cas"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "47.0",
+     "30.6"
+    ],
+    "missing": [
+     "47.0",
+     "30.6"
+    ],
+    "cited": [
+     "Table 5, p. 7"
+    ],
+    "sentence": "After reviewing both justifications, the expert exactly matched the human rating in 47.0% of those cases and the model in 30.6% (Table 5, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "22.4"
+    ],
+    "missing": [
+     "22.4"
+    ],
+    "cited": [
+     "Table 5, p. 7"
+    ],
+    "sentence": "The expert chose a rating between the original labels in 22.4% of those NavGuide disagreements (Table 5, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "40"
+    ],
+    "sentence": "[[E-F26]] **Missing details often prompted higher ratings.** Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing information"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "52",
+     "54"
+    ],
+    "sentence": "For selective outcome reporting, the model rated 52 of 54 same-direction cases more strictly because it found no explicit prespecified protocol (Qualitative Assessment of"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.25",
+     "0.011"
+    ],
+    "sentence": "**Estimated API costs differed by model.** Secondary result: The authors estimated NavGuide assessment costs of US $0.25 per report for GPT-5-mini and US $0.011 for Gemin"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "unsupported",
+     "reason": "The bullet claims the first reviewer \"matched consensus on NavGuide risk direction in 97.9% of cases (Table 3, p. 4)\", but neither 97.9% nor Table 3 appears in the E-F8 node, numbers list, or spans, which only cover exact agreement in Table 2."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "unsupported",
+     "reason": "The bullet claims the second reviewer \"matched consensus on NavGuide risk direction in 98.6% of cases (Table 3, p. 5)\", which is absent from the E-F9 node, numbers list, and spans that only report Table 2 exact agreement."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "The 32.6% higher and 2.9% lower NavGuide rating rates for GPT-5-mini versus human consensus on page 5 match the node, numbers list, and span."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "All five-run repeatability figures for GPT-5-mini on NavGuide (62% exact, 90% direction, and 32% for selection bias to 90% for conflict of interest in Table 4, p. 6) match the node, numbers list, and spans."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The five-run exact (59%) and directional (95%) self-agreement figures for Gemini-3 on NavGuide in Table 4, p. 6 match the node, numbers list, and span."
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "verdict": "supported",
+     "reason": "The GPT-5-mini majority-vote and any-run agreement figures (64% vs. 78% exact; 89% vs. 94% direction in Table 4, p. 6) and the statement of little benefit match the node, finding, numbers list, and spans."
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "verdict": "partly",
+     "reason": "The Table 4 numbers match, but the bullet's headline \"Voting gave Gemini-3 little benefit\" is not stated in the E-F21 material, which only compares \"5-run majority vote\" against \"at least one run\" without a single-run comparator."
+    },
+    "E-F23": {
+     "id": "E-F23",
+     "verdict": "unsupported",
+     "reason": "The bullet adds the comparator \"64.5% (Table 2, p. 4)\" and claims \"Model-selected passages yielded higher exact agreement\", whereas the E-F23 material only reports \"74.4% (748/1006)\" and describes the results as \"similar\"."
+    },
+    "E-F24": {
+     "id": "E-F24",
+     "verdict": "unsupported",
+     "reason": "The bullet adds the comparator \"91.9% (Table 3, p. 4)\" for human-selected passages, which is not present in the E-F24 node, numbers list, or spans."
+    },
+    "E-F25": {
+     "id": "E-F25",
+     "verdict": "partly",
+     "reason": "All Table 5 numbers (85 of 1,007, 47.0%, 30.6%, 22.4%) match, but the bullet adds \"After reviewing both justifications\", which is not in the E-F25 material, and omits the node's qualifier that the expert was \"unblinded\"."
+    },
+    "E-F26": {
+     "id": "E-F26",
+     "verdict": "supported",
+     "reason": "The 40% average conflict share due to missing information and the 52 of 54 selective outcome reporting downgrades for no explicit prespecified protocol on page 7 match the node, numbers list, and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How accurately can LLMs assess risk of bias in environmental health research reports",
+    "prose": "How accurately can large language models assess risk of bias in observational environmental health research reports?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q2 - How well can LLMs reproduce expert risk-of-bias judgments for environmental health research reports",
+    "prose": "How closely can models reproduce expert ratings when given the same passages the experts used?"
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The first reviewer matched consensus more often",
+    "label": "EVD E-F8 - The first human reviewer appraised 1,007 environmental health paper-domain pairs with NavGuide and matched the final human consensus (exact agreement 87.5%; Gwet AC2 0.975; Cohen's kappa 0.399; F1 score 0.449).",
+    "headline": "The first reviewer matched consensus more often",
+    "level": null,
+    "result": "Secondary benchmark: The first reviewer exactly matched human consensus on 87.5% of NavGuide ratings across 1,007 report-domain pairs (Table 2, p. 4). That reviewer matched consensus on NavGuide risk direction in 97.9% of cases (Table 3, p. 4)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The second reviewer also matched more often",
+    "label": "EVD E-F9 - The second human reviewer appraised 1,006 environmental health paper-domain pairs with NavGuide and matched the final human consensus (exact agreement 91.4%; Gwet AC2 0.984; Cohen's kappa 0.597; F1 score 0.527).",
+    "headline": "The second reviewer also matched more often",
+    "level": null,
+    "result": "Secondary benchmark: The second reviewer exactly matched human consensus on 91.4% of NavGuide ratings across 1,006 report-domain pairs (Table 2, p. 4). That reviewer matched consensus on NavGuide risk direction in 98.6% of cases (Table 3, p. 5). The human reviewers’ own ratings contributed to the consensus used to judge them."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-5-mini usually rated mismatches more strictly",
+    "label": "EVD E-F14 - GPT-5-mini zero-shot appraised 1,003 environmental health paper-domain pairs with NavGuide and more often rated bias above than below human consensus (32.6% higher; 64.5% same; 2.9% lower).",
+    "headline": "GPT-5-mini usually rated mismatches more strictly",
+    "level": null,
+    "result": "Secondary result: GPT-5-mini rated NavGuide risk higher than human consensus in 32.6% of cases and lower in 2.9% (Overall Performance, p. 5). A higher rating does not by itself show that the reviewers missed a bias."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-5-mini varied across repeated assessments",
+    "label": "EVD E-F18 - GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs with NavGuide and agreed with itself more in direction than on exact labels across 5 runs (90% partial; 62% exact).",
+    "headline": "GPT-5-mini varied across repeated assessments",
+    "level": null,
+    "result": "Secondary result: Across five runs, GPT-5-mini matched its own NavGuide labels exactly in 62% of cases and matched its own risk direction in 90% (Table 4, p. 6). Its exact repeatability ranged from 32% for selection bias to 90% for conflicts of interest (Table 4, p. 6). The domain-level range is not yet confirmed by a human."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Gemini-3 also varied across repeated assessments",
+    "label": "EVD E-F19 - Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs with NavGuide and agreed with itself more in direction than on exact labels across 5 runs (95% partial; 59% exact).",
+    "headline": "Gemini-3 also varied across repeated assessments",
+    "level": null,
+    "result": "Secondary result: Across five runs, Gemini-3 matched its own NavGuide labels exactly in 59% of cases and matched its own risk direction in 95% (Table 4, p. 6)."
+   },
+   "E-F20": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Voting gave GPT-5-mini little benefit",
+    "label": "EVD E-F20 - GPT-5-mini zero-shot appraised 1,019 environmental health paper-domain pairs, and the 5-run majority vote matched human consensus less often than at least one run did (exact 64% vs. 78%; partial 89% vs. 94%).",
+    "headline": "Voting gave GPT-5-mini little benefit",
+    "level": null,
+    "result": "Secondary result: The GPT-5-mini majority vote exactly matched NavGuide consensus in 64% of cases, while at least one run matched in 78% (Table 4, p. 6). For NavGuide risk direction, the vote matched consensus in 89% of cases, compared with 94% for at least one run (Table 4, p. 6)."
+   },
+   "E-F21": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Voting gave Gemini-3 little benefit",
+    "label": "EVD E-F21 - Gemini-3 zero-shot appraised 1,021 environmental health paper-domain pairs, and the 5-run majority vote matched human consensus less often than at least one run did (exact 54% vs. 75%; partial 96% vs. 97%).",
+    "headline": "Voting gave Gemini-3 little benefit",
+    "level": null,
+    "result": "Secondary result: The Gemini-3 majority vote exactly matched NavGuide consensus in 54% of cases, while at least one run matched in 75% (Table 4, p. 6). For NavGuide risk direction, the vote matched consensus in 96% of cases, compared with 97% for at least one run (Table 4, p. 6). Knowing that a run matched does not tell reviewers which output to choose."
+   },
+   "E-F23": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model-selected passages yielded higher exact agreement",
+    "label": "EVD E-F23 - GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus (74.4% exact agreement; Cohen's kappa 0.204; Gwet AC2 0.917; F1 score 0.497).",
+    "headline": "Model-selected passages yielded higher exact agreement",
+    "level": null,
+    "result": "Secondary result: With its own extracted passages, GPT-5-mini exactly matched human NavGuide consensus on 74.4% of ratings across 1,006 pairs (Secondary Analysis: Full-Text Assessment, p. 6). With human-selected passages, its exact agreement with NavGuide consensus was 64.5% (Table 2, p. 4)."
+   },
+   "E-F24": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Directional agreement changed little after retrieval",
+    "label": "EVD E-F24 - GPT-5-mini retrieved passages and zero-shot rated risk of bias for 1,006 environmental health paper-domain pairs against human consensus (92.4% partial agreement; Cohen's kappa 0.083; Gwet AC2 0.918; F1 score 0.961).",
+    "headline": "Directional agreement changed little after retrieval",
+    "level": null,
+    "result": "Secondary result: With its own passages, GPT-5-mini agreed with human NavGuide consensus on risk direction in 92.4% of cases (Secondary Analysis: Full-Text Assessment, p. 6). With human-selected passages, its directional agreement with NavGuide consensus was 91.9% (Table 3, p. 4)."
+   },
+   "E-F25": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Expert reconsideration sometimes favored the model",
+    "label": "EVD E-F25 - GPT-5-mini differed in risk direction from human consensus on 85 of 1,007 environmental health paper-domain pairs, and an unblinded expert more often matched the human rating exactly (47.0% human; 30.6% model; 22.4% between).",
+    "headline": "Expert reconsideration sometimes favored the model",
+    "level": null,
+    "result": "Secondary result: GPT-5-mini and human consensus disagreed on NavGuide risk direction in 85 of 1,007 cases (Table 5, p. 7). After reviewing both justifications, the expert exactly matched the human rating in 47.0% of those cases and the model in 30.6% (Table 5, p. 7). The expert chose a rating between the original labels in 22.4% of those NavGuide disagreements (Table 5, p. 7)."
+   },
+   "E-F26": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Missing details often prompted higher ratings",
+    "label": "EVD E-F26 - GPT-5-mini's ratings on 1,007 environmental health paper-domain pairs showed acceptable agreement with humans in some nonexact cases, and missing information often explained conflicts (27% acceptable agreement; 40% of conflicts on average).",
+    "headline": "Missing details often prompted higher ratings",
+    "level": null,
+    "result": "Secondary result: The qualitative review linked GPT-5-mini’s stricter NavGuide ratings to missing information in an average of 40% of conflicts with human reviewers (Qualitative Assessment of GPT-5-Mini Justifications, p. 7). For selective outcome reporting, the model rated 52 of 54 same-direction cases more strictly because it found no explicit prespecified protocol (Qualitative Assessment of GPT-5-Mini Justifications, p. 7). This breakdown is not yet confirmed by a human."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can flag risk-of-bias judgments for humans to check",
+    "label": "CLM C-C1a - LLMs can flag risk-of-bias judgments for humans to check.",
+    "prose": "The authors suggest using model ratings to flag cases for human adjudication or consistency checks. The study did not test whether that workflow saves time or improves final ratings."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs are not reliable enough to act as independent second reviewers for risk of bias",
+    "label": "CLM C-C1b - LLMs are not reliable enough to act as independent second reviewers for risk of bias.",
+    "prose": "The models did not reproduce exact expert ratings reliably enough to act as independent second reviewers. Exact labels also varied across repeated runs."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Stricter LLM ratings can flag cases where human reviewers may have been too lenient",
+    "label": "CLM C-C2 - Stricter LLM ratings can flag cases where human reviewers may have been too lenient.",
+    "prose": "A stricter model rating can prompt a reviewer to revisit a potentially lenient judgment. The expert sometimes sided with the model, but more often retained the original human rating."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Giving LLMs full research reports instead of selected passages does not substantially improve risk-of-bias judgments",
+    "label": "CLM C-C4 - Giving LLMs full research reports instead of selected passages does not substantially improve risk-of-bias judgments.",
+    "prose": "Full-report retrieval produced higher exact agreement for GPT-5-mini, but little change in directional agreement. The authors did not take the secondary analysis as evidence that models could appraise reports independently."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Majority voting across runs of the same LLM does not improve risk-of-bias ratings",
+    "label": "CLM C-C5 - Majority voting across runs of the same LLM does not improve risk-of-bias ratings.",
+    "prose": "Voting across repeated runs did not consistently improve agreement with human consensus over the first-run results. A match in at least one run does not establish a way to select the right rating."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Narrow study sample",
+    "label": "CVT V-V1 - A single systematic review of observational PFAS studies limits generalization to other topics and study designs.",
+    "quote": "\"We are thus unable to generalize our findings to other topics or study designs.\" (p. 8)",
+    "headline": "Narrow study sample",
+    "prose": "The benchmark used open-access observational PFAS reports from a single review."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Few higher-risk cases",
+    "label": "CVT V-V3 - The benchmark was dominated by low-risk ratings and included no high-risk ratings, limiting what agreement scores show about harder cases.",
+    "quote": "\"Third, for this review, the preponderance of study-domain pairs was labeled as “low” RoB, with few “probably low” or “probably high” assessments and no “high” assessments.\" (p. 8)",
+    "headline": "Few higher-risk cases",
+    "prose": "The class imbalance makes overall agreement a weak guide to performance where bias is more likely."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Possible training overlap",
+    "label": "CVT V-V4 - The study could not rule out GPT-5-mini reproducing ratings from its training data.",
+    "quote": "\"However, for GPT-5-mini, there is no indication as to whether it is repeating from training data.\" (p. 8)",
+    "headline": "Possible training overlap",
+    "prose": "The study could not rule out prior exposure to the data as a source of GPT-5-mini’s agreement with reviewers."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Not a model ranking",
+    "label": "CVT V-V5 - Gemini-3 served as a sensitivity check rather than as a model in a formal head-to-head comparison.",
+    "quote": "\"Fifth, we did not run a full analysis of the Gemini-3 output, and this paper is not designed as a comparison of the two models.\" (p. 8)",
+    "headline": "Not a model ranking",
+    "prose": "Gemini-3 served as a sensitivity check, and the authors did not analyze its justifications in the same depth."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Justifications cannot establish causes",
+    "label": "CVT V-V6 - Model-generated justifications were not validated as evidence of why the model assigned its ratings.",
+    "quote": "\"Therefore, these results should be interpreted as possible explanations for the discrepant assessments rather than definitive causes.\" (p. 8)",
+    "headline": "Justifications cannot establish causes",
+    "prose": "The qualitative reviewers knew who produced the ratings, and the model’s explanations do not establish why it chose a label."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Reconsideration covered only directional disagreements",
+    "label": "CVT V-V7 - Expert re-adjudication covered only directional disagreements, so it could not produce an updated benchmark for all ratings.",
+    "quote": "\"Because we did not re-evaluate the partial matches, we were unable to rerun the analyses with the new gold standard citations.\" (p. 8)",
+    "headline": "Reconsideration covered only directional disagreements",
+    "prose": "The expert did not revisit cases where ratings differed in severity but pointed in the same direction."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "adamLargeLanguageModel2026-src-table1-p3.png",
+    "pdf_page": 3,
+    "bbox": [
+     36.5,
+     61.1,
+     544.9,
+     250.8
+    ],
+    "caption": "Table 1. NavGuide risk of bias domains.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1413,
+     528
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "adamLargeLanguageModel2026-src-table2-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     36.5,
+     541.6,
+     554.5,
+     673.5
+    ],
+    "caption": "Table 2. Overall results for each large language model and humans: exact match.a",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1440,
+     367
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "adamLargeLanguageModel2026-src-table3-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     36.5,
+     680.7,
+     558.8,
+     816.2
+    ],
+    "caption": "Table 3. Overall results for each large language model (LLM) and humans: partial match.a",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1452,
+     378
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "adamLargeLanguageModel2026-src-table4-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     36.5,
+     167.6,
+     531.0,
+     391.3
+    ],
+    "caption": "Table 4. Reproducibility results for each large language model (LLM).a",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1375,
+     622
+    ]
+   },
+   {
+    "cited": "table 5",
+    "file": "adamLargeLanguageModel2026-src-table5-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     36.5,
+     59.6,
+     543.1,
+     270.3
+    ],
+    "caption": "Table 5. Post-AI adjudication agreement.a",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1408,
+     586
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4",
+   "table 5"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "adamLargeLanguageModel2026-src-table1-p3.png",
+    "found": true
+   },
+   {
+    "embed": "adamLargeLanguageModel2026-src-table3-p4.png",
+    "found": true
+   },
+   {
+    "embed": "adamLargeLanguageModel2026-src-table2-p4.png",
+    "found": true
+   },
+   {
+    "embed": "adamLargeLanguageModel2026-src-table4-p6.png",
+    "found": true
+   },
+   {
+    "embed": "adamLargeLanguageModel2026-src-table5-p7.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 124.6,
+  "src_judge_wait": 205.3,
+  "src_local": 15.6,
+  "src_paper": 345.5
+ }
+}

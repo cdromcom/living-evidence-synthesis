@@ -16,11 +16,39 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/que"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "1"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+summary: "How well can LLMs predict which of two LLM-generated reviews people will prefer?"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+que_tier: primary
+que_tier_reason: "how well an LLM predicts which of two LLM-generated reviews people prefer (a scholarly-evaluation task by an AI system, so primary; set by JP, 2026-11-30, replacing the earlier proposal \"secondary, evaluates the judge\")"
+answers_RQ: "P, I, O"
+taskType: "Review generation and recommendation"
 ---
 
 ## Question
@@ -43,7 +71,7 @@ How well can LLMs predict which of two LLM-generated reviews people will prefer?
 
 > [!info] Quotes
 >
-> "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs." (Tyser et al., 2024, p. 1, Abstract)
+> "In addition to evaluating human and LLM preferences among LLM reviews, we fine-tune an LLM to predict human preferences, predicting which reviews humans will prefer in a head-to-head battle between LLMs."<span class="cite" data-cite="Tyser et al., 2024, p. 1, Abstract">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Tyser et al., 2024, p. 1, Abstract, highlighted on the page.
@@ -79,3 +107,39 @@ None recorded. The extraction does not yet say whether an evidence item supports
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | QUE - How well can LLMs predict which of two LLM-generated reviews people will prefer? |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `created` | 2026-11-30 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-32cf-745a-89cf-3d8a5629dc5b |
+| `draftID` | Q-Q3 |
+| `title` | How well can LLMs predict which of two LLM-generated reviews people will prefer? |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/que; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 1 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `summary` | How well can LLMs predict which of two LLM-generated reviews people will prefer? |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `que_tier` | primary |
+| `que_tier_reason` | how well an LLM predicts which of two LLM-generated reviews people prefer (a scholarly-evaluation task by an AI system, so primary; set by JP, 2026-11-30, replacing the earlier proposal "secondary, evaluates the judge") |
+| `answers_RQ` | P, I, O |
+| `taskType` | Review generation and recommendation |
+
+</details>

@@ -22,6 +22,25 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/evd"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/score-and-decision-prediction"
 page: "36"
 check_detail_check: "minor (supported, supported, partly; by another model)"
 check_decision_model_score: 0.91
@@ -29,6 +48,11 @@ check_writing_rules: "pass"
 check_review_status: "pass with notes"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+taskType: "Score and decision prediction"
 ---
 
 ## Source
@@ -39,7 +63,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than humans (mean correctness: 2.81 vs. 3.22; technical novelty: 2.83 vs. 2.64; empirical novelty: 2.86 vs. 2.67).
 
-> "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance." (Tyser et al., 2024, p. 36, Appendix L)
+> "Figure 30: Comparison of score distributions of human reviews and GPT-4 with all documents (P5) for correctness, technical and empirical novelty, and significance."<span class="cite" data-cite="Tyser et al., 2024, p. 36, Appendix L">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 36
 > **Caption:** The quote from Tyser et al., 2024, p. 36, Appendix L, highlighted on the page.
@@ -127,3 +151,41 @@ GPT-4 reviewing conference research reports with all venue documents scored corr
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 reviewing conference research reports with all venue documents scored correctness lower and novelty higher than humans (mean correctness: 2.81 vs. 3.22; technical novelty: 2.83 vs. 2.64; empirical novelty: 2.86 vs. 2.67). |
+| `evd_tier` | secondary |
+| `evd_tier_reason` | Reports sub-dimension score distribution means complementing the overall score distribution comparison in F7. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores/QUE Q-Q5 - How closely do LLM review scores match human review scores]] |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - Model recommendations were lower, but confidence higher/EVD E-F7 · Model recommendations were lower, but confidence higher]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-1883-76e4-bdbd-c469e3fc9664 |
+| `draftID` | E-F8 |
+| `title` | The fully prompted model rated novelty higher |
+| `summary` | The fully prompted model rated novelty higher. Technical novelty and significance averaged 2.83 for the model versus 2.64 for humans, and empirical novelty averaged 2.86 versus 2.67 (Figure 30, p. 36). Correctness went the other way, at 2.81 versus 3.22 (Figure 30, p. 36). |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/evd; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/score-and-decision-prediction |
+| `page` | 36 |
+| `check_detail_check` | minor (supported, supported, partly; by another model) |
+| `check_decision_model_score` | 0.91 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass with notes |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `taskType` | Score and decision prediction |
+
+</details>

@@ -23,6 +23,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/woelfleBenchmarkingHumanAICollaboration2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/low-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/addressed"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/partial"
+  - "rigor/prompt-engineering/addressed"
+  - "rigor/confidence-intervals/addressed"
+  - "rigor/chance-corrected-metrics/addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/addressed"
+  - "top/repository-check/addressed"
+  - "task/reporting-guideline-adherence-and-misreporting"
 page: "7"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.78
@@ -30,6 +57,11 @@ check_writing_rules: "numbers not on the extraction card: 3.5"
 check_review_status: "needs JP review"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L3-M5-H3
+tripod_llm_pct: 76pct
+taskType: "Reporting-guideline adherence and misreporting"
 ---
 
 ## Source
@@ -40,7 +72,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.77 vs. 0.59; deferred: 74% vs. 4%).
 
-> "(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%)" (Woelfle et al., 2024, p. 7, Results)
+> "(3) Combined LLMs (consistent in 9/9) 0.77 (0.72–0.81) 679/776 (88%, 85%–90%) 2248/3024 (74%, 72%–77%)"<span class="cite" data-cite="Woelfle et al., 2024, p. 7, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Woelfle et al., 2024, p. 7, Results, highlighted on the page.
@@ -144,3 +176,41 @@ Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with conse
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - Claude 3 Opus, Claude 2, GPT-4, GPT 3.5 and Mixtral-8x22B agreed more with consensus on PRISMA for 112 pediatric surgery systematic reviews when all 9 ratings matched vs. 5 (Cohen's kappa: 0.77 vs. 0.59; deferred: 74% vs. 4%). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly tests whether combining multiple LLMs via consistency thresholds increases PRISMA appraisal accuracy and at what deferring cost. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How closely do LLM appraisals of research reports match human consensus/QUE Q-Q1 - How closely do LLM appraisals of research reports match human consensus]]; [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines/QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines]]; [[sysrev/dgraph/questions/QUE - Does combining multiple LLMs improve accuracy in evidence appraisal/QUE Q-Q7 - Does combining multiple LLMs improve accuracy in evidence appraisal]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a224db-5f6d-74a5-bb8c-d30d051b0f69 |
+| `draftID` | E-F5 |
+| `title` | Stricter model agreement improved reporting ratings |
+| `summary` | Stricter model agreement improved reporting ratings. Requiring nine matching ratings instead of five raised retained PRISMA reporting agreement with consensus from 75% to 88% (Table 3, p. 7). The share of PRISMA items deferred rose from 4% to 74% (Table 3, p. 7). |
+| `source` | [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024/Woelfle et al. 2024]] |
+| `citekey` | woelfleBenchmarkingHumanAICollaboration2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/woelfleBenchmarkingHumanAICollaboration2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/low-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/partial; rigor/prompt-engineering/addressed; rigor/confidence-intervals/addressed; rigor/chance-corrected-metrics/addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/addressed; top/repository-check/addressed; task/reporting-guideline-adherence-and-misreporting |
+| `page` | 7 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.78 |
+| `check_writing_rules` | numbers not on the extraction card: 3.5 |
+| `check_review_status` | needs JP review |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L3-M5-H3 |
+| `tripod_llm_pct` | 76pct |
+| `taskType` | Reporting-guideline adherence and misreporting |
+
+</details>

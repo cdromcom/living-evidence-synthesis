@@ -1,0 +1,1590 @@
+{
+ "status": "test, not validated",
+ "citekey": "alvarezZeroShotScientificClaim2024",
+ "citekey_resolution": {
+  "citekey": "alvarezZeroShotScientificClaim2024",
+  "how": "generated",
+  "doi": "10.18653/v1/2024.sdp-1.25",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/v1/2024.sdp-1.25",
+   "arxiv_id": null,
+   "first_author": "alvarez",
+   "title": "Zero-shot Scientific Claim Verification Using LLMs and Citation Text",
+   "year": "2024"
+  }
+ },
+ "run_id": "2026-12-05_o2-e4a",
+ "paper_folder": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Alvarez et al. - 2024 - Zero-shot Scientific Claim Verification Using LLMs and Citation Text.pdf",
+  "sha256": "46bd5a664edd69f8e360a310c9b61212267f6b3cd6d85fa005d73a0d8de80229"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 7,
+   "unsupported": 1,
+   "partly": 3
+  }
+ },
+ "cost": {
+  "tokens_in": 32388,
+  "tokens_out": 3247,
+  "usd_batch_price": 0.0486,
+  "judge_usd_batch_price": 0.0655,
+  "tools_usd_batch_price": 0.0023,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:16:52+00:00",
+ "summary": {
+  "flags_for_human_examination": 25,
+  "numbers": {
+   "found_in_paper": 57
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 35,
+    "status": "checked",
+    "matched": 25,
+    "cells": 25
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 3,
+   "ok": 3,
+   "not_on_cited_page": 14
+  },
+  "copied_tables": 1,
+  "summary_words": 112,
+  "writing_rules_pass": true,
+  "embeds": {}
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C2",
+   "C-C3",
+   "C-C5",
+   "E-F1",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F2",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "Q-Q1",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "C-C4",
+   "E-F10",
+   "E-F11",
+   "E-F18",
+   "E-F19",
+   "E-F3",
+   "E-F4",
+   "E-F8",
+   "E-F9",
+   "Q-Q2",
+   "Q-Q4",
+   "V-V3"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 3,
+   "PLMs": 2
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3,', '4,'] has no table, figure or page citation",
+   "context": "**Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p. "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3,', '4,'] has no table, figure or page citation",
+   "context": "**Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['656', '91'] not printed in ['Table 1, p. 270']",
+   "context": "After adding generated contradictions, SCitance had 656 pairs, including 91 test pairs; the extracted counts are not yet confirmed by a human (Table 1, p. 270)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['80.1', '79.1'] not printed in ['Table 2, p. 271']",
+   "context": "With reference abstracts, zero-shot GPT-4 led the three-way SCitance test with 80.1 micro-F1 and 79.1 macro-F1 (Table 2, p. 271)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['75.4', '73.3'] not printed in ['Table 2, p. 271']",
+   "context": "[[E-F2]] **Primary: Citation examples lower citation verification scores.** With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zero-"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['44.2', '34.5'] not printed in ['Table 2, p. 271']",
+   "context": "**Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both m"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['43.7', '36.5'] not printed in ['Table 2, p. 271']",
+   "context": "With examples, GPT-3.5 scored 43.7 micro-F1 and 36.5 macro-F1, lowering micro-F1 but raising macro-F1 compared with its zero-shot prompt (Table 2, p. 271)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.7', '68.6'] not printed in ['Table 3, p. 272']",
+   "context": "[[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared with"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.2', '71.7'] not printed in ['Table 3, p. 272']",
+   "context": "[[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with ci"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['35.0', '39.0', '39.9'] not printed in ['Table 3, p. 272']",
+   "context": "**Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-writt"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['73.8', '73.6'] not printed in ['Table 2, p. 271']",
+   "context": "[[E-F5]] **Secondary: Supervised baseline trails on micro-F1.** On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.5', '71.7', '72.2'] not printed in ['Table 3, p. 272']",
+   "context": "[[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-written "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['88.1'] not printed in ['Table 2, p. 271']",
+   "context": "[[E-F13]] **Secondary: Zero-shot scores rise on the binary task.** With reference abstracts and insufficient-information cases excluded, zero-shot GPT-4 scored 88.1 on bo"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['86.8', '86.7'] not printed in ['Table 2, p. 271']",
+   "context": "[[E-F14]] **Secondary: Few-shot scores also rise without uncertain cases.** On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F1 "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['69.7', '68.4'] not printed in ['Table 2, p. 271']",
+   "context": "[[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without th"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.6', '70.9'] not printed in ['Table 2, p. 271']",
+   "context": "[[E-F16]] **Secondary: Withholding abstracts lowers few-shot scores.** On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without the "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.727', '0.468'] has no table, figure or page citation",
+   "context": "[[E-F17]] **Secondary: Perplexity does not distinguish generated negations.** A two-tailed t-test comparing generated negations with original citation sentences found no "
+  },
+  {
+   "kind": "judge",
+   "what": "E-F6: judged unsupported",
+   "reason": "The bullet claims \"compared with 68.6 F1 without examples\" and that \"Citation examples improve SciFact claim verification,\" whereas the material only reports \"Few-shot (ICL w/ citances) 71.7\" and never mentions 68.6 or a zero-shot SciFact comparator.",
+   "bullet": "- [[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, c"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F7: judged partly",
+   "reason": "The numbers 72.2 F1 and 71.7 F1 match the material, but the bullet refers to \"expert-written examples\" where the material only states \"SciFact claim examples\" and \"SciFact's own training data as in-context learning examples.\"",
+   "bullet": "- [[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F12: judged partly",
+   "reason": "The 72.5 F1 score for MultiVerS matches Table 3 (p. 272), but the bullet adds \"The ranking flagged in the automated check is not yet confirmed by a human\" and \"expert-written examples,\" which are not in the source material and conflict with the node's \"content verified by JP\" status.",
+   "bullet": "- [[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with exp"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F15: judged partly",
+   "reason": "The bullet's scores of 69.7 micro-F1 and 68.4 macro-F1 and the drop without abstracts match Table 2 (p. 271), but \"The drop flagged in the automated check is not yet confirmed by a human\" is not in the material and conflicts with the node's \"content verified by JP\" status.",
+   "bullet": "- [[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 2: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 4: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C2",
+    "C-C3",
+    "C-C5",
+    "E-F1",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F17",
+    "E-F2",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "Q-Q1",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- **Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- **Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p"
+   },
+   {
+    "number": "0613",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- **Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "context": "- **Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271)."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "context": "- **Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271)."
+   },
+   {
+    "number": "0125",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271)."
+   },
+   {
+    "number": "003",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "context": "- **Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "context": "- **Tools.** GPT-2 scored perplexity, a measure of how surprising text is to a language model, for original citation sentences and generated negations (Appendix C, p. 274"
+   },
+   {
+    "number": "1.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2
+    ],
+    "context": "- **Sample.** SciFact contained 1.4K expert-written claims; the authors kept supported and insufficient-information pairs from its training and development splits and col"
+   },
+   {
+    "number": "656",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2
+    ],
+    "context": "- **Sample.** SciFact contained 1.4K expert-written claims; the authors kept supported and insufficient-information pairs from its training and development splits and col"
+   },
+   {
+    "number": "91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2
+    ],
+    "context": "- **Sample.** SciFact contained 1.4K expert-written claims; the authors kept supported and insufficient-information pairs from its training and development splits and col"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     8
+    ],
+    "context": "3. Keep negations within ±10% of the original sentence’s token count (Section 3, p. 271)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "context": "7. Retrieve the top 3 abstracts per claim for the SciFact leaderboard test (Section 4, p. 272)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F1]] **Primary: Zero-shot leads three-way citation verification.** F1 combines precision and recall; micro-F1 pools decisions across labels, while macro-F1 weights "
+   },
+   {
+    "number": "80.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4
+    ],
+    "context": "- [[E-F1]] **Primary: Zero-shot leads three-way citation verification.** F1 combines precision and recall; micro-F1 pools decisions across labels, while macro-F1 weights "
+   },
+   {
+    "number": "79.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F1]] **Primary: Zero-shot leads three-way citation verification.** F1 combines precision and recall; micro-F1 pools decisions across labels, while macro-F1 weights "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F2]] **Primary: Citation examples lower citation verification scores.** With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zer"
+   },
+   {
+    "number": "75.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4
+    ],
+    "context": "- [[E-F2]] **Primary: Citation examples lower citation verification scores.** With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zer"
+   },
+   {
+    "number": "73.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F2]] **Primary: Citation examples lower citation verification scores.** With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zer"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "44.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "34.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "43.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "36.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared wi"
+   },
+   {
+    "number": "71.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared wi"
+   },
+   {
+    "number": "68.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared wi"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with "
+   },
+   {
+    "number": "72.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with "
+   },
+   {
+    "number": "71.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with "
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "context": "- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-wri"
+   },
+   {
+    "number": "35.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4
+    ],
+    "context": "- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-wri"
+   },
+   {
+    "number": "39.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4
+    ],
+    "context": "- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-wri"
+   },
+   {
+    "number": "39.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-wri"
+   },
+   {
+    "number": "73.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F5]] **Secondary: Supervised baseline trails on micro-F1.** On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271). "
+   },
+   {
+    "number": "73.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F5]] **Secondary: Supervised baseline trails on micro-F1.** On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271). "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F5]] **Secondary: Supervised baseline trails on micro-F1.** On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271). "
+   },
+   {
+    "number": "72.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-writte"
+   },
+   {
+    "number": "71.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-writte"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-writte"
+   },
+   {
+    "number": "72.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-writte"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F13]] **Secondary: Zero-shot scores rise on the binary task.** With reference abstracts and insufficient-information cases excluded, zero-shot GPT-4 scored 88.1 on "
+   },
+   {
+    "number": "88.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F13]] **Secondary: Zero-shot scores rise on the binary task.** With reference abstracts and insufficient-information cases excluded, zero-shot GPT-4 scored 88.1 on "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F14]] **Secondary: Few-shot scores also rise without uncertain cases.** On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F"
+   },
+   {
+    "number": "86.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F14]] **Secondary: Few-shot scores also rise without uncertain cases.** On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F"
+   },
+   {
+    "number": "86.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F14]] **Secondary: Few-shot scores also rise without uncertain cases.** On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without "
+   },
+   {
+    "number": "69.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without "
+   },
+   {
+    "number": "68.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "context": "- [[E-F16]] **Secondary: Withholding abstracts lowers few-shot scores.** On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without th"
+   },
+   {
+    "number": "71.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F16]] **Secondary: Withholding abstracts lowers few-shot scores.** On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without th"
+   },
+   {
+    "number": "70.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- [[E-F16]] **Secondary: Withholding abstracts lowers few-shot scores.** On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without th"
+   },
+   {
+    "number": "0.727",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F17]] **Secondary: Perplexity does not distinguish generated negations.** A two-tailed t-test comparing generated negations with original citation sentences found n"
+   },
+   {
+    "number": "0.468",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F17]] **Secondary: Perplexity does not distinguish generated negations.** A two-tailed t-test comparing generated negations with original citation sentences found n"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "minor changes in prompt instruction can lead to signficant changes in performance.",
+    "found": true,
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     "273"
+    ],
+    "cited_printed": "273",
+    "page_ok": true
+   },
+   {
+    "quote": "Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring",
+    "found": true,
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     "273"
+    ],
+    "cited_printed": "273",
+    "page_ok": true
+   },
+   {
+    "quote": "Our study also does not address the important explainability aspect of claim verification.",
+    "found": true,
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     "273"
+    ],
+    "cited_printed": "273",
+    "page_ok": true
+   },
+   {
+    "quote": "the dataset used was not entirely free from manual curation since it is based on SciFact.",
+    "found": true,
+    "pdf_pages": [
+     5
+    ],
+    "printed_pages": [
+     "273"
+    ],
+    "cited_printed": "273",
+    "page_ok": true
+   },
+   {
+    "quote": "The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.",
+    "found": true,
+    "pdf_pages": [
+     2
+    ],
+    "printed_pages": [
+     "270"
+    ],
+    "cited_printed": "270",
+    "page_ok": true
+   },
+   {
+    "quote": "For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well w",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "272"
+    ],
+    "cited_printed": "272",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 112,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 35,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 2,
+    "printed_page": "270",
+    "cells": 25,
+    "matched": 25,
+    "by_result": {
+     "exact": 25
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "3,",
+     "4,"
+    ],
+    "sentence": "**Tools.** GPT-4 (`gpt-4-0613`) classified claim and citation pairs; GPT-4 also checked generated negations during dataset construction (Section 3, p. 271; Section 4, p. "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3,",
+     "4,"
+    ],
+    "sentence": "**Tools.** GPT-3.5 (`gpt-3.5-turbo-0125`) classified pairs; the authors used `text-davinci-003` to generate negations (Section 3, p. 270; Section 4, p. 271)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1.4"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3, p. 270"
+    ],
+    "sentence": "**Sample.** SciFact contained 1.4K expert-written claims; the authors kept supported and insufficient-information pairs from its training and development splits and colla"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "656",
+     "91"
+    ],
+    "missing": [
+     "656",
+     "91"
+    ],
+    "cited": [
+     "Table 1, p. 270"
+    ],
+    "sentence": "After adding generated contradictions, SCitance had 656 pairs, including 91 test pairs; the extracted counts are not yet confirmed by a human (Table 1, p. 270)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "10"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3, p. 271"
+    ],
+    "sentence": "Keep negations within ±10% of the original sentence’s token count (Section 3, p. 271)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4, p. 272"
+    ],
+    "sentence": "Retrieve the top 3 abstracts per claim for the SciFact leaderboard test (Section 4, p. 272)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "80.1",
+     "79.1"
+    ],
+    "missing": [
+     "80.1",
+     "79.1"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "With reference abstracts, zero-shot GPT-4 led the three-way SCitance test with 80.1 micro-F1 and 79.1 macro-F1 (Table 2, p. 271)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "75.4",
+     "73.3"
+    ],
+    "missing": [
+     "75.4",
+     "73.3"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "[[E-F2]] **Primary: Citation examples lower citation verification scores.** With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zero-"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "44.2",
+     "34.5"
+    ],
+    "missing": [
+     "44.2",
+     "34.5"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "**Primary: The smaller model scores lower.** On three-way SCitance verification, zero-shot GPT-3.5 scored 44.2 micro-F1 and 34.5 macro-F1, below zero-shot GPT-4 on both m"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "43.7",
+     "36.5"
+    ],
+    "missing": [
+     "43.7",
+     "36.5"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "With examples, GPT-3.5 scored 43.7 micro-F1 and 36.5 macro-F1, lowering micro-F1 but raising macro-F1 compared with its zero-shot prompt (Table 2, p. 271)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.7",
+     "68.6"
+    ],
+    "missing": [
+     "71.7",
+     "68.6"
+    ],
+    "cited": [
+     "Table 3, p. 272"
+    ],
+    "sentence": "[[E-F6]] **Primary: Citation examples improve SciFact claim verification.** With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared with"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.2",
+     "71.7"
+    ],
+    "missing": [
+     "72.2",
+     "71.7"
+    ],
+    "cited": [
+     "Table 3, p. 272"
+    ],
+    "sentence": "[[E-F7]] **Primary: Expert-written examples score slightly higher.** On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with ci"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "35.0",
+     "39.0",
+     "39.9"
+    ],
+    "missing": [
+     "35.0",
+     "39.0",
+     "39.9"
+    ],
+    "cited": [
+     "Table 3, p. 272"
+    ],
+    "sentence": "**Primary: Both example types improve smaller-model scores.** On SciFact, GPT-3.5 scored 35.0 F1 without examples, 39.0 with citation examples, and 39.9 with expert-writt"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "73.8",
+     "73.6"
+    ],
+    "missing": [
+     "73.8",
+     "73.6"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "[[E-F5]] **Secondary: Supervised baseline trails on micro-F1.** On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.5",
+     "71.7",
+     "72.2"
+    ],
+    "missing": [
+     "72.5",
+     "71.7",
+     "72.2"
+    ],
+    "cited": [
+     "Table 3, p. 272"
+    ],
+    "sentence": "[[E-F12]] **Secondary: Supervised baseline leads on SciFact.** MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-written "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "88.1"
+    ],
+    "missing": [
+     "88.1"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "[[E-F13]] **Secondary: Zero-shot scores rise on the binary task.** With reference abstracts and insufficient-information cases excluded, zero-shot GPT-4 scored 88.1 on bo"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "86.8",
+     "86.7"
+    ],
+    "missing": [
+     "86.8",
+     "86.7"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "[[E-F14]] **Secondary: Few-shot scores also rise without uncertain cases.** On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F1 "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "69.7",
+     "68.4"
+    ],
+    "missing": [
+     "69.7",
+     "68.4"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "[[E-F15]] **Secondary: Withholding abstracts lowers zero-shot scores.** On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without th"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.6",
+     "70.9"
+    ],
+    "missing": [
+     "71.6",
+     "70.9"
+    ],
+    "cited": [
+     "Table 2, p. 271"
+    ],
+    "sentence": "[[E-F16]] **Secondary: Withholding abstracts lowers few-shot scores.** On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without the "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.727",
+     "0.468"
+    ],
+    "sentence": "[[E-F17]] **Secondary: Perplexity does not distinguish generated negations.** A two-tailed t-test comparing generated negations with original citation sentences found no "
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports zero-shot GPT-4 leading the three-way SCitance test with 80.1 micro-F1 and 79.1 macro-F1 from Table 2 (p. 271), matching the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports few-shot GPT-4 with SCitance examples scoring 75.4 micro-F1 and 73.3 macro-F1, below zero-shot GPT-4 on the same three-way test in Table 2 (p. 271)."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "unsupported",
+     "reason": "The bullet claims \"compared with 68.6 F1 without examples\" and that \"Citation examples improve SciFact claim verification,\" whereas the material only reports \"Few-shot (ICL w/ citances) 71.7\" and never mentions 68.6 or a zero-shot SciFact comparator."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "partly",
+     "reason": "The numbers 72.2 F1 and 71.7 F1 match the material, but the bullet refers to \"expert-written examples\" where the material only states \"SciFact claim examples\" and \"SciFact's own training data as in-context learning examples.\""
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports MultiVerS scoring 73.8 micro-F1 and 73.6 macro-F1 in Table 2 (p. 271), trailing both GPT-4 prompts on micro-F1 and edging out few-shot GPT-4 on macro-F1."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "partly",
+     "reason": "The 72.5 F1 score for MultiVerS matches Table 3 (p. 272), but the bullet adds \"The ranking flagged in the automated check is not yet confirmed by a human\" and \"expert-written examples,\" which are not in the source material and conflict with the node's \"content verified by JP\" status."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports zero-shot GPT-4 scoring 88.1 on both micro-F1 and macro-F1 on binary SCitance with reference abstracts in Table 2 (p. 271), above its three-way scores."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports few-shot GPT-4 scoring 86.8 micro-F1 and 86.7 macro-F1 on binary SCitance with reference abstracts in Table 2 (p. 271), above its three-way scores."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "partly",
+     "reason": "The bullet's scores of 69.7 micro-F1 and 68.4 macro-F1 and the drop without abstracts match Table 2 (p. 271), but \"The drop flagged in the automated check is not yet confirmed by a human\" is not in the material and conflicts with the node's \"content verified by JP\" status."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports few-shot GPT-4 scoring 71.6 micro-F1 and 70.9 macro-F1 without abstracts on binary SCitance in Table 2 (p. 271), lower than its scores with abstracts."
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "verdict": "supported",
+     "reason": "The bullet accurately reports the two-tailed t-test finding no statistically significant perplexity difference between generated negations and original citation sentences (t = 0.727, p = 0.468, Appendix C, p. 274)."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs check scientific claims against published evidence",
+    "label": "QUE Q-Q1 - How accurately can LLMs check scientific claims against published evidence",
+    "prose": "How accurately can large language models (LLMs) check scientific claims against published evidence?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs judge whether text in a research report supports or contradicts a claim",
+    "label": "QUE Q-Q3 - How accurately can LLMs judge whether text in a research report supports or contradicts a claim",
+    "prose": "How accurately can LLMs tell whether a research abstract supports a claim, contradicts it, or gives too little information to decide?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Zero-shot leads three-way citation verification",
+    "label": "EVD E-F1 - GPT-4 zero-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and outperformed all tested models (F1 score = 80.1).",
+    "headline": "Primary: Zero-shot leads three-way citation verification",
+    "level": null,
+    "result": "F1 combines precision and recall; micro-F1 pools decisions across labels, while macro-F1 weights labels equally. With reference abstracts, zero-shot GPT-4 led the three-way SCitance test with 80.1 micro-F1 and 79.1 macro-F1 (Table 2, p. 271)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Citation examples lower citation verification scores",
+    "label": "EVD E-F2 - GPT-4 few-shot checked 91 biomedical citation sentences against their paired SCitance abstracts for support, contradiction, or insufficient evidence and scored below zero-shot GPT-4 (F1 score = 75.4).",
+    "headline": "Primary: Citation examples lower citation verification scores",
+    "level": null,
+    "result": "With SCitance examples, few-shot GPT-4 scored 75.4 micro-F1 and 73.3 macro-F1, below its zero-shot scores on the same three-way test (Table 2, p. 271)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Citation examples improve SciFact claim verification",
+    "label": "EVD E-F6 - GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts using SCitance citation examples and scored just below supervised MultiVerS (F1 score = 71.7).",
+    "headline": "Primary: Citation examples improve SciFact claim verification",
+    "level": null,
+    "result": "With retrieved abstracts, GPT-4 scored 71.7 F1 using SCitance citation examples, compared with 68.6 F1 without examples on SciFact (Table 3, p. 272)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Expert-written examples score slightly higher",
+    "label": "EVD E-F7 - GPT-4 few-shot checked SciFact biomedical claims against the top 3 retrieved abstracts and scored slightly higher with SciFact claim examples than with SCitance citation examples (F1 score = 72.2).",
+    "headline": "Primary: Expert-written examples score slightly higher",
+    "level": null,
+    "result": "On SciFact, few-shot GPT-4 scored 72.2 F1 with expert-written examples, compared with 71.7 F1 with citation examples (Table 3, p. 272)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Supervised baseline trails on micro-F1",
+    "label": "EVD E-F5 - MultiVerS, trained on claims rather than citation sentences, served as the supervised baseline for checking 91 biomedical citation sentences against SCitance abstracts, including pairs with insufficient evidence (F1 score = 73.8).",
+    "headline": "Secondary: Supervised baseline trails on micro-F1",
+    "level": null,
+    "result": "On three-way SCitance verification, MultiVerS scored 73.8 micro-F1 and 73.6 macro-F1 (Table 2, p. 271). It trailed both GPT-4 prompts on micro-F1 but edged out the few-shot prompt on macro-F1 (Table 2, p. 271)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Supervised baseline leads on SciFact",
+    "label": "EVD E-F12 - MultiVerS, fine-tuned on manually curated claims, scored highest among the models tested on biomedical claim verification against the SciFact leaderboard labels (F1 score = 72.5).",
+    "headline": "Secondary: Supervised baseline leads on SciFact",
+    "level": null,
+    "result": "MultiVerS scored 72.5 F1, compared with 71.7 for GPT-4 with citation examples and 72.2 with expert-written examples (Table 3, p. 272). The ranking flagged in the automated check is not yet confirmed by a human."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Zero-shot scores rise on the binary task",
+    "label": "EVD E-F13 - GPT-4 zero-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 88.1).",
+    "headline": "Secondary: Zero-shot scores rise on the binary task",
+    "level": null,
+    "result": "With reference abstracts and insufficient-information cases excluded, zero-shot GPT-4 scored 88.1 on both F1 measures, above its three-way scores (Table 2, p. 271)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Few-shot scores also rise without uncertain cases",
+    "label": "EVD E-F14 - GPT-4 few-shot checked whether abstracts supported or contradicted biomedical citation sentences in SCitance and scored against the reference labels with insufficient-evidence cases excluded (F1 score = 86.8).",
+    "headline": "Secondary: Few-shot scores also rise without uncertain cases",
+    "level": null,
+    "result": "On binary SCitance verification with reference abstracts, few-shot GPT-4 scored 86.8 micro-F1 and 86.7 macro-F1, above its three-way scores (Table 2, p. 271)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Withholding abstracts lowers zero-shot scores",
+    "label": "EVD E-F15 - GPT-4 zero-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 69.7).",
+    "headline": "Secondary: Withholding abstracts lowers zero-shot scores",
+    "level": null,
+    "result": "On binary SCitance verification, zero-shot GPT-4 scored 69.7 micro-F1 and 68.4 macro-F1 without the abstracts, below its scores with them (Table 2, p. 271). The drop flagged in the automated check is not yet confirmed by a human."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Withholding abstracts lowers few-shot scores",
+    "label": "EVD E-F16 - GPT-4 few-shot classified biomedical SCitance citation sentences as supported or contradicted against the reference labels and scored lower without the cited abstracts (F1 score = 71.6).",
+    "headline": "Secondary: Withholding abstracts lowers few-shot scores",
+    "level": null,
+    "result": "On binary SCitance verification, few-shot GPT-4 scored 71.6 micro-F1 and 70.9 macro-F1 without the test abstracts, below its scores with them (Table 2, p. 271)."
+   },
+   "E-F17": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Perplexity does not distinguish generated negations",
+    "label": "EVD E-F17 - GPT-2 scored original biomedical SCitance citation sentences and GPT-3.5-generated negations, and a two-tailed t-test found no significant difference in their perplexity distributions (t = 0.727; p = 0.468).",
+    "headline": "Secondary: Perplexity does not distinguish generated negations",
+    "level": null,
+    "result": "A two-tailed t-test comparing generated negations with original citation sentences found no statistically significant difference in perplexity: t = 0.727 and p = 0.468 (Appendix C, p. 274). This test does not rule out other wording cues."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs prompted with citation examples can nearly match fine-tuned models at verifying scientific claims",
+    "label": "CLM C-C1 - LLMs prompted with citation examples can nearly match fine-tuned models at verifying scientific claims.",
+    "prose": "On SciFact, prompting with citation examples brought the stronger model close to the supervised baseline and to prompting with expert-written examples."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Citation sentences with generated counterexamples can reduce the need for hand-labeled verification data",
+    "label": "CLM C-C2 - Citation sentences with generated counterexamples can reduce the need for hand-labeled verification data.",
+    "prose": "Citation sentences and generated counterexamples may reduce the need to write verification examples by hand. The study did not show that the dataset could be built without expert labels."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can check citation sentences against evidence without rewriting them as single claims",
+    "label": "CLM C-C3 - LLMs can check citation sentences against evidence without rewriting them as single claims.",
+    "prose": "The stronger model could check citation sentences directly against their abstracts without first rewriting them as separate claims."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Generated negations do not appear to give LLMs strong shortcuts for verifying citation sentences",
+    "label": "CLM C-C5 - Generated negations do not appear to give LLMs strong shortcuts for verifying citation sentences.",
+    "prose": "The authors interpret the lower scores without abstracts as evidence against strong shortcuts from generated negations. The tests show that abstracts helped, but do not rule out shortcuts."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prompt wording matters",
+    "label": "CVT V-V1 - Small changes to prompt wording could substantially change verification performance.",
+    "quote": "\"minor changes in prompt instruction can lead to signficant changes in performance.\" (p. 273)",
+    "headline": "Prompt wording matters",
+    "prose": "The reported scores may change under different instructions."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Complex sentences remain difficult",
+    "label": "CVT V-V2 - Even the best prompts did not prevent errors on some naturally occurring citation sentences with complex structure.",
+    "quote": "\"Even with our best-performing prompts, the model would still fail in some cases to contend with the complex structure of naturally occurring citances.\" (p. 273)",
+    "headline": "Complex sentences remain difficult",
+    "prose": "Even the best tested prompts did not handle every citation sentence."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Explanations went unevaluated",
+    "label": "CVT V-V4 - The study did not assess whether models could explain their claim verification decisions.",
+    "quote": "\"Our study also does not address the important explainability aspect of claim verification.\" (p. 273)",
+    "headline": "Explanations went unevaluated",
+    "prose": "The prompts requested rationales, but the reported scores do not show whether those rationales were sound."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - One biomedical data source",
+    "label": "CVT V-V5 - The study tested verification only on biomedical material from SciFact and its derived citation dataset.",
+    "quote": "\"the dataset used was not entirely free from manual curation since it is based on SciFact.\" (p. 273)",
+    "headline": "One biomedical data source",
+    "prose": "SCitance reused manually checked relationships from SciFact, so the results do not establish transfer to other fields or fully automatic dataset construction."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The negation generator was retired",
+    "label": "CVT V-V6 - The retirement of text-davinci-003 makes the SCitance negation generation step harder to reproduce.",
+    "quote": "\"The model we used to generate negations in SCitance, text-davinci-003, has since been deprecated.\" (p. 270)",
+    "headline": "The negation generator was retired",
+    "prose": "This makes it harder to reproduce dataset construction with the original model."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The supervised baseline saw different inputs at training",
+    "label": "CVT V-V7 - MultiVerS was trained on single claims paired with abstracts but tested on citation sentences in SCitance.",
+    "quote": "\"For MultiVerS, this task variant represents a domain shift, and the model, having been trained on claim-abstract pairs, performs less well when given citances.\" (p. 272)",
+    "headline": "The supervised baseline saw different inputs at training",
+    "prose": "MultiVerS learned from claim and abstract pairs but received citation sentences on SCitance."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 4",
+    "error": "no table box found next to the caption"
+   }
+  ],
+  "grounding_placed": [],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": []
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 205.3,
+  "src_local": 2.2,
+  "src_paper": 207.5
+ }
+}

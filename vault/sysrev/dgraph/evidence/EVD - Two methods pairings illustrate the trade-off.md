@@ -23,6 +23,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/woelfleBenchmarkingHumanAICollaboration2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/low-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/addressed"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/partial"
+  - "rigor/prompt-engineering/addressed"
+  - "rigor/confidence-intervals/addressed"
+  - "rigor/chance-corrected-metrics/addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/addressed"
+  - "top/repository-check/addressed"
+  - "task/risk-of-bias-and-critical-appraisal"
 page: "7"
 check_detail_check: "pass (supported, supported, supported; by another model)"
 check_decision_model_score: 0.70
@@ -30,6 +57,11 @@ check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L3-M5-H3
+tripod_llm_pct: 76pct
+taskType: "Risk-of-bias and critical appraisal"
 ---
 
 ## Source
@@ -40,7 +72,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater alone on items where they agreed (Cohen's kappa: 0.92; accuracy: 95%; deferred to a second rater: 30%).
 
-> "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a" (Woelfle et al., 2024, p. 7, Results)
+> "(4) Human Rater 1 & Claude-3-Opus 0.92 (0.89–0.94)a 798/837 (95%, 94%–97%)a 362/1199 (30%, 28%–33%)a"<span class="cite" data-cite="Woelfle et al., 2024, p. 7, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Woelfle et al., 2024, p. 7, Results, highlighted on the page.
@@ -145,3 +177,41 @@ Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic revie
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - Claude 3 Opus and human rater 1 appraised 112 pediatric surgery systematic reviews with AMSTAR, beating the rater alone on items where they agreed (Cohen's kappa: 0.92; accuracy: 95%; deferred to a second rater: 30%). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates accuracy and workload-sparing potential of human–AI collaboration on AMSTAR. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus/QUE Q-Q2 - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus]]; [[sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor/QUE Q-Q4 - How accurately can LLMs evaluate research reports' methodological rigor]]; [[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters/QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a224db-5f70-7ce0-97a5-5a6a411505a6 |
+| `draftID` | E-F9 |
+| `title` | Two methods pairings illustrate the trade-off |
+| `summary` | Two methods pairings illustrate the trade-off. With the first rater, Claude-3-Opus matched AMSTAR methods consensus on 95% of retained ratings and GPT-3.5 on 96% (Table 3, p. 7). Claude-3-Opus deferred 30% of AMSTAR items, compared with 52% for GPT-3.5 (Table 3, p. 7). The results prose gives 95% as the upper figure for retained AMSTAR agreement (Section 3.1.4, p. 8). |
+| `source` | [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024/Woelfle et al. 2024]] |
+| `citekey` | woelfleBenchmarkingHumanAICollaboration2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/woelfleBenchmarkingHumanAICollaboration2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/low-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/partial; rigor/prompt-engineering/addressed; rigor/confidence-intervals/addressed; rigor/chance-corrected-metrics/addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/addressed; top/repository-check/addressed; task/risk-of-bias-and-critical-appraisal |
+| `page` | 7 |
+| `check_detail_check` | pass (supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.7 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L3-M5-H3 |
+| `tripod_llm_pct` | 76pct |
+| `taskType` | Risk-of-bias and critical appraisal |
+
+</details>

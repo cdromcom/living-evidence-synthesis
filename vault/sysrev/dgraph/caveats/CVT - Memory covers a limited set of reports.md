@@ -22,12 +22,34 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/cvt"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
 page: "18"
 check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
 ---
 
 ## Source
@@ -42,7 +64,7 @@ GAR starts with a limited set of papers in memory, which may restrict the range 
 
 > [!info] Quotes
 >
-> "Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents." (Bougie and Watanabe, 2024, p. 18, Discussion)
+> "Currently, it is initialized with a limited set of papers, which may restrict the diversity and depth of contextual references available to reviewer agents."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 18, Discussion">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 18
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 18, Discussion, highlighted on the page.
@@ -73,3 +95,36 @@ GAR starts with a limited set of papers in memory, which may restrict the range 
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | CVT - GAR starts with a limited set of papers in memory, which may restrict the range and depth of references its reviewers can draw on. |
+| `appliesTo` | [[sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction/EVD E-F4 · A fixed cutoff improved acceptance prediction]]; [[sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric/EVD E-F5 · The NeurIPS result depended on the metric]]; [[sysrev/dgraph/evidence/EVD - Cutoff GAR led on both ICLR metrics/EVD E-F6 · Cutoff GAR led on both ICLR metrics]]; [[sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores/EVD E-F7 · The cutoff raised ICLR acceptance scores]]; [[sysrev/dgraph/evidence/EVD - Removing memory reduced acceptance prediction performance/EVD E-F9 · Removing memory reduced acceptance prediction performance]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22515-6dac-7865-b23e-4a584565e307 |
+| `draftID` | V-V4 |
+| `title` | Memory covers a limited set of reports |
+| `summary` | Memory covers a limited set of reports. Retrieval quality may depend on whether that set contains relevant examples. |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/cvt; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed |
+| `page` | 18 |
+| `check_detail_check` | pass (supported; by another model) |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+
+</details>

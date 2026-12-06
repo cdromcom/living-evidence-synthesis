@@ -21,6 +21,25 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "11"
 check_detail_check: "pass (supported, supported, supported, supported; by another model)"
 check_decision_model_score: 0.63
@@ -28,6 +47,11 @@ check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
+taskType: "Review generation and recommendation"
 ---
 
 ## Source
@@ -38,7 +62,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score: 0.684 vs. 0.523 for humans).
 
-> "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523." (Bougie and Watanabe, 2024, p. 11, Results)
+> "GAR leads with a score of 0.684, outperforming the human reviewer at 0.523."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 11, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 11
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 11, Results, highlighted on the page.
@@ -125,3 +149,41 @@ GAR reviewing 200 OpenReview research reports ranked first ahead of human review
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GAR reviewing 200 OpenReview research reports ranked first ahead of human reviewers and four AI systems in pairwise judgments by GPT-4o, called GPT-4 in Table 1 (Bradley-Terry score: 0.684 vs. 0.523 for humans). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly compares overall peer review quality of GAR against human reviewers and LLM baselines using GPT-4o pairwise preference evaluations. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality/QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22514-f044-7aaf-998e-7dbe32cb683f |
+| `draftID` | E-F1 |
+| `title` | The model judge ranked GAR first |
+| `summary` | The model judge ranked GAR first. On review preference, GAR scored 0.684 versus 0.523 for human reviews on the Bradley–Terry scale, which ranks reviewers from pairwise choices (Table 1, p. 10). The text names GPT-4o as judge, while the table names GPT-4 (Section 5.1, p. 10; Table 1, p. 10). |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 11 |
+| `check_detail_check` | pass (supported, supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.63 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+| `taskType` | Review generation and recommendation |
+
+</details>

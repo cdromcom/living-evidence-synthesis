@@ -17,11 +17,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/clm"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
 page: "17"
 check_writing_rules: "pass"
 check_review_status: "rewritten, approved by JP"
 drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
 ---
 
 ## Claim
@@ -38,7 +60,7 @@ LLM agents can predict conference acceptance decisions.
 
 > [!info] Quotes
 >
-> "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes." (Bougie and Watanabe, 2024, p. 17, Discussion)
+> "We then demonstrate the potential of generative reviewers to achieve human-level feedback and accurately predict acceptance outcomes."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 17, Discussion">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 17
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 17, Discussion, highlighted on the page.
@@ -83,3 +105,35 @@ LLM agents can predict conference acceptance decisions.
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `TruthValue` | 0.5 |
+| `aliases` | CLM - LLM agents can predict conference acceptance decisions. |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22595-c0f5-7242-903f-98913fef8e70 |
+| `draftID` | C-C1b |
+| `title` | LLM agents can predict conference acceptance decisions. |
+| `summary` | LLM agents can predict conference acceptance decisions. |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/clm; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed |
+| `page` | 17 |
+| `check_writing_rules` | pass |
+| `check_review_status` | rewritten, approved by JP |
+| `drafted_by` | sol (rewritten by Claude Sonnet 5.5 at JP's request) |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+
+</details>

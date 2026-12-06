@@ -1,0 +1,2893 @@
+{
+ "status": "test, not validated",
+ "citekey": "brianLargeLanguageModels2026",
+ "citekey_resolution": {
+  "citekey": "brianLargeLanguageModels2026",
+  "how": "generated",
+  "doi": "10.64898/2026.10.25.26366455",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.64898/2026.10.25.26366455",
+   "arxiv_id": null,
+   "first_author": "brian",
+   "title": "Large language models detect methodological errors that human peer review misses in clinical trials",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_o1a-e3",
+ "paper_folder": "Brian-et-al-2026-Large-language-models-detect-me",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E3-error-detection/Brian et al. - 2026 - Large language models detect methodological errors that human peer review misses in clinical trials.pdf",
+  "sha256": "be1564749830a9e1b4329ec965044efaf1224fd82a40cd0e2c47c73d2f1b5b23"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 8,
+   "unsupported": 1,
+   "partly": 2
+  }
+ },
+ "cost": {
+  "tokens_in": 53236,
+  "tokens_out": 3278,
+  "usd_batch_price": 0.0696,
+  "judge_usd_batch_price": 0.0693,
+  "tools_usd_batch_price": 0.0024,
+  "seconds_submit_to_answer": 166.2
+ },
+ "date_utc": "2026-12-06T20:48:40+00:00",
+ "summary": {
+  "flags_for_human_examination": 41,
+  "numbers": {
+   "found_in_paper": 128,
+   "found_in_extraction_only": 1
+  },
+  "quotes": {
+   "located": 6,
+   "not_located": 1
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [],
+  "style_flags": 1,
+  "cited_numbers": {
+   "uncited": 35,
+   "ok": 3
+  },
+  "copied_tables": 0,
+  "summary_words": 110,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C4",
+   "E-F10",
+   "E-F11",
+   "E-F13",
+   "E-F14",
+   "E-F16",
+   "E-F19",
+   "E-F20",
+   "E-F4",
+   "E-F5",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "C-C3",
+   "E-F1",
+   "E-F12",
+   "E-F15",
+   "E-F17",
+   "E-F18",
+   "E-F2",
+   "E-F21",
+   "E-F3",
+   "E-F6",
+   "E-F7"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 8,
+   "Instruments & Guidelines": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "number",
+   "what": "0.03 found only in the extraction (supplement or derived), not in the PDF text",
+   "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.5', '5,', '5.5', '5'] has no table, figure or page citation",
+   "context": "**Tools.** Haiku 4.5, Sonnet 5, and Opus 5.5 wrote benchmark reviews (Results, pp. 4–5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5', '5', '5'] has no table, figure or page citation",
+   "context": "**Tools.** Fable 5 and Opus 5 both wrote reviews and served as the main blinded judges (Results, pp. 4–5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5'] has no table, figure or page citation",
+   "context": "**Tools.** Kimi K3 and GPT-6.1 Sol both wrote reviews and rescored a subset as alternative judges (Results, pp. 4–5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '58', '3', '55'] has no table, figure or page citation",
+   "context": "**Sample.** The benchmark used 3 original reports and 58 recent reports, starting with 3 recent trials and adding 55 more (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '2026'] has no table, figure or page citation",
+   "context": "**Sample.** The expansion included all eligible open-access phase 3 trials published from July to October 2026; the main text does not give an exclusion count (Results, p"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '491', '2.40', '9', '27'] has no table, figure or page citation",
+   "context": "On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, or 27% (Abstract, p. 1; Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.73', '4.5', '8.65', '5.5'] has no table, figure or page citation",
+   "context": "Model means ranged from 4.73 for Haiku 4.5 to 8.65 for Opus 5.5 on the same reports (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1.40', '4.5', '4.17', '5', '5', '0.89'] has no table, figure or page citation",
+   "context": "Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared with 0.89 for humans (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['180', '3.29', '14'] has no table, figure or page citation",
+   "context": "All 180 model reviews scored above the historical human mean of 3.29 out of 14 points (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['58', '5.19', '4.5', '8.50', '9'] has no table, figure or page citation",
+   "context": "Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for GPT-6.1 Sol out of 9 (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.40'] has no table, figure or page citation",
+   "context": "The historical human mean was 2.40 on different reports with the same error types (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '5,', '5,', '5.5', '8.69', '8.92', '9'] has no table, figure or page citation",
+   "context": "On just 3 recent reports, Opus 5, Fable 5, and Opus 5.5 scored from 8.69 to 8.92 out of 9 (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['90.2', '45.8', '4.5', '58'] has no table, figure or page citation",
+   "context": "Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and 45.8% for Haiku 4.5 across all 58 recent reports (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5.5', '92.9', '3'] has no table, figure or page citation",
+   "context": "Opus 5.5 reached 92.9% on the smaller set of 3 reports (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['55.2', '81.0'] has no table, figure or page citation",
+   "context": "Open-weight models ranged from 55.2% for gpt-oss-120b to 81.0% for Kimi K3 (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5,', '5.5', '5', '4'] has no table, figure or page citation",
+   "context": "GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking errors in every recent review they did (Results, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2', '90'] has no table, figure or page citation",
+   "context": "Other models scored 2% to 90% on discrepancies between text and tables (Results, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['7'] has no table, figure or page citation",
+   "context": "Historical human reviewers detected that error in 7% of reviews of the original reports (Results, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['29', '91'] has no table, figure or page citation",
+   "context": "Leading models caught the missing sample-size calculation in all or nearly all reviews, compared with scores of 29% to 91% for the other models (Results, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['24', '100', '3', '18'] has no table, figure or page citation",
+   "context": "Across models, scores for missing reasons for non-enrolment ranged from 24% to 100%, versus 3% to 18% for the unreported Hawthorne effect, a change in behavior from being"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['82.4', '704'] has no table, figure or page citation",
+   "context": "Specificity, the share of benchmark error types left unflagged on controls, was 82.4% overall across 704 reviews (Results, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['58', '74.8', '86.2', '5'] has no table, figure or page citation",
+   "context": "Across all 58 reports, specificity was 74.8% for GPT-6.1 Sol versus 86.2% for Sonnet 5 (Results, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.76', '15', '0.55', '12'] has no table, figure or page citation",
+   "context": "The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, versus −0.55 among the 12 tested on every recent trial (Results, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['576', '3'] has no table, figure or page citation",
+   "context": "Models flagged unsupported conclusions in 576 control reviews, whereas text–table discrepancies drew flags in 3 or fewer (Results, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['94.4', '95.3', '97.9'] has no table, figure or page citation",
+   "context": "On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3% to 97.9% for the recent trials (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.93', '0.94', '0.97'] has no table, figure or page citation",
+   "context": "Cohen’s kappa, which adjusts agreement for chance, was 0.93 for the original reports versus 0.94 to 0.97 for recent trials (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['405', '0.992', '0.996'] has no table, figure or page citation",
+   "context": "Alternative judges rescored 405 reviews, and their rankings closely matched the original judges’ rankings, with Spearman correlations of 0.992 to 0.996 (Results, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5'] has no table, figure or page citation",
+   "context": "None of the 5 models probed could name the original test reports, locate inserted errors, or recall an answer key (Results, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5', '5', '7', '14', '11', '5.5'] has no table, figure or page citation",
+   "context": "Without seeing a report, Fable 5 and Opus 5 listed 7 of the 14 error types, compared with 11 for Opus 5.5 (Results, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '2', '3'] has no table, figure or page citation",
+   "context": "No model recalled result values in probes on the 3 recent reports, although some models recognized 2 or 3 previously registered or described trials (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['12', '15'] has no table, figure or page citation",
+   "context": "For 12 of 15 models, scores on recent reports were within about one error per review of scores on the originals (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1.1', '1.4'] has no table, figure or page citation",
+   "context": "The other models found 1.1 to 1.4 fewer errors on recent reports, mostly minor ones (Results, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['12', '1.4', '16.3', '5', '8.5'] has no table, figure or page citation",
+   "context": "Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours in published human self-reports (Results, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '11.2', '14', '0.03'] has no table, figure or page citation",
+   "context": "On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review at list prices (Results, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5.5', '13.0', '14', '2.24'] has no table, figure or page citation",
+   "context": "Opus 5.5 scored 13.0 out of 14 at an estimated $2.24 per review on the same subset (Results, p. 12)."
+  },
+  {
+   "kind": "table",
+   "what": "the page has 0 copied table(s); one or two are required"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "we did not independently validate the modified manuscripts or model scores with human assessors."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F14: judged unsupported",
+   "reason": "The bullet claims \"Historical human reviewers detected that error in 7% of reviews of the original reports\", but 7% is not in the node, numbers list, or spans, which only list human detection rates of \"22%, 41% and 41%\" for single-passage errors.",
+   "bullet": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cros"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F16: judged partly",
+   "reason": "The specificity figures match the material, but the bullet adds \"The historical study had no controls, so it could not provide a human specificity estimate\", which is not stated in the node, numbers list, or spans.",
+   "bullet": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, wa"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F20: judged partly",
+   "reason": "The bullet states \"Opus 5.5 scored 13.0 out of 14\", whereas the material only reports a combined range of \"12.6 to 13.0\" for \"Opus 5, Fable 5 and Opus 5.5\" without assigning 13.0 specifically to Opus 5.5.",
+   "bullet": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 pe"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C4",
+    "E-F10",
+    "E-F11",
+    "E-F13",
+    "E-F14",
+    "E-F16",
+    "E-F19",
+    "E-F20",
+    "E-F4",
+    "E-F5",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7
+    ],
+    "context": "- **Tools.** Haiku 4.5, Sonnet 5, and Opus 5.5 wrote benchmark reviews (Results, pp. 4–5)."
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- **Tools.** Haiku 4.5, Sonnet 5, and Opus 5.5 wrote benchmark reviews (Results, pp. 4–5)."
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- **Tools.** Haiku 4.5, Sonnet 5, and Opus 5.5 wrote benchmark reviews (Results, pp. 4–5)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- **Tools.** Fable 5 and Opus 5 both wrote reviews and served as the main blinded judges (Results, pp. 4–5)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- **Tools.** Fable 5 and Opus 5 both wrote reviews and served as the main blinded judges (Results, pp. 4–5)."
+   },
+   {
+    "number": "6.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     12,
+     16
+    ],
+    "context": "- **Tools.** Kimi K3 and GPT-6.1 Sol both wrote reviews and rescored a subset as alternative judges (Results, pp. 4–5)."
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     12
+    ],
+    "context": "- **Tools.** GPT-5.4 and GPT-5.5 wrote reviews and were compared on total errors detected (Results, p. 4)."
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- **Tools.** GPT-5.4 and GPT-5.5 wrote reviews and were compared on total errors detected (Results, p. 4)."
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     12
+    ],
+    "context": "- **Tools.** GPT-5.4 mini wrote reviews and was included in the review-length comparison (Results, p. 12)."
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- **Tools.** GPT-6 Luna and DeepSeek V4 Pro wrote reviews and were included in the cost comparison (Results, p. 12)."
+   },
+   {
+    "number": "3.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     9,
+     12
+    ],
+    "context": "- **Tools.** Gemini 3.8 Flash wrote reviews and was included in the timing comparison (Results, p. 12)."
+   },
+   {
+    "number": "27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7,
+     11,
+     19
+    ],
+    "context": "- **Tools.** Qwen3.8-27B and gpt-oss-120b wrote reviews and were included in the comparison across older and recent reports (Results, p. 7)."
+   },
+   {
+    "number": "120",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     12
+    ],
+    "context": "- **Tools.** Qwen3.8-27B and gpt-oss-120b wrote reviews and were included in the comparison across older and recent reports (Results, p. 7)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- **Sample.** The benchmark used 3 original reports and 58 recent reports, starting with 3 recent trials and adding 55 more (Results, p. 4)."
+   },
+   {
+    "number": "58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     18
+    ],
+    "context": "- **Sample.** The benchmark used 3 original reports and 58 recent reports, starting with 3 recent trials and adding 55 more (Results, p. 4)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- **Sample.** The benchmark used 3 original reports and 58 recent reports, starting with 3 recent trials and adding 55 more (Results, p. 4)."
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     14,
+     16
+    ],
+    "context": "- **Sample.** The benchmark used 3 original reports and 58 recent reports, starting with 3 recent trials and adding 55 more (Results, p. 4)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- **Sample.** The expansion included all eligible open-access phase 3 trials published from July to October 2026; the main text does not give an exclusion count (Results,"
+   },
+   {
+    "number": "2026",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "context": "- **Sample.** The expansion included all eligible open-access phase 3 trials published from July to October 2026; the main text does not give an exclusion count (Results,"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     18
+    ],
+    "context": "3. Insert the same 14 error types into separate copies of the recent reports using scripted edits (Figure 1, p. 6)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "context": "5. Run 4 reviews per model per report on the original and initial recent sets (Figure 1, p. 6)."
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "context": "6. Have 12 models review each additional error-seeded report once (Figure 1, p. 6)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "491",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "2.40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     7
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     7,
+     9,
+     18,
+     19
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7,
+     11,
+     19
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "4.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "8.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F4]] **Models outscored humans on original major errors.** Primary evidence. On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, "
+   },
+   {
+    "number": "1.40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     12
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "4.17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "0.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "180",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     16
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "3.29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     18
+    ],
+    "context": "- [[E-F5]] **Models also outscored humans on minor errors.** Primary evidence. Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared wi"
+   },
+   {
+    "number": "58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     18
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "5.19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "8.50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     12
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "6.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     12,
+     16
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     7,
+     9,
+     18,
+     19
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "2.40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     7
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "8.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "8.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     7,
+     9,
+     18,
+     19
+    ],
+    "context": "- [[E-F10]] **Major-error scores stayed high on recent reports.** Primary evidence. Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for G"
+   },
+   {
+    "number": "90.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "6.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     12,
+     16
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "45.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     18
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "92.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "55.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "120",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     12
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "81.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     9
+    ],
+    "context": "- [[E-F11]] **Overall detection varied widely across tested models.** Primary evidence. Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and "
+   },
+   {
+    "number": "6.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     12,
+     16
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     18,
+     19
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     9,
+     16
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     9,
+     12,
+     13,
+     18
+    ],
+    "context": "- [[E-F14]] **Leading models consistently caught errors requiring cross-checks.** Primary evidence. GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking"
+   },
+   {
+    "number": "29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     7,
+     9,
+     19
+    ],
+    "context": "- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compa"
+   },
+   {
+    "number": "91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compa"
+   },
+   {
+    "number": "24",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     18
+    ],
+    "context": "- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compa"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9
+    ],
+    "context": "- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compa"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compa"
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     18
+    ],
+    "context": "- **Missing information was harder to spot consistently.** Primary evidence. Leading models caught the missing sample-size calculation in all or nearly all reviews, compa"
+   },
+   {
+    "number": "82.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "704",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13,
+     18
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "74.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "6.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     9,
+     10,
+     12,
+     16
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "86.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F16]] **Models also raised concerns on control reports.** Primary evidence. Specificity, the share of benchmark error types left unflagged on controls, was 82.4% ov"
+   },
+   {
+    "number": "0.76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     11
+    ],
+    "context": "- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, ver"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     10,
+     11,
+     12,
+     14,
+     15,
+     16,
+     18,
+     19
+    ],
+    "context": "- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, ver"
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, ver"
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "context": "- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, ver"
+   },
+   {
+    "number": "576",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, ver"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- **Higher detection went with more control flags.** Secondary evidence. The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, ver"
+   },
+   {
+    "number": "94.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "95.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "97.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "0.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "0.94",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "0.97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "405",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     16
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "0.992",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "0.996",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Model judges usually assigned the same scores.** Secondary evidence. On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3%"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     9,
+     12,
+     13,
+     18
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     18
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9,
+     11,
+     18,
+     19
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F8]] **Models recalled error types, not answer keys.** Secondary evidence. None of the 5 models probed could name the original test reports, locate inserted errors,"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F9]] **Some models recognized trials but not results.** Secondary evidence. No model recalled result values in probes on the 3 recent reports, although some models "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     18,
+     19
+    ],
+    "context": "- [[E-F9]] **Some models recognized trials but not results.** Secondary evidence. No model recalled result values in probes on the 3 recent reports, although some models "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F9]] **Some models recognized trials but not results.** Secondary evidence. No model recalled result values in probes on the 3 recent reports, although some models "
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F13]] **Most models scored similarly on both sets.** Secondary evidence. For 12 of 15 models, scores on recent reports were within about one error per review of sco"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     10,
+     11,
+     12,
+     14,
+     15,
+     16,
+     18,
+     19
+    ],
+    "context": "- [[E-F13]] **Most models scored similarly on both sets.** Secondary evidence. For 12 of 15 models, scores on recent reports were within about one error per review of sco"
+   },
+   {
+    "number": "1.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F13]] **Most models scored similarly on both sets.** Secondary evidence. For 12 of 15 models, scores on recent reports were within about one error per review of sco"
+   },
+   {
+    "number": "1.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     12
+    ],
+    "context": "- [[E-F13]] **Most models scored similarly on both sets.** Secondary evidence. For 12 of 15 models, scores on recent reports were within about one error per review of sco"
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "context": "- [[E-F19]] **Model reviews took minutes rather than hours.** Secondary evidence. Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours i"
+   },
+   {
+    "number": "1.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     7,
+     12
+    ],
+    "context": "- [[E-F19]] **Model reviews took minutes rather than hours.** Secondary evidence. Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours i"
+   },
+   {
+    "number": "16.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     12
+    ],
+    "context": "- [[E-F19]] **Model reviews took minutes rather than hours.** Secondary evidence. Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours i"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     16,
+     18
+    ],
+    "context": "- [[E-F19]] **Model reviews took minutes rather than hours.** Secondary evidence. Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours i"
+   },
+   {
+    "number": "8.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     12
+    ],
+    "context": "- [[E-F19]] **Model reviews took minutes rather than hours.** Secondary evidence. Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours i"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8,
+     9,
+     12,
+     18,
+     19
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "11.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     18
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "0.03",
+    "status": "found_in_extraction_only",
+    "pdf_pages": [],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     9,
+     10,
+     12,
+     13,
+     16
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "13.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     12,
+     13,
+     18
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     18
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   },
+   {
+    "number": "2.24",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F20]] **Higher detection sometimes cost more per review.** Secondary evidence. On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review a"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "the models could not execute code or access anything beyond the manuscript",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   },
+   {
+    "quote": "a comment on a control manuscript is not necessarily incorrect",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "the findings may not generalize to other study designs or broader aspects of peer review.",
+    "found": true,
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     "14"
+    ],
+    "cited_printed": "14",
+    "page_ok": true
+   },
+   {
+    "quote": "we did not independently validate the modified manuscripts or model scores with human assessors.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "14",
+    "page_ok": null
+   },
+   {
+    "quote": "The 55 further trials were prepared and checked by language-model agents and reviewed once by 12 of the 15 models.",
+    "found": true,
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     "14"
+    ],
+    "cited_printed": "14",
+    "page_ok": true
+   },
+   {
+    "quote": "Agreement across model judges cannot exclude shared biases, including a preference for outputs resembling their own.",
+    "found": true,
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     "15"
+    ],
+    "cited_printed": "15",
+    "page_ok": true
+   },
+   {
+    "quote": "Prior exposure to trial findings cannot be fully excluded",
+    "found": true,
+    "pdf_pages": [
+     15
+    ],
+    "printed_pages": [
+     "15"
+    ],
+    "cited_printed": "15",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 110,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [],
+  "style": [
+   {
+    "rule": "sentence_over_25_words",
+    "line": 44,
+    "detail": "30 words: Across models, scores for missing reasons for non-enrolment ranged from 24% to 1"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.5",
+     "5,",
+     "5.5",
+     "5"
+    ],
+    "sentence": "**Tools.** Haiku 4.5, Sonnet 5, and Opus 5.5 wrote benchmark reviews (Results, pp. 4–5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5",
+     "5",
+     "5"
+    ],
+    "sentence": "**Tools.** Fable 5 and Opus 5 both wrote reviews and served as the main blinded judges (Results, pp. 4–5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5"
+    ],
+    "sentence": "**Tools.** Kimi K3 and GPT-6.1 Sol both wrote reviews and rescored a subset as alternative judges (Results, pp. 4–5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "58",
+     "3",
+     "55"
+    ],
+    "sentence": "**Sample.** The benchmark used 3 original reports and 58 recent reports, starting with 3 recent trials and adding 55 more (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "2026"
+    ],
+    "sentence": "**Sample.** The expansion included all eligible open-access phase 3 trials published from July to October 2026; the main text does not give an exclusion count (Results, p"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "14"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 6"
+    ],
+    "sentence": "Insert the same 14 error types into separate copies of the recent reports using scripted edits (Figure 1, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "4"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 6"
+    ],
+    "sentence": "Run 4 reviews per model per report on the original and initial recent sets (Figure 1, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "12"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 6"
+    ],
+    "sentence": "Have 12 models review each additional error-seeded report once (Figure 1, p. 6)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "491",
+     "2.40",
+     "9",
+     "27"
+    ],
+    "sentence": "On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, or 27% (Abstract, p. 1; Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.73",
+     "4.5",
+     "8.65",
+     "5.5"
+    ],
+    "sentence": "Model means ranged from 4.73 for Haiku 4.5 to 8.65 for Opus 5.5 on the same reports (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1.40",
+     "4.5",
+     "4.17",
+     "5",
+     "5",
+     "0.89"
+    ],
+    "sentence": "Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared with 0.89 for humans (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "180",
+     "3.29",
+     "14"
+    ],
+    "sentence": "All 180 model reviews scored above the historical human mean of 3.29 out of 14 points (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "58",
+     "5.19",
+     "4.5",
+     "8.50",
+     "9"
+    ],
+    "sentence": "Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for GPT-6.1 Sol out of 9 (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.40"
+    ],
+    "sentence": "The historical human mean was 2.40 on different reports with the same error types (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "5,",
+     "5,",
+     "5.5",
+     "8.69",
+     "8.92",
+     "9"
+    ],
+    "sentence": "On just 3 recent reports, Opus 5, Fable 5, and Opus 5.5 scored from 8.69 to 8.92 out of 9 (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "90.2",
+     "45.8",
+     "4.5",
+     "58"
+    ],
+    "sentence": "Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and 45.8% for Haiku 4.5 across all 58 recent reports (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5.5",
+     "92.9",
+     "3"
+    ],
+    "sentence": "Opus 5.5 reached 92.9% on the smaller set of 3 reports (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "55.2",
+     "81.0"
+    ],
+    "sentence": "Open-weight models ranged from 55.2% for gpt-oss-120b to 81.0% for Kimi K3 (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5,",
+     "5.5",
+     "5",
+     "4"
+    ],
+    "sentence": "GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking errors in every recent review they did (Results, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2",
+     "90"
+    ],
+    "sentence": "Other models scored 2% to 90% on discrepancies between text and tables (Results, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "7"
+    ],
+    "sentence": "Historical human reviewers detected that error in 7% of reviews of the original reports (Results, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "29",
+     "91"
+    ],
+    "sentence": "Leading models caught the missing sample-size calculation in all or nearly all reviews, compared with scores of 29% to 91% for the other models (Results, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "24",
+     "100",
+     "3",
+     "18"
+    ],
+    "sentence": "Across models, scores for missing reasons for non-enrolment ranged from 24% to 100%, versus 3% to 18% for the unreported Hawthorne effect, a change in behavior from being"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "82.4",
+     "704"
+    ],
+    "sentence": "Specificity, the share of benchmark error types left unflagged on controls, was 82.4% overall across 704 reviews (Results, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "58",
+     "74.8",
+     "86.2",
+     "5"
+    ],
+    "sentence": "Across all 58 reports, specificity was 74.8% for GPT-6.1 Sol versus 86.2% for Sonnet 5 (Results, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.76",
+     "15",
+     "0.55",
+     "12"
+    ],
+    "sentence": "The Spearman rank correlation between sensitivity and specificity was −0.76 across 15 models, versus −0.55 among the 12 tested on every recent trial (Results, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "576",
+     "3"
+    ],
+    "sentence": "Models flagged unsupported conclusions in 576 control reviews, whereas text–table discrepancies drew flags in 3 or fewer (Results, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "94.4",
+     "95.3",
+     "97.9"
+    ],
+    "sentence": "On inserted-error review scoring, judge agreement was 94.4% for the original reports versus 95.3% to 97.9% for the recent trials (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.93",
+     "0.94",
+     "0.97"
+    ],
+    "sentence": "Cohen’s kappa, which adjusts agreement for chance, was 0.93 for the original reports versus 0.94 to 0.97 for recent trials (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "405",
+     "0.992",
+     "0.996"
+    ],
+    "sentence": "Alternative judges rescored 405 reviews, and their rankings closely matched the original judges’ rankings, with Spearman correlations of 0.992 to 0.996 (Results, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5"
+    ],
+    "sentence": "None of the 5 models probed could name the original test reports, locate inserted errors, or recall an answer key (Results, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5",
+     "5",
+     "7",
+     "14",
+     "11",
+     "5.5"
+    ],
+    "sentence": "Without seeing a report, Fable 5 and Opus 5 listed 7 of the 14 error types, compared with 11 for Opus 5.5 (Results, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "2",
+     "3"
+    ],
+    "sentence": "No model recalled result values in probes on the 3 recent reports, although some models recognized 2 or 3 previously registered or described trials (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "12",
+     "15"
+    ],
+    "sentence": "For 12 of 15 models, scores on recent reports were within about one error per review of scores on the originals (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1.1",
+     "1.4"
+    ],
+    "sentence": "The other models found 1.1 to 1.4 fewer errors on recent reports, mostly minor ones (Results, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "12",
+     "1.4",
+     "16.3",
+     "5",
+     "8.5"
+    ],
+    "sentence": "Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours in published human self-reports (Results, p. 12)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "11.2",
+     "14",
+     "0.03"
+    ],
+    "sentence": "On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review at list prices (Results, p. 12)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5.5",
+     "13.0",
+     "14",
+     "2.24"
+    ],
+    "sentence": "Opus 5.5 scored 13.0 out of 14 at an estimated $2.24 per review on the same subset (Results, p. 12)."
+   }
+  ],
+  "table_count": {
+   "tables": 0,
+   "ok": false
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "All report counts, human and model mean major-error scores, model names, percentages, and page citations match the node, numbers list, and spans."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "The minor-error score range for Haiku 4.5 and Fable 5, the human mean of 0.89, and the count of all 180 model reviews scoring above 3.29 out of 14 match the material."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The 58-report score range for Haiku 4.5 and GPT-6.1 Sol, the historical human mean of 2.40 on different reports with the same error types, and the 3-report range of 8.69 to 8.92 for Opus 5, Fable 5, and Opus 5.5 match the material."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "All sensitivity values, model names, report set sizes, and open-weight ranges match the node, numbers list, and spans."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "unsupported",
+     "reason": "The bullet claims \"Historical human reviewers detected that error in 7% of reviews of the original reports\", but 7% is not in the node, numbers list, or spans, which only list human detection rates of \"22%, 41% and 41%\" for single-passage errors."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "partly",
+     "reason": "The specificity figures match the material, but the bullet adds \"The historical study had no controls, so it could not provide a human specificity estimate\", which is not stated in the node, numbers list, or spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "The count of 5 probed models, their inability to name reports or recall answer keys, and the counts of 7 and 11 of 14 error types listed by Fable 5, Opus 5, and Opus 5.5 match the material."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The lack of recalled result values on the 3 recent reports and recognition of 2 or 3 previously registered or described trials match the node, numbers list, and spans."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "The finding that 12 of 15 models were within about one error per review across sets and that the remaining models found 1.1 to 1.4 fewer errors, mostly minor ones, matches the material."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The review time range of 1.4 to 16.3 minutes across 12 timed models and the comparison to 5 to 8.5 hours in published human self-reports match the material."
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "verdict": "partly",
+     "reason": "The bullet states \"Opus 5.5 scored 13.0 out of 14\", whereas the material only reports a combined range of \"12.6 to 13.0\" for \"Opus 5, Fable 5 and Opus 5.5\" without assigning 13.0 specifically to Opus 5.5."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports",
+    "label": "QUE Q-Q1 - How well can LLMs identify errors in research reports",
+    "prose": "How well do large language models (LLMs) find errors in research reports compared with human reviewers?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports",
+    "label": "QUE Q-Q2 - How well can LLMs identify methodological errors in research reports",
+    "prose": "Which kinds of methodological errors in randomized trial reports do LLMs catch or miss?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs identify methodological errors in research reports",
+    "label": "QUE Q-Q3 - How well can LLMs identify methodological errors in research reports",
+    "prose": "How often do LLMs catch inserted errors, and how often do they flag the same concerns on reports without those edits?"
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models outscored humans on original major errors",
+    "label": "EVD E-F4 - Haiku 4.5 and Opus 5.5 reviewed 3 original clinical trial research reports for inserted major errors and scored higher than historical human reviewers (mean score out of 9 4.73 and 8.65 vs. 2.40).",
+    "headline": "Models outscored humans on original major errors",
+    "level": "Primary evidence",
+    "result": "On the 3 original reports, 491 historical human reviews averaged 2.40 out of 9 points, or 27% (Abstract, p. 1; Results, p. 4). Model means ranged from 4.73 for Haiku 4.5 to 8.65 for Opus 5.5 on the same reports (Results, p. 4)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models also outscored humans on minor errors",
+    "label": "EVD E-F5 - Haiku 4.5 and Fable 5 reviewed 3 original clinical trial research reports for inserted minor errors and scored higher than historical human reviewers (mean score out of 5 1.40 and 4.17 vs. 0.89).",
+    "headline": "Models also outscored humans on minor errors",
+    "level": "Primary evidence",
+    "result": "Model means ranged from 1.40 for Haiku 4.5 to 4.17 for Fable 5 out of 5 points, compared with 0.89 for humans (Results, p. 4). All 180 model reviews scored above the historical human mean of 3.29 out of 14 points (Results, p. 4)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Major-error scores stayed high on recent reports",
+    "label": "EVD E-F10 - Haiku 4.5 and GPT-6.1 Sol reviewed 58 clinical trial research reports for inserted major errors and outscored historical human reviewers on different reports (mean score out of 9 5.19 and 8.50 vs. 2.40).",
+    "headline": "Major-error scores stayed high on recent reports",
+    "level": "Primary evidence",
+    "result": "Across the 58 recent reports, mean scores ranged from 5.19 for Haiku 4.5 to 8.50 for GPT-6.1 Sol out of 9 (Results, p. 7). The historical human mean was 2.40 on different reports with the same error types (Results, p. 7). On just 3 recent reports, Opus 5, Fable 5, and Opus 5.5 scored from 8.69 to 8.92 out of 9 (Results, p. 7)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Overall detection varied widely across tested models",
+    "label": "EVD E-F11 - GPT-6.1 Sol and Haiku 4.5 reviewed 58 clinical trial research reports for inserted major and minor errors, and GPT-6.1 Sol detected a larger share (sensitivity 90.2% vs. 45.8%).",
+    "headline": "Overall detection varied widely across tested models",
+    "level": "Primary evidence",
+    "result": "Sensitivity, the share of inserted errors detected, was 90.2% for GPT-6.1 Sol and 45.8% for Haiku 4.5 across all 58 recent reports (Results, p. 7). Opus 5.5 reached 92.9% on the smaller set of 3 reports (Results, p. 7). Open-weight models ranged from 55.2% for gpt-oss-120b to 81.0% for Kimi K3 (Results, p. 7)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Leading models consistently caught errors requiring cross-checks",
+    "label": "EVD E-F14 - GPT-6.1 Sol reviewed 58 clinical trial research reports, and Opus 5, Opus 5.5, and Fable 5 reviewed 3; all four detected cross-checking errors more consistently than other models (detection 100% vs. 2-100%).",
+    "headline": "Leading models consistently caught errors requiring cross-checks",
+    "level": "Primary evidence",
+    "result": "GPT-6.1 Sol, Opus 5, Opus 5.5, and Fable 5 caught all 4 cross-checking errors in every recent review they did (Results, p. 9). Other models scored 2% to 90% on discrepancies between text and tables (Results, p. 9). Historical human reviewers detected that error in 7% of reviews of the original reports (Results, p. 9)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models also raised concerns on control reports",
+    "label": "EVD E-F16 - GPT-6.1 Sol and Sonnet 5 checked 58 unmodified clinical trial research reports for the benchmark's error types, and GPT-6.1 Sol had lower specificity than Sonnet 5 (specificity 74.8% vs. 86.2%; overall 82.4%).",
+    "headline": "Models also raised concerns on control reports",
+    "level": "Primary evidence",
+    "result": "Specificity, the share of benchmark error types left unflagged on controls, was 82.4% overall across 704 reviews (Results, p. 10). Across all 58 reports, specificity was 74.8% for GPT-6.1 Sol versus 86.2% for Sonnet 5 (Results, p. 10). The historical study had no controls, so it could not provide a human specificity estimate."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models recalled error types, not answer keys",
+    "label": "EVD E-F8 - Haiku 4.5, Sonnet 5, Opus 5, Fable 5 and Opus 5.5 could not name the 3 original clinical trial reports, locate inserted errors or recall an answer key in memory probes, but some listed known error types without a report (7-11 of 14).",
+    "headline": "Models recalled error types, not answer keys",
+    "level": "Secondary evidence",
+    "result": "None of the 5 models probed could name the original test reports, locate inserted errors, or recall an answer key (Results, p. 5). Without seeing a report, Fable 5 and Opus 5 listed 7 of the 14 error types, compared with 11 for Opus 5.5 (Results, p. 5)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Some models recognized trials but not results",
+    "label": "EVD E-F9 - Memory probes on 3 recent clinical trial reports found no recall of result values or of both journal and year, though Fable 5, Opus 5 and Opus 5.5 recognized some previously registered or described trials (2-3 of 3).",
+    "headline": "Some models recognized trials but not results",
+    "level": "Secondary evidence",
+    "result": "No model recalled result values in probes on the 3 recent reports, although some models recognized 2 or 3 previously registered or described trials (Results, p. 7)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Most models scored similarly on both sets",
+    "label": "EVD E-F13 - Models reviewing clinical trial reports generally found similar numbers of inserted errors on recent and original reports (12 of 15 within about 1 error per review; Gemini 3.8 Flash, Qwen3.8-27B and gpt-oss-120b found 1.1-1.4 fewer of 14).",
+    "headline": "Most models scored similarly on both sets",
+    "level": "Secondary evidence",
+    "result": "For 12 of 15 models, scores on recent reports were within about one error per review of scores on the originals (Results, p. 7). The other models found 1.1 to 1.4 fewer errors on recent reports, mostly minor ones (Results, p. 7)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model reviews took minutes rather than hours",
+    "label": "EVD E-F19 - Gemini 3.8 Flash and Opus 5.5 set the fastest and slowest mean review times among 12 models checking clinical trial reports, both below published human self-reports (1.4-16.3 minutes vs. 5-8.5 hours).",
+    "headline": "Model reviews took minutes rather than hours",
+    "level": "Secondary evidence",
+    "result": "Across 12 timed models, reviews took 1.4 to 16.3 minutes, compared with 5 to 8.5 hours in published human self-reports (Results, p. 12)."
+   },
+   "E-F20": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Higher detection sometimes cost more per review",
+    "label": "EVD E-F20 - Across 12 models checking clinical trial reports for inserted errors, gpt-oss-120b cost the least per review and Opus 5.5 the most at list prices, while GPT-6 Luna cost the least per score point (0.005-2.24 USD per review; under 0.001-0.17 USD per point).",
+    "headline": "Higher detection sometimes cost more per review",
+    "level": "Secondary evidence",
+    "result": "On the 3-report subset, GPT-6 Luna scored 11.2 out of 14 for under $0.03 per review at list prices (Results, p. 12). Opus 5.5 scored 13.0 out of 14 at an estimated $2.24 per review on the same subset (Results, p. 12)."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can find methodological errors in clinical trial reports that human reviewers miss",
+    "label": "CLM C-C1a - LLMs can find methodological errors in clinical trial reports that human reviewers miss.",
+    "prose": "LLMs can find methodological errors in randomized trial reports that human reviewers miss. The direct comparison comes from the original benchmark, not the recent reports."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Memorization of the original reports is unlikely to explain LLM error detection on clinical trial benchmarks",
+    "label": "CLM C-C1b - Memorization of the original reports is unlikely to explain LLM error detection on clinical trial benchmarks.",
+    "prose": "Memorizing the original reports is unlikely to explain the overall pattern. Most models scored similarly on recent reports, although the probes cannot rule out prior exposure."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Leading LLMs can find nearly all tested methodological errors that are visible in trial reports",
+    "label": "CLM C-C2 - Leading LLMs can find nearly all tested methodological errors that are visible in trial reports.",
+    "prose": "Leading models caught nearly all of the tested errors visible in the reports. That result does not cover errors that require underlying evidence to verify."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - AI-assisted methodological checks can complement human peer review of clinical trial reports",
+    "label": "CLM C-C4 - AI-assisted methodological checks can complement human peer review of clinical trial reports.",
+    "prose": "The authors argue that AI-assisted checks can complement human review, but the study did not test a combined workflow. In practice, model flags are leads for reviewers to verify."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Report text only",
+    "label": "CVT V-V1 - Models saw only the trial reports, so they could not check underlying data, analysis code or undisclosed protocol deviations.",
+    "quote": "\"the models could not execute code or access anything beyond the manuscript\" (p. 13)",
+    "headline": "Report text only",
+    "prose": "The benchmark did not test audits of raw data, analysis code, or undisclosed protocol deviations."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Control flags are not necessarily false alarms",
+    "label": "CVT V-V2 - Flags on unmodified reports could identify real limitations, so treating all flags as false positives can understate specificity.",
+    "quote": "\"a comment on a control manuscript is not necessarily incorrect\" (p. 10)",
+    "headline": "Control flags are not necessarily false alarms",
+    "prose": "Reports without inserted errors could still have genuine limitations."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - A narrow benchmark",
+    "label": "CVT V-V3 - The benchmark tested predefined errors in randomized trial reports, not other study designs or other aspects of peer review.",
+    "quote": "\"the findings may not generalize to other study designs or broader aspects of peer review.\" (p. 14)",
+    "headline": "A narrow benchmark",
+    "prose": "The study tested predefined errors in randomized trial reports, not overall peer-review quality."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Historical comparison, no independent human validation",
+    "label": "CVT V-V4 - Human reviews were historical, with no independent human check of the modified reports or model scores.",
+    "quote": "\"we did not independently validate the modified manuscripts or model scores with human assessors.\" (p. 14)",
+    "headline": "Historical comparison, no independent human validation",
+    "prose": "The authors did not recruit reviewers for the recent reports."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Uneven model coverage",
+    "label": "CVT V-V5 - The additional trial reports were prepared and checked by language-model agents, and only a subset of models reviewed them, once each.",
+    "quote": "\"The 55 further trials were prepared and checked by language-model agents and reviewed once by 12 of the 15 models.\" (p. 14)",
+    "headline": "Uneven model coverage",
+    "prose": "LLM agents prepared and checked the expanded set, and participating models reviewed each added report only once."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Agreement does not rule out shared bias",
+    "label": "CVT V-V6 - Model judges can agree while sharing biases, such as favoring reviews that resemble their own.",
+    "quote": "\"Agreement across model judges cannot exclude shared biases, including a preference for outputs resembling their own.\" (p. 15)",
+    "headline": "Agreement does not rule out shared bias",
+    "prose": "Different model judges may favor similar styles of review."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prior exposure remains possible",
+    "label": "CVT V-V7 - Earlier summaries could expose models to trial findings even when the full reports appeared after their stated training cutoffs.",
+    "quote": "\"Prior exposure to trial findings cannot be fully excluded\" (p. 15)",
+    "headline": "Prior exposure remains possible",
+    "prose": "Publication after a reported training cutoff does not establish that trial findings were unfamiliar."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "figure 1",
+    "file": "brianLargeLanguageModels2026-src-figure1-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     51.7,
+     44.4,
+     561.7,
+     663.3
+    ],
+    "caption": "Fig. 1: Language models find most of the inserted errors that human reviewers missed on the original trial manuscripts. a, Design. The same 14 error types are present in the three original trial manuscripts (inserted by the investigators of the original inserted-error study) and in 58 randomized trials published in 2026 (inserted by us with scripted edits); unmodified copies of the 2026 trials serve as controls. Fifteen models from six developers each reviewed the original manuscripts and a subset of three 2026 trials four times under the reviewer guidance used in that study, without tools; 12 of them reviewed 55 further trials once, and every unmodified manuscript was reviewed once. Two models acting as blinded judges scored each review against the answer key with the 1 / 0.5 / 0 scheme used in that study (Cohen's κ between judges 0.93 on the original trial manuscripts and 0.94 to 0.97 on the 2026 trials). b, Percentage of major (filled circles) and minor (open circles) inserted errors found per review on the three original trial manuscripts by the human reviewers in the original inserted- error study (grey; n = 491 reviews; lines span the three papers) and by the 15 models (n = 12 reviews per model; lines are 95% confidence intervals from a bootstrap that resamples manuscripts and then runs). Human and model values refer to the same three manuscripts and the same answer key. c, Detection of each of the 14 errors: the mean of the two judges' 1 / 0.5 / 0 scores over reviews, in percent, so that a partial credit counts as half; the human row is the untrained control group of that study, in which a reviewer counted as detecting an error if either coder gave any credit. In b and c, and in every figure, human reviewers are shown first and the models are ordered from the fewest to the most errors found in the set of papers shown; slate, proprietary models; rose, open-weight models.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1418,
+     1720
+    ]
+   },
+   {
+    "cited": "figure 2",
+    "file": "brianLargeLanguageModels2026-src-figure2-p11.png",
+    "pdf_page": 11,
+    "bbox": [
+     51.7,
+     44.3,
+     560.8,
+     692.1
+    ],
+    "caption": "Fig. 2: LLMs identify inserted errors in trials published in 2026, and models that find more inserted errors are more critical of unmodified trials. a, Percentage of major (filled) and minor (open) inserted errors found per review on the 58 trials published in 2026, or on the subset of three trials for the models marked †, with 95% confidence intervals; the human values are those of the original inserted-error study, on different manuscripts with the same 14 error types. b, Detection of each error on the 2026 trials, computed as in Fig. 1c. c, How often each error type was flagged, as the mean judge score in percent averaged over the 15 models, on the error-seeded manuscripts (green; n = 840 reviews) and on the unmodified manuscripts (purple; n = 704 reviews). Major and minor errors are each ordered by detection on the error-seeded manuscripts. The Hawthorne item was flagged more often on the unmodified manuscripts, which state this limitation. d, Sensitivity against specificity for each model. Sensitivity is the share of the 14 inserted errors a model found over its reviews of the error-seeded manuscripts; specificity is the share of the 14 error types it did not flag over its reviews of the unmodified manuscripts (one per trial). A model in the top right corner would find every inserted error and raise none of these concerns on the unmodified papers; across the 15 models the two measures were inversely related (Spearman ρ = −0.76). Thin lines are 95% confidence intervals from the trial-level bootstrap; the dashed line marks the approximate detection rate of the human reviewers on the original trial manuscripts (27.0%; Supplementary Methods), whose specificity could not be measured because the original inserted-error study had no unmodified papers. Because a concern raised on an unmodified published trial may be justified, specificity is a lower bound. Slate, proprietary models; rose, open-weight models; †, tested on the subset of three trials only.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1415,
+     1800
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "figure 1",
+   "figure 2"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "brianLargeLanguageModels2026-src-figure1-p6.png",
+    "found": true
+   },
+   {
+    "embed": "brianLargeLanguageModels2026-src-figure2-p11.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 166.2,
+  "src_judge_wait": 205.2,
+  "src_local": 5.8,
+  "src_paper": 377.2
+ }
+}

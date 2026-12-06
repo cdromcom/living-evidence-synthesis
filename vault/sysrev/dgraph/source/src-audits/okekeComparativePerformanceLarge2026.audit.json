@@ -1,0 +1,3160 @@
+{
+ "status": "test, not validated",
+ "citekey": "okekeComparativePerformanceLarge2026",
+ "citekey_resolution": {
+  "citekey": "okekeComparativePerformanceLarge2026",
+  "how": "generated",
+  "doi": "10.18553/jmcp.2026.32.9.1062",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18553/jmcp.2026.32.9.1062",
+   "arxiv_id": null,
+   "first_author": "okeke",
+   "title": "Comparative performance of large language models for appraising bias in real-world evidence studies",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_o6-h2b",
+ "paper_folder": "Okeke-et-al-2026-Comparative-performance-of-larg",
+ "source_pdf": {
+  "file": "pipeline/runs/2026-12-05_o6-h2b/Okeke-et-al-2026-Comparative-performance-of-larg/combined.pdf",
+  "sha256": "6e5e8bf4ca8e95981748650fabed7cb9209aa0e3fc82873eedc16bd093035a11"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "partly": 3,
+   "supported": 4
+  }
+ },
+ "cost": {
+  "tokens_in": 82379,
+  "tokens_out": 4370,
+  "usd_batch_price": 0.1042,
+  "judge_usd_batch_price": 0.1052,
+  "tools_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:21:04+00:00",
+ "summary": {
+  "flags_for_human_examination": 26,
+  "numbers": {
+   "found_in_paper": 128
+  },
+  "quotes": {
+   "located": 9
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 72,
+    "status": "checked",
+    "matched": 24,
+    "cells": 24
+   }
+  ],
+  "style_flags": 1,
+  "cited_numbers": {
+   "ok": 17,
+   "uncited": 15
+  },
+  "copied_tables": 1,
+  "summary_words": 117,
+  "writing_rules_pass": false,
+  "embeds": {}
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C2",
+   "C-C3",
+   "C-C4b",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F7",
+   "Q-Q1",
+   "Q-Q2",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8"
+  ],
+  "left_out": [
+   "C-C1b",
+   "C-C4a",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F6",
+   "E-F8",
+   "E-F9"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": null,
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word APPRAISE"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word GROK"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['10'] has no table, figure or page citation",
+   "context": "They selected 10 published reports to vary study design, data source, sample size, and how the studies handled confounding (Selection of Real-World Evidence Studies, p. 1"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['28'] has no table, figure or page citation",
+   "context": "Ask each model to choose an allowed answer and cite supporting study details for each of 28 items (Assessment Procedure, p. 1065)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['280'] has no table, figure or page citation",
+   "context": "[[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per model "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '28', '1066'] has no table, figure or page citation",
+   "context": "[[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded the "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['66.9', '65.5', '65.4'] has no table, figure or page citation",
+   "context": "Against expert APPRAISE ratings, o3 led at 66.9%, ahead of GROK-4 at 65.5% and Gemini-3.1-pro-preview at 65.4% (Classification Performance, p. 1066)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['63.3', '30.9'] has no table, figure or page citation",
+   "context": "Claude-Sonnet-4.6 scored 63.3%, while GPT-4o mini scored lowest at 30.9% against those ratings (Classification Performance, p. 1066)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['68.1', '52.5', '1,', '3,'] has no table, figure or page citation",
+   "context": "Gemini-3.1-pro-preview led on APPRAISE precision at 68.1%, versus a model median of 52.5% against expert ratings (Figure 1, p. 1067; Figure 3, p. 1069)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['61.3', '61.4', '1,'] has no table, figure or page citation",
+   "context": "GROK-4’s leading APPRAISE recall is not yet confirmed by a human: the figure gives 61.3%, while the text gives a maximum of 61.4% (Figure 1, p. 1067; Classification Perfo"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.80', '17.22', '61.05'] has no table, figure or page citation",
+   "context": "[[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (Ass"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['17.22', '61.05'] has no table, figure or page citation",
+   "context": "**Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (Ass"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.80', '1.57'] has no table, figure or page citation",
+   "context": "Models in the fastest group averaged 0.80 to 1.57 minutes (Assessment Times, p. 1066)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.67'] has no table, figure or page citation",
+   "context": "**Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for ch"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['95', '0.60', '0.74'] has no table, figure or page citation",
+   "context": "The reported 95% confidence interval was 0.60 to 0.74 (Additional Analysis, p. 1066)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['66.1', '55.7', '1,', '2,'] has no table, figure or page citation",
+   "context": "**Secondary: The best closed model scored higher.** Against expert APPRAISE ratings, the leading closed model reached 66.1% accuracy, versus 55.7% for the leading open mo"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['46.43', '82.14'] has no table, figure or page citation",
+   "context": "Claude-Sonnet-4.6 ranged from 46.43% to 82.14% against the same ratings, despite the authors describing performance across reports as consistent (Table C2, p. 1093; Addit"
+  },
+  {
+   "kind": "tools",
+   "what": "the Tools list of Methods was left ungrouped: the model answer was not a valid grouping of every line"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F1: judged partly",
+   "reason": "All accuracy figures and model rankings match the numbers list and spans, but the bullet refers to \"adjudicated expert ratings\" where the material only says \"human judgments\" and cites \"p. 1065\" for the 280 items that the numbers list places on \"1066\".",
+   "bullet": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 item"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F2: judged partly",
+   "reason": "All macro F1 values and model rankings match the numbers list and spans, but the bullet states that \"the benchmark excluded the descriptive items\" whereas the material only labels items 3 to 28 with \"bias item index\" and does not mention descriptive items.",
+   "bullet": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark e"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F10: judged partly",
+   "reason": "The model assessment time range (0.80 to 17.22 minutes), human mean (61.05 minutes), and model median (5.0 minutes) match the material, but the claim that \"The study did not measure how long experts would take to check or correct model ratings\" is not stated in the node, numbers list, or spans.",
+   "bullet": "- [[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human re"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1 is cited but its caption was not found in the PDF, so no crop could be made"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 1 is cited but its caption was not found in the PDF, so no crop could be made"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 2 is cited but its caption was not found in the PDF, so no crop could be made"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 3 is cited but its caption was not found in the PDF, so no crop could be made"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 4 is cited but its caption was not found in the PDF, so no crop could be made"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "APPRAISE",
+    "GROK"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C2",
+    "C-C3",
+    "C-C4b",
+    "C-C5",
+    "E-F1",
+    "E-F10",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F7",
+    "Q-Q1",
+    "Q-Q2",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Claude-Haiku-4.5, Anthropic’s efficiency-oriented model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Claude-Opus-4.1, an Anthropic Opus model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Claude-Sonnet-4, an Anthropic Sonnet model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Claude-Sonnet-4.5, an Anthropic Sonnet model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     36
+    ],
+    "context": "- Claude-Sonnet-4.6, an Anthropic Sonnet model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Claude-Opus-4.5, an Anthropic Opus model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     36
+    ],
+    "context": "- Claude-Opus-4.6, an Anthropic Opus model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GPT-4 turbo, a general-purpose OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GPT-4.1, an OpenAI GPT model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GPT-4.1 mini, a compact OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GPT-4.1 nano, a compact OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GPT-4o, a general-purpose OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GPT-4o mini, a compact OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- GPT-5.1, an OpenAI flagship model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "5.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- GPT-5.2, an OpenAI flagship model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- GPT-5.4, an OpenAI flagship model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- GPT-5.4-mini, a compact OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- GPT-5.4-nano, a compact OpenAI model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Gemini-2.5-flash, a Google Flash model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Gemini-2.5-flash-lite, a lightweight Google model (LLM Selection and Configuration, p. 1065)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Gemini-2.5-pro, a Google Pro model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Gemini-3-flash-preview, a Google Flash preview (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- Gemini-3.1-flashlite-preview, a lightweight Google preview (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- Gemini-3.1-pro-preview, a Google Pro preview (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GROK-3 mini-beta, an xAI mini beta model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GROK-3-beta, an xAI beta model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GROK-4, an xAI Grok model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GROK-4.1 FNR, an xAI configuration (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GROK-4.1 FR, an xAI configuration (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     31,
+     32,
+     33,
+     35,
+     36
+    ],
+    "context": "- GROK-4.2 FNR, an xAI configuration (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     31,
+     32,
+     33,
+     35,
+     36
+    ],
+    "context": "- GROK-4.2 FR, an xAI configuration (Figure 1, p. 1067)."
+   },
+   {
+    "number": "1,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     22,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- GROK-code-fast 1, an xAI Grok variant (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- Llama-3.1-8B, a Meta Llama model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     22,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Llama-3.1-8B, a Meta Llama model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "3.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- Llama-3.3-70B, a Meta Llama model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- Llama-3.3-70B, a Meta Llama model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- Llama-4 Scout, a Meta Llama model (Figure 1, p. 1067)."
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     11,
+     12,
+     16,
+     18,
+     23,
+     24,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- **Sample.** The authors did not report the initial pool or exclusions. They selected 10 published reports to vary study design, data source, sample size, and how the st"
+   },
+   {
+    "number": "28",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     8,
+     9,
+     12,
+     13,
+     15,
+     18
+    ],
+    "context": "4. Ask each model to choose an allowed answer and cite supporting study details for each of 28 items (Assessment Procedure, p. 1065)."
+   },
+   {
+    "number": "50,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     10,
+     11,
+     15,
+     16
+    ],
+    "context": "5. Supply the first 50,000 characters in standard mode or relevant retrieved passages in retrieval mode (Table A1, pp. 1076–1078)."
+   },
+   {
+    "number": "280",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     36
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "66.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "65.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     31
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "65.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     30,
+     34,
+     36
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "12.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "52.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9,
+     13
+    ],
+    "context": "- [[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per mode"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "28",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     8,
+     9,
+     12,
+     13,
+     15,
+     18
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "66.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "65.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     30,
+     36
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "65.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     31
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     36
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "63.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "30.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded th"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds "
+   },
+   {
+    "number": "68.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     34
+    ],
+    "context": "- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds "
+   },
+   {
+    "number": "52.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     30,
+     31,
+     34
+    ],
+    "context": "- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds "
+   },
+   {
+    "number": "61.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds "
+   },
+   {
+    "number": "61.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F3]] **Primary: Different models led precision and recall.** Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds "
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     36
+    ],
+    "context": "- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-"
+   },
+   {
+    "number": "66.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-"
+   },
+   {
+    "number": "24.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-"
+   },
+   {
+    "number": "63.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-"
+   },
+   {
+    "number": "33.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-"
+   },
+   {
+    "number": "65.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     31
+    ],
+    "context": "- [[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GP"
+   },
+   {
+    "number": "66.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GP"
+   },
+   {
+    "number": "12.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GP"
+   },
+   {
+    "number": "30.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GP"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GP"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% a"
+   },
+   {
+    "number": "65.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     30,
+     34,
+     36
+    ],
+    "context": "- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% a"
+   },
+   {
+    "number": "65.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     31
+    ],
+    "context": "- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% a"
+   },
+   {
+    "number": "39.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% a"
+   },
+   {
+    "number": "42.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% a"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% a"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and "
+   },
+   {
+    "number": "61.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and "
+   },
+   {
+    "number": "65.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     30,
+     36
+    ],
+    "context": "- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and "
+   },
+   {
+    "number": "13.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and "
+   },
+   {
+    "number": "31.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     12,
+     13
+    ],
+    "context": "- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and "
+   },
+   {
+    "number": "4.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     31,
+     32,
+     33,
+     35,
+     36
+    ],
+    "context": "- [[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     22,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "55.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     36
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "51.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     31,
+     32,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     12,
+     13,
+     14,
+     22,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "55.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "54.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     33
+    ],
+    "context": "- **Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figur"
+   },
+   {
+    "number": "52.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings (Figure 1, p. 1067"
+   },
+   {
+    "number": "51.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings (Figure 1, p. 1067"
+   },
+   {
+    "number": "51.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings (Figure 1, p. 1067"
+   },
+   {
+    "number": "47.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     31
+    ],
+    "context": "- **Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings (Figure 1, p. 1067"
+   },
+   {
+    "number": "0.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5
+    ],
+    "context": "- [[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "17.22",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5
+    ],
+    "context": "- [[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "61.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     9
+    ],
+    "context": "- [[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "5.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     14,
+     20,
+     21,
+     32,
+     33,
+     34,
+     35
+    ],
+    "context": "- [[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     15,
+     16,
+     17,
+     20,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "17.22",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5
+    ],
+    "context": "- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "61.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     6,
+     9
+    ],
+    "context": "- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "0.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5
+    ],
+    "context": "- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "1.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (A"
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for "
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- **Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for "
+   },
+   {
+    "number": "0.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7
+    ],
+    "context": "- **Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for "
+   },
+   {
+    "number": "0.74",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for "
+   },
+   {
+    "number": "66.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     5,
+     6
+    ],
+    "context": "- **Secondary: The best closed model scored higher.** Against expert APPRAISE ratings, the leading closed model reached 66.1% accuracy, versus 55.7% for the leading open "
+   },
+   {
+    "number": "55.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     36
+    ],
+    "context": "- **Secondary: The best closed model scored higher.** Against expert APPRAISE ratings, the leading closed model reached 66.1% accuracy, versus 55.7% for the leading open "
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Secondary: Some scores varied by bias domain.** The authors described performance as broadly consistent across domains, but the full domain comparison is not yet conf"
+   },
+   {
+    "number": "69.29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     30
+    ],
+    "context": "- **Secondary: Some scores varied by bias domain.** The authors described performance as broadly consistent across domains, but the full domain comparison is not yet conf"
+   },
+   {
+    "number": "38.75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     30
+    ],
+    "context": "- **Secondary: Some scores varied by bias domain.** The authors described performance as broadly consistent across domains, but the full domain comparison is not yet conf"
+   },
+   {
+    "number": "42.86",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     32,
+     33,
+     34,
+     35,
+     36
+    ],
+    "context": "- **Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093). Claud"
+   },
+   {
+    "number": "92.86",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     32
+    ],
+    "context": "- **Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093). Claud"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     30,
+     32,
+     33,
+     34,
+     36
+    ],
+    "context": "- **Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093). Claud"
+   },
+   {
+    "number": "46.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     30,
+     31,
+     32,
+     33,
+     36
+    ],
+    "context": "- **Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093). Claud"
+   },
+   {
+    "number": "82.14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     32
+    ],
+    "context": "- **Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093). Claud"
+   },
+   {
+    "number": "104",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Tertiary: The test reports differed in scale.** The selected reports ranged from a medical record review with 104 participants to a registry cohort with 2,025,691 par"
+   },
+   {
+    "number": "2,025,691",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Tertiary: The test reports differed in scale.** The selected reports ranged from a medical record review with 104 participants to a registry cohort with 2,025,691 par"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "the sample may not fully capture the breadth of variability observed across all pharmacoepidemiology studies.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "human assessments are inherently subject to variability.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": null,
+    "page_ok": null
+   },
+   {
+    "quote": "Second, although human adjudication served as the reference standard, human assessments are inherently subject to variability.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "relevant methodological details appearing beyond this threshold were inaccessible to the model during assessment",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "Developers update models continuously, and performance characteristics may differ in subsequent versions.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "the study evaluated ﬁnal item-level classiﬁcation agreement but did not assess the validity or coherence of the model’s stated reasoning.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "classiﬁcation responses may vary across repeated runs using identical prompts, and the reproducibility of assessments was not evaluated.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "All misclassiﬁcations were treated equally regardless of degree of discordance.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   },
+   {
+    "quote": "prompt ablation or sensitivity analyses varying the prompting architecture were not conducted.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "1072"
+    ],
+    "cited_printed": "1072",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 117,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 72,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 3,
+    "printed_page": "1064",
+    "cells": 24,
+    "matched": 24,
+    "by_result": {
+     "exact": 21,
+     "match_in_merged_cell": 3
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "sentence_over_25_words",
+    "line": 4,
+    "detail": "26 words: The authors used a structured bias checklist to compare model ratings for publis"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "ok",
+    "numbers": [
+     "1,"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "GROK-code-fast 1, an xAI Grok variant (Figure 1, p. 1067)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "10"
+    ],
+    "sentence": "They selected 10 published reports to vary study design, data source, sample size, and how the studies handled confounding (Selection of Real-World Evidence Studies, p. 1"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "28"
+    ],
+    "sentence": "Ask each model to choose an allowed answer and cite supporting study details for each of 28 items (Assessment Procedure, p. 1065)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "50,000"
+    ],
+    "missing": [],
+    "cited": [
+     "Table A1, p. 1076"
+    ],
+    "sentence": "Supply the first 50,000 characters in standard mode or relevant retrieved passages in retrieval mode (Table A1, pp. 1076–1078)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "280"
+    ],
+    "sentence": "[[E-F1]] **Primary: Overall agreement varied widely.** Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per model "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "66.1",
+     "65.4",
+     "65.0",
+     "12.9"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "Claude-Sonnet-4.6 led at 66.1%, ahead of o3 at 65.4% and Gemini-3.1-pro-preview at 65.0%; GPT-4o mini scored lowest at 12.9% (Figure 1, p. 1067)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "52.0"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 4, p. 1070"
+    ],
+    "sentence": "Median APPRAISE accuracy against the expert ratings was 52.0% (Figure 4, p. 1070)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "28",
+     "1066"
+    ],
+    "sentence": "[[E-F2]] **Primary: Balanced scoring changed the leader.** Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded the "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "66.9",
+     "65.5",
+     "65.4"
+    ],
+    "sentence": "Against expert APPRAISE ratings, o3 led at 66.9%, ahead of GROK-4 at 65.5% and Gemini-3.1-pro-preview at 65.4% (Classification Performance, p. 1066)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "63.3",
+     "30.9"
+    ],
+    "sentence": "Claude-Sonnet-4.6 scored 63.3%, while GPT-4o mini scored lowest at 30.9% against those ratings (Classification Performance, p. 1066)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "68.1",
+     "52.5",
+     "1,",
+     "3,"
+    ],
+    "sentence": "Gemini-3.1-pro-preview led on APPRAISE precision at 68.1%, versus a model median of 52.5% against expert ratings (Figure 1, p. 1067; Figure 3, p. 1069)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "61.3",
+     "61.4",
+     "1,"
+    ],
+    "sentence": "GROK-4’s leading APPRAISE recall is not yet confirmed by a human: the figure gives 61.3%, while the text gives a maximum of 61.4% (Figure 1, p. 1067; Classification Perfo"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "66.1",
+     "24.3"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "[[E-F4]] **Primary: Anthropic’s models differed substantially.** Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-4."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "63.3",
+     "33.4"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "Their macro F1 scores were 63.3% and 33.4%, respectively (Figure 1, p. 1067)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "65.4",
+     "66.9",
+     "12.9",
+     "30.9"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "[[E-F5]] **Primary: OpenAI’s models spanned both extremes.** Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GPT-"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "65.0",
+     "65.4",
+     "39.6",
+     "42.2"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "**Primary: Google’s Pro preview outscored Flash-Lite.** Against expert APPRAISE ratings, Gemini-3.1-pro-preview scored 65.0% accuracy and 65.4% macro F1, versus 39.6% and"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "61.8",
+     "65.5",
+     "13.6",
+     "31.0"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "[[E-F7]] **Primary: xAI’s configurations were not interchangeable.** Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and 31"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "55.7",
+     "51.4"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "**Primary: Meta’s accuracy and F1 leaders differed.** Against expert APPRAISE ratings, Llama-4 Scout had higher accuracy than Llama-3.1-8B, at 55.7% versus 51.4% (Figure "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "55.8",
+     "54.9"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "Llama-3.1-8B had the higher macro F1, at 55.8% versus 54.9% against the same ratings (Figure 1, p. 1067)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "52.1",
+     "51.8"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "**Primary: DeepSeek’s chat model scored higher.** Deepseek-chat had 52.1% APPRAISE accuracy versus 51.8% for Deepseek-reasoner against expert ratings (Figure 1, p. 1067)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "51.4",
+     "47.7"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 1067"
+    ],
+    "sentence": "Their macro F1 scores against those ratings were 51.4% and 47.7%, respectively (Figure 1, p. 1067)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.80",
+     "17.22",
+     "61.05"
+    ],
+    "sentence": "[[E-F10]] **Primary: Model appraisals took less time.** Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (Ass"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "5.0"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 4, p. 1070"
+    ],
+    "sentence": "The median across models was 5.0 minutes (Figure 4, p. 1070)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "17.22",
+     "61.05"
+    ],
+    "sentence": "**Secondary: The fastest models outpaced GROK-4.** GROK-4 took 17.22 minutes per APPRAISE appraisal, the longest model time, versus 61.05 minutes for human reviewers (Ass"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.80",
+     "1.57"
+    ],
+    "sentence": "Models in the fastest group averaged 0.80 to 1.57 minutes (Assessment Times, p. 1066)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.67"
+    ],
+    "sentence": "**Secondary: Expert reviewers also differed.** Before adjudication, agreement between expert reviewers on APPRAISE ratings was 0.67 by Cohen’s kappa, which adjusts for ch"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "95",
+     "0.60",
+     "0.74"
+    ],
+    "sentence": "The reported 95% confidence interval was 0.60 to 0.74 (Additional Analysis, p. 1066)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "66.1",
+     "55.7",
+     "1,",
+     "2,"
+    ],
+    "sentence": "**Secondary: The best closed model scored higher.** Against expert APPRAISE ratings, the leading closed model reached 66.1% accuracy, versus 55.7% for the leading open mo"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "69.29",
+     "38.75"
+    ],
+    "missing": [],
+    "cited": [
+     "Table C1, p. 1091"
+    ],
+    "sentence": "Against expert APPRAISE ratings, Claude-Sonnet-4.5 scored 69.29% accuracy on study design bias versus 38.75% on confounding bias (Table C1, p. 1091)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "42.86",
+     "92.86"
+    ],
+    "missing": [],
+    "cited": [
+     "Table C2, p. 1093"
+    ],
+    "sentence": "**Secondary: Leading models varied across reports.** Against expert APPRAISE ratings, o3 ranged from 42.86% to 92.86% accuracy across reports (Table C2, p. 1093)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "46.43",
+     "82.14"
+    ],
+    "sentence": "Claude-Sonnet-4.6 ranged from 46.43% to 82.14% against the same ratings, despite the authors describing performance across reports as consistent (Table C2, p. 1093; Addit"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "104",
+     "2,025,691"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 1064"
+    ],
+    "sentence": "**Tertiary: The test reports differed in scale.** The selected reports ranged from a medical record review with 104 participants to a registry cohort with 2,025,691 parti"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "partly",
+     "reason": "All accuracy figures and model rankings match the numbers list and spans, but the bullet refers to \"adjudicated expert ratings\" where the material only says \"human judgments\" and cites \"p. 1065\" for the 280 items that the numbers list places on \"1066\"."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "partly",
+     "reason": "All macro F1 values and model rankings match the numbers list and spans, but the bullet states that \"the benchmark excluded the descriptive items\" whereas the material only labels items 3 to 28 with \"bias item index\" and does not mention descriptive items."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The precision leader and median (68.1% and 52.5%) and the discrepancy in GROK-4 recall between Figure 1 (61.3%) and the text (61.4%) all match the numbers list, spans, and notes."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The accuracy (66.1% vs. 24.3%) and macro F1 (63.3% vs. 33.4%) figures for Claude-Sonnet-4.6 and Claude-Haiku-4.5 match the EVD node and Figure 1 numbers list."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "The accuracy (65.4% vs. 12.9%) and macro F1 (66.9% vs. 30.9%) figures for o3 and GPT-4o mini match the EVD node and Figure 1 numbers list."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The accuracy (61.8% vs. 13.6%) and macro F1 (65.5% vs. 31.0%) figures for GROK-4 and GROK-4.2 FNR match the EVD node and Figure 1 numbers list."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "partly",
+     "reason": "The model assessment time range (0.80 to 17.22 minutes), human mean (61.05 minutes), and model median (5.0 minutes) match the material, but the claim that \"The study did not measure how long experts would take to check or correct model ratings\" is not stated in the node, numbers list, or spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How accurately can LLMs assess risk of bias in research reports",
+    "prose": "How accurately can large language models assess bias in published real-world evidence reports compared with expert reviewers?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q2 - How accurately can LLMs assess risk of bias in research reports",
+    "prose": "How closely do models from different providers match expert judgments on a structured bias checklist?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Overall agreement varied widely",
+    "label": "EVD E-F1 - Claude-Sonnet-4.6 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last against human judgments (accuracy 66.1% vs. 12.9%; median across 40 models 52.0%).",
+    "headline": "Primary: Overall agreement varied widely",
+    "level": null,
+    "result": "Accuracy was the share of APPRAISE ratings that matched the adjudicated expert ratings, across 280 items per model (Outcomes and Statistical Analysis, p. 1065). Claude-Sonnet-4.6 led at 66.1%, ahead of o3 at 65.4% and Gemini-3.1-pro-preview at 65.0%; GPT-4o mini scored lowest at 12.9% (Figure 1, p. 1067). Median APPRAISE accuracy against the expert ratings was 52.0% (Figure 4, p. 1070)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Balanced scoring changed the leader",
+    "label": "EVD E-F2 - o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports on APPRAISE items 3-28 and ranked first and last against human judgments (F1 score 66.9% vs. 30.9%).",
+    "headline": "Primary: Balanced scoring changed the leader",
+    "level": null,
+    "result": "Macro F1 balances precision and recall, giving each response category equal weight; the benchmark excluded the descriptive items and scored APPRAISE items 3–28 (Outcomes and Statistical Analysis, pp. 1065–1066). Against expert APPRAISE ratings, o3 led at 66.9%, ahead of GROK-4 at 65.5% and Gemini-3.1-pro-preview at 65.4% (Classification Performance, p. 1066). Claude-Sonnet-4.6 scored 63.3%, while GPT-4o mini scored lowest at 30.9% against those ratings (Classification Performance, p. 1066)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Different models led precision and recall",
+    "label": "EVD E-F3 - Gemini-3.1-pro-preview and GROK-4 appraised 10 pharmacoepidemiology research reports with APPRAISE against human judgments, leading on precision and recall, respectively (precision 68.1%, median 52.5%; recall 61.3%, median 43.8%).",
+    "headline": "Primary: Different models led precision and recall",
+    "level": null,
+    "result": "Precision asks how often a model’s chosen category matches the experts; recall asks how often it finds the items experts assigned to that category. Gemini-3.1-pro-preview led on APPRAISE precision at 68.1%, versus a model median of 52.5% against expert ratings (Figure 1, p. 1067; Figure 3, p. 1069). GROK-4’s leading APPRAISE recall is not yet confirmed by a human: the figure gives 61.3%, while the text gives a maximum of 61.4% (Figure 1, p. 1067; Classification Performance, p. 1066)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Anthropic’s models differed substantially",
+    "label": "EVD E-F4 - Claude-sonnet-4.6 and Claude-haiku-4.5 appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among Anthropic models against human judgments (F1 score 63.3% vs. 33.4%; accuracy 66.1% vs. 24.3%).",
+    "headline": "Primary: Anthropic’s models differed substantially",
+    "level": null,
+    "result": "Against expert APPRAISE ratings, Claude-Sonnet-4.6 scored 66.1% accuracy versus 24.3% for Claude-Haiku-4.5 (Figure 1, p. 1067). Their macro F1 scores were 63.3% and 33.4%, respectively (Figure 1, p. 1067). The full provider ranking is not yet confirmed by a human."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary OpenAI’s models spanned both extremes",
+    "label": "EVD E-F5 - o3 and GPT-4o mini appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among OpenAI models against human judgments (F1 score 66.9% vs. 30.9%; accuracy 65.4% vs. 12.9%).",
+    "headline": "Primary: OpenAI’s models spanned both extremes",
+    "level": null,
+    "result": "Against expert APPRAISE ratings, o3 scored 65.4% accuracy and 66.9% macro F1, versus 12.9% and 30.9% for GPT-4o mini (Figure 1, p. 1067). The full provider ranking is not yet confirmed by a human."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary xAI’s configurations were not interchangeable",
+    "label": "EVD E-F7 - GROK-4 and GROK-4.2 FNR appraised 10 pharmacoepidemiology research reports with APPRAISE and ranked first and last among xAI models against human judgments (F1 score 65.5% vs. 31.0%; accuracy 61.8% vs. 13.6%).",
+    "headline": "Primary: xAI’s configurations were not interchangeable",
+    "level": null,
+    "result": "Against expert APPRAISE ratings, GROK-4 scored 61.8% accuracy and 65.5% macro F1, versus 13.6% and 31.0% for GROK-4.2 FNR (Figure 1, p. 1067). The full provider ranking is not yet confirmed by a human."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Model appraisals took less time",
+    "label": "EVD E-F10 - All 40 models appraised 10 pharmacoepidemiology research reports with APPRAISE faster than human reviewers (mean time per report 0.80-17.22 vs. 61.05 minutes; median across models 5.0 minutes).",
+    "headline": "Primary: Model appraisals took less time",
+    "level": null,
+    "result": "Models averaged 0.80 to 17.22 minutes per APPRAISE appraisal, compared with 61.05 minutes for human reviewers (Assessment Times, p. 1066). The median across models was 5.0 minutes (Figure 4, p. 1070). The study did not measure how long experts would take to check or correct model ratings."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs vary in how accurately they assess risk of bias in research reports",
+    "label": "CLM C-C1a - LLMs vary in how accurately they assess risk of bias in research reports.",
+    "prose": "Agreement with expert bias judgments varied widely by model. The results do not support treating models as interchangeable."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Even the best-performing LLMs have limited accuracy on structured risk-of-bias assessments",
+    "label": "CLM C-C2 - Even the best-performing LLMs have limited accuracy on structured risk-of-bias assessments.",
+    "prose": "Even the best-performing model disagreed with experts on a substantial share of the structured bias ratings."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can perform well across bias categories without leading in overall accuracy",
+    "label": "CLM C-C3 - LLMs can perform well across bias categories without leading in overall accuracy.",
+    "prose": "The model with the best balance of precision and recall did not have the highest overall accuracy. The choice of metric changes which model leads."
+   },
+   "C-C4b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Higher-capacity reasoning LLMs are better suited to detailed risk-of-bias appraisal",
+    "label": "CLM C-C4b - Higher-capacity reasoning LLMs are better suited to detailed risk-of-bias appraisal.",
+    "prose": "The authors suggest higher-capacity reasoning models for detailed appraisal. The benchmark compared finished systems, so it cannot isolate the effect of reasoning capacity."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs are better suited to assisting experts than replacing them in risk-of-bias appraisal",
+    "label": "CLM C-C5 - LLMs are better suited to assisting experts than replacing them in risk-of-bias appraisal.",
+    "prose": "The authors recommend using models to assist rather than replace experts. The benchmark shows faster draft ratings, not that a combined workflow saves time without sacrificing quality."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Small, selected sample",
+    "label": "CVT V-V1 - The 10 handpicked studies may not represent the range of pharmacoepidemiology research.",
+    "quote": "\"the sample may not fully capture the breadth of variability observed across all pharmacoepidemiology studies.\" (p. 1072)",
+    "headline": "Small, selected sample",
+    "prose": "Performance may differ on a broader set of observational research reports."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Judgment-based reference",
+    "label": "CVT V-V2 - The reference ratings still involve expert judgment after independent review and third-party adjudication.",
+    "quote": "\"Second, although human adjudication served as the reference standard, human assessments are inherently subject to variability.\" (p. 1072)",
+    "headline": "Judgment-based reference",
+    "prose": "A mismatch with the adjudicated rating is not necessarily an objectively wrong answer. \"human assessments are inherently subject to variability.\" is the authors’ point:"
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Limited report text",
+    "label": "CVT V-V3 - The 50,000-character input limit may have hidden relevant methods from models appraising longer reports.",
+    "quote": "\"relevant methodological details appearing beyond this threshold were inaccessible to the model during assessment\" (p. 1072)",
+    "headline": "Limited report text",
+    "prose": "Models may have missed relevant methods in longer reports."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Model versions change",
+    "label": "CVT V-V4 - The benchmark applies to the model versions tested, which developers may update or replace.",
+    "quote": "\"Developers update models continuously, and performance characteristics may differ in subsequent versions.\" (p. 1072)",
+    "headline": "Model versions change",
+    "prose": "These rankings apply to the versions tested."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Explanations were not checked",
+    "label": "CVT V-V5 - The benchmark checked final bias ratings, not whether the models' explanations were valid or coherent.",
+    "quote": "\"the study evaluated ﬁnal item-level classiﬁcation agreement but did not assess the validity or coherence of the model’s stated reasoning.\" (p. 1072)",
+    "headline": "Explanations were not checked",
+    "prose": "A model could match the expert rating without giving a sound reason."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Repeatability is unknown",
+    "label": "CVT V-V6 - The benchmark did not test whether models gave the same answers when run again with identical prompts.",
+    "quote": "\"classiﬁcation responses may vary across repeated runs using identical prompts, and the reproducibility of assessments was not evaluated.\" (p. 1072)",
+    "headline": "Repeatability is unknown",
+    "prose": "The benchmark did not establish whether the same model would give the same rating again."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - All mismatches counted equally",
+    "label": "CVT V-V7 - Scoring penalized every mismatch equally, even when one rating was closer to the expert judgment than another.",
+    "quote": "\"All misclassiﬁcations were treated equally regardless of degree of discordance.\" (p. 1072)",
+    "headline": "All mismatches counted equally",
+    "prose": "An uncertain answer received the same penalty as an answer that directly opposed the expert rating."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Prompt effects were not isolated",
+    "label": "CVT V-V8 - The benchmark did not test what changed when parts of the three-layer prompt were altered or removed.",
+    "quote": "\"prompt ablation or sensitivity analyses varying the prompting architecture were not conducted.\" (p. 1072)",
+    "headline": "Prompt effects were not isolated",
+    "prose": "The paper describes both standard and retrieval modes but does not report separate quantitative results for them."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "caption not found in the PDF"
+   },
+   {
+    "cited": "figure 1",
+    "error": "caption not found in the PDF"
+   },
+   {
+    "cited": "figure 2",
+    "error": "caption not found in the PDF"
+   },
+   {
+    "cited": "figure 3",
+    "error": "caption not found in the PDF"
+   },
+   {
+    "cited": "figure 4",
+    "error": "caption not found in the PDF"
+   }
+  ],
+  "grounding_placed": [],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": []
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 203.9,
+  "src_local": 10.9,
+  "src_paper": 214.8
+ }
+}

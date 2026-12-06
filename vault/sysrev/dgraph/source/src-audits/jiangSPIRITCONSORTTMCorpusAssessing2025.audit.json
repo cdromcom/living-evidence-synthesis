@@ -1,0 +1,1625 @@
+{
+ "status": "test, not validated",
+ "citekey": "jiangSPIRITCONSORTTMCorpusAssessing2025",
+ "citekey_resolution": {
+  "citekey": "jiangSPIRITCONSORTTMCorpusAssessing2025",
+  "how": "generated",
+  "doi": "10.1038/s41597-025-04629-1",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.1038/s41597-025-04629-1",
+   "arxiv_id": null,
+   "first_author": "jiang",
+   "title": "SPIRIT-CONSORT-TM: a corpus for assessing transparency of clinical trial protocol and results publications",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-05_o4-h1b",
+ "paper_folder": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H1-reporting-guidelines-and-misreporting/Jiang et al. - 2025 - SPIRIT-CONSORT-TM a corpus for assessing transparency of clinical trial protocol and results.pdf",
+  "sha256": "0e196abb965a525adba68c469d472c083ca112a269e8ec653ac7ba4652ec937a"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 9,
+   "partly": 2
+  }
+ },
+ "cost": {
+  "tokens_in": 62532,
+  "tokens_out": 3918,
+  "usd_batch_price": 0.0821,
+  "judge_usd_batch_price": 0.0764,
+  "tools_usd_batch_price": 0.0021,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:20:32+00:00",
+ "summary": {
+  "flags_for_human_examination": 28,
+  "numbers": {
+   "found_in_paper": 51
+  },
+  "quotes": {
+   "located": 8
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "matched": 16,
+    "cells": 16
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 8,
+   "not_on_cited_page": 13,
+   "ok": 7
+  },
+  "copied_tables": 1,
+  "summary_words": 103,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 1
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C2",
+   "C-C3a",
+   "C-C3b",
+   "C-C4a",
+   "C-C4b",
+   "C-C4c",
+   "E-F1",
+   "E-F10",
+   "E-F15",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q2",
+   "Q-Q4",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8"
+  ],
+  "left_out": [
+   "C-C1",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F20",
+   "E-F21",
+   "Q-Q1",
+   "Q-Q3"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Instruments & Guidelines": 2,
+   "Platforms & Apps": 1,
+   "PLMs": 2,
+   "Scripts & Packages": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word PURE"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word SPIRIT"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['6000'] has no table, figure or page citation",
+   "context": "**Sample.** The authors randomly sampled 6000 PubMed Central citations after excluding records without a ClinicalTrials.gov identifier (Trial selection, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['100'] has no table, figure or page citation",
+   "context": "They excluded pilot and feasibility studies and screened until they found 100 eligible protocol and main results pairs (Trial selection, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['30'] has no table, figure or page citation",
+   "context": "Have experts independently label the first 30 pairs, then reconcile disagreements (Data annotation and curation, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['70'] has no table, figure or page citation",
+   "context": "Assign each of the remaining 70 pairs to a single expert (Data annotation and curation, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['70', '10', '20'] has no table, figure or page citation",
+   "context": "Randomly assign 70 pairs to training, 10 to validation, and 20 to testing (Data Records, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.756', '0.729', '0.742'] not printed in ['Table 3, p. 10']",
+   "context": "Against expert sentence labels across both report types, PubMedBERT reached micro precision of 0.756, recall of 0.729, and F1 of 0.742 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.645'] not printed in ['Table 3, p. 10']",
+   "context": "Macro F1 was lower at 0.645 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.748'] not printed in ['Table 3, p. 10']",
+   "context": "Against expert SPIRIT sentence labels, PubMedBERT reached micro F1 of 0.748 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.668'] not printed in ['Table 3, p. 10']",
+   "context": "Giving each item equal weight yielded macro F1 of 0.668 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.748', '0.701'] not printed in ['Table 3, p. 10']",
+   "context": "Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macro F1 of 0.701 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.71', '0.67'] has no table, figure or page citation",
+   "context": "The authors reported higher scores than prior work, which reported micro F1 of 0.71 and macro F1 of 0.67 (NLP models and evaluation, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.887', '0.845'] not printed in ['Table 3, p. 10']",
+   "context": "Against expert article labels, the aggregated classifier and abstract rule reached micro precision of 0.887 and recall of 0.845 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.865', '0.742'] not printed in ['Table 3, p. 10']",
+   "context": "Article-level micro F1 was 0.865, compared with 0.742 at sentence level (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.761', '0.645'] not printed in ['Table 3, p. 10']",
+   "context": "Article-level macro F1 was 0.761, compared with 0.645 at sentence level (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.894', '0.748'] not printed in ['Table 3, p. 10']",
+   "context": "Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0.748 for sentences (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.810', '0.668'] not printed in ['Table 3, p. 10']",
+   "context": "Article-level macro F1 was 0.810, compared with 0.668 for sentences (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.921', '0.858'] not printed in ['Table 3, p. 10']",
+   "context": "Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of 0.858 (Table 3, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.90', '0.84'] has no table, figure or page citation",
+   "context": "Prior work reported micro F1 of 0.90 and macro F1 of 0.84 (NLP models and evaluation, p. 10)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.682', '0.773'] not printed in ['Table 2, p. 9']",
+   "context": "Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krippendorff’s alpha, a chance-adjusted measure (Table 2, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.566', '0.662'] not printed in ['Table 2, p. 9']",
+   "context": "Agreement on sentence label sets rose from 0.566 to 0.662 using the same measure with a distance that accounts for label overlap (Table 2, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['61.8', '75.6'] has no table, figure or page citation",
+   "context": "Experts found 61.8% of the SPIRIT items considered in protocols, compared with 75.6% of the CONSORT items considered in results reports (Article-level dataset, p. 8)."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F8: judged partly",
+   "reason": "The bullet states \"precision fell from 0.572 to 0.554\", which overstates a directional drop because the 95% confidence intervals overlap (\"0.572 [0.550-0.589]\" for baseline PURE vs \"0.554 [0.544-0.570]\" for the enhanced model).",
+   "bullet": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F9: judged partly",
+   "reason": "The bullet claims \"Known positive sentences improved baseline extraction scores\" and \"Both scores were higher\" without noting that the 95% confidence intervals overlap with all-sentence baseline scores (\"0.505 [0.479-0.540]\" vs \"0.462 [0.441-0.489]\" and \"0.604 [0.569-0.643]\" vs \"0.553 [0.524-0.584]\").",
+   "bullet": "- [[E-F9]] **Known positive sentences improved baseline extraction scores.** Primary evidence. On sentences with expert-marked terms, baseline PURE reached exac"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1 is cited but its caption was not found in the PDF, so no crop could be made"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3 is cited but its caption was not found in the PDF, so no crop could be made"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 4 is cited but its caption was not found in the PDF, so no crop could be made"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "PURE",
+    "SPIRIT"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C2",
+    "C-C3a",
+    "C-C3b",
+    "C-C4a",
+    "C-C4b",
+    "C-C4c",
+    "E-F1",
+    "E-F10",
+    "E-F15",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q2",
+    "Q-Q4",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "6000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Sample.** The authors randomly sampled 6000 PubMed Central citations after excluding records without a ClinicalTrials.gov identifier (Trial selection, p. 3). They exc"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     13
+    ],
+    "context": "- **Sample.** The authors randomly sampled 6000 PubMed Central citations after excluding records without a ClinicalTrials.gov identifier (Trial selection, p. 3). They exc"
+   },
+   {
+    "number": "30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     9,
+     10,
+     16
+    ],
+    "context": "2. Have experts independently label the first 30 pairs, then reconcile disagreements (Data annotation and curation, p. 6)."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "3. Assign each of the remaining 70 pairs to a single expert (Data annotation and curation, p. 6)."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "5. Randomly assign 70 pairs to training, 10 to validation, and 20 to testing (Data Records, p. 7)."
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     15
+    ],
+    "context": "5. Randomly assign 70 pairs to training, 10 to validation, and 20 to testing (Data Records, p. 7)."
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     15
+    ],
+    "context": "5. Randomly assign 70 pairs to training, 10 to validation, and 20 to testing (Data Records, p. 7)."
+   },
+   {
+    "number": "0.756",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     10
+    ],
+    "context": "- [[E-F1]] **Sentence classifier performed better on pooled labels.** Primary evidence. Against expert sentence labels across both report types, PubMedBERT reached micro "
+   },
+   {
+    "number": "0.729",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F1]] **Sentence classifier performed better on pooled labels.** Primary evidence. Against expert sentence labels across both report types, PubMedBERT reached micro "
+   },
+   {
+    "number": "0.742",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     10
+    ],
+    "context": "- [[E-F1]] **Sentence classifier performed better on pooled labels.** Primary evidence. Against expert sentence labels across both report types, PubMedBERT reached micro "
+   },
+   {
+    "number": "0.645",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F1]] **Sentence classifier performed better on pooled labels.** Primary evidence. Against expert sentence labels across both report types, PubMedBERT reached micro "
+   },
+   {
+    "number": "0.748",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F2]] **Protocol sentences showed uneven checklist detection.** Primary evidence. Against expert SPIRIT sentence labels, PubMedBERT reached micro F1 of 0.748 (Table "
+   },
+   {
+    "number": "0.668",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F2]] **Protocol sentences showed uneven checklist detection.** Primary evidence. Against expert SPIRIT sentence labels, PubMedBERT reached micro F1 of 0.748 (Table "
+   },
+   {
+    "number": "0.748",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F3]] **Results sentences scored above the prior benchmark.** Primary evidence. Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macr"
+   },
+   {
+    "number": "0.701",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F3]] **Results sentences scored above the prior benchmark.** Primary evidence. Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macr"
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     10
+    ],
+    "context": "- [[E-F3]] **Results sentences scored above the prior benchmark.** Primary evidence. Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macr"
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     10
+    ],
+    "context": "- [[E-F3]] **Results sentences scored above the prior benchmark.** Primary evidence. Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macr"
+   },
+   {
+    "number": "0.887",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reache"
+   },
+   {
+    "number": "0.845",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reache"
+   },
+   {
+    "number": "0.865",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     10
+    ],
+    "context": "- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reache"
+   },
+   {
+    "number": "0.742",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     10
+    ],
+    "context": "- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reache"
+   },
+   {
+    "number": "0.761",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reache"
+   },
+   {
+    "number": "0.645",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F4]] **Whole articles scored higher than individual sentences.** Primary evidence. Against expert article labels, the aggregated classifier and abstract rule reache"
+   },
+   {
+    "number": "0.894",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F5]] **Whole protocols showed stronger checklist item detection.** Primary evidence. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0"
+   },
+   {
+    "number": "0.748",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F5]] **Whole protocols showed stronger checklist item detection.** Primary evidence. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0"
+   },
+   {
+    "number": "0.810",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F5]] **Whole protocols showed stronger checklist item detection.** Primary evidence. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0"
+   },
+   {
+    "number": "0.668",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F5]] **Whole protocols showed stronger checklist item detection.** Primary evidence. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0"
+   },
+   {
+    "number": "0.921",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F6]] **Whole results reports scored above prior work.** Primary evidence. Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of"
+   },
+   {
+    "number": "0.858",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F6]] **Whole results reports scored above prior work.** Primary evidence. Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of"
+   },
+   {
+    "number": "0.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F6]] **Whole results reports scored above prior work.** Primary evidence. Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of"
+   },
+   {
+    "number": "0.84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- [[E-F6]] **Whole results reports scored above prior work.** Primary evidence. Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of"
+   },
+   {
+    "number": "0.462",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Baseline term extraction scored higher with overlap.** Primary evidence. Against expert term annotations across all test sentences, baseline PURE reached F1 "
+   },
+   {
+    "number": "0.553",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F7]] **Baseline term extraction scored higher with overlap.** Primary evidence. Against expert term annotations across all test sentences, baseline PURE reached F1 "
+   },
+   {
+    "number": "0.545",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     12
+    ],
+    "context": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 "
+   },
+   {
+    "number": "0.663",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     10,
+     12
+    ],
+    "context": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 "
+   },
+   {
+    "number": "0.390",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 "
+   },
+   {
+    "number": "0.537",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 "
+   },
+   {
+    "number": "0.572",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 "
+   },
+   {
+    "number": "0.554",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F8]] **Document structure raised term extraction F1.** Primary evidence. Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 "
+   },
+   {
+    "number": "0.505",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F9]] **Known positive sentences improved baseline extraction scores.** Primary evidence. On sentences with expert-marked terms, baseline PURE reached exact-match F1"
+   },
+   {
+    "number": "0.604",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F9]] **Known positive sentences improved baseline extraction scores.** Primary evidence. On sentences with expert-marked terms, baseline PURE reached exact-match F1"
+   },
+   {
+    "number": "0.613",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- [[E-F10]] **Enhanced extraction improved on known positive sentences.** Primary evidence. On sentences with expert-marked terms, enhanced PURE reached exact-match F1 of"
+   },
+   {
+    "number": "0.746",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     13
+    ],
+    "context": "- [[E-F10]] **Enhanced extraction improved on known positive sentences.** Primary evidence. On sentences with expert-marked terms, enhanced PURE reached exact-match F1 of"
+   },
+   {
+    "number": "0.682",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krip"
+   },
+   {
+    "number": "0.773",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krip"
+   },
+   {
+    "number": "0.566",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krip"
+   },
+   {
+    "number": "0.662",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krip"
+   },
+   {
+    "number": "0.599",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krip"
+   },
+   {
+    "number": "0.760",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Experts agreed more on articles than sentences.** Secondary evidence. Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krip"
+   },
+   {
+    "number": "61.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Protocols covered fewer of the items considered.** Tertiary evidence. Experts found 61.8% of the SPIRIT items considered in protocols, compared with 75.6% of the CONS"
+   },
+   {
+    "number": "75.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Protocols covered fewer of the items considered.** Tertiary evidence. Experts found 61.8% of the SPIRIT items considered in protocols, compared with 75.6% of the CONS"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "All included publications were available in PubMed Central, which may not be representative of all RCT publications",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   },
+   {
+    "quote": "Some checklist items are reported infrequently and thus not well-represented in the corpus",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   },
+   {
+    "quote": "we did not annotate whether each item was reported as recommended in the guidelines.",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   },
+   {
+    "quote": "We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   },
+   {
+    "quote": "further external validation is needed to assess their generalizability.",
+    "found": true,
+    "pdf_pages": [
+     13
+    ],
+    "printed_pages": [
+     "13"
+    ],
+    "cited_printed": "13",
+    "page_ok": true
+   },
+   {
+    "quote": "We excluded term mentions with disjoint spans from training and evaluation",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator.",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "are broad and subjective, so we did not believe they could be assessed reliably.",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "4"
+    ],
+    "cited_printed": "4",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 103,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 7,
+    "printed_page": "7",
+    "cells": 16,
+    "matched": 16,
+    "by_result": {
+     "exact": 16
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "6000"
+    ],
+    "sentence": "**Sample.** The authors randomly sampled 6000 PubMed Central citations after excluding records without a ClinicalTrials.gov identifier (Trial selection, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "100"
+    ],
+    "sentence": "They excluded pilot and feasibility studies and screened until they found 100 eligible protocol and main results pairs (Trial selection, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "30"
+    ],
+    "sentence": "Have experts independently label the first 30 pairs, then reconcile disagreements (Data annotation and curation, p. 6)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "70"
+    ],
+    "sentence": "Assign each of the remaining 70 pairs to a single expert (Data annotation and curation, p. 6)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "70",
+     "10",
+     "20"
+    ],
+    "sentence": "Randomly assign 70 pairs to training, 10 to validation, and 20 to testing (Data Records, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.756",
+     "0.729",
+     "0.742"
+    ],
+    "missing": [
+     "0.756",
+     "0.729",
+     "0.742"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Against expert sentence labels across both report types, PubMedBERT reached micro precision of 0.756, recall of 0.729, and F1 of 0.742 (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.645"
+    ],
+    "missing": [
+     "0.645"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Macro F1 was lower at 0.645 (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.748"
+    ],
+    "missing": [
+     "0.748"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Against expert SPIRIT sentence labels, PubMedBERT reached micro F1 of 0.748 (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.668"
+    ],
+    "missing": [
+     "0.668"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Giving each item equal weight yielded macro F1 of 0.668 (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.748",
+     "0.701"
+    ],
+    "missing": [
+     "0.748",
+     "0.701"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macro F1 of 0.701 (Table 3, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.71",
+     "0.67"
+    ],
+    "sentence": "The authors reported higher scores than prior work, which reported micro F1 of 0.71 and macro F1 of 0.67 (NLP models and evaluation, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.887",
+     "0.845"
+    ],
+    "missing": [
+     "0.887",
+     "0.845"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Against expert article labels, the aggregated classifier and abstract rule reached micro precision of 0.887 and recall of 0.845 (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.865",
+     "0.742"
+    ],
+    "missing": [
+     "0.865",
+     "0.742"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Article-level micro F1 was 0.865, compared with 0.742 at sentence level (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.761",
+     "0.645"
+    ],
+    "missing": [
+     "0.761",
+     "0.645"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Article-level macro F1 was 0.761, compared with 0.645 at sentence level (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.894",
+     "0.748"
+    ],
+    "missing": [
+     "0.894",
+     "0.748"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0.748 for sentences (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.810",
+     "0.668"
+    ],
+    "missing": [
+     "0.810",
+     "0.668"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Article-level macro F1 was 0.810, compared with 0.668 for sentences (Table 3, p. 10)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.921",
+     "0.858"
+    ],
+    "missing": [
+     "0.921",
+     "0.858"
+    ],
+    "cited": [
+     "Table 3, p. 10"
+    ],
+    "sentence": "Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of 0.858 (Table 3, p. 10)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.90",
+     "0.84"
+    ],
+    "sentence": "Prior work reported micro F1 of 0.90 and macro F1 of 0.84 (NLP models and evaluation, p. 10)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.462"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "Against expert term annotations across all test sentences, baseline PURE reached F1 of 0.462 when the text boundaries and label had to match exactly (Table 4, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.553"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "F1 rose to 0.553 when overlapping text counted, provided the label still matched (Table 4, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.545",
+     "0.663"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 of 0.545 and overlap F1 of 0.663, both above baseline (Table 4, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.390",
+     "0.537",
+     "0.572",
+     "0.554"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 12"
+    ],
+    "sentence": "Exact-match recall rose from 0.390 to 0.537, while precision fell from 0.572 to 0.554 (Table 4, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.505",
+     "0.604"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 13"
+    ],
+    "sentence": "On sentences with expert-marked terms, baseline PURE reached exact-match F1 of 0.505 and overlap F1 of 0.604 (Table 4, p. 13)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.613",
+     "0.746"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 4, p. 13"
+    ],
+    "sentence": "On sentences with expert-marked terms, enhanced PURE reached exact-match F1 of 0.613 and overlap F1 of 0.746, both above baseline (Table 4, p. 13)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.682",
+     "0.773"
+    ],
+    "missing": [
+     "0.682",
+     "0.773"
+    ],
+    "cited": [
+     "Table 2, p. 9"
+    ],
+    "sentence": "Expert agreement on article labels rose from 0.682 to 0.773 across annotation stages, using Krippendorff’s alpha, a chance-adjusted measure (Table 2, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.566",
+     "0.662"
+    ],
+    "missing": [
+     "0.566",
+     "0.662"
+    ],
+    "cited": [
+     "Table 2, p. 9"
+    ],
+    "sentence": "Agreement on sentence label sets rose from 0.566 to 0.662 using the same measure with a distance that accounts for label overlap (Table 2, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.599",
+     "0.760"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 9"
+    ],
+    "sentence": "In the final stage, expert term agreement was 0.599 F1 for exact spans and 0.760 F1 when overlap counted (Table 2, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "61.8",
+     "75.6"
+    ],
+    "sentence": "Experts found 61.8% of the SPIRIT items considered in protocols, compared with 75.6% of the CONSORT items considered in results reports (Article-level dataset, p. 8)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All reported micro and macro metrics, model details, and Table 3 page 10 citations match the evidence node and numbers list."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "Both SPIRIT sentence-level F1 scores, the model attribution, and the Table 3 page 10 citations match the numbers list and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All CONSORT sentence-level F1 scores, prior benchmark values, and page 10 citations match the evidence node, numbers list, and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "All article-level metrics, sentence-level comparator F1 values, and Table 3 page 10 citations match the extracted numbers with non-overlapping confidence intervals."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "All SPIRIT article-level and sentence-level F1 comparisons match Table 3 page 10 with non-overlapping confidence intervals."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "The CONSORT article-level F1 scores and prior work comparator values match Table 3 and page 10 spans."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The baseline PURE strict and lenient F1 scores and evaluation descriptions match the evidence node and Table 4 page 12 numbers."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "partly",
+     "reason": "The bullet states \"precision fell from 0.572 to 0.554\", which overstates a directional drop because the 95% confidence intervals overlap (\"0.572 [0.550-0.589]\" for baseline PURE vs \"0.554 [0.544-0.570]\" for the enhanced model)."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "partly",
+     "reason": "The bullet claims \"Known positive sentences improved baseline extraction scores\" and \"Both scores were higher\" without noting that the 95% confidence intervals overlap with all-sentence baseline scores (\"0.505 [0.479-0.540]\" vs \"0.462 [0.441-0.489]\" and \"0.604 [0.569-0.643]\" vs \"0.553 [0.524-0.584]\")."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The enhanced PURE F1 scores on positive sentences, their non-overlapping gains over baseline, and the note that experts identified the positive sentences match Table 4 page 13 and the finding."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "supported",
+     "reason": "The qualitative comparison of standardized mentions against long or confusable terms and the role of overlap scoring match the secondary evidence node and finding."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can language models evaluate research reports' alignment with reporting guidelines",
+    "label": "QUE Q-Q2 - How accurately can language models evaluate research reports' alignment with reporting guidelines",
+    "prose": "How accurately can language models tell whether trial protocols and results reports cover the items their reporting guidelines call for?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can language models identify reporting checklist items at different levels of detail",
+    "label": "QUE Q-Q4 - How accurately can language models identify reporting checklist items at different levels of detail",
+    "prose": "How accurately can language models detect checklist items across whole articles, locate relevant sentences, and extract specific words or phrases?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Sentence classifier performed better on pooled labels",
+    "label": "EVD E-F1 - PubMedBERT checked sentences from PubMed Central trial protocols and results reports for SPIRIT and CONSORT items against expert labels (F1 score 0.742 overall).",
+    "headline": "Sentence classifier performed better on pooled labels",
+    "level": "Primary evidence",
+    "result": "Against expert sentence labels across both report types, PubMedBERT reached micro precision of 0.756, recall of 0.729, and F1 of 0.742 (Table 3, p. 10). Macro F1 was lower at 0.645 (Table 3, p. 10)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Protocol sentences showed uneven checklist detection",
+    "label": "EVD E-F2 - PubMedBERT checked sentences from PubMed Central trial protocols for SPIRIT items against expert labels (F1 score 0.748).",
+    "headline": "Protocol sentences showed uneven checklist detection",
+    "level": "Primary evidence",
+    "result": "Against expert SPIRIT sentence labels, PubMedBERT reached micro F1 of 0.748 (Table 3, p. 10). Giving each item equal weight yielded macro F1 of 0.668 (Table 3, p. 10)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Results sentences scored above the prior benchmark",
+    "label": "EVD E-F3 - PubMedBERT checked sentences from PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score 0.748 vs. 0.71).",
+    "headline": "Results sentences scored above the prior benchmark",
+    "level": "Primary evidence",
+    "result": "Against expert CONSORT sentence labels, PubMedBERT reached micro F1 of 0.748 and macro F1 of 0.701 (Table 3, p. 10). The authors reported higher scores than prior work, which reported micro F1 of 0.71 and macro F1 of 0.67 (NLP models and evaluation, p. 10)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Whole articles scored higher than individual sentences",
+    "label": "EVD E-F4 - PubMedBERT and a structured abstract rule checked whole trial protocols and results reports from PubMed Central for SPIRIT and CONSORT items against expert labels (F1 score 0.865 overall).",
+    "headline": "Whole articles scored higher than individual sentences",
+    "level": "Primary evidence",
+    "result": "Against expert article labels, the aggregated classifier and abstract rule reached micro precision of 0.887 and recall of 0.845 (Table 3, p. 10). Article-level micro F1 was 0.865, compared with 0.742 at sentence level (Table 3, p. 10). Article-level macro F1 was 0.761, compared with 0.645 at sentence level (Table 3, p. 10)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Whole protocols showed stronger checklist item detection",
+    "label": "EVD E-F5 - PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score 0.894).",
+    "headline": "Whole protocols showed stronger checklist item detection",
+    "level": "Primary evidence",
+    "result": "Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0.748 for sentences (Table 3, p. 10). Article-level macro F1 was 0.810, compared with 0.668 for sentences (Table 3, p. 10)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Whole results reports scored above prior work",
+    "label": "EVD E-F6 - PubMedBERT and a structured abstract rule checked whole PubMed Central trial results reports for CONSORT items against expert labels and scored above the prior CONSORT-TM benchmark (F1 score 0.921 vs. 0.90).",
+    "headline": "Whole results reports scored above prior work",
+    "level": "Primary evidence",
+    "result": "Against expert CONSORT article labels, the model reached micro F1 of 0.921 and macro F1 of 0.858 (Table 3, p. 10). Prior work reported micro F1 of 0.90 and macro F1 of 0.84 (NLP models and evaluation, p. 10)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Baseline term extraction scored higher with overlap",
+    "label": "EVD E-F7 - Baseline PURE with PubMedBERT extracted checklist terms from all test sentences in PubMed Central trial protocols and results reports, scored against expert annotations (F1 score 0.462 for exact matches; 0.553 allowing overlap).",
+    "headline": "Baseline term extraction scored higher with overlap",
+    "level": "Primary evidence",
+    "result": "Against expert term annotations across all test sentences, baseline PURE reached F1 of 0.462 when the text boundaries and label had to match exactly (Table 4, p. 12). F1 rose to 0.553 when overlapping text counted, provided the label still matched (Table 4, p. 12)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Document structure raised term extraction F1",
+    "label": "EVD E-F8 - Bespoke PURE with PubMedBERT improved on baseline PURE at extracting expert-marked checklist terms across all test sentences in PubMed Central trial protocols and results reports (F1 score 0.545 for exact matches; 0.663 allowing overlap).",
+    "headline": "Document structure raised term extraction F1",
+    "level": "Primary evidence",
+    "result": "Against expert annotations across all test sentences, enhanced PURE reached exact-match F1 of 0.545 and overlap F1 of 0.663, both above baseline (Table 4, p. 12). Exact-match recall rose from 0.390 to 0.537, while precision fell from 0.572 to 0.554 (Table 4, p. 12)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Known positive sentences improved baseline extraction scores",
+    "label": "EVD E-F9 - Baseline PURE with PubMedBERT extracted checklist terms from PubMed Central trial protocols and results reports, scoring only sentences with expert-marked terms (F1 score 0.505 for exact matches; 0.604 allowing overlap).",
+    "headline": "Known positive sentences improved baseline extraction scores",
+    "level": "Primary evidence",
+    "result": "On sentences with expert-marked terms, baseline PURE reached exact-match F1 of 0.505 and overlap F1 of 0.604 (Table 4, p. 13). Both scores were higher than when the baseline processed all test sentences (Table 4, pp. 12–13)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Enhanced extraction improved on known positive sentences",
+    "label": "EVD E-F10 - Bespoke PURE with PubMedBERT improved on baseline PURE at extracting checklist terms in PubMed Central trial protocols and results reports when scored only on sentences with expert-marked terms (F1 score 0.613 exact; 0.746 allowing overlap).",
+    "headline": "Enhanced extraction improved on known positive sentences",
+    "level": "Primary evidence",
+    "result": "On sentences with expert-marked terms, enhanced PURE reached exact-match F1 of 0.613 and overlap F1 of 0.746, both above baseline (Table 4, p. 13). Experts identified the positive sentences, so this comparison did not test an automated screening step."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Standard terms were easier to extract",
+    "label": "EVD E-F15 - Baseline and enhanced PURE, tested against expert spans in PubMed Central trial reports, did well on standard terms such as registry numbers but scored lower on some long or easily confused terms, with large exact vs. overlap gaps for long spans.",
+    "headline": "Standard terms were easier to extract",
+    "level": "Secondary evidence",
+    "result": "Compared with expert annotations, PURE handled standardized mentions such as registry numbers better than some long phrases or easily confused labels. Overlap scoring helped more for some longer phrases because the models struggled to match their exact boundaries."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Baseline language models identify trial reporting checklist items reasonably well, but still make errors",
+    "label": "CLM C-C2 - Baseline language models identify trial reporting checklist items reasonably well, but still make errors.",
+    "prose": "The benchmark models detected many checklist items but missed some rare items and confused similar labels."
+   },
+   "C-C3a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Language models may be useful for detecting reporting checklist items in whole trial publications",
+    "label": "CLM C-C3a - Language models may be useful for detecting reporting checklist items in whole trial publications.",
+    "prose": "Whole-article detection may be useful for initial screening. A flagged item gives a reviewer somewhere to look, but does not show that the report meets the recommendation."
+   },
+   "C-C3b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Language models still need improvement in finding the sentences that report trial checklist items",
+    "label": "CLM C-C3b - Language models still need improvement in finding the sentences that report trial checklist items.",
+    "prose": "Finding the sentences that report checklist items still needs improvement, even when the model can detect those items somewhere in the article."
+   },
+   "C-C4a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Term extraction models struggle to find the exact boundaries of text that reports checklist items",
+    "label": "CLM C-C4a - Term extraction models struggle to find the exact boundaries of text that reports checklist items.",
+    "prose": "Term extraction models struggled to match the exact boundaries of relevant text. Overlap scores were higher than exact-match scores, especially for some long phrases."
+   },
+   "C-C4b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Section headings and sentence positions help models extract checklist terms from trial publications",
+    "label": "CLM C-C4b - Section headings and sentence positions help models extract checklist terms from trial publications.",
+    "prose": "Adding section headings and sentence positions together improved term extraction compared with baseline PURE. The reported comparison does not isolate the contribution of either feature."
+   },
+   "C-C4c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Screening sentences for checklist items before extracting terms may improve term extraction",
+    "label": "CLM C-C4c - Screening sentences for checklist items before extracting terms may improve term extraction.",
+    "prose": "Screening sentences before extracting terms may improve precision. The authors tested this idea using expert-marked positive sentences, not predictions from a screening model."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Source coverage",
+    "label": "CVT V-V1 - PubMed Central trial publications may not represent all randomized trial publications.",
+    "quote": "\"All included publications were available in PubMed Central, which may not be representative of all RCT publications\" (p. 13)",
+    "headline": "Source coverage",
+    "prose": "PubMed Central articles may not represent the wider trial literature."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Rare checklist items",
+    "label": "CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.",
+    "quote": "\"Some checklist items are reported infrequently and thus not well-represented in the corpus\" (p. 13)",
+    "headline": "Rare checklist items",
+    "prose": "Overall scores can hide weak performance on items with few examples."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Presence, not adherence",
+    "label": "CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.",
+    "quote": "\"we did not annotate whether each item was reported as recommended in the guidelines.\" (p. 13)",
+    "headline": "Presence, not adherence",
+    "prose": "The labels show where a report discusses an item, not whether the reporting meets the guideline."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Trial design",
+    "label": "CVT V-V4 - The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.",
+    "quote": "\"We focused on parallel group trials about intervention effectiveness because those are the trials to which SPIRIT and CONSORT apply directly\" (p. 13)",
+    "headline": "Trial design",
+    "prose": "The results do not establish performance on trial designs that need guideline extensions."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - No external validation",
+    "label": "CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.",
+    "quote": "\"further external validation is needed to assess their generalizability.\" (p. 13)",
+    "headline": "No external validation",
+    "prose": "The authors evaluated the models only on their curated test set."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Discontinuous terms",
+    "label": "CVT V-V6 - The term extraction benchmark excluded annotations whose words did not form a continuous span.",
+    "quote": "\"We excluded term mentions with disjoint spans from training and evaluation\" (p. 11)",
+    "headline": "Discontinuous terms",
+    "prose": "Extraction scores do not show whether the model can find terms split across separate spans."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Single annotation after reconciliation",
+    "label": "CVT V-V7 - After the initial double annotation, only one expert labeled each remaining protocol and results pair.",
+    "quote": "\"After this iteration, each pair of articles in the remaining 70 pairs was annotated by a single annotator.\" (p. 6)",
+    "headline": "Single annotation after reconciliation",
+    "prose": "Later pairs did not receive an independent second annotation."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Selected checklist items",
+    "label": "CVT V-V8 - The annotations omitted some broad, subjective, or rarely reported guideline items.",
+    "quote": "\"are broad and subjective, so we did not believe they could be assessed reliably.\" (p. 4)",
+    "headline": "Selected checklist items",
+    "prose": "The benchmark omitted some broad, subjective, or rarely reported items. The authors said the SPIRIT background and rationale items"
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "caption not found in the PDF"
+   },
+   {
+    "cited": "table 2",
+    "file": "jiangSPIRITCONSORTTMCorpusAssessing2025-src-table2-p9.png",
+    "pdf_page": 9,
+    "bbox": [
+     104.3,
+     288.4,
+     510.7,
+     762.3
+    ],
+    "caption": "Table 2. IAA calculated at different levels of the corpus. 30 trials (60 publications) are included in IAA calculation. For the term-level dataset, we calculated IAA using F1 score42, treating one annotator’s labels as ground truth and the other’s as predictions. Both exact and approximate matching (allowing term overlaps) were considered. In stage 1 annotation (articles 001-005), IAA averaged 0.3 (exact) and 0.5 (approximate). In stage 2 (articles 006-019), IAA improved to 0.548 (exact) and 0.741 (approximate). In stage 3 (articles 020-030), IAA further increased to 0.599 (exact) and 0.76 (approximate). NLP models and evaluation We used the annotated sentence-level and term-level datasets to train NLP models that predict the reporting of checklist items. In this subsection, we describe the NLP methods used, evaluation metrics, and report performance of the models. We did not train a separate article-level model; article-level binary predictions were simply derived from sentence-level predictions. Sentence-level prediction model For sentence-level predictions, we retrained the multi-label text classification model that yielded best performance in our prior work34. The model encodes the input text using the PubMedBERT pre-trained encoder43 and feeds the resulting [CLS] token representation into a sigmoid-activated classification head for final prediction. The input text consists of three sentences (preceding, target, and trailing sentences) separated by [SEP] tokens and prepended by the [CLS] token. The corresponding section headers are also prepended to the start of each sentence. We refer the reader to Jiang et al.34 for further details on the model. To make the most efficient use of the annotated data, we trained a single model using 82 items. For the remaining item (2_Abstract_structured), which is an article-level item only and indicates whether the article includes a structured abstract, we integrated a rule-based method developed in previous work34. Despite developing a single comprehensive model, our evaluation considers SPIRIT and CONSORT subsets of the checklist items on protocol and results publications, respectively. This is because a user of this model is most likely to assess a protocol using SPIRIT items or a final report using CONSORT items, rather than using all 83 items for assessing adherence. For the experiments,",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1130,
+     1317
+    ]
+   },
+   {
+    "cited": "table 3",
+    "error": "caption not found in the PDF"
+   },
+   {
+    "cited": "table 4",
+    "error": "caption not found in the PDF"
+   }
+  ],
+  "grounding_placed": [
+   "table 2"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "jiangSPIRITCONSORTTMCorpusAssessing2025-src-table2-p9.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 185.1,
+  "src_local": 3.8,
+  "src_paper": 188.9
+ }
+}

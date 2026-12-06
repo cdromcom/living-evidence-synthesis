@@ -17,11 +17,39 @@ tags:
   - "dg/que"
   - "paper/tyserAIDrivenReviewSystems2024"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "2"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+summary: "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
+que_tier: primary
+que_tier_reason: "quality of AI review against human review"
+answers_RQ: "P, I, O"
+taskType: "Review generation and recommendation"
 ---
 
 ## Question
@@ -45,7 +73,7 @@ How do LLM-generated peer reviews compare to human-generated peer reviews in qua
 
 > [!info] Quotes
 >
-> "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences." (Bougie and Watanabe, 2024, p. 2, Introduction)
+> "GAR is designed to address two key challenges in the peer review process: (1) providing researchers with early-stage, high-quality feedback across several aspects, such as novelty, significance, technical soundness, and clarity, and (2) predicting acceptance likelihood at major conferences."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 2, Introduction">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 2
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 2, Introduction, highlighted on the page.
@@ -85,7 +113,7 @@ None recorded. The extraction does not yet say whether an evidence item supports
 
 > [!info] Quotes
 >
-> "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons." (Tyser et al., 2024, p. 1, Abstract)
+> "We evaluate the alignment of automatic paper reviews with human reviews using an arena of human preferences by pairwise comparisons."<span class="cite" data-cite="Tyser et al., 2024, p. 1, Abstract">2</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Tyser et al., 2024, p. 1, Abstract, highlighted on the page.
@@ -123,3 +151,39 @@ None recorded. The extraction does not yet say whether an evidence item supports
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality? |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22517-e963-77a2-a34f-90afb2536fd4 |
+| `draftID` | Q-Q3 |
+| `title` | How do LLM-generated peer reviews compare to human-generated peer reviews in quality? |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/que; paper/tyserAIDrivenReviewSystems2024; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 2 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `summary` | How do LLM-generated peer reviews compare to human-generated peer reviews in quality? |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+| `que_tier` | primary |
+| `que_tier_reason` | quality of AI review against human review |
+| `answers_RQ` | P, I, O |
+| `taskType` | Review generation and recommendation |
+
+</details>

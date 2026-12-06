@@ -1,0 +1,4412 @@
+{
+ "status": "test, not validated",
+ "citekey": "mostafaNoveltyReviewerLargeScale2026",
+ "citekey_resolution": {
+  "citekey": "mostafaNoveltyReviewerLargeScale2026",
+  "how": "given",
+  "doi": "10.48550/arxiv.2602.06054",
+  "evidence": "passed with --citekey",
+  "meta": {
+   "doi": "10.48550/arxiv.2602.06054",
+   "arxiv_id": "2602.06054",
+   "first_author": "mostafa",
+   "title": "Novelty Reviewer: A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_e1-novelty",
+ "paper_folder": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Mostafa et al. - 2026 - Novelty Reviewer A Large-Scale Dataset and Model for Reviewer-Aligned Novelty Assessment.pdf",
+  "sha256": "a753e856a913741b3fffd99b40458cdcf28c5001df9fe6e70806a9fe7c00edcc"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 26,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 70575,
+  "tokens_out": 5887,
+  "usd_batch_price": 0.1,
+  "judge_usd_batch_price": 0.1285,
+  "tools_usd_batch_price": 0.0031,
+  "seconds_submit_to_answer": 164.7
+ },
+ "date_utc": "2026-12-06T01:29:34+00:00",
+ "summary": {
+  "flags_for_human_examination": 84,
+  "numbers": {
+   "found_in_paper": 201
+  },
+  "quotes": {
+   "not_located": 1,
+   "located": 4
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 42,
+    "status": "checked",
+    "matched": 0,
+    "cells": 35
+   }
+  ],
+  "style_flags": 1,
+  "cited_numbers": {
+   "uncited": 2,
+   "not_on_cited_page": 42,
+   "ok": 13
+  },
+  "copied_tables": 1,
+  "summary_words": 110,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C1c",
+   "C-C1d",
+   "C-C1e",
+   "C-C2a",
+   "C-C2b",
+   "C-C3",
+   "C-C4",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F20",
+   "E-F21",
+   "E-F22",
+   "E-F23",
+   "E-F24",
+   "E-F25",
+   "E-F26",
+   "E-F27",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5"
+  ],
+  "left_out": [
+   "E-F28",
+   "E-F29",
+   "E-F30",
+   "E-F31",
+   "E-F32"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 8,
+   "Platforms & Apps": 1,
+   "Other": 4
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word ECNA"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word MIDL"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.3', '4.1', '5.1', '9'] has no table, figure or page citation",
+   "context": "**Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and 9"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['37,899', '102,021'] not printed in ['Table 1, p. 4']",
+   "context": "**Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.62', '0.3777', '0.3187', '0.3231'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.323"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.7603', '7.824', '0.78', '0.84'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also led on E–C NLI (0.7603), LLM judge (7.824), BERTScore (0.78), and AlignScore (0.84) (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.60', '0.3125', '0.3066', '0.3012'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0.30"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.7421', '7.523', '0.77', '0.81'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also trailed the retrieval version: E–C NLI 0.7421, LLM judge 7.523, BERTScore 0.77, and AlignScore 0.81 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.53', '0.2053', '0.2950', '0.2268'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F1,"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.6659', '7.033', '0.72', '0.79'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.6659, LLM judge 7.033, BERTScore 0.72, and AlignScore 0.79 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.15', '0.1621', '0.2797', '0.0894'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, and "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.4832', '5.492', '0.67', '0.65'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.4832, LLM judge 5.492, BERTScore 0.67, and AlignScore 0.65 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.07', '0.1537', '0.2574', '0.0389'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 F1"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5529', '3.566', '0.55', '0.58'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5529, LLM judge 3.566, BERTScore 0.55, and AlignScore 0.58 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.05', '0.2620', '0.2516', '0.0261'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, be"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.4498', '6.992', '0.48', '0.52'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.4498, LLM judge 6.992, BERTScore 0.48, and AlignScore 0.52 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.06', '0.2121', '0.2531', '0.0294'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both No"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5436', '5.614', '0.63', '0.60'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5436, LLM judge 5.614, BERTScore 0.63, and AlignScore 0.60 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.33', '0.1720', '0.2893', '0.1613'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613 F"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.6816', '5.871', '0.71', '0.77'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.6816, LLM judge 5.871, BERTScore 0.71, and AlignScore 0.77 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.08', '0.1991', '0.2026', '0.0850'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, below"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5139', '6.186', '0.62', '0.67'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5139, LLM judge 6.186, BERTScore 0.62, and AlignScore 0.67 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.76', '0.3033', '0.2721', '0.2902'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 recall"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.7512', '7.664', '0.79', '0.81'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also led on E–C NLI (0.7512), LLM judge (7.664), BERTScore (0.79), and AlignScore (0.81) (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.73', '0.2921', '0.2552', '0.2801'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, 0."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.7422', '7.613', '0.78', '0.80'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations trailed the retrieval version: E–C NLI 0.7422, LLM judge 7.613, BERTScore 0.78, and AlignScore 0.80 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.61', '0.2384', '0.2417', '0.2479'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, below "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.6913', '7.184', '0.73', '0.79'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.6913, LLM judge 7.184, BERTScore 0.73, and AlignScore 0.79 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.22', '0.1815', '0.2268', '0.1176'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, belo"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5214', '5.883', '0.69', '0.68'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5214, LLM judge 5.883, BERTScore 0.69, and AlignScore 0.68 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.11', '0.1692', '0.2143', '0.0621'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1, b"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5741', '4.021', '0.57', '0.55'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5741, LLM judge 4.021, BERTScore 0.57, and AlignScore 0.55 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.09', '0.2718', '0.2331', '0.0413'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, below"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.4687', '7.102', '0.49', '0.46'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.4687, LLM judge 7.102, BERTScore 0.49, and AlignScore 0.46 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.10', '0.2264', '0.2299', '0.0482'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Novel"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5568', '5.947', '0.64', '0.61'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5568, LLM judge 5.947, BERTScore 0.64, and AlignScore 0.61 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.41', '0.2017', '0.2476', '0.1891'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below bo"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.7034', '6.214', '0.72', '0.76'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.7034, LLM judge 6.214, BERTScore 0.72, and AlignScore 0.76 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.14', '0.2146', '0.1984', '0.0938'] not printed in ['Table 2, p. 11']",
+   "context": "[[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below bo"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.5362', '6.447', '0.63', '0.68'] not printed in ['Table 2, p. 11']",
+   "context": "Its explanations also scored lower: E–C NLI 0.5362, LLM judge 6.447, BERTScore 0.63, and AlignScore 0.68 (Table 2, p. 11)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['500', '0.78'] not printed in ['Section 3.4, p. 1']",
+   "context": "**Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences (Sec"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.79'] not printed in ['Section 3.4, p. 1']",
+   "context": "The summary comparison with source reviews yielded an E–C NLI score of 0.79 (Section 3.4, p. 1)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['500', '83'] not printed in ['Section 3.4, p. 1']",
+   "context": "**Secondary: An expert checked the aggregate labels.** On a separate sample of 500 reports, the LLM’s novelty label matched the expert’s label in 83% of cases (Section 3."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['18,727', '12,477,', '6,695'] not printed in ['Section 3.3, p. 1']",
+   "context": "**Secondary: Reviewers did not always agree.** The aggregation recorded unanimous novelty judgments for 18,727 reports, majority agreement for 12,477, and evenly split ju"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['4,963', '2022', '15,934', '2025'] not printed in ['Table 1, p. 4']",
+   "context": "**Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. 4)"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['12'] has no table, figure or page citation",
+   "context": "\"The retrieval pipeline currently depends on the coverage and quality of external scholarly databases (Semantic Scholar).\" (pp. 11–12)"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "The retrieval pipeline currently depends on the coverage and quality of external scholarly databases (Semantic Scholar)."
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 0: copy 'Venue' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 1: copy '' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 2: copy '2022' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 3: copy '2023' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 4: copy '2024' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 5: copy '2025' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 6: copy 'Total' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 0: copy 'ICLR' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 1: copy 'Papers' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 2: copy '2,420' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 3: copy '3,431' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 4: copy '6,644' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 5: copy '10,474' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 6: copy '22,969' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 0: copy '' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 1: copy 'Reviews' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 2: copy '6,056' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 3: copy '7,908' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 4: copy '16,102' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 5: copy '26,842' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 6: copy '56,908' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 0: copy 'Total' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 1: copy 'Papers' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 2: copy '4,963' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 3: copy '6,539' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 4: copy '10,463' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 5: copy '15,934' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 3 col 6: copy '37,899' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 0: copy '' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 1: copy 'Reviews' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 2: copy '11,643' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 3: copy '16,039' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 4: copy '25,449' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 5: copy '48,890' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 4 col 6: copy '102,021' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F3: judged partly",
+   "reason": "All eight Table 2 metrics match, but calling GPT-OSS-20B the \"Best baseline for held-out ratings\" is not stated in the E-F3 material (which only compares it to Novelty Reviewer) and is loose because its 0.2053 precision was below other baselines in Table 2.",
+   "bullet": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, an"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "ECNA",
+    "MIDL"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C1c",
+    "C-C1d",
+    "C-C1e",
+    "C-C2a",
+    "C-C2b",
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F17",
+    "E-F18",
+    "E-F19",
+    "E-F2",
+    "E-F20",
+    "E-F21",
+    "E-F22",
+    "E-F23",
+    "E-F24",
+    "E-F25",
+    "E-F26",
+    "E-F27",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ],
+    "context": "- **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and"
+   },
+   {
+    "number": "3.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and"
+   },
+   {
+    "number": "4.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and"
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and"
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     9,
+     11,
+     13
+    ],
+    "context": "- **Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- **GPT-OSS-20B:** General-purpose baseline (Section 5.1, p. 9)."
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- **Mistral-7B-Instruct-v0.1:** General-purpose baseline (Section 5.1, p. 9)."
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- **Qwen2.5-14B-Instruct-1M:** General-purpose baseline (Section 5.1, p. 9)."
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- **Qwen2.5-14B-Instruct-1M:** General-purpose baseline (Section 5.1, p. 9)."
+   },
+   {
+    "number": "37,899",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4
+    ],
+    "context": "- **Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4). The authors used 25,9"
+   },
+   {
+    "number": "102,021",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4
+    ],
+    "context": "- **Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4). The authors used 25,9"
+   },
+   {
+    "number": "25,951",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4). The authors used 25,9"
+   },
+   {
+    "number": "500",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9
+    ],
+    "context": "- **Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4). The authors used 25,9"
+   },
+   {
+    "number": "255",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10
+    ],
+    "context": "- **Additional tests.** The venue-transfer test used 255 public Medical Imaging with Deep Learning (MIDL) submissions (Section 5.2, p. 10). The source-matching test used "
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     10,
+     11,
+     13
+    ],
+    "context": "- **Additional tests.** The venue-transfer test used 255 public Medical Imaging with Deep Learning (MIDL) submissions (Section 5.2, p. 10). The source-matching test used "
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.3777",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.3187",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.3231",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.7603",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "7.824",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3"
+   },
+   {
+    "number": "0.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "0.3125",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "0.3066",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "0.3012",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "0.7421",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "7.523",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "0.81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0."
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.2053",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.2950",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.2268",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.6659",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "7.033",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "0.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- [[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.1621",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.2797",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.0894",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.4832",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "5.492",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "0.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, an"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.07",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.1537",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.2574",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.0389",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.5529",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "3.566",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "0.58",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 "
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.2620",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.2516",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.0261",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.4498",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "6.992",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.48",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, "
+   },
+   {
+    "number": "0.06",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.2121",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.2531",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.0294",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.5436",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "5.614",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both "
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.1720",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.2893",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.1613",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.6816",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "5.871",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613"
+   },
+   {
+    "number": "0.08",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.1991",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.2026",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.0850",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.5139",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "6.186",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, bel"
+   },
+   {
+    "number": "0.76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.3033",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.2721",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.2902",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.7512",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "7.664",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 reca"
+   },
+   {
+    "number": "0.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "0.2921",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "0.2552",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "0.2801",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "0.7422",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "7.613",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "0.78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "0.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, "
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.61",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.2384",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.2417",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.2479",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.6913",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "7.184",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "0.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- [[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, belo"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.22",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.1815",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.2268",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.1176",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.5214",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "5.883",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.69",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "0.68",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, be"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.1692",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.2143",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.0621",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.5741",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "4.021",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.57",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "0.55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1,"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.09",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.2718",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.2331",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.0413",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.4687",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "7.102",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, bel"
+   },
+   {
+    "number": "0.10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.2264",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.2299",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.0482",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.5568",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "5.947",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.64",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.61",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Nov"
+   },
+   {
+    "number": "0.41",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.2017",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.2476",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.1891",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.7034",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "6.214",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below "
+   },
+   {
+    "number": "0.14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "0.2146",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "0.1984",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "0.0938",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "0.5362",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "6.447",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "0.63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "0.68",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- [[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below "
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     9,
+     11,
+     13
+    ],
+    "context": "- [[E-F19]] **Primary: Novelty Reviewer found most known sources.** It identified the original research report in 9 of 10 paraphrase cases, more than any baseline (Sectio"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     10,
+     11,
+     13
+    ],
+    "context": "- [[E-F19]] **Primary: Novelty Reviewer found most known sources.** It identified the original research report in 9 of 10 paraphrase cases, more than any baseline (Sectio"
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     9,
+     11,
+     13
+    ],
+    "context": "- [[E-F19]] **Primary: Novelty Reviewer found most known sources.** It identified the original research report in 9 of 10 paraphrase cases, more than any baseline (Sectio"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F20]] **Primary: GPT found fewer known sources.** GPT-OSS-20B identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized few"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     13
+    ],
+    "context": "- [[E-F20]] **Primary: GPT found fewer known sources.** GPT-OSS-20B identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized few"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F20]] **Primary: GPT found fewer known sources.** GPT-OSS-20B identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized few"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F21]] **Primary: Qwen found fewer known sources.** Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also "
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F21]] **Primary: Qwen found fewer known sources.** Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     13
+    ],
+    "context": "- [[E-F21]] **Primary: Qwen found fewer known sources.** Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F21]] **Primary: Qwen found fewer known sources.** Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also "
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     14
+    ],
+    "context": "- [[E-F22]] **Primary: OpenReviewer found fewer known sources.** It identified 2 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It gave both matched "
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11
+    ],
+    "context": "- [[E-F23]] **Primary: The base model found one source.** Llama-3.1-8B-Instruct identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper "
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ],
+    "context": "- [[E-F23]] **Primary: The base model found one source.** Llama-3.1-8B-Instruct identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper "
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F23]] **Primary: The base model found one source.** Llama-3.1-8B-Instruct identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper "
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F24]] **Primary: Paper Reviewer found one source.** It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper does not explicitly"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F25]] **Primary: SciLlama found but did not penalize.** It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). Unlike Novelty Reviewer, "
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     9,
+     11,
+     12,
+     13,
+     14
+    ],
+    "context": "- [[E-F26]] **Primary: Mistral found no known sources.** Mistral-7B-Instruct-v0.1 identified none of the original reports, unlike Novelty Reviewer (Section 5.3, p. 11). F"
+   },
+   {
+    "number": "500",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9
+    ],
+    "context": "- **Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences (S"
+   },
+   {
+    "number": "0.78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- **Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences (S"
+   },
+   {
+    "number": "0.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11
+    ],
+    "context": "- **Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences (S"
+   },
+   {
+    "number": "500",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9
+    ],
+    "context": "- **Secondary: An expert checked the aggregate labels.** On a separate sample of 500 reports, the LLM’s novelty label matched the expert’s label in 83% of cases (Section "
+   },
+   {
+    "number": "83",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: An expert checked the aggregate labels.** On a separate sample of 500 reports, the LLM’s novelty label matched the expert’s label in 83% of cases (Section "
+   },
+   {
+    "number": "18,727",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: Reviewers did not always agree.** The aggregation recorded unanimous novelty judgments for 18,727 reports, majority agreement for 12,477, and evenly split "
+   },
+   {
+    "number": "12,477,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: Reviewers did not always agree.** The aggregation recorded unanimous novelty judgments for 18,727 reports, majority agreement for 12,477, and evenly split "
+   },
+   {
+    "number": "6,695",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Secondary: Reviewers did not always agree.** The aggregation recorded unanimous novelty judgments for 18,727 reports, majority agreement for 12,477, and evenly split "
+   },
+   {
+    "number": "4,963",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. "
+   },
+   {
+    "number": "2022",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     12,
+     13,
+     14
+    ],
+    "context": "- **Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. "
+   },
+   {
+    "number": "15,934",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. "
+   },
+   {
+    "number": "2025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     13,
+     14
+    ],
+    "context": "- **Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. "
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "The retrieval pipeline currently depends on the coverage and quality of external scholarly databases (Semantic Scholar).",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "11",
+    "page_ok": null
+   },
+   {
+    "quote": "Additionally, our data comes from NeurIPS and ICLR. This makes the model more suitable for AI and ML research themes.",
+    "found": true,
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     "12"
+    ],
+    "cited_printed": "12",
+    "page_ok": true
+   },
+   {
+    "quote": "The dataset inherits the subjectivity of peer review as ECNA labels encode reviewer opinion, not ground-truth novelty.",
+    "found": true,
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     "12"
+    ],
+    "cited_printed": "12",
+    "page_ok": true
+   },
+   {
+    "quote": "Finally, the dataset covers only English-language machine learning venues.",
+    "found": true,
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     "12"
+    ],
+    "cited_printed": "12",
+    "page_ok": true
+   },
+   {
+    "quote": "under a label distribution skewed toward moderate novelty.",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 110,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 42,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 6,
+    "printed_page": "4",
+    "cells": 35,
+    "matched": 0,
+    "by_result": {},
+    "mismatches": [
+     {
+      "row": 0,
+      "col": 0,
+      "copy": "Venue",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 1,
+      "copy": "",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 2,
+      "copy": "2022",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 3,
+      "copy": "2023",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 4,
+      "copy": "2024",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 5,
+      "copy": "2025",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 6,
+      "copy": "Total",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 0,
+      "copy": "ICLR",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 1,
+      "copy": "Papers",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 2,
+      "copy": "2,420",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 3,
+      "copy": "3,431",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 4,
+      "copy": "6,644",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 5,
+      "copy": "10,474",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 6,
+      "copy": "22,969",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 0,
+      "copy": "",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 1,
+      "copy": "Reviews",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 2,
+      "copy": "6,056",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 3,
+      "copy": "7,908",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 4,
+      "copy": "16,102",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 5,
+      "copy": "26,842",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 6,
+      "copy": "56,908",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 0,
+      "copy": "Total",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 1,
+      "copy": "Papers",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 2,
+      "copy": "4,963",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 3,
+      "copy": "6,539",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 4,
+      "copy": "10,463",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 5,
+      "copy": "15,934",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 3,
+      "col": 6,
+      "copy": "37,899",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 0,
+      "copy": "",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 1,
+      "copy": "Reviews",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 2,
+      "copy": "11,643",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 3,
+      "copy": "16,039",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 4,
+      "copy": "25,449",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 5,
+      "copy": "48,890",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 4,
+      "col": 6,
+      "copy": "102,021",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     }
+    ],
+    "parser_used": null,
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "sentence_over_25_words",
+    "line": 22,
+    "detail": "28 words: Rating metrics: Accuracy is the share of exact matches, precision measures how o"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.3",
+     "4.1",
+     "5.1",
+     "9"
+    ],
+    "sentence": "**Llama-3.1-8B-Instruct:** The base model extracts information, provides a baseline, and serves as the LLM judge for explanations (Sections 3.3, 4.1, and 5.1, pp. 4 and 9"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "37,899",
+     "102,021"
+    ],
+    "missing": [
+     "37,899",
+     "102,021"
+    ],
+    "cited": [
+     "Table 1, p. 4"
+    ],
+    "sentence": "**Sample.** The corpus contains 37,899 submissions and 102,021 official reviews from the machine learning venues ICLR and NeurIPS (Table 1, p. 4)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "25,951",
+     "500"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.1, p. 9"
+    ],
+    "sentence": "The authors used 25,951 reports for training and 500 for held-out evaluation (Section 5.1, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "255"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.2, p. 10"
+    ],
+    "sentence": "**Additional tests.** The venue-transfer test used 255 public Medical Imaging with Deep Learning (MIDL) submissions (Section 5.2, p. 10)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "10"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "The source-matching test used 10 paraphrased research reports (Section 5.3, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.62",
+     "0.3777",
+     "0.3187",
+     "0.3231"
+    ],
+    "missing": [
+     "0.62",
+     "0.3777",
+     "0.3187",
+     "0.3231"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F1]] **Primary: Retrieval led the held-out benchmark.** Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.323"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.7603",
+     "7.824",
+     "0.78",
+     "0.84"
+    ],
+    "missing": [
+     "0.7603",
+     "7.824",
+     "0.78",
+     "0.84"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also led on E–C NLI (0.7603), LLM judge (7.824), BERTScore (0.78), and AlignScore (0.84) (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.60",
+     "0.3125",
+     "0.3066",
+     "0.3012"
+    ],
+    "missing": [
+     "0.60",
+     "0.3125",
+     "0.3066",
+     "0.3012"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F2]] **Primary: Fine-tuning alone beat the baselines.** Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0.30"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.7421",
+     "7.523",
+     "0.77",
+     "0.81"
+    ],
+    "missing": [
+     "0.7421",
+     "7.523",
+     "0.77",
+     "0.81"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also trailed the retrieval version: E–C NLI 0.7421, LLM judge 7.523, BERTScore 0.77, and AlignScore 0.81 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.53",
+     "0.2053",
+     "0.2950",
+     "0.2268"
+    ],
+    "missing": [
+     "0.53",
+     "0.2053",
+     "0.2950",
+     "0.2268"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F3]] **Primary: Best baseline for held-out ratings.** Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F1,"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.6659",
+     "7.033",
+     "0.72",
+     "0.79"
+    ],
+    "missing": [
+     "0.6659",
+     "7.033",
+     "0.72",
+     "0.79"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.6659, LLM judge 7.033, BERTScore 0.72, and AlignScore 0.79 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.15",
+     "0.1621",
+     "0.2797",
+     "0.0894"
+    ],
+    "missing": [
+     "0.15",
+     "0.1621",
+     "0.2797",
+     "0.0894"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F4]] **Primary: The base model trailed fine-tuning.** Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, and "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.4832",
+     "5.492",
+     "0.67",
+     "0.65"
+    ],
+    "missing": [
+     "0.4832",
+     "5.492",
+     "0.67",
+     "0.65"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.4832, LLM judge 5.492, BERTScore 0.67, and AlignScore 0.65 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.07",
+     "0.1537",
+     "0.2574",
+     "0.0389"
+    ],
+    "missing": [
+     "0.07",
+     "0.1537",
+     "0.2574",
+     "0.0389"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F5]] **Primary: Mistral rarely matched held-out ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 F1"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5529",
+     "3.566",
+     "0.55",
+     "0.58"
+    ],
+    "missing": [
+     "0.5529",
+     "3.566",
+     "0.55",
+     "0.58"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5529, LLM judge 3.566, BERTScore 0.55, and AlignScore 0.58 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.05",
+     "0.2620",
+     "0.2516",
+     "0.0261"
+    ],
+    "missing": [
+     "0.05",
+     "0.2620",
+     "0.2516",
+     "0.0261"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F6]] **Primary: Qwen rarely matched held-out ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, be"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.4498",
+     "6.992",
+     "0.48",
+     "0.52"
+    ],
+    "missing": [
+     "0.4498",
+     "6.992",
+     "0.48",
+     "0.52"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.4498, LLM judge 6.992, BERTScore 0.48, and AlignScore 0.52 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.06",
+     "0.2121",
+     "0.2531",
+     "0.0294"
+    ],
+    "missing": [
+     "0.06",
+     "0.2121",
+     "0.2531",
+     "0.0294"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F7]] **Primary: SciLlama rarely matched held-out ratings.** Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both No"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5436",
+     "5.614",
+     "0.63",
+     "0.60"
+    ],
+    "missing": [
+     "0.5436",
+     "5.614",
+     "0.63",
+     "0.60"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5436, LLM judge 5.614, BERTScore 0.63, and AlignScore 0.60 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.33",
+     "0.1720",
+     "0.2893",
+     "0.1613"
+    ],
+    "missing": [
+     "0.33",
+     "0.1720",
+     "0.2893",
+     "0.1613"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F8]] **Primary: Paper Reviewer trailed on held-out reports.** Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613 F"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.6816",
+     "5.871",
+     "0.71",
+     "0.77"
+    ],
+    "missing": [
+     "0.6816",
+     "5.871",
+     "0.71",
+     "0.77"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.6816, LLM judge 5.871, BERTScore 0.71, and AlignScore 0.77 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.08",
+     "0.1991",
+     "0.2026",
+     "0.0850"
+    ],
+    "missing": [
+     "0.08",
+     "0.1991",
+     "0.2026",
+     "0.0850"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F9]] **Primary: OpenReviewer rarely matched held-out ratings.** Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, below"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5139",
+     "6.186",
+     "0.62",
+     "0.67"
+    ],
+    "missing": [
+     "0.5139",
+     "6.186",
+     "0.62",
+     "0.67"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5139, LLM judge 6.186, BERTScore 0.62, and AlignScore 0.67 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.76",
+     "0.3033",
+     "0.2721",
+     "0.2902"
+    ],
+    "missing": [
+     "0.76",
+     "0.3033",
+     "0.2721",
+     "0.2902"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F10]] **Primary: Retrieval led at the unseen venue.** Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 recall"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.7512",
+     "7.664",
+     "0.79",
+     "0.81"
+    ],
+    "missing": [
+     "0.7512",
+     "7.664",
+     "0.79",
+     "0.81"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also led on E–C NLI (0.7512), LLM judge (7.664), BERTScore (0.79), and AlignScore (0.81) (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.73",
+     "0.2921",
+     "0.2552",
+     "0.2801"
+    ],
+    "missing": [
+     "0.73",
+     "0.2921",
+     "0.2552",
+     "0.2801"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F11]] **Primary: Fine-tuning alone also transferred to MIDL.** Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, 0."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.7422",
+     "7.613",
+     "0.78",
+     "0.80"
+    ],
+    "missing": [
+     "0.7422",
+     "7.613",
+     "0.78",
+     "0.80"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations trailed the retrieval version: E–C NLI 0.7422, LLM judge 7.613, BERTScore 0.78, and AlignScore 0.80 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.61",
+     "0.2384",
+     "0.2417",
+     "0.2479"
+    ],
+    "missing": [
+     "0.61",
+     "0.2384",
+     "0.2417",
+     "0.2479"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F12]] **Primary: Best baseline for MIDL rating accuracy.** Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, below "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.6913",
+     "7.184",
+     "0.73",
+     "0.79"
+    ],
+    "missing": [
+     "0.6913",
+     "7.184",
+     "0.73",
+     "0.79"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.6913, LLM judge 7.184, BERTScore 0.73, and AlignScore 0.79 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.22",
+     "0.1815",
+     "0.2268",
+     "0.1176"
+    ],
+    "missing": [
+     "0.22",
+     "0.1815",
+     "0.2268",
+     "0.1176"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F13]] **Primary: The base model trailed on MIDL.** Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, belo"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5214",
+     "5.883",
+     "0.69",
+     "0.68"
+    ],
+    "missing": [
+     "0.5214",
+     "5.883",
+     "0.69",
+     "0.68"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5214, LLM judge 5.883, BERTScore 0.69, and AlignScore 0.68 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.11",
+     "0.1692",
+     "0.2143",
+     "0.0621"
+    ],
+    "missing": [
+     "0.11",
+     "0.1692",
+     "0.2143",
+     "0.0621"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F14]] **Primary: Mistral rarely matched MIDL ratings.** Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1, b"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5741",
+     "4.021",
+     "0.57",
+     "0.55"
+    ],
+    "missing": [
+     "0.5741",
+     "4.021",
+     "0.57",
+     "0.55"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5741, LLM judge 4.021, BERTScore 0.57, and AlignScore 0.55 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.09",
+     "0.2718",
+     "0.2331",
+     "0.0413"
+    ],
+    "missing": [
+     "0.09",
+     "0.2718",
+     "0.2331",
+     "0.0413"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F15]] **Primary: Qwen rarely matched MIDL ratings.** Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, below"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.4687",
+     "7.102",
+     "0.49",
+     "0.46"
+    ],
+    "missing": [
+     "0.4687",
+     "7.102",
+     "0.49",
+     "0.46"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.4687, LLM judge 7.102, BERTScore 0.49, and AlignScore 0.46 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.10",
+     "0.2264",
+     "0.2299",
+     "0.0482"
+    ],
+    "missing": [
+     "0.10",
+     "0.2264",
+     "0.2299",
+     "0.0482"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F16]] **Primary: SciLlama rarely matched MIDL ratings.** Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Novel"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5568",
+     "5.947",
+     "0.64",
+     "0.61"
+    ],
+    "missing": [
+     "0.5568",
+     "5.947",
+     "0.64",
+     "0.61"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5568, LLM judge 5.947, BERTScore 0.64, and AlignScore 0.61 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.41",
+     "0.2017",
+     "0.2476",
+     "0.1891"
+    ],
+    "missing": [
+     "0.41",
+     "0.2017",
+     "0.2476",
+     "0.1891"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F17]] **Primary: Paper Reviewer trailed on MIDL reports.** Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below bo"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.7034",
+     "6.214",
+     "0.72",
+     "0.76"
+    ],
+    "missing": [
+     "0.7034",
+     "6.214",
+     "0.72",
+     "0.76"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.7034, LLM judge 6.214, BERTScore 0.72, and AlignScore 0.76 (Table 2, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.14",
+     "0.2146",
+     "0.1984",
+     "0.0938"
+    ],
+    "missing": [
+     "0.14",
+     "0.2146",
+     "0.1984",
+     "0.0938"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "[[E-F18]] **Primary: OpenReviewer rarely matched MIDL ratings.** Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below bo"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.5362",
+     "6.447",
+     "0.63",
+     "0.68"
+    ],
+    "missing": [
+     "0.5362",
+     "6.447",
+     "0.63",
+     "0.68"
+    ],
+    "cited": [
+     "Table 2, p. 11"
+    ],
+    "sentence": "Its explanations also scored lower: E–C NLI 0.5362, LLM judge 6.447, BERTScore 0.63, and AlignScore 0.68 (Table 2, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "9",
+     "10"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F19]] **Primary: Novelty Reviewer found most known sources.** It identified the original research report in 9 of 10 paraphrase cases, more than any baseline (Section "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "9"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "It gave all 9 matched reports a negative novelty rating (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "4"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F20]] **Primary: GPT found fewer known sources.** GPT-OSS-20B identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "It also penalized fewer reports, giving 3 a negative novelty rating (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "4"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F21]] **Primary: Qwen found fewer known sources.** Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "2"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "It also penalized fewer reports, giving 2 a negative novelty rating (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "2"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F22]] **Primary: OpenReviewer found fewer known sources.** It identified 2 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F23]] **Primary: The base model found one source.** Llama-3.1-8B-Instruct identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F24]] **Primary: Paper Reviewer found one source.** It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 11"
+    ],
+    "sentence": "[[E-F25]] **Primary: SciLlama found but did not penalize.** It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "500",
+     "0.78"
+    ],
+    "missing": [
+     "500",
+     "0.78"
+    ],
+    "cited": [
+     "Section 3.4, p. 1"
+    ],
+    "sentence": "**Secondary: Summaries preserved reviewer comments.** Across 500 sampled reports, summary sentences averaged 0.78 cosine similarity to their closest review sentences (Sec"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.79"
+    ],
+    "missing": [
+     "0.79"
+    ],
+    "cited": [
+     "Section 3.4, p. 1"
+    ],
+    "sentence": "The summary comparison with source reviews yielded an E–C NLI score of 0.79 (Section 3.4, p. 1)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "500",
+     "83"
+    ],
+    "missing": [
+     "500",
+     "83"
+    ],
+    "cited": [
+     "Section 3.4, p. 1"
+    ],
+    "sentence": "**Secondary: An expert checked the aggregate labels.** On a separate sample of 500 reports, the LLM’s novelty label matched the expert’s label in 83% of cases (Section 3."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "18,727",
+     "12,477,",
+     "6,695"
+    ],
+    "missing": [
+     "18,727",
+     "12,477,",
+     "6,695"
+    ],
+    "cited": [
+     "Section 3.3, p. 1"
+    ],
+    "sentence": "**Secondary: Reviewers did not always agree.** The aggregation recorded unanimous novelty judgments for 18,727 reports, majority agreement for 12,477, and evenly split ju"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "4,963",
+     "2022",
+     "15,934",
+     "2025"
+    ],
+    "missing": [
+     "4,963",
+     "2022",
+     "15,934",
+     "2025"
+    ],
+    "cited": [
+     "Table 1, p. 4"
+    ],
+    "sentence": "**Tertiary: Corpus coverage grew across years.** Submissions rose from 4,963 in 2022 to 15,934 in 2025; ICLR contributed more reports than NeurIPS overall (Table 1, p. 4)"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "12"
+    ],
+    "sentence": "\"The retrieval pipeline currently depends on the coverage and quality of external scholarly databases (Semantic Scholar).\" (pp. 11–12)"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the lead over all comparison models match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparisons against baselines and the retrieval version match the node, numbers list, and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "partly",
+     "reason": "All eight Table 2 metrics match, but calling GPT-OSS-20B the \"Best baseline for held-out ratings\" is not stated in the E-F3 material (which only compares it to Novelty Reviewer) and is loose because its 0.2053 precision was below other baselines in Table 2."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparison against the fine-tuned Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "All eight Table 2 metrics, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the lead over all comparison models match the node, numbers list, and spans."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparisons against baselines and the retrieval version match the node, numbers list, and spans."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparisons match the node, numbers list, and Table 2 results."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparison against the fine-tuned Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "All eight MIDL 2026 metrics in Table 2, the page reference, and the comparison against Novelty Reviewer match the node, numbers list, and spans."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The counts of 9 of 10 identified sources and 9 negative novelty ratings, the baseline comparison, and the page reference match the node, numbers list, and spans."
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "verdict": "supported",
+     "reason": "The counts of 4 identified sources and 3 penalized reports, the comparison against Novelty Reviewer, and the page reference match the node, numbers list, and spans."
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "verdict": "supported",
+     "reason": "The counts of 4 identified sources and 2 penalized reports, the comparison against Novelty Reviewer, and the page reference match the node, numbers list, and spans."
+    },
+    "E-F22": {
+     "id": "E-F22",
+     "verdict": "supported",
+     "reason": "The counts of 2 identified and 2 penalized reports, the comparison against Novelty Reviewer, and the page reference match the node, numbers list, and spans."
+    },
+    "E-F23": {
+     "id": "E-F23",
+     "verdict": "supported",
+     "reason": "The count of 1 identified source, the comparison against Novelty Reviewer, and the note that penalization is not explicitly stated match the node, numbers list, spans, and reviewer note."
+    },
+    "E-F24": {
+     "id": "E-F24",
+     "verdict": "supported",
+     "reason": "The count of 1 identified source, the comparison against Novelty Reviewer, and the note that penalization is not explicitly stated match the node, numbers list, spans, and reviewer note."
+    },
+    "E-F25": {
+     "id": "E-F25",
+     "verdict": "supported",
+     "reason": "The counts of 1 identified source and 0 penalized reports, the comparison against Novelty Reviewer, and the page reference match the node, numbers list, and spans."
+    },
+    "E-F26": {
+     "id": "E-F26",
+     "verdict": "supported",
+     "reason": "The count of 0 identified sources, the comparison against Novelty Reviewer, the page reference, and the cautious caveat about novelty ratings match the node, numbers list, and spans."
+    },
+    "E-F27": {
+     "id": "E-F27",
+     "verdict": "supported",
+     "reason": "The distribution comparison between baselines, Novelty Reviewer, and the reference proportions in Figure 4 on page 11 matches the node, finding, and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports",
+    "label": "QUE Q-Q1 - How well can LLMs evaluate the novelty of research reports",
+    "prose": "How well can large language models judge the novelty of research reports?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs detect conceptual plagiarism in research reports",
+    "label": "QUE Q-Q2 - How well can LLMs detect conceptual plagiarism in research reports",
+    "prose": "How well can large language models find copied ideas when a research report uses different wording?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports",
+    "label": "QUE Q-Q3 - How well can LLMs evaluate the novelty of research reports",
+    "prose": "How well can a model trained on peer reviews assess novelty and explain its judgment by comparing a report with prior work?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Retrieval led the held-out benchmark",
+    "label": "EVD E-F1 - Bespoke Novelty Reviewer with retrieval rated novelty in 500 ICLR and NeurIPS machine learning research reports against reviewer consensus, beating all baselines and the version without retrieval (F1 score = 0.32; accuracy = 0.62).",
+    "headline": "Primary: Retrieval led the held-out benchmark",
+    "level": null,
+    "result": "Against ECNA, Novelty Reviewer with retrieval scored 0.62 accuracy, 0.3777 precision, 0.3187 recall, and 0.3231 F1, ahead of every comparison model (Table 2, p. 11). Its explanations also led on E–C NLI (0.7603), LLM judge (7.824), BERTScore (0.78), and AlignScore (0.84) (Table 2, p. 11)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone beat the baselines",
+    "label": "EVD E-F2 - Bespoke Novelty Reviewer without retrieval rated novelty in 500 ICLR and NeurIPS machine learning research reports, beating all baselines but trailing the version with retrieval (F1 score = 0.30; accuracy = 0.60).",
+    "headline": "Primary: Fine-tuning alone beat the baselines",
+    "level": null,
+    "result": "Against held-out ECNA ratings, Novelty Reviewer without retrieval scored 0.60 accuracy, 0.3125 precision, 0.3066 recall, and 0.3012 F1 (Table 2, p. 11). Its explanations also trailed the retrieval version: E–C NLI 0.7421, LLM judge 7.523, BERTScore 0.77, and AlignScore 0.81 (Table 2, p. 11)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Best baseline for held-out ratings",
+    "label": "EVD E-F3 - GPT-OSS-20B rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.23; accuracy = 0.53).",
+    "headline": "Primary: Best baseline for held-out ratings",
+    "level": null,
+    "result": "Against held-out ECNA ratings, GPT-OSS-20B scored 0.53 accuracy, 0.2053 precision, 0.2950 recall, and 0.2268 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.6659, LLM judge 7.033, BERTScore 0.72, and AlignScore 0.79 (Table 2, p. 11)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary The base model trailed fine-tuning",
+    "label": "EVD E-F4 - Llama-3.1-8B-Instruct rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than the fine-tuned Novelty Reviewer (F1 score = 0.09; accuracy = 0.15).",
+    "headline": "Primary: The base model trailed fine-tuning",
+    "level": null,
+    "result": "Against held-out ECNA ratings, Llama-3.1-8B-Instruct scored 0.15 accuracy, 0.1621 precision, 0.2797 recall, and 0.0894 F1, below both tuned versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.4832, LLM judge 5.492, BERTScore 0.67, and AlignScore 0.65 (Table 2, p. 11)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Mistral rarely matched held-out ratings",
+    "label": "EVD E-F5 - Mistral-7B-Instruct-v0.1 rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.04; accuracy = 0.07).",
+    "headline": "Primary: Mistral rarely matched held-out ratings",
+    "level": null,
+    "result": "Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.07 accuracy, 0.1537 precision, 0.2574 recall, and 0.0389 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5529, LLM judge 3.566, BERTScore 0.55, and AlignScore 0.58 (Table 2, p. 11)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Qwen rarely matched held-out ratings",
+    "label": "EVD E-F6 - Qwen2.5-14B-Instruct-1M rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.03; accuracy = 0.05).",
+    "headline": "Primary: Qwen rarely matched held-out ratings",
+    "level": null,
+    "result": "Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.05 accuracy, 0.2620 precision, 0.2516 recall, and 0.0261 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.4498, LLM judge 6.992, BERTScore 0.48, and AlignScore 0.52 (Table 2, p. 11)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary SciLlama rarely matched held-out ratings",
+    "label": "EVD E-F7 - SciLlama rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.03; accuracy = 0.06).",
+    "headline": "Primary: SciLlama rarely matched held-out ratings",
+    "level": null,
+    "result": "Against ECNA, SciLlama scored 0.06 accuracy, 0.2121 precision, 0.2531 recall, and 0.0294 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5436, LLM judge 5.614, BERTScore 0.63, and AlignScore 0.60 (Table 2, p. 11)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Paper Reviewer trailed on held-out reports",
+    "label": "EVD E-F8 - Paper Reviewer rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.16; accuracy = 0.33).",
+    "headline": "Primary: Paper Reviewer trailed on held-out reports",
+    "level": null,
+    "result": "Against ECNA ratings, Paper Reviewer scored 0.33 accuracy, 0.1720 precision, 0.2893 recall, and 0.1613 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.6816, LLM judge 5.871, BERTScore 0.71, and AlignScore 0.77 (Table 2, p. 11)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary OpenReviewer rarely matched held-out ratings",
+    "label": "EVD E-F9 - OpenReviewer rated novelty in 500 ICLR and NeurIPS machine learning research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.09; accuracy = 0.08).",
+    "headline": "Primary: OpenReviewer rarely matched held-out ratings",
+    "level": null,
+    "result": "Against ECNA, OpenReviewer scored 0.08 accuracy, 0.1991 precision, 0.2026 recall, and 0.0850 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5139, LLM judge 6.186, BERTScore 0.62, and AlignScore 0.67 (Table 2, p. 11)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Retrieval led at the unseen venue",
+    "label": "EVD E-F10 - Bespoke Novelty Reviewer with retrieval rated novelty in 255 MIDL 2026 medical imaging research reports against reviewer consensus, beating all baselines and the version without retrieval (F1 score = 0.29; accuracy = 0.76).",
+    "headline": "Primary: Retrieval led at the unseen venue",
+    "level": null,
+    "result": "Against MIDL ECNA ratings, Novelty Reviewer with retrieval scored 0.76 accuracy, 0.3033 precision, 0.2721 recall, and 0.2902 F1, ahead of every comparison model (Table 2, p. 11). Its explanations also led on E–C NLI (0.7512), LLM judge (7.664), BERTScore (0.79), and AlignScore (0.81) (Table 2, p. 11)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Fine-tuning alone also transferred to MIDL",
+    "label": "EVD E-F11 - Bespoke Novelty Reviewer without retrieval rated novelty in 255 MIDL 2026 medical imaging research reports, beating all baselines but trailing the version with retrieval (F1 score = 0.28; accuracy = 0.73).",
+    "headline": "Primary: Fine-tuning alone also transferred to MIDL",
+    "level": null,
+    "result": "Against MIDL ECNA ratings, Novelty Reviewer without retrieval beat the baselines with 0.73 accuracy, 0.2921 precision, 0.2552 recall, and 0.2801 F1 (Table 2, p. 11). Its explanations trailed the retrieval version: E–C NLI 0.7422, LLM judge 7.613, BERTScore 0.78, and AlignScore 0.80 (Table 2, p. 11)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Best baseline for MIDL rating accuracy",
+    "label": "EVD E-F12 - GPT-OSS-20B rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.25; accuracy = 0.61).",
+    "headline": "Primary: Best baseline for MIDL rating accuracy",
+    "level": null,
+    "result": "Against MIDL ECNA, GPT-OSS-20B scored 0.61 accuracy, 0.2384 precision, 0.2417 recall, and 0.2479 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.6913, LLM judge 7.184, BERTScore 0.73, and AlignScore 0.79 (Table 2, p. 11)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary The base model trailed on MIDL",
+    "label": "EVD E-F13 - Llama-3.1-8B-Instruct rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than the fine-tuned Novelty Reviewer (F1 score = 0.12; accuracy = 0.22).",
+    "headline": "Primary: The base model trailed on MIDL",
+    "level": null,
+    "result": "Against MIDL ECNA, Llama-3.1-8B-Instruct scored 0.22 accuracy, 0.1815 precision, 0.2268 recall, and 0.1176 F1, below both tuned versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5214, LLM judge 5.883, BERTScore 0.69, and AlignScore 0.68 (Table 2, p. 11)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Mistral rarely matched MIDL ratings",
+    "label": "EVD E-F14 - Mistral-7B-Instruct-v0.1 rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.06; accuracy = 0.11).",
+    "headline": "Primary: Mistral rarely matched MIDL ratings",
+    "level": null,
+    "result": "Against ECNA, Mistral-7B-Instruct-v0.1 scored 0.11 accuracy, 0.1692 precision, 0.2143 recall, and 0.0621 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5741, LLM judge 4.021, BERTScore 0.57, and AlignScore 0.55 (Table 2, p. 11)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Qwen rarely matched MIDL ratings",
+    "label": "EVD E-F15 - Qwen2.5-14B-Instruct-1M rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.04; accuracy = 0.09).",
+    "headline": "Primary: Qwen rarely matched MIDL ratings",
+    "level": null,
+    "result": "Against ECNA, Qwen2.5-14B-Instruct-1M scored 0.09 accuracy, 0.2718 precision, 0.2331 recall, and 0.0413 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.4687, LLM judge 7.102, BERTScore 0.49, and AlignScore 0.46 (Table 2, p. 11)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary SciLlama rarely matched MIDL ratings",
+    "label": "EVD E-F16 - SciLlama rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.05; accuracy = 0.10).",
+    "headline": "Primary: SciLlama rarely matched MIDL ratings",
+    "level": null,
+    "result": "Against ECNA, SciLlama scored 0.10 accuracy, 0.2264 precision, 0.2299 recall, and 0.0482 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5568, LLM judge 5.947, BERTScore 0.64, and AlignScore 0.61 (Table 2, p. 11)."
+   },
+   "E-F17": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Paper Reviewer trailed on MIDL reports",
+    "label": "EVD E-F17 - Paper Reviewer rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.19; accuracy = 0.41).",
+    "headline": "Primary: Paper Reviewer trailed on MIDL reports",
+    "level": null,
+    "result": "Against ECNA, Paper Reviewer scored 0.41 accuracy, 0.2017 precision, 0.2476 recall, and 0.1891 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.7034, LLM judge 6.214, BERTScore 0.72, and AlignScore 0.76 (Table 2, p. 11)."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary OpenReviewer rarely matched MIDL ratings",
+    "label": "EVD E-F18 - OpenReviewer rated novelty in 255 MIDL 2026 medical imaging research reports, matching reviewer consensus less closely than Novelty Reviewer (F1 score = 0.09; accuracy = 0.14).",
+    "headline": "Primary: OpenReviewer rarely matched MIDL ratings",
+    "level": null,
+    "result": "Against ECNA, OpenReviewer scored 0.14 accuracy, 0.2146 precision, 0.1984 recall, and 0.0938 F1, below both Novelty Reviewer versions (Table 2, p. 11). Its explanations also scored lower: E–C NLI 0.5362, LLM judge 6.447, BERTScore 0.63, and AlignScore 0.68 (Table 2, p. 11)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Novelty Reviewer found most known sources",
+    "label": "EVD E-F19 - Bespoke Novelty Reviewer checked 10 paraphrased research reports for copied ideas, finding more known sources than any baseline and giving every match a negative novelty score (9 sources found; 9 penalized).",
+    "headline": "Primary: Novelty Reviewer found most known sources",
+    "level": null,
+    "result": "It identified the original research report in 9 of 10 paraphrase cases, more than any baseline (Section 5.3, p. 11). It gave all 9 matched reports a negative novelty rating (Section 5.3, p. 11)."
+   },
+   "E-F20": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary GPT found fewer known sources",
+    "label": "EVD E-F20 - GPT-OSS-20B checked 10 paraphrased research reports for copied ideas, finding fewer known sources and penalizing fewer reports than Novelty Reviewer (4 sources found; 3 penalized).",
+    "headline": "Primary: GPT found fewer known sources",
+    "level": null,
+    "result": "GPT-OSS-20B identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized fewer reports, giving 3 a negative novelty rating (Section 5.3, p. 11)."
+   },
+   "E-F21": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Qwen found fewer known sources",
+    "label": "EVD E-F21 - Qwen2.5-14B-Instruct-1M checked 10 paraphrased research reports for copied ideas, finding fewer known sources and penalizing fewer reports than Novelty Reviewer (4 sources found; 2 penalized).",
+    "headline": "Primary: Qwen found fewer known sources",
+    "level": null,
+    "result": "Qwen2.5-14B-Instruct-1M identified 4 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It also penalized fewer reports, giving 2 a negative novelty rating (Section 5.3, p. 11)."
+   },
+   "E-F22": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary OpenReviewer found fewer known sources",
+    "label": "EVD E-F22 - OpenReviewer checked 10 paraphrased research reports for copied ideas, detecting and penalizing fewer cases than Novelty Reviewer (2 detected; 2 penalized).",
+    "headline": "Primary: OpenReviewer found fewer known sources",
+    "level": null,
+    "result": "It identified 2 original reports, fewer than Novelty Reviewer (Section 5.3, p. 11). It gave both matched reports a negative novelty rating."
+   },
+   "E-F23": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary The base model found one source",
+    "label": "EVD E-F23 - Llama-3.1-8B-Instruct checked 10 paraphrased research reports for copied ideas, detecting fewer cases than Novelty Reviewer (1 case detected).",
+    "headline": "Primary: The base model found one source",
+    "level": null,
+    "result": "Llama-3.1-8B-Instruct identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper does not explicitly say whether it penalized the match."
+   },
+   "E-F24": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Paper Reviewer found one source",
+    "label": "EVD E-F24 - Paper Reviewer checked 10 paraphrased research reports for copied ideas, detecting fewer cases than Novelty Reviewer (1 case detected).",
+    "headline": "Primary: Paper Reviewer found one source",
+    "level": null,
+    "result": "It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). The paper does not explicitly say whether it penalized the match."
+   },
+   "E-F25": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary SciLlama found but did not penalize",
+    "label": "EVD E-F25 - SciLlama checked 10 paraphrased research reports for copied ideas, detecting and penalizing fewer cases than Novelty Reviewer (1 detected; 0 penalized).",
+    "headline": "Primary: SciLlama found but did not penalize",
+    "level": null,
+    "result": "It identified 1 original report, fewer than Novelty Reviewer (Section 5.3, p. 11). Unlike Novelty Reviewer, it did not give its matched report a negative novelty rating."
+   },
+   "E-F26": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Mistral found no known sources",
+    "label": "EVD E-F26 - Mistral-7B-Instruct-v0.1 checked 10 paraphrased research reports for copied ideas, detecting fewer cases than Novelty Reviewer (0 cases detected).",
+    "headline": "Primary: Mistral found no known sources",
+    "level": null,
+    "result": "Mistral-7B-Instruct-v0.1 identified none of the original reports, unlike Novelty Reviewer (Section 5.3, p. 11). Finding no source does not tell us whether it assigned a low novelty rating."
+   },
+   "E-F27": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Baselines gave more high ratings",
+    "label": "EVD E-F27 - Bespoke Novelty Reviewer rated research reports as not novel or of limited novelty more often than baseline LLMs, which favored moderate or high novelty; its ratings more closely matched the peer-review label distribution.",
+    "headline": "Secondary: Baselines gave more high ratings",
+    "level": null,
+    "result": "Compared with ECNA, the baselines favored moderate or high novelty. Novelty Reviewer used low ratings more often and more closely matched the reference proportions (Figure 4, p. 11)."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in proportions close to those of peer",
+    "label": "CLM C-C1a - Reviewer-oriented LLM frameworks like Novelty Reviewer assign novelty ratings in proportions close to those of peer reviewers.",
+    "prose": "Novelty Reviewer used novelty labels in proportions closer to the reviewer-derived labels than the baselines did. Similar proportions do not establish agreement on individual reports."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret",
+    "label": "CLM C-C1b - Reviewer-oriented LLM frameworks like Novelty Reviewer produce novelty assessments that readers can interpret.",
+    "prose": "The system gives readers written explanations and identifies related work they can inspect. The paper measures agreement with reference explanations, not whether readers found the reports easy to interpret."
+   },
+   "C-C1c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at assessing the novelty of research",
+    "label": "CLM C-C1c - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at assessing the novelty of research reports.",
+    "prose": "Novelty Reviewer matched reviewer-derived ratings and explanations better than the tested baselines. The result supports using it to assist reviewers, not to replace their judgment."
+   },
+   "C-C1d": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiarism in research reports",
+    "label": "CLM C-C1d - Reviewer-oriented LLM frameworks like Novelty Reviewer detect conceptual plagiarism in research reports.",
+    "prose": "Novelty Reviewer found more known sources than the baselines in the paraphrase test. The small test used deliberately rewritten reports and does not establish how often the system would wrongly flag original work."
+   },
+   "C-C1e": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training",
+    "label": "CLM C-C1e - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty at venues they do not see during training.",
+    "prose": "Novelty Reviewer matched reviewer judgments at a venue absent from fine-tuning. This shows transfer to the tested venue, not across fields generally."
+   },
+   "C-C2a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment with or without",
+    "label": "CLM C-C2a - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment with or without retrieval.",
+    "prose": "Both versions of Novelty Reviewer outperformed the tested baselines on the held-out benchmark. The advantage did not require literature retrieval."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty better when they retrieve relevant prior work",
+    "label": "CLM C-C2b - Reviewer-oriented LLM frameworks like Novelty Reviewer assess novelty better when they retrieve relevant prior work.",
+    "prose": "Adding retrieved prior work improved Novelty Reviewer’s reported rating and explanation scores compared with the version without retrieval. The paper does not report uncertainty around that improvement."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment at unseen medical",
+    "label": "CLM C-C3 - Reviewer-oriented LLM frameworks like Novelty Reviewer outperform baseline LLMs at novelty assessment at unseen medical imaging venues.",
+    "prose": "Both versions outperformed the comparison models at MIDL, the unseen medical imaging venue. The evidence covers that venue, not medical imaging venues generally."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - General-purpose LLMs tend to overrate novelty compared with peer reviewers",
+    "label": "CLM C-C4 - General-purpose LLMs tend to overrate novelty compared with peer reviewers.",
+    "prose": "The tested baselines tended to rate reports as more novel than the reviewer-derived labels did. The comparison shows a tendency across ratings, not that each baseline overrated each report."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Database coverage matters",
+    "label": "CVT V-V1 - The retrieval pipeline depends on the coverage and quality of Semantic Scholar.",
+    "quote": "\"The retrieval pipeline currently depends on the coverage and quality of external scholarly databases (Semantic Scholar).\" (pp. 11–12)",
+    "headline": "Database coverage matters",
+    "prose": "Relevant prior work can be missing from the search results."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Training venues limit transfer",
+    "label": "CVT V-V2 - Training only on NeurIPS and ICLR data limits the model's suitability for research outside artificial intelligence and machine learning.",
+    "quote": "\"Additionally, our data comes from NeurIPS and ICLR. This makes the model more suitable for AI and ML research themes.\" (p. 12)",
+    "headline": "Training venues limit transfer",
+    "prose": "The medical imaging test does not establish that the model works outside machine learning."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Agreement is not objective novelty",
+    "label": "CVT V-V3 - The reference labels capture peer reviewers' opinions rather than objective novelty.",
+    "quote": "\"The dataset inherits the subjectivity of peer review as ECNA labels encode reviewer opinion, not ground-truth novelty.\" (p. 12)",
+    "headline": "Agreement is not objective novelty",
+    "prose": "The benchmark measures how closely model judgments match labels derived from peer reviews."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Language coverage is narrow",
+    "label": "CVT V-V4 - The dataset covers only English-language machine learning venues.",
+    "quote": "\"Finally, the dataset covers only English-language machine learning venues.\" (p. 12)",
+    "headline": "Language coverage is narrow",
+    "prose": "The corpus does not establish performance for research reports written in other languages."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The labels are unevenly distributed",
+    "label": "CVT V-V5 - The skew toward moderate novelty makes it harder to distinguish the novelty categories.",
+    "quote": "\"under a label distribution skewed toward moderate novelty.\" (p. 10)",
+    "headline": "The labels are unevenly distributed",
+    "prose": "Overall accuracy does not show how well the system separates less common novelty categories."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "file": "mostafaNoveltyReviewerLargeScale2026-src-table2-p11.png",
+    "pdf_page": 11,
+    "bbox": [
+     128.8,
+     109.1,
+     486.6,
+     419.7
+    ],
+    "caption": "Table 2. Performance comparison of different models on novelty score prediction and free-text evaluation.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     995,
+     863
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "file": "mostafaNoveltyReviewerLargeScale2026-src-figure4-p11.png",
+    "pdf_page": 11,
+    "bbox": [
+     198.0,
+     398.1,
+     417.4,
+     445.0
+    ],
+    "caption": "Fig. 4. Predicted novelty score distribution across models.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     611,
+     132
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 2",
+   "figure 4"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "mostafaNoveltyReviewerLargeScale2026-src-table2-p11.png",
+    "found": true
+   },
+   {
+    "embed": "mostafaNoveltyReviewerLargeScale2026-src-figure4-p11.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 164.7,
+  "src_judge_wait": 185.5,
+  "src_local": 15.5,
+  "src_paper": 365.7
+ }
+}
