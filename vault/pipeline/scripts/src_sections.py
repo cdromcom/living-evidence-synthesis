@@ -240,13 +240,37 @@ PROPERTY_ORDER = ['dg_type', 'status', 'keywords', 'rating', 'tags', 'doi', 'lic
 NA = 'not available'
 
 
+def site_tags(paper):
+    """Tags the LIVES site reads for the signals that are not rated by two raters (JP, 2026-12-06: Openness, Transparency and Integrity were missing on the site because only rated signals got a tag).
+    Registration, protocol, ethical approval, funding, COI, code check and dataset check are copied from the TRIPOD-LLM rows (14d, 14c, 13, 14a, 14b, 14f, 14e); prompt engineering from the 9a and 6c rule;
+    code quality from the howfairis score; the AI writing check from the Pangram label (no tag when it did not run). The levels are the site's vocabulary in lib/data.ts (TopLevel, DisclosureLevel, addressed/partial/not-addressed).
+    Not tagged: data quality (the site scale is 0 to 24, the pipeline writes 0 to 5 for repository checks) and statistic accuracy."""
+    import signal_registry as SR
+    sg = paper['signals']; tr = lambda i: (sg.get('tripod-' + i) or {}).get('final'); out = []
+    top = {'fully': 'level-1-disclosed', 'partial': 'level-1-disclosed', 'not-reported': 'not-disclosed', 'not-applicable': 'not-applicable'}
+    dis = {'fully': 'disclosed', 'partial': 'partial', 'not-reported': 'not-disclosed', 'not-applicable': 'not-applicable'}
+    chk = {'fully': 'addressed', 'partial': 'partial', 'not-reported': 'not-addressed'}
+    for sid, item, m in (('registration', '14d', top), ('protocol', '14c', top), ('ethical-approval', '13', dis), ('funding-disclosure', '14a', dis), ('coi-disclosure', '14b', dis), ('code-check', '14f', chk), ('data-repo-check', '14e', chk)):
+        v = m.get(tr(item))
+        if v: out.append(f"{SR.SIGNAL_TAGS[sid]}/{v}")
+    a, b = tr('9a'), tr('6c'); L = prompt_engineering_level(a, b)
+    if L: out.append(f"{SR.SIGNAL_TAGS['prompt-engineering']}/{ {3: 'addressed', 2: 'partial', 1: 'not-addressed'}[L] }")
+    mm = re.match(r'(\d) of 5 \(howfairis\)', (sg.get('code-quality-fair') or {}).get('final', '') or ''); hf = next((h for h in (next((x for x in paper.get('provenance', []) if x['id'] == 'fair-code'), None) or {}).get('data', {}).get('howfairis', []) if h.get('top/code-quality-fair') is not None), None)
+    if hf: out.append(f"top/code-quality-fair/{hf['top/code-quality-fair']}")
+    it = next((x for x in paper.get('provenance', []) if x['id'] == 'ai-writing'), None); d = (it or {}).get('data') or {}
+    if it and it.get('status') != 'unavailable' and d.get('label') and 'not removed' not in (it.get('detail') or '').lower():   # Tu 2026 was sent with its reference list: no tag until it is rerun (TODO 0-J)
+        out.append('integrity/ai-writing-check/' + {'mostly human': 'low-risk', 'some AI-like text': 'some-concerns'}.get(d['label'], 'high-risk'))
+    return out
+
+
 def _tags(paper):
     import signal_registry as SR
     out = ['dg/source']
     for sid, tag in {**SR.SIGNAL_TAGS}.items():
         s = paper['signals'].get(sid)
         if s and s.get('ratings'): out.append(f"{tag}/{s['final']}")
-    return out
+    have = {t.rsplit('/', 1)[0] for t in out}
+    return out + [t for t in site_tags(paper) if t.rsplit('/', 1)[0] not in have]
 
 
 def properties_rows(citekey, pic_paper, paper, models, date):

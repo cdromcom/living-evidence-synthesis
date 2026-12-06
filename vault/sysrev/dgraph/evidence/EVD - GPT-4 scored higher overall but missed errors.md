@@ -50,6 +50,8 @@ tags:
   - "top/code-check/partial"
   - "top/repository-check/addressed"
   - "task/claim-verification-and-conclusion-judging"
+  - "top/code-quality-fair/2"
+  - "integrity/ai-writing-check/low-risk"
 page: "6"
 check_detail_check: "minor (supported, partly, supported; by another model)"
 check_decision_model_score: 0.74

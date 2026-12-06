@@ -49,6 +49,8 @@ tags:
   - "top/code-check/addressed"
   - "top/repository-check/addressed"
   - "task/risk-of-bias-and-critical-appraisal"
+  - "top/code-quality-fair/1"
+  - "integrity/ai-writing-check/low-risk"
 page: "5"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.80

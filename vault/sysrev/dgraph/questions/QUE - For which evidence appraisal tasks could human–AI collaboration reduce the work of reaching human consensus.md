@@ -43,6 +43,8 @@ tags:
   - "top/code-check/addressed"
   - "top/repository-check/addressed"
   - "task/risk-of-bias-and-critical-appraisal"
+  - "top/code-quality-fair/1"
+  - "integrity/ai-writing-check/low-risk"
 page: "1"
 check_writing_rules: "pass"
 check_review_status: "pass"

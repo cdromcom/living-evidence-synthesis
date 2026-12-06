@@ -34,6 +34,8 @@ tags:
   - "integrity/coi-disclosure/disclosed"
   - "top/code-check/addressed"
   - "top/repository-check/addressed"
+  - "top/code-quality-fair/1"
+  - "integrity/ai-writing-check/low-risk"
 doi: "10.1016/j.jclinepi.2024.111533"
 license: "http://creativecommons.org/licenses/by/4.0/"
 license_source: "provenance link check"
