@@ -52,6 +52,8 @@ tags:
   - "top/code-check/partial"
   - "top/repository-check/addressed"
   - "task/claim-verification-and-conclusion-judging"
+  - "top/code-quality-fair/2"
+  - "integrity/ai-writing-check/low-risk"
 page: "7"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.82

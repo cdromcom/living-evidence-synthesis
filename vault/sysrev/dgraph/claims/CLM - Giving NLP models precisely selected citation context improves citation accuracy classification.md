@@ -43,6 +43,8 @@ tags:
   - "integrity/coi-disclosure/disclosed"
   - "top/code-check/partial"
   - "top/repository-check/addressed"
+  - "top/code-quality-fair/2"
+  - "integrity/ai-writing-check/low-risk"
 page: "6"
 check_writing_rules: "pass"
 check_review_status: "rewritten, approved by JP"

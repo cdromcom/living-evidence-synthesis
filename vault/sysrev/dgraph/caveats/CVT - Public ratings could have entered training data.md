@@ -53,6 +53,8 @@ tags:
   - "integrity/coi-disclosure/disclosed"
   - "top/code-check/addressed"
   - "top/repository-check/addressed"
+  - "top/code-quality-fair/1"
+  - "integrity/ai-writing-check/low-risk"
 page: "9"
 check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"

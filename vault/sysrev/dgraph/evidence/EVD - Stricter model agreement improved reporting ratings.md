@@ -50,6 +50,8 @@ tags:
   - "top/code-check/addressed"
   - "top/repository-check/addressed"
   - "task/reporting-guideline-adherence-and-misreporting"
+  - "top/code-quality-fair/1"
+  - "integrity/ai-writing-check/low-risk"
 page: "7"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.78

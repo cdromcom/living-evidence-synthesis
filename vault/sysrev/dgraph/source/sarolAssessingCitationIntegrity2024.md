@@ -34,6 +34,8 @@ tags:
   - "integrity/coi-disclosure/disclosed"
   - "top/code-check/partial"
   - "top/repository-check/addressed"
+  - "top/code-quality-fair/2"
+  - "integrity/ai-writing-check/low-risk"
 doi: "10.1093/bioinformatics/btae420"
 license: "https://creativecommons.org/licenses/by/4.0/"
 license_source: "provenance link check"
