@@ -256,7 +256,6 @@ def _build(a, out, thumbs, scale, quality, drop, link_dir):
             if w.get('no_emdash') is False: why.append('contains an em dash')
             if w.get('question_ok') is False: why.append('question does not end with a question mark')
             if w.get('has_quote') is False: why.append('no quote')
-            if w.get('links_to_question') is False: why.append('primary EVD links to no question')
             wrrows.append([ck, nid, n.get('type', ''), n.get('tier', ''), n.get('statement') or n.get('title') or n.get('limitation') or '', '; '.join(why), w.get('chars', ''), ', '.join(w.get('numbers_not_on_card', [])), '', ''])
     if wrrows: tab('Writing-rules fails (all nodes)', ['Paper', 'Node', 'Type', 'Tier', 'Text as drafted', 'Which rule failed', 'Characters', 'Numbers not on the card', 'JP: suggested change', 'JP: notes'], wrrows, [30, 8, 6, 10, 80, 40, 10, 20, 30, 30], jp_from=9)
     # ---- verification of every extracted item by the judge model (roles.verify_judge) and the two decision models, with majority vote, mean and JP's open columns

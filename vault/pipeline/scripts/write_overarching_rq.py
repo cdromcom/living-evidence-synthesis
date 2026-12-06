@@ -31,19 +31,19 @@ def main():
     if path.exists():
         m = re.search(r'^nodeID: (\S+)', path.read_text(encoding='utf-8'), re.M); nid = m.group(1) if m else None
     nid = nid or old_nid or SL.uuid7()
-    subs = {}
+    subs = {}   # JP, 2026-12-05: each sub-question is a bullet with the papers that ask it nested under it (it was the other way round: papers as headings)
     for f in sorted(os.listdir(DG / 'questions')):
         if not f.endswith('.md') or f[:-3] == stem: continue
-        t = (DG / 'questions' / f).read_text(encoding='utf-8')[:6000]; test = 'status: "test, not validated"' in t
-        cks = sorted(set(re.findall(r'^  - "paper/(\S+?)"', t, re.M))) if test else []
-        key = ', '.join(cks) if cks else 'Older questions (not rebuilt in the pilot run)'
-        subs.setdefault(key, []).append(f[:-3])
+        t = (DG / 'questions' / f).read_text(encoding='utf-8')[:6000]
+        cks = sorted(set(re.findall(r'^  - "paper/(\S+?)"', t, re.M))) or sorted(set(re.findall(r'^citekey:\s*(\S+)', t, re.M))) or sorted(set(re.findall(r'\[\[sysrev/dgraph/source/([^|\]]+)', t.split('\n---', 2)[1] if t.startswith('---') else '')))
+        subs[f[:-3]] = cks
     out = ['---', 'NodeFormality: draft', 'human_reviewed: yes', 'aliases:', f'  - {q("QUE - " + c["long"])}', f'created: {c["created"]}', 'updated: ' + __import__("datetime").datetime.now().strftime('%Y-%m-%d'), f'nodeID: {nid}',
-           f'title: {q(c["short"] + "?")}', f'summary: {q(c["short"] + "? Every question taken from a paper is a sub-question of this one.")}', f'source: {q(c["source"])}', 'tags:', '  - "dg/que"', '  - "overarching-rq"', '---', '',
-           '## Source', '', c['source'], '', '## Question', '', c['long'], '', '### PICOST', '', '> [!info] The question broken into PICOST elements. It has no snippet, because no paper states it.', '', '| Element | In the question |', '| --- | --- |'] + [f'| {a} | {b} |' for a, b in c['picost']] + ['', '## Sub-Questions', '',
-           '> [!info] Every question taken from a paper answers part of this question. Grouped by paper.', '']
-    for key in sorted(subs, key=lambda k: (k.startswith('Older'), k)):
-        out += [f'### {key}', ''] + [f'- [[sysrev/dgraph/questions/{s}|{s}]]' for s in subs[key]] + ['']
+           f'title: {q(c["short"] + "?")}', f'summary: {q(c["short"] + "? Every question taken from a paper is a sub-question of this one.")}', f'source: {q(c["source"])}', 'cssclasses:', '  - dg-node', 'tags:', '  - "dg/que"', '  - "overarching-rq"', '---', '',
+           '## Source', '', c['source'], '', '## Question', '', c['long'], '', '### PIRD-OT', '', '> [!info] The question broken into PIRD-OT elements (population, index test, reference test, diagnosis of interest, outcome, timeframe). It has no snippet, because no paper states it.', '', '| Element | In the question |', '| --- | --- |'] + [f'| {a} | {b} |' for a, b in c['pirdot']] + ['', '## Sub-Questions', '',
+           '> [!info] Every question taken from a paper answers part of this question. Each sub-question lists the papers that ask it.', '']
+    for name in sorted(subs):
+        out += [f'- [[sysrev/dgraph/questions/{name}|{name}]]'] + [f'    - [[sysrev/dgraph/source/{ck}|{ck}]]' for ck in subs[name]] + (['    - (paper not recorded on this page)'] if not subs[name] else [])
+    out += ['']
     path.write_text('\n'.join(out), encoding='utf-8'); print(f'wrote {path.name}: {sum(len(v) for v in subs.values())} sub-questions')
 
 

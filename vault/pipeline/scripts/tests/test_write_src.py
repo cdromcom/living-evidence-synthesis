@@ -177,12 +177,12 @@ check('a table cited but not found in the PDF is a flag, not a missing image', a
 check('crop names differ from the EVD crops (<citekey>-table2-p5-1.png) so the vault never resolves a bare name to the wrong file', KK.embed_name('k', 'table', '2', 5) == 'k-src-table2-p5.png')
 legacy = '> [!success] **TL;DR**\n> x\n\n## Abstract\n\n### Question\n- a\n\n### Not reported\n- b\n\n## Grounding: tables and figures cited\n> ![[a-table1-p1-1.png]]\n'
 nb = W.normalize_body(legacy)
-check('an older answer is brought to the v3 layout: Summary, no Abstract heading, emoji on each subheading, no Grounding section', '**Summary**' in nb and '## Abstract' not in nb and '### ❓ Question' in nb and '### 📭 Not reported' in nb and 'Grounding' not in nb and '![[' not in nb, nb)
+check('an older answer is brought to the v3 layout: Summary, no Abstract heading, emoji on each subheading, no Grounding section', '**Summary**' in nb and '## Abstract' not in nb and '### ❓ Question' in nb and '### 📭 Not reported' not in nb and 'Grounding' not in nb and '![[' not in nb, nb)
 sl = W.space_lists('### 📊 Findings\n- a\n  - sub\n- b\n### 💡 Claim\n- c\n')
 check('list items get a blank line between them, sub-bullets stay with their parent, headings have air around them', '- a\n  - sub\n\n- b' in sl and '\n\n### 💡 Claim\n\n- c' in sl, sl)
 check('the Summary check flags a short summary and one with a citation', not W.check_summary('> [!success] **Summary**\n> Too short (Table 1, p. 1).\n')['ok'] and W.check_summary('> [!success] **Summary**\n> Too short (Table 1, p. 1).\n')['citations'] >= 1)
 nr = W.check_style(GOOD.replace('- Nothing flagged.', '- First item. And a second sentence.'))
-check('a Not reported item of more than one sentence is a style flag', any(s['rule'] == 'not_reported_not_one_line' for s in nr), nr)
+check('there is no Not reported style flag any more (the section was removed 2026-12-05)', not any(s['rule'] == 'not_reported_not_one_line' for s in nr), nr)
 check('the Abstract subheading is a style flag', any(s['rule'] == 'abstract_heading' for s in W.check_style('## Abstract\n' + GOOD)))
 paper = {'provenance': [{'id': 'fair-code', 'status': 'flag', 'label': 'Code FAIR', 'tool': 'howfairis', 'checked_utc': '2026-11-27T00:00:00Z', 'result': 'x', 'url': ''}],
          'signals': {'construct-validity': {'id': 'construct-validity', 'label': 'Construct Validity', 'final': 'some-concerns', 'summary': 's', 'ratings': [{'rater': 'Gemini 4 Neon', 'rating': 'some-concerns', 'quote': QUOTE, 'locator': 'Discussion', 'pdf_page': 2, 'printed_page': None, 'confidence': 'medium', 'screenshot': 'k/construct-validity__neon.jpg'}], 'checks': [{'verifier': 'GPT-6.2 Sol', 'score': 1.0, 'note': ''}], 'tool_checks': []},

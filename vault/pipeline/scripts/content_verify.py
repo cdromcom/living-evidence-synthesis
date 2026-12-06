@@ -50,10 +50,14 @@ def rows(M):
             if nid not in kept: continue
             n = v['node']; links = []
             lr = n.get('link_reasons') or {}; ld = n.get('link_doubts') or {}; rs_ = lambda x: (f' (why: {lr[x]})' if lr.get(x) else '') + (f' [DOUBT: {ld[x]}]' if ld.get(x) else '')   # the one-line reason of each link (draft-nodes-v6)
-            if n.get('answers_QUE'): links.append('answers ' + '; '.join(f'{q}: {_title(nodes, q)}{rs_(q)}' for q in n['answers_QUE']))
-            if n.get('supports_EVD'): links.append('supports evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['supports_EVD']))
-            if n.get('supports'): links.append('supported by evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['supports']))
-            if n.get('applies_to'): links.append('applies to evidence ' + ', '.join(f'{e}{rs_(e)}' for e in n['applies_to']))
+            # Link model (JP, 2026-12-05): a CLM supports or refutes a QUE; an EVD supports or refutes a CLM. Nothing else is shown.
+            st_ = lambda c, t: ((nodes[c].get('link_stance') or {}).get(t) or {}).get('stance', 'supports or refutes')
+            if n['type'] == 'CLM':
+                if n.get('answers_QUE'): links.append('; '.join(f'{st_(nid, q)} {q}: {_title(nodes, q)}{rs_(q)}' for q in n['answers_QUE']))
+                if n.get('supports'): links.append('evidence: ' + ', '.join(f'{e} ({st_(nid, e)}){rs_(e)}' for e in n['supports']))
+            if n['type'] == 'EVD':
+                cl_ = [c for c, x in nodes.items() if x['type'] == 'CLM' and nid in (x.get('supports') or [])]
+                links.append(', '.join(f'{st_(c, nid)} {c}' for c in cl_) if cl_ else 'no claim (not linked)')
             cited = {f"{'Table' if w.lower().startswith('t') else 'Figure'} {num}" for w, num in re.findall(r'\b(Tables?|Figures?|Fig\.)\s+(\d+)', ' '.join(str(n.get(k, '')) for k in ('statement', 'quote', 'limitation', 'title')))}
             flag = sorted(cited & flagged.get(ck, set()))
             if flag: links.append('CAPTION CHECK: ' + ', '.join(flag) + ' flagged (the 3 embedding models did not match the crop to its caption and Sonnet 5.5 did not confirm it, or did not look yet; look at the source crop)')

@@ -16,7 +16,7 @@ import argparse, collections, hashlib, json, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import pirdot as PX, src_tools as ST, que_scope as QS, page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
+import pirdot as PX, src_tools as ST, src_sample as SS, src_pirdot as SP, que_scope as QS, page_labels as PL, citekey_resolver as CR, timing as TM, call_logger as cl, config as C, llm_batch as L, pdf_pages as pp, methods_table_check as M, node_names as N, src_crops as K, src_sections as X, src_layout as SL
 import fitz
 fitz.TOOLS.mupdf_display_errors(False)
 
@@ -24,6 +24,8 @@ VAULT = cl.VAULT
 STAGE = 'src_write'; PROMPT_FILE = 'pipeline/prompts/src-write-v3.md'; PROMPT_ID = 'src-write-v3'
 JUDGE_STAGE = 'src_judge'; JUDGE_PROMPT_FILE = 'pipeline/prompts/src-judge-v1.md'; JUDGE_PROMPT_ID = 'src-judge-v1'
 TOOLS_STAGE = 'src_tools'; TOOLS_PROMPT_FILE = 'pipeline/prompts/src-tools-v1.md'; TOOLS_PROMPT_ID = 'src-tools-v1'   # groups the Tools list of Methods by type, Sonnet 5.5, batch (JP, 2026-11-30)
+PIRDOT_STAGE = 'src_pirdot'; PIRDOT_PROMPT_FILE = 'pipeline/prompts/src-pirdot-v1.md'; PIRDOT_EFFORT = 'medium'; PIRDOT_MAX_TOKENS = 14000   # Summary and Methods by the PIRD-OT schema, Sonnet 5.5 batch (JP, 2026-12-05)
+SAMPLE_STAGE = 'src_sample'; SAMPLE_PROMPT_FILE = 'pipeline/prompts/src-sample-v1.md'; SAMPLE_EFFORT = 'medium'; SAMPLE_MAX_TOKENS = 4000   # Sample part of Methods as tables, Sonnet 5.5 batch (JP, 2026-12-05)
 TOOLS_ROLE = C.ROLES['src_tools']; TOOLS_MODEL = C.role_model(TOOLS_ROLE); TOOLS_EFFORT = C.role_effort(TOOLS_ROLE, 'low'); TOOLS_MAX_TOKENS = 2000
 JUDGE_ROLE = C.ROLES['src_judge']; JUDGE_MODEL = C.role_model(JUDGE_ROLE); JUDGE_EFFORT = C.role_effort(JUDGE_ROLE, 'medium'); JUDGE_MAX_TOKENS = 16000
 SRC_ROLE = C.ROLES['src_writer']; SRC_MODEL = C.role_model(SRC_ROLE); SRC_EFFORT = C.role_effort(SRC_ROLE, 'medium')
@@ -31,9 +33,10 @@ MAX_TOKENS = 30000   # Sol's reasoning counts against the output budget
 SRC_FOLDER = VAULT / 'sysrev' / 'dgraph' / 'source'
 OUT_DEFAULT = SRC_FOLDER   # JP, 2026-11-28: SRC pages written in Stage II go to sysrev/dgraph/source for inspection (audits in src-audits/, crops in src-attachments/)
 NODE_TYPE_OF_PREFIX = {'E': 'EVD', 'Q': 'QUE', 'C': 'CLM', 'V': 'CVT'}
-EMOJI = {'Question': '❓', 'Questions': '❓', 'Methods': '🔬', 'Findings': '📊', 'Claim supported': '💡', 'Caveats': '🚧', 'Not reported': '📭'}   # one emoji per subheading (JP, 2026-11-27)
+EMOJI = {'Question': '❓', 'Questions': '❓', 'Methods': '🔬', 'Findings': '📊', 'Claim supported': '💡', 'Caveats': '🚧'}   # one emoji per subheading (JP, 2026-11-27)
 HEADINGS = [f'### {e} {n}' for n, e in EMOJI.items()]
-SUMMARY_WORDS = (100, 125)
+SUMMARY_WORDS = (100, 125)   # the writer's short summary; the PIRD-OT Summary that replaces it has PIRDOT_SUMMARY_WORDS
+PIRDOT_SUMMARY_WORDS = (100, 125)   # five labelled paragraphs (JP, 2026-12-05, shortened the same day); the labels are not counted
 
 
 def rel(p):
@@ -323,17 +326,43 @@ def check_summary(body):
     """Summary of 100 to 125 words, high level (questions, methods, claims, caveats), no citations inside it."""
     s = summary_block(body)
     if s is None: return {'present': False, 'words': 0, 'ok': False, 'citations': 0}
-    n = len(s.split()); cites = len(CITE_RE.findall(s)) + len(re.findall(r'\(\s*(?:p|pp)\.\s*\d', s)) + len(re.findall(r'\b(?:Table|Figure)\s+\d', s)) + len(re.findall(r'\[\[', s))
+    n = len(re.sub(r'\*\*(?:Question|Method|Results|Claims|Caveats):\*\*', '', s).split()); cites = len(CITE_RE.findall(s)) + len(re.findall(r'\(\s*(?:p|pp)\.\s*\d', s)) + len(re.findall(r'\b(?:Table|Figure)\s+\d', s)) + len(re.findall(r'\[\[', s))
     return {'present': True, 'words': n, 'in_range': SUMMARY_WORDS[0] <= n <= SUMMARY_WORDS[1], 'citations': cites, 'ok': SUMMARY_WORDS[0] <= n <= SUMMARY_WORDS[1] and cites == 0}
+
+
+CAVEAT_CUE = re.compile(r'\b(not|rather than|depends?|relies|covers?|only|limited|excerpts)\b', re.I)
+
+
+def paragraph_summary(body):
+    """Splits a one-paragraph Summary callout into small paragraphs (structured plain-language abstract: question, methods, findings, caveats) without changing a word (JP, 2026-12-05).
+    The model is asked to write the paragraphs itself; this is the fallback for a callout that came as one paragraph: sentence 1 (question), sentence 2 (methods), the middle sentences (findings), and the trailing run of up to three sentences with a caveat cue word (caveats).
+    A callout with fewer than four sentences, or one that already has blank '>' lines, is left alone."""
+    lines = body.split('\n'); i = next((k for k, l in enumerate(lines) if re.match(r'^>\s*\[!\w+\]-?\s*\*\*Summary\*\*', l)), None)
+    if i is None: return body
+    j = i + 1
+    while j < len(lines) and lines[j].startswith('>'): j += 1
+    inner = [re.sub(r'^>\s?', '', l) for l in lines[i + 1:j]]
+    if any(not x.strip() for x in inner): return body
+    sents = re.split(r'(?<=[.!?])\s+(?=[A-Z])', ' '.join(' '.join(inner).split()))
+    if len(sents) < 4: return body
+    run = 0
+    while run < 3 and run < len(sents) - 3 and CAVEAT_CUE.search(sents[-1 - run]): run += 1
+    cut = len(sents) - run
+    paras = [sents[:1], sents[1:2], sents[2:cut]] + ([sents[cut:]] if run else [])
+    out = []
+    for x in paras:
+        if x: out += ['> ' + ' '.join(x), '>']
+    return '\n'.join(lines[:i + 1] + out[:-1] + lines[j:])
 
 
 def normalize_body(raw):
     """Brings an older answer (src-write-v1 or v2) to the v3 layout without changing its words: TL;DR becomes Summary, the Abstract heading is dropped, each subheading gets its emoji, and the
-    Grounding section is removed (the script now builds it from the PDF)."""
+    Grounding section is removed (the script now builds it from the PDF), and so is a Not reported section (JP, 2026-12-05: the TRIPOD-LLM table covers it)."""
     t = raw.replace('**TL;DR**', '**Summary**'); t = re.sub(r'^## Abstract\s*\n', '', t, flags=re.M)
     i = t.find('\n## Grounding'); t = t[:i] if i >= 0 else t
+    t = re.sub(r'^### \S* ?Not reported\s*\n.*?(?=^#{2,3} |\Z)', '', t, flags=re.S | re.M)
     for n, e in EMOJI.items(): t = re.sub(rf'^### {re.escape(n)}\s*$', f'### {e} {n}', t, flags=re.M)
-    return t.strip() + '\n'
+    return paragraph_summary(t.strip() + '\n')
 
 
 def space_lists(text):
@@ -455,11 +484,6 @@ def check_style(body):
         else: pos = i
     if '**Summary**' not in body: flags.append({'rule': 'heading_missing', 'detail': 'Summary callout'})
     if re.search(r'^## Abstract', body, re.M): flags.append({'rule': 'abstract_heading', 'detail': 'the Abstract subheading is removed (JP, 2026-11-27)'})
-    for sec in ('Not reported',):
-        m = re.search(rf'^### \S+ {sec}\s*\n(.*?)(?=^### |^## |\Z)', body, re.S | re.M)
-        for l in (m.group(1).splitlines() if m else []):
-            if l.strip() and not l.lstrip().startswith('- '): flags.append({'rule': 'not_reported_not_one_line', 'detail': l.strip()[:80]})
-            elif l.strip() and len(sentences(plain(l.strip()[2:]))) > 1: flags.append({'rule': 'not_reported_not_one_line', 'detail': l.strip()[:80]})
     sumlines = set(); on = False
     for n, line in enumerate(body.splitlines(), 1):
         if re.match(r'^>\s*\[!\w+\]-?\s*\*\*Summary\*\*', line): on = True; continue
@@ -606,7 +630,7 @@ def front_matter(citekey, ps, run_id, usd, rows, out_dir, prompt_id=PROMPT_ID):
     p = ps['paper']; readable = SL.readable_title(p.get('authors', ''), p.get('year', ''), p.get('title', ''))
     inst = existing_instance_id(out_dir, citekey) or SL.uuid7()
     rows = [(k, (inst if k == 'nodeInstanceId' else v), src) for k, v, src in rows]
-    head = [('dg_type', 'Source'), ('status', 'test, not validated'), ('aliases', [citekey]), ('cssclasses', ['src-page']), ('displayTitle', readable)]
+    head = [('dg_type', 'Source'), ('status', 'test, not validated'), ('cssclasses', ['src-page']), ('displayTitle', readable)]
     tail = [('title', p.get('title', '')), ('venue', p.get('venue', '')), ('written_by', f'{C.display(SRC_MODEL)} ({SRC_MODEL}, {SRC_EFFORT} effort, batch)'), ('prompt', prompt_id),
             ('judged_by', f'{C.display(JUDGE_MODEL)} ({JUDGE_MODEL}, {JUDGE_EFFORT} effort, batch)'), ('run_id', run_id), ('checked_by', 'write_src.py checks only; no human has read this page')]
     return X.properties_yaml(rows, head, tail), readable, rows
@@ -657,8 +681,7 @@ def assemble_page(citekey, inp, body_resolved, run_id, usd, doc, att_dir, out_di
     fm, readable, rows = front_matter(citekey, inp['picost'], run_id, usd, X.properties_rows(citekey, inp['picost']['paper'], paper, models, when), out_dir, prompt_id)
     props = X.properties_table(rows)
     nflags = len(flags) + len(extra)
-    top = f'> [!note]- Test page, not validated\n> {nflags} item(s) are flagged for a human to examine in `{citekey}.audit.json`.\n'
-    parts = [fm, '', top, body_text]
+    parts = [fm, '', body_text]   # no test-page banner (JP, 2026-12-05); the flags are in the audit file
     if paper: parts += ['', '---', '', qsig, '', hide_table(qa, 'Quality appraisal table'), '', hide_table(tr, 'TRIPOD-LLM table')]   # Quality signals first (most prominent); the other two tables open on a click (JP, 2026-11-28)
     parts += ['', '---', '', prov, '', props, '', ai]
     page = '\n'.join(parts)
@@ -710,7 +733,7 @@ def main():
             tm = QS.tiers_for(ck, a.run_id, k)
             if tm is None: no_tier.append((k, ck))
             else:
-                kept, out_ = QS.scope(inp['nodes'], tm); P[k]['out'] = out_; P[k]['scope'] = {'kept': sorted(kept), 'left_out': sorted(out_), 'rule': 'QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD'}
+                kept, out_ = QS.scope(inp['nodes'], tm); P[k]['out'] = out_; P[k]['scope'] = {'kept': sorted(kept), 'left_out': sorted(out_), 'rule': 'QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)'}
                 inp['nodes'] = {i: n for i, n in inp['nodes'].items() if i in kept}; print(f"{k}: {len(kept)} of {len(kept) + len(out_)} nodes connect to a primary question; {len(out_)} left out")
     if unresolved or no_entry or no_tier:   # stop before any paid call (JP, 2026-11-28): a wrong or missing citekey silently dropped the Quality sections of Bougie and Tyser
         msg = []
@@ -740,7 +763,9 @@ def main():
     ok = [k for k in keys if 'v' in P[k]]
     tres = {}; tsecs = None   # the Tools list of Methods grouped by type: one Sonnet batch, answers are line numbers only (src_tools.py)
     if ok and not a.no_tools:
-        tsys = system_prompt(TOOLS_PROMPT_FILE); tl = {k: ST.tool_lines(P[k]['body']) for k in ok}
+        tsys = system_prompt(TOOLS_PROMPT_FILE)
+        for k in ok: P[k]['body'] = ST.merge_tools(P[k]['body'])
+        tl = {k: ST.tool_lines(P[k]['body']) for k in ok}
         treqs = {k: L.Req(f'{k}__src_tools', TOOLS_MODEL, ST.request_text(tl[k]), system=tsys, effort=TOOLS_EFFORT, max_tokens=TOOLS_MAX_TOKENS) for k in ok if tl[k]}
         if treqs:
             tres, _, tsecs = run_stage(a.run_id, TOOLS_STAGE, TOOLS_MODEL, TOOLS_EFFORT, TOOLS_PROMPT_FILE, treqs, dirs, TOOLS_MAX_TOKENS, a.cap_usd)
@@ -750,6 +775,34 @@ def main():
             g = ST.parse(tres[k].text, len(tl[k]))
             if g: P[k]['body'] = ST.rebuild(P[k]['body'], g); P[k]['tools_groups'] = {t: len(v) for t, v in g.items()}
             else: P[k]['flags'].append({'kind': 'tools', 'what': 'the Tools list of Methods was left ungrouped: the model answer was not a valid grouping of every line'})
+    for k in ok: P[k]['body'] = ST.to_table(P[k]['body'])   # the Tools list as a table (JP, 2026-12-05)
+    sres = {}; ssecs = None   # the Sample part of Methods as tables: initial, screened out, final (JP, 2026-12-05); one Sonnet batch that reads the sample bullets and the paper text
+    if ok and not a.no_tools:
+        ssys = system_prompt(SAMPLE_PROMPT_FILE); sx = {k: SS.sample_text(P[k]['body']) for k in ok}
+        sreqs = {k: L.Req(f'{k}__src_sample', TOOLS_MODEL, SS.request_text(sx[k], pdf_pages_text(P[k]['doc'])), system=ssys, effort=SAMPLE_EFFORT, max_tokens=SAMPLE_MAX_TOKENS) for k in ok if sx[k]}
+        if sreqs:
+            sres, _, ssecs = run_stage(a.run_id, SAMPLE_STAGE, TOOLS_MODEL, SAMPLE_EFFORT, SAMPLE_PROMPT_FILE, sreqs, dirs, SAMPLE_MAX_TOKENS, a.cap_usd)
+            if ssecs: TM.record_paper(a.run_id, None, 'src_sample', ssecs, f'one batch for {len(sreqs)} paper(s)')
+        for k in ok:
+            if k not in sres: continue
+            g = SS.parse(sres[k].text); bad = SS.check(g, sx[k] + ' ' + pdf_pages_text(P[k]['doc'])) if g else None
+            if g and not bad: P[k]['body'] = SS.apply(P[k]['body'], g)
+            else: P[k]['flags'].append({'kind': 'sample', 'what': 'the Sample bullets were left as written: ' + ('the model answer was not the expected JSON' if not g else 'numbers not in the paper: ' + ', '.join(bad))})
+    pres = {}; psecs = None   # Summary and Methods text by the PIRD-OT schema (JP, 2026-12-05): one Sonnet batch that reads the page parts and the paper text
+    if ok and not a.no_tools:
+        psys = system_prompt(PIRDOT_PROMPT_FILE); px = {k: (SP.summary_text(P[k]['body']), SP.methods_text(P[k]['body'])) for k in ok}
+        preqs = {k: L.Req(f'{k}__src_pirdot', TOOLS_MODEL, SP.request_text(px[k][0], px[k][1], pdf_pages_text(P[k]['doc'])), system=psys, effort=PIRDOT_EFFORT, max_tokens=PIRDOT_MAX_TOKENS) for k in ok if px[k][1]}
+        if preqs:
+            pres, _, psecs = run_stage(a.run_id, PIRDOT_STAGE, TOOLS_MODEL, PIRDOT_EFFORT, PIRDOT_PROMPT_FILE, preqs, dirs, PIRDOT_MAX_TOKENS, a.cap_usd)
+            if psecs: TM.record_paper(a.run_id, None, 'src_pirdot', psecs, f'one batch for {len(preqs)} paper(s)')
+        for k in ok:
+            if k not in pres: continue
+            o = SP.parse(pres[k].text); bad = SP.check(o, ' '.join(px[k]) + ' ' + pdf_pages_text(P[k]['doc'])) if o else None
+            if o and not bad:
+                P[k]['body'] = SP.apply(P[k]['body'], o); w = SP.summary_words(o)
+                if not (PIRDOT_SUMMARY_WORDS[0] <= w <= PIRDOT_SUMMARY_WORDS[1]): P[k]['flags'].append({'kind': 'summary', 'what': f'the PIRD-OT Summary has {w} words; {PIRDOT_SUMMARY_WORDS[0]} to {PIRDOT_SUMMARY_WORDS[1]} are required'})
+            else: P[k]['flags'].append({'kind': 'pirdot', 'what': 'Summary and Methods were left as written: ' + ('the model answer was not the expected JSON' if not o else 'numbers not in the paper: ' + ', '.join(bad))})
+    for k in ok: P[k]['body'] = SP.fix_label_periods(ST.blank_repeated_types(P[k]['body']))
     jres = {}; jsecs = None
     if ok and not no_judge:
         jsys = system_prompt(JUDGE_PROMPT_FILE)
@@ -766,7 +819,7 @@ def main():
         tusd = round(L.cost(TOOLS_MODEL, tres[k].tin, tres[k].tout, batch=True), 4) if k in tres else 0.0
         usd = round(L.cost(SRC_MODEL, wres[k].tin, wres[k].tout, batch=True), 4); jusd = round(L.cost(JUDGE_MODEL, jres[k].tin, jres[k].tout, batch=True), 4) if k in jres else 0.0
         ck = d['ck']; page, extra, info = assemble_page(ck, d['inp'], d['body'], a.run_id, usd, d['doc'], att, out, d['flags'], human, prompt_id); d['flags'] += extra
-        (out / f'{ck}.md').write_text(page, encoding='utf-8')
+        (out / f'{ck}.md').write_text(page, encoding='utf-8'); import cite_hover as CH; CH.apply([out / f'{ck}.md'])   # citations become hover markers (JP, 2026-12-05)
         jc = collections.Counter(x.get('verdict') for x in (verd or {}).values())
         audit = {'status': 'test, not validated', 'citekey': ck, 'citekey_resolution': d['ck_res'], 'run_id': a.run_id, 'paper_folder': k, 'source_pdf': {'file': rel(d['inp']['pdf']), 'sha256': M.sha256(d['inp']['pdf'])},
                  'model': {'id': SRC_MODEL, 'display': C.display(SRC_MODEL), 'effort': SRC_EFFORT, 'mode': 'batch'}, 'prompt': {'id': prompt_id, 'file': PROMPT_FILE if prompt_id == PROMPT_ID else None, 'sha256': cl.prompt_info(PROMPT_FILE)['prompt_sha256'] if prompt_id == PROMPT_ID else None, 'saved_answer': bool(a.saved_answer)},

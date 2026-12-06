@@ -42,15 +42,15 @@ Write only the body of the page in markdown, starting at the Summary callout. No
 
 ```
 > [!success] **Summary**
-> <100 to 125 words, high level, in this order: the questions (what the paper asks), the methods (what it did, in one sentence), the claims (what it concludes), the caveats (what limits it). Plain words. No citations, no node links, no table or page references, no numbers except a sample size if it is essential. Count your words; under 100 or over 125 is wrong.>
+> <100 to 125 words in four short paragraphs separated by a line holding only '>': (1) the questions, what the paper asks; (2) the methods, what it did, in one sentence; (3) the claims, what it concludes; (4) the caveats, what limits it. No labels or headings inside the callout. Plain words. No citations, no node links, no table or page references, no numbers except a sample size if it is essential. Count your words; under 100 or over 125 is wrong.>
 
 ### ❓ Questions
 - `[[Q-...]]` <one sentence in everyday words; one bullet per QUE node>
 
 ### 🔬 Methods
 - `[[E-...]]` **Design.** <one line; the link only when one EVD carries the design>
-- **Tools.** <one short bullet per model, framework or instrument, each with a gloss in a few words>
-- **Sample.** <1 to 2 lines with the sample flow: original size, exclusions, final size>
+- **Tools.** <one short bullet per model, framework or instrument, each with a gloss in a few words; the script groups them by type and turns them into a table>
+- **Sample.** <1 to 2 lines with the sample flow: original size, exclusions, final size; the script turns it into a small table of initial sample, screened out and final sample>
 - **Procedure.**
   1. <step, active voice, in order, one action per step>
   2. ...
@@ -70,8 +70,5 @@ Write only the body of the page in markdown, starting at the Summary callout. No
 
 ### 🚧 Caveats
 - `[[V-...]]` **<bold lead>** <1 to 2 sentences, then the verbatim quote: "..." (p. N)>
-
-### 📭 Not reported
-- <one short line per item of the extraction's not_reported list, one sentence, no explanation, no mention of a supplement>
 ```
-Put the bullets of each list on consecutive lines; the script adds the blank lines between them. If the extraction's not_reported list is empty, write one bullet: "Nothing flagged."
+Put the bullets of each list on consecutive lines; the script adds the blank lines between them. Do not write a Not reported section: the TRIPOD-LLM table covers what the paper leaves out.

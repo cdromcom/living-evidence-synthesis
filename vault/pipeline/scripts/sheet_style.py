@@ -9,8 +9,11 @@ What it does to a sheet that already has its header row and data rows:
 - Numbers: one number format per column (same decimals down the column; dollars with a dollar sign; shares as percents when the header says so).
 - Padding: left aligned text gets a one-step indent so it does not touch the cell edge; the header row is a little taller.
 Cells that already carry a fill (for example the light green "screen this" rows) keep it, and image columns keep the width their pictures need.
+Header notes (JP, 2026-12-05): polish also puts a cell comment on every header cell, taken from config/column_notes.json (see note_for); a header without a description prints 'NO HEADER NOTE: <sheet> / <header>' to stderr and is added to MISSING_NOTES (the selftest fails on it).
 Use polish(ws, ...) after the rows are in; for sheets that already exist in Google Sheets, sheets_requests(...) returns the same look as batchUpdate requests so labels are not touched."""
-import re
+import json, math, re, sys
+from pathlib import Path
+from openpyxl.comments import Comment
 from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
@@ -19,6 +22,41 @@ INK = '222222'; RULE = '222222'; STRIPE = 'F4F4F4'; JP_FILL = 'FFF6D6'
 NUM = re.compile(r'^[-+]?\$?\d[\d,]*(\.\d+)?%?$')
 BRIEF = 22          # at most this many characters: brief word or phrase, centered
 TEXT_MIN, TEXT_MAX = 28, 72
+
+
+NOTES_FILE = Path(__file__).resolve().parent.parent / 'config' / 'column_notes.json'
+MISSING_NOTES = []     # 'sheet title / header' of every header that had no description when a sheet was polished
+_REG = {}
+
+
+def registry():
+    """config/column_notes.json: {'headers': {header: text}, 'by_sheet': {sheet title (a trailing * matches a prefix): {header: text}}, 'patterns': [[regex on the header, text with \\1 for the first group]]}."""
+    if not _REG: _REG.update(json.loads(NOTES_FILE.read_text(encoding='utf-8')))
+    return _REG
+
+
+def note_for(sheet_title, header):
+    """The description of a column header: the sheet's own entry first, then the flat map, then the patterns (for headers that contain a model name). '' when there is none."""
+    reg = registry(); h = str(header).strip()
+    for key, d in (reg.get('by_sheet') or {}).items():
+        if (key.endswith('*') and str(sheet_title).startswith(key[:-1]) or key == sheet_title) and h in d: return d[h]
+    if h in reg.get('headers', {}): return reg['headers'][h]
+    for rx, text in reg.get('patterns', []):
+        m = re.match(rx, h)
+        if m: return re.sub(r'\\(\d)', lambda g: m.group(int(g.group(1))), text)
+    return ''
+
+
+def add_header_notes(ws, header_row=1, notes=None):
+    """A comment (note) on every header cell: an explicit notes={header: text} entry wins, then a comment already on the cell is kept, then the registry. A header with no text is reported loudly and recorded in MISSING_NOTES."""
+    for col in range(1, ws.max_column + 1):
+        c = ws.cell(header_row, col)
+        if c.value in (None, ''): continue
+        h = str(c.value).strip(); txt = (notes or {}).get(h) or ('' if c.comment else note_for(ws.title, h))
+        if c.comment and not (notes or {}).get(h): continue
+        if not txt:
+            MISSING_NOTES.append(f'{ws.title} / {h}'); print(f'NO HEADER NOTE: {ws.title} / {h}', file=sys.stderr); continue
+        cm = Comment(txt, 'LIVES-DP'); cm.width = 360; cm.height = 40 + 18 * math.ceil(len(txt) / 48); c.comment = cm
 
 
 def kind_of(values):
@@ -48,8 +86,8 @@ def width_for(kind, header, values):
     return max(8, min(30, max(top, longest_word) + 3))
 
 
-def polish(ws, header_row=1, jp_from=None, image_cols=(), keep_widths=(), header_height=30, max_lines=8):
-    """Apply the house style. jp_from: first column (1-based) of JP's input columns. image_cols: columns holding pictures (width and height are left to the picture code). keep_widths: columns whose width is left alone."""
+def polish(ws, header_row=1, jp_from=None, image_cols=(), keep_widths=(), header_height=30, max_lines=8, notes=None):
+    """Apply the house style. jp_from: first column (1-based) of JP's input columns. image_cols: columns holding pictures (width and height are left to the picture code). keep_widths: columns whose width is left alone. notes: {header: text} that overrides or adds to config/column_notes.json for this sheet."""
     ws.sheet_view.showGridLines = False
     body = Font(name=FONT_BODY, size=SIZE, color=INK); bold = Font(name=FONT_HEAD, size=SIZE, color=INK, bold=True)
     top, bottom = header_row + 1, ws.max_row; ncol = ws.max_column
@@ -74,6 +112,7 @@ def polish(ws, header_row=1, jp_from=None, image_cols=(), keep_widths=(), header
                 if is_jp: c.fill = jpf
                 elif (r - top) % 2 == 1: c.fill = stripe
     ws.row_dimensions[header_row].height = header_height
+    add_header_notes(ws, header_row, notes)
     # row heights: Google Sheets does not grow imported rows to fit wrapped text, so estimate them (about 15 points per line at 11 pt), at most max_lines lines
     import math
     widths = {c: (ws.column_dimensions[get_column_letter(c)].width or 10) for c in range(1, ncol + 1)}

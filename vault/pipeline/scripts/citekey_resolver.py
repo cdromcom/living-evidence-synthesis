@@ -71,7 +71,7 @@ def vault_index():
     for d in SR.SRC_DIRS:
         for p in d.glob('*.md'):
             ck = p.stem.lstrip('@'); keys[ck] = p; m = re.search(r'^doi:\s*"?([^\s"]+)', p.read_text(encoding='utf-8')[:8000], re.M)
-            if m: dois[norm_doi(m.group(1))] = ck
+            if m and norm_doi(m.group(1)): dois[norm_doi(m.group(1))] = ck   # a page with doi "Not reported" must not match every paper without a DOI (found 2026-12-05 with the Zhang page)
     return dois, keys
 
 
@@ -102,7 +102,10 @@ def _get(url):
 
 def _acceptable(title, authors, year, ctitle, cauthors, cyear):
     if difflib.SequenceMatcher(None, norm_title(title), norm_title(ctitle)).ratio() < 0.92: return False
-    if year and cyear and abs(int(re.search(r'\d{4}', str(year)).group(0)) - int(cyear)) > 1: return False
+    ym = re.search(r'\d{4}', str(year)) if year else None   # a year such as 'n.d.' or 'Not reported' has no digits: skip the year check (JP, 2026-12-06: it crashed the run of 5 H2 papers)
+    try:
+        if ym and cyear and abs(int(ym.group(0)) - int(cyear)) > 1: return False
+    except (TypeError, ValueError): pass
     s = surname(authors)
     return (not s) or (not cauthors) or any(surname(a) == s for a in cauthors)   # Crossref records without an author list are accepted on title and year
 

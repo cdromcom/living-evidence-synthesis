@@ -14,7 +14,7 @@ STAGE = 'link_reasons'; PROMPT_FILE = 'pipeline/prompts/link-reasons-v1.md'; ROL
 FIELDS = {'EVD': 'statement', 'CLM': 'statement', 'QUE': 'title', 'CVT': 'limitation'}
 
 
-def run(run_id, cap=0.5, M=None):
+def run(run_id, cap=1.0, M=None):   # JP, 2026-12-06: $1.00 (was $0.50; a 5-paper batch has a worst case of $0.53 to $0.54 and the helper refused to start)
     import lives_run as LR
     M = M or LR.Manifest(run_id); reqs = {}; dirs = {}; want = {}
     for ck, p in M.m['papers'].items():

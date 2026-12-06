@@ -3,8 +3,8 @@
 
 The tier of each question (primary, secondary, tertiary; Spec - QUE tiers.md) is stored in config/que_tiers.json, keyed by vault citekey and the draft id of the question (Q-Q1). A human confirms every tier.
   QUE  kept when its tier is primary
-  EVD  kept when it answers a primary question, or supports (supports_EVD) a kept EVD
-  CLM  kept when it answers a primary question, or is supported by a kept EVD
+  CLM  kept when it supports or refutes a primary question (JP link model, 2026-12-05)
+  EVD  kept when it supports or refutes a kept claim
   CVT  kept when it applies to a kept EVD
 Nothing is deleted from the run: drafts.json and the extraction still hold every node, so a later run that shows all nodes only has to pass --all-nodes.
 
@@ -49,14 +49,10 @@ def scope(nodes, tier_by_id):
     """nodes: {id: node dict}. Returns (kept ids, left-out ids)."""
     prim = {q for q, t in tier_by_id.items() if t == 'primary'}
     kept = {i for i, n in nodes.items() if n['type'] == 'QUE' and i in prim}
-    evd = {i for i, n in nodes.items() if n['type'] == 'EVD'}; kept_e = {i for i in evd if set(nodes[i].get('answers_QUE') or []) & prim}
-    grew = True
-    while grew:
-        grew = False
-        for i in evd - kept_e:
-            if set(nodes[i].get('supports_EVD') or []) & kept_e: kept_e.add(i); grew = True
-    kept |= kept_e
-    kept |= {i for i, n in nodes.items() if n['type'] == 'CLM' and (set(n.get('answers_QUE') or []) & prim or set(n.get('supports') or []) & kept_e)}
+    # JP link model (2026-12-05): a CLM supports or refutes a QUE; an EVD supports or refutes a CLM; nothing else links. An EVD answers a question only through a kept claim.
+    kept_c = {i for i, n in nodes.items() if n['type'] == 'CLM' and set(n.get('answers_QUE') or []) & prim}
+    kept_e = {e for c in kept_c for e in (nodes[c].get('supports') or []) if e in nodes and nodes[e]['type'] == 'EVD'}
+    kept |= kept_c | kept_e
     kept |= {i for i, n in nodes.items() if n['type'] == 'CVT' and set(n.get('applies_to') or []) & kept_e}
     return kept, set(nodes) - kept
 
@@ -70,11 +66,10 @@ def _questions_of(i, nodes, seen=None):
     if i in seen or i not in nodes: return set()
     seen.add(i); n = nodes[i]; t = n['type']
     if t == 'QUE': return {i}
-    out = set(n.get('answers_QUE') or [])
+    out = set(n.get('answers_QUE') or []) if t == 'CLM' else set()   # JP link model: only a claim links to a question
     if t == 'EVD':
-        for e in n.get('supports_EVD') or []: out |= _questions_of(e, nodes, seen)
-    elif t == 'CLM':
-        for e in n.get('supports') or []: out |= _questions_of(e, nodes, seen)
+        for c, v in nodes.items():
+            if v['type'] == 'CLM' and i in (v.get('supports') or []): out |= _questions_of(c, nodes, seen)
     elif t == 'CVT':
         for e in n.get('applies_to') or []: out |= _questions_of(e, nodes, seen)
     return out

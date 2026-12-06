@@ -11,7 +11,7 @@ There is no faster route: Google Drive for desktop is not installed on this comp
   python3 drive_upload_plan.py verify-list RUN SHARD                      print the ids of one shard, for a verification agent to check each with get_file_metadata (title and parent must match)
 
 Each shard entry has: index, rel (<paper>/<kind>/<file>), path (absolute), base64Content ("sha256:<hex>:<absolute path>", the file reference form of create_file), parent (folder path under 05 - Screenshots by run/<RUN>).
-Rules for the agents (also in Skill.md): always pass parentId; copy each id from the tool result into `record` without retyping; never upload a file whose index already has a result; report any failure by index.
+Rules for the agents (also in Skill.md): always pass parentId AND contentMimeType "image/png" AND disableConversionToGoogleType true (without them the connector turns each PNG into a Google Doc with OCR text and drops the .png from the title; found 2026-12-06); copy each id from the tool result into `record` without retyping; never upload a file whose index already has a result; report any failure by index.
 Order of work: plan, one agent creates the folders (folders_needed.txt) and writes folders.json, folders, N upload agents in parallel, merge, then verify only the shards where merge reported a problem plus one sampled shard."""
 import argparse, hashlib, json, sys
 from pathlib import Path

@@ -1,33 +1,33 @@
 {
  "short": "How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks",
- "long": "In benchmarking experiments, how accurately, quickly, and cost-effectively can Large Language Models (LLMs), Pretrained Language Models (PLMs), other NLP models, fine-tuned systems, and AI agents evaluate scholarly abstracts, preprints, and full research reports, including journal articles, conference proceedings, and scholarly coursework, as well as research proposals and ethics-review materials?",
+ "long": "In benchmarking experiments, how accurately, consistently, quickly, and cost-effectively can large language models (LLMs), fine-tuned or pretrained language models from 2023 onward, and AI agents judge the quality, validity, or correctness of research outputs, including abstracts, preprints, manuscripts, published journal articles and conference papers, theses and dissertations, peer review reports, and citations, when their judgments are compared with human experts or another reference standard?",
  "source": "Jay Patel & Joel Chan",
  "created": "2026-11-29",
- "note": "JP, 2026-11-29: the overarching research question of the project; it must be provided by one or more human experts and then fine-tuned by them, never written by a model. Every question taken from a paper links to it. It has no snippet because no paper states it.",
- "picost": [
+ "note": "JP, 2026-11-29: the overarching research question of the project; it must be provided by one or more human experts and then fine-tuned by them, never written by a model. Every question taken from a paper links to it. It has no snippet because no paper states it. Revised 2026-12-05 by Claude to match the inclusion and exclusion criteria approved by JP on 2026-12-04 and 2026-12-05 (screening prompt screen_prompt_pirdot_2026-12-04.txt; proposals, ethics-review materials and scholarly coursework dropped; consistency added as an outcome); JP to confirm the wording.",
+ "pirdot": [
   [
    "P (population)",
-   "Scholarly abstracts, preprints and full research reports (journal articles, conference proceedings, scholarly coursework), as well as research proposals and ethics-review materials"
+   "Research outputs: abstracts, preprints, manuscripts, published journal articles and conference papers, theses and dissertations, peer review reports, and citations or references. Not eligible: research proposals, ethics-review materials, and student coursework"
   ],
   [
-   "I (intervention)",
-   "Large language models (LLMs), pretrained language models (PLMs), other NLP models, fine-tuned systems and AI agents"
+   "I (index test)",
+   "AI systems: large language models, fine-tuned or pretrained language models from 2023 onward, and AI agents (with the prompt and decision rule when the paper states them)"
   ],
   [
-   "C (comparison)",
-   "Not specified in the question; the benchmarks that the sub-questions describe supply it (human raters, other models, baselines)"
+   "R (reference test)",
+   "Human experts or another reference standard: reviewer scores, editorial decisions, inserted errors, labelled error sets, reporting-guideline checklists, or another model"
+  ],
+  [
+   "D (diagnosis of interest)",
+   "The quality, validity, or correctness judgement the AI makes: writing or scoring a peer review, finding errors or flaws, assessing risk of bias or rigor, checking reporting-guideline adherence, verifying citations or claims, assessing novelty, predicting replicability, or scoring and ranking papers by quality. Not eligible: finding, screening, or selecting literature, extracting data, summarising, or coding studies"
   ],
   [
    "O (outcome)",
-   "Accuracy, speed and cost-effectiveness"
-  ],
-  [
-   "S (study design)",
-   "Benchmarking experiments"
+   "Accuracy against the reference test, consistency (agreement across runs, models, or raters), time, and cost, each with its measure and value"
   ],
   [
    "T (timeframe)",
-   "Not specified in the question"
+   "The study period and the dates or versions of the models tested"
   ]
  ]
 }

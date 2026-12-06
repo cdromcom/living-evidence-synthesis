@@ -86,7 +86,7 @@ for png, refs in embeds.items():
 ## Key Principles
 
 1. **Direct quotes are critical and must be verbatim.** Every substantive claim or note in the body of a discourse node must have a direct quote that you can find verbatim in the source PDF (after NFKD + alnum normalization). Paraphrases erode trust in the graph and break the audit. If you cannot quote it, mark `[Inferred: ...]` and provide the closest supporting passage.
-2. **Atomicity.** One question per QUE. One result per EVD (each EVD has a tier against the research question: primary, secondary or tertiary; see `pipeline/skills/Spec - EVD tiers.md`). One generalization per CLM. One limitation per CVT. When in doubt, split rather than merge.
+2. **Atomicity.** One question per QUE. One result per EVD (each EVD has a tier against the research question: primary, secondary or tertiary; see `pipeline/skills/Spec - EVD tiers.md`). One generalization per CLM, more general than its EVDs (general subject first, a name may follow as "like X"; JP, 2026-12-05). One limitation per CVT. When in doubt, split rather than merge.
 3. **EVD ≠ CLM.** Numbers and observations are EVD. What they mean is CLM. If authors report a result AND draw a conclusion from it in the same sentence, extract both: one EVD for the result, one CLM for the conclusion.
 4. **Author-stated vs. inferred CVTs are both valuable.** Clearly distinguish them with the `type` field. For inferred CVTs, justify your reasoning in brackets after the quote.
 5. **CLMs transcend single papers.** Title CLMs at the level of the claim, not the paper — multiple papers can make the same claim. Under `### Snippet: Quote(s) & Screenshots`, list each contributing paper's verbatim quote.
@@ -236,3 +236,5 @@ Provide a summary organized by node type:
 
 > [!NOTE] Output Message
 > State the output directories and the node count by type, kept and left out of the MVP (for example "4 QUE, 9 EVD, 6 CLM, 5 CVT kept; 16 nodes left out"; the numbers are examples). Nodes go to `sysrev/dgraph/<type>/` and the SRC page to `sysrev/dgraph/source/`, and only after the five stops for a person (`Skill.md`, 4d). Crops are in `sysrev/dgraph/source/src-attachments/`. Say which of reverse links, verbatim audit, readability pass and formality promotion ran.
+
+**Link model (JP, 2026-12-05).** QUEs are the central nodes (the dgnode). A CLM supports or refutes a QUE. An EVD supports or refutes a CLM. That is all: nodes of the same type never support or refute each other (no EVD to EVD, no CLM to CLM, no QUE to QUE), and an EVD is not linked to a QUE directly; it reaches a question through a CLM. Every link has a stance, supports or refutes. The legacy fields `answers_QUE` and `supports_EVD` on an EVD, and `applies_to` on a CVT, are not part of this model and are no longer reviewed; `link_stance.py` and the Links tab of LIVES - Monitor handle CLM to QUE and EVD to CLM. An EVD that no claim covers is left unlinked (hidden in the MVP) or gets a new claim.

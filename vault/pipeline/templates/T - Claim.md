@@ -6,7 +6,7 @@ aliases: # "CLM - <statement>" (the file name and title are the same statement, 
 created:
 updated:
 nodeID:
-title: # EVD and CVT: the short headline (also the file name); CLM and QUE: the statement itself
+title: # EVD and CVT: the short headline (also the file name); CLM and QUE: the statement itself (a CLM is more general than its EVDs: general subject first, a name may follow as "like X"; JP, 2026-12-05)
 summary: # one or two sentences for hover tooltips
 source: # "[[sysrev/dgraph/source/<citekey>|<Author year>]]"
 citekey:

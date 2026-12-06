@@ -23,7 +23,7 @@ Stages (one request per paper, or per paper with flagged findings, per stage; th
 
 Safety rails (constants below, not options):
   MAX_PAPERS = 5          more PDFs are refused; PDFs already processed (same SHA-256) are refused unless --allow-repeat
-  CAP = $5.55 per batch   --cap may lower it, never raise it. Before each stage the worst case (all input tokens plus the full max output) is added to the spend so far;
+  CAP = cap_usd in config/pipeline.json ($24.0 since 2026-12-06; was $5.55 at first)   --cap may lower it, never raise it. Before each stage the worst case (all input tokens plus the full max output) is added to the spend so far;
                           if that would pass the cap, the run stops BEFORE submitting. After each stage the actual spend is added.
   stop-the-batch rules    spend over the cap; a stage costing more than 1.5 times its expected cost; two or more papers failing a stage; more than 25% of a paper's
                           spans not found in its PDF (the extraction is unreliable); a file named STOP in the run folder (touch it to halt before the next stage).
@@ -416,7 +416,10 @@ def gate_status(M, name): return (M.m.get('gates') or {}).get(name, {}).get('sta
 
 def open_gate(M, name, note='', manual=False):
     g = M.m.setdefault('gates', {})
-    if name not in g: g[name] = {'status': 'pending', 'opened': now(), 'note': note, **({'manual': True} if manual else {})}; M.event(f'review stop {name} opened: {note}'); M.save()
+    new = name not in g
+    if new: g[name] = {'status': 'pending', 'opened': now(), 'note': note, **({'manual': True} if manual else {})}; M.event(f'review stop {name} opened: {note}'); M.save()
+    import os, subprocess; _al = os.path.expanduser('~/.config/run-alerts/alarm.sh')   # JP, 2026-12-05: a loud alarm, speech and an urgent phone push when a review stop opens
+    if new and os.path.exists(_al) and not os.environ.get('LIVES_OFFLINE'): subprocess.Popen([_al, f'Review stop {name} is ready. Return to your laptop.'], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
 
 
 def approve_gate(M, name, by='JP'):
@@ -564,6 +567,8 @@ def main():
         rough = {'checks': 0.15 * n_p * d_, 'draft': 1.9 * n_p * d_, 'qs': (0.25 * n_p + 0.015 * pg) * d_}   # rough, from the one-page smoke test and per-call prices; the pilot replaces these
         for k_, v_ in rough.items(): print(f'  {k_:11s} (several models) rough estimate ${v_:5.2f}   (not measured on a real paper yet)'); tot_e += v_; tot_w += v_ * 1.4
         for ck, p in M.m['papers'].items(): pf = p['preflight']; print(f"  {ck}: {pf['pages']} pages, text layer {pf['text_layer']}, {pf['size_mb']} MB, page numbers from {pf['printed_page_source']}")
+        mb = sum(p['preflight']['size_mb'] for p in M.m['papers'].values())
+        if mb * 4 / 3 > 18.5: print(f'  WARNING: the PDFs total {mb:.1f} MB ({mb * 4 / 3:.1f} MB encoded); the Gemini inline batch limit is 19 MB and extraction will be refused at submission. Split the batch (2026-12-05: E3 and M3 had to be split).')
         print(f'  total expected ${tot_e:.2f}, worst case ${tot_w:.2f}, cap ${M.m["cap_usd"]}'); M.m['status'] = 'dry-run'; M.save(); return
     import decision_models as _DMX; _mk = _DMX.missing_keys(C.ROLES['decision_models'])   # JP, 2026-11-27: all three decision models vote; a run does not start with one of them unavailable
     if _mk: sys.exit('Refused: no key set for a decision model (' + ', '.join(_mk) + ') in ~/.config/lives-ai-raters/.env.')
@@ -576,6 +581,10 @@ def main():
                 import question_merges as QM; pend = QM.propose_for_run(M); open_gate(M, 'question_merges', f'{len(pend)} proposal(s) for JP')
                 if not pend: approve_gate(M, 'question_merges', 'no proposals')
                 else: print(f"\nQUESTION MERGES: {len(pend)} proposal(s) wait for JP ({M.dir}/question_merge_proposals.tsv). The run continues until the drafting stage.")
+                try:   # JP, 2026-12-06: QUE titles that break the title rules are listed for JP before he decides the merges (que_stop_data.py check)
+                    import que_stop_data as QD; bad = QD.check([M.m['run_id']]); (M.dir / 'que_title_check.txt').write_text('\n'.join(' | '.join(b) for b in bad) + '\n', encoding='utf-8')
+                    print(f"QUE title check: {len(bad)} title(s) to look at, listed in {M.dir}/que_title_check.txt")
+                except Exception as e2_: print(f'QUE title check skipped ({type(e2_).__name__}: {str(e2_)[:100]})')
             except Exception as e_:
                 M.event(f'question merge proposals failed ({type(e_).__name__}: {str(e_)[:150]}); JP is asked to compare the questions by hand before drafting'); open_gate(M, 'question_merges', 'proposal step failed; decide by hand', manual=True)
         S.stage_quote_check(M, mode)   # roles.quote_check reads a screenshot of every quote; a quote whose differences change the meaning flags its finding for the Sol recheck
@@ -587,13 +596,29 @@ def main():
             import que_tier as QT; QT.propose_run(M); import link_reasons as LRS; LRS.run(M.m['run_id'], M=M); open_gate(M, 'question_tiers', 'the proposed question tiers wait for a human expert'); wait_for_gate(M, 'question_tiers')   # JP, 2026-11-30: only primary questions and what connects to them are shown; a person confirms the tiers
             open_gate(M, 'node_review', 'the drafted nodes wait for a human expert')
             if gate_status(M, 'node_review') != 'approved': import node_review as NR; NR.write_tsv(M)   # the names the human reads: first draft, name after restyling, automatic checks, empty JP columns
+            if gate_status(M, 'node_review') != 'approved':   # JP, 2026-12-06: the Node names tab of the Run Monitor shows every name with the paper's quote and screenshot; screenshots of flagged names are planned for Drive (upload by subagent shards, Skill-controls.md)
+                try:
+                    import que_stop_data as QD, drive_upload_plan as DP, types; rid = M.m['run_id']; nm = QD.names([rid], links=rid + '-names')
+                    (M.dir / 'names_data.json').write_text(json.dumps(nm, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+                    if (QD.RUNS / '_links' / (rid + '-names')).exists(): DP.plan(types.SimpleNamespace(run=rid + '-names', links=str(QD.RUNS / '_links' / (rid + '-names')), shards=4))
+                    print(f'NODE NAMES: {len(nm["rows"])} rows in {M.dir}/names_data.json for the Run Monitor')
+                except Exception as e3_: print(f'node names data skipped ({type(e3_).__name__}: {str(e3_)[:100]})')
             wait_for_gate(M, 'node_review')       # JP, 2026-11-28: a human expert reviews QUE, CLM, EVD and CVT before the downstream steps (decision models and judges have looked first)
+            import link_auto as LAU; LAU.run(M)   # JP, 2026-12-05: Sonnet proposes Supports or Refutes, Opus 5.5 checks the flagged links independently and decides them; the human reviews in the Links tab
             import link_review as LRV; LRV.write(M); open_gate(M, 'link_review', 'a human expert reviews the links, flagged ones first'); wait_for_gate(M, 'link_review')   # JP, 2026-11-30: after the models, a human expert reviews the links
             import content_verify as CV; CV.write(M); open_gate(M, 'content_verification', 'JP checks the content of the kept nodes against the paper'); wait_for_gate(M, 'content_verification')   # JP, 2026-11-30: before quality signals and SRC pages
         if 'qs' not in a.skip: S.stage_qs(M, mode)
         if 'verify' not in a.skip: import lives_verify as V; V.stage_verify(M, mode); V.add_image_scores(M); import numbers_on_pages as NP; NP.run_numbers_check(M)   # roles.verify_judge and the three decision models (Perplexity, Liquid, bison-1; roles.decision_models) verify every extracted item; bison-1 votes in the first pass since 2026-11-27 evening, so the old shadow pass (V.add_bison_shadow) is not run
         if 'qs' not in a.skip and 'qs_export' not in a.skip:   # JP, 2026-11-26: quality signals after every batch: provenance, links and statistics (code only), then export for the sheet and the web app
             import qs_export as QX; QX.run(M)
+            # JP, 2026-12-05: the Google Sheet of quality signals, with the four checker scores and screenshot links, is built after every export, and the screenshot upload is planned
+            try:
+                import subprocess as sp_, re as re_
+                rid = M.m['run_id']; same = sorted(d.name for d in RUNS.iterdir() if d.is_dir() and d.name[:10] == rid[:10] and not d.name.startswith('_') and not d.name.endswith('-qs'))
+                bn = (same.index(rid) + 1) if rid in same else 1
+                r_ = sp_.run([sys.executable, str(Path(__file__).resolve().parent / 'signals_table_to_gsheet.py'), '--run', rid, '--batch', str(bn), '--label', rid[11:].replace('-', ' ')], capture_output=True, text=True)
+                M.event('quality signals workbook: ' + ((r_.stdout.strip().splitlines() or ['no output'])[0] if r_.returncode == 0 else 'FAILED ' + r_.stderr.strip()[-300:]) + '. Next (Claude): create the Drive folders, upload the screenshot shards (drive_upload_plan.py, run id ' + rid + '-qs), rebuild with --link-map, upload the sheet to 03 - AI-assisted Appraisals/date/batch.')
+            except Exception as e_: M.event(f'quality signals workbook not built: {e_}')
         cleanup_files(M); finish(M)
         import timing as TM; print(TM.report(M.m['run_id']))   # JP, 2026-11-28: always report the times
     except Halt as e: halt(M, str(e))
@@ -601,4 +626,24 @@ def main():
         M.m['status'] = 'interrupted'; M.event(f"interrupted; resume with: python3 lives_run.py --resume {M.m['run_id']}"); sys.exit(130)
 
 
-if __name__ == '__main__': main()
+def _record_crash(reason):
+    """JP, 2026-12-06: a helper that exits with a message (cost cap) or a crash used to leave the manifest at 'running' with no process, so no monitor noticed for an hour. The run is now marked stopped with the reason."""
+    try:
+        a = sys.argv; rid = a[a.index('--resume') + 1] if '--resume' in a else (a[a.index('--run-id') + 1] if '--run-id' in a else None)
+        f = RUNS / rid / 'manifest.json' if rid else None
+        if f and f.exists():
+            m = json.loads(f.read_text()); 
+            if m.get('status') == 'running': m['status'] = 'stopped'; m['stop_reason'] = reason[:400]; f.write_text(json.dumps(m, indent=1, ensure_ascii=False))
+    except Exception: pass
+
+
+def _guarded_main():
+    try: main()
+    except SystemExit as e:
+        if isinstance(e.code, str): _record_crash(e.code)
+        raise
+    except Exception as e:
+        _record_crash(f'{type(e).__name__}: {e}'); raise
+
+
+if __name__ == '__main__': _guarded_main()

@@ -1,5 +1,4 @@
 ---
-aliases: # citekey
 title: # the full paper title
 created:
 updated:
@@ -11,11 +10,15 @@ apaAuthors: # list of given and family names
 year:
 run_id:
 status:
+queNodes: # one 'draftID: nodeID' line per QUE of the paper (src_node_props.py)
+evdNodes:
+clmNodes:
+cvtNodes:
 tags:
 ---
 ## Summary
 
-100 to 125 words in plain language, no citations: the questions, the methods in one sentence, the claims, the caveats.
+Five labelled paragraphs, 100 to 125 words, no citations: **Question:**, **Method:**, **Results:**, **Claims:**, **Caveats:**.
 
 ### ❓ Questions
 
@@ -23,7 +26,7 @@ tags:
 
 ### 🔬 Methods
 
-Design, tools, sample, numbered procedure, one or two copied tables with a `**Table N, p. X.**` line above each. No node links in this section.
+Bullets in PIRD-OT order, each with a one-line head and its details as nested bullets: **Design:**, **Population (P):** with the Sample tables, **Index test (I):** with the Tools table, **Reference test (R):**, **Diagnosis of interest (D):**, **Outcome (O):**, **Timeframe (T):**, then **Procedure** as a numbered list; one or two copied tables with a `**Table N, p. X.**` line above each. No periods after bold labels. No node links in this section.
 
 ### 📊 Evidence
 
@@ -36,10 +39,6 @@ Design, tools, sample, numbered procedure, one or two copied tables with a `**Ta
 ### 🛑 Caveats
 
 - [[CVT ...]]
-
-### 📄 Not reported
-
-One line per item the paper does not report.
 
 ## Quality signals
 
