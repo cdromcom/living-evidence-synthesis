@@ -1,0 +1,6 @@
+Content verification,"Run 2026-12-05_e1-novelty: the QUE, EVD, CLM and CVT nodes that connect to a primary question"
+What this is,"One row per node. Check that the text says what the paper says: numbers, the quote and its page, the claim or caveat against the source crop, and the links."
+Status,JP spot-checked the content on 2026-12-05 and accepted it for now. A full validation is planned; the three yellow columns are for that.
+What to do,"Pick yes, partly or no in the first yellow column. For partly or no, write the corrected text in the second. Add a note if you like. Do not rename tabs or columns."
+Source crops,Each link opens the full-size screenshot in Drive.
+Afterwards,Tell Claude when you are done. Claude applies the decisions with content_verify.py apply and reruns what depends on them.

@@ -1,0 +1,6 @@
+Paper,Result,AI-written share,AI-assisted share,Human share,Windows classified,Windows marked AI,Share of text classified,Checked (UTC),First windows marked AI,Note
+Wadden,The AI-writing check could not run.,,0,,,,,2026-12-06 18:27,,"ValueError: Error returned by API: [402] {""detail"":""Insufficient credits""}"
+Wadden,The AI-writing check could not run.,,0,,,,,2026-12-06 18:27,,"ValueError: Pangram API request failed while submitting prediction task: HTTPSConnectionPool(host='text.external-api.pangram.com', port=443): Max retries exceeded with url: /task (Caused by NewConnect"
+Chen,"Pangram (pangram-4) rates the text mostly human: 0% AI, 0% AI-assisted, 100% human.",1.591881471085799e-07,0,0.9999998211860657,14,0,1,2026-12-06 18:28,,"The PDF text of every page except the reference list (cut at the References heading, since 2026-12-06) was sent in one request; the stored coverage figure gives the share of the returned text that the classified windows span. A flag is a clue for a person, not proof."
+Cummins,The AI-writing check could not run.,,0,,,,,2026-12-06 18:28,,"ValueError: Error returned by API: [402] {""detail"":""Insufficient credits""}"
+Goldberg,The AI-writing check could not run.,,0,,,,,2026-12-06 18:29,,"ValueError: Error returned by API: [402] {""detail"":""Insufficient credits""}"
