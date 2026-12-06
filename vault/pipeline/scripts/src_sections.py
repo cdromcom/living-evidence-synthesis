@@ -108,7 +108,7 @@ def item_sort(i):
 def tripod_table(paper, printed, start=1):
     sigs = paper['signals']; items = {k[len('tripod-'):]: v for k, v in sigs.items() if k.startswith('tripod-')}; keys = []; n = [start - 1]
     out = ['## TRIPOD-LLM reporting', '', "> [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.",
-           '> ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable', '', '| # | Item | ✓ | Evidence |', '| ------- | ------------------------------- | :-----: | --- |']
+           '> ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable', '', '| No. | Item | ✓ | Evidence |', '| ------- | ------------------------------- | :-----: | --- |']
     for i in sorted(set(items) | set(TRIPOD_FIXED), key=item_sort):
         if i in TRIPOD_FIXED and i not in items: name, em, txt = TRIPOD_FIXED[i]; out.append(f'| **{i}** | {name} | {em} | {txt} |'); continue
         s = items[i]; n[0] += 1; k = f'S-{n[0]:02d}'; keys.append((k, 'tripod-' + i)); name = s['label'].split(': ', 1)[-1]
@@ -147,7 +147,8 @@ def live_value(paper, kind):
     rows = (it.get('data') or {}).get(kind) or []; when = (it.get('checked_utc') or '')[:10]
     if not rows: return '➖ No link in the paper', f'No {kind} link was found in the main text (checked {when}).'
     bad = [r for r in rows if r['label'] != 'live']
-    ev = '; '.join(f"{r['url']} {r['label']} (HTTP {r['http_status']})" for r in rows) + f' (checked {when})'
+    hints = set(((next((p for p in paper.get('provenance', []) if p['id'] == 'data-repo'), None) or {}).get('data') or {}).get('github_hosted_data_hints') or []) if kind == 'data' else set()   # JP, 2026-12-05: say which links are code hosts that may hold the data
+    ev = '; '.join(f"{r['url']} {r['label']} (HTTP {r['http_status']})" + (' [code host, data mentioned nearby, not a dataset repository]' if r['url'] in hints else '') for r in rows) + f' (checked {when})'
     if not bad: return '🟢 Live', ev
     return ('🟡 ' if all(r['label'].startswith(('blocked', 'no answer')) for r in bad) else '🔴 ') + words(bad[0]['label']), ev
 
@@ -158,6 +159,10 @@ def fair_value(paper, kind):
         it = prov.get('fair-code'); hf = [h for h in ((it or {}).get('data') or {}).get('howfairis', []) if h.get('top/code-quality-fair') is not None]
         if hf: return f"{hf[0]['top/code-quality-fair']} of 5 (howfairis)", cell(shorten(it['result'], 200))
         hosts = {re.sub(r'^www\.', '', urlparse(k.get('repo', '')).netloc.lower()) for k in ((it or {}).get('data') or {}).get('indicators', []) if k.get('repo')}
+        ind = [k for k in ((it or {}).get('data') or {}).get('indicators', []) if k.get('checked')]   # JP, 2026-12-05: when howfairis gives no score, show the repository indicators instead of 'Not assessed'
+        if ind:
+            best = max(ind, key=lambda k: sum(bool(k.get(n)) for n in ('public', 'licence', 'archived_with_identifier', 'citation_cff', 'readme_instructions', 'release_or_tag')))
+            return f"{sum(bool(best.get(n)) for n in ('public', 'licence', 'archived_with_identifier', 'citation_cff', 'readme_instructions', 'release_or_tag'))} of 6 (repository indicators)", cell(shorten(it['result'], 200))
         other = sorted(h for h in hosts if h and h not in ('github.com', 'gitlab.com'))
         if other and not hosts - set(other): return '➖ Analysis unavailable', cell(f"The code is on {', '.join(other)}; code quality analysis is not available for this host yet.")
         return '➖ Not assessed', cell(shorten((it or {}).get('result') or 'No code repository link was found.', 160))
@@ -217,7 +222,7 @@ def provenance_table(paper, keys, citekey, doc_has_shot=lambda rel: True):
            '| Key | Signal | Rating | Rated by (model, confidence) | Verified by (score 0 to 1) | Locator | Quote or scripted result | Screenshot |', '| --- | --- | --- | --- | --- | --- | --- | --- |']
     for k, sid in keys:
         s = sigs[sid]; rs = s.get('ratings', []); rated = '; '.join(f"{r['rater']} ({r.get('confidence') or 'n/a'})" for r in rs) or 'script, no model'
-        ver = ' · '.join(f"{c['verifier']} {c['score']:.2f}" for c in s.get('checks', []) if c.get('score') is not None) or 'n/a'
+        ver = '; '.join(f"{c['verifier']} {c['score']:.2f}" for c in s.get('checks', []) if c.get('score') is not None) or 'n/a'
         loc = '; '.join(sorted({r.get('locator') for r in rs if r.get('locator')})) or ''
         quote = ' / '.join(f'"{cell(r["quote"])}"' for r in rs if r.get('quote')) or ''
         if not quote:

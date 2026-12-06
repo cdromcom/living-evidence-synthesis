@@ -16,11 +16,39 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/que"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "1"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+summary: "How closely do LLMs agree with human evaluators when ranking peer reviews?"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+que_tier: primary
+que_tier_reason: "how closely an LLM judge agrees with human evaluators when ranking peer reviews (a scholarly-evaluation task by an AI system, so primary; set by JP, 2026-11-30, replacing the earlier proposal \"secondary, evaluates the judge\")"
+answers_RQ: "P, I, O"
+taskType: "Review generation and recommendation"
 ---
 
 ## Question
@@ -43,7 +71,7 @@ How closely do LLMs agree with human evaluators when ranking peer reviews?
 
 > [!info] Quotes
 >
-> "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias." (Tyser et al., 2024, p. 1, Abstract)
+> "Gathering human preference may be time-consuming; therefore, we also use an LLM to automatically evaluate reviews to increase sample efficiency while reducing bias."<span class="cite" data-cite="Tyser et al., 2024, p. 1, Abstract">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 1
 > **Caption:** The quote from Tyser et al., 2024, p. 1, Abstract, highlighted on the page.
@@ -91,3 +119,39 @@ None recorded. The extraction does not yet say whether an evidence item supports
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | QUE - How closely do LLMs agree with human evaluators when ranking peer reviews? |
+| `overarchingRQ` | [[sysrev/indexes/QUE - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks/Overarching RQ - How accurately, quickly and cost-effectively can AI models evaluate scholarly work in benchmarks?]] |
+| `created` | 2026-11-30 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-32bd-7fe3-980b-052eca13e46e |
+| `draftID` | Q-Q2 |
+| `title` | How closely do LLMs agree with human evaluators when ranking peer reviews? |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/que; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 1 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `summary` | How closely do LLMs agree with human evaluators when ranking peer reviews? |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `que_tier` | primary |
+| `que_tier_reason` | how closely an LLM judge agrees with human evaluators when ranking peer reviews (a scholarly-evaluation task by an AI system, so primary; set by JP, 2026-11-30, replacing the earlier proposal "secondary, evaluates the judge") |
+| `answers_RQ` | P, I, O |
+| `taskType` | Review generation and recommendation |
+
+</details>

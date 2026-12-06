@@ -17,12 +17,34 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/clm"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
 page: "7"
 check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
 ---
 
 ## Claim
@@ -39,7 +61,7 @@ When the LLM had information about past editorial decisions, its review scores b
 
 > [!info] Quotes
 >
-> "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers." (Tyser et al., 2024, p. 7, Section 6)
+> "When supplied with information about previous editorial decisions, the LLM aligns well with human reviewers."<span class="cite" data-cite="Tyser et al., 2024, p. 7, Section 6">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 6, highlighted on the page.
@@ -88,3 +110,36 @@ When the LLM had information about past editorial decisions, its review scores b
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `TruthValue` | 0.5 |
+| `aliases` | CLM - When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers. |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-3bf8-7648-9b0c-8074ba379ead |
+| `draftID` | C-C2 |
+| `title` | When the LLM had information about past editorial decisions, its review scores broadly resembled those of human reviewers. |
+| `summary` | Past conference statistics and venue guidance brought the model's average recommendation closer to the human average. Similar averages did not mean the model agreed with humans on individual reports. |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/clm; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed |
+| `page` | 7 |
+| `check_detail_check` | pass (supported; by another model) |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+
+</details>

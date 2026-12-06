@@ -25,6 +25,25 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/score-and-decision-prediction"
 page: "12"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.63
@@ -32,6 +51,11 @@ check_writing_rules: "pass"
 check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
+taskType: "Score and decision prediction"
 ---
 
 ## Source
@@ -42,7 +66,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a fixed cutoff, but tied random on ICLR 22 (ICLR 23 F1 score: 0.70 vs. 0.69 vs. 0.65; ICLR 22 F1 score: both 0.69).
 
-> "produce the most consistent results, achieving a 0.74 and 0.70 on ICLR 23, respectively." (Bougie and Watanabe, 2024, p. 12, Results)
+> "produce the most consistent results, achieving a 0.74 and 0.70 on ICLR 23, respectively."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 12, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 12
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 12, Results, highlighted on the page.
@@ -131,3 +155,41 @@ Bespoke GAR predicted ICLR acceptance better with neural network personas than w
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - Bespoke GAR predicted ICLR acceptance better with neural network personas than with historical or random ones under a fixed cutoff, but tied random on ICLR 22 (ICLR 23 F1 score: 0.70 vs. 0.69 vs. 0.65; ICLR 22 F1 score: both 0.69). |
+| `evd_tier` | secondary |
+| `evd_tier_reason` | Ablation study testing sensitivity of GAR's acceptance prediction to different reviewer persona selection strategies. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How accurately can LLMs predict whether conferences will accept research reports/QUE Q-Q4 - How accurately can LLMs predict whether conferences will accept research reports]] |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - A fixed cutoff improved acceptance prediction/EVD E-F4 · A fixed cutoff improved acceptance prediction]]; [[sysrev/dgraph/evidence/EVD - The NeurIPS result depended on the metric/EVD E-F5 · The NeurIPS result depended on the metric]]; [[sysrev/dgraph/evidence/EVD - Cutoff GAR led on both ICLR metrics/EVD E-F6 · Cutoff GAR led on both ICLR metrics]]; [[sysrev/dgraph/evidence/EVD - The cutoff raised ICLR acceptance scores/EVD E-F7 · The cutoff raised ICLR acceptance scores]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22515-1d2e-7ac1-929b-377072bc3b6b |
+| `draftID` | E-F8 |
+| `title` | Learned personas usually beat random selection |
+| `summary` | Learned personas usually beat random selection. For cutoff-based ICLR 2023 acceptance, F1 was 0.70 with neural-network selection, 0.69 with historical profiles, and 0.65 with random profiles (Table 4, p. 12). On ICLR 2022 acceptance, learned and random profiles tied at 0.69 F1 (Table 4, p. 12). |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/score-and-decision-prediction |
+| `page` | 12 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.63 |
+| `check_writing_rules` | pass |
+| `check_review_status` | questions linked through its parent evidence |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+| `taskType` | Score and decision prediction |
+
+</details>

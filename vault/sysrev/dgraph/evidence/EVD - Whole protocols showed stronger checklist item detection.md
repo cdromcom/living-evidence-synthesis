@@ -1,0 +1,193 @@
+---
+NodeFormality: draft
+human_reviewed: no
+status: "test, not validated"
+aliases:
+  - "EVD - PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score: 0.894)."
+evd_tier: primary
+evd_tier_reason: "Directly evaluates article-level SPIRIT checklist detection accuracy on protocol publications."
+supports_CLM:
+  - "[[sysrev/dgraph/claims/CLM - Baseline language models identify trial reporting checklist items reasonably well, but still make errors|CLM C-C2 - Baseline language models identify trial reporting checklist items reasonably well, but still make errors.]]"
+  - "[[sysrev/dgraph/claims/CLM - Language models may be useful for detecting reporting checklist items in whole trial publications|CLM C-C3a - Language models may be useful for detecting reporting checklist items in whole trial publications.]]"
+refutes_CLM:
+created: 2026-12-06
+updated: 2026-12-06
+nodeID: 01a24d4f-094b-7b6c-a47e-72e4373fe704
+draftID: E-F5
+title: "Whole protocols showed stronger checklist item detection"
+summary: "Whole protocols showed stronger checklist item detection. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0.748 for sentences (Table 3, p. 10). Article-level macro F1 was 0.810, compared with 0.668 for sentences (Table 3, p. 10)."
+source: "[[sysrev/dgraph/source/jiangSPIRITCONSORTTMCorpusAssessing2025|Jiang et al. 2025]]"
+citekey: jiangSPIRITCONSORTTMCorpusAssessing2025
+run_id: 2026-12-05_o4-h1b
+tags:
+  - "dg/evd"
+  - "paper/jiangSPIRITCONSORTTMCorpusAssessing2025"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/low-risk"
+  - "rigor/baseline-adequacy/partial"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/addressed"
+  - "rigor/ablation-experiments/partial"
+  - "rigor/confidence-intervals/addressed"
+  - "rigor/chance-corrected-metrics/partial"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/partial"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/addressed"
+  - "task/reporting-guideline-adherence-and-misreporting"
+page: "10"
+check_detail_check: "minor (supported, supported, partly; by another model)"
+check_decision_model_score: 0.89
+check_writing_rules: "flagged: caps_ok"
+check_review_status: "content verified by JP"
+drafted_by: "sol"
+checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L2-M7-H2
+tripod_llm_pct: 76pct
+taskType: "Reporting-guideline adherence and misreporting"
+---
+
+## Source
+
+[[sysrev/dgraph/source/jiangSPIRITCONSORTTMCorpusAssessing2025|Jiang et al. 2025]]
+
+## Evidence
+
+PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score: 0.894).
+
+> "SPIRIT-only Micro 0.917 [0.910-0.923] 0.871 [0.864-0.876] 0.894 [0.890-0.898]"<span class="cite" data-cite="Jiang et al., 2025, p. 10, Technical Validation">1</span>
+
+> [!grounding]- Grounding screenshot: quote, p. 10
+> **Caption:** The quote from Jiang et al., 2025, p. 10, Technical Validation, highlighted on the page.
+>
+> ![[jiangSPIRITCONSORTTMCorpusAssessing2025-evd-E-F5-quote.png]]
+
+## Methods Context
+
+> [!info] From the extraction card; the quotes behind these lines are in the extraction sheet, not yet on this page.
+
+### What?
+
+> **Diagnosis of interest:** Article-level presence of SPIRIT reporting checklist items in protocols..
+>
+> **Outcome measured:** accuracy: Micro-averaged precision = 0.917 proportion (PDF page 10); accuracy: Micro-averaged recall = 0.871 proportion (PDF page 10); accuracy: Micro-averaged F1 = 0.894 proportion (PDF page 10); accuracy: Macro-averaged precision = 0.846 proportion (PDF page 10); accuracy: Macro-averaged recall = 0.793 proportion (PDF page 10); accuracy: Macro-averaged F1 = 0.810 proportion (PDF page 10).
+>
+> **Index test (AI system):** PubMedBERT sentence classifier aggregated to article level plus rule-based structured abstract detector..
+
+### How?
+
+> **Reference test:** Expert-annotated ground-truth article-level SPIRIT checklist labels..
+
+### When?
+
+> **Timeframe:** Protocols Jan 2011-Aug 2022 (searched Aug-Sep 2022); PubMedBERT (2021); preprint Jan 15, 2025; run dates not reported..
+
+### Who?
+
+> **Population:** 20 test-set parallel-group RCT protocol publications from PubMed Central, 2011-2022..
+
+## Other Notes
+
+> [!info] TRIPOD-LLM item 17 (Performance), EVD-specific. For the other items see [[sysrev/dgraph/source/jiangSPIRITCONSORTTMCorpusAssessing2025#TRIPOD-LLM reporting|the TRIPOD-LLM table of the source page]].
+
+| Measure | Value | Unit | PDF page |
+| --- | --- | --- | --- |
+| Micro precision (Article-level, SPIRIT-only) | 0.917 | proportion | 10 |
+| Micro precision 95% CI | 0.910-0.923 | proportion | 10 |
+| Micro recall (Article-level, SPIRIT-only) | 0.871 | proportion | 10 |
+| Micro recall 95% CI | 0.864-0.876 | proportion | 10 |
+| Micro F1 (Article-level, SPIRIT-only) | 0.894 | proportion | 10 |
+| Micro F1 95% CI | 0.890-0.898 | proportion | 10 |
+| Macro precision (Article-level, SPIRIT-only) | 0.846 | proportion | 10 |
+| Macro precision 95% CI | 0.842-0.853 | proportion | 10 |
+| Macro recall (Article-level, SPIRIT-only) | 0.793 | proportion | 10 |
+| Macro recall 95% CI | 0.784-0.802 | proportion | 10 |
+| Macro F1 (Article-level, SPIRIT-only) | 0.810 | proportion | 10 |
+| Macro F1 95% CI | 0.806-0.814 | proportion | 10 |
+| Confidence interval level | 95 | % | 10 |
+
+## Caveats
+
+> [!info] Caveats applying to this evidence
+
+- [[sysrev/dgraph/caveats/CVT - Source coverage|CVT V-V1 - PubMed Central trial publications may not represent all randomized trial publications.]]: The article benchmark may not generalize to trial publications outside PubMed Central
+- [[sysrev/dgraph/caveats/CVT - Rare checklist items|CVT V-V2 - Rarely reported checklist items had few examples in the corpus, which can limit model performance on those labels.]]: The article-level score may hide weak performance on labels with few examples
+- [[sysrev/dgraph/caveats/CVT - Presence, not adherence|CVT V-V3 - The corpus marks text related to reporting checklist items but does not judge whether reports follow the recommendations.]]: Detecting an item in a report does not establish that it meets the guideline recommendation
+- [[sysrev/dgraph/caveats/CVT - Trial design|CVT V-V4 - The corpus covers parallel-group intervention effectiveness trials, not trial designs that need reporting guideline extensions.]]: The article benchmark does not establish performance on trial designs that need guideline extensions
+- [[sysrev/dgraph/caveats/CVT - No external validation|CVT V-V5 - The authors tested the models only on their own curated test set, without external validation.]]: The article-level result has not been checked on an external test set
+- [[sysrev/dgraph/caveats/CVT - Single annotation after reconciliation|CVT V-V7 - After the initial double annotation, only one expert labeled each remaining protocol and results pair.]]: Some reference article labels came from a single expert without a duplicate check
+- [[sysrev/dgraph/caveats/CVT - Selected checklist items|CVT V-V8 - The annotations omitted some broad, subjective, or rarely reported guideline items.]]: The article benchmark covers selected checklist items rather than the full guidelines
+
+## Supports Claim(s)
+
+> [!info] Claims this evidence supports (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/claims/CLM - Baseline language models identify trial reporting checklist items reasonably well, but still make errors|CLM C-C2 - Baseline language models identify trial reporting checklist items reasonably well, but still make errors.]]: The article recognition result shows how well the baseline detects checklist items in whole reports
+- [[sysrev/dgraph/claims/CLM - Language models may be useful for detecting reporting checklist items in whole trial publications|CLM C-C3a - Language models may be useful for detecting reporting checklist items in whole trial publications.]]: The article-level benchmark result informs whether checklist detection may be useful in practice
+
+
+> [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5, Opus 5.5 · 2026-12-06 · not yet human-checked
+>
+> | Step | Model and version | Effort | Accessed (UTC) | Prompt | Response |
+> |---|---|---|---|---|---|
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-12-06 04:51 | `pirdot-v1.md` (not in a git repository) | `responses/a432a8510dd6.txt` |
+> | recheck | GPT-6.2 Sol (`gpt-6.2-sol`) | high | 2026-12-06 05:02 | `recheck-v3.md` (not in a git repository) | `responses/bc2ac86f48e8.txt` |
+> | adjudicate | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 05:04 | `adjudicate-v2.md` (not in a git repository) | `responses/38167dc5d3cb.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-12-06 06:59 | `draft-nodes-v6.md` (not in a git repository) | `responses/354f27c69573.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-12-06 06:59 | `draft-nodes-v6.md` (not in a git repository) | `responses/1a6eb30d6a28.txt` |
+> | draft_check | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-12-06 07:05 | `draft-nodes-v6.md` (not in a git repository) | `responses/31d13e2bca9c.txt` |
+> | draft_rework | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-12-06 07:08 | `evd-fix-v1.md` (not in a git repository) | `responses/b4618fafa91f.txt` |
+> | question_tier | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 07:09 | `que-tier-v2.md` (not in a git repository) | `responses/af2af1d5a7f5.txt` |
+> | link_reasons | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 08:44 | `link-reasons-v1.md` (not in a git repository) | `responses/330fc182d41e.txt` |
+> | link_stance2 | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 10:52 | `link-stance-v2.md` (not in a git repository) | `responses/72c257b1693a.txt` |
+> | link_check_opus | Claude Opus 5.5 (`claude-opus-5-5`) | high | 2026-12-06 10:55 | `link-check-v1.md` (not in a git repository) | `responses/2e74c9176f6e.txt` |
+> | link_check_opus_new | Claude Opus 5.5 (`claude-opus-5-5`) | high | 2026-12-06 10:57 | `link-check-new-v1.md` (not in a git repository) | `responses/2b0251798217.txt` |
+>
+> **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
+> Run 2026-12-05_o4-h1b (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - PubMedBERT and a structured abstract rule checked whole trial protocols from PubMed Central for SPIRIT items against expert labels (F1 score: 0.894). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates article-level SPIRIT checklist detection accuracy on protocol publications. |
+| `supports_CLM` | [[sysrev/dgraph/claims/CLM - Baseline language models identify trial reporting checklist items reasonably well, but still make errors/CLM C-C2 - Baseline language models identify trial reporting checklist items reasonably well, but still make errors.]]; [[sysrev/dgraph/claims/CLM - Language models may be useful for detecting reporting checklist items in whole trial publications/CLM C-C3a - Language models may be useful for detecting reporting checklist items in whole trial publications.]] |
+| `refutes_CLM` |  |
+| `created` | 2026-12-06 |
+| `updated` | 2026-12-06 |
+| `nodeID` | 01a24d4f-094b-7b6c-a47e-72e4373fe704 |
+| `draftID` | E-F5 |
+| `title` | Whole protocols showed stronger checklist item detection |
+| `summary` | Whole protocols showed stronger checklist item detection. Against expert SPIRIT labels, article-level micro F1 was 0.894, compared with 0.748 for sentences (Table 3, p. 10). Article-level macro F1 was 0.810, compared with 0.668 for sentences (Table 3, p. 10). |
+| `source` | [[sysrev/dgraph/source/jiangSPIRITCONSORTTMCorpusAssessing2025/Jiang et al. 2025]] |
+| `citekey` | jiangSPIRITCONSORTTMCorpusAssessing2025 |
+| `run_id` | 2026-12-05_o4-h1b |
+| `tags` | dg/evd; paper/jiangSPIRITCONSORTTMCorpusAssessing2025; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/low-risk; rigor/baseline-adequacy/partial; rigor/human-baseline/partial; rigor/train-dev-test/addressed; rigor/ablation-experiments/partial; rigor/confidence-intervals/addressed; rigor/chance-corrected-metrics/partial; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/partial; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/addressed; task/reporting-guideline-adherence-and-misreporting |
+| `page` | 10 |
+| `check_detail_check` | minor (supported, supported, partly; by another model) |
+| `check_decision_model_score` | 0.89 |
+| `check_writing_rules` | flagged: caps_ok |
+| `check_review_status` | content verified by JP |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L2-M7-H2 |
+| `tripod_llm_pct` | 76pct |
+| `taskType` | Reporting-guideline adherence and misreporting |
+
+</details>

@@ -23,6 +23,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/woelfleBenchmarkingHumanAICollaboration2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/low-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/addressed"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/partial"
+  - "rigor/prompt-engineering/addressed"
+  - "rigor/confidence-intervals/addressed"
+  - "rigor/chance-corrected-metrics/addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/addressed"
+  - "top/repository-check/addressed"
+  - "task/risk-of-bias-and-critical-appraisal"
 page: "8"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.87
@@ -30,6 +57,11 @@ check_writing_rules: "numbers not on the extraction card: 3.5"
 check_review_status: "needs JP review"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L3-M5-H3
+tripod_llm_pct: 76pct
+taskType: "Risk-of-bias and critical appraisal"
 ---
 
 ## Source
@@ -40,7 +72,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2 ratings of 56 randomized trials from PragMeta (1 of 10 human–AI pairs).
 
-> "Only the combination of human rater 2 with GPT-3.5 led to signiﬁcantly more accurate responses than human rater 2 alone (1 of 10 possible humaneAI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 47-51)." (Woelfle et al., 2024, p. 8, Results)
+> "Only the combination of human rater 2 with GPT-3.5 led to signiﬁcantly more accurate responses than human rater 2 alone (1 of 10 possible humaneAI pairs, Table 3, Figure 2, Supplementary Table 2, Supplementary Figures 47-51)."<span class="cite" data-cite="Woelfle et al., 2024, p. 8, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Results, highlighted on the page.
@@ -151,3 +183,41 @@ GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT 3.5 paired with human rater 2 was the only pairing to significantly beat its human rater alone on PRECIS-2 ratings of 56 randomized trials from PragMeta (1 of 10 human–AI pairs). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates accuracy and workload-sparing potential of human–AI collaboration on PRECIS-2. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus/QUE Q-Q2 - For which evidence appraisal tasks could human–AI collaboration reduce the work of reaching human consensus]]; [[sysrev/dgraph/questions/QUE - How accurately can LLMs judge how closely clinical trial designs reflect routine care/QUE Q-Q5 - How accurately can LLMs judge how closely clinical trial designs reflect routine care]]; [[sysrev/dgraph/questions/QUE - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters/QUE Q-Q8 - Can pairing a human rater with an LLM make evidence appraisal more efficient than using two human raters]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a224db-5f71-7d2e-bdaa-505f54e4038e |
+| `draftID` | E-F10 |
+| `title` | Most trial pragmatism ratings still needed review |
+| `summary` | Most trial pragmatism ratings still needed review. The first rater with GPT-3.5 matched PRECIS-2 consensus on 86% of retained ratings, versus 75% for the rater overall (Tables 2 and 3, pp. 5 and 7). This pair deferred 71% of trial pragmatism ratings, versus 76% with GPT-4 (Table 3, p. 7). The authors found that only the second rater with GPT-3.5 significantly exceeded its human rater’s overall ... |
+| `source` | [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024/Woelfle et al. 2024]] |
+| `citekey` | woelfleBenchmarkingHumanAICollaboration2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/woelfleBenchmarkingHumanAICollaboration2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/low-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/partial; rigor/prompt-engineering/addressed; rigor/confidence-intervals/addressed; rigor/chance-corrected-metrics/addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/addressed; top/repository-check/addressed; task/risk-of-bias-and-critical-appraisal |
+| `page` | 8 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.87 |
+| `check_writing_rules` | numbers not on the extraction card: 3.5 |
+| `check_review_status` | needs JP review |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L3-M5-H3 |
+| `tripod_llm_pct` | 76pct |
+| `taskType` | Risk-of-bias and critical appraisal |
+
+</details>

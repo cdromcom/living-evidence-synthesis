@@ -1,0 +1,146 @@
+---
+NodeFormality: draft
+human_reviewed: no
+status: "test, not validated"
+TruthValue: 0.5
+aliases:
+  - "CLM - LLMs give more conservative review scores when they use evidence of errors from the report."
+supports_QUE:
+  - "[[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q3 - How well can LLMs review research reports]]"
+refutes_QUE:
+created: 2026-12-06
+updated: 2026-12-06
+nodeID: 01a24d2c-30eb-7236-963e-b2ec99a8d678
+draftID: C-C2a
+title: "LLMs give more conservative review scores when they use evidence of errors from the report."
+summary: "PaperAudit-Review generally gave lower scores than the automated comparators, including on unedited reports. Lower scores alone do not show that the reviews were more accurate."
+source: "[[sysrev/dgraph/source/tuPaperAuditBenchBenchmarkingError2026|Tu et al. 2026]]"
+citekey: tuPaperAuditBenchBenchmarkingError2026
+run_id: 2026-12-05_o1a-e3
+tags:
+  - "dg/clm"
+  - "paper/tuPaperAuditBenchBenchmarkingError2026"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/partial"
+page: "1"
+check_detail_check: "pass (supported; by another model)"
+check_writing_rules: "pass"
+check_review_status: "content verified by JP"
+drafted_by: "sol"
+checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L2-M7-H2
+tripod_llm_pct: 74pct
+---
+
+## Claim
+
+LLMs give more conservative review scores when they use evidence of errors from the report.
+
+### Key Papers Making This Claim
+
+> [!info] Papers
+>
+> [[sysrev/dgraph/source/tuPaperAuditBenchBenchmarkingError2026|Tu et al. 2026]]
+
+### Snippet: Quote(s) & Screenshots
+
+> [!info] Quotes
+>
+> "Conditioning review generation on explicit, manuscript-grounded error evidence produces more conservative and discriminative assessments"<span class="cite" data-cite="Tu et al., 2026, p. 1, Abstract">1</span>
+
+> [!grounding]- Grounding screenshot: quote, p. 1
+> **Caption:** The quote from Tu et al., 2026, p. 1, Abstract, highlighted on the page.
+>
+> ![[tuPaperAuditBenchBenchmarkingError2026-clm-C-C2a-quote.png]]
+
+### Supporting Evidence
+
+> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)
+
+- [[sysrev/dgraph/evidence/EVD - Corrupted reports received lower review scores|EVD E-F12 · Corrupted reports received lower review scores]]: The review experiment compares scores with and without explicit error evidence
+- [[sysrev/dgraph/evidence/EVD - Score drops varied by error type|EVD E-F13 · Score drops varied by error type]]: The score-drop analysis links lower scores to specific types of detected error
+
+### Supports Question(s)
+
+- [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports|QUE Q-Q3 - How well can LLMs review research reports]]: The claim describes how manuscript evidence changes the scores LLM reviewers assign
+
+### Caveats
+
+> [!info] Caveats that apply to the evidence under this claim
+
+- [[sysrev/dgraph/caveats/CVT - Narrow field and language scope|CVT V-V1 - The benchmark covers only English-language AI and machine learning research reports.]]
+
+
+> [!info]- AI use: Gemini 4 Neon, GPT-6.2 Sol, Sonnet 5.5, Opus 5.5 · 2026-12-06 · not yet human-checked
+>
+> | Step | Model and version | Effort | Accessed (UTC) | Prompt | Response |
+> |---|---|---|---|---|---|
+> | picost_cut1 | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-12-06 05:00 | `draft-nodes-v6.md` (not in a git repository) | `responses/83c43de3572c.txt` |
+> | picost | Gemini 4 Neon (`gemini-4-neon`) | high | 2026-12-06 05:00 | `pirdot-v1.md` (not in a git repository) | `responses/a916e5e1f1b1.txt` |
+> | recheck | GPT-6.2 Sol (`gpt-6.2-sol`) | high | 2026-12-06 05:09 | `recheck-v3.md` (not in a git repository) | `responses/dcfa0c28061c.txt` |
+> | adjudicate | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 05:11 | `adjudicate-v2.md` (not in a git repository) | `responses/4e86140d7f29.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-12-06 07:01 | `draft-nodes-v6.md` (not in a git repository) | `responses/f266a32bc23d.txt` |
+> | draft_r0 | GPT-6.2 Sol (`gpt-6.2-sol`) | medium | 2026-12-06 07:01 | `draft-nodes-v6.md` (not in a git repository) | `responses/28679011e22c.txt` |
+> | draft_check | Gemini 4 Neon (`gemini-4-neon`) | medium | 2026-12-06 07:05 | `draft-nodes-v6.md` (not in a git repository) | `responses/bf7c40738c32.txt` |
+> | question_tier | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 07:08 | `que-tier-v2.md` (not in a git repository) | `responses/fbd8da1ac359.txt` |
+> | link_reasons | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 07:09 | `link-reasons-v1.md` (not in a git repository) | `responses/2e3aa487a5c9.txt` |
+> | link_stance2 | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | high | 2026-12-06 10:50 | `link-stance-v2.md` (not in a git repository) | `responses/c6cf76ae9010.txt` |
+> | link_check_opus | Claude Opus 5.5 (`claude-opus-5-5`) | high | 2026-12-06 10:55 | `link-check-v1.md` (not in a git repository) | `responses/87680de96883.txt` |
+> | link_check_opus_new | Claude Opus 5.5 (`claude-opus-5-5`) | high | 2026-12-06 10:57 | `link-check-new-v1.md` (not in a git repository) | `responses/062f4dfde0dd.txt` |
+> | caption_verify | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | medium | 2026-12-06 11:39 | `caption-verify-v1.md` (not in a git repository) | `responses/f6eab2a02c29.txt` |
+>
+> **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
+> Run 2026-12-05_o1a-e3 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `TruthValue` | 0.5 |
+| `aliases` | CLM - LLMs give more conservative review scores when they use evidence of errors from the report. |
+| `supports_QUE` | [[sysrev/dgraph/questions/QUE - How well can LLMs review research reports/QUE Q-Q3 - How well can LLMs review research reports]] |
+| `refutes_QUE` |  |
+| `created` | 2026-12-06 |
+| `updated` | 2026-12-06 |
+| `nodeID` | 01a24d2c-30eb-7236-963e-b2ec99a8d678 |
+| `draftID` | C-C2a |
+| `title` | LLMs give more conservative review scores when they use evidence of errors from the report. |
+| `summary` | PaperAudit-Review generally gave lower scores than the automated comparators, including on unedited reports. Lower scores alone do not show that the reviews were more accurate. |
+| `source` | [[sysrev/dgraph/source/tuPaperAuditBenchBenchmarkingError2026/Tu et al. 2026]] |
+| `citekey` | tuPaperAuditBenchBenchmarkingError2026 |
+| `run_id` | 2026-12-05_o1a-e3 |
+| `tags` | dg/clm; paper/tuPaperAuditBenchBenchmarkingError2026; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/partial |
+| `page` | 1 |
+| `check_detail_check` | pass (supported; by another model) |
+| `check_writing_rules` | pass |
+| `check_review_status` | content verified by JP |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L2-M7-H2 |
+| `tripod_llm_pct` | 74pct |
+
+</details>

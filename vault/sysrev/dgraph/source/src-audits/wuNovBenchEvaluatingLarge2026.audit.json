@@ -1,0 +1,3105 @@
+{
+ "status": "test, not validated",
+ "citekey": "wuNovBenchEvaluatingLarge2026",
+ "citekey_resolution": {
+  "citekey": "wuNovBenchEvaluatingLarge2026",
+  "how": "given",
+  "doi": "10.18653/v1/2026.findings-acl.1607",
+  "evidence": "passed with --citekey",
+  "meta": {
+   "doi": "10.18653/v1/2026.findings-acl.1607",
+   "arxiv_id": null,
+   "first_author": "wu",
+   "title": "NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_e1-novelty",
+ "paper_folder": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+ "source_pdf": {
+  "file": "pipeline/runs/2026-12-05_e1-novelty/Wu-et-al-2026-NovBench-Evaluating-Large-Language/combined.pdf",
+  "sha256": "3c8136b636df79c5263bfafe437fd019216ccc4576048e7698cec8b637130a90"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 7,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 75503,
+  "tokens_out": 3824,
+  "usd_batch_price": 0.0946,
+  "judge_usd_batch_price": 0.058,
+  "tools_usd_batch_price": 0.0028,
+  "seconds_submit_to_answer": 164.7
+ },
+ "date_utc": "2026-12-06T01:29:36+00:00",
+ "summary": {
+  "flags_for_human_examination": 36,
+  "numbers": {
+   "found_in_paper": 122
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 32,
+    "status": "checked",
+    "matched": 0,
+    "cells": 12
+   }
+  ],
+  "style_flags": 2,
+  "cited_numbers": {
+   "ok": 17,
+   "uncited": 9,
+   "not_on_cited_page": 9
+  },
+  "copied_tables": 1,
+  "summary_words": 112,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 4
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C3",
+   "C-C4a",
+   "C-C5",
+   "E-F1",
+   "E-F16",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "Q-Q1",
+   "Q-Q4",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6"
+  ],
+  "left_out": [
+   "C-C4b",
+   "C-C6",
+   "C-C7",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F8",
+   "E-F9",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q5",
+   "V-V7"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 5,
+   "Other": 4
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word COLING"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word EMNLP"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,684', '2023', '3.1', '1,'] has no table, figure or page citation",
+   "context": "**Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['87'] not printed in ['Table 1, p. 4']",
+   "context": "The extraction pilot used 87 COLING 2020 reports from another NLP venue (Table 1, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2', '5'] has no table, figure or page citation",
+   "context": "Generate assessments without examples, with 2 examples, or with retrieval-augmented generation (RAG) using 5 related titles and abstracts (Appendix E, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3,'] has no table, figure or page citation",
+   "context": "The paper shows repeated characters from Reviewer2 and empty assessments from DeepReviewer, rather than the requested novelty comments (Figure 3, p. 8; Appendix F, p. 17)"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['78', '4.3'] has no table, figure or page citation",
+   "context": "The scores matched the experts’ majority preference in 78% of comparisons that had a strict majority (Section 4.3, p. 7; Appendix D, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.3025', '0.2445', '3.6402', '3.6270'] not printed in ['Tables 6 and 7, p. 19']",
+   "context": "SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance of 3.6402 and 3.6270, respectively (Tables 6 and 7, pp. 19–20)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.7094', '0.6947', '0.7194', '0.7048'] not printed in ['Tables 6 and 7, p. 19']",
+   "context": "Correctness favored resource reports for GPT-4o (0.7094 versus 0.6947), but methods reports for SEA-S (0.7194 versus 0.7048) (Tables 6 and 7, pp. 19–20)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['10', '3', '8,'] has no table, figure or page citation",
+   "context": "All 10 reported model and prompt combinations were more similar to higher-confidence reviews than to lower-confidence reviews on reports with a reviewer confidence gap of"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.0141', '0.0429'] not printed in ['Table 8, p. 20']",
+   "context": "The similarity differences ranged from 0.0141 for SEA-E without examples to 0.0429 for GPT-5 with retrieval (Table 8, p. 20)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.246', '0.731', '0.240', '0.709'] not printed in ['Table 3, p. 19']",
+   "context": "On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctness, above GPT-4o’s 0.240 and 0.709 in that comparison (Table 3, p. 19)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.111', '0.233', '0.583', '0.698'] not printed in ['Tables 3 and 4, p. 19']",
+   "context": "Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Correctness was 0.583 versus 0.698 (Tables 3 and 4, p. 19)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['3.762', '3.698'] not printed in ['Tables 3 and 4, p. 19']",
+   "context": "Relevance was similar at 3.762 versus 3.698 (Tables 3 and 4, p. 19)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.243', '0.168', '0.665', '0.668'] not printed in ['Table 5, p. 20']",
+   "context": "With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged claims to 0.168 after partial deletion, while Clarity changed from 0.665 to 0.668 (Table 5, p. 20)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.89', '0.84'] has no table, figure or page citation",
+   "context": "Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy of 0.89 and macro F1 of 0.84 (Appendix A, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.831'] has no table, figure or page citation",
+   "context": "Cohen’s kappa, which adjusts for chance agreement between raters, was 0.831 for the reviewers’ novelty-claim labels (Appendix A, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.93'] has no table, figure or page citation",
+   "context": "Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying novelty comments, with accuracy and macro F1 both at 0.93 (Appendix B,"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5', '70'] has no table, figure or page citation",
+   "context": "Across locally run models of different sizes, total inference time for the benchmark ranged from 5 to 70 hours per model (Appendix E, p. 17)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['6.1'] not printed in ['Table 1, p. 4']",
+   "context": "NovBench averaged 5.3 extracted claim sentences per report versus 6.1 in the pilot, and averaged 7.7 novelty evaluations per report (Table 1, p. 4)."
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 0: copy 'Dataset' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 1: copy '#Paper' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 2: copy 'Avg. Nov Desc' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 0 col 3: copy 'Avg. Nov Eval' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 0: copy 'COLING 2020' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 1: copy '87' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 2: copy '6.1' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 1 col 3: copy '-' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 0: copy 'NovBench' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 1: copy '1,684' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 2: copy '5.3' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 1 (printed p. 4) row 2 col 3: copy '7.7' vs source None (missing_in_source)"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "The Reviewer2 scores and DeepReviewer empty outputs match the material, but the bullet's claim of \"repeated characters from Reviewer2\" is not in the material, which instead states that \"CycleReviewer-8b suffers from the propensity to generate repetitive evaluations\".",
+   "bullet": "- [[E-F5]] **Some review-tuned models struggled with instructions.** Primary evidence. Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with re"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 5: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 8: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "COLING",
+    "EMNLP"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C3",
+    "C-C4a",
+    "C-C5",
+    "E-F1",
+    "E-F16",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "Q-Q1",
+    "Q-Q4",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- **GPT-5:** Identified sentences that state authors’ novelty claims, using nearby sentences for context (Section 3.1.1, p. 3)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **GPT-4o-mini:** Identified reviewer comments about novelty (Section 3.1.2, p. 3)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **GPT-4o:** Merged overlapping reviewer comments and sorted them by sentiment (Section 3.1.3, p. 4)."
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     11,
+     13,
+     15,
+     18
+    ],
+    "context": "- **General-purpose models:** The benchmark tested 11 general models, including GPT-4o, GPT-5, and Gemini-2.5-flash (Section 4.1, p. 6)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **General-purpose models:** The benchmark tested 11 general models, including GPT-4o, GPT-5, and Gemini-2.5-flash (Section 4.1, p. 6)."
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- **General-purpose models:** The benchmark tested 11 general models, including GPT-4o, GPT-5, and Gemini-2.5-flash (Section 4.1, p. 6)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     6,
+     11,
+     19,
+     20
+    ],
+    "context": "- **General-purpose models:** The benchmark tested 11 general models, including GPT-4o, GPT-5, and Gemini-2.5-flash (Section 4.1, p. 6)."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     10,
+     12,
+     14,
+     16,
+     17,
+     20,
+     26
+    ],
+    "context": "- **Peer-review models:** The benchmark tested 8 models fine-tuned on reviews, including the SEA, CycleReviewer, and DeepReviewer models (Section 4.1, p. 6)."
+   },
+   {
+    "number": "0.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Coverage:** Measures the share of reviewer points with a model comment above a semantic similarity threshold of 0.7 (Section 3.2, p. 5)."
+   },
+   {
+    "number": "1,684",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4
+    ],
+    "context": "- **Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4). The extracti"
+   },
+   {
+    "number": "2023",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19
+    ],
+    "context": "- **Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4). The extracti"
+   },
+   {
+    "number": "87",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     14,
+     29
+    ],
+    "context": "- **Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4). The extracti"
+   },
+   {
+    "number": "2020",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     12,
+     13,
+     14,
+     18,
+     19
+    ],
+    "context": "- **Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4). The extracti"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19,
+     21,
+     22,
+     24,
+     25,
+     32,
+     33
+    ],
+    "context": "5. Generate assessments without examples, with 2 examples, or with retrieval-augmented generation (RAG) using 5 related titles and abstracts (Appendix E, p. 16)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "5. Generate assessments without examples, with 2 examples, or with retrieval-augmented generation (RAG) using 5 related titles and abstracts (Appendix E, p. 16)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "3.6983",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "3.2772",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.2332",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.1591",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.6595",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.6209",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.6979",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.4830",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     14,
+     15,
+     17,
+     21,
+     26
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "0.6634",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **GPT-4o led most zero-shot measures.** Primary evidence. Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 ver"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "0.2332",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "0.2391",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "0.6979",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "0.7091",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "3.6983",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "3.5609",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **Examples helped coverage more than relevance.** Primary evidence. With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.69"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     6,
+     11,
+     19,
+     20
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "3.5089",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "3.4481",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.2270",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     19
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.2237",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     6,
+     11,
+     19,
+     20
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.6682",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.6668",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.5923",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.6965",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **Retrieval changed which general model led.** Primary evidence. With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage"
+   },
+   {
+    "number": "0.7162",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Review-tuned models led on different measures.** Primary evidence. Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lowe"
+   },
+   {
+    "number": "0.6834",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Review-tuned models led on different measures.** Primary evidence. Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lowe"
+   },
+   {
+    "number": "0.2576",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Review-tuned models led on different measures.** Primary evidence. Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lowe"
+   },
+   {
+    "number": "0.2610",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Review-tuned models led on different measures.** Primary evidence. Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lowe"
+   },
+   {
+    "number": "0.2712",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Review-tuned models led on different measures.** Primary evidence. Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lowe"
+   },
+   {
+    "number": "1.8377",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Some review-tuned models struggled with instructions.** Primary evidence. Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, a"
+   },
+   {
+    "number": "0.1556",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Some review-tuned models struggled with instructions.** Primary evidence. Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, a"
+   },
+   {
+    "number": "0.0408",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **Some review-tuned models struggled with instructions.** Primary evidence. Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, a"
+   },
+   {
+    "number": "0.0000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F5]] **Some review-tuned models struggled with instructions.** Primary evidence. Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, a"
+   },
+   {
+    "number": "2.7899",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **Models tracked introductions more closely than reviewers.** Primary evidence. Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R"
+   },
+   {
+    "number": "2.9475",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F6]] **Models tracked introductions more closely than reviewers.** Primary evidence. Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     10,
+     12,
+     14,
+     16,
+     17,
+     20,
+     26
+    ],
+    "context": "- [[E-F6]] **Models tracked introductions more closely than reviewers.** Primary evidence. Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R"
+   },
+   {
+    "number": "3.6983",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F6]] **Models tracked introductions more closely than reviewers.** Primary evidence. Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F6]] **Models tracked introductions more closely than reviewers.** Primary evidence. Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F7]] **Models differed from reviewers in tone.** Primary evidence. Compared with reviewers, GPT-4o gave fewer negative and more neutral assessments, while SEA-S gav"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- [[E-F7]] **Models differed from reviewers in tone.** Primary evidence. Compared with reviewers, GPT-4o gave fewer negative and more neutral assessments, while SEA-S gav"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     32
+    ],
+    "context": "- **Automatic scores often matched expert preferences.** Primary evidence. Four NLP experts compared pairs of model assessments on 100 randomly selected samples (Section "
+   },
+   {
+    "number": "0.61",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Automatic scores often matched expert preferences.** Primary evidence. Four NLP experts compared pairs of model assessments on 100 randomly selected samples (Section "
+   },
+   {
+    "number": "0.001",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Automatic scores often matched expert preferences.** Primary evidence. Four NLP experts compared pairs of model assessments on 100 randomly selected samples (Section "
+   },
+   {
+    "number": "78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Automatic scores often matched expert preferences.** Primary evidence. Four NLP experts compared pairs of model assessments on 100 randomly selected samples (Section "
+   },
+   {
+    "number": "0.3025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "0.2445",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "3.6402",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "3.6270",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     9,
+     10,
+     13,
+     14,
+     15,
+     20
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "7,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     11,
+     14,
+     16,
+     17,
+     19,
+     20,
+     26
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "0.7094",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "0.6947",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "0.7194",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "0.7048",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     9,
+     10,
+     13,
+     14,
+     15,
+     20
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "7,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     11,
+     14,
+     16,
+     17,
+     19,
+     20,
+     26
+    ],
+    "context": "- **Resource reports had higher coverage and relevance.** Primary evidence. SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     14,
+     15,
+     18
+    ],
+    "context": "- **Model comments resembled higher-confidence reviews more.** Primary evidence, not yet confirmed by a human. All 10 reported model and prompt combinations were more sim"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     25,
+     28,
+     29,
+     32
+    ],
+    "context": "- **Model comments resembled higher-confidence reviews more.** Primary evidence, not yet confirmed by a human. All 10 reported model and prompt combinations were more sim"
+   },
+   {
+    "number": "0.0141",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Model comments resembled higher-confidence reviews more.** Primary evidence, not yet confirmed by a human. All 10 reported model and prompt combinations were more sim"
+   },
+   {
+    "number": "0.0429",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Model comments resembled higher-confidence reviews more.** Primary evidence, not yet confirmed by a human. All 10 reported model and prompt combinations were more sim"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- **Model comments resembled higher-confidence reviews more.** Primary evidence, not yet confirmed by a human. All 10 reported model and prompt combinations were more sim"
+   },
+   {
+    "number": "0.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     15
+    ],
+    "context": "- **Experts showed agreement on paired assessments.** Secondary evidence. Fleiss’ kappa, which adjusts for chance agreement across raters, was 0.72 for experts’ choices b"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     18,
+     19
+    ],
+    "context": "- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctnes"
+   },
+   {
+    "number": "0.246",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctnes"
+   },
+   {
+    "number": "0.731",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctnes"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctnes"
+   },
+   {
+    "number": "0.240",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctnes"
+   },
+   {
+    "number": "0.709",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **An earlier model remained competitive with examples.** Secondary evidence. On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctnes"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "0.111",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "2020",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     12,
+     13,
+     14,
+     18,
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "0.233",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "2023,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     18,
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "0.583",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "0.698",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     25,
+     28,
+     29,
+     32
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "3.762",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "3.698",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     25,
+     28,
+     29,
+     32
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Reviewer alignment fell on the earlier dataset.** Secondary evidence. Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Cor"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged cl"
+   },
+   {
+    "number": "0.243",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged cl"
+   },
+   {
+    "number": "0.168",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged cl"
+   },
+   {
+    "number": "0.665",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     20
+    ],
+    "context": "- **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged cl"
+   },
+   {
+    "number": "0.668",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19,
+     20
+    ],
+    "context": "- **Removing input text reduced reviewer coverage.** Secondary evidence, not yet confirmed by a human. With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged cl"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- [[E-F16]] **Context helped models find novelty claims.** Secondary evidence. Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy o"
+   },
+   {
+    "number": "0.89",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F16]] **Context helped models find novelty claims.** Secondary evidence. Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy o"
+   },
+   {
+    "number": "0.84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F16]] **Context helped models find novelty claims.** Secondary evidence. Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy o"
+   },
+   {
+    "number": "0.831",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F16]] **Context helped models find novelty claims.** Secondary evidence. Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy o"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     10,
+     11,
+     12,
+     15,
+     16,
+     18,
+     19,
+     20,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "context": "- **Two models led review comment extraction.** Secondary evidence. Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying no"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- **Two models led review comment extraction.** Secondary evidence. Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying no"
+   },
+   {
+    "number": "0.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15
+    ],
+    "context": "- **Two models led review comment extraction.** Secondary evidence. Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying no"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5,
+     6,
+     7,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     25,
+     26,
+     29,
+     32,
+     33
+    ],
+    "context": "- **Local inference time varied by model.** Secondary evidence. Across locally run models of different sizes, total inference time for the benchmark ranged from 5 to 70 h"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     16,
+     17
+    ],
+    "context": "- **Local inference time varied by model.** Secondary evidence. Across locally run models of different sizes, total inference time for the benchmark ranged from 5 to 70 h"
+   },
+   {
+    "number": "5.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     17
+    ],
+    "context": "- **The benchmark paired claims with reviews.** Tertiary evidence, not yet confirmed by a human. NovBench averaged 5.3 extracted claim sentences per report versus 6.1 in "
+   },
+   {
+    "number": "6.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **The benchmark paired claims with reviews.** Tertiary evidence, not yet confirmed by a human. NovBench averaged 5.3 extracted claim sentences per report versus 6.1 in "
+   },
+   {
+    "number": "7.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **The benchmark paired claims with reviews.** Tertiary evidence, not yet confirmed by a human. NovBench averaged 5.3 extracted claim sentences per report versus 6.1 in "
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "While the introduction contains the primary novelty claims, relying solely on this section, rather than the full paper text, may omit detail",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "the readily available peer review text predominantly corresponds to accepted papers, potentially introducing selection bias.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "our benchmark is constructed from a limited set of NLP venues, which may restrict its generalizability to broader research domains",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "we employ relatively simple prompt engineering strategies and do not explore more advanced prompting techniques or multi-agent architectures",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "the credibility of reviewer comments remains an important concern, and we do not incorporate numerical scores (e.g., confidence scores) into",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   },
+   {
+    "quote": "although EMNLP places greater emphasis on methodological novelty, our analysis does not distinguish between different types of novelty.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 112,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 32,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 33,
+    "printed_page": "4",
+    "cells": 12,
+    "matched": 0,
+    "by_result": {},
+    "mismatches": [
+     {
+      "row": 0,
+      "col": 0,
+      "copy": "Dataset",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 1,
+      "copy": "#Paper",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 2,
+      "copy": "Avg. Nov Desc",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 0,
+      "col": 3,
+      "copy": "Avg. Nov Eval",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 0,
+      "copy": "COLING 2020",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 1,
+      "copy": "87",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 2,
+      "copy": "6.1",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 1,
+      "col": 3,
+      "copy": "-",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 0,
+      "copy": "NovBench",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 1,
+      "copy": "1,684",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 2,
+      "copy": "5.3",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     },
+     {
+      "row": 2,
+      "col": 3,
+      "copy": "7.7",
+      "source": null,
+      "result": "missing_in_source",
+      "parser": null
+     }
+    ],
+    "parser_used": null,
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "paragraph_over_3_sentences",
+    "line": 2,
+    "detail": "NovBench asks how well large language models assess the novelty of research repo"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 47,
+    "detail": "30 words: All 10 reported model and prompt combinations were more similar to higher-confid"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "ok",
+    "numbers": [
+     "11"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1, p. 6"
+    ],
+    "sentence": "**General-purpose models:** The benchmark tested 11 general models, including GPT-4o, GPT-5, and Gemini-2.5-flash (Section 4.1, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "8"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1, p. 6"
+    ],
+    "sentence": "**Peer-review models:** The benchmark tested 8 models fine-tuned on reviews, including the SEA, CycleReviewer, and DeepReviewer models (Section 4.1, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.7"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.2, p. 5"
+    ],
+    "sentence": "**Coverage:** Measures the share of reviewer points with a model comment above a semantic similarity threshold of 0.7 (Section 3.2, p. 5)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,684",
+     "2023",
+     "3.1",
+     "1,"
+    ],
+    "sentence": "**Sample.** The main benchmark used 1,684 EMNLP 2023 research reports, from a natural language processing (NLP) venue (Section 3.1.1, p. 3; Table 1, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "87",
+     "2020"
+    ],
+    "missing": [
+     "87"
+    ],
+    "cited": [
+     "Table 1, p. 4"
+    ],
+    "sentence": "The extraction pilot used 87 COLING 2020 reports from another NLP venue (Table 1, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2",
+     "5"
+    ],
+    "sentence": "Generate assessments without examples, with 2 examples, or with retrieval-augmented generation (RAG) using 5 related titles and abstracts (Appendix E, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3.6983",
+     "3.2772",
+     "0.2332",
+     "0.1591"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 versus 0.1591) (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.6595",
+     "0.6209",
+     "0.6979",
+     "0.4830"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "It also led GPT-5 on Clarity (0.6595 versus 0.6209) and Correctness (0.6979 versus 0.4830) (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.6634"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Qwen3-14B had the highest Clarity among the general models in this comparison, at 0.6634 (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.2332",
+     "0.2391",
+     "0.6979",
+     "0.7091"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.6979 to 0.7091 (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3.6983",
+     "3.5609"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Its Relevance fell from 3.6983 to 3.5609 (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3.5089",
+     "3.4481",
+     "0.2270",
+     "0.2237"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage (0.2270 versus 0.2237) (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.6682",
+     "0.6668",
+     "0.5923",
+     "0.6965"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Gemini-2.5-flash also scored slightly higher on Clarity (0.6682 versus 0.6668) but lower on Correctness (0.5923 versus 0.6965) (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.7162",
+     "0.6834",
+     "0.2576",
+     "0.2610"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lower Coverage (0.2576 versus 0.2610) (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.2712"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "SEA-E reached Coverage of 0.2712 with retrieval, the highest in the main comparison (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1.8377",
+     "0.1556",
+     "0.0408",
+     "0.0000"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, and Coverage fell from 0.0408 to 0.0000 (Table 2, p. 6)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3,"
+    ],
+    "sentence": "The paper shows repeated characters from Reviewer2 and empty assessments from DeepReviewer, rather than the requested novelty comments (Figure 3, p. 8; Appendix F, p. 17)"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "2.7899",
+     "2.9475",
+     "3.6983"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 6"
+    ],
+    "sentence": "Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R1-8B and 3.6983 for GPT-4o without examples (Table 2, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "100"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.3, p. 7"
+    ],
+    "sentence": "Four NLP experts compared pairs of model assessments on 100 randomly selected samples (Section 4.3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.61",
+     "0.001"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.3, p. 7"
+    ],
+    "sentence": "On that task, automatic scores and expert judgments had a Spearman rank correlation of 0.61, with p < 0.001 (Section 4.3, p. 7)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "78",
+     "4.3"
+    ],
+    "sentence": "The scores matched the experts’ majority preference in 78% of comparisons that had a strict majority (Section 4.3, p. 7; Appendix D, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.3025",
+     "0.2445",
+     "3.6402",
+     "3.6270"
+    ],
+    "missing": [
+     "0.3025",
+     "0.2445",
+     "3.6402",
+     "3.6270"
+    ],
+    "cited": [
+     "Tables 6 and 7, p. 19"
+    ],
+    "sentence": "SEA-S had Coverage of 0.3025 on resource reports and 0.2445 on methods reports, with Relevance of 3.6402 and 3.6270, respectively (Tables 6 and 7, pp. 19–20)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.7094",
+     "0.6947",
+     "0.7194",
+     "0.7048"
+    ],
+    "missing": [
+     "0.7094",
+     "0.6947",
+     "0.7194",
+     "0.7048"
+    ],
+    "cited": [
+     "Tables 6 and 7, p. 19"
+    ],
+    "sentence": "Correctness favored resource reports for GPT-4o (0.7094 versus 0.6947), but methods reports for SEA-S (0.7194 versus 0.7048) (Tables 6 and 7, pp. 19–20)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "10",
+     "3",
+     "8,"
+    ],
+    "sentence": "All 10 reported model and prompt combinations were more similar to higher-confidence reviews than to lower-confidence reviews on reports with a reviewer confidence gap of"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.0141",
+     "0.0429"
+    ],
+    "missing": [
+     "0.0141",
+     "0.0429"
+    ],
+    "cited": [
+     "Table 8, p. 20"
+    ],
+    "sentence": "The similarity differences ranged from 0.0141 for SEA-E without examples to 0.0429 for GPT-5 with retrieval (Table 8, p. 20)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.72"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.3, p. 7"
+    ],
+    "sentence": "Fleiss’ kappa, which adjusts for chance agreement across raters, was 0.72 for experts’ choices between paired model-written novelty assessments (Section 4.3, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.246",
+     "0.731",
+     "0.240",
+     "0.709"
+    ],
+    "missing": [
+     "0.246",
+     "0.731",
+     "0.240",
+     "0.709"
+    ],
+    "cited": [
+     "Table 3, p. 19"
+    ],
+    "sentence": "On the main dataset, GPT-3.5 with examples scored 0.246 on Coverage and 0.731 on Correctness, above GPT-4o’s 0.240 and 0.709 in that comparison (Table 3, p. 19)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.111",
+     "2020",
+     "0.233",
+     "2023,",
+     "0.583",
+     "0.698"
+    ],
+    "missing": [
+     "0.111",
+     "0.233",
+     "0.583",
+     "0.698"
+    ],
+    "cited": [
+     "Tables 3 and 4, p. 19"
+    ],
+    "sentence": "Without examples, GPT-4o’s Coverage was 0.111 on COLING 2020 versus 0.233 on EMNLP 2023, and Correctness was 0.583 versus 0.698 (Tables 3 and 4, p. 19)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3.762",
+     "3.698"
+    ],
+    "missing": [
+     "3.762",
+     "3.698"
+    ],
+    "cited": [
+     "Tables 3 and 4, p. 19"
+    ],
+    "sentence": "Relevance was similar at 3.762 versus 3.698 (Tables 3 and 4, p. 19)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.243",
+     "0.168",
+     "0.665",
+     "0.668"
+    ],
+    "missing": [
+     "0.243",
+     "0.168",
+     "0.665",
+     "0.668"
+    ],
+    "cited": [
+     "Table 5, p. 20"
+    ],
+    "sentence": "With retrieval, GPT-4o’s Coverage fell from 0.243 with unchanged claims to 0.168 after partial deletion, while Clarity changed from 0.665 to 0.668 (Table 5, p. 20)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.89",
+     "0.84"
+    ],
+    "sentence": "Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy of 0.89 and macro F1 of 0.84 (Appendix A, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.831"
+    ],
+    "sentence": "Cohen’s kappa, which adjusts for chance agreement between raters, was 0.831 for the reviewers’ novelty-claim labels (Appendix A, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.93"
+    ],
+    "sentence": "Against labeled review sentences, zero-shot GPT-4o-mini and GPT-5 led tested systems at identifying novelty comments, with accuracy and macro F1 both at 0.93 (Appendix B,"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5",
+     "70"
+    ],
+    "sentence": "Across locally run models of different sizes, total inference time for the benchmark ranged from 5 to 70 hours per model (Appendix E, p. 17)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "5.3",
+     "6.1",
+     "7.7"
+    ],
+    "missing": [
+     "6.1"
+    ],
+    "cited": [
+     "Table 1, p. 4"
+    ],
+    "sentence": "NovBench averaged 5.3 extracted claim sentences per report versus 6.1 in the pilot, and averaged 7.7 novelty evaluations per report (Table 1, p. 4)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All zero-shot Relevance, Coverage, Clarity, and Correctness scores for GPT-4o, GPT-5, and Qwen3-14B match the numbers list and spans from Table 2, p. 6."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "GPT-4o's zero-shot and few-shot Coverage, Correctness, and Relevance scores and the overall trade-off match the spans and numbers list from Table 2, p. 6."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All RAG scores for Gemini-2.5-flash and GPT-4o and the general pattern of higher Clarity and lower Relevance under retrieval match the numbers list and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The zero-shot Correctness and Coverage comparisons between SEA-S and SEA-E and SEA-E's leading RAG Coverage of 0.2712 match the numbers list and spans from Table 2, p. 6."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "The Reviewer2 scores and DeepReviewer empty outputs match the material, but the bullet's claim of \"repeated characters from Reviewer2\" is not in the material, which instead states that \"CycleReviewer-8b suffers from the propensity to generate repetitive evaluations\"."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "The zero-shot Relevance scores for human reviewers, DeepSeek-R1-8B, and GPT-4o and the framing of Relevance as matching introduction novelty descriptions match the node, numbers list, and spans."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The sentiment comparisons for GPT-4o and SEA-S relative to human reviewers match the node, spans, and notes for Figure 4, p. 8."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "GPT-5's context-prompt accuracy of 0.89, macro F1 of 0.84, and the reviewers' inter-rater Cohen's kappa of 0.831 match the numbers list and spans from Appendix A, p. 14."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports",
+    "label": "QUE Q-Q1 - How well can LLMs evaluate the novelty of research reports",
+    "prose": "How well can large language models assess what is new in research reports?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How do novelty evaluations by general-purpose and peer-review LLMs compare with human judgments",
+    "label": "QUE Q-Q4 - How do novelty evaluations by general-purpose and peer-review LLMs compare with human judgments",
+    "prose": "How do assessments from general-purpose and peer-review models compare with human novelty judgments?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - GPT-4o led most zero-shot measures",
+    "label": "EVD E-F1 - GPT-4o zero-shot assessed novelty in 1,684 NovBench NLP research reports and outscored GPT-5 (relevance 3.70 vs. 3.28; coverage 0.23 vs. 0.16; clarity 0.66 vs. 0.62; correctness 0.70 vs. 0.48).",
+    "headline": "GPT-4o led most zero-shot measures",
+    "level": "Primary evidence",
+    "result": "Without examples, GPT-4o outscored GPT-5 on Relevance (3.6983 versus 3.2772) and Coverage (0.2332 versus 0.1591) (Table 2, p. 6). It also led GPT-5 on Clarity (0.6595 versus 0.6209) and Correctness (0.6979 versus 0.4830) (Table 2, p. 6). Qwen3-14B had the highest Clarity among the general models in this comparison, at 0.6634 (Table 2, p. 6)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Examples helped coverage more than relevance",
+    "label": "EVD E-F2 - GPT-4o assessed novelty in 1,684 NovBench NLP research reports with few-shot prompting, gaining coverage and correctness but losing relevance versus zero-shot (0.24 vs. 0.23; 0.71 vs. 0.70; 3.56 vs. 3.70, respectively).",
+    "headline": "Examples helped coverage more than relevance",
+    "level": "Primary evidence",
+    "result": "With examples, GPT-4o’s Coverage rose from 0.2332 to 0.2391, and Correctness rose from 0.6979 to 0.7091 (Table 2, p. 6). Its Relevance fell from 3.6983 to 3.5609 (Table 2, p. 6)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Retrieval changed which general model led",
+    "label": "EVD E-F3 - Gemini-2.5-flash assessed novelty in 1,684 NovBench NLP research reports with retrieval, beating GPT-4o on relevance, coverage, and clarity but losing on correctness (3.51 vs. 3.45; 0.23 vs. 0.22; 0.67 vs. 0.67; 0.59 vs. 0.70).",
+    "headline": "Retrieval changed which general model led",
+    "level": "Primary evidence",
+    "result": "With retrieval, Gemini-2.5-flash edged GPT-4o on Relevance (3.5089 versus 3.4481) and Coverage (0.2270 versus 0.2237) (Table 2, p. 6). Gemini-2.5-flash also scored slightly higher on Clarity (0.6682 versus 0.6668) but lower on Correctness (0.5923 versus 0.6965) (Table 2, p. 6). Across models, retrieval generally improved Clarity but reduced Relevance compared with the other prompts (Section 5.1, p. 7)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Review-tuned models led on different measures",
+    "label": "EVD E-F4 - SEA-S and SEA-E assessed novelty in 1,684 NovBench NLP research reports, with SEA-S beating SEA-E on zero-shot correctness but trailing it on coverage (correctness 0.72 vs. 0.68; coverage 0.26 vs. 0.26).",
+    "headline": "Review-tuned models led on different measures",
+    "level": "Primary evidence",
+    "result": "Without examples, SEA-S had higher Correctness than SEA-E (0.7162 versus 0.6834), but lower Coverage (0.2576 versus 0.2610) (Table 2, p. 6). SEA-E reached Coverage of 0.2712 with retrieval, the highest in the main comparison (Table 2, p. 6)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Some review-tuned models struggled with instructions",
+    "label": "EVD E-F5 - Reviewer2 assessed novelty in 1,684 NovBench NLP research reports and scored worse with retrieval than with zero-shot prompting (relevance 0.16 vs. 1.84; coverage 0.00 vs. 0.04; correctness 0.07 vs. 0.45).",
+    "headline": "Some review-tuned models struggled with instructions",
+    "level": "Primary evidence",
+    "result": "Reviewer2’s Relevance fell from 1.8377 without examples to 0.1556 with retrieval, and Coverage fell from 0.0408 to 0.0000 (Table 2, p. 6). The paper shows repeated characters from Reviewer2 and empty assessments from DeepReviewer, rather than the requested novelty comments (Figure 3, p. 8; Appendix F, p. 17)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models tracked introductions more closely than reviewers",
+    "label": "EVD E-F6 - GPT-4o and DeepSeek-R1-8B zero-shot assessed novelty in 1,684 NovBench NLP research reports, matching the introductions' novelty descriptions better than human reviewers did (relevance 3.70 and 2.95 vs. 2.79).",
+    "headline": "Models tracked introductions more closely than reviewers",
+    "level": "Primary evidence",
+    "result": "Human reviewers scored 2.7899 on Relevance, compared with 2.9475 for DeepSeek-R1-8B and 3.6983 for GPT-4o without examples (Table 2, p. 6). That metric rewards matching the introduction, not making a better novelty judgment."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models differed from reviewers in tone",
+    "label": "EVD E-F7 - GPT-4o and SEA-S assessed novelty in 1,684 NovBench NLP research reports; compared with human reviewers, GPT-4o gave fewer negative and more neutral assessments, while SEA-S gave more negative and fewer positive assessments.",
+    "headline": "Models differed from reviewers in tone",
+    "level": "Primary evidence",
+    "result": "Compared with reviewers, GPT-4o gave fewer negative and more neutral assessments, while SEA-S gave more negative and fewer positive assessments (Figure 4, p. 8). GPT-4o’s share of positive assessments was similar to reviewers’ share (Figure 4, p. 8)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Context helped models find novelty claims",
+    "label": "EVD E-F16 - GPT-5 used context prompts to find novelty claims in 87 COLING 2020 NLP research report introductions from NLPeer, leading tested models against reviewer labels (accuracy 0.89; macro-F1 score 0.84; reviewers' Cohen's kappa 0.83).",
+    "headline": "Context helped models find novelty claims",
+    "level": "Secondary evidence",
+    "result": "Against manual sentence labels, GPT-5 with nearby context led tested models with accuracy of 0.89 and macro F1 of 0.84 (Appendix A, p. 14). Macro F1 averages class-level scores that balance precision and recall. Cohen’s kappa, which adjusts for chance agreement between raters, was 0.831 for the reviewers’ novelty-claim labels (Appendix A, p. 14)."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Giving LLMs retrieved material alone does not make them reliable judges of research novelty",
+    "label": "CLM C-C1a - Giving LLMs retrieved material alone does not make them reliable judges of research novelty.",
+    "prose": "Retrieved literature alone did not make models reliable novelty judges in the setup tested. Clarity often improved, but the assessments still missed many reviewer points."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - The prompting strategies tested do not by themselves make LLMs reliable judges of research novelty",
+    "label": "CLM C-C1b - The prompting strategies tested do not by themselves make LLMs reliable judges of research novelty.",
+    "prose": "The tested prompts shifted which measures improved rather than improving them together. Results from these prompts do not establish what more advanced approaches could do."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs often focus on different novelty claims than human reviewers do",
+    "label": "CLM C-C2 - LLMs often focus on different novelty claims than human reviewers do.",
+    "prose": "Models often addressed different novelty points than human reviewers. Close alignment with author claims did not ensure coverage of what reviewers considered important."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can clearly restate novelty claims without showing that they understand what makes the work new",
+    "label": "CLM C-C3 - LLMs can clearly restate novelty claims without showing that they understand what makes the work new.",
+    "prose": "Models can restate a contribution clearly without showing how it differs from earlier work. In practice, a clear restatement is not enough to verify originality."
+   },
+   "C-C4a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - General-purpose LLMs tend to give more favorable novelty feedback than LLMs fine-tuned on peer reviews",
+    "label": "CLM C-C4a - General-purpose LLMs tend to give more favorable novelty feedback than LLMs fine-tuned on peer reviews.",
+    "prose": "The authors suggest that general-purpose models give more favorable feedback than review-tuned models. The direct sentiment comparison illustrates this with one model of each type."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Some LLMs fine-tuned on peer reviews struggle to follow novelty assessment instructions",
+    "label": "CLM C-C5 - Some LLMs fine-tuned on peer reviews struggle to follow novelty assessment instructions.",
+    "prose": "Some models fine-tuned on peer reviews struggled to follow the benchmark instructions. Their repetitive or empty outputs limited the usefulness of their assessments."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Introductions omit evidence",
+    "label": "CVT V-V1 - Using only research report introductions can leave out methods and results needed to judge novelty.",
+    "quote": "\"While the introduction contains the primary novelty claims, relying solely on this section, rather than the full paper text, may omit detailed content required to fully support the evaluation.\" (p. 9)",
+    "headline": "Introductions omit evidence",
+    "prose": "Models may lack details that a reviewer could use to judge a claim."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Reviews mostly cover accepted work",
+    "label": "CVT V-V2 - The available COLING and EMNLP peer reviews mostly cover accepted research reports, which can skew the benchmark.",
+    "quote": "\"the readily available peer review text predominantly corresponds to accepted papers, potentially introducing selection bias.\" (p. 9)",
+    "headline": "Reviews mostly cover accepted work",
+    "prose": "Results may differ for a sample that includes more rejected submissions."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The sample comes from NLP venues",
+    "label": "CVT V-V3 - A benchmark drawn from a few NLP conferences may not generalize to venues with different review criteria.",
+    "quote": "\"our benchmark is constructed from a limited set of NLP venues, which may restrict its generalizability to broader research domains\" (p. 9)",
+    "headline": "The sample comes from NLP venues",
+    "prose": "Other fields may apply different novelty standards and review formats."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The prompts were simple",
+    "label": "CVT V-V4 - The benchmark tests simple prompts, not advanced prompting or multi-agent review.",
+    "quote": "\"we employ relatively simple prompt engineering strategies and do not explore more advanced prompting techniques or multi-agent architectures.\" (p. 9)",
+    "headline": "The prompts were simple",
+    "prose": "The study does not establish how more advanced prompting or multiple cooperating models would perform."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Main scores do not weight reviewer confidence",
+    "label": "CVT V-V5 - The benchmark uses human review comments without accounting for how confident reviewers are in their judgments.",
+    "quote": "\"the credibility of reviewer comments remains an important concern, and we do not incorporate numerical scores (e.g., confidence scores) into the analysis.\" (p. 9)",
+    "headline": "Main scores do not weight reviewer confidence",
+    "prose": "The separate confidence comparison measures similarity, not which reviewers were right."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Report type is not novelty type",
+    "label": "CVT V-V6 - The analysis pools different kinds of novelty, so it cannot show how well models judge methodological novelty on its own.",
+    "quote": "\"although EMNLP places greater emphasis on methodological novelty, our analysis does not distinguish between different types of novelty.\" (p. 9)",
+    "headline": "Report type is not novelty type",
+    "prose": "Grouping reports by resource or methods focus does not isolate the type of novelty in each claim."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "wuNovBenchEvaluatingLarge2026-src-table1-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     64.6,
+     256.2,
+     296.8,
+     349.4
+    ],
+    "caption": "Table 1: Dataset statistics of Novbench and COLING 2020 (subset in Figure 1), including paper count, av- erage novelty description (Avg. Nov Desc) sentence count, and average novelty evaluations (Avg. Nov Eval) count. ’-’ indicates not applicable.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     646,
+     260
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "wuNovBenchEvaluatingLarge2026-src-table2-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.6,
+     77.5,
+     532.2,
+     342.0
+    ],
+    "caption": "Table 2: The evaluation performance of different models under various prompting strategies. For each metric, the best-performing general model is highlighted in bold, and the best-performing specialized model is underlined. Rel. denotes Relevance, Cov. denotes Coverage, and DistAcc denotes Correctness. Human refers to the performance of human reviewers on our evaluation metrics. ’-’ indicates not applicable.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1300,
+     736
+    ]
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 5",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 8",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "figure 3",
+    "file": "wuNovBenchEvaluatingLarge2026-src-figure3-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     64.9,
+     65.5,
+     295.1,
+     216.2
+    ],
+    "caption": "Figure 3: Examples of Instruction-Following Failures by the Specialized Model.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     640,
+     419
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "file": "wuNovBenchEvaluatingLarge2026-src-figure4-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     64.9,
+     372.2,
+     296.8,
+     647.1
+    ],
+    "caption": "Figure 4: Comparison of Sentiment Polarity Distribu- tions Among Human, General LLM, and Specialized LLM.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     645,
+     765
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "figure 3",
+   "figure 4"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "wuNovBenchEvaluatingLarge2026-src-table1-p4.png",
+    "found": true
+   },
+   {
+    "embed": "wuNovBenchEvaluatingLarge2026-src-table2-p6.png",
+    "found": true
+   },
+   {
+    "embed": "wuNovBenchEvaluatingLarge2026-src-figure3-p8.png",
+    "found": true
+   },
+   {
+    "embed": "wuNovBenchEvaluatingLarge2026-src-figure4-p8.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 164.7,
+  "src_judge_wait": 185.5,
+  "src_local": 14.9,
+  "src_paper": 365.1
+ }
+}

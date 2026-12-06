@@ -1,0 +1,3218 @@
+{
+ "status": "test, not validated",
+ "citekey": "koCanLLMsReliably2026",
+ "citekey_resolution": {
+  "citekey": "koCanLLMsReliably2026",
+  "how": "generated",
+  "doi": "10.18653/2026.findings-emnlp.597",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/2026.findings-emnlp.597",
+   "arxiv_id": null,
+   "first_author": "ko",
+   "title": "Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_o2-e4a",
+ "paper_folder": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Ko et al. - 2026 - Can LLMs Reliably Identify Causal Conclusions in Scientific Literature A Multidisciplinary.pdf",
+  "sha256": "7daa279828ad00cdc3ddb31aa4d4f42c66116c08f812b58b82f666aebfe1caf8"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 9,
+   "partly": 3
+  }
+ },
+ "cost": {
+  "tokens_in": 66158,
+  "tokens_out": 5043,
+  "usd_batch_price": 0.0914,
+  "judge_usd_batch_price": 0.0677,
+  "tools_usd_batch_price": 0.0026,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:16:55+00:00",
+ "summary": {
+  "flags_for_human_examination": 41,
+  "numbers": {
+   "found_in_paper": 136
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 45,
+    "status": "checked",
+    "matched": 27,
+    "cells": 27
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 16,
+   "not_on_cited_page": 18,
+   "ok": 12
+  },
+  "copied_tables": 1,
+  "summary_words": 111,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 4
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C2a",
+   "C-C2b",
+   "C-C3",
+   "C-C4",
+   "C-C5",
+   "C-C6",
+   "C-C7",
+   "E-F1",
+   "E-F10",
+   "E-F15",
+   "E-F16",
+   "E-F18",
+   "E-F19",
+   "E-F21",
+   "E-F22",
+   "E-F3",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q5",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V7"
+  ],
+  "left_out": [
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F17",
+   "E-F2",
+   "E-F20",
+   "E-F23",
+   "E-F24",
+   "E-F4",
+   "E-F5",
+   "E-F9",
+   "Q-Q4",
+   "Q-Q6",
+   "V-V6"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 8,
+   "PLMs": 2,
+   "Scripts & Packages": 1,
+   "Other": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word NLTK"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word SBERT"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.6'] has no table, figure or page citation",
+   "context": "**Tools.** Claude Opus 4.6, a hosted Anthropic model (Table B.4, p. 12605)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.5'] has no table, figure or page citation",
+   "context": "**Tools.** Claude Sonnet 4.5, a hosted Anthropic model (Table B.4, p. 12605)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['70', '1,'] has no table, figure or page citation",
+   "context": "**Tools.** Llama 3.3 70B, an open-weight Meta model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.5', '397', '1,'] has no table, figure or page citation",
+   "context": "**Tools.** Qwen 3.5 397B, an open-weight Alibaba model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,000', '50', '20', '3,', '8,'] has no table, figure or page citation",
+   "context": "**Sample.** The authors sampled 1,000 English-language AI4Science abstracts, with 50 per discipline across 20 disciplines, after excluding computer science and AI fields "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,000', '3,', '8,'] has no table, figure or page citation",
+   "context": "**Sample.** The benchmark retained 1,000 abstracts, but model scores excluded refused inputs (Section 3, p. 12594; Section 8, p. 12600)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.853', '0.834', '4.6'] not printed in ['Table 1, p. 12595']",
+   "context": "Against author labels, Gemini 3.1 Pro led basic-prompt extraction and classification at 0.853, compared with 0.834 for Claude Opus 4.6 (Table 1, p. 12595)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.799'] not printed in ['Table 1, p. 12595']",
+   "context": "GPT-4o mini scored 0.799 under the same prompt (Table 1, p. 12595)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.711'] not printed in ['Table 1, p. 12595']",
+   "context": "Self-refinement for GPT-4o mini gave the lowest weighted F1 across configurations, 0.711 (Table 1, p. 12595)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['70', '0.831', '3.5', '397', '0.830'] not printed in ['Table 1, p. 12595']",
+   "context": "With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B scored 0.830 on end-to-end weighted F1 against author labels (Table 1, p. 12595)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['4.6', '0.836'] not printed in ['Table 1, p. 12595']",
+   "context": "With few-shot prompting, Qwen tied Claude Opus 4.6 for the best few-shot score, at 0.836 (Table 1, p. 12595)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.867', '0.901', '0.581', '0.715'] not printed in ['Table 2, p. 12597']",
+   "context": "For every model using Basic, F1 was higher for causal than non-causal labels against author judgments: 0.867–0.901 versus 0.581–0.715 (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['29.2', '51.5', '6.5', '14.9'] not printed in ['Table 2, p. 12597']",
+   "context": "With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstracts as causal, compared with misses on 6.5–14.9% of causal abstracts (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['51.5', '6.5'] not printed in ['Table 2, p. 12597']",
+   "context": "GPT-5 had both the highest false-positive rate, 51.5%, and the lowest missed rate, 6.5% (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.017'] not printed in ['Table 2, p. 12597']",
+   "context": "Compared with Basic, chain-of-thought raised end-to-end weighted F1 against author labels by 0.017 for GPT-4o (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.6', '0.001', '0.002', '2,', '4.3'] has no table, figure or page citation",
+   "context": "For Claude Opus 4.6, the table gives a gain of 0.001, but the prose says 0.002 (Table 2, p. 12597; Section 4.3, p. 12596)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['4.5'] not printed in ['Section 4.3, p. 12596']",
+   "context": "Claude Sonnet 4.5’s missed rate rose from 0.077 to 0.236 with chain-of-thought (Section 4.3, p. 12596)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.088', '0.012', '4.6'] not printed in ['Table 2, p. 12597']",
+   "context": "Compared with Basic, weighted F1 against author labels fell by 0.088 for GPT-4o mini but rose by 0.012 for Claude Opus 4.6 (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['40.1', '5.8'] not printed in ['Table 2, p. 12597']",
+   "context": "They reversed 40.1% and 5.8% of their initial labels, respectively (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['3.5', '397', '32.7', '0.054'] not printed in ['Table 2, p. 12597']",
+   "context": "Qwen 3.5 397B cut its false-positive rate by 32.7 percentage points but lost 0.054 in weighted F1 (Table 2, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.823', '0.801'] has no table, figure or page citation",
+   "context": "Mean weighted F1 against author labels dropped from 0.823 to 0.801 (Table B.2, p. 12604)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.5', '397', '0.782', '0.686', '30'] has no table, figure or page citation",
+   "context": "Qwen 3.5 397B scored 0.782, compared with 0.686 for the best rule, which took the last 30% of the abstract (Table B.6, p. 12605)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.842', '0.749', '0.820'] not printed in ['Table 3, p. 12597']",
+   "context": "Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt LLM range of 0.749–0.820 on the same task (Table 3, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.778', '0.775', '0.749'] not printed in ['Table 3, p. 12597']",
+   "context": "TF-IDF with logistic regression and with a support vector machine scored 0.778 and 0.775, respectively, above GPT-4o mini’s 0.749 (Table 3, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.358', '0.127', '0.308', '0.396'] not printed in ['Table 3, p. 12597']",
+   "context": "On human-written conclusions, SciBERT’s false-positive rate against author labels was 0.358, compared with 0.127–0.308 for seven LLMs and 0.396 for GPT-5 (Table 3, p. 125"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.427', '0.750'] not printed in ['Table 3, p. 12597']",
+   "context": "TF-IDF classifiers had higher false-positive rates than SciBERT, ranging from 0.427 to 0.750 (Table 3, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.853', '0.808', '0.698', '0.644'] has no table, figure or page citation",
+   "context": "Gemini 3.1 Pro Basic reached 0.853 accuracy and 0.808 macro F1 on end-to-end labeling, versus 0.698 and 0.644 for GPT-4o mini self-refinement (Table B.1, p. 12604)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['95'] has no table, figure or page citation",
+   "context": "Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leading models’ end-to-end weighted F1 against author labels (Table B.3, p"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['23.7', '34.6', '45.8', '57.5'] has no table, figure or page citation",
+   "context": "The corresponding false-positive intervals did not overlap for Gemini 3.1 Pro and GPT-5: 23.7–34.6% versus 45.8–57.5% (Table B.3, p. 12604)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['15.3', '4.6', '25.3'] not printed in ['Table 4, p. 12597']",
+   "context": "Under Basic, correct labels paired with lower-similarity extractions accounted for 15.3% of Claude Opus 4.6 cases versus 25.3% for GPT-4o mini (Table 4, p. 12597)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['100', '0.397'] has no table, figure or page citation",
+   "context": "On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusion correlated with human ratings of causal meaning, with Spearman correlation 0.397 (Section B.4, p"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.00', '4.88'] has no table, figure or page citation",
+   "context": "The lowest similarity group averaged 4.00 on the human rating scale, compared with 4.88 for the highest group (Table B.5, p. 12605)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['34', '117'] has no table, figure or page citation",
+   "context": "For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by Basic and chain-of-thought (Table B.7, p. 12606)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['43.1', '18.2'] has no table, figure or page citation",
+   "context": "Few-shot prompting corrected 43.1% of errors that disappeared with human conclusions, compared with 18.2% of errors that persisted with those conclusions (Section C, p. 1"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F15: judged partly",
+   "reason": "All Table 3 weighted F1 scores match, but the bullet refers to 'human-written conclusions' whereas the node and finding describe 'author-extracted conclusions' and 'human-annotated conclusions'.",
+   "bullet": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basi"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F16: judged partly",
+   "reason": "All Table 3 false-positive rates match, but the bullet refers to 'human-written conclusions' whereas the node describes 'author-extracted non-causal conclusions' and also omits that the LLM comparison uses basic prompts.",
+   "bullet": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate ag"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F19: judged partly",
+   "reason": "The 200-abstract direct classification finding matches, but the bullet says Qwen 3.5 397B had 'the most balanced results' rather than 'the most calibrated' as stated in the span and omits that only four models were tested.",
+   "bullet": "- [[E-F19]] **Removing extraction did not remove false alarms.** Secondary. In a direct classification test on 200 abstracts, false-positive rates against autho"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 1: crop not made (no image or drawing found next to the caption)"
+  },
+  {
+   "kind": "quote",
+   "what": "S-43 (tripod-10): quality-signal quote not located in the PDF text",
+   "quote": "Extraction quality is measured using SBERT cosine similarity ... between the model-extracted conclusion and the human-an"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "NLTK",
+    "SBERT"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C2a",
+    "C-C2b",
+    "C-C3",
+    "C-C4",
+    "C-C5",
+    "C-C6",
+    "C-C7",
+    "E-F1",
+    "E-F10",
+    "E-F15",
+    "E-F16",
+    "E-F18",
+    "E-F19",
+    "E-F21",
+    "E-F22",
+    "E-F3",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q5",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Tools.** Gemini 3.1 Pro, a hosted Google model (Table B.4, p. 12605)."
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Tools.** Claude Opus 4.6, a hosted Anthropic model (Table B.4, p. 12605)."
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Tools.** Claude Sonnet 4.5, a hosted Anthropic model (Table B.4, p. 12605)."
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Tools.** GPT-5, a hosted OpenAI model (Table B.4, p. 12605)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Tools.** GPT-4o, a hosted OpenAI model (Table B.4, p. 12605)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Tools.** GPT-4o mini, a hosted OpenAI model (Table B.4, p. 12605)."
+   },
+   {
+    "number": "3.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Tools.** Llama 3.3 70B, an open-weight Meta model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Tools.** Llama 3.3 70B, an open-weight Meta model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Tools.** Qwen 3.5 397B, an open-weight Alibaba model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+   },
+   {
+    "number": "397",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Tools.** Qwen 3.5 397B, an open-weight Alibaba model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+   },
+   {
+    "number": "1,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     9,
+     11,
+     12,
+     13,
+     15,
+     17
+    ],
+    "context": "- **Sample.** The authors sampled 1,000 English-language AI4Science abstracts, with 50 per discipline across 20 disciplines, after excluding computer science and AI field"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     12,
+     15
+    ],
+    "context": "- **Sample.** The authors sampled 1,000 English-language AI4Science abstracts, with 50 per discipline across 20 disciplines, after excluding computer science and AI field"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     9,
+     11,
+     14
+    ],
+    "context": "- **Sample.** The authors sampled 1,000 English-language AI4Science abstracts, with 50 per discipline across 20 disciplines, after excluding computer science and AI field"
+   },
+   {
+    "number": "1,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     9,
+     11,
+     12,
+     13,
+     15,
+     17
+    ],
+    "context": "- **Sample.** The benchmark retained 1,000 abstracts, but model scores excluded refused inputs (Section 3, p. 12594; Section 8, p. 12600)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F1]] **Gemini led with the basic prompt.** Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against autho"
+   },
+   {
+    "number": "0.853",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- [[E-F1]] **Gemini led with the basic prompt.** Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against autho"
+   },
+   {
+    "number": "0.834",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- [[E-F1]] **Gemini led with the basic prompt.** Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against autho"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F1]] **Gemini led with the basic prompt.** Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against autho"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F1]] **Gemini led with the basic prompt.** Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against autho"
+   },
+   {
+    "number": "0.799",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     13
+    ],
+    "context": "- [[E-F1]] **Gemini led with the basic prompt.** Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against autho"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **More elaborate prompts did not consistently help.** Primary, not yet confirmed by a human. On end-to-end weighted F1 against author labels, Basic was best for three o"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **More elaborate prompts did not consistently help.** Primary, not yet confirmed by a human. On end-to-end weighted F1 against author labels, Basic was best for three o"
+   },
+   {
+    "number": "0.711",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- **More elaborate prompts did not consistently help.** Primary, not yet confirmed by a human. On end-to-end weighted F1 against author labels, Basic was best for three o"
+   },
+   {
+    "number": "3.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "0.831",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "397",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "0.830",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "0.836",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- [[E-F3]] **Open-weight models kept pace with proprietary models.** Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B score"
+   },
+   {
+    "number": "0.867",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     13
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "0.901",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     13
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "0.581",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     13
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "0.715",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     13
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "0.186",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "0.303",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F6]] **Models scored higher on causal conclusions.** Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal la"
+   },
+   {
+    "number": "29.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     12,
+     13
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "51.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     9,
+     12,
+     13
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "6.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "14.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "51.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     9,
+     12,
+     13
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "6.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9
+    ],
+    "context": "- [[E-F7]] **False alarms occurred at higher rates.** Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstrac"
+   },
+   {
+    "number": "13.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F8]] **Few-shot examples reduced false causal labels.** Primary. Against author labels, few-shot prompting lowered the false-positive rate for all eight models comp"
+   },
+   {
+    "number": "0.026",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F8]] **Few-shot examples reduced false causal labels.** Primary. Against author labels, few-shot prompting lowered the false-positive rate for all eight models comp"
+   },
+   {
+    "number": "0.007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F8]] **Few-shot examples reduced false causal labels.** Primary. Against author labels, few-shot prompting lowered the false-positive rate for all eight models comp"
+   },
+   {
+    "number": "0.017",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "0.001",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "0.002",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "0.077",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "0.236",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Step-by-step prompting helped only some models.** Primary, not yet confirmed by a human. Compared with Basic, chain-of-thought raised end-to-end weighted F1 against a"
+   },
+   {
+    "number": "0.088",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "0.012",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "40.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "5.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "397",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "32.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "0.054",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F10]] **Self-refinement changed performance in opposite directions.** Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels "
+   },
+   {
+    "number": "0.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     12,
+     13,
+     14
+    ],
+    "context": "- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similari"
+   },
+   {
+    "number": "59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similari"
+   },
+   {
+    "number": "74",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     12
+    ],
+    "context": "- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similari"
+   },
+   {
+    "number": "26",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     12,
+     13,
+     14
+    ],
+    "context": "- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similari"
+   },
+   {
+    "number": "41",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Most errors followed high-similarity conclusion extractions.** Primary. With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similari"
+   },
+   {
+    "number": "0.823",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- **Human-written conclusions did not improve classification.** Primary. With Basic, all eight models scored lower when classifying human-written conclusions than when ex"
+   },
+   {
+    "number": "0.801",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- **Human-written conclusions did not improve classification.** Primary. With Basic, all eight models scored lower when classifying human-written conclusions than when ex"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity "
+   },
+   {
+    "number": "397",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     13,
+     14,
+     15
+    ],
+    "context": "- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity "
+   },
+   {
+    "number": "0.782",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     13,
+     14
+    ],
+    "context": "- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity "
+   },
+   {
+    "number": "0.686",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     14
+    ],
+    "context": "- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity "
+   },
+   {
+    "number": "30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     14,
+     15
+    ],
+    "context": "- **LLMs extracted conclusions better than simple rules.** Primary. With Basic, all eight LLMs scored higher than all four rule-based extractors on mean SBERT similarity "
+   },
+   {
+    "number": "0.842",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     9,
+     13
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "0.749",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     13
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "0.820",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     13
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "0.778",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "0.775",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "0.749",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     13
+    ],
+    "context": "- [[E-F15]] **SciBERT led when given human-written conclusions.** Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt L"
+   },
+   {
+    "number": "0.358",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     9
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "0.127",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     9
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "0.308",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "0.396",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "0.427",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "0.750",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     7,
+     16
+    ],
+    "context": "- [[E-F16]] **SciBERT produced more false causal labels.** Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against auth"
+   },
+   {
+    "number": "0.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8
+    ],
+    "context": "- **Biomedical fields generally showed stronger performance.** Primary, not yet confirmed by a human. Median weighted F1 against author labels approached or exceeded 0.9 "
+   },
+   {
+    "number": "32",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     11,
+     12,
+     13,
+     15
+    ],
+    "context": "- [[E-F21]] **Biomedical results showed better rejection of non-causal labels.** Primary, not yet confirmed by a human. Specificity means correctly rejecting a causal lab"
+   },
+   {
+    "number": "0.669",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F21]] **Biomedical results showed better rejection of non-causal labels.** Primary, not yet confirmed by a human. Specificity means correctly rejecting a causal lab"
+   },
+   {
+    "number": "0.588",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F21]] **Biomedical results showed better rejection of non-causal labels.** Primary, not yet confirmed by a human. Specificity means correctly rejecting a causal lab"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. G"
+   },
+   {
+    "number": "0.853",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     13
+    ],
+    "context": "- **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. G"
+   },
+   {
+    "number": "0.808",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. G"
+   },
+   {
+    "number": "0.698",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. G"
+   },
+   {
+    "number": "0.644",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. G"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Overall accuracy varied across model setups.** Secondary. Accuracy is the share of labels matching author judgments, while macro F1 gives both classes equal weight. G"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     12,
+     13
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "23.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     12,
+     13
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "34.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "45.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     12,
+     13
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "57.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     12,
+     13
+    ],
+    "context": "- **Uncertainty overlapped for leading overall scores.** Secondary. Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leadin"
+   },
+   {
+    "number": "15.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Correct labels sometimes followed lower-similarity extractions.** Secondary, not yet confirmed by a human. Under Basic, correct labels paired with lower-similarity ex"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Correct labels sometimes followed lower-similarity extractions.** Secondary, not yet confirmed by a human. Under Basic, correct labels paired with lower-similarity ex"
+   },
+   {
+    "number": "25.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Correct labels sometimes followed lower-similarity extractions.** Secondary, not yet confirmed by a human. Under Basic, correct labels paired with lower-similarity ex"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Correct labels sometimes followed lower-similarity extractions.** Secondary, not yet confirmed by a human. Under Basic, correct labels paired with lower-similarity ex"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- **Text similarity only partly tracked human ratings.** Secondary, not yet confirmed by a human. On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusio"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Text similarity only partly tracked human ratings.** Secondary, not yet confirmed by a human. On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusio"
+   },
+   {
+    "number": "0.397",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- **Text similarity only partly tracked human ratings.** Secondary, not yet confirmed by a human. On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusio"
+   },
+   {
+    "number": "4.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Text similarity only partly tracked human ratings.** Secondary, not yet confirmed by a human. On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusio"
+   },
+   {
+    "number": "4.88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- **Text similarity only partly tracked human ratings.** Secondary, not yet confirmed by a human. On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusio"
+   },
+   {
+    "number": "5,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F18]] **Few-shot prompting corrected some persistent false positives.** Secondary. For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by B"
+   },
+   {
+    "number": "34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15
+    ],
+    "context": "- [[E-F18]] **Few-shot prompting corrected some persistent false positives.** Secondary. For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by B"
+   },
+   {
+    "number": "117",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     15
+    ],
+    "context": "- [[E-F18]] **Few-shot prompting corrected some persistent false positives.** Secondary. For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by B"
+   },
+   {
+    "number": "43.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     13,
+     15
+    ],
+    "context": "- [[E-F18]] **Few-shot prompting corrected some persistent false positives.** Secondary. For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by B"
+   },
+   {
+    "number": "18.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15
+    ],
+    "context": "- [[E-F18]] **Few-shot prompting corrected some persistent false positives.** Secondary. For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by B"
+   },
+   {
+    "number": "200",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     10,
+     15
+    ],
+    "context": "- [[E-F19]] **Removing extraction did not remove false alarms.** Secondary. In a direct classification test on 200 abstracts, false-positive rates against author labels v"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F19]] **Removing extraction did not remove false alarms.** Secondary. In a direct classification test on 200 abstracts, false-positive rates against author labels v"
+   },
+   {
+    "number": "3.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F19]] **Removing extraction did not remove false alarms.** Secondary. In a direct classification test on 200 abstracts, false-positive rates against author labels v"
+   },
+   {
+    "number": "397",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F19]] **Removing extraction did not remove false alarms.** Secondary. In a direct classification test on 200 abstracts, false-positive rates against author labels v"
+   },
+   {
+    "number": "0.638",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     9
+    ],
+    "context": "- [[E-F22]] **Human annotators did not always agree.** Secondary. Before resolving disagreements, the two annotators reached Cohen’s kappa of 0.638 on causal versus non-c"
+   },
+   {
+    "number": "4.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     9,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Refusals reduced coverage for one model.** Secondary. Claude Opus 4.6 refused approximately 2.6% of biomedical abstracts, which the authors excluded from scoring, whi"
+   },
+   {
+    "number": "2.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     13
+    ],
+    "context": "- **Refusals reduced coverage for one model.** Secondary. Claude Opus 4.6 refused approximately 2.6% of biomedical abstracts, which the authors excluded from scoring, whi"
+   },
+   {
+    "number": "0.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     9,
+     12,
+     13,
+     14,
+     16
+    ],
+    "context": "- **Refusals reduced coverage for one model.** Secondary. Claude Opus 4.6 refused approximately 2.6% of biomedical abstracts, which the authors excluded from scoring, whi"
+   },
+   {
+    "number": "740",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     12
+    ],
+    "context": "- **Causal labels made up the majority.** Tertiary. The annotators labeled 740 abstracts causal and 260 non-causal, representing 74.0% and 26.0% of the benchmark, respect"
+   },
+   {
+    "number": "260",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     12
+    ],
+    "context": "- **Causal labels made up the majority.** Tertiary. The annotators labeled 740 abstracts causal and 260 non-causal, representing 74.0% and 26.0% of the benchmark, respect"
+   },
+   {
+    "number": "74.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     12
+    ],
+    "context": "- **Causal labels made up the majority.** Tertiary. The annotators labeled 740 abstracts causal and 260 non-causal, representing 74.0% and 26.0% of the benchmark, respect"
+   },
+   {
+    "number": "26.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     12,
+     13,
+     14
+    ],
+    "context": "- **Causal labels made up the majority.** Tertiary. The annotators labeled 740 abstracts causal and 260 non-causal, representing 74.0% and 26.0% of the benchmark, respect"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "abstracts may not capture causal reasoning distributed across full paper sections",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "12600"
+    ],
+    "cited_printed": "12600",
+    "page_ok": true
+   },
+   {
+    "quote": "does not capture the graded nature of scientific causal claims",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "12600"
+    ],
+    "cited_printed": "12600",
+    "page_ok": true
+   },
+   {
+    "quote": "Because model versioning and internal updates are beyond our control, results may vary over time or across API versions.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "12600"
+    ],
+    "cited_printed": "12600",
+    "page_ok": true
+   },
+   {
+    "quote": "these rows were excluded from metric computation. Other models exhibited refusal rates below",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "12600"
+    ],
+    "cited_printed": "12600",
+    "page_ok": true
+   },
+   {
+    "quote": "Per-discipline CIs are naturally wider due to smaller within-discipline sample sizes",
+    "found": true,
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     "12603"
+    ],
+    "cited_printed": "12603",
+    "page_ok": true
+   },
+   {
+    "quote": "an end-to-end pipeline that combines a supervised conclusion extractor with a supervised classifier",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "12601"
+    ],
+    "cited_printed": "12601",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 111,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 45,
+    "status": "checked",
+    "table": null,
+    "pdf_page": 14,
+    "printed_page": "12605",
+    "cells": 27,
+    "matched": 27,
+    "by_result": {
+     "exact": 27
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.6"
+    ],
+    "sentence": "**Tools.** Claude Opus 4.6, a hosted Anthropic model (Table B.4, p. 12605)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.5"
+    ],
+    "sentence": "**Tools.** Claude Sonnet 4.5, a hosted Anthropic model (Table B.4, p. 12605)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "70",
+     "1,"
+    ],
+    "sentence": "**Tools.** Llama 3.3 70B, an open-weight Meta model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.5",
+     "397",
+     "1,"
+    ],
+    "sentence": "**Tools.** Qwen 3.5 397B, an open-weight Alibaba model hosted by Together AI (Table 1, p. 12595; Table B.4, p. 12605)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,000",
+     "50",
+     "20",
+     "3,",
+     "8,"
+    ],
+    "sentence": "**Sample.** The authors sampled 1,000 English-language AI4Science abstracts, with 50 per discipline across 20 disciplines, after excluding computer science and AI fields "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,000",
+     "3,",
+     "8,"
+    ],
+    "sentence": "**Sample.** The benchmark retained 1,000 abstracts, but model scores excluded refused inputs (Section 3, p. 12594; Section 8, p. 12600)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.853",
+     "0.834",
+     "4.6"
+    ],
+    "missing": [
+     "0.853",
+     "0.834",
+     "4.6"
+    ],
+    "cited": [
+     "Table 1, p. 12595"
+    ],
+    "sentence": "Against author labels, Gemini 3.1 Pro led basic-prompt extraction and classification at 0.853, compared with 0.834 for Claude Opus 4.6 (Table 1, p. 12595)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.799"
+    ],
+    "missing": [
+     "0.799"
+    ],
+    "cited": [
+     "Table 1, p. 12595"
+    ],
+    "sentence": "GPT-4o mini scored 0.799 under the same prompt (Table 1, p. 12595)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.711"
+    ],
+    "missing": [
+     "0.711"
+    ],
+    "cited": [
+     "Table 1, p. 12595"
+    ],
+    "sentence": "Self-refinement for GPT-4o mini gave the lowest weighted F1 across configurations, 0.711 (Table 1, p. 12595)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "70",
+     "0.831",
+     "3.5",
+     "397",
+     "0.830"
+    ],
+    "missing": [
+     "70",
+     "0.831",
+     "3.5",
+     "397",
+     "0.830"
+    ],
+    "cited": [
+     "Table 1, p. 12595"
+    ],
+    "sentence": "With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B scored 0.830 on end-to-end weighted F1 against author labels (Table 1, p. 12595)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "4.6",
+     "0.836"
+    ],
+    "missing": [
+     "4.6",
+     "0.836"
+    ],
+    "cited": [
+     "Table 1, p. 12595"
+    ],
+    "sentence": "With few-shot prompting, Qwen tied Claude Opus 4.6 for the best few-shot score, at 0.836 (Table 1, p. 12595)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.867",
+     "0.901",
+     "0.581",
+     "0.715"
+    ],
+    "missing": [
+     "0.867",
+     "0.901",
+     "0.581",
+     "0.715"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "For every model using Basic, F1 was higher for causal than non-causal labels against author judgments: 0.867–0.901 versus 0.581–0.715 (Table 2, p. 12597)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.186",
+     "0.303"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2, p. 12596"
+    ],
+    "sentence": "Gemini 3.1 Pro had the smallest class gap, 0.186, and GPT-5 had the largest, 0.303 (Section 4.2, p. 12596)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "29.2",
+     "51.5",
+     "6.5",
+     "14.9"
+    ],
+    "missing": [
+     "29.2",
+     "51.5",
+     "6.5",
+     "14.9"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstracts as causal, compared with misses on 6.5–14.9% of causal abstracts (Table 2, p. 12597)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "51.5",
+     "6.5"
+    ],
+    "missing": [
+     "51.5",
+     "6.5"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "GPT-5 had both the highest false-positive rate, 51.5%, and the lowest missed rate, 6.5% (Table 2, p. 12597)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "13.3"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.3, p. 12596"
+    ],
+    "sentence": "Against author labels, few-shot prompting lowered the false-positive rate for all eight models compared with Basic, by 13.3 percentage points on average (Section 4.3, p. "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.026",
+     "0.007"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.3, p. 12596"
+    ],
+    "sentence": "Mean non-causal F1 rose by 0.026, while mean weighted F1 fell by 0.007 (Section 4.3, p. 12596)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.017"
+    ],
+    "missing": [
+     "0.017"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "Compared with Basic, chain-of-thought raised end-to-end weighted F1 against author labels by 0.017 for GPT-4o (Table 2, p. 12597)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.6",
+     "0.001",
+     "0.002",
+     "2,",
+     "4.3"
+    ],
+    "sentence": "For Claude Opus 4.6, the table gives a gain of 0.001, but the prose says 0.002 (Table 2, p. 12597; Section 4.3, p. 12596)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "4.5",
+     "0.077",
+     "0.236"
+    ],
+    "missing": [
+     "4.5"
+    ],
+    "cited": [
+     "Section 4.3, p. 12596"
+    ],
+    "sentence": "Claude Sonnet 4.5’s missed rate rose from 0.077 to 0.236 with chain-of-thought (Section 4.3, p. 12596)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.088",
+     "0.012",
+     "4.6"
+    ],
+    "missing": [
+     "0.088",
+     "0.012",
+     "4.6"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "Compared with Basic, weighted F1 against author labels fell by 0.088 for GPT-4o mini but rose by 0.012 for Claude Opus 4.6 (Table 2, p. 12597)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "40.1",
+     "5.8"
+    ],
+    "missing": [
+     "40.1",
+     "5.8"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "They reversed 40.1% and 5.8% of their initial labels, respectively (Table 2, p. 12597)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3.5",
+     "397",
+     "32.7",
+     "0.054"
+    ],
+    "missing": [
+     "3.5",
+     "397",
+     "32.7",
+     "0.054"
+    ],
+    "cited": [
+     "Table 2, p. 12597"
+    ],
+    "sentence": "Qwen 3.5 397B cut its false-positive rate by 32.7 percentage points but lost 0.054 in weighted F1 (Table 2, p. 12597)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.7"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.4, p. 12597"
+    ],
+    "sentence": "With Basic, the authors used SBERT cosine similarity of 0.7 as the threshold for high similarity to the human conclusion (Section 4.4, p. 12597)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "59",
+     "74",
+     "26",
+     "41"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.4, p. 12597"
+    ],
+    "sentence": "Across models, 59–74% of wrong labels followed high-similarity extractions, compared with 26–41% following lower-similarity extractions (Section 4.4, p. 12597)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.823",
+     "0.801"
+    ],
+    "sentence": "Mean weighted F1 against author labels dropped from 0.823 to 0.801 (Table B.2, p. 12604)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.5",
+     "397",
+     "0.782",
+     "0.686",
+     "30"
+    ],
+    "sentence": "Qwen 3.5 397B scored 0.782, compared with 0.686 for the best rule, which took the last 30% of the abstract (Table B.6, p. 12605)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.842",
+     "0.749",
+     "0.820"
+    ],
+    "missing": [
+     "0.842",
+     "0.749",
+     "0.820"
+    ],
+    "cited": [
+     "Table 3, p. 12597"
+    ],
+    "sentence": "Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt LLM range of 0.749–0.820 on the same task (Table 3, p. 12597)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.778",
+     "0.775",
+     "0.749"
+    ],
+    "missing": [
+     "0.778",
+     "0.775",
+     "0.749"
+    ],
+    "cited": [
+     "Table 3, p. 12597"
+    ],
+    "sentence": "TF-IDF with logistic regression and with a support vector machine scored 0.778 and 0.775, respectively, above GPT-4o mini’s 0.749 (Table 3, p. 12597)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.358",
+     "0.127",
+     "0.308",
+     "0.396"
+    ],
+    "missing": [
+     "0.358",
+     "0.127",
+     "0.308",
+     "0.396"
+    ],
+    "cited": [
+     "Table 3, p. 12597"
+    ],
+    "sentence": "On human-written conclusions, SciBERT’s false-positive rate against author labels was 0.358, compared with 0.127–0.308 for seven LLMs and 0.396 for GPT-5 (Table 3, p. 125"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.427",
+     "0.750"
+    ],
+    "missing": [
+     "0.427",
+     "0.750"
+    ],
+    "cited": [
+     "Table 3, p. 12597"
+    ],
+    "sentence": "TF-IDF classifiers had higher false-positive rates than SciBERT, ranging from 0.427 to 0.750 (Table 3, p. 12597)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.9"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 12598"
+    ],
+    "sentence": "Median weighted F1 against author labels approached or exceeded 0.9 in several biomedical fields, including cancer biology and immunology (Section 5, pp. 12598–12599)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "32",
+     "0.669",
+     "0.588"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5, p. 12599"
+    ],
+    "sentence": "Mean specificity across 32 configurations was 0.669 in biomedical fields versus 0.588 in physical and chemical fields (Section 5, pp. 12599–12600)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.853",
+     "0.808",
+     "0.698",
+     "0.644"
+    ],
+    "sentence": "Gemini 3.1 Pro Basic reached 0.853 accuracy and 0.808 macro F1 on end-to-end labeling, versus 0.698 and 0.644 for GPT-4o mini self-refinement (Table B.1, p. 12604)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "95"
+    ],
+    "sentence": "Under Basic, the 95% bootstrap intervals, estimated by resampling abstracts, overlapped for the leading models’ end-to-end weighted F1 against author labels (Table B.3, p"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "23.7",
+     "34.6",
+     "45.8",
+     "57.5"
+    ],
+    "sentence": "The corresponding false-positive intervals did not overlap for Gemini 3.1 Pro and GPT-5: 23.7–34.6% versus 45.8–57.5% (Table B.3, p. 12604)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "15.3",
+     "4.6",
+     "25.3"
+    ],
+    "missing": [
+     "15.3",
+     "4.6",
+     "25.3"
+    ],
+    "cited": [
+     "Table 4, p. 12597"
+    ],
+    "sentence": "Under Basic, correct labels paired with lower-similarity extractions accounted for 15.3% of Claude Opus 4.6 cases versus 25.3% for GPT-4o mini (Table 4, p. 12597)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "100",
+     "0.397"
+    ],
+    "sentence": "On 100 GPT-4o Basic extractions, SBERT similarity to the human conclusion correlated with human ratings of causal meaning, with Spearman correlation 0.397 (Section B.4, p"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.00",
+     "4.88"
+    ],
+    "sentence": "The lowest similarity group averaged 4.00 on the human rating scale, compared with 4.88 for the highest group (Table B.5, p. 12605)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "34",
+     "117"
+    ],
+    "sentence": "For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by Basic and chain-of-thought (Table B.7, p. 12606)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "43.1",
+     "18.2"
+    ],
+    "sentence": "Few-shot prompting corrected 43.1% of errors that disappeared with human conclusions, compared with 18.2% of errors that persisted with those conclusions (Section C, p. 1"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "200"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.5, p. 12598"
+    ],
+    "sentence": "In a direct classification test on 200 abstracts, false-positive rates against author labels varied more across models than in the extraction pipeline (Section 4.5, p. 12"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "3.5",
+     "397"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.5, p. 12598"
+    ],
+    "sentence": "GPT-5 remained most prone to false positives, while Qwen 3.5 397B had the most balanced results of the tested models (Section 4.5, p. 12598)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.638"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3, p. 12594"
+    ],
+    "sentence": "Before resolving disagreements, the two annotators reached Cohen’s kappa of 0.638 on causal versus non-causal labels, measuring agreement beyond chance (Section 3, p. 125"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "4.6",
+     "2.6",
+     "0.5"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 8, p. 12600"
+    ],
+    "sentence": "Claude Opus 4.6 refused approximately 2.6% of biomedical abstracts, which the authors excluded from scoring, while other models’ refusal rates were below 0.5% (Section 8,"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "740",
+     "260",
+     "74.0",
+     "26.0"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3, p. 12594"
+    ],
+    "sentence": "The annotators labeled 740 abstracts causal and 260 non-causal, representing 74.0% and 26.0% of the benchmark, respectively (Section 3, p. 12594)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All weighted F1 scores (0.853, 0.834, 0.799), models, prompt condition, and Table 1 page references match the node, numbers list, and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The Basic weighted F1 scores for Llama 3.3 70B (0.831) and Qwen 3.5 397B (0.830) and the few-shot tie between Qwen and Claude Opus 4.6 (0.836) match the node, numbers list, and span."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "The Basic-prompt causal F1 range (0.867 to 0.901), non-causal F1 range (0.581 to 0.715), and smallest and largest class gaps (0.186 for Gemini 3.1 Pro, 0.303 for GPT-5) match the numbers list and spans."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The Basic-prompt false-positive rate range (29.2% to 51.5%), missed rate range (6.5% to 14.9%), and GPT-5 extremes (51.5% and 6.5%) match the node, numbers list, and spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "The average false-positive rate reduction across all eight models (13.3 percentage points), mean non-causal F1 gain (+0.026), and mean weighted F1 change (-0.007) match the numbers list and spans."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The self-refinement weighted F1 changes (-0.088 for GPT-4o mini, +0.012 for Claude Opus 4.6, -0.054 for Qwen 3.5 397B), flip rates (40.1% and 5.8%), and Qwen false-positive reduction (32.7 percentage points) match the numbers list and spans."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "partly",
+     "reason": "All Table 3 weighted F1 scores match, but the bullet refers to 'human-written conclusions' whereas the node and finding describe 'author-extracted conclusions' and 'human-annotated conclusions'."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "partly",
+     "reason": "All Table 3 false-positive rates match, but the bullet refers to 'human-written conclusions' whereas the node describes 'author-extracted non-causal conclusions' and also omits that the LLM comparison uses basic prompts."
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "verdict": "supported",
+     "reason": "The 32 configurations, mean specificity comparison (0.669 in biomedical fields vs. 0.588 in physical and chemical fields), and smaller sensitivity gap match the node, numbers list, and spans."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "The GPT-5 recovery counts (34 of 117 persistent false positives) and recovery rates (43.1% vs. 18.2%) match the node, numbers list, and spans."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "partly",
+     "reason": "The 200-abstract direct classification finding matches, but the bullet says Qwen 3.5 397B had 'the most balanced results' rather than 'the most calibrated' as stated in the span and omits that only four models were tested."
+    },
+    "E-F22": {
+     "id": "E-F22",
+     "verdict": "supported",
+     "reason": "The pre-adjudication Cohen's kappa of 0.638 between the two annotators on causal versus non-causal labels matches the node, numbers list, and span."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs tell whether the main conclusion of a scientific abstract is causal",
+    "label": "QUE Q-Q1 - How accurately can LLMs tell whether the main conclusion of a scientific abstract is causal",
+    "prose": "How accurately can LLMs tell whether the main conclusion of a scientific abstract is causal?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How reliably can LLMs identify causal conclusions in research reports",
+    "label": "QUE Q-Q2 - How reliably can LLMs identify causal conclusions in research reports",
+    "prose": "How much can readers rely on LLMs to identify causal conclusions in research reports?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How do proprietary and open-weight LLMs compare at identifying causal conclusions",
+    "label": "QUE Q-Q3 - How do proprietary and open-weight LLMs compare at identifying causal conclusions",
+    "prose": "How do proprietary and open-weight LLMs compare at identifying causal conclusions?"
+   },
+   "Q-Q5": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well do LLMs identify causal conclusions in scientific abstracts compared with simpler methods",
+    "label": "QUE Q-Q5 - How well do LLMs identify causal conclusions in scientific abstracts compared with simpler methods",
+    "prose": "How do LLMs compare with simpler methods at extracting conclusions and deciding whether they are causal?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Gemini led with the basic prompt",
+    "label": "EVD E-F1 - Gemini 3.1 Pro with basic prompting best classified conclusions as causal or non-causal in 1,000 multidisciplinary AI4Science abstracts against author labels (weighted F1 score 0.853 vs. 0.834 for Claude Opus 4.6 and 0.799 for GPT-4o mini).",
+    "headline": "Gemini led with the basic prompt",
+    "level": null,
+    "result": "Primary. F1 balances precision and recall, and weighted F1 gives more weight to classes with more examples. Against author labels, Gemini 3.1 Pro led basic-prompt extraction and classification at 0.853, compared with 0.834 for Claude Opus 4.6 (Table 1, p. 12595). GPT-4o mini scored 0.799 under the same prompt (Table 1, p. 12595)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Open-weight models kept pace with proprietary models",
+    "label": "EVD E-F3 - Qwen 3.5 397B with few-shot prompting tied Claude Opus 4.6 for best causal classification of conclusions in multidisciplinary AI4Science abstracts (weighted F1 score 0.836 each; basic 0.830 for Qwen 3.5 397B vs. 0.831 for Llama 3.3 70B).",
+    "headline": "Open-weight models kept pace with proprietary models",
+    "level": null,
+    "result": "Primary, not yet confirmed by a human. With Basic, Llama 3.3 70B scored 0.831 and Qwen 3.5 397B scored 0.830 on end-to-end weighted F1 against author labels (Table 1, p. 12595). With few-shot prompting, Qwen tied Claude Opus 4.6 for the best few-shot score, at 0.836 (Table 1, p. 12595)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models scored higher on causal conclusions",
+    "label": "EVD E-F6 - Gemini 3.1 Pro, GPT-5 and the other models with basic prompting scored higher on causal than non-causal conclusions in multidisciplinary abstracts labeled by two authors (F1 score 0.867-0.901 causal vs. 0.581-0.715 non-causal).",
+    "headline": "Models scored higher on causal conclusions",
+    "level": null,
+    "result": "Primary, not yet confirmed by a human. For every model using Basic, F1 was higher for causal than non-causal labels against author judgments: 0.867–0.901 versus 0.581–0.715 (Table 2, p. 12597). Gemini 3.1 Pro had the smallest class gap, 0.186, and GPT-5 had the largest, 0.303 (Section 4.2, p. 12596)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - False alarms occurred at higher rates",
+    "label": "EVD E-F7 - Gemini 3.1 Pro, GPT-5 and the other models using basic prompts mislabeled non-causal conclusions more often than they missed causal ones in multidisciplinary abstracts (false-positive rate 29.2-51.5% vs. missed rate 6.5-14.9%).",
+    "headline": "False alarms occurred at higher rates",
+    "level": null,
+    "result": "Primary, not yet confirmed by a human. With Basic, models mislabeled 29.2–51.5% of author-labeled non-causal abstracts as causal, compared with misses on 6.5–14.9% of causal abstracts (Table 2, p. 12597). GPT-5 had both the highest false-positive rate, 51.5%, and the lowest missed rate, 6.5% (Table 2, p. 12597)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Few-shot examples reduced false causal labels",
+    "label": "EVD E-F8 - Claude Sonnet 4.5 and the other models labeled fewer non-causal conclusions as causal in multidisciplinary abstracts with few-shot than basic prompts (false-positive rate down 13.3 percentage points on average; F1 score weighted -0.007; non-causal +0.026).",
+    "headline": "Few-shot examples reduced false causal labels",
+    "level": null,
+    "result": "Primary. Against author labels, few-shot prompting lowered the false-positive rate for all eight models compared with Basic, by 13.3 percentage points on average (Section 4.3, p. 12596). Mean non-causal F1 rose by 0.026, while mean weighted F1 fell by 0.007 (Section 4.3, p. 12596)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Self-refinement changed performance in opposite directions",
+    "label": "EVD E-F10 - GPT-4o mini classified conclusions in multidisciplinary abstracts worse with self-refinement than basic prompting, while Claude Opus 4.6 improved (weighted F1 score change -0.088 vs. +0.012; predictions flipped 40.1% vs. 5.8%).",
+    "headline": "Self-refinement changed performance in opposite directions",
+    "level": null,
+    "result": "Primary, not yet confirmed by a human. Compared with Basic, weighted F1 against author labels fell by 0.088 for GPT-4o mini but rose by 0.012 for Claude Opus 4.6 (Table 2, p. 12597). They reversed 40.1% and 5.8% of their initial labels, respectively (Table 2, p. 12597). Qwen 3.5 397B cut its false-positive rate by 32.7 percentage points but lost 0.054 in weighted F1 (Table 2, p. 12597)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - SciBERT led when given human-written conclusions",
+    "label": "EVD E-F15 - Fine-tuned SciBERT beat Gemini 3.1 Pro and the other models using basic prompts at classifying author-extracted conclusions from multidisciplinary abstracts (weighted F1 score 0.842 vs. 0.749-0.820; SciBERT non-causal F1 score 0.682).",
+    "headline": "SciBERT led when given human-written conclusions",
+    "level": null,
+    "result": "Primary. Fine-tuned SciBERT reached weighted F1 of 0.842 against author labels, above the Basic-prompt LLM range of 0.749–0.820 on the same task (Table 3, p. 12597). TF-IDF with logistic regression and with a support vector machine scored 0.778 and 0.775, respectively, above GPT-4o mini’s 0.749 (Table 3, p. 12597)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - SciBERT produced more false causal labels",
+    "label": "EVD E-F16 - Fine-tuned SciBERT mislabeled more author-extracted non-causal conclusions from multidisciplinary abstracts than most models using basic prompts, but fewer than GPT-5 (false-positive rate 0.358 vs. 0.127-0.308 and 0.396).",
+    "headline": "SciBERT produced more false causal labels",
+    "level": null,
+    "result": "Primary, not yet confirmed by a human. On human-written conclusions, SciBERT’s false-positive rate against author labels was 0.358, compared with 0.127–0.308 for seven LLMs and 0.396 for GPT-5 (Table 3, p. 12597). TF-IDF classifiers had higher false-positive rates than SciBERT, ranging from 0.427 to 0.750 (Table 3, p. 12597)."
+   },
+   "E-F21": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Biomedical results showed better rejection of non-causal labels",
+    "label": "EVD E-F21 - Across 32 model and prompt combinations, models more often correctly rejected causal labels for author-labeled non-causal conclusions in biomedical abstracts than in physical and chemical science abstracts (mean specificity 0.669 vs. 0.588).",
+    "headline": "Biomedical results showed better rejection of non-causal labels",
+    "level": null,
+    "result": "Primary, not yet confirmed by a human. Specificity means correctly rejecting a causal label on an abstract the authors labeled non-causal. Mean specificity across 32 configurations was 0.669 in biomedical fields versus 0.588 in physical and chemical fields (Section 5, pp. 12599–12600). The paper reports a smaller gap in sensitivity, the share of causal cases correctly detected."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Few-shot prompting corrected some persistent false positives",
+    "label": "EVD E-F18 - GPT-5 with few-shot prompting corrected 34 of 117 persistent false causal labels on scientific abstracts, recovering more often from extraction errors than from errors that remained with human-extracted conclusions (43.1% vs. 18.2%).",
+    "headline": "Few-shot prompting corrected some persistent false positives",
+    "level": null,
+    "result": "Secondary. For GPT-5, few-shot prompting corrected 34 of 117 false causal labels shared by Basic and chain-of-thought (Table B.7, p. 12606). Few-shot prompting corrected 43.1% of errors that disappeared with human conclusions, compared with 18.2% of errors that persisted with those conclusions (Section C, p. 12606)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Removing extraction did not remove false alarms",
+    "label": "EVD E-F19 - Four models directly classified 200 scientific abstracts against human causal labels, with wider false-positive gaps than after extraction and GPT-5 still most prone to false positives and Qwen 3.5 397B best calibrated.",
+    "headline": "Removing extraction did not remove false alarms",
+    "level": null,
+    "result": "Secondary. In a direct classification test on 200 abstracts, false-positive rates against author labels varied more across models than in the extraction pipeline (Section 4.5, p. 12598). GPT-5 remained most prone to false positives, while Qwen 3.5 397B had the most balanced results of the tested models (Section 4.5, p. 12598)."
+   },
+   "E-F22": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Human annotators did not always agree",
+    "label": "EVD E-F22 - The two human raters who set the reference labels for 1,000 AI4Science abstracts across 20 disciplines agreed with each other imperfectly on whether conclusions were causal before resolving disagreements (Cohen's kappa 0.638).",
+    "headline": "Human annotators did not always agree",
+    "level": null,
+    "result": "Secondary. Before resolving disagreements, the two annotators reached Cohen’s kappa of 0.638 on causal versus non-causal labels, measuring agreement beyond chance (Section 3, p. 12594)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions",
+    "label": "CLM C-C1 - LLMs more often mistake non-causal conclusions for causal ones than miss causal conclusions.",
+    "prose": "With Basic prompting, every tested model mislabeled non-causal conclusions at a higher rate than it missed causal conclusions. This pattern occurred in both proprietary and open-weight models."
+   },
+   "C-C2a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal",
+    "label": "CLM C-C2a - Supervised fine-tuning improves overall performance at classifying scientific conclusions as causal.",
+    "prose": "Fine-tuned SciBERT scored higher overall than the prompted LLMs when classifying human-written conclusions. The comparison does not isolate the effect of fine-tuning or establish an advantage for the full pipeline."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Supervised fine-tuning alone does not reliably prevent false causal labels",
+    "label": "CLM C-C2b - Supervised fine-tuning alone does not reliably prevent false causal labels.",
+    "prose": "Supervised fine-tuning did not guarantee fewer false causal labels. SciBERT had a higher false-positive rate than most prompted LLMs on the same classification task."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A binary causal label misses distinctions between clear causal claims and language that merely suggests causation",
+    "label": "CLM C-C3 - A binary causal label misses distinctions between clear causal claims and language that merely suggests causation.",
+    "prose": "A binary label leaves out the difference between language that asserts causation and language that only suggests it. Some model errors persisted even with human-written conclusions."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Better overall performance at detecting causal claims can come with more false causal labels",
+    "label": "CLM C-C4 - Better overall performance at detecting causal claims can come with more false causal labels.",
+    "prose": "A higher overall score can coexist with more false causal labels. The best weighted F1 does not necessarily identify the model that best rejects non-causal conclusions."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings",
+    "label": "CLM C-C5 - LLMs can screen for causal conclusions, but people still need to verify the results in high-stakes settings.",
+    "prose": "The authors recommend using LLMs to screen for causal conclusions, not to replace expert verification in systematic reviews or policy analysis."
+   },
+   "C-C6": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions",
+    "label": "CLM C-C6 - Open-weight LLMs perform about as well as proprietary LLMs at identifying causal conclusions.",
+    "prose": "The tested open-weight models were competitive with proprietary models on this benchmark. This does not establish that the two groups perform equally on other tasks."
+   },
+   "C-C7": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - The best LLM setup depends on whether false alarms or missed causal claims matter more",
+    "label": "CLM C-C7 - The best LLM setup depends on whether false alarms or missed causal claims matter more.",
+    "prose": "The best model and prompt depend on whether false alarms or missed causal claims are more costly."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The study tested abstracts, not full reports",
+    "label": "CVT V-V1 - Testing only abstracts left causal reasoning elsewhere in full research reports unevaluated.",
+    "quote": "\"abstracts may not capture causal reasoning distributed across full paper sections\" (p. 12600)",
+    "headline": "The study tested abstracts, not full reports",
+    "prose": "It also excluded social sciences and humanities."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Binary labels flatten differences in causal language",
+    "label": "CVT V-V2 - Binary reference labels forced graded scientific claims into causal or non-causal categories.",
+    "quote": "\"does not capture the graded nature of scientific causal claims\" (p. 12600)",
+    "headline": "Binary labels flatten differences in causal language",
+    "prose": "Agreement with the reference does not show that the model can judge how strongly authors imply causation."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Hosted models can change",
+    "label": "CVT V-V3 - Uncontrolled updates to hosted models limited reproducibility across API versions.",
+    "quote": "\"Because model versioning and internal updates are beyond our control, results may vary over time or across API versions.\" (p. 12600)",
+    "headline": "Hosted models can change",
+    "prose": "Model rankings and prompt effects may not hold after provider updates."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Scoring left out refused biomedical abstracts",
+    "label": "CVT V-V4 - Excluding biomedical abstracts that Claude Opus 4.6 refused made its scores conditional on API coverage.",
+    "quote": "\"these rows were excluded from metric computation. Other models exhibited refusal rates below\" (p. 12600)",
+    "headline": "Scoring left out refused biomedical abstracts",
+    "prose": "Opus scores describe the inputs it answered, not all inputs it received."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Small samples limit field-level comparisons",
+    "label": "CVT V-V5 - Few non-causal abstracts per field made discipline-level performance estimates imprecise.",
+    "quote": "\"Per-discipline CIs are naturally wider due to smaller within-discipline sample sizes\" (p. 12603)",
+    "headline": "Small samples limit field-level comparisons",
+    "prose": "A single abstract can materially affect a field’s specificity when there are few non-causal cases."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The study did not test a fully supervised pipeline",
+    "label": "CVT V-V7 - The study did not test a supervised pipeline that both extracted conclusions and classified them.",
+    "quote": "\"an end-to-end pipeline that combines a supervised conclusion extractor with a supervised classifier\" (p. 12601)",
+    "headline": "The study did not test a fully supervised pipeline",
+    "prose": "It tested SciBERT as a classifier on human-written conclusions, not as a conclusion extractor."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "koCanLLMsReliably2026-src-table1-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     64.5,
+     63.7,
+     296.8,
+     233.6
+    ],
+    "caption": "Table 1: Weighted F1 by model and prompting strat- egy for the end-to-end pipeline. The best result for each model is underlined. (*) denotes open-weight mod- els.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     646,
+     473
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "koCanLLMsReliably2026-src-table2-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.5,
+     63.7,
+     532.2,
+     267.1
+    ],
+    "caption": "Table 2: Class-level asymmetry and prompting effects on false-positive causal predictions in the end-to-end pipeline. F1C and F1NC denote per-class F1 under the Basic prompt. FPR, Miss, and Flip are reported as percentages. Changes under Few-Shot (FS), Chain-of-Thought (CoT), and Self-Refine (SR) are relative to Basic. ∆F1,w denotes the absolute change in weighted F1, and ∆FPR is reported in percentage points. Flip denotes the percentage of first-pass predictions reversed by SR.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1300,
+     566
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "koCanLLMsReliably2026-src-table3-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.5,
+     271.0,
+     296.8,
+     492.2
+    ],
+    "caption": "Table 3: Classification-only performance: LLMs un- der the Basic prompt vs. non-LLM baselines. Meth- ods are ranked by weighted F1(F1,w). F1NC denotes non-causal F1, and FPR denotes false-positive rate.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     646,
+     616
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "koCanLLMsReliably2026-src-table4-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     299.8,
+     271.0,
+     532.1,
+     476.8
+    ],
+    "caption": "Table 4: Error decomposition under the Basic strat- egy. All values are percentages. Full = correct extraction and classification; Cls. = correct extraction but incorrect classification; Lucky = imperfect extraction but correct classification; Ext. = imperfect extraction and incorrect classification; Share = share of end-to-end errors associ- ated with imperfect extraction.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     647,
+     573
+    ]
+   },
+   {
+    "cited": "figure 1",
+    "error": "no image or drawing found next to the caption"
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-43",
+     "signal": "tripod-10",
+     "quote": "Extraction quality is measured using SBERT cosine similarity ... between the model-extracted conclusion and the human-an"
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "koCanLLMsReliably2026-src-table1-p4.png",
+    "found": true
+   },
+   {
+    "embed": "koCanLLMsReliably2026-src-table2-p6.png",
+    "found": true
+   },
+   {
+    "embed": "koCanLLMsReliably2026-src-table3-p6.png",
+    "found": true
+   },
+   {
+    "embed": "koCanLLMsReliably2026-src-table4-p6.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 205.3,
+  "src_local": 4.3,
+  "src_paper": 209.6
+ }
+}

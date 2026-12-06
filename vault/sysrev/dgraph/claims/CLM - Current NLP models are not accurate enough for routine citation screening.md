@@ -17,11 +17,41 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/clm"
   - "paper/sarolAssessingCitationIntegrity2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/partial"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/prompt-engineering/partial"
+  - "rigor/confidence-intervals/not-addressed"
+  - "rigor/chance-corrected-metrics/partial"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/partial"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/partial"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/partial"
+  - "top/repository-check/addressed"
 page: "7"
 check_writing_rules: "pass"
 check_review_status: "rewritten, approved by JP"
 drafted_by: "sol (rewritten by Claude Sonnet 5.5 at JP's request)"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L0-M9-H2
+tripod_llm_pct: 69pct
 ---
 
 ## Claim
@@ -38,7 +68,7 @@ Current NLP models are not accurate enough for routine citation screening.
 
 > [!info] Quotes
 >
-> "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors." (Sarol et al., 2024, p. 7, Conclusions)
+> "While the performance of the models are not yet high for practical use, with further improvements, such models could help authors in improving their citation practices and journals in scrutinizing submitted manuscripts more effectively for citation integrity errors."<span class="cite" data-cite="Sarol et al., 2024, p. 7, Conclusions">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Sarol et al., 2024, p. 7, Conclusions, highlighted on the page.
@@ -88,3 +118,35 @@ Current NLP models are not accurate enough for routine citation screening.
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `TruthValue` | 0.5 |
+| `aliases` | CLM - Current NLP models are not accurate enough for routine citation screening. |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22608-3f7d-70df-91fb-9e8df6fac96d |
+| `draftID` | C-C4 |
+| `title` | Current NLP models are not accurate enough for routine citation screening. |
+| `summary` | Current NLP models are not accurate enough for routine citation screening. |
+| `source` | [[sysrev/dgraph/source/sarolAssessingCitationIntegrity2024/Sarol et al. 2024]] |
+| `citekey` | sarolAssessingCitationIntegrity2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/clm; paper/sarolAssessingCitationIntegrity2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/some-concerns; rigor/baseline-adequacy/partial; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/prompt-engineering/partial; rigor/confidence-intervals/not-addressed; rigor/chance-corrected-metrics/partial; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/partial; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/partial; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/partial; top/repository-check/addressed |
+| `page` | 7 |
+| `check_writing_rules` | pass |
+| `check_review_status` | rewritten, approved by JP |
+| `drafted_by` | sol (rewritten by Claude Sonnet 5.5 at JP's request) |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L0-M9-H2 |
+| `tripod_llm_pct` | 69pct |
+
+</details>

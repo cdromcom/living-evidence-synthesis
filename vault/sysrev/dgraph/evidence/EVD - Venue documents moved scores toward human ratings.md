@@ -21,6 +21,25 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/evd"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/score-and-decision-prediction"
 page: "13"
 check_detail_check: "pass (supported, supported, supported; by another model)"
 check_decision_model_score: 0.60
@@ -28,6 +47,11 @@ check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
+taskType: "Score and decision prediction"
 ---
 
 ## Source
@@ -38,7 +62,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after adding area chair guidelines, and closest with prior conference statistics (means: 7.21, 7.58, 7.62, 4.61, and 5.56 vs. 5.88).
 
-> "After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61, indicating that this context makes the LLM more critical or stringent in its evaluations due to the knowledge of expected outcomes." (Tyser et al., 2024, p. 13, Appendix D)
+> "After adding guidelines for the area chair (P4), the recommendation score decreases to 4.61, indicating that this context makes the LLM more critical or stringent in its evaluations due to the knowledge of expected outcomes."<span class="cite" data-cite="Tyser et al., 2024, p. 13, Appendix D">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 13
 > **Caption:** The quote from Tyser et al., 2024, p. 13, Appendix D, highlighted on the page.
@@ -127,3 +151,41 @@ GPT-4 reviewing conference research reports scored them above humans with the fi
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 reviewing conference research reports scored them above humans with the first prompts, below humans after adding area chair guidelines, and closest with prior conference statistics (means: 7.21, 7.58, 7.62, 4.61, and 5.56 vs. 5.88). |
+| `evd_tier` | primary |
+| `evd_tier_reason` | Directly evaluates how augmenting GPT-4 with venue-specific reviewing documents aligns overall recommendation scores with human reviewers. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How closely do LLM review scores match human review scores/QUE Q-Q5 - How closely do LLM review scores match human review scores]] |
+| `supports_EVD` |  |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22515-c1c8-7468-a950-21d21a6f3029 |
+| `draftID` | E-F5 |
+| `title` | Venue documents moved scores toward human ratings |
+| `summary` | Venue documents moved scores toward human ratings. The paper and review form yielded a model mean recommendation of 7.21, compared with 5.88 for humans (Figure 14, p. 13). Adding area chair guidelines lowered the model mean to 4.61, and adding prior conference statistics brought it to 5.56 (Figure 14, p. 13). |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/evd; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/score-and-decision-prediction |
+| `page` | 13 |
+| `check_detail_check` | pass (supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.6 |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+| `taskType` | Score and decision prediction |
+
+</details>

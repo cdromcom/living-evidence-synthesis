@@ -49,7 +49,8 @@ def merge_second_paper(old, new, ck2, short2):
     quote2 = block(new, '### Snippet: Quote(s) & Screenshots', '### ').split('\n', 1)[1] if '### Snippet' in new else ''
     quote2 = quote2.split('\n## ')[0]
     sup2 = block(new, '## Supported By', '## Refuted By').split('\n', 4)[-1] if '## Supported By' in new else ''
-    add = f"\n### Also asked in {short2}\n{quote2.rstrip()}\n\n#### Supported By ({short2})\n\n{sup2.strip()}\n"
+    ref2 = block(new, '## Refuted By', '> [!info]- AI use').split('\n', 4)[-1] if '## Refuted By' in new else ''   # JP link model: the second paper's refuting claims belong on the shared page too
+    add = f"\n### Also asked in {short2}\n{quote2.rstrip()}\n\n#### Supported By ({short2})\n\n{sup2.strip()}\n\n#### Refuted By ({short2})\n\n{ref2.strip()}\n"
     k = old.find('> [!info]- AI use')
     return (old[:k].rstrip() + '\n' + add + '\n' + old[k:]) if k >= 0 else old.rstrip() + '\n' + add
 
@@ -125,12 +126,15 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
             r_ = ((nodes.get(x_) or {}).get('link_reasons') or {}).get(y_)
             if r_: return str(r_).strip().rstrip('.')
         return ''
+    def stance(clm_id, target):   # JP link model 2026-12-05: the stance of a link is stored on the claim (CLM to QUE, EVD to CLM); no stance recorded counts as supports
+        return (((nodes.get(clm_id) or {}).get('link_stance') or {}).get(target) or {}).get('stance') or 'supports'
     ids2 = lambda lst, other: [link(nodes[x], notes) + (f': {why(x, other)}' if why(x, other) else '') for x in lst if x in nodes]   # a link line with its reason
     fm = ['---', 'NodeFormality: draft', 'human_reviewed: no', 'status: "test, not validated"']
     if t == 'CLM': fm.append('TruthValue: 0.5')
     fm += ['aliases:', f'  - {q(full)}'] + [f'  - {q("QUE - " + N.node_title(m))}' for m in also]   # a merged question keeps every wording as an alias
     if t == 'EVD':
-        fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}', 'answers_QUE:'] + yl(ids(n.get('answers_QUE') or [])) + ['supports_EVD:'] + yl(ids(n.get('supports_EVD') or []))
+        fm += [f'evd_tier: {n.get("tier", "")}', f'evd_tier_reason: {q((f or {}).get("tier_reason", ""))}'] + ['supports_CLM:'] + yl(ids([x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or []) and stance(x, i) == 'supports'])) + ['refutes_CLM:'] + yl(ids([x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or []) and stance(x, i) == 'refutes']))
+    if t == 'CLM': fm += ['supports_QUE:'] + yl(ids([x for x in (n.get('answers_QUE') or []) if stance(i, x) == 'supports'])) + ['refutes_QUE:'] + yl(ids([x for x in (n.get('answers_QUE') or []) if stance(i, x) == 'refutes']))
     if t == 'CVT': fm += ['appliesTo:'] + yl(ids(n.get('applies_to') or []))
     short_title = (n.get('headline') or '').strip() if t in ('EVD', 'CVT') else ''   # an EVD or CVT page is titled (and its file named) with the short headline; the complete statement stays in aliases (JP, 2026-11-29)
     if t == 'QUE': fm.append(f'overarchingRQ: {q(RQ.rq_link())}')
@@ -143,8 +147,8 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
     if dc.get('overall'): fm.append(f'check_detail_check: {q(dc["overall"] + " (" + ", ".join(d.get("verdict", "") for d in dc.get("details", [])) + "; by another model)")}')
     if dm.get('score') is not None: fm.append(f'check_decision_model_score: {dm["score"]:.2f}')
     if wr:
-        bad = [k for k in ('length_ok', 'parentheses_ok', 'caps_ok', 'has_quote', 'links_to_question', 'no_emdash') if wr.get(k) is False]; extra = f"numbers not on the extraction card: {', '.join(wr['numbers_not_on_card'])}" if wr.get('numbers_not_on_card') else ''
-        fm.append('check_writing_rules: ' + q('pass' if wr.get('pass') else '; '.join(x for x in ('flagged: ' + ', '.join(bad) if bad else '', extra) if x) or 'flagged'))
+        bad = [k for k in ('length_ok', 'parentheses_ok', 'caps_ok', 'has_quote', 'no_emdash') if wr.get(k) is False]; extra = f"numbers not on the extraction card: {', '.join(wr['numbers_not_on_card'])}" if wr.get('numbers_not_on_card') else ''   # links_to_question is no longer a rule: an EVD reaches a question through a claim (JP link model, 2026-12-05)
+        fm.append('check_writing_rules: ' + q('pass' if not bad and not extra else '; '.join(x for x in ('flagged: ' + ', '.join(bad) if bad else '', extra) if x) or 'flagged'))
     if n.get('_status'): fm.append(f'check_review_status: {q(n["_status"])}')
     fm += [f'drafted_by: {q(n.get("_author", ""))}', 'checked_by: "scripts and decision models only; no human has read this page"', '---']
     out = list(fm) + ['']
@@ -164,13 +168,19 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
             if nums: out += ['| Measure | Value | Unit | PDF page |', '| --- | --- | --- | --- |'] + [f"| {x.get('label', '')} | {x.get('value', '')} | {x.get('unit', '')} | {x.get('pdf_page', '')} |" for x in nums] + ['']
         cv = [x for x, v in nodes.items() if v['type'] == 'CVT' and i in (v.get('applies_to') or [])]; cl_ = [x for x, v in nodes.items() if v['type'] == 'CLM' and i in (v.get('supports') or [])]
         if cv: out += ['## Caveats', '', '> [!info] Caveats applying to this evidence', ''] + [f'- {x}' for x in ids2(cv, i)] + ['']
-        if cl_: out += ['## Supports Claim(s)', '', '> [!info] Claims this evidence supports (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(cl_, i)] + ['']
-        if n.get('answers_QUE'): out += ['## Answers Question(s)', ''] + [f'- {x}' for x in ids2(n['answers_QUE'], i)] + ['']
+        cs_ = [x for x in cl_ if stance(x, i) == 'supports']; cr_ = [x for x in cl_ if stance(x, i) == 'refutes']
+        if cs_: out += ['## Supports Claim(s)', '', '> [!info] Claims this evidence supports (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(cs_, i)] + ['']
+        if cr_: out += ['## Refutes Claim(s)', '', '> [!info] Claims this evidence refutes (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(cr_, i)] + ['']
+        if not cl_: out += ['## Supports Claim(s)', '', '> [!info] No claim of this paper covers this evidence yet.', '']
     elif t == 'CLM':
         sup = [x for x in (n.get('supports') or []) if x in nodes]
         out += ['## Claim', '', N.node_title(n), '', '### Key Papers Making This Claim', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
-        out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(sup, i)] + ['']
-        if n.get('answers_QUE'): out += ['### Answers Question(s)', ''] + [f'- {x}' for x in ids2(n['answers_QUE'], i)] + ['']
+        sup_s = [x for x in sup if stance(i, x) == 'supports']; sup_r = [x for x in sup if stance(i, x) == 'refutes']
+        out += ['### Supporting Evidence', '', '> [!info] EVDs from the cited paper (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(sup_s, i)] + ['']
+        if sup_r: out += ['### Refuting Evidence', '', '> [!info] EVDs from the cited paper that count against this claim (drafted from the paper; verify before citing)', ''] + [f'- {x}' for x in ids2(sup_r, i)] + ['']
+        aq = [x for x in (n.get('answers_QUE') or []) if x in nodes]
+        if [x for x in aq if stance(i, x) == 'supports']: out += ['### Supports Question(s)', ''] + [f'- {x}' for x in ids2([x for x in aq if stance(i, x) == 'supports'], i)] + ['']
+        if [x for x in aq if stance(i, x) == 'refutes']: out += ['### Refutes Question(s)', ''] + [f'- {x}' for x in ids2([x for x in aq if stance(i, x) == 'refutes'], i)] + ['']
         cv = sorted({c for e in sup for c, v in nodes.items() if v['type'] == 'CVT' and e in (v.get('applies_to') or [])})
         if cv: out += ['### Caveats', '', '> [!info] Caveats that apply to the evidence under this claim', ''] + [f'- {x}' for x in ids(cv)] + ['']
     elif t == 'CVT':
@@ -178,20 +188,19 @@ def build(n, nodes, notes, ck, short, pic, pdf, pdir, run_id, nid, today, dry, c
         out += ['### Applies To', ''] + [f'- {x}' for x in ids2(n.get('applies_to') or [], i)] + ['']
     else:   # QUE: the title and aliases carry the question; no Summary section
         mem = [i] + [m['id'] for m in also]
-        clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and any(k in (v.get('answers_QUE') or []) for k in mem)]; evd = [x for x, v in nodes.items() if v['type'] == 'EVD' and any(k in (v.get('answers_QUE') or []) for k in mem)]
+        clm = [x for x, v in nodes.items() if v['type'] == 'CLM' and any(k in (v.get('answers_QUE') or []) for k in mem)]   # JP link model: only claims link to a question; evidence reaches it through a claim
         out += ['## Question', '', N.node_title(n), '', '### Overarching Question', '', '> [!info] The project-level research question that every question from a paper serves', '', f'- {RQ.rq_link()}', '', '### Key Papers Asking Question', '', '> [!info] Papers', '>', f'> {src}', '', '### Snippet: Quote(s) & Screenshots', '', '> [!info] Quotes', '>'] + qline + gl
         for m in also:   # the other wordings of the same question in this paper
             mq = m.get('original_wording'); mi = next((x for x in (pic or {}).get('questions', []) if x['id'] == m.get('source_id')), {}); mpg = str(mi.get('printed_page') or mi.get('pdf_page') or ''); msec = mi.get('section') or ''
             mshot = crop(pdf, mq, 'QUE', f'{ck}-que-{m["id"]}-quote.png', dry) if mq else None
             out += ['', f'#### Also stated as: {N.node_title(m)}', '', '> [!info] Quotes', '>', '> ' + f'"{mq.strip()}" {cite(short, mpg, msec)}'] + (grounding(f'quote{", p. " + mpg if mpg else ""}', f'The quote from {cite(short, mpg, msec)[1:-1]}, highlighted on the page.', mshot) if mshot else [''])
-        # Supported By carries the relations (claims with their evidence nested); an evidence item that answers the question but sits under no listed claim follows as a plain bullet
-        out += ['## Supported By', '', '> [!info] Claims that answer this question, with the evidence under each claim (drafted from the paper; verify before citing)', '']
-        under = set()
-        for c in clm:
-            kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]; under.update(kids)
-            out += [f'- {link(nodes[c], notes)}' + next((f': {why(c, k_)}' for k_ in mem if why(c, k_)), '')] + [f'    - {link(nodes[e], notes)}' + (f': {why(e, c)}' if why(e, c) else '') for e in kids] + ['']
-        out += [f'- {link(nodes[e], notes)}' + next((f': {why(e, k_)}' for k_ in mem if why(e, k_)), '') for e in evd if e not in under] + ([''] if any(e not in under for e in evd) else [])
-        out += ['## Refuted By', '', 'None recorded. The extraction does not yet say whether an evidence item supports or refutes a claim.', '']
+        # Supported By and Refuted By carry the relations: claims by stance, with the evidence under each claim and its own stance (JP link model, 2026-12-05)
+        def claim_block(c, k_):
+            kids = [e for e in (nodes[c].get('supports') or []) if e in nodes]
+            return [f'- {link(nodes[c], notes)}' + next((f': {why(c, k2)}' for k2 in mem if why(c, k2)), '')] + [f'    - {link(nodes[e], notes)} ({stance(c, e)})' + (f': {why(e, c)}' if why(e, c) else '') for e in kids] + ['']
+        for head, want, note, none_txt in (('## Supported By', 'supports', 'Claims that support this question, with the evidence under each claim (drafted from the paper; verify before citing)', 'None recorded.'), ('## Refuted By', 'refutes', 'Claims that refute this question, with the evidence under each claim (drafted from the paper; verify before citing)', 'None recorded. No claim of this paper refutes this question.')):
+            sel = [c for c in clm if any(stance(c, k_) == want for k_ in mem if k_ in (nodes[c].get('answers_QUE') or []))]
+            out += [head, '', f'> [!info] {note}', ''] + ([ln for c in sel for ln in claim_block(c, mem)] if sel else [none_txt, ''])
     out += ['', cl.render_footer(calls, roles='extracted and drafted this node from the PDF', sections='all') if calls else '']
     return '\n'.join(out).rstrip() + '\n', shot
 
@@ -226,6 +235,7 @@ def main():
         res['written'] += 1; res['replaced_empty'] += state == 'empty'; res['kept_ours'] += state == 'ours'; res['screenshots'] += bool(shot)
     print(json.dumps(res, indent=1, ensure_ascii=False))
     if not a.dry: RQ.main()   # keeps the overarching question page and its list of sub-questions current
+    if not a.dry: import src_node_props as SNP; print('SRC page properties:', SNP.apply(a.citekey)); import node_props as NP; print('node page properties:', NP.apply(a.citekey)); import node_task as NT; print('task types written:', NT.apply([a.citekey])); import props_table as PT; print('properties tables:', PT.apply(a.citekey), 'pages'); import cite_hover as CH; print('citation hover markers (pages, markers):', CH.apply())   # the SRC page lists its nodes as aliases and node IDs in its front matter (JP, 2026-12-05)
 
 
 if __name__ == '__main__':

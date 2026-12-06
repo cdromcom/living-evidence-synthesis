@@ -1,0 +1,1742 @@
+{
+ "status": "test, not validated",
+ "citekey": "waddenSciFactOpenTowardsOpenDomain2022",
+ "citekey_resolution": {
+  "citekey": "waddenSciFactOpenTowardsOpenDomain2022",
+  "how": "generated",
+  "doi": "10.18653/v1/2022.findings-emnlp.347",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/v1/2022.findings-emnlp.347",
+   "arxiv_id": null,
+   "first_author": "wadden",
+   "title": "SciFact-Open: Towards open-domain scientific claim verification",
+   "year": "2022"
+  }
+ },
+ "run_id": "2026-12-05_o3-e4b-h1a",
+ "paper_folder": "Wadden-et-al-2022-SciFact-Open-Towards-open-doma",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Wadden et al. - 2022 - SciFact-Open Towards open-domain scientific claim verification.pdf",
+  "sha256": "c4301ce095d8816650f2c16e9187ed682875057be4122313d0e5c99d9d038649"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 8,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 62155,
+  "tokens_out": 3514,
+  "usd_batch_price": 0.0797,
+  "judge_usd_batch_price": 0.0688,
+  "tools_usd_batch_price": 0.0019,
+  "seconds_submit_to_answer": 148.3
+ },
+ "date_utc": "2026-12-06T20:48:43+00:00",
+ "summary": {
+  "flags_for_human_examination": 32,
+  "numbers": {
+   "found_in_paper": 66
+  },
+  "quotes": {
+   "located": 5
+  },
+  "quote_page_mismatch": 5,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 35,
+    "status": "checked",
+    "matched": 10,
+    "cells": 10
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "not_on_cited_page": 20,
+   "uncited": 3,
+   "ok": 1
+  },
+  "copied_tables": 1,
+  "summary_words": 103,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C4",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "Q-Q1",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5"
+  ],
+  "left_out": [
+   "C-C3",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F20",
+   "E-F21",
+   "E-F22",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q2",
+   "V-V6"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Scripts & Packages": 1,
+   "PLMs": 5
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "number(s) ['300', '21'] not printed in ['Section 3, p. 3']",
+   "context": "**Sample.** The authors started with 300 original test claims and excluded 21 that lacked source citation metadata (Section 3, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['279', '500', '2'] has no table, figure or page citation",
+   "context": "The final benchmark contained 279 claims and 500K research abstracts (Table 2a, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['50'] not printed in ['Section 3.1, p. 4']",
+   "context": "Retrieve 50 candidate abstracts per claim using the shared search system (Section 3.1, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['250'] not printed in ['Section 3.1, p. 4']",
+   "context": "Merge the top 250 pairs across claims from each of the four pooling systems, removing duplicates (Section 3.1, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['68.2', '36.4'] not printed in ['Table 5, p. 6']",
+   "context": "Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['64.0', '25.0', '73.0', '67.2'] not printed in ['Table 5, p. 6']",
+   "context": "Precision fell from 64.0% to 25.0%, while recall fell from 73.0% to 67.2% (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['69.1', '50.3'] not printed in ['Table 5, p. 6']",
+   "context": "Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['75.8', '54.7', '63.5', '46.5'] not printed in ['Table 5, p. 6']",
+   "context": "Precision fell from 75.8% to 54.7%, and recall fell from 63.5% to 46.5% (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['52.4', '72.5'] not printed in ['Table 5, p. 6']",
+   "context": "Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below its SciFact-Orig score of 72.5 (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['73.8', '73.6', '71.2', '40.7'] not printed in ['Table 5, p. 6']",
+   "context": "Precision barely changed, from 73.8% to 73.6%, but recall fell from 71.2% to 40.7% (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['51.3', '67.6'] not printed in ['Table 5, p. 6']",
+   "context": "MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact-Orig (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['49.6', '73.6', '53.0', '40.7'] not printed in ['Table 5, p. 6']",
+   "context": "On SciFact-Open, it had lower precision than MultiVerS, 49.6% versus 73.6%, but higher recall, 53.0% versus 40.7% (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.2', '41.4'] not printed in ['Table 5, p. 6']",
+   "context": "Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact-Open (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.2', '46.1', '70.3', '37.6'] not printed in ['Table 5, p. 6']",
+   "context": "Precision fell from 72.2% to 46.1%, and recall fell from 70.3% to 37.6% (Table 5, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.51', '0.77', '0.04', '0.20'] not printed in ['Figure 4, p. 6']",
+   "context": "Pairwise overlap on predicted evidence pairs ranged from 0.51 to 0.77 on original abstracts and from 0.04 to 0.20 on added abstracts (Figure 4, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['50', '83', '200', '250', '24'] not printed in ['Figure 5, p. 7']",
+   "context": "Reviewing the top 50 predictions per system found 83 evidence pairs; extending the pool from 200 to 250 found 24 more (Figure 5, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2', '225', '250'] not printed in ['Section 5.1, p. 7']",
+   "context": "Each model’s abstract-level verification F1 changed by less than 2% when annotation depth increased from 225 to 250 predictions per system (Section 5.1, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['10'] not printed in ['Section 5.2, p. 7']",
+   "context": "The text reports a 10% relative verification F1 change for VerT5erini and MultiVerS when the pool grew from three to four systems (Section 5.2, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['36.4', '30.5', '50.3', '42.3'] not printed in ['Table 6, p. 2']",
+   "context": "Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5erini and from 50.3 to 42.3 for ParagraphJoint (Table 6, p. 2)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['51.3', '43.7', '52.4', '51.6'] not printed in ['Table 6, p. 2']",
+   "context": "MultiVerS10 fell from 51.3 to 43.7, while MultiVerS changed from 52.4 to 51.6 (Table 6, p. 2)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['41.4'] not printed in ['Table 6, p. 2']",
+   "context": "ARSJoint scored 41.4 and had no included-pool score (Table 6, p. 2)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['206', '115', '91', '4'] has no table, figure or page citation",
+   "context": "Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['53', '18,', '20', '4'] has no table, figure or page citation",
+   "context": "The evidence was more specific in 53 pairs, more general in 18, and closely related in 20 (Table 4a, p. 2)."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "substantially fewer systems than what is typically pooled in TREC competitions"
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "we derive all claims from the original SCIFACT test collection, and do not provide additional claims."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "we rely on a single retrieval system to identify candidate abstracts."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None, None] but cited as p. 6",
+   "quote": "since ARSJOINT was not used for data collection."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 2",
+   "quote": "in this work we do not require rationales; we evaluate using the abstract-level label-only F1 metric"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F3: judged partly",
+   "reason": "The numbers match Table 5 on page 6, but stating \"MultiVerS led the open benchmark\" and \"was the highest on SciFact-Open\" omits the 3.0 SD and the note that \"F1 is within one standard deviation of PARAGRAPHJOINT (50.3) and MULTIVERS10 (51.3).\"",
+   "bullet": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, bu"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 4: crop not made (no image or drawing found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 5: crop not made (no image or drawing found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C4",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "Q-Q1",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "300",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Sample.** The authors started with 300 original test claims and excluded 21 that lacked source citation metadata (Section 3, p. 3)."
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     11,
+     16
+    ],
+    "context": "- **Sample.** The authors started with 300 original test claims and excluded 21 that lacked source citation metadata (Section 3, p. 3)."
+   },
+   {
+    "number": "279",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     11
+    ],
+    "context": "- The final benchmark contained 279 claims and 500K research abstracts (Table 2a, p. 4)."
+   },
+   {
+    "number": "500",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     11
+    ],
+    "context": "- The final benchmark contained 279 claims and 500K research abstracts (Table 2a, p. 4)."
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7,
+     8,
+     11,
+     13,
+     17
+    ],
+    "context": "2. Retrieve 50 candidate abstracts per claim using the shared search system (Section 3.1, p. 4)."
+   },
+   {
+    "number": "250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     17
+    ],
+    "context": "4. Merge the top 250 pairs across claims from each of the four pooling systems, removing duplicates (Section 3.1, p. 4)."
+   },
+   {
+    "number": "68.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Tab"
+   },
+   {
+    "number": "36.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Tab"
+   },
+   {
+    "number": "64.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     16
+    ],
+    "context": "- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Tab"
+   },
+   {
+    "number": "25.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     17
+    ],
+    "context": "- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Tab"
+   },
+   {
+    "number": "73.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Tab"
+   },
+   {
+    "number": "67.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F1]] **VerT5erini lost much more precision than recall.** Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Tab"
+   },
+   {
+    "number": "69.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     15
+    ],
+    "context": "- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table"
+   },
+   {
+    "number": "50.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table"
+   },
+   {
+    "number": "75.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table"
+   },
+   {
+    "number": "54.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table"
+   },
+   {
+    "number": "63.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     15
+    ],
+    "context": "- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table"
+   },
+   {
+    "number": "46.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F2]] **ParagraphJoint lost both precision and recall.** Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table"
+   },
+   {
+    "number": "52.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     15
+    ],
+    "context": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below it"
+   },
+   {
+    "number": "72.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below it"
+   },
+   {
+    "number": "73.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below it"
+   },
+   {
+    "number": "73.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below it"
+   },
+   {
+    "number": "71.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below it"
+   },
+   {
+    "number": "40.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F3]] **MultiVerS led the open benchmark but scored lower.** Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below it"
+   },
+   {
+    "number": "51.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact"
+   },
+   {
+    "number": "67.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact"
+   },
+   {
+    "number": "49.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact"
+   },
+   {
+    "number": "73.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact"
+   },
+   {
+    "number": "53.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact"
+   },
+   {
+    "number": "40.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F4]] **Fewer negative examples shifted the precision and recall balance.** Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact"
+   },
+   {
+    "number": "71.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact"
+   },
+   {
+    "number": "41.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact"
+   },
+   {
+    "number": "72.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact"
+   },
+   {
+    "number": "46.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact"
+   },
+   {
+    "number": "70.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact"
+   },
+   {
+    "number": "37.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F5]] **ARSJoint scored lower without contributing to pooling.** Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact"
+   },
+   {
+    "number": "0.51",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Models agreed less on newly added abstracts.** Primary result. Jaccard similarity measures the share of two models’ combined evidence predictions that both made. Pair"
+   },
+   {
+    "number": "0.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Models agreed less on newly added abstracts.** Primary result. Jaccard similarity measures the share of two models’ combined evidence predictions that both made. Pair"
+   },
+   {
+    "number": "0.04",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Models agreed less on newly added abstracts.** Primary result. Jaccard similarity measures the share of two models’ combined evidence predictions that both made. Pair"
+   },
+   {
+    "number": "0.20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     13,
+     17
+    ],
+    "context": "- **Models agreed less on newly added abstracts.** Primary result. Jaccard similarity measures the share of two models’ combined evidence predictions that both made. Pair"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     7,
+     8,
+     11,
+     13,
+     17
+    ],
+    "context": "- [[E-F10]] **Deeper annotation found fewer new evidence pairs.** Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the poo"
+   },
+   {
+    "number": "83",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F10]] **Deeper annotation found fewer new evidence pairs.** Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the poo"
+   },
+   {
+    "number": "200",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13,
+     17
+    ],
+    "context": "- [[E-F10]] **Deeper annotation found fewer new evidence pairs.** Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the poo"
+   },
+   {
+    "number": "250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     17
+    ],
+    "context": "- [[E-F10]] **Deeper annotation found fewer new evidence pairs.** Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the poo"
+   },
+   {
+    "number": "24",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F10]] **Deeper annotation found fewer new evidence pairs.** Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the poo"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     13,
+     17
+    ],
+    "context": "- [[E-F11]] **A deeper pool barely changed model scores.** Secondary result. Each model’s abstract-level verification F1 changed by less than 2% when annotation depth inc"
+   },
+   {
+    "number": "225",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F11]] **A deeper pool barely changed model scores.** Secondary result. Each model’s abstract-level verification F1 changed by less than 2% when annotation depth inc"
+   },
+   {
+    "number": "250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     17
+    ],
+    "context": "- [[E-F11]] **A deeper pool barely changed model scores.** Secondary result. Each model’s abstract-level verification F1 changed by less than 2% when annotation depth inc"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     12,
+     13,
+     14,
+     15,
+     17
+    ],
+    "context": "- [[E-F12]] **Adding another system changed some scores more.** Secondary result. The text reports a 10% relative verification F1 change for VerT5erini and MultiVerS when"
+   },
+   {
+    "number": "36.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "30.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "50.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "42.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     15
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "51.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "43.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "52.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     15
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "51.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "41.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8
+    ],
+    "context": "- [[E-F13]] **Models scored lower without their own contributions.** Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5"
+   },
+   {
+    "number": "206",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). T"
+   },
+   {
+    "number": "115",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). T"
+   },
+   {
+    "number": "91",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9
+    ],
+    "context": "- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). T"
+   },
+   {
+    "number": "53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). T"
+   },
+   {
+    "number": "18,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9,
+     13,
+     16
+    ],
+    "context": "- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). T"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     11,
+     12,
+     17
+    ],
+    "context": "- **Evidence often differed in scope from claims.** Tertiary result. Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2). T"
+   },
+   {
+    "number": "81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     13
+    ],
+    "context": "- **Some claims had evidence on both sides.** Tertiary result. Among 81 claims with at least two evidence abstracts, 16 had both supporting and refuting evidence (Section"
+   },
+   {
+    "number": "16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Some claims had evidence on both sides.** Tertiary result. Among 81 claims with at least two evidence abstracts, 16 had both supporting and refuting evidence (Section"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "substantially fewer systems than what is typically pooled in TREC competitions",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "we derive all claims from the original SCIFACT test collection, and do not provide additional claims.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "we rely on a single retrieval system to identify candidate abstracts.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "since ARSJOINT was not used for data collection.",
+    "found": true,
+    "pdf_pages": [
+     6,
+     15
+    ],
+    "printed_pages": [
+     null,
+     null
+    ],
+    "cited_printed": "6",
+    "page_ok": false
+   },
+   {
+    "quote": "in this work we do not require rationales; we evaluate using the abstract-level label-only F1 metric",
+    "found": true,
+    "pdf_pages": [
+     2
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "2",
+    "page_ok": false
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 103,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 35,
+    "status": "checked",
+    "table": "2",
+    "pdf_page": 4,
+    "printed_page": null,
+    "cells": 10,
+    "matched": 10,
+    "by_result": {
+     "exact": 10
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "300",
+     "21"
+    ],
+    "missing": [
+     "300",
+     "21"
+    ],
+    "cited": [
+     "Section 3, p. 3"
+    ],
+    "sentence": "**Sample.** The authors started with 300 original test claims and excluded 21 that lacked source citation metadata (Section 3, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "279",
+     "500",
+     "2"
+    ],
+    "sentence": "The final benchmark contained 279 claims and 500K research abstracts (Table 2a, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "50"
+    ],
+    "missing": [
+     "50"
+    ],
+    "cited": [
+     "Section 3.1, p. 4"
+    ],
+    "sentence": "Retrieve 50 candidate abstracts per claim using the shared search system (Section 3.1, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "250"
+    ],
+    "missing": [
+     "250"
+    ],
+    "cited": [
+     "Section 3.1, p. 4"
+    ],
+    "sentence": "Merge the top 250 pairs across claims from each of the four pooling systems, removing duplicates (Section 3.1, p. 4)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "68.2",
+     "36.4"
+    ],
+    "missing": [
+     "68.2",
+     "36.4"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "64.0",
+     "25.0",
+     "73.0",
+     "67.2"
+    ],
+    "missing": [
+     "64.0",
+     "25.0",
+     "73.0",
+     "67.2"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Precision fell from 64.0% to 25.0%, while recall fell from 73.0% to 67.2% (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "69.1",
+     "50.3"
+    ],
+    "missing": [
+     "69.1",
+     "50.3"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "75.8",
+     "54.7",
+     "63.5",
+     "46.5"
+    ],
+    "missing": [
+     "75.8",
+     "54.7",
+     "63.5",
+     "46.5"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Precision fell from 75.8% to 54.7%, and recall fell from 63.5% to 46.5% (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "52.4",
+     "72.5"
+    ],
+    "missing": [
+     "52.4",
+     "72.5"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below its SciFact-Orig score of 72.5 (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "73.8",
+     "73.6",
+     "71.2",
+     "40.7"
+    ],
+    "missing": [
+     "73.8",
+     "73.6",
+     "71.2",
+     "40.7"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Precision barely changed, from 73.8% to 73.6%, but recall fell from 71.2% to 40.7% (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "51.3",
+     "67.6"
+    ],
+    "missing": [
+     "51.3",
+     "67.6"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact-Orig (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "49.6",
+     "73.6",
+     "53.0",
+     "40.7"
+    ],
+    "missing": [
+     "49.6",
+     "73.6",
+     "53.0",
+     "40.7"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "On SciFact-Open, it had lower precision than MultiVerS, 49.6% versus 73.6%, but higher recall, 53.0% versus 40.7% (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.2",
+     "41.4"
+    ],
+    "missing": [
+     "71.2",
+     "41.4"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact-Open (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.2",
+     "46.1",
+     "70.3",
+     "37.6"
+    ],
+    "missing": [
+     "72.2",
+     "46.1",
+     "70.3",
+     "37.6"
+    ],
+    "cited": [
+     "Table 5, p. 6"
+    ],
+    "sentence": "Precision fell from 72.2% to 46.1%, and recall fell from 70.3% to 37.6% (Table 5, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.51",
+     "0.77",
+     "0.04",
+     "0.20"
+    ],
+    "missing": [
+     "0.51",
+     "0.77",
+     "0.04",
+     "0.20"
+    ],
+    "cited": [
+     "Figure 4, p. 6"
+    ],
+    "sentence": "Pairwise overlap on predicted evidence pairs ranged from 0.51 to 0.77 on original abstracts and from 0.04 to 0.20 on added abstracts (Figure 4, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "50",
+     "83",
+     "200",
+     "250",
+     "24"
+    ],
+    "missing": [
+     "50",
+     "83",
+     "200",
+     "250",
+     "24"
+    ],
+    "cited": [
+     "Figure 5, p. 7"
+    ],
+    "sentence": "Reviewing the top 50 predictions per system found 83 evidence pairs; extending the pool from 200 to 250 found 24 more (Figure 5, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "225",
+     "250"
+    ],
+    "missing": [
+     "2",
+     "225",
+     "250"
+    ],
+    "cited": [
+     "Section 5.1, p. 7"
+    ],
+    "sentence": "Each model’s abstract-level verification F1 changed by less than 2% when annotation depth increased from 225 to 250 predictions per system (Section 5.1, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "10"
+    ],
+    "missing": [
+     "10"
+    ],
+    "cited": [
+     "Section 5.2, p. 7"
+    ],
+    "sentence": "The text reports a 10% relative verification F1 change for VerT5erini and MultiVerS when the pool grew from three to four systems (Section 5.2, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "36.4",
+     "30.5",
+     "50.3",
+     "42.3"
+    ],
+    "missing": [
+     "36.4",
+     "30.5",
+     "50.3",
+     "42.3"
+    ],
+    "cited": [
+     "Table 6, p. 2"
+    ],
+    "sentence": "Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5erini and from 50.3 to 42.3 for ParagraphJoint (Table 6, p. 2)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "51.3",
+     "43.7",
+     "52.4",
+     "51.6"
+    ],
+    "missing": [
+     "51.3",
+     "43.7",
+     "52.4",
+     "51.6"
+    ],
+    "cited": [
+     "Table 6, p. 2"
+    ],
+    "sentence": "MultiVerS10 fell from 51.3 to 43.7, while MultiVerS changed from 52.4 to 51.6 (Table 6, p. 2)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "41.4"
+    ],
+    "missing": [
+     "41.4"
+    ],
+    "cited": [
+     "Table 6, p. 2"
+    ],
+    "sentence": "ARSJoint scored 41.4 and had no included-pool score (Table 6, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "206",
+     "115",
+     "91",
+     "4"
+    ],
+    "sentence": "Of 206 examined claim and abstract pairs, 115 matched in scope, while 91 differed (Table 4a, p. 2)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "53",
+     "18,",
+     "20",
+     "4"
+    ],
+    "sentence": "The evidence was more specific in 53 pairs, more general in 18, and closely related in 20 (Table 4a, p. 2)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "81",
+     "16"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 2"
+    ],
+    "sentence": "Among 81 claims with at least two evidence abstracts, 16 had both supporting and refuting evidence (Section 3.3, p. 2)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All F1, precision, and recall values for VerT5erini on SciFact-Orig and SciFact-Open match Table 5 on page 6 and support the larger drop in precision than recall."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "All F1, precision, and recall values for ParagraphJoint on SciFact-Orig and SciFact-Open match Table 5 on page 6 and support the drop in both metrics."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "partly",
+     "reason": "The numbers match Table 5 on page 6, but stating \"MultiVerS led the open benchmark\" and \"was the highest on SciFact-Open\" omits the 3.0 SD and the note that \"F1 is within one standard deviation of PARAGRAPHJOINT (50.3) and MULTIVERS10 (51.3).\""
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "All F1, precision, and recall values for MultiVerS10 and MultiVerS match Table 5 on page 6 and support the shift in precision and recall balance from fewer negative examples."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "All F1, precision, and recall values for ARSJoint match Table 5 on page 6 and accurately note that it did not contribute to pooling."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The counts of 83 evidence pairs at depth 50 and 24 new pairs from depth 200 to 250 match Figure 5 and the verbatim span on page 7."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "The claim that each model's F1 changed by less than 2% from depth 225 to 250 matches Section 5.1 on page 7."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "The bullet accurately attributes the 10% relative F1 change for VerT5erini and MultiVerS when growing from three to four systems to the Section 5.2 text on page 7."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "All included and excluded F1 scores for VerT5erini, ParagraphJoint, MultiVerS10, MultiVerS, and ARSJoint match Table 6 and its listed printed page 2."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can models verify scientific claims against research reports",
+    "label": "QUE Q-Q1 - How accurately can models verify scientific claims against research reports",
+    "prose": "How accurately can models find research abstracts that support or refute a scientific claim, and how does accuracy change in a much larger collection?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - VerT5erini lost much more precision than recall",
+    "label": "EVD E-F1 - VerT5erini checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open than on SciFact-Orig (F1 score 36.4% vs. 68.2%).",
+    "headline": "VerT5erini lost much more precision than recall",
+    "level": null,
+    "result": "Primary result. Abstract-level verification F1 fell from 68.2 on SciFact-Orig to 36.4 on SciFact-Open (Table 5, p. 6). Precision fell from 64.0% to 25.0%, while recall fell from 73.0% to 67.2% (Table 5, p. 6)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ParagraphJoint lost both precision and recall",
+    "label": "EVD E-F2 - ParagraphJoint checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open than on SciFact-Orig (F1 score 50.3% vs. 69.1%).",
+    "headline": "ParagraphJoint lost both precision and recall",
+    "level": null,
+    "result": "Primary result. Abstract-level verification F1 fell from 69.1 on SciFact-Orig to 50.3 on SciFact-Open (Table 5, p. 6). Precision fell from 75.8% to 54.7%, and recall fell from 63.5% to 46.5% (Table 5, p. 6)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - MultiVerS led the open benchmark but scored lower",
+    "label": "EVD E-F3 - MultiVerS checked biomedical claims against S2ORC abstracts and had the highest F1 score against expert annotations on SciFact-Open, but scored lower there than on SciFact-Orig (F1 score 52.4% vs. 72.5%).",
+    "headline": "MultiVerS led the open benchmark but scored lower",
+    "level": null,
+    "result": "Primary result. Its abstract-level verification F1 of 52.4 was the highest on SciFact-Open, but below its SciFact-Orig score of 72.5 (Table 5, p. 6). Precision barely changed, from 73.8% to 73.6%, but recall fell from 71.2% to 40.7% (Table 5, p. 6)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Fewer negative examples shifted the precision and recall balance",
+    "label": "EVD E-F4 - MultiVerS10 checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open than on SciFact-Orig (F1 score 51.3% vs. 67.6%).",
+    "headline": "Fewer negative examples shifted the precision and recall balance",
+    "level": null,
+    "result": "Primary result. MultiVerS10 scored 51.3 F1 on SciFact-Open, compared with 67.6 on SciFact-Orig (Table 5, p. 6). On SciFact-Open, it had lower precision than MultiVerS, 49.6% versus 73.6%, but higher recall, 53.0% versus 40.7% (Table 5, p. 6)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ARSJoint scored lower without contributing to pooling",
+    "label": "EVD E-F5 - ARSJoint checked biomedical claims against S2ORC abstracts and scored lower against expert annotations on SciFact-Open, where it did not contribute to the evidence pool, than on SciFact-Orig (F1 score 41.4% vs. 71.2%).",
+    "headline": "ARSJoint scored lower without contributing to pooling",
+    "level": null,
+    "result": "Primary result. Its abstract-level verification F1 fell from 71.2 on SciFact-Orig to 41.4 on SciFact-Open (Table 5, p. 6). Precision fell from 72.2% to 46.1%, and recall fell from 70.3% to 37.6% (Table 5, p. 6)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Deeper annotation found fewer new evidence pairs",
+    "label": "EVD E-F10 - Human raters building the claim verification reference set found more evidence in each system's highest-confidence picks than in an equally deep extension of the pool (83 new pairs at depth 50 vs. 24 from depth 200 to 250).",
+    "headline": "Deeper annotation found fewer new evidence pairs",
+    "level": null,
+    "result": "Secondary result. Reviewing the top 50 predictions per system found 83 evidence pairs; extending the pool from 200 to 250 found 24 more (Figure 5, p. 7)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - A deeper pool barely changed model scores",
+    "label": "EVD E-F11 - Five claim verification models scored similarly when human raters judged 250 predictions per system instead of 225 (each model's F1 score changed by less than 2%).",
+    "headline": "A deeper pool barely changed model scores",
+    "level": null,
+    "result": "Secondary result. Each model’s abstract-level verification F1 changed by less than 2% when annotation depth increased from 225 to 250 predictions per system (Section 5.1, p. 7)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Adding another system changed some scores more",
+    "label": "EVD E-F12 - VERT5ERINI and MULTIVERS remained sensitive to which predictions human raters judged, with the text reporting a change when four rather than three systems supplied the pool (10% relative change in F1 score for both).",
+    "headline": "Adding another system changed some scores more",
+    "level": null,
+    "result": "Secondary result. The text reports a 10% relative verification F1 change for VerT5erini and MultiVerS when the pool grew from three to four systems (Section 5.2, p. 7)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Models scored lower without their own contributions",
+    "label": "EVD E-F13 - Claim verifiers scored lower when their own picks left the human annotation pool (F1 score VERT5ERINI 36.4 to 30.5; PARAGRAPHJOINT 50.3 to 42.3; MULTIVERS10 51.3 to 43.7; MULTIVERS 52.4 to 51.6; ARSJoint 41.4, never pooled).",
+    "headline": "Models scored lower without their own contributions",
+    "level": null,
+    "result": "Secondary result. Removing each model’s own picks lowered verification F1 from 36.4 to 30.5 for VerT5erini and from 50.3 to 42.3 for ParagraphJoint (Table 6, p. 2). MultiVerS10 fell from 51.3 to 43.7, while MultiVerS changed from 52.4 to 51.6 (Table 6, p. 2). ARSJoint scored 41.4 and had no included-pool score (Table 6, p. 2)."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Scientific claim verifiers perform substantially worse when they search large, open-domain collections",
+    "label": "CLM C-C1a - Scientific claim verifiers perform substantially worse when they search large, open-domain collections.",
+    "prose": "The tested scientific claim verifiers performed substantially worse on the large, open collection than on the original benchmark."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Current scientific claim verifiers appear unready for use at scale",
+    "label": "CLM C-C1b - Current scientific claim verifiers appear unready for use at scale.",
+    "prose": "The authors interpret the lower scores as evidence that the tested systems are not ready for deployment at scale."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Claim verification benchmarks built from a small pool of systems can still reveal meaningful performance gaps",
+    "label": "CLM C-C2 - Claim verification benchmarks built from a small pool of systems can still reveal meaningful performance gaps.",
+    "prose": "A benchmark built from a small pool can still reveal substantial performance gaps. Scores were stable to deeper annotation but remained sensitive to which systems contributed."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - New and existing claim verifiers are more fairly compared when neither contributes evidence to its own test",
+    "label": "CLM C-C4 - New and existing claim verifiers are more fairly compared when neither contributes evidence to its own test.",
+    "prose": "The authors recommend comparing a new verifier with baseline scores calculated after removing each baseline’s own contributions to the annotation pool."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The evidence reference may miss relevant abstracts",
+    "label": "CVT V-V1 - Pooling predictions from fewer systems than typical TREC evaluations may leave the human evidence reference incomplete.",
+    "quote": "\"substantially fewer systems than what is typically pooled in TREC competitions\" (p. 9)",
+    "headline": "The evidence reference may miss relevant abstracts",
+    "prose": "A small pool can leave genuine evidence unlabeled, so a model can get penalized for finding it. The authors pooled predictions from"
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The claims came from an existing test set",
+    "label": "CVT V-V2 - The benchmark reused claims from the original SciFact test set and added no new claims.",
+    "quote": "\"we derive all claims from the original SCIFACT test collection, and do not provide additional claims.\" (p. 9)",
+    "headline": "The claims came from an existing test set",
+    "prose": "The study tested a broader search collection, not a newly sampled set of claims. The authors write,"
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - One search system supplied all candidates",
+    "label": "CVT V-V3 - A single retrieval system supplied all candidate abstracts for the annotation pool.",
+    "quote": "\"we rely on a single retrieval system to identify candidate abstracts.\" (p. 9)",
+    "headline": "One search system supplied all candidates",
+    "prose": "Another search method might have surfaced evidence the annotators never saw. The authors write,"
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - ARSJoint did not help build the reference",
+    "label": "CVT V-V4 - ARSJOINT did not contribute predictions to the human annotation pool, so its scores are not directly comparable to pooled models' scores.",
+    "quote": "\"since ARSJOINT was not used for data collection.\" (p. 6)",
+    "headline": "ARSJoint did not help build the reference",
+    "prose": "Its score is not directly comparable with those of models whose predictions guided annotation. The paper explains:"
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The scores do not test sentence-level justifications",
+    "label": "CVT V-V5 - The benchmark scored abstract-level labels without checking which sentences justified those labels.",
+    "quote": "\"in this work we do not require rationales; we evaluate using the abstract-level label-only F1 metric\" (p. 2)",
+    "headline": "The scores do not test sentence-level justifications",
+    "prose": "A correct abstract label does not show that the model picked the right evidence sentences. The authors write,"
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 5",
+    "file": "waddenSciFactOpenTowardsOpenDomain2022-src-table5-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.5,
+     165.2,
+     532.1,
+     398.4
+    ],
+    "caption": "Table 5: System performance on SCIFACT-OPEN. For comparison, metrics on SCIFACT-ORIG are also reported. Performance is substantially lower on SCIFACT-OPEN relative to SCIFACT-ORIG. Precision, recall, and F1 vary widely by system, based on the negative sampling rate used during training. Subscripts indicate standard deviations over 1,000 bootstrap-resampled versions of the claims in SCIFACT-OPEN (see Appendix C). ∗The results for ARSJOINT are not comparable with the other systems, since ARSJOINT was not used for data col- lection. We did not compute model conﬁdence scores for ARSJOINT; therefore average precision is not reported.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1300,
+     649
+    ]
+   },
+   {
+    "cited": "table 6",
+    "file": "waddenSciFactOpenTowardsOpenDomain2022-src-table6-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     95.8,
+     153.5,
+     532.1,
+     305.4
+    ],
+    "caption": "Table 6: Change in F1 score when each model is in- cluded in the annotation pool, vs. excluded. Omission leads to a performance decrease of roughly 15% for all models except MULTIVERS.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1213,
+     423
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "error": "no image or drawing found next to the caption"
+   },
+   {
+    "cited": "figure 5",
+    "error": "no image or drawing found next to the caption"
+   }
+  ],
+  "grounding_placed": [
+   "table 5",
+   "table 6"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "waddenSciFactOpenTowardsOpenDomain2022-src-table5-p6.png",
+    "found": true
+   },
+   {
+    "embed": "waddenSciFactOpenTowardsOpenDomain2022-src-table6-p8.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 148.3,
+  "src_judge_wait": 165.1,
+  "src_local": 13.1,
+  "src_paper": 326.5
+ }
+}

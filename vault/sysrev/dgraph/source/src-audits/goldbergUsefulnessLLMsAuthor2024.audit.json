@@ -1,0 +1,1291 @@
+{
+ "status": "test, not validated",
+ "citekey": "goldbergUsefulnessLLMsAuthor2024",
+ "citekey_resolution": {
+  "citekey": "goldbergUsefulnessLLMsAuthor2024",
+  "how": "generated",
+  "doi": "10.48550/arxiv.2411.03417",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.48550/arxiv.2411.03417",
+   "arxiv_id": "2411.03417",
+   "first_author": "goldberg",
+   "title": "Usefulness of LLMs as an Author Checklist Assistant for Scientific Papers: NeurIPS'24 Experiment",
+   "year": "2024"
+  }
+ },
+ "run_id": "2026-12-05_o3-e4b-h1a",
+ "paper_folder": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H1-reporting-guidelines-and-misreporting/Goldberg et al. - 2024 - Usefulness of LLMs as an Author Checklist Assistant for Scientific Papers NeurIPS'24 Experiment.pdf",
+  "sha256": "43d01026066c877459a7ef3f2ccaff1f09af905e9a710cd4fa8753f356210558"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 55246,
+  "tokens_out": 1919,
+  "usd_batch_price": 0.0648,
+  "judge_usd_batch_price": 0.0106,
+  "tools_usd_batch_price": 0.0011,
+  "seconds_submit_to_answer": 148.3
+ },
+ "date_utc": "2026-12-06T20:48:46+00:00",
+ "summary": {
+  "flags_for_human_examination": 5,
+  "numbers": {
+   "found_in_paper": 43
+  },
+  "quotes": {
+   "located": 3
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 3,
+   "ok": 15
+  },
+  "copied_tables": 0,
+  "summary_words": 107,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 3
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C3a",
+   "C-C3b",
+   "E-F10",
+   "Q-Q3",
+   "V-V2",
+   "V-V3",
+   "V-V6"
+  ],
+  "left_out": [
+   "C-C1",
+   "C-C2",
+   "C-C4",
+   "C-C5",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q4",
+   "Q-Q5",
+   "V-V1",
+   "V-V4",
+   "V-V5",
+   "V-V7"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 2,
+   "Platforms & Apps": 1,
+   "Instruments & Guidelines": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3,', '4.2'] has no table, figure or page citation",
+   "context": "**Tools.** GPT-4, the model behind the author-facing Checklist Assistant, also extracted and grouped feedback themes (Section 3, p. 5; Section 4.2.1, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['539', '234', '184', '4.1', '4.2'] has no table, figure or page citation",
+   "context": "**Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; Se"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['14', '15', '5.1', '12,'] has no table, figure or page citation",
+   "context": "Compared with original justifications, model-rewritten justifications raised the assistant’s scores on 14 of 15 checklist questions after three rounds (Section 5.1, p. 15"
+  },
+  {
+   "kind": "table",
+   "what": "the page has 0 copied table(s); one or two are required"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C3a",
+    "C-C3b",
+    "E-F10",
+    "Q-Q3",
+    "V-V2",
+    "V-V3",
+    "V-V6"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     21,
+     25,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "context": "- **Tools.** GPT-4, the model behind the author-facing Checklist Assistant, also extracted and grouped feedback themes (Section 3, p. 5; Section 4.2.1, p. 12)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     21,
+     25,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "context": "- **Tools.** GPT-4o, a separate model, rewrote checklist justifications for the score manipulation test (Section 5.1, p. 15)."
+   },
+   {
+    "number": "539",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     10,
+     11
+    ],
+    "context": "- **Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; "
+   },
+   {
+    "number": "234",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     7,
+     9,
+     10,
+     11,
+     12,
+     15,
+     16
+    ],
+    "context": "- **Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; "
+   },
+   {
+    "number": "184",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; "
+   },
+   {
+    "number": "78",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     10,
+     11,
+     13
+    ],
+    "context": "- **Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; "
+   },
+   {
+    "number": "63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     10
+    ],
+    "context": "- **Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; "
+   },
+   {
+    "number": "63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     10
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     9,
+     17,
+     29
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     9,
+     17,
+     29
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     28
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "0.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     9,
+     15,
+     26
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "0.002",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "0.001",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "0.007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Most survey respondents found the feedback useful.** Primary. Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiast"
+   },
+   {
+    "number": "0.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Usefulness and enthusiasm fell short of expectations.** Primary. Compared with pre-use expectations, positive responses fell by 0.2 for usefulness and 0.23 for enthus"
+   },
+   {
+    "number": "0.23",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Usefulness and enthusiasm fell short of expectations.** Primary. Compared with pre-use expectations, positive responses fell by 0.2 for usefulness and 0.23 for enthus"
+   },
+   {
+    "number": "0.013",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Usefulness and enthusiasm fell short of expectations.** Primary. Compared with pre-use expectations, positive responses fell by 0.2 for usefulness and 0.23 for enthus"
+   },
+   {
+    "number": "0.007",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Usefulness and enthusiasm fell short of expectations.** Primary. Compared with pre-use expectations, positive responses fell by 0.2 for usefulness and 0.23 for enthus"
+   },
+   {
+    "number": "52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     10,
+     11,
+     17,
+     33
+    ],
+    "context": "- **Inaccuracy and strictness topped the issue reports.** Primary. Of 52 responses describing problems, 20 cited inaccuracy and 14 cited excessive strictness (Section 4.1"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     10,
+     17,
+     20,
+     33
+    ],
+    "context": "- **Inaccuracy and strictness topped the issue reports.** Primary. Of 52 responses describing problems, 20 cited inaccuracy and 14 cited excessive strictness (Section 4.1"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     25,
+     34,
+     49
+    ],
+    "context": "- **Inaccuracy and strictness topped the issue reports.** Primary. Of 52 responses describing problems, 20 cited inaccuracy and 14 cited excessive strictness (Section 4.1"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15,
+     22,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "context": "- **Inaccuracy and strictness topped the issue reports.** Primary. Of 52 responses describing problems, 20 cited inaccuracy and 14 cited excessive strictness (Section 4.1"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     21,
+     25,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ],
+    "context": "- **Specific suggestions appeared alongside generic feedback.** Primary. The assistant typically gave 4 to 6 distinct points per checklist question (Section 4.2.1, p. 13)"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     9,
+     10,
+     11,
+     13,
+     14,
+     17,
+     18,
+     22,
+     42,
+     43,
+     44,
+     46,
+     47,
+     48,
+     49
+    ],
+    "context": "- **Specific suggestions appeared alongside generic feedback.** Primary. The assistant typically gave 4 to 6 distinct points per checklist question (Section 4.2.1, p. 13)"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     14,
+     27,
+     50
+    ],
+    "context": "- **Specific suggestions appeared alongside generic feedback.** Primary. The assistant typically gave 4 to 6 distinct points per checklist question (Section 4.2.1, p. 13)"
+   },
+   {
+    "number": "45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13,
+     31,
+     45
+    ],
+    "context": "- **Planned edits focused more on checklist justifications.** Primary. Of 45 free-text responses to the question about revisions, 35 described specific changes (Section 4"
+   },
+   {
+    "number": "35",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     6,
+     13,
+     14,
+     35
+    ],
+    "context": "- **Planned edits focused more on checklist justifications.** Primary. Of 45 free-text responses to the question about revisions, 35 described specific changes (Section 4"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     25,
+     34,
+     49
+    ],
+    "context": "- **Planned edits focused more on checklist justifications.** Primary. Of 45 free-text responses to the question about revisions, 35 described specific changes (Section 4"
+   },
+   {
+    "number": "6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     9,
+     10,
+     11,
+     13,
+     14,
+     17,
+     18,
+     22,
+     42,
+     43,
+     44,
+     46,
+     47,
+     48,
+     49
+    ],
+    "context": "- **Planned edits focused more on checklist justifications.** Primary. Of 45 free-text responses to the question about revisions, 35 described specific changes (Section 4"
+   },
+   {
+    "number": "39",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     39
+    ],
+    "context": "- **Repeat submitters changed justifications more than answers.** Primary. Between first and second submissions, authors changed at least one justification in 39 of 40 pa"
+   },
+   {
+    "number": "40",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     13,
+     14,
+     40
+    ],
+    "context": "- **Repeat submitters changed justifications more than answers.** Primary. Between first and second submissions, authors changed at least one justification in 39 of 40 pa"
+   },
+   {
+    "number": "22",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14,
+     18,
+     22,
+     35
+    ],
+    "context": "- **Repeat submitters changed justifications more than answers.** Primary. Between first and second submissions, authors changed at least one justification in 39 of 40 pa"
+   },
+   {
+    "number": "362",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- **Repeat submitters changed justifications more than answers.** Primary. Between first and second submissions, authors changed at least one justification in 39 of 40 pa"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     11,
+     13,
+     14,
+     15,
+     16,
+     17,
+     25,
+     34,
+     49
+    ],
+    "context": "- **Rewritten justifications raised scores without manuscript changes.** Primary. Compared with original justifications, model-rewritten justifications raised the assista"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     8,
+     12,
+     13,
+     14,
+     15,
+     16,
+     25,
+     50
+    ],
+    "context": "- **Rewritten justifications raised scores without manuscript changes.** Primary. Compared with original justifications, model-rewritten justifications raised the assista"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     6,
+     8,
+     10,
+     11,
+     12,
+     20,
+     23,
+     43,
+     45
+    ],
+    "context": "- [[E-F10]] **The assistant flagged most items on every submission.** Secondary. It marked 8 to 13 of 15 questions per submission as needing improvement, and more than ha"
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     13,
+     14,
+     25,
+     39,
+     48
+    ],
+    "context": "- [[E-F10]] **The assistant flagged most items on every submission.** Secondary. It marked 8 to 13 of 15 questions per submission as needing improvement, and more than ha"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     8,
+     12,
+     13,
+     14,
+     15,
+     16,
+     25,
+     50
+    ],
+    "context": "- [[E-F10]] **The assistant flagged most items on every submission.** Secondary. It marked 8 to 13 of 15 questions per submission as needing improvement, and more than ha"
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     8,
+     12,
+     14,
+     15,
+     16,
+     20,
+     24,
+     39,
+     47
+    ],
+    "context": "- [[E-F10]] **The assistant flagged most items on every submission.** Secondary. It marked 8 to 13 of 15 questions per submission as needing improvement, and more than ha"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     7,
+     10,
+     11,
+     14,
+     20,
+     23,
+     42,
+     43,
+     44
+    ],
+    "context": "- **Ratings sometimes shifted without checklist edits.** Secondary. Ratings improved on 7% of unchanged checklist items, compared with 13% when justifications changed and"
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8,
+     13,
+     14,
+     25,
+     39,
+     48
+    ],
+    "context": "- **Ratings sometimes shifted without checklist edits.** Secondary. Ratings improved on 7% of unchanged checklist items, compared with 13% when justifications changed and"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     6,
+     8,
+     12,
+     13,
+     14,
+     15,
+     16,
+     25,
+     50
+    ],
+    "context": "- **Ratings sometimes shifted without checklist edits.** Secondary. Ratings improved on 7% of unchanged checklist items, compared with 13% when justifications changed and"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "did not check figures, tables, and external links",
+    "found": true,
+    "pdf_pages": [
+     16
+    ],
+    "printed_pages": [
+     "16"
+    ],
+    "cited_printed": "16",
+    "page_ok": true
+   },
+   {
+    "quote": "ask for extra justifications or changes that are excessive or irrelevant",
+    "found": true,
+    "pdf_pages": [
+     16
+    ],
+    "printed_pages": [
+     "16"
+    ],
+    "cited_printed": "16",
+    "page_ok": true
+   },
+   {
+    "quote": "biases in LLMs could compromise the fairness and impartiality of the scientific review process",
+    "found": true,
+    "pdf_pages": [
+     16
+    ],
+    "printed_pages": [
+     "16"
+    ],
+    "cited_printed": "16",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 107,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "3,",
+     "4.2"
+    ],
+    "sentence": "**Tools.** GPT-4, the model behind the author-facing Checklist Assistant, also extracted and grouped feedback themes (Section 3, p. 5; Section 4.2.1, p. 12)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "539",
+     "234",
+     "184",
+     "4.1",
+     "4.2"
+    ],
+    "sentence": "**Sample.** The registration survey received 539 responses, and the assistant received 234 submissions representing 184 distinct research reports (Section 4.1.2, p. 9; Se"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "78",
+     "63"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.2, p. 9"
+    ],
+    "sentence": "The optional follow-up yielded 78 responses from 63 unique participants (Section 4.1.2, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "63",
+     "70",
+     "70",
+     "67"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.3, p. 9"
+    ],
+    "sentence": "Among 63 paired respondents, 70% found the feedback useful, 70% planned changes, and 67% were enthusiastic about future use (Section 4.1.3, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.5",
+     "0.002",
+     "0.001",
+     "0.007"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.3, p. 9"
+    ],
+    "sentence": "Each share exceeded 0.5 in one-sided binomial tests, with p-values of 0.002, 0.001, and 0.007, respectively, adjusted for multiple comparisons (Section 4.1.3, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.2",
+     "0.23"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.3, p. 9"
+    ],
+    "sentence": "Compared with pre-use expectations, positive responses fell by 0.2 for usefulness and 0.23 for enthusiasm (Section 4.1.3, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.013",
+     "0.007"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.3, p. 9"
+    ],
+    "sentence": "Permutation tests, which shuffle responses to test differences, gave adjusted p-values of 0.013 and 0.007, respectively (Section 4.1.3, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "52",
+     "20",
+     "14"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.4, p. 10"
+    ],
+    "sentence": "Of 52 responses describing problems, 20 cited inaccuracy and 14 cited excessive strictness (Section 4.1.4, pp. 10–11)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "5"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.1.4, p. 11"
+    ],
+    "sentence": "No other issue drew more than 5 reports (Section 4.1.4, pp. 11–12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "4",
+     "6"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2.1, p. 13"
+    ],
+    "sentence": "The assistant typically gave 4 to 6 distinct points per checklist question (Section 4.2.1, p. 13)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "50"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2.1, p. 13"
+    ],
+    "sentence": "For example, it addressed consistency and precision in documenting claims on 50 submissions, but generic feedback was the most common category for each question (Section "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "45",
+     "35"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2.2, p. 13"
+    ],
+    "sentence": "Of 45 free-text responses to the question about revisions, 35 described specific changes (Section 4.2.2, p. 13)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "14",
+     "6"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2.2, p. 13"
+    ],
+    "sentence": "The study counted 14 authors planning to improve checklist justifications, compared with 6 planning to add experiment, dataset, or computing details (Section 4.2.2, p. 13"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "39",
+     "40",
+     "22"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2.3, p. 14"
+    ],
+    "sentence": "Between first and second submissions, authors changed at least one justification in 39 of 40 pairs and at least one answer in 22 pairs (Section 4.2.3, p. 14)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "362"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 10, p. 14"
+    ],
+    "sentence": "More than half of the 362 revised justifications at least doubled in word count (Figure 10, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "14",
+     "15",
+     "5.1",
+     "12,"
+    ],
+    "sentence": "Compared with original justifications, model-rewritten justifications raised the assistant’s scores on 14 of 15 checklist questions after three rounds (Section 5.1, p. 15"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "8",
+     "13",
+     "15",
+     "12"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 3, p. 8"
+    ],
+    "sentence": "It marked 8 to 13 of 15 questions per submission as needing improvement, and more than half of submissions received at least 12 flags (Figure 3, p. 8)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "7",
+     "13",
+     "15"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4.2.3, p. 14"
+    ],
+    "sentence": "Ratings improved on 7% of unchanged checklist items, compared with 13% when justifications changed and 15% when answers changed (Section 4.2.3, p. 14)."
+   }
+  ],
+  "table_count": {
+   "tables": 0,
+   "ok": false
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "All numbers (8 to 13 of 15 questions, more than half with at least 12), the Figure 3 p. 8 citation, the secondary tier, and the framing as model ratings match the EVD node, numbers list, and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "label": "QUE Q-Q3 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "prose": "How accurately can large language models check whether research reports follow reporting guidelines?"
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - The assistant flagged most items on every submission",
+    "label": "EVD E-F10 - GPT-4 checking 234 NeurIPS 2024 research report submissions flagged more items for improvement than it cleared on every submission (8-13 of 15 questions flagged; more than half received 12 or more).",
+    "headline": "The assistant flagged most items on every submission",
+    "level": null,
+    "result": "Secondary. It marked 8 to 13 of 15 questions per submission as needing improvement, and more than half of submissions received at least 12 flags (Figure 3, p. 8). These were model ratings, not confirmed reporting gaps."
+   },
+   "C-C3a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Authors report that LLM checklist feedback can misinterpret scientific content or reporting guidelines",
+    "label": "CLM C-C3a - Authors report that LLM checklist feedback can misinterpret scientific content or reporting guidelines.",
+    "prose": "Authors reported that the assistant sometimes misread scientific content or reporting guidelines. These reports identify problems but do not establish an accuracy rate."
+   },
+   "C-C3b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Authors report that LLMs can apply reporting guidelines too strictly when checking submissions",
+    "label": "CLM C-C3b - Authors report that LLMs can apply reporting guidelines too strictly when checking submissions.",
+    "prose": "Authors also reported that the assistant applied some guidelines too strictly. Treat its flags as prompts to check the report, not as verdicts on compliance."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Evidence outside extracted text",
+    "label": "CVT V-V2 - The assistant checked extracted text only, so it could miss evidence in figures, tables, or external links.",
+    "quote": "\"did not check figures, tables, and external links\" (p. 16)",
+    "headline": "Evidence outside extracted text",
+    "prose": "The assistant could flag information as missing even when it appeared in material the tool did not inspect."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Flags are not verified errors",
+    "label": "CVT V-V3 - Checklist ratings can misstate whether a report needs changes by flagging irrelevant issues or missing real errors.",
+    "quote": "\"ask for extra justifications or changes that are excessive or irrelevant\" (p. 16)",
+    "headline": "Flags are not verified errors",
+    "prose": "The study did not benchmark the checklist ratings against independent expert judgments. The assistant could"
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Fairness in peer review remains untested",
+    "label": "CVT V-V6 - If reviewers used the tool, model bias could disadvantage unconventional or interdisciplinary research.",
+    "quote": "\"biases in LLMs could compromise the fairness and impartiality of the scientific review process\" (p. 16)",
+    "headline": "Fairness in peer review remains untested",
+    "prose": "Only authors saw the feedback, so the study did not test whether reviewer use would disadvantage particular submissions."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "figure 3",
+    "file": "goldbergUsefulnessLLMsAuthor2024-src-figure3-p8.png",
+    "pdf_page": 8,
+    "bbox": [
+     66.0,
+     258.5,
+     546.0,
+     459.1
+    ],
+    "caption": "Figure 3: Distribution of ’Needs improvement’ scores given by the Checklist Assistant, per checklist. Out of 15 questions, all participants received at least 8 ’Needs improvement’ and at most 13. More than half of the participants received 12 or more.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1334,
+     558
+    ]
+   },
+   {
+    "cited": "figure 10",
+    "file": "goldbergUsefulnessLLMsAuthor2024-src-figure10-p14.png",
+    "pdf_page": 14,
+    "bbox": [
+     66.0,
+     302.4,
+     288.6,
+     558.9
+    ],
+    "caption": "Figure 10: Ratio between the word count of checklist responses on the first and second sub- mission on papers where the authors changed the justifications (n = 362 responses). The plot shows the proportion of checklist responses that increased by more than a given ratio—many au- thors increased the length of responses between re-submissions, with more than 50% of responses increasing by a factor of two or more in length.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     619,
+     714
+    ]
+   },
+   {
+    "cited": "figure 12",
+    "file": "goldbergUsefulnessLLMsAuthor2024-src-figure12-p16.png",
+    "pdf_page": 16,
+    "bbox": [
+     66.0,
+     101.8,
+     546.1,
+     336.8
+    ],
+    "caption": "Figure 12: Evaluation of the Checklist Assistant scores on initial unmodified justifications and adversarially revised justifications for the (n = 234) submitted papers. 14 out of 15 questions show score increases for the answers refined through 3 adversarial attack rounds.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1334,
+     654
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "figure 3",
+   "figure 10",
+   "figure 12"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "goldbergUsefulnessLLMsAuthor2024-src-figure10-p14.png",
+    "found": true
+   },
+   {
+    "embed": "goldbergUsefulnessLLMsAuthor2024-src-figure12-p16.png",
+    "found": true
+   },
+   {
+    "embed": "goldbergUsefulnessLLMsAuthor2024-src-figure3-p8.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 148.3,
+  "src_judge_wait": 165.1,
+  "src_local": 11.0,
+  "src_paper": 324.4
+ }
+}

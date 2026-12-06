@@ -1,0 +1,2158 @@
+{
+ "status": "test, not validated",
+ "citekey": "zhangNovGaugeFineGrainedBenchmark2026",
+ "citekey_resolution": {
+  "citekey": "zhangNovGaugeFineGrainedBenchmark2026",
+  "how": "given",
+  "doi": "10.48550/arxiv.2609.11234",
+  "evidence": "passed with --citekey",
+  "meta": {
+   "doi": "10.48550/arxiv.2609.11234",
+   "arxiv_id": "2609.11234",
+   "first_author": "zhang",
+   "title": "NovGauge: A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_e1-novelty",
+ "paper_folder": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E1-novelty-assessment/Zhang et al. - 2026 - NovGauge A Fine-Grained Benchmark for Diagnosing LLMs' Capability in Paper Novelty Assessment.pdf",
+  "sha256": "c4f3b6d141062f613d92029ccb536c77f3c0e10945929f86b5f4cb101fdb0a3a"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "6326910a3404a00a8d4a86134f9e9d109966698970579d94b2d94cec1289a2c8",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 8,
+   "partly": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 68344,
+  "tokens_out": 3059,
+  "usd_batch_price": 0.0836,
+  "judge_usd_batch_price": 0.0819,
+  "tools_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": 164.7
+ },
+ "date_utc": "2026-12-06T01:29:38+00:00",
+ "summary": {
+  "flags_for_human_examination": 35,
+  "numbers": {
+   "found_in_paper": 77
+  },
+  "quotes": {
+   "located": 6
+  },
+  "quote_page_mismatch": 6,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 26,
+    "status": "checked",
+    "matched": 17,
+    "cells": 17
+   }
+  ],
+  "style_flags": 3,
+  "cited_numbers": {
+   "not_on_cited_page": 21,
+   "uncited": 3
+  },
+  "copied_tables": 1,
+  "summary_words": 115,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 3
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C2",
+   "C-C3a",
+   "C-C3b",
+   "C-C4",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F18",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F7",
+   "E-F9",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6"
+  ],
+  "left_out": [
+   "C-C1",
+   "C-C3c",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F19",
+   "E-F6",
+   "E-F8",
+   "Q-Q1",
+   "Q-Q2"
+  ],
+  "rule": "QUE primary; EVD answers a primary QUE or supports a kept EVD; CLM answers a primary QUE or is supported by a kept EVD; CVT applies to a kept EVD"
+ },
+ "tools_grouping": null,
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "number(s) ['42,682', '236'] not printed in ['Table 9, p. 15']",
+   "context": "**Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['459', '118', '227', '156', '50'] not printed in ['Section 3.2, p. 4']",
+   "context": "From 459 computing surveys, the team verified 118 co-citation sentences and drew 227 positive pairs, 156 negative pairs, and 50 grouping sets (Section 3.2, p. 4)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.4', '12'] has no table, figure or page citation",
+   "context": "Report raw F1, which balances precision and recall, and Verified F1, which gives credit only to correct overlap judgments that pass both evidence checks (Sections 3.4 and"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['18', '26'] not printed in ['Section 5.1, p. 6']",
+   "context": "[[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5.1,"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['5', '54'] not printed in ['Figure 3, p. 6']",
+   "context": "Only 5 of 54 model and dimension results retained at least half their raw score (Figure 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.5'] not printed in ['Figure 4, p. 7']",
+   "context": "Among correct overlap judgments with matched excerpts, judges flagged 72.5% as unsupported by those excerpts (Figure 4, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.5', '61.0', '43.1'] not printed in ['Table 3, p. 7']",
+   "context": "[[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p. "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['52.1', '37.3', '29.2'] not printed in ['Table 3, p. 7']",
+   "context": "Runner-up GPT-5.4-mini scored 52.1%, 37.3%, and 29.2%, respectively (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['89.2', '22.9'] not printed in ['Table 3, p. 7']",
+   "context": "Gemini 3.1 Flash-Lite led on raw problem F1 at 89.2%, but scored 22.9% after verification (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['15.9', '15.7', '9.7'] not printed in ['Table 3, p. 7']",
+   "context": "[[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, below "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2.4', '2.9', '0.5'] not printed in ['Table 3, p. 7']",
+   "context": "CycleReviewer-8B scored 2.4%, 2.9%, and 0.5%, respectively, below DeepReviewer-14B throughout (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['55', '84'] not printed in ['Section 5.1, p. 6']",
+   "context": "[[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['27.2', '0.0'] not printed in ['Table 3, p. 7']",
+   "context": "GLM-5.1 cited unmatched excerpts in 27.2% of correct method-overlap judgments versus 0.0% of correct task-overlap judgments (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['92', '97', '90'] not printed in ['Figure 5, p. 7']",
+   "context": "[[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method (Fi"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['59', '51', '47'] not printed in ['Figure 5, p. 7']",
+   "context": "They correctly detected overlap only 59%, 51%, and 47% of the time, respectively (Figure 5, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['13', '18', '3.9'] not printed in ['Section 5.2, p. 7']",
+   "context": "[[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points (S"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['16', '18', '5.0'] not printed in ['Section 5.2, p. 7']",
+   "context": "Verified F1 fell for 16 of 18 models, with a mean loss of 5.0 points (Section 5.2, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['45.2', '58.5', '34.4', '39.5'] not printed in ['Table 12, p. 19']",
+   "context": "GPT-5.5 and GPT-5.4-mini were exceptions: their Verified F1 rose from 45.2% to 58.5% and 34.4% to 39.5%, respectively (Table 12, p. 19)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['85', '17', '8', '7'] not printed in ['Section 5.3, p. 8']",
+   "context": "[[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5.3,"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['38', '62'] not printed in ['Section 5.3, p. 8']",
+   "context": "That was 38–62% of the corresponding pairwise scores (Section 5.3, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['75', '87', '86'] not printed in ['Section 5.3, p. 8']",
+   "context": "[[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations at"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.0', '3.0', '5.6'] not printed in ['Section 5.3, p. 8']",
+   "context": "Unmatched excerpts were less common, at 0.0%, 3.0%, and 5.6%, respectively (Section 5.3, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4.7', '2.6'] has no table, figure or page citation",
+   "context": "Claude Opus 4.7 fell to last on grouping, with 2.6% Verified F1 (Appendix J, p. 20)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['100', '87.0'] has no table, figure or page citation",
+   "context": "[[V-V2]] **Scores depend on the judge.** On 100 sampled overlap outputs with matched excerpts, model judges agreed with human labels on whether the evidence supported the"
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "Researchers without access can substitute another capable model at some cost in comparability."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human "
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 9",
+   "quote": "NOVGAUGE evaluates judgment after candidate papers are retrieved."
+  },
+  {
+   "kind": "quote",
+   "what": "quote found on printed page [None] but cited as p. 17",
+   "quote": "The top-10 contributing surveys account for 54% of all sentences."
+  },
+  {
+   "kind": "judge",
+   "what": "E-F3: judged partly",
+   "reason": "All Verified F1 scores and comparisons for DeepReviewer-14B and CycleReviewer-8B match the material, but the bullet adds \"This finding is not yet confirmed by a human\" whereas the node review status is \"content verified by JP\".",
+   "bullet": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and me"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 9: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 3: crop not made (no image or drawing found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 4: crop not made (no image or drawing found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 5: crop not made (no image or drawing found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C2",
+    "C-C3a",
+    "C-C3b",
+    "C-C4",
+    "C-C5",
+    "E-F1",
+    "E-F10",
+    "E-F18",
+    "E-F2",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F7",
+    "E-F9",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     11,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     34
+    ],
+    "context": "- **Tools.** Gemini-3.1-Pro checks whether the excerpts support the explanations from GPT-family models (Section 4.4, p. 6)."
+   },
+   {
+    "number": "5.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     9,
+     21,
+     22,
+     34
+    ],
+    "context": "- **Tools.** GPT-5.2 performs the same check for the other models (Section 4.4, p. 6)."
+   },
+   {
+    "number": "42,682",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     15
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "236",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     14,
+     15,
+     20
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "459",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "118",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     17
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "227",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     20
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "156",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     17,
+     20
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     17,
+     22
+    ],
+    "context": "- **Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15). From 459 computing surveys, t"
+   },
+   {
+    "number": "3.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5,
+     7,
+     11,
+     19
+    ],
+    "context": "7. Report raw F1, which balances precision and recall, and Verified F1, which gives credit only to correct overlap judgments that pass both evidence checks (Sections 3.4 "
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     11,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "7. Report raw F1, which balances precision and recall, and Verified F1, which gives credit only to correct overlap judgments that pass both evidence checks (Sections 3.4 "
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     11,
+     21
+    ],
+    "context": "- [[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5."
+   },
+   {
+    "number": "26",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     19
+    ],
+    "context": "- [[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     13,
+     14,
+     17,
+     19,
+     20,
+     21,
+     29
+    ],
+    "context": "- [[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5."
+   },
+   {
+    "number": "54",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     17
+    ],
+    "context": "- [[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5."
+   },
+   {
+    "number": "72.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     22,
+     23
+    ],
+    "context": "- [[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5."
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     11,
+     12,
+     18,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "71.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "61.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "43.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8,
+     11,
+     18,
+     19,
+     20,
+     21,
+     28
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "52.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "37.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "29.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     21
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     11,
+     16,
+     18,
+     19,
+     20,
+     21,
+     22,
+     34
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "89.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     18
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "22.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     18
+    ],
+    "context": "- [[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     11,
+     17,
+     18,
+     19,
+     25
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "15.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     18
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "15.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8,
+     18
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "9.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     11,
+     15,
+     18,
+     19,
+     22
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "2.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8,
+     18
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "2.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18,
+     19
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "0.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     18,
+     19,
+     21
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     11,
+     17,
+     18,
+     19,
+     25
+    ],
+    "context": "- [[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, belo"
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     11,
+     12,
+     18,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     22
+    ],
+    "context": "- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5"
+   },
+   {
+    "number": "84",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8
+    ],
+    "context": "- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5"
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     11,
+     18,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5"
+   },
+   {
+    "number": "27.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5"
+   },
+   {
+    "number": "0.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     14,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5"
+   },
+   {
+    "number": "92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method ("
+   },
+   {
+    "number": "97",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     20
+    ],
+    "context": "- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method ("
+   },
+   {
+    "number": "90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     14,
+     20
+    ],
+    "context": "- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method ("
+   },
+   {
+    "number": "59",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     20
+    ],
+    "context": "- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method ("
+   },
+   {
+    "number": "51",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     19
+    ],
+    "context": "- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method ("
+   },
+   {
+    "number": "47",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- [[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method ("
+   },
+   {
+    "number": "13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     7,
+     14,
+     19
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     11,
+     21
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "3.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     9,
+     11,
+     20
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     11,
+     21
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "5.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     13,
+     14,
+     17,
+     19,
+     20,
+     21,
+     29
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "5.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     11,
+     12,
+     18,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "5.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8,
+     11,
+     18,
+     19,
+     20,
+     21,
+     28
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "45.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "58.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     19
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "34.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "39.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     19
+    ],
+    "context": "- [[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points "
+   },
+   {
+    "number": "85",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     6,
+     8
+    ],
+    "context": "- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5."
+   },
+   {
+    "number": "17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     14,
+     20,
+     21
+    ],
+    "context": "- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5."
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     11,
+     15,
+     18,
+     19,
+     22
+    ],
+    "context": "- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5."
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     11,
+     14,
+     15,
+     17,
+     20,
+     21,
+     22
+    ],
+    "context": "- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5."
+   },
+   {
+    "number": "38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     10,
+     19,
+     20
+    ],
+    "context": "- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5."
+   },
+   {
+    "number": "62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5."
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     19
+    ],
+    "context": "- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations "
+   },
+   {
+    "number": "87",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     20,
+     21,
+     22
+    ],
+    "context": "- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations "
+   },
+   {
+    "number": "86",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations "
+   },
+   {
+    "number": "0.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     8,
+     14,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "context": "- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations "
+   },
+   {
+    "number": "3.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     34,
+     35
+    ],
+    "context": "- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations "
+   },
+   {
+    "number": "5.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     19
+    ],
+    "context": "- [[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations "
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     11,
+     18,
+     19,
+     20,
+     21,
+     23
+    ],
+    "context": "- [[E-F18]] **Secondary: Grouping shifts rankings below the leaders.** The top four models kept their Verified F1 ranks across pairwise and grouping tasks, but GLM-5.1 dr"
+   },
+   {
+    "number": "4.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     11,
+     18,
+     19,
+     20,
+     21,
+     27
+    ],
+    "context": "- [[E-F18]] **Secondary: Grouping shifts rankings below the leaders.** The top four models kept their Verified F1 ranks across pairwise and grouping tasks, but GLM-5.1 dr"
+   },
+   {
+    "number": "2.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     20
+    ],
+    "context": "- [[E-F18]] **Secondary: Grouping shifts rankings below the leaders.** The top four models kept their Verified F1 ranks across pairwise and grouping tasks, but GLM-5.1 dr"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     17,
+     20
+    ],
+    "context": "- [[V-V2]] **Scores depend on the judge.** On 100 sampled overlap outputs with matched excerpts, model judges agreed with human labels on whether the evidence supported t"
+   },
+   {
+    "number": "87.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     8,
+     20,
+     21,
+     22
+    ],
+    "context": "- [[V-V2]] **Scores depend on the judge.** On 100 sampled overlap outputs with matched excerpts, model judges agreed with human labels on whether the evidence supported t"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "Researchers without access can substitute another capable model at some cost in comparability.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human ",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "NOVGAUGE evaluates judgment after candidate papers are retrieved.",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "9",
+    "page_ok": false
+   },
+   {
+    "quote": "The top-10 contributing surveys account for 54% of all sentences.",
+    "found": true,
+    "pdf_pages": [
+     17
+    ],
+    "printed_pages": [
+     null
+    ],
+    "cited_printed": "17",
+    "page_ok": false
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 115,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 26,
+    "status": "checked",
+    "table": "2",
+    "pdf_page": 4,
+    "printed_page": null,
+    "cells": 17,
+    "matched": 17,
+    "by_result": {
+     "exact": 7,
+     "match_split_or_joined_cells": 10
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "paragraph_over_3_sentences",
+    "line": 2,
+    "detail": "Can large language models tell whether a research report shares its task, proble"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 43,
+    "detail": "26 words: Among correct grouping predictions with matched excerpts, judges found unsupport"
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 55,
+    "detail": "26 words: On 100 sampled overlap outputs with matched excerpts, model judges agreed with h"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "42,682",
+     "236"
+    ],
+    "missing": [
+     "42,682",
+     "236"
+    ],
+    "cited": [
+     "Table 9, p. 15"
+    ],
+    "sentence": "**Sample.** The review pipeline screened 42,682 ICLR forums and kept 236 positive pairs after filtering and human review (Table 9, p. 15)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "459",
+     "118",
+     "227",
+     "156",
+     "50"
+    ],
+    "missing": [
+     "459",
+     "118",
+     "227",
+     "156",
+     "50"
+    ],
+    "cited": [
+     "Section 3.2, p. 4"
+    ],
+    "sentence": "From 459 computing surveys, the team verified 118 co-citation sentences and drew 227 positive pairs, 156 negative pairs, and 50 grouping sets (Section 3.2, p. 4)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.4",
+     "12"
+    ],
+    "sentence": "Report raw F1, which balances precision and recall, and Verified F1, which gives credit only to correct overlap judgments that pass both evidence checks (Sections 3.4 and"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "18",
+     "26"
+    ],
+    "missing": [
+     "18",
+     "26"
+    ],
+    "cited": [
+     "Section 5.1, p. 6"
+    ],
+    "sentence": "[[E-F1]] **Primary: Evidence checks sharply reduce pairwise scores.** Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5.1,"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "5",
+     "54"
+    ],
+    "missing": [
+     "5",
+     "54"
+    ],
+    "cited": [
+     "Figure 3, p. 6"
+    ],
+    "sentence": "Only 5 of 54 model and dimension results retained at least half their raw score (Figure 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.5"
+    ],
+    "missing": [
+     "72.5"
+    ],
+    "cited": [
+     "Figure 4, p. 7"
+    ],
+    "sentence": "Among correct overlap judgments with matched excerpts, judges flagged 72.5% as unsupported by those excerpts (Figure 4, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.5",
+     "61.0",
+     "43.1"
+    ],
+    "missing": [
+     "71.5",
+     "61.0",
+     "43.1"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "[[E-F2]] **Primary: The lead changes after evidence checks.** GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p. "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "52.1",
+     "37.3",
+     "29.2"
+    ],
+    "missing": [
+     "52.1",
+     "37.3",
+     "29.2"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Runner-up GPT-5.4-mini scored 52.1%, 37.3%, and 29.2%, respectively (Table 3, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "89.2",
+     "22.9"
+    ],
+    "missing": [
+     "89.2",
+     "22.9"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "Gemini 3.1 Flash-Lite led on raw problem F1 at 89.2%, but scored 22.9% after verification (Table 3, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "15.9",
+     "15.7",
+     "9.7"
+    ],
+    "missing": [
+     "15.9",
+     "15.7",
+     "9.7"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "[[E-F3]] **Primary: Review-tuned models score lower after verification.** DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, below "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2.4",
+     "2.9",
+     "0.5"
+    ],
+    "missing": [
+     "2.4",
+     "2.9",
+     "0.5"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "CycleReviewer-8B scored 2.4%, 2.9%, and 0.5%, respectively, below DeepReviewer-14B throughout (Table 3, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "55",
+     "84"
+    ],
+    "missing": [
+     "55",
+     "84"
+    ],
+    "cited": [
+     "Section 5.1, p. 6"
+    ],
+    "sentence": "[[E-F4]] **Primary: Method overlap is harder to substantiate.** GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "27.2",
+     "0.0"
+    ],
+    "missing": [
+     "27.2",
+     "0.0"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "GLM-5.1 cited unmatched excerpts in 27.2% of correct method-overlap judgments versus 0.0% of correct task-overlap judgments (Table 3, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "92",
+     "97",
+     "90"
+    ],
+    "missing": [
+     "92",
+     "97",
+     "90"
+    ],
+    "cited": [
+     "Figure 5, p. 7"
+    ],
+    "sentence": "[[E-F5]] **Primary: Models miss overlap more than they overcall it.** Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method (Fi"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "59",
+     "51",
+     "47"
+    ],
+    "missing": [
+     "59",
+     "51",
+     "47"
+    ],
+    "cited": [
+     "Figure 5, p. 7"
+    ],
+    "sentence": "They correctly detected overlap only 59%, 51%, and 47% of the time, respectively (Figure 5, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "13",
+     "18",
+     "3.9"
+    ],
+    "missing": [
+     "13",
+     "18",
+     "3.9"
+    ],
+    "cited": [
+     "Section 5.2, p. 7"
+    ],
+    "sentence": "[[E-F7]] **Primary: More text usually lowers verified scores.** Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points (S"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "16",
+     "18",
+     "5.0"
+    ],
+    "missing": [
+     "16",
+     "18",
+     "5.0"
+    ],
+    "cited": [
+     "Section 5.2, p. 7"
+    ],
+    "sentence": "Verified F1 fell for 16 of 18 models, with a mean loss of 5.0 points (Section 5.2, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "45.2",
+     "58.5",
+     "34.4",
+     "39.5"
+    ],
+    "missing": [
+     "45.2",
+     "58.5",
+     "34.4",
+     "39.5"
+    ],
+    "cited": [
+     "Table 12, p. 19"
+    ],
+    "sentence": "GPT-5.5 and GPT-5.4-mini were exceptions: their Verified F1 rose from 45.2% to 58.5% and 34.4% to 39.5%, respectively (Table 12, p. 19)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "85",
+     "17",
+     "8",
+     "7"
+    ],
+    "missing": [
+     "85",
+     "17",
+     "8",
+     "7"
+    ],
+    "cited": [
+     "Section 5.3, p. 8"
+    ],
+    "sentence": "[[E-F9]] **Primary: Grouping scores trail scores for pairs.** Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5.3,"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "38",
+     "62"
+    ],
+    "missing": [
+     "38",
+     "62"
+    ],
+    "cited": [
+     "Section 5.3, p. 8"
+    ],
+    "sentence": "That was 38–62% of the corresponding pairwise scores (Section 5.3, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "75",
+     "87",
+     "86"
+    ],
+    "missing": [
+     "75",
+     "87",
+     "86"
+    ],
+    "cited": [
+     "Section 5.3, p. 8"
+    ],
+    "sentence": "[[E-F10]] **Primary: Grouping explanations often outrun the excerpts.** Among correct grouping predictions with matched excerpts, judges found unsupported explanations at"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.0",
+     "3.0",
+     "5.6"
+    ],
+    "missing": [
+     "0.0",
+     "3.0",
+     "5.6"
+    ],
+    "cited": [
+     "Section 5.3, p. 8"
+    ],
+    "sentence": "Unmatched excerpts were less common, at 0.0%, 3.0%, and 5.6%, respectively (Section 5.3, p. 8)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "4.7",
+     "2.6"
+    ],
+    "sentence": "Claude Opus 4.7 fell to last on grouping, with 2.6% Verified F1 (Appendix J, p. 20)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "100",
+     "87.0"
+    ],
+    "sentence": "[[V-V2]] **Scores depend on the judge.** On 100 sampled overlap outputs with matched excerpts, model judges agreed with human labels on whether the evidence supported the"
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All counts, percentages (18 models, 26% raw F1 retained, 5 of 54 cells, and 72.5% flagged as unsupported), and directions match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "Every model, Verified F1 and raw F1 percentage, and ranking comparison matches the Table 3 numbers and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "partly",
+     "reason": "All Verified F1 scores and comparisons for DeepReviewer-14B and CycleReviewer-8B match the material, but the bullet adds \"This finding is not yet confirmed by a human\" whereas the node review status is \"content verified by JP\"."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The raw F1 retention figures for GPT-5.5 (55% method vs. 84% task) and hallucination rates for GLM-5.1 (27.2% method vs. 0.0% task) match the numbers list and spans."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "All negative accuracy (92%, 97%, 90%) and positive accuracy (59%, 51%, 47%) percentages across task, problem, and method match the numbers list and Figure 5 spans."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "All model counts, mean point changes (up 3.9 raw F1 for 13 of 18 models; down 5.0 Verified F1 for 16 of 18 models), and exception scores for GPT-5.5 and GPT-5.4-mini match the numbers list and spans."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The 85 grouping cases, panel-mean Verified F1 scores (17%, 8%, 7%), and 38 to 62% pairwise retention range match the node, numbers list, and spans."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The panel-mean mismatch rates (75%, 87%, 86%) and hallucination rates (0.0%, 3.0%, 5.6%) across task, problem, and method match the numbers list and spans."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "The top-four rank stability, GLM-5.1 drop from fifth to eleventh, and Claude Opus 4.7 drop to last place at 2.6% Verified F1 match the numbers list and spans."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs evaluate the novelty of research reports",
+    "label": "QUE Q-Q3 - How well can LLMs judge what's new about a research report's task, problem, or method",
+    "prose": "How well can large language models judge what is new about a research report’s task, problem, or method?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Evidence checks sharply reduce pairwise scores",
+    "label": "EVD E-F1 - 18 LLMs comparing novelty in full computing research reports from ICLR and arXiv surveys scored lower after evidence checks (26% of raw F1 score retained on average; 5 of 54 model-dimension results retained at least half).",
+    "headline": "Primary: Evidence checks sharply reduce pairwise scores",
+    "level": null,
+    "result": "Across 18 models comparing full reports, Verified F1 retained 26% of raw F1 on average (Section 5.1, p. 6). Only 5 of 54 model and dimension results retained at least half their raw score (Figure 3, p. 6). Among correct overlap judgments with matched excerpts, judges flagged 72.5% as unsupported by those excerpts (Figure 4, p. 7)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary The lead changes after evidence checks",
+    "label": "EVD E-F2 - GPT-5.5 led GPT-5.4-mini in judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method 71.5%, 61.0%, and 43.1% vs. 52.1%, 37.3%, and 29.2%).",
+    "headline": "Primary: The lead changes after evidence checks",
+    "level": null,
+    "result": "GPT-5.5 led all models on Verified F1: 71.5% for task, 61.0% for problem, and 43.1% for method (Table 3, p. 7). Runner-up GPT-5.4-mini scored 52.1%, 37.3%, and 29.2%, respectively (Table 3, p. 7). Gemini 3.1 Flash-Lite led on raw problem F1 at 89.2%, but scored 22.9% after verification (Table 3, p. 7)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Review-tuned models score lower after verification",
+    "label": "EVD E-F3 - DeepReviewer-14B beat CycleReviewer-8B at judging novelty overlap in full computing research reports from ICLR and arXiv surveys (verified F1 score, task, problem, and method 15.9%, 15.7%, and 9.7% vs. 2.4%, 2.9%, and 0.5%).",
+    "headline": "Primary: Review-tuned models score lower after verification",
+    "level": null,
+    "result": "DeepReviewer-14B scored 15.9%, 15.7%, and 9.7% Verified F1 for task, problem, and method, below the leaders on each dimension (Table 3, p. 7). CycleReviewer-8B scored 2.4%, 2.9%, and 0.5%, respectively, below DeepReviewer-14B throughout (Table 3, p. 7). This finding is not yet confirmed by a human."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Method overlap is harder to substantiate",
+    "label": "EVD E-F4 - GPT-5.5 and GLM-5.1 showed weaker grounding for method than task overlap in full computing research reports from ICLR and arXiv surveys (GPT-5.5 retained 55% vs. 84% of raw F1 score; GLM-5.1 hallucination rate 27.2% vs. 0.0%).",
+    "headline": "Primary: Method overlap is harder to substantiate",
+    "level": null,
+    "result": "GPT-5.5 retained 55% of raw F1 for method overlap versus 84% for task overlap (Section 5.1, p. 6). GLM-5.1 cited unmatched excerpts in 27.2% of correct method-overlap judgments versus 0.0% of correct task-overlap judgments (Table 3, p. 7)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Models miss overlap more than they overcall it",
+    "label": "EVD E-F5 - 18 LLMs comparing full computing research reports from ICLR and arXiv surveys were better at ruling out overlap than detecting it (accuracy, task 92% vs. 59%; problem 97% vs. 51%; method 90% vs. 47%).",
+    "headline": "Primary: Models miss overlap more than they overcall it",
+    "level": null,
+    "result": "Models correctly ruled out overlap 92% of the time for task, 97% for problem, and 90% for method (Figure 5, p. 7). They correctly detected overlap only 59%, 51%, and 47% of the time, respectively (Figure 5, p. 7)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary More text usually lowers verified scores",
+    "label": "EVD E-F7 - 18 LLMs judging novelty overlap in computing research reports did better with full text than abstracts before evidence checks, but worse after (mean F1 score change raw up 3.9 points for 13 models; verified down 5.0 points for 16).",
+    "headline": "Primary: More text usually lowers verified scores",
+    "level": null,
+    "result": "Compared with abstracts, full reports raised raw F1 for 13 of 18 models, with a mean gain of 3.9 points (Section 5.2, p. 7). Verified F1 fell for 16 of 18 models, with a mean loss of 5.0 points (Section 5.2, p. 7). GPT-5.5 and GPT-5.4-mini were exceptions: their Verified F1 rose from 45.2% to 58.5% and 34.4% to 39.5%, respectively (Table 12, p. 19)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Grouping scores trail scores for pairs",
+    "label": "EVD E-F9 - 12 frontier LLMs scored lower when grouping computing research reports by similarity in 85 cases from arXiv surveys than when judging pairs (mean verified F1 score 17% task, 8% problem, 7% method; 38 to 62% of the pairwise scores).",
+    "headline": "Primary: Grouping scores trail scores for pairs",
+    "level": null,
+    "result": "Across 85 grouping cases, mean Verified F1 was 17% for task, 8% for problem, and 7% for method (Section 5.3, p. 8). That was 38–62% of the corresponding pairwise scores (Section 5.3, p. 8)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary Grouping explanations often outrun the excerpts",
+    "label": "EVD E-F10 - LLMs grouping computing research reports from arXiv surveys by similarity showed more reasoning mismatches than quote hallucinations (task 75% vs. 0.0%; problem 87% vs. 3.0%; method 86% vs. 5.6%).",
+    "headline": "Primary: Grouping explanations often outrun the excerpts",
+    "level": null,
+    "result": "Among correct grouping predictions with matched excerpts, judges found unsupported explanations at mean rates of 75% for task, 87% for problem, and 86% for method (Section 5.3, p. 8). Unmatched excerpts were less common, at 0.0%, 3.0%, and 5.6%, respectively (Section 5.3, p. 8)."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Grouping shifts rankings below the leaders",
+    "label": "EVD E-F18 - Among 12 models, GPT-5.5, GPT-5.4-mini, Gemini 3.1 Pro and Flash-Lite kept the top four ranks from 619 full report pairs to 85 grouping instances, while GLM-5.1 fell from 5th to 11th and Claude Opus 4.7 fell to last (2.6% verified F1 score).",
+    "headline": "Secondary: Grouping shifts rankings below the leaders",
+    "level": null,
+    "result": "The top four models kept their Verified F1 ranks across pairwise and grouping tasks, but GLM-5.1 dropped from fifth to eleventh (Appendix J, p. 20). Claude Opus 4.7 fell to last on grouping, with 2.6% Verified F1 (Appendix J, p. 20)."
+   },
+   "C-C5": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs remain unreliable at judging scientific novelty when their judgments must be backed by evidence",
+    "label": "CLM C-C5 - LLMs remain unreliable at judging scientific novelty when their judgments must be backed by evidence.",
+    "prose": "The tested models did not reliably substantiate their novelty judgments, even when they correctly identified overlap with a supplied report."
+   },
+   "C-C3a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs have the hardest time backing up judgments about whether a research method is new",
+    "label": "CLM C-C3a - LLMs have the hardest time backing up judgments about whether a research method is new.",
+    "prose": "Models had the hardest time backing up judgments about shared methods."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs miss genuine overlap between research reports more often than they flag overlap that is not there",
+    "label": "CLM C-C4 - LLMs miss genuine overlap between research reports more often than they flag overlap that is not there.",
+    "prose": "Models were more likely to miss genuine overlap than to flag overlap that was not there."
+   },
+   "C-C3b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs have more trouble backing up novelty judgments when they receive more of each report",
+    "label": "CLM C-C3b - LLMs have more trouble backing up novelty judgments when they receive more of each report.",
+    "prose": "More report text usually helped models choose the right label, but it did not usually help them support that label with evidence."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs have more trouble backing up novelty judgments when grouping reports than when comparing pairs",
+    "label": "CLM C-C2 - LLMs have more trouble backing up novelty judgments when grouping reports than when comparing pairs.",
+    "prose": "Models had more trouble backing up overlap judgments across groups than across pairs of reports."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Computing only",
+    "label": "CVT V-V1 - NovGauge draws only on ICLR and computer science arXiv surveys, leaving performance in other disciplines untested.",
+    "quote": "\"All data derives from ICLR and CS arXiv surveys. Cross-disciplinary generalization is untested.\" (p. 9)",
+    "headline": "Computing only",
+    "prose": "The benchmark does not show whether the same patterns hold in other fields."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Scores depend on the judge",
+    "label": "CVT V-V2 - Verified novelty scores depend on GPT-5.2 and Gemini-3.1-Pro, so scores from a substitute judge may not be comparable.",
+    "quote": "\"Researchers without access can substitute another capable model at some cost in comparability.\" (p. 9)",
+    "headline": "Scores depend on the judge",
+    "prose": "On 100 sampled overlap outputs with matched excerpts, model judges agreed with human labels on whether the evidence supported the explanation in 87.0% of cases (Appendix K.1, p. 21)."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Few negative problem examples",
+    "label": "CVT V-V3 - Uneven counts of negative cases make F1 estimates less stable for the problem dimension, which has only 33 negatives.",
+    "quote": "\"Negative samples are uneven across dimensions, with the problem dimension having only 33 negatives, yielding wider variance in F1 estimates.\" (p. 9)",
+    "headline": "Few negative problem examples",
+    "prose": "The uneven supply of non-overlapping examples makes the problem scores less stable."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Possible model assistance in reviews",
+    "label": "CVT V-V4 - Some ICLR 2025-2026 reviews used to identify overlap may have been drafted with LLM assistance.",
+    "quote": "\"A fraction of ICLR 2025–2026 reviews may have been drafted with LLM assistance, though the underlying novelty judgments still reflect human expertise.\" (p. 9)",
+    "headline": "Possible model assistance in reviews",
+    "prose": "Some reviewer statements used to identify overlap came from reviews that may have been drafted with LLM help."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - No search test",
+    "label": "CVT V-V5 - NovGauge tests novelty judgments once candidate reports are supplied, not whether models can find relevant prior work.",
+    "quote": "\"NOVGAUGE evaluates judgment after candidate papers are retrieved.\" (p. 9)",
+    "headline": "No search test",
+    "prose": "The benchmark supplies candidate reports, so the scores do not show whether models can find the relevant prior work."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Survey sources are concentrated",
+    "label": "CVT V-V6 - The ten most-used surveys supply more than half of the verified survey sentences.",
+    "quote": "\"The top-10 contributing surveys account for 54% of all sentences.\" (p. 17)",
+    "headline": "Survey sources are concentrated",
+    "prose": "A small share of the contributing surveys supplies much of the evidence used to build survey examples."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 2",
+    "file": "zhangNovGaugeFineGrainedBenchmark2026-src-table2-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     64.6,
+     170.0,
+     516.6,
+     403.2
+    ],
+    "caption": "Table 2: Final benchmark composition. “Main Dim.” denotes the dominant dimension in each subset.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1257,
+     648
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "zhangNovGaugeFineGrainedBenchmark2026-src-table3-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     64.6,
+     336.1,
+     531.7,
+     568.6
+    ],
+    "caption": "Table 3: Pairwise novelty judgment results (full-paper content granularity). Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. Definitions appear in §3.4. All metrics reported as percentages. Bold marks the best value per column when fewer than half the models tie. ‡GPT-family judged by Gemini-3.1-Pro. Standard deviations appear in Appendix H.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1298,
+     647
+    ]
+   },
+   {
+    "cited": "table 9",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 12",
+    "file": "zhangNovGaugeFineGrainedBenchmark2026-src-table12-p19.png",
+    "pdf_page": 19,
+    "bbox": [
+     64.6,
+     292.7,
+     531.7,
+     406.0
+    ],
+    "caption": "Table 12: Content granularity ablation. Metrics averaged over the task, problem, and method dimensions. F1 measures binary prediction accuracy. Hal denotes Hallucination Rate, Mis denotes Mismatch Rate, and VF1 denotes Verified F1. All metrics are percentages. The columns are abs for abstract only, a+i for abstract and intro, and full for the full paper. ‡GPT-family models are judged by Gemini-3.1-Pro. Bold indicates the best value for each content granularity and metric.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1298,
+     315
+    ]
+   },
+   {
+    "cited": "figure 3",
+    "error": "no image or drawing found next to the caption"
+   },
+   {
+    "cited": "figure 4",
+    "error": "no image or drawing found next to the caption"
+   },
+   {
+    "cited": "figure 5",
+    "error": "no image or drawing found next to the caption"
+   }
+  ],
+  "grounding_placed": [
+   "table 2",
+   "table 3",
+   "table 12"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "zhangNovGaugeFineGrainedBenchmark2026-src-table2-p4.png",
+    "found": true
+   },
+   {
+    "embed": "zhangNovGaugeFineGrainedBenchmark2026-src-table3-p7.png",
+    "found": true
+   },
+   {
+    "embed": "zhangNovGaugeFineGrainedBenchmark2026-src-table12-p19.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 164.7,
+  "src_judge_wait": 185.5,
+  "src_local": 18.9,
+  "src_paper": 369.1
+ }
+}

@@ -187,7 +187,7 @@ def items_code(results, paper_date):
         crit.append({'repo': c['repo_url'], 'checked': True, 'public': bool(c.get('public')), 'licence': bool(c.get('license') and c['license'] != 'NOASSERTION'), 'archived_with_identifier': bool(sh.get('archived') or z.get('archived')),
                      'archived_on_zenodo_with_doi': bool(z.get('archived')), 'citation_cff': bool(c.get('citation_cff')), 'readme_instructions': bool((c.get('readme') or {}).get('has_instructions')), 'release_or_tag': bool(c.get('releases') or c.get('tags'))})
     hf = None
-    if Path(howfairis_check.PY).exists(): hf = [howfairis_check.check(c['repo_url']) for c in checks[:1] if c.get('exists')]
+    if Path(howfairis_check.PY).exists(): hf = [howfairis_check.check(c['repo_url']) for c in checks if c.get('exists') and any(h in c['repo_url'] for h in ('github.com', 'gitlab.com'))][:1]   # JP, 2026-12-05: the first repository that howfairis supports (Mostafa listed a Hugging Face model first, so howfairis never ran)
     sents = []
     for k in crit:
         if not k['checked']: sents.append(f"{k['repo']} could not be assessed.")

@@ -1,8 +1,6 @@
 ---
 dg_type: "Source"
 status: "test, not validated"
-aliases:
-  - "woelfleBenchmarkingHumanAICollaboration2024"
 cssclasses:
   - "src-page"
 displayTitle: "Woelfle et al. 2024 - Benchmarking Human-AI Collaboration"
@@ -94,13 +92,68 @@ prompt: "src-write-v3"
 judged_by: "Gemini 4 Neon (gemini-4-neon, medium effort, batch)"
 run_id: "2026-11-27_batch02"
 checked_by: "write_src.py checks only; no human has read this page"
+queNodes:
+  - "Q-Q8: 01a224db-5f7d-76bb-ac3d-000bbaf5a417"
+  - "Q-Q7: 01a224db-5f7d-7605-a645-6a8d4abeb2ab"
+  - "Q-Q2: 01a224db-5f7c-75e9-8ba5-414d2beef661"
+  - "Q-Q3: 01a224db-5f7c-7edb-81fc-2557ba81609b"
+  - "Q-Q4: 01a224db-5f7d-7cfb-8a36-9a067df15a38"
+  - "Q-Q5: 01a224db-5f7d-7bf2-b772-bb7d4351109c"
+  - "Q-Q1: 01a224db-5f7c-7e7d-86aa-1edd04847795"
+evdNodes:
+  - "E-F11: 01a224db-5f72-7e3f-8efd-de2121c21b0d"
+  - "E-F4: 01a224db-5f6c-7fc3-b7fa-026028e3004b"
+  - "E-F14: 01a224db-5f75-7b73-b607-1cbc3092fb1d"
+  - "E-F8: 01a224db-5f6f-7da9-8a80-410309d5e1ad"
+  - "E-F12: 01a224db-5f73-7c8e-b2cb-94a7f5039bc2"
+  - "E-F16: 01a224db-5f76-79d5-9aa7-8ddfe857e9fb"
+  - "E-F3: 01a224db-5f6b-7978-91bd-a94542a98b47"
+  - "E-F1: 01a224db-5f68-74dd-a9c8-10f2c3639218"
+  - "E-F2: 01a224db-5f6a-75df-ae45-fa6f110f87db"
+  - "E-F10: 01a224db-5f71-7d2e-bdaa-505f54e4038e"
+  - "E-F18: 01a224db-5f79-7f57-b032-c21bf6751585"
+  - "E-F13: 01a224db-5f74-7eb2-9192-c466c2aef53e"
+  - "E-F15: 01a224db-5f75-7e52-9bbe-ab99c72c3ce8"
+  - "E-F19: 01a224db-5f7a-7193-a6fb-a7c77ea0d062"
+  - "E-F17: 01a224db-5f78-7106-a99d-0dff304170aa"
+  - "E-F6: 01a224db-5f6e-7719-bff7-ff9e60339a24"
+  - "E-F5: 01a224db-5f6d-74a5-bb8c-d30d051b0f69"
+  - "E-F9: 01a224db-5f70-7ce0-97a5-5a6a411505a6"
+  - "E-F7: 01a224db-5f6f-796f-b214-50882a0a88c2"
+clmNodes:
+  - "C-C4b: 01a22594-5365-706c-ab20-0bbb4050c9b6"
+  - "C-C4a: 01a22594-52cd-7343-8e0a-c5fd6487023d"
+  - "C-C4c: 01a22594-5404-7038-b386-efefb115fd18"
+  - "C-C3: 01a225e8-632b-78f6-8367-35d9f3adece0"
+  - "C-C1a: 01a22594-50cb-7f3f-81cc-494dee6ac774"
+  - "C-C1b: 01a22594-5273-79d3-be46-f20ca331840e"
+  - "C-C1c: 01a22594-529f-72ee-b58f-4e35dde3d65f"
+  - "C-C2: 01a225e8-6309-724e-8bdc-51eba0be7a98"
+  - "C-C5: 01a22594-54a7-7b99-919a-292456290cea"
+cvtNodes:
+  - "V-V7: 01a224db-5f87-74f4-9970-4dbdce4303f1"
+  - "V-V2: 01a224db-5f83-7b44-ab83-4653d41c49b2"
+  - "V-V6: 01a224db-5f86-713f-a2bc-20241d211707"
+  - "V-V1: 01a224db-5f82-73bc-8d7b-552dfd649d5a"
+  - "V-V3: 01a224db-5f84-7a44-8316-a40963e7fc84"
+  - "V-V5: 01a224db-5f85-7339-8545-91960e427768"
+  - "V-V9: 01a224db-5f89-7d8b-9aa6-9949a7074452"
+  - "V-V8: 01a224db-5f88-768a-80f0-ee161ee24ec8"
+  - "V-V4: 01a224db-5f85-7b2f-a866-ee49f17dfdde"
 ---
 
-> [!note]- Test page, not validated
-> 9 item(s) are flagged for a human to examine in `woelfleBenchmarkingHumanAICollaboration2024.audit.json`.
 
+Undo
 > [!success] **Summary**
-> How closely do language models match expert judgments about systematic review reporting, review methods, and how well clinical trials reflect routine care? Could they spare a second reviewer some work? The authors compared individual models, groups of models, and human–model pairs against existing expert consensus ratings. Models alone agreed with consensus less often than individual humans did. Requiring models to agree improved accuracy on the items they kept, but sent more items back to humans. Pairing a model with a human looked promising for reporting and methods checks, but less useful for judging trial design. The study measured agreement with a limited expert reference, not how much time reviewers actually saved.
+> **Question:** Can language models match human consensus in appraising reporting, methodological rigor and trial pragmatism, and could they reduce a second human rater's workload?
+>
+> **Method:** Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B rated pediatric surgery systematic reviews and randomized trials, and human consensus ratings served as the reference.
+>
+> **Results:** Models alone agreed with consensus less often than a single human rater, especially for trial pragmatism. Combining models by consistency raised accuracy but deferred many items, and human-model pairs were most accurate.
+>
+> **Claims:** Models alone appraise evidence worse than humans. Human-model pairing may cut second-rater work for PRISMA and AMSTAR, but not for PRECIS-2.
+>
+> **Caveats:** The reference came from just a pair of human raters, the trial set was mostly pragmatic, and time saved was not measured.
 
 ### ❓ Questions
 
@@ -120,23 +173,90 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 ### 🔬 Methods
 
-- **Design.** The study benchmarked model ratings against existing consensus ratings from independent human raters who resolved disagreements by discussion.
+- **Design:** Benchmark of model ratings against existing human consensus ratings, with individual, combined and human-model pair analyses.
+  - Datasets were chosen because independent ratings from two human raters and their consensus already existed<span class="cite" data-cite="Section 2.1, p. 2">1</span>.
+  - Analyses compared consensus with individual human raters, individual models, nine combined model assessments, and pairs of one human rater with one model<span class="cite" data-cite="Section 2.3.1, pp. 3–5">2</span>.
+  - Items where the combined models disagreed, or where the human and the model disagreed, were marked as deferred to a human rater<span class="cite" data-cite="Section 2.3.1, pp. 3–5">3</span>.
+  - The consistency threshold ranged from five to nine of nine model assessments agreeing<span class="cite" data-cite="Section 2.3.1, pp. 3–4">4</span>.
 
-- **Tools.**
-  - **LLMs.**
-    - **Claude-3-Opus:** Anthropic model that assessed page images, including figures and tables (Section 2.2, pp. 2–3).
-    - **Claude-2:** Older Anthropic model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
-    - **GPT-4:** OpenAI model that assessed extracted text in the version tested (Table 1, p. 3; Section 2.2, p. 3).
-    - **GPT-3.5:** Older OpenAI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
-    - **Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text (Table 1, p. 3; Section 2.2, pp. 2–3).
-  - **Instruments & Guidelines.**
-    - **PRISMA:** Preferred Reporting Items for Systematic Reviews and Meta-Analyses, a checklist for review reporting.
-    - **AMSTAR:** A Measurement Tool to Assess Systematic Reviews, a checklist for review methods.
-    - **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care (Section 2.1, p. 2).
+- **Population (P):** Pediatric surgery systematic reviews rated with PRISMA and AMSTAR, and randomized trials from PragMeta rated with PRECIS-2.
+  - The reviews and meta-analyses were in pediatric surgery, and the trials came from the PragMeta database; see the Sample table<span class="cite" data-cite="Section 2.1, p. 2">5</span>.
+  - Human ratings for the reviews were data shared by Cullis and colleagues<span class="cite" data-cite="Section 2.1, p. 2">6</span>.
+  - Some models could not process some publications, and the Sample table lists these losses<span class="cite" data-cite="Section 3.3, p. 8">7</span>.
 
-- **Sample.** The benchmark used 112 pediatric surgery systematic reviews and meta-analyses for PRISMA and AMSTAR, and 56 randomized trials from PragMeta for PRECIS-2 (Section 2.1, p. 2). Usable ratings varied by model; the second rater’s individual PRISMA and AMSTAR ratings were missing for 15 reviews (Table 2, p. 5).
+**Sample**
 
-- **Procedure.**
+**Systematic reviews (PRISMA and AMSTAR)**
+
+| Step | Number | Details |
+| --- | --- | --- |
+| Initial sample | 112 systematic reviews and meta-analyses | Pediatric surgery reviews with ratings from two human raters and their consensus<span class="cite" data-cite="Section 2.1, p. 2">8</span>. |
+| Screened out | Not reported | The paper reports no exclusions. Some models could not process some publications<span class="cite" data-cite="Section 3.3, p. 8">9</span>. |
+| Screened out, claude-3-Opus could not process | 3 reviews | Output blocked by content filtering or too long<span class="cite" data-cite="Section 3.3, p. 8">10</span>. |
+| Screened out, gPT-4 could not process | 3 reviews | Too lengthy for its context length, counted for PRISMA and AMSTAR combined<span class="cite" data-cite="Section 3.3, p. 8">11</span>. |
+| Screened out, gPT-3.5 could not process | 3 reviews | Persistent failure for PRISMA<span class="cite" data-cite="Section 3.3, p. 8">12</span>. |
+| Screened out, mixtral-8x22B could not process | 1 review | Persistent failure for PRISMA and AMSTAR<span class="cite" data-cite="Section 3.3, p. 8">13</span>. |
+| Final sample | 112 systematic reviews and meta-analyses | Analyzed for PRISMA and AMSTAR. Usable ratings varied by model<span class="cite" data-cite="Table 2, p. 5">14</span>. |
+| Final sample, human raters | 2 raters | British pediatric surgeons who were content experts<span class="cite" data-cite="Section 2.1, p. 2">15</span>. |
+| Final sample, second rater ratings missing | 15 reviews | Individual PRISMA and AMSTAR ratings of human rater 2 were missing<span class="cite" data-cite="Table 2, p. 5">16</span>. |
+| Final sample, lLMs | 5 models | Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B<span class="cite" data-cite="Section 2.2, p. 2">17</span>. |
+
+**Randomized trials (PRECIS-2)**
+
+| Step | Number | Details |
+| --- | --- | --- |
+| Initial sample | 56 randomized controlled trials | Trials from the PragMeta database with ratings from two human raters<span class="cite" data-cite="Section 2.1, p. 2">18</span>. |
+| Screened out | Not reported | The paper reports no exclusions. One model could not process some trials<span class="cite" data-cite="Section 3.3, p. 8">19</span>. |
+| Screened out, gPT-3.5 could not process | 2 trials | Persistent failure for PRECIS-2<span class="cite" data-cite="Section 3.3, p. 8">20</span>. |
+| Final sample | 56 randomized controlled trials | Analyzed for PRECIS-2. Responses for 1 to 3 trials were missing for some models<span class="cite" data-cite="Table 3, p. 7">21</span>. |
+| Final sample, human raters | 2 raters | One experienced systematic reviewer, and either a trained MSc student or a senior epidemiologist<span class="cite" data-cite="Section 2.1, p. 2">22</span>. |
+| Final sample, lLMs | 5 models | Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B<span class="cite" data-cite="Section 2.2, p. 2">23</span>. |
+
+
+- **Index test (I):** Five language models, one reading page images and four reading extracted text; see the Tools table.
+  - The models were Claude-3-Opus, Claude-2, GPT-4, GPT-3.5 and Mixtral-8x22B, with exact versions and query routes listed in Table 1<span class="cite" data-cite="Table 1, p. 3">24</span>.
+  - Claude-3-Opus was the only multimodal model, and PDF files were converted to one image per page for it<span class="cite" data-cite="Section 2.2, pp. 2–3">25</span>.
+  - The other four models read full text extracted by the authors and could not process images<span class="cite" data-cite="Section 2.2, p. 3">26</span>.
+  - Prompts asked for one to three quotes, a short reasoning and a score for each item or domain (Box 1, p. 6).
+  - The combined approach used nine assessments: two each from Claude-3-Opus, Claude-2, GPT-3.5 and Mixtral-8x22B, and one from GPT-4 because of cost<span class="cite" data-cite="Section 2.3.1, p. 3">27</span>.
+
+**Tools**
+
+| Type | Tool |
+| --- | --- |
+| LLMs | **Claude-3-Opus:** Anthropic model that assessed page images, including figures and tables<span class="cite" data-cite="Section 2.2, pp. 2–3">28</span>. |
+|  | **Claude-2:** Older Anthropic model that assessed extracted text<span class="cite" data-cite="Table 1, p. 3; Section 2.2, pp. 2–3">29</span>. |
+|  | **GPT-4:** OpenAI model that assessed extracted text in the version tested<span class="cite" data-cite="Table 1, p. 3; Section 2.2, p. 3">30</span>. |
+|  | **GPT-3.5:** Older OpenAI model that assessed extracted text<span class="cite" data-cite="Table 1, p. 3; Section 2.2, pp. 2–3">31</span>. |
+|  | **Mixtral-8x22B:** Open-source Mistral AI model that assessed extracted text<span class="cite" data-cite="Table 1, p. 3; Section 2.2, pp. 2–3">32</span>. |
+| Instruments & Guidelines | **PRISMA:** Preferred Reporting Items for Systematic Reviews and Meta-Analyses, a checklist for review reporting. |
+|  | **AMSTAR:** A Measurement Tool to Assess Systematic Reviews, a checklist for review methods. |
+|  | **PRECIS-2:** Pragmatic Explanatory Continuum Indicator Summary 2, a tool for judging how closely trial design reflects routine care<span class="cite" data-cite="Section 2.1, p. 2">33</span>. |
+
+- **Reference test (R):** Consensus of two independent human raters who discussed differences and agreed on one rating.
+  - When the two raters rated an item differently, they discussed it and agreed a consensus on equal terms<span class="cite" data-cite="Section 2.1, p. 2">34</span>.
+  - For PRISMA and AMSTAR, both raters were British pediatric surgeons who were content experts<span class="cite" data-cite="Section 2.1, p. 2">35</span>.
+  - For PRECIS-2, rater 1 was an experienced systematic reviewer and metaresearcher, and rater 2 was a trained MSc student or a senior clinical epidemiologist<span class="cite" data-cite="Section 2.1, p. 2">36</span>.
+  - The authors state that two raters cannot give a ground truth<span class="cite" data-cite="Section 4.1, pp. 9–10">37</span>.
+
+- **Diagnosis of interest (D):** Rating reporting quality, methodological rigor and trial pragmatism item by item with three appraisal tools.
+  - PRISMA has 27 reporting items, each rated no, yes or not applicable<span class="cite" data-cite="Section 2.1, p. 2">38</span>.
+  - AMSTAR has 11 items on review methods, rated no, yes or not applicable<span class="cite" data-cite="Section 2.1, p. 2">39</span>.
+  - PRECIS-2 has nine domains scored from 1, very explanatory, to 5, very pragmatic, or not applicable<span class="cite" data-cite="Section 2.1, p. 2">40</span>.
+
+- **Outcome (O):** Agreement with human consensus, deferring fraction, repeat-run reliability, cost and response time.
+  - Accuracy was the share of ratings identical to the human consensus rating<span class="cite" data-cite="Section 2.3.1, p. 3">41</span>.
+  - Cohen's kappa was also used, and for PRECIS-2 it was weighted after pooling scores 1 and 2 and scores 4 and 5<span class="cite" data-cite="Section 2.3.1, p. 3">42</span>.
+  - The deferring fraction was the share of ratings left undecided and sent to a human rater, and accuracy was calculated only on the rest<span class="cite" data-cite="Section 2.3.1, pp. 3–5">43</span>.
+  - Intrarater reliability compared two runs of each model at minimal randomness, and it was compared with human inter-rater reliability<span class="cite" data-cite="Section 2.3.2, p. 5">44</span>.
+  - Cost and response time per publication were measured, and 95% confidence intervals came from bootstrapping with 1000 resamples<span class="cite" data-cite="Table 1, p. 3; Section 2.3.1, p. 3">45</span>.
+
+- **Timeframe (T):** Model queries ran from August 2023 to April 2024; the period of the human ratings is not reported.
+  - Claude-3-Opus and Mixtral-8x22B were queried in April 2024<span class="cite" data-cite="Table 1, p. 3">46</span>.
+  - Claude-2 and GPT-4 were queried in September 2023, and GPT-3.5 on August 7, 2023<span class="cite" data-cite="Table 1, p. 3">47</span>.
+  - The paper does not say when the human ratings were made.
+
+- **Procedure**
   1. Use independent human ratings and their consensus as the reference.
   2. Prompt each model to quote evidence from each research report and give an item rating.
   3. Repeat model runs at minimal randomness to measure how often each model gives the same rating again.
@@ -146,7 +266,7 @@ checked_by: "write_src.py checks only; no human has read this page"
   7. Pair each human rater with each model and defer disagreements to a second human rater.
   8. Report accuracy on retained ratings alongside the deferring fraction, the share sent for human review.
 
-**Table 1, p. 3.** Model versions and query dates, selected columns. API means application programming interface.
+**Table 1, p. 3:** Model versions and query dates, selected columns. API means application programming interface.
 
 | Company: LLM name (exact version identiﬁer) | Time of queries and API used |
 | --- | --- |
@@ -164,6 +284,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 > **Source:** Woelfle et al. 2024, Table 1, p. 3.
 >
 > ![[woelfleBenchmarkingHumanAICollaboration2024-src-table1-p3.png]]
+
 
 ### 📊 Evidence
 
@@ -263,26 +384,6 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 - [[sysrev/dgraph/caveats/CVT - The results apply to the tested setup|CVT V-V9 - The standalone accuracy results apply to the tested prompts and may differ with other prompts or fine-tuned models.]]
 
-### 📄 Not reported
-
-- Human time spent rating each report and item and reaching consensus.
-
-- Exact kappa values and confidence intervals for the second human rater alone.
-
-- Exact accuracy, kappa, and deferral rates for each pairing with the second human rater.
-
-- Exact median agreement and deferral rates by report and by item.
-
-- Exact PRISMA and AMSTAR prompt templates and model-specific prompt differences.
-
-- Formal p-values for pairwise comparisons.
-
-- Dates of the original human ratings and publication years of the appraised reports.
-
-- Total API spending across runs and retries.
-
----
-
 ## Quality signals
 
 > [!info] One row per signal. A row copied from the Quality appraisal or TRIPOD-LLM table shows that row's value unchanged and its S-key; rows no table covers were rated by two models with a third deciding differences; link, FAIR and statistics rows come from scripts.
@@ -367,7 +468,7 @@ checked_by: "write_src.py checks only; no human has read this page"
 > [!info] Reporting compliance mapped to the TRIPOD-LLM checklist (items 1 to 18). Item 17 (Performance) is reported per EVD. Each evidence cell ends with a key that opens its row under Evidence provenance.
 > ✅ fully reported · ⚠️ partial or unclear · ❌ not reported · ➖ not applicable
 
-| # | Item | ✓ | Evidence |
+| No. | Item | ✓ | Evidence |
 | ------- | ------------------------------- | :-----: | --- |
 | **1** | Title | ⚠️ | Partly reported. *"Benchmarking Human–AI collaboration for common evidence appraisal tools ... Benchmarking Human–AI collaboration for common evidence appraisal tools"* [S-19] |
 | **2** | Abstract | ➖ | Assessed separately under the TRIPOD-LLM abstract extension, not scored here. |
@@ -422,118 +523,132 @@ checked_by: "write_src.py checks only; no human has read this page"
 
 | Key | Signal | Rating | Rated by (model, confidence) | Verified by (score 0 to 1) | Locator | Quote or scripted result | Screenshot |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| S-01 | Construct Validity | Some concerns | Gemini 4 Neon (medium) | GPT-6.2 Sol 1.00 · Perplexity Decider 1.3 0.06 · Liquid d1.2-ultra 0.51 | Discussion, 4.1. Limitations; PDF p. 10 | "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (‘‘time on task’’). This means the efficiency and potential time savings cannot be quantified." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/construct-validity__neon.jpg|image]] |
-| S-02 | Internal Validity | Some concerns | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.92 · Liquid d1.2-ultra 0.87 | Results, 3.1.2. Individual LLMs; PDF p. 6 | "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview: The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral- 8x22B (57%), and GPT-3.5 (57%)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/internal-validity__neon.jpg|image]] |
-| S-03 | External Validity | Some concerns | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.73 · Liquid d1.2-ultra 0.80 | Discussion, 4.1. Limitations; PDF p. 9 | "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/external-validity__neon.jpg|image]] |
-| S-04 | Statistical Conclusion Validity | Some concerns | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.20 · Liquid d1.2-ultra 0.43 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and 8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/statistical-rigor__neon.jpg|image]] |
-| S-05 | Reproducibility | Low risk | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98 · Liquid d1.2-ultra 0.94 | Methods, 2.3.3. Code and data availability; PDF p. 5 | "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/reproducibility__neon.jpg|image]] |
-| S-06 | Data Leakage | Unresolved | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99 · Liquid d1.2-ultra 0.97 | Discussion, 4.1. Limitations; PDF p. 9 | "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/data-leakage__neon.jpg|image]] |
-| S-07 | Baseline Adequacy | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.69 · Liquid d1.2-ultra 0.84 | Abstract, Study Design and Setting; PDF p. 1 | "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) humaneAI collaboration." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/baseline-adequacy__neon.jpg|image]] |
+| S-01 | Construct Validity | Some concerns | Gemini 4 Neon (medium) | GPT-6.2 Sol 1.00; Perplexity Decider 1.3 0.06; Liquid d1.2-ultra 0.51 | Discussion, 4.1. Limitations; PDF p. 10 | "Finally, the presented datasets do not contain information on how long it took the human raters to assess each publication and item individually and how long the consensus process took (‘‘time on task’’). This means the efficiency and potential time savings cannot be quantified." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/construct-validity__neon.jpg|image]] |
+| S-02 | Internal Validity | Some concerns | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.92; Liquid d1.2-ultra 0.87 | Results, 3.1.2. Individual LLMs; PDF p. 6 | "While differences in the prompts used complicate comparisons between individual LLMs, averaging their performance nevertheless gives a broad overview: The best average accuracy was achieved by Claude-3-Opus (63%), followed by Claude-2 (59%), GPT-4 (59%), Mixtral- 8x22B (57%), and GPT-3.5 (57%)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/internal-validity__neon.jpg|image]] |
+| S-03 | External Validity | Some concerns | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.73; Liquid d1.2-ultra 0.80 | Discussion, 4.1. Limitations; PDF p. 9 | "Third, 2 of the 3 tools used have seen updates in recent years: PRISMA 2020 [33] and AMSTAR-2 [34], meaning the current results might only partly apply to them." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/external-validity__neon.jpg|image]] |
+| S-04 | Statistical Conclusion Validity | Some concerns | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.20; Liquid d1.2-ultra 0.43 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "The performance of combined LLMs at high-consistency thresholds (9/9 for PRISMA and AMSTAR and 8/9 for PRECIS-2) was statistically indifferent from human performance, evidenced by overlapping CIs for both accuracy and kappa, Table 3." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/statistical-rigor__neon.jpg|image]] |
+| S-05 | Reproducibility | Low risk | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98; Liquid d1.2-ultra 0.94 | Methods, 2.3.3. Code and data availability; PDF p. 5 | "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/reproducibility__neon.jpg|image]] |
+| S-06 | Data Leakage | Unresolved | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99; Liquid d1.2-ultra 0.97 | Discussion, 4.1. Limitations; PDF p. 9 | "Nevertheless, only prospective replication of these results with new human consensus datasets would eliminate the risk of train/test contamination." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/data-leakage__neon.jpg|image]] |
+| S-07 | Baseline Adequacy | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.69; Liquid d1.2-ultra 0.84 | Abstract, Study Design and Setting; PDF p. 1 | "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) humaneAI collaboration." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/baseline-adequacy__neon.jpg|image]] |
 | S-08 | Train/Dev/Test Hygiene | Not addressed | Gemini 4 Neon (medium) | n/a | Methods | Neon rates this not-addressed with medium confidence (one rater). | none |
 | S-09 | Multiple-Comparisons Correction | Not addressed | Gemini 4 Neon (high) | n/a | Methods, 2.3. Analyses and outcomes | Neon rates this not-addressed with high confidence (one rater). | none |
-| S-10 | Human-Baseline Comparability | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.72 · Liquid d1.2-ultra 0.79 | Methods, 2.1. Selecting datasets and evidence appraisal tools; PDF p. 2 | "Human rater 1 was an experienced systematic-reviewer and metaresearcher. Human rater 2 was either 1 of 2 experienced postgraduate MSc students in epidemiology with special training in PRECIS-2 assessment or a senior clinical epidemiologist and expert in pragmatic trial design." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/human-baseline__neon.jpg|image]] |
+| S-10 | Human-Baseline Comparability | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.72; Liquid d1.2-ultra 0.79 | Methods, 2.1. Selecting datasets and evidence appraisal tools; PDF p. 2 | "Human rater 1 was an experienced systematic-reviewer and metaresearcher. Human rater 2 was either 1 of 2 experienced postgraduate MSc students in epidemiology with special training in PRECIS-2 assessment or a senior clinical epidemiologist and expert in pragmatic trial design." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/human-baseline__neon.jpg|image]] |
 | S-11 | Sample Size Justification | Not justified | Claude (reader, one rater) (high) | n/a | Methods, 2.1. Selecting datasets and evidence appraisal tools | No sentence in the paper justifies the sample size used (keyword scan and reading of the methods pages by one reader, Claude, 2026-11-28; the 27 Nov Neon rating asked about a power analysis). | none |
-| S-12 | Confidence Intervals | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99 · Liquid d1.2-ultra 0.95 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Bootstrapping with 1000 resamples on the publicationlevel was performed to derive 95% CIs." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/confidence-intervals__neon.jpg|image]] |
-| S-13 | Chance-Corrected Metrics | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.90 · Liquid d1.2-ultra 0.92 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/chance-corrected-metrics__neon.jpg|image]] |
-| S-14 | Hype/spin | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.62 · Liquid d1.2-ultra 0.60 | 5. Conclusion; PDF p. 10 | "Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/spin__neon.jpg|image]] |
+| S-12 | Confidence Intervals | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99; Liquid d1.2-ultra 0.95 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Bootstrapping with 1000 resamples on the publicationlevel was performed to derive 95% CIs." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/confidence-intervals__neon.jpg|image]] |
+| S-13 | Chance-Corrected Metrics | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.90; Liquid d1.2-ultra 0.92 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/chance-corrected-metrics__neon.jpg|image]] |
+| S-14 | Hype/spin | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.62; Liquid d1.2-ultra 0.60 | 5. Conclusion; PDF p. 10 | "Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/spin__neon.jpg|image]] |
 | S-15 | Statistical Accuracy | script result | script, no model | n/a |  | Examined 148 passages with 18 scripted checks; nothing to flag. This is not proof the numbers are right. Checks: Statistical accuracy (scripted) (ok, stat_checks.py and stat_checks_more.py, 2026-11-29) | none |
-| S-16 | Ablation Experiment(s) | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.77 · Liquid d1.2-ultra 0.80 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "By consecutively increasing the consistency threshold from 5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/ablation-experiments__neon.jpg|image]] |
+| S-16 | Ablation Experiment(s) | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.77; Liquid d1.2-ultra 0.80 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "By consecutively increasing the consistency threshold from 5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/ablation-experiments__neon.jpg|image]] |
 | S-17 | Code Quality | script result | script, no model | n/a |  | https://github.com/timwoelfle/Evidence-Appraisal-AI meets 3 of 6 indicators (public, licence, archived, CITATION.cff, README instructions, release or tag): public, archived_with_identifier, readme_instructions. howfairis second opinion: 1 of 5. Checks: Code FAIR indicators (flag, GitHub API, Software Heritage, Zenodo, howfairis, 2026-11-29); Code repository (flag, GitHub API, Software Heritage, Zenodo, 2026-11-29) | none |
 | S-18 | Data Quality | script result | script, no model | n/a |  | Only GitHub-hosted data was found; FAIR-Checker was not run on a code repository. Checks: Data FAIR indicators (unavailable, FAIR-Checker, DataCite, 2026-11-29); Data repository (flag, DataCite, Zenodo, OSF, Hugging Face, Dryad, 2026-11-29) | none |
 | S-19 | 1: Title | Partial | Gemini 4 Neon (high) | n/a | Title | "Benchmarking Human–AI collaboration for common evidence appraisal tools ... Benchmarking Human–AI collaboration for common evidence appraisal tools" | none |
-| S-20 | 3a: Background: context + rationale | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.67 · Liquid d1.2-ultra 0.52 | Introduction; PDF p. 2 | "While their potential to facilitate systematic reviews is generally acknowledged, there is an increasing discussion of their limitations and of the need for caution in using these tools [10]. The efficacy of LLMs for screening and data extraction for systematic reviews has been highly mixed, but there appear to be scenarios where they can help with these tasks [11,12]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-3a__neon.jpg|image]] |
-| S-21 | 3b: Background: target population | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.15 · Liquid d1.2-ultra 0.20 | Introduction; PDF p. 2 | "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multiple human raters in efficiency." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-3b__neon.jpg|image]] |
-| S-22 | 4: Objectives | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 1.00 · Liquid d1.2-ultra 0.96 | Introduction; PDF p. 2 | "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-4__neon.jpg|image]] |
-| S-23 | 5a: Data sources | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.89 · Liquid d1.2-ultra 0.79 | Methods, Section 2.1; PDF p. 2 | "For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by Cullis and colleagues) [14]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5a__neon.jpg|image]] |
-| S-24 | 5b: Data points + distribution | Fully | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.04 · Liquid d1.2-ultra 0.19 | Results, Figure 2; PDF p. 4 | "Figure 2. Confusion matrices for ‘‘agreement’’ (blue) and ‘‘disagreement’’ (red) with human consensus for the three tools (in rows)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5b__neon.jpg|image]] |
+| S-20 | 3a: Background: context + rationale | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.67; Liquid d1.2-ultra 0.52 | Introduction; PDF p. 2 | "While their potential to facilitate systematic reviews is generally acknowledged, there is an increasing discussion of their limitations and of the need for caution in using these tools [10]. The efficacy of LLMs for screening and data extraction for systematic reviews has been highly mixed, but there appear to be scenarios where they can help with these tasks [11,12]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-3a__neon.jpg|image]] |
+| S-21 | 3b: Background: target population | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.15; Liquid d1.2-ultra 0.20 | Introduction; PDF p. 2 | "Finally, we aimed to combine individual human raters with LLMs and to evaluate whether such humaneAI collaboration might outperform a traditional consensus process of multiple human raters in efficiency." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-3b__neon.jpg|image]] |
+| S-22 | 4: Objectives | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 1.00; Liquid d1.2-ultra 0.96 | Introduction; PDF p. 2 | "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-4__neon.jpg|image]] |
+| S-23 | 5a: Data sources | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.89; Liquid d1.2-ultra 0.79 | Methods, Section 2.1; PDF p. 2 | "For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by Cullis and colleagues) [14]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5a__neon.jpg|image]] |
+| S-24 | 5b: Data points + distribution | Fully | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.04; Liquid d1.2-ultra 0.19 | Results, Figure 2; PDF p. 4 | "Figure 2. Confusion matrices for ‘‘agreement’’ (blue) and ‘‘disagreement’’ (red) with human consensus for the three tools (in rows)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5b__neon.jpg|image]] |
 | S-25 | 5c: Date range of data | Not reported | Gemini 4 Neon (medium) | n/a |  | Neon rates this not-reported with medium confidence (one rater). | none |
-| S-26 | 5d: Pre-processing / quality checks | Partial | Gemini 4 Neon (medium) | GPT-6.2 Sol 1.00 · Perplexity Decider 1.3 0.61 · Liquid d1.2-ultra 0.49 | Methods, Section 2.2; PDF p. 3 | "The 4 other models could only process full text (extracted by us) and no images. While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision capabilities yet. Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5d__neon.jpg|image]] |
-| S-27 | 5e: Missing / imbalanced data | Partial | Gemini 4 Neon (medium) | GPT-6.2 Sol 1.00 · Perplexity Decider 1.3 0.42 · Liquid d1.2-ultra 0.66 | Results, Section 3.3; PDF p. 8 | "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too long. Claude-2 was able to process all publications. GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined due to its context length." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5e__neon.jpg|image]] |
-| S-28 | 6a: LLM name + version | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.18 · Liquid d1.2-ultra 0.49 | Methods, Table 1; PDF p. 3 | "Table 1. LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6a__neon.jpg|image]] |
-| S-29 | 6b: Development process | Fully | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00 · Perplexity Decider 1.3 0.43 · Liquid d1.2-ultra 0.57 | Methods, Section 2.2, Table 1; PDF p. 2 | "We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6b__neon.jpg|image]] |
-| S-30 | 6c: Inference settings / prompting | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.80 · Liquid d1.2-ultra 0.80 | Methods, Section 2.3.2; PDF p. 5 | "We performed LLM prompts twice (ie, in duplicate for Claude-3-Opus, Claude-2, GPT-4 [only 25% of publications, due to high cost], GPT-3.5, Mixtral-8x22B) and compared the ratings of each of the 2 runs. Due to the nature of LLMs, these duplicate runs are not independent, which is why we consider their agreement ‘‘intrarater reliability’’. All application programming interface (API) queries were performed with minimal randomness (‘‘temperature’’ 0) to allow the highest possible intrarater reliability." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6c__neon.jpg|image]] |
-| S-31 | 6d: Output | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.20 · Liquid d1.2-ultra 0.35 | Methods, Section 2.3.3; PDF p. 5 | "API querying, extraction of ratings, fixing minor formatting issues, and quantification of quote accuracy were performed in Python 3.11.4 using the parasail and rapidfuzz libraries [27,28]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6d__neon.jpg|image]] |
-| S-32 | 6e: Classification thresholds | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.25 · Liquid d1.2-ultra 0.44 | Methods, Section 2.3.1; PDF p. 5 | "Items where the LLM aligned with the human rater were compared to human consensus. Inconsistent items were considered uncertain and thus ‘‘deferred to a second human rater’’." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6e__neon.jpg|image]] |
-| S-33 | 7a: Quality metrics | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.95 · Liquid d1.2-ultra 0.90 | Methods, Section 2.3.1; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa. For the ordinal PRECIS-2 ratings, responses 1 and 2 (‘‘very’’ and ‘‘mostly explanatory’’) were pooled to ‘‘1/2’’ and responses 4 and 5 (‘‘very’’ and ‘‘mostly pragmatic’’) to ‘‘4/5’’ and a weighted version of Cohen’s kappa was used (Supplementary Table 1)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7a__neon.jpg|image]] |
-| S-34 | 7b: Relevance to downstream use | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.23 · Liquid d1.2-ultra 0.48 | Discussion; PDF p. 9 | "Approximately onethird of the items would still need to be assessed by a second human rater, but sparing them two-thirds of the items might mean substantial workload reduction. Most models could thus be used to identify high-certainty ratings by the first human rater and filter out low-certainty ones to be deferred and double-checked. The second human rater would only have to rate these deferred items, leading to potential workload reduction." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7b__neon.jpg|image]] |
-| S-35 | 7c: Outcome definition | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.94 · Liquid d1.2-ultra 0.88 | Methods, Section 2.3.1; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7c__neon.jpg|image]] |
-| S-36 | 7d: Subjective interpretation | Fully | Gemini 4 Neon (low); GPT-6.2 Sol (high) | GPT-6.2 Sol 1.00 · Perplexity Decider 1.3 0.63 · Liquid d1.2-ultra 0.73 | Methods, Section 2.1; PDF p. 2; Methods, Selecting datasets and evidence appraisal tools; PDF p. 2 | "In case human raters 1 and 2 rated differently, they discussed the item and agreed on a consensus on equal terms." / "In case human raters 1 and 2 rated differently, they discussed the item and agreed on a consensus on equal terms." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7d__neon.jpg|image]] [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7d__sol.jpg|image]] |
-| S-37 | 7e: Comparison | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.77 · Liquid d1.2-ultra 0.73 | Abstract; PDF p. 1 | "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) humaneAI collaboration." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7e__neon.jpg|image]] |
-| S-38 | 8a: Annotation guidelines | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.41 · Liquid d1.2-ultra 0.43 | Methods, Section 2.1; PDF p. 2 | "PRIS- MA contains 27 items and AMSTAR 11 items (Supplement), rated as no/yes/not applicable (NA) [1,2]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-8a__neon.jpg|image]] |
-| S-39 | 8b: Annotators + IAA | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.11 · Liquid d1.2-ultra 0.26 | Results, Section 3.2; PDF p. 8 | "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-8b__neon.jpg|image]] |
-| S-40 | 8c: Annotator background | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99 · Liquid d1.2-ultra 0.97 | Methods, Section 2.1; PDF p. 2 | "Human rater 1 was an experienced systematic-reviewer and metaresearcher. Human rater 2 was either 1 of 2 experienced postgraduate MSc students in epidemiology with special training in PRECIS-2 assessment or a senior clinical epidemiologist and expert in pragmatic trial design." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-8c__neon.jpg|image]] |
-| S-41 | 9a: Prompt design | Fully | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00 · Perplexity Decider 1.3 0.48 · Liquid d1.2-ultra 0.66 | Methods, Section 2.2; PDF p. 3 | "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-9a__neon.jpg|image]] |
+| S-26 | 5d: Pre-processing / quality checks | Partial | Gemini 4 Neon (medium) | GPT-6.2 Sol 1.00; Perplexity Decider 1.3 0.61; Liquid d1.2-ultra 0.49 | Methods, Section 2.2; PDF p. 3 | "The 4 other models could only process full text (extracted by us) and no images. While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision capabilities yet. Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5d__neon.jpg|image]] |
+| S-27 | 5e: Missing / imbalanced data | Partial | Gemini 4 Neon (medium) | GPT-6.2 Sol 1.00; Perplexity Decider 1.3 0.42; Liquid d1.2-ultra 0.66 | Results, Section 3.3; PDF p. 8 | "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too long. Claude-2 was able to process all publications. GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined due to its context length." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-5e__neon.jpg|image]] |
+| S-28 | 6a: LLM name + version | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.18; Liquid d1.2-ultra 0.49 | Methods, Table 1; PDF p. 3 | "Table 1. LLMs used: name, context length, timeframe of queries and API used, median cost and response time per publication." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6a__neon.jpg|image]] |
+| S-29 | 6b: Development process | Fully | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00; Perplexity Decider 1.3 0.43; Liquid d1.2-ultra 0.57 | Methods, Section 2.2, Table 1; PDF p. 2 | "We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6b__neon.jpg|image]] |
+| S-30 | 6c: Inference settings / prompting | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.80; Liquid d1.2-ultra 0.80 | Methods, Section 2.3.2; PDF p. 5 | "We performed LLM prompts twice (ie, in duplicate for Claude-3-Opus, Claude-2, GPT-4 [only 25% of publications, due to high cost], GPT-3.5, Mixtral-8x22B) and compared the ratings of each of the 2 runs. Due to the nature of LLMs, these duplicate runs are not independent, which is why we consider their agreement ‘‘intrarater reliability’’. All application programming interface (API) queries were performed with minimal randomness (‘‘temperature’’ 0) to allow the highest possible intrarater reliability." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6c__neon.jpg|image]] |
+| S-31 | 6d: Output | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.20; Liquid d1.2-ultra 0.35 | Methods, Section 2.3.3; PDF p. 5 | "API querying, extraction of ratings, fixing minor formatting issues, and quantification of quote accuracy were performed in Python 3.11.4 using the parasail and rapidfuzz libraries [27,28]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6d__neon.jpg|image]] |
+| S-32 | 6e: Classification thresholds | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.25; Liquid d1.2-ultra 0.44 | Methods, Section 2.3.1; PDF p. 5 | "Items where the LLM aligned with the human rater were compared to human consensus. Inconsistent items were considered uncertain and thus ‘‘deferred to a second human rater’’." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-6e__neon.jpg|image]] |
+| S-33 | 7a: Quality metrics | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.95; Liquid d1.2-ultra 0.90 | Methods, Section 2.3.1; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa. For the ordinal PRECIS-2 ratings, responses 1 and 2 (‘‘very’’ and ‘‘mostly explanatory’’) were pooled to ‘‘1/2’’ and responses 4 and 5 (‘‘very’’ and ‘‘mostly pragmatic’’) to ‘‘4/5’’ and a weighted version of Cohen’s kappa was used (Supplementary Table 1)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7a__neon.jpg|image]] |
+| S-34 | 7b: Relevance to downstream use | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.23; Liquid d1.2-ultra 0.48 | Discussion; PDF p. 9 | "Approximately onethird of the items would still need to be assessed by a second human rater, but sparing them two-thirds of the items might mean substantial workload reduction. Most models could thus be used to identify high-certainty ratings by the first human rater and filter out low-certainty ones to be deferred and double-checked. The second human rater would only have to rate these deferred items, leading to potential workload reduction." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7b__neon.jpg|image]] |
+| S-35 | 7c: Outcome definition | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.94; Liquid d1.2-ultra 0.88 | Methods, Section 2.3.1; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7c__neon.jpg|image]] |
+| S-36 | 7d: Subjective interpretation | Fully | Gemini 4 Neon (low); GPT-6.2 Sol (high) | GPT-6.2 Sol 1.00; Perplexity Decider 1.3 0.63; Liquid d1.2-ultra 0.73 | Methods, Section 2.1; PDF p. 2; Methods, Selecting datasets and evidence appraisal tools; PDF p. 2 | "In case human raters 1 and 2 rated differently, they discussed the item and agreed on a consensus on equal terms." / "In case human raters 1 and 2 rated differently, they discussed the item and agreed on a consensus on equal terms." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7d__neon.jpg|image]] [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7d__sol.jpg|image]] |
+| S-37 | 7e: Comparison | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.77; Liquid d1.2-ultra 0.73 | Abstract; PDF p. 1 | "We quantified the agreement between human consensus and (1) individual human raters; (2) individual LLMs; (3) combined LLMs approach; (4) humaneAI collaboration." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-7e__neon.jpg|image]] |
+| S-38 | 8a: Annotation guidelines | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.41; Liquid d1.2-ultra 0.43 | Methods, Section 2.1; PDF p. 2 | "PRIS- MA contains 27 items and AMSTAR 11 items (Supplement), rated as no/yes/not applicable (NA) [1,2]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-8a__neon.jpg|image]] |
+| S-39 | 8b: Annotators + IAA | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.11; Liquid d1.2-ultra 0.26 | Results, Section 3.2; PDF p. 8 | "Human inter-rater reliability measured by agreement was 91%, 88%, and 57% and by kappa 0.84, 0.77, nd 0.29 for PRISMA, AMSTAR, and PRECIS-2, respectively." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-8b__neon.jpg|image]] |
+| S-40 | 8c: Annotator background | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99; Liquid d1.2-ultra 0.97 | Methods, Section 2.1; PDF p. 2 | "Human rater 1 was an experienced systematic-reviewer and metaresearcher. Human rater 2 was either 1 of 2 experienced postgraduate MSc students in epidemiology with special training in PRECIS-2 assessment or a senior clinical epidemiologist and expert in pragmatic trial design." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-8c__neon.jpg|image]] |
+| S-41 | 9a: Prompt design | Fully | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00; Perplexity Decider 1.3 0.48; Liquid d1.2-ultra 0.66 | Methods, Section 2.2; PDF p. 3 | "Details on LLM queries, prompt engineering, and the extraction of ratings and quotes can be found the Supplementary Methods." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-9a__neon.jpg|image]] |
 | S-42 | 9b: Prompt-development data | Not reported | Gemini 4 Neon (medium) | n/a |  | Neon rates this not-reported with medium confidence (one rater). | none |
-| S-43 | 10: Summarization | Not applicable | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.94 · Liquid d1.2-ultra 0.84 | Introduction; PDF p. 2 | "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-10__neon.jpg|image]] |
-| S-44 | 11: Instruction tuning / alignment | Not applicable | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.96 · Liquid d1.2-ultra 0.90 | Methods, Section 2.2, Table 1; PDF p. 2 | "We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-11__neon.jpg|image]] |
-| S-45 | 12: Compute | Fully | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00 · Perplexity Decider 1.3 0.50 · Liquid d1.2-ultra 0.74 | Results, Section 3.3, Table 1; PDF p. 8 | "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00. Model response speeds were ranging from /10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-12__neon.jpg|image]] |
+| S-43 | 10: Summarization | Not applicable | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.94; Liquid d1.2-ultra 0.84 | Introduction; PDF p. 2 | "Our objectives were to quantify the agreement of 5 individual LLMs with human consensus in the assessment of evidence appraisal tools of different levels of complexity: reporting (PRISMA) and methodological rigor (AMSTAR) of systematic reviews, and degree of pragmatism of clinical trials (PRECIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-10__neon.jpg|image]] |
+| S-44 | 11: Instruction tuning / alignment | Not applicable | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.96; Liquid d1.2-ultra 0.90 | Methods, Section 2.2, Table 1; PDF p. 2 | "We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-11__neon.jpg|image]] |
+| S-45 | 12: Compute | Fully | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00; Perplexity Decider 1.3 0.50; Liquid d1.2-ultra 0.74 | Results, Section 3.3, Table 1; PDF p. 8 | "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00. Model response speeds were ranging from /10 seconds (GPT-3.5) to 2 minutes (GPT-4) per paper (Table 1)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-12__neon.jpg|image]] |
 | S-46 | 13: Ethical approval | Not reported | Gemini 4 Neon (high) | n/a |  | Neon rates this not-reported with high confidence (one rater). | none |
-| S-47 | 14a: Funding | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98 · Liquid d1.2-ultra 0.96 | Title page, Funding; PDF p. 1 | "Funding: The research activities of RC2NB (Research Center for Clinical Neuroimmunology and Neuroscience Basel) are supported by the University Hospital and the University of Basel and the Foundation Clinical Neuroimmunology and Neuroscience Basel, including grants from Novartis and Roche." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14a__neon.jpg|image]] |
-| S-48 | 14b: Conflicts of interest | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98 · Liquid d1.2-ultra 0.95 | Declaration of competing interest; PDF p. 10 | "There are no competing interests for any author." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14b__neon.jpg|image]] |
+| S-47 | 14a: Funding | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98; Liquid d1.2-ultra 0.96 | Title page, Funding; PDF p. 1 | "Funding: The research activities of RC2NB (Research Center for Clinical Neuroimmunology and Neuroscience Basel) are supported by the University Hospital and the University of Basel and the Foundation Clinical Neuroimmunology and Neuroscience Basel, including grants from Novartis and Roche." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14a__neon.jpg|image]] |
+| S-48 | 14b: Conflicts of interest | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98; Liquid d1.2-ultra 0.95 | Declaration of competing interest; PDF p. 10 | "There are no competing interests for any author." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14b__neon.jpg|image]] |
 | S-49 | 14c: Protocol | Not reported | Gemini 4 Neon (high) | n/a |  | Neon rates this not-reported with high confidence (one rater). | none |
 | S-50 | 14d: Registration | Not reported | Gemini 4 Neon (high) | n/a |  | Neon rates this not-reported with high confidence (one rater). | none |
-| S-51 | 14e: Data availability | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98 · Liquid d1.2-ultra 0.95 | Methods, Section 2.3.3; PDF p. 5 | "Codes and data are openly available on GitHub [29]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14e__neon.jpg|image]] |
-| S-52 | 14f: Code availability | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99 · Liquid d1.2-ultra 0.97 | Methods, Section 2.3.3; PDF p. 5 | "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14f__neon.jpg|image]] |
+| S-51 | 14e: Data availability | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.98; Liquid d1.2-ultra 0.95 | Methods, Section 2.3.3; PDF p. 5 | "Codes and data are openly available on GitHub [29]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14e__neon.jpg|image]] |
+| S-52 | 14f: Code availability | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99; Liquid d1.2-ultra 0.97 | Methods, Section 2.3.3; PDF p. 5 | "Codes and data are openly available on GitHub [29]. All prompt templates are in the Supplement." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-14f__neon.jpg|image]] |
 | S-53 | 15: Patient/public involvement | Not reported | Gemini 4 Neon (low); GPT-6.2 Sol (high) | n/a |  | Neon reported low confidence (not-reported); the fallback rater Sol rates this not-reported. | none |
-| S-54 | 16a: Flow of data | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.66 · Liquid d1.2-ultra 0.71 | Results, Section 3.3; PDF p. 8 | "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too long. Claude-2 was able to process all publications. GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined due to its context length." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16a__neon.jpg|image]] |
-| S-55 | 16b: Characteristics | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.68 · Liquid d1.2-ultra 0.56 | Methods, Section 2.1; PDF p. 2 | "For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by Cullis and colleagues) [14]. PRIS- MA contains 27 items and AMSTAR 11 items (Supplement), rated as no/yes/not applicable (NA) [1,2]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16b__neon.jpg|image]] |
-| S-56 | 16c: Distribution comparison | Not applicable | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.75 · Liquid d1.2-ultra 0.80 | Methods, Section 2.2, Table 1; PDF p. 2 | "We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16c__neon.jpg|image]] |
-| S-57 | 16d: N per analysis | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.82 · Liquid d1.2-ultra 0.76 | Results, Table 2; PDF p. 5 | "(2) Claude-2 0.51 (0.47e0.55) 2116/3024 (70%, 68%e72%) 0.83 (0.80e0.85) 2695/3024 (89%, 87%e91%)" | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16d__neon.jpg|image]] |
-| S-58 | 18: LLM updating | Partial | Gemini 4 Neon (low); GPT-6.2 Sol (medium) | Perplexity Decider 1.3 0.57 · Liquid d1.2-ultra 0.76 | Methods, LLMs; PDF p. 3 | "While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision capabilities yet." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-18__sol.jpg|image]] |
-| S-59 | Ablation Experiment(s) | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.77 · Liquid d1.2-ultra 0.80 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "By consecutively increasing the consistency threshold from 5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/ablation-experiments__neon.jpg|image]] |
-| S-60 | Confidence Intervals | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99 · Liquid d1.2-ultra 0.95 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Bootstrapping with 1000 resamples on the publicationlevel was performed to derive 95% CIs." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/confidence-intervals__neon.jpg|image]] |
-| S-61 | Chance-Corrected Metrics | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.90 · Liquid d1.2-ultra 0.92 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/chance-corrected-metrics__neon.jpg|image]] |
-| S-62 | Study Type | Exploratory | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00 · Perplexity Decider 1.3 0.16 · Liquid d1.2-ultra 0.54 | Discussion, 4.2. Outlook; PDF p. 10 | "To validate the utility of LLMs for assessing PRISMA and AMSTAR in the humaneAI collaboration approach that we propose, they should be evaluated prospectively against a traditional consensus process within the workflow of a new review with a preregistered protocol in a confirmatory fashion." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/study-type__neon.jpg|image]] |
-| S-63 | Effect size | Addressed | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00 · Perplexity Decider 1.3 0.15 · Liquid d1.2-ultra 0.57 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/effect-size__neon.jpg|image]] |
+| S-54 | 16a: Flow of data | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.66; Liquid d1.2-ultra 0.71 | Results, Section 3.3; PDF p. 8 | "Claude-3-Opus could persistently not process 3 of 112 (2.7%) publications for PRISMA and AMSTAR because of the output being blocked by Anthropic’s content filtering policy or being too long. Claude-2 was able to process all publications. GPT-4 could not process 3 lengthy publications (2.7%) for PRISMA and AMSTAR combined due to its context length." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16a__neon.jpg|image]] |
+| S-55 | 16b: Characteristics | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.68; Liquid d1.2-ultra 0.56 | Methods, Section 2.1; PDF p. 2 | "For reporting and methodological rigor, we used human assessments of PRISMA and AMSTAR for 112 systematic reviews and meta-analyses in the field of pediatric surgery (data kindly shared by Cullis and colleagues) [14]. PRIS- MA contains 27 items and AMSTAR 11 items (Supplement), rated as no/yes/not applicable (NA) [1,2]." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16b__neon.jpg|image]] |
+| S-56 | 16c: Distribution comparison | Not applicable | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.75; Liquid d1.2-ultra 0.80 | Methods, Section 2.2, Table 1; PDF p. 2 | "We used 4 proprietary LLMs (Anthropic’s Claude-3- Opus and Claude-2 [18,19] and OpenAI’s GPT-4 and GPT-3.5 [20,21]) and 1 open-source LLM (Mistral AI’s Mixtral-8x22B [22]), Table 1." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16c__neon.jpg|image]] |
+| S-57 | 16d: N per analysis | Fully | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.82; Liquid d1.2-ultra 0.76 | Results, Table 2; PDF p. 5 | "(2) Claude-2 0.51 (0.47e0.55) 2116/3024 (70%, 68%e72%) 0.83 (0.80e0.85) 2695/3024 (89%, 87%e91%)" | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-16d__neon.jpg|image]] |
+| S-58 | 18: LLM updating | Partial | Gemini 4 Neon (low); GPT-6.2 Sol (medium) | Perplexity Decider 1.3 0.57; Liquid d1.2-ultra 0.76 | Methods, LLMs; PDF p. 3 | "While later versions of GPT-4 were also multimodal, the version we used (gpt-4-32k-0613) had no vision capabilities yet." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/tripod-18__sol.jpg|image]] |
+| S-59 | Ablation Experiment(s) | Partial | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.77; Liquid d1.2-ultra 0.80 | Results, 3.1.3. Combined LLMs: consistency approach; PDF p. 7 | "By consecutively increasing the consistency threshold from 5/9 to finally 9/9, accuracies and deferring fractions increased gradually (Fig 3)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/ablation-experiments__neon.jpg|image]] |
+| S-60 | Confidence Intervals | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.99; Liquid d1.2-ultra 0.95 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Bootstrapping with 1000 resamples on the publicationlevel was performed to derive 95% CIs." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/confidence-intervals__neon.jpg|image]] |
+| S-61 | Chance-Corrected Metrics | Addressed | Gemini 4 Neon (high) | Perplexity Decider 1.3 0.90; Liquid d1.2-ultra 0.92 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/chance-corrected-metrics__neon.jpg|image]] |
+| S-62 | Study Type | Exploratory | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00; Perplexity Decider 1.3 0.16; Liquid d1.2-ultra 0.54 | Discussion, 4.2. Outlook; PDF p. 10 | "To validate the utility of LLMs for assessing PRISMA and AMSTAR in the humaneAI collaboration approach that we propose, they should be evaluated prospectively against a traditional consensus process within the workflow of a new review with a preregistered protocol in a confirmatory fashion." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/study-type__neon.jpg|image]] |
+| S-63 | Effect size | Addressed | Gemini 4 Neon (high) | GPT-6.2 Sol 0.00; Perplexity Decider 1.3 0.15; Liquid d1.2-ultra 0.57 | Methods, 2.3.1. Agreement with human consensus; PDF p. 3 | "Our main outcome was agreement with human consensus measured by accuracy (agreement fraction, i.e., the proportion of identical ratings between rater and human consensus) and Cohen’s kappa." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/effect-size__neon.jpg|image]] |
 | S-64 | Exact p-values | Not addressed | Gemini 4 Neon (high) | n/a | Results | Neon rates this not-addressed with high confidence (one rater). | none |
-| S-65 | Hype/spin | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.62 · Liquid d1.2-ultra 0.60 | 5. Conclusion; PDF p. 10 | "Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/spin__neon.jpg|image]] |
+| S-65 | Hype/spin | Addressed | Gemini 4 Neon (medium) | Perplexity Decider 1.3 0.62; Liquid d1.2-ultra 0.60 | 5. Conclusion; PDF p. 10 | "Current LLMs alone appraised evidence substantially worse than humans. Pairing a first human rater with an LLM as humaneAI collaboration may reduce workload for the second human rater for the assessment of reporting (PRISMA) and methodological rigor (AMSTAR) while maintaining very high accuracy but not for more complex tasks such as assessing pragmatism of clinical trials (PRE- CIS-2)." | [[pipeline/provenance/quality-signal-screenshots/woelfleBenchmarkingHumanAICollaboration2024/spin__neon.jpg|image]] |
 
 </details>
 
 
+<!-- properties-table -->
 <details class="provenance-quiet">
-<summary>Property sources (where each value in the Properties above came from)</summary>
+<summary>Properties (every value in the Properties panel above)</summary>
 
-| Property | Source |
-| --- | --- |
-| `dg_type` | template |
-| `status` | write_src.py |
-| `keywords` | not extracted by the pipeline yet |
-| `rating` | set by JP after review |
-| `tags` | quality-signals export (signal tag plus rating) |
-| `doi` | extraction (picost) |
-| `license` | link check in the provenance store |
-| `license_source` | n/a |
-| `oa_status` | needs the open-access lookup (oa_lookup.py) |
-| `citationCount` | OpenAlex, provenance store |
-| `citationCountSource` | n/a |
-| `predatoryPublisherFlag` | not checked |
-| `critiqueStatus` | not checked |
-| `authors` | extraction (picost) |
-| `authorTrackRecord` | OpenAlex, provenance store |
-| `pubType` | provenance store |
-| `selfCitationRate` | provenance store |
-| `selfCitationChecked` | provenance store |
-| `doajListed` | DOAJ, provenance store |
-| `pubpeerCommentCount` | PubPeer, provenance store |
-| `crossNodeChecked` | needs the cross-node check |
-| `crossNodeCorroborated` | needs the cross-node check |
-| `nameConsistency` | not checked |
-| `nameConsistencyNote` | n/a |
-| `apaTitle` | extraction (picost) |
-| `apaContainer` | extraction (picost) |
-| `apaYear` | extraction (picost) |
-| `apaVolume` | needs the Crossref record |
-| `apaArticleNumber` | needs the Crossref record |
-| `apaLandingUrl` | built from the DOI |
-| `apaAuthors` | extraction (picost) |
-| `peerReviewStatus` | provenance store |
-| `peerReviewNote` | provenance store |
-| `curatedWithModel` | call log of the run |
-| `curatedWithModelDate` | call log of the run |
-| `citekey` | vault |
-| `nodeTypeId` | Discourse Graph node type of Source pages |
-| `nodeInstanceId` | new time-ordered id (UUID 7) on first write, kept on every rewrite |
+| Property | Value | Source |
+| --- | --- | --- |
+| `dg_type` | Source | template |
+| `status` | test, not validated | write_src.py |
+| `cssclasses` | src-page |  |
+| `displayTitle` | Woelfle et al. 2024 - Benchmarking Human-AI Collaboration |  |
+| `keywords` | not available | not extracted by the pipeline yet |
+| `rating` | not rated | set by JP after review |
+| `tags` | dg/source; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/low-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/partial; rigor/prompt-engineering/addressed; rigor/confidence-intervals/addressed; rigor/chance-corrected-metrics/addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/addressed; top/repository-check/addressed | quality-signals export (signal tag plus rating) |
+| `doi` | 10.1016/j.jclinepi.2024.111533 | extraction (picost) |
+| `license` | http://creativecommons.org/licenses/by/4.0/ | link check in the provenance store |
+| `license_source` | provenance link check | n/a |
+| `oa_status` | not available | needs the open-access lookup (oa_lookup.py) |
+| `citationCount` | 61 | OpenAlex, provenance store |
+| `citationCountSource` | OpenAlex | n/a |
+| `predatoryPublisherFlag` | not available | not checked |
+| `critiqueStatus` | not available | not checked |
+| `authors` | Tim Woelfle; Julian Hirt; Perrine Janiaud; Ludwig Kappos; John P.A. Ioannidis; Lars G. Hemkens | extraction (picost) |
+| `authorTrackRecord` | OpenAlex lists no retracted research works for the 6 authors with an OpenAlex id. 1 letter, editorial, erratum or retraction-notice record(s) were ignored. | OpenAlex, provenance store |
+| `pubType` | journal-article | provenance store |
+| `selfCitationRate` | 0.077 | provenance store |
+| `selfCitationChecked` | 3 of 39 references had author metadata sharing an author | provenance store |
+| `doajListed` | False | DOAJ, provenance store |
+| `pubpeerCommentCount` | 0 | PubPeer, provenance store |
+| `crossNodeChecked` | not available | needs the cross-node check |
+| `crossNodeCorroborated` | not available | needs the cross-node check |
+| `nameConsistency` | not available | not checked |
+| `nameConsistencyNote` | not available | n/a |
+| `apaTitle` | Benchmarking Human–AI collaboration for common evidence appraisal tools | extraction (picost) |
+| `apaContainer` | Journal of Clinical Epidemiology 175 (2024) 111533 | extraction (picost) |
+| `apaYear` | 2024 | extraction (picost) |
+| `apaVolume` | not available | needs the Crossref record |
+| `apaArticleNumber` | not available | needs the Crossref record |
+| `apaLandingUrl` | https://doi.org/10.1016/j.jclinepi.2024.111533 | built from the DOI |
+| `apaAuthors` | Tim Woelfle; Julian Hirt; Perrine Janiaud; Ludwig Kappos; John P.A. Ioannidis; Lars G. Hemkens | extraction (picost) |
+| `peerReviewStatus` | peer-reviewed | provenance store |
+| `peerReviewNote` | Published as journal-article in Journal of Clinical Epidemiology (2024), a venue of type journal in OpenAlex. | provenance store |
+| `curatedWithModel` | Gemini 4 Neon, GPT-6.2 Sol, Claude Sonnet 5.5 | call log of the run |
+| `curatedWithModelDate` | 2026-11-28 | call log of the run |
+| `citekey` | woelfleBenchmarkingHumanAICollaboration2024 | vault |
+| `nodeTypeId` | node_WloBZlAOaEodMKQ82S_Dn | Discourse Graph node type of Source pages |
+| `nodeInstanceId` | 01a224c1-b879-747f-ad51-464e40d87ca9 | new time-ordered id (UUID 7) on first write, kept on every rewrite |
+| `title` | Benchmarking Human–AI collaboration for common evidence appraisal tools |  |
+| `venue` | Journal of Clinical Epidemiology 175 (2024) 111533 |  |
+| `written_by` | GPT-6.2 Sol (gpt-6.2-sol, medium effort, batch) |  |
+| `prompt` | src-write-v3 |  |
+| `judged_by` | Gemini 4 Neon (gemini-4-neon, medium effort, batch) |  |
+| `run_id` | 2026-11-27_batch02 |  |
+| `checked_by` | write_src.py checks only; no human has read this page |  |
+| `queNodes` | Q-Q8: 01a224db-5f7d-76bb-ac3d-000bbaf5a417; Q-Q7: 01a224db-5f7d-7605-a645-6a8d4abeb2ab; Q-Q2: 01a224db-5f7c-75e9-8ba5-414d2beef661; Q-Q3: 01a224db-5f7c-7edb-81fc-2557ba81609b; Q-Q4: 01a224db-5f7d-7cfb-8a36-9a067df15a38; Q-Q5: 01a224db-5f7d-7bf2-b772-bb7d4351109c; Q-Q1: 01a224db-5f7c-7e7d-86aa-1edd04847795 |  |
+| `evdNodes` | E-F11: 01a224db-5f72-7e3f-8efd-de2121c21b0d; E-F4: 01a224db-5f6c-7fc3-b7fa-026028e3004b; E-F14: 01a224db-5f75-7b73-b607-1cbc3092fb1d; E-F8: 01a224db-5f6f-7da9-8a80-410309d5e1ad; E-F12: 01a224db-5f73-7c8e-b2cb-94a7f5039bc2; E-F16: 01a224db-5f76-79d5-9aa7-8ddfe857e9fb; E-F3: 01a224db-5f6b-7978-91bd-a94542a98b47; E-F1: 01a224db-5f68-74dd-a9c8-10f2c3639218; E-F2: 01a224db-5f6a-75df-ae45-fa6f110f87db; E-F10: 01a224db-5f71-7d2e-bdaa-505f54e4038e; E-F18: 01a224db-5f79-7f57-b032-c21bf6751585; E-F13: 01a224db-5f74-7eb2-9192-c466c2aef53e; E-F15: 01a224db-5f75-7e52-9bbe-ab99c72c3ce8; E-F19: 01a224db-5f7a-7193-a6fb-a7c77ea0d062; E-F17: 01a224db-5f78-7106-a99d-0dff304170aa; E-F6: 01a224db-5f6e-7719-bff7-ff9e60339a24; E-F5: 01a224db-5f6d-74a5-bb8c-d30d051b0f69; E-F9: 01a224db-5f70-7ce0-97a5-5a6a411505a6; E-F7: 01a224db-5f6f-796f-b214-50882a0a88c2 |  |
+| `clmNodes` | C-C4b: 01a22594-5365-706c-ab20-0bbb4050c9b6; C-C4a: 01a22594-52cd-7343-8e0a-c5fd6487023d; C-C4c: 01a22594-5404-7038-b386-efefb115fd18; C-C3: 01a225e8-632b-78f6-8367-35d9f3adece0; C-C1a: 01a22594-50cb-7f3f-81cc-494dee6ac774; C-C1b: 01a22594-5273-79d3-be46-f20ca331840e; C-C1c: 01a22594-529f-72ee-b58f-4e35dde3d65f; C-C2: 01a225e8-6309-724e-8bdc-51eba0be7a98; C-C5: 01a22594-54a7-7b99-919a-292456290cea |  |
+| `cvtNodes` | V-V7: 01a224db-5f87-74f4-9970-4dbdce4303f1; V-V2: 01a224db-5f83-7b44-ab83-4653d41c49b2; V-V6: 01a224db-5f86-713f-a2bc-20241d211707; V-V1: 01a224db-5f82-73bc-8d7b-552dfd649d5a; V-V3: 01a224db-5f84-7a44-8316-a40963e7fc84; V-V5: 01a224db-5f85-7339-8545-91960e427768; V-V9: 01a224db-5f89-7d8b-9aa6-9949a7074452; V-V8: 01a224db-5f88-768a-80f0-ee161ee24ec8; V-V4: 01a224db-5f85-7b2f-a866-ee49f17dfdde |  |
 
 </details>
 

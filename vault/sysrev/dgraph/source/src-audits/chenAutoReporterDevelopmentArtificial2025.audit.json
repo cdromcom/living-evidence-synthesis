@@ -1,0 +1,1236 @@
+{
+ "status": "test, not validated",
+ "citekey": "chenAutoReporterDevelopmentArtificial2025",
+ "citekey_resolution": {
+  "citekey": "chenAutoReporterDevelopmentArtificial2025",
+  "how": "generated",
+  "doi": "10.1093/jamia/ocaf223",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.1093/jamia/ocaf223",
+   "arxiv_id": null,
+   "first_author": "chen",
+   "title": "AutoReporter: development of an artificial intelligence tool for automated assessment of research reporting guideline adherence",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-05_o3-e4b-h1a",
+ "paper_folder": "Chen-et-al-2025-AutoReporter-Development-and-val",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H1-reporting-guidelines-and-misreporting/Chen et al. - 2025 - AutoReporter Development and validation of an LLM-based tool for automated research reporting.pdf",
+  "sha256": "a5b8601f27453d9aa8dca42c2be7b74d29870272b06556de1bed1200f836ab84"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "partly": 2,
+   "supported": 4
+  }
+ },
+ "cost": {
+  "tokens_in": 36202,
+  "tokens_out": 3289,
+  "usd_batch_price": 0.0526,
+  "judge_usd_batch_price": 0.057,
+  "tools_usd_batch_price": 0.0025,
+  "seconds_submit_to_answer": 148.3
+ },
+ "date_utc": "2026-12-06T20:48:44+00:00",
+ "summary": {
+  "flags_for_human_examination": 10,
+  "numbers": {
+   "found_in_paper": 44
+  },
+  "quotes": {
+   "located": 3
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "matched": 21,
+    "cells": 21
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 5,
+   "ok": 8,
+   "not_on_cited_page": 1
+  },
+  "copied_tables": 1,
+  "summary_words": 100,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C2",
+   "C-C3",
+   "C-C4",
+   "E-F1",
+   "E-F3",
+   "E-F4",
+   "E-F6",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "V-V1",
+   "V-V2",
+   "V-V3"
+  ],
+  "left_out": [
+   "C-C1c",
+   "C-C1d",
+   "E-F10",
+   "E-F11",
+   "E-F2",
+   "E-F5",
+   "E-F7",
+   "V-V4"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 4,
+   "PLMs": 1,
+   "Datasets": 2,
+   "Scripts & Packages": 1,
+   "Instruments & Guidelines": 1
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word SPIRIT"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['100', '100'] has no table, figure or page citation",
+   "context": "**Sample.** The source corpus contained 100 English randomized trial reports and 100 English randomized trial protocols (Section Datasets, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['10', '20', '20', '20'] has no table, figure or page citation",
+   "context": "**Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, p."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['91.077', '81.0'] not printed in ['Table 1, p. 13']",
+   "context": "Its SPIRIT macro F1 was 91.077% versus 81.0% for fine-tuned PubMedBERT (Table 1, p. 13)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['91.8', '10,710', '506'] has no table, figure or page citation",
+   "context": "[[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710 h"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.6', '9', '10'] has no table, figure or page citation",
+   "context": "For those checks, Cohen’s kappa, which measures agreement beyond chance, exceeded 0.6 in 9 of 10 reviews (Section Results, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['73.10', '10', '100'] has no table, figure or page citation",
+   "context": "**Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward (Secti"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F4: judged partly",
+   "reason": "The CONSORT accuracy, macro F1, and micro F1 numbers match Table 1 on page 12, but the bullet's claim that \"The automatic check’s crop omitted that row, so the comparison was not yet confirmed by a human in that check\" is not in the material, which lists review_status as \"content verified by JP\".",
+   "bullet": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% ("
+  },
+  {
+   "kind": "judge",
+   "what": "E-F6: judged partly",
+   "reason": "All SPIRIT accuracy and macro F1 numbers match Table 1 on pages 12 and 13, but the bullet describes the comparator as \"fine-tuned PubMedBERT\" while the material only calls it \"SOTA PubMedBERT\" or \"PubMedBERT\".",
+   "bullet": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "SPIRIT"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C2",
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F3",
+    "E-F4",
+    "E-F6",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "V-V1",
+    "V-V2",
+    "V-V3"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Tools.** GPT-4o: a general-purpose model used for comparison."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Tools.** GPT-4o-mini: a smaller general-purpose model used for comparison."
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- **Sample.** The source corpus contained 100 English randomized trial reports and 100 English randomized trial protocols (Section Datasets, p. 3)."
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- **Sample.** The source corpus contained 100 English randomized trial reports and 100 English randomized trial protocols (Section Datasets, p. 3)."
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     14
+    ],
+    "context": "- **Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, "
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, "
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, "
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- **Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, "
+   },
+   {
+    "number": "90.090",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     12
+    ],
+    "context": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p"
+   },
+   {
+    "number": "91.650",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     12
+    ],
+    "context": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p"
+   },
+   {
+    "number": "87.342",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p"
+   },
+   {
+    "number": "85.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p"
+   },
+   {
+    "number": "90.090",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     12
+    ],
+    "context": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p"
+   },
+   {
+    "number": "92.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- [[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p"
+   },
+   {
+    "number": "92.071",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "90.336",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "86.978",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "83.451",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     13
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "91.077",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "81.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     13
+    ],
+    "context": "- [[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 8"
+   },
+   {
+    "number": "91.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     12
+    ],
+    "context": "- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710"
+   },
+   {
+    "number": "10,710",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710"
+   },
+   {
+    "number": "506",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710"
+   },
+   {
+    "number": "0.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710"
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     8,
+     9,
+     10
+    ],
+    "context": "- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     14
+    ],
+    "context": "- [[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710"
+   },
+   {
+    "number": "0.821",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Primary: BenchReport performance varied across reviews.** Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in"
+   },
+   {
+    "number": "0.979",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Primary: BenchReport performance varied across reviews.** Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in"
+   },
+   {
+    "number": "0.590",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Primary: BenchReport performance varied across reviews.** Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in"
+   },
+   {
+    "number": "0.957",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- [[E-F9]] **Primary: BenchReport performance varied across reviews.** Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in"
+   },
+   {
+    "number": "73.10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward (Sec"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     14
+    ],
+    "context": "- **Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward (Sec"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     5
+    ],
+    "context": "- **Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward (Sec"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "context": "- [[E-F1]] **Secondary: Retrieval did not improve CONSORT validation.** For o3-mini, no retrieval beat BM25S and hybrid retrieval and was comparable to contextual retriev"
+   },
+   {
+    "number": "617.259",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "0.676",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "868.741",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "5.721",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "544.512",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "0.653",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "884.151",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   },
+   {
+    "number": "5.710",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1,"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "only text motivating future evaluation of multilingual competency.",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "tuning or RAG may still improve performance in technical fields.",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agent",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 100,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 12,
+    "printed_page": "12",
+    "cells": 21,
+    "matched": 21,
+    "by_result": {
+     "exact": 21
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "100",
+     "100"
+    ],
+    "sentence": "**Sample.** The source corpus contained 100 English randomized trial reports and 100 English randomized trial protocols (Section Datasets, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "10",
+     "20",
+     "20",
+     "20"
+    ],
+    "sentence": "**Sample.** The authors used 10 reports for prompt development, 20 for validation, and separate test sets of 20 reports and 20 protocols (Section Evaluation Procedure, p."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "90.090",
+     "91.650"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 12"
+    ],
+    "sentence": "[[E-F4]] **Primary: CONSORT results depended on the metric.** On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p. "
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "87.342",
+     "85.8"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 12"
+    ],
+    "sentence": "Its macro F1, which balances precision and recall with equal weight per class, was 87.342% versus PubMedBERT’s 85.8% on CONSORT (Table 1, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "90.090",
+     "92.1"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 12"
+    ],
+    "sentence": "For CONSORT, o3-mini’s micro F1, which pools decisions, was lower than PubMedBERT’s: 90.090% versus 92.1% (Table 1, p. 12)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "92.071",
+     "90.336",
+     "86.978",
+     "83.451"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 12"
+    ],
+    "sentence": "[[E-F6]] **Primary: o3-mini led on SPIRIT protocol checks.** Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 83."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "91.077",
+     "81.0"
+    ],
+    "missing": [
+     "91.077",
+     "81.0"
+    ],
+    "cited": [
+     "Table 1, p. 13"
+    ],
+    "sentence": "Its SPIRIT macro F1 was 91.077% versus 81.0% for fine-tuned PubMedBERT (Table 1, p. 13)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "91.8",
+     "10,710",
+     "506"
+    ],
+    "sentence": "[[E-F8]] **Primary: BenchReport ratings largely matched human judgments.** On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710 h"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.6",
+     "9",
+     "10"
+    ],
+    "sentence": "For those checks, Cohen’s kappa, which measures agreement beyond chance, exceeded 0.6 in 9 of 10 reviews (Section Results, p. 5)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.821",
+     "0.979"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 14"
+    ],
+    "sentence": "[[E-F9]] **Primary: BenchReport performance varied across reviews.** Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in S"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.590",
+     "0.957"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 14"
+    ],
+    "sentence": "Kappa for the same checks ranged from 0.590 in McCord to 0.957 in Sucha (Table 2, p. 14)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "73.10",
+     "10",
+     "100"
+    ],
+    "sentence": "**Primary: The tool scored its own revision pilot.** AutoReporter rated mean PRISMA adherence at 73.10% before revisions and rated all 10 reviews at 100% afterward (Secti"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "617.259",
+     "0.676",
+     "868.741",
+     "5.721"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 12"
+    ],
+    "sentence": "**Secondary: o3-mini cost less than o1.** Per CONSORT report, o3-mini averaged 617.259 seconds and US$0.676, compared with 868.741 seconds and US$5.721 for o1 (Table 1, p"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "544.512",
+     "0.653",
+     "884.151",
+     "5.710"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 13"
+    ],
+    "sentence": "Per SPIRIT protocol, o3-mini averaged 544.512 seconds and US$0.653, compared with 884.151 seconds and US$5.710 for o1 (Table 1, p. 13)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "partly",
+     "reason": "The CONSORT accuracy, macro F1, and micro F1 numbers match Table 1 on page 12, but the bullet's claim that \"The automatic check’s crop omitted that row, so the comparison was not yet confirmed by a human in that check\" is not in the material, which lists review_status as \"content verified by JP\"."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "partly",
+     "reason": "All SPIRIT accuracy and macro F1 numbers match Table 1 on pages 12 and 13, but the bullet describes the comparator as \"fine-tuned PubMedBERT\" while the material only calls it \"SOTA PubMedBERT\" or \"PubMedBERT\"."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "All BenchReport counts, the 91.8% weighted mean accuracy, and the Cohen's kappa threshold in 9 of 10 reviews match the node, numbers list, and Results text span on page 5."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The accuracy and Cohen's kappa values for McCord and Sucha match Table 2 on page 14, the numbers list, and the verbatim spans."
+    },
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "The retrieval and prompting comparisons for o3-mini and GPT-4o-mini on CONSORT validation match the node, finding statement, and verbatim spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The bullet accurately reflects the verbatim spans reporting no differences between generalist and reasoning LLMs and zero-shot non-inferiority on CONSORT and SPIRIT tests, as well as the discrepancy with the extracted finding's \"between splits\" wording."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "label": "QUE Q-Q1 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "prose": "How accurately can a large language model (LLM) check whether research reports meet reporting guidelines?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "label": "QUE Q-Q2 - How accurately can LLMs evaluate research reports' alignment with reporting guidelines",
+    "prose": "How closely do automated checks of manuscript reporting match human ratings?"
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary CONSORT results depended on the metric",
+    "label": "EVD E-F4 - o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT, trailing o1 but beating GPT-4o, GPT-4o-mini and PubMedBERT overall (F1 score 87.3% vs. 89.3%, 79.2%, 74.4%, 85.8%; pooled items vs. PubMedBERT 90.1% vs. 92.1%).",
+    "headline": "Primary: CONSORT results depended on the metric",
+    "level": null,
+    "result": "On CONSORT checks against human ratings, o3-mini reached 90.090% accuracy, below o1 at 91.650% (Table 1, p. 12). Its macro F1, which balances precision and recall with equal weight per class, was 87.342% versus PubMedBERT’s 85.8% on CONSORT (Table 1, p. 12). For CONSORT, o3-mini’s micro F1, which pools decisions, was lower than PubMedBERT’s: 90.090% versus 92.1% (Table 1, p. 12). The automatic check’s crop omitted that row, so the comparison was not yet confirmed by a human in that check."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary o3-mini led on SPIRIT protocol checks",
+    "label": "EVD E-F6 - o3-mini zero-shot checked 20 SPIRIT-CONSORT-TM trial protocols for SPIRIT adherence, beating o1, GPT-4o, GPT-4o-mini and PubMedBERT (F1 score 91.1% vs. 89.2%, 85.1%, 81.1% and 81.0%, respectively).",
+    "headline": "Primary: o3-mini led on SPIRIT protocol checks",
+    "level": null,
+    "result": "Against human SPIRIT ratings, o3-mini had 92.071% accuracy versus 90.336% for o1, 86.978% for GPT-4o, and 83.451% for GPT-4o-mini (Table 1, p. 12). Its SPIRIT macro F1 was 91.077% versus 81.0% for fine-tuned PubMedBERT (Table 1, p. 13)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary BenchReport ratings largely matched human judgments",
+    "label": "EVD E-F8 - AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport and largely agreed with human raters (weighted accuracy 91.8%; Cohen's kappa above 0.6 in 9 of 10 reviews).",
+    "headline": "Primary: BenchReport ratings largely matched human judgments",
+    "level": null,
+    "result": "On BenchReport guideline checks, AutoReporter had 91.8% weighted mean accuracy against 10,710 human ratings for 506 research reports (Section Results, p. 5). For those checks, Cohen’s kappa, which measures agreement beyond chance, exceeded 0.6 in 9 of 10 reviews (Section Results, p. 5)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Primary BenchReport performance varied across reviews",
+    "label": "EVD E-F9 - AutoReporter used o3-mini zero-shot to check reporting in 506 clinical research reports from BenchReport, with agreement against human ratings varying by review (Cohen's kappa 0.590-0.957; F1 score 0.791-0.978).",
+    "headline": "Primary: BenchReport performance varied across reviews",
+    "level": null,
+    "result": "Against human guideline ratings, AutoReporter’s accuracy was 0.821 in McCord compared with 0.979 in Sucha (Table 2, p. 14). Kappa for the same checks ranged from 0.590 in McCord to 0.957 in Sucha (Table 2, p. 14)."
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary Retrieval did not improve CONSORT validation",
+    "label": "EVD E-F1 - gpt-o3-mini and gpt-4o-mini checked 20 SPIRIT-CONSORT-TM trial reports for CONSORT zero-shot was non-inferior to few-shot; no retrieval beat BM25S and hybrid and matched contextual for gpt-o3-mini, with no accuracy gap for gpt-4o-mini.",
+    "headline": "Secondary: Retrieval did not improve CONSORT validation",
+    "level": null,
+    "result": "For o3-mini, no retrieval beat BM25S and hybrid retrieval and was comparable to contextual retrieval on CONSORT accuracy. GPT-4o-mini showed no accuracy differences across retrieval options. The authors reported that prompts without examples were not worse than prompts with examples for either model."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Secondary The paper compares models, not splits",
+    "label": "EVD E-F3 - gpt-4o-mini and gpt-o3-mini scored similarly when checking CONSORT on two sets of 20 SPIRIT-CONSORT-TM trial reports, and zero-shot was non-inferior to few-shot for CONSORT reports and SPIRIT protocols.",
+    "headline": "Secondary: The paper compares models, not splits",
+    "level": null,
+    "result": "The paper reports no differences in CONSORT accuracy, precision, or recall between the general-purpose and reasoning models in this analysis. It also reports that prompts without examples were not worse than those with examples on the CONSORT and SPIRIT tests. The extracted split-to-split comparison differs from the paper’s wording."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines",
+    "label": "CLM C-C1a - Zero-shot LLMs can match few-shot LLMs when checking adherence to reporting guidelines.",
+    "prose": "Prompts without examples can match prompts with examples on reporting checks. The authors observed this on CONSORT and SPIRIT."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Reasoning LLMs can check reporting adherence as accurately without retrieval as with it",
+    "label": "CLM C-C1b - Reasoning LLMs can check reporting adherence as accurately without retrieval as with it.",
+    "prose": "A reasoning model can check reporting without retrieving selected passages. On CONSORT validation, giving o3-mini the article without retrieval matched the contextual method and beat the keyword and hybrid methods."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs without fine-tuning can match fine-tuned models at checking reporting adherence",
+    "label": "CLM C-C2 - LLMs without fine-tuning can match fine-tuned models at checking reporting adherence.",
+    "prose": "An LLM without task-specific fine-tuning can compete with fine-tuned PubMedBERT. The comparison favored o3-mini on SPIRIT, but the CONSORT result depended on the metric."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can assess reporting adherence accurately across biomedical guidelines, fields, and article types",
+    "label": "CLM C-C3 - LLMs can assess reporting adherence accurately across biomedical guidelines, fields, and article types.",
+    "prose": "AutoReporter can check reporting across biomedical guidelines, fields, and article types. Its agreement with human ratings varied by review, so the overall result does not predict performance for every guideline."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can automate checks of reporting completeness without fine-tuning or retrieval",
+    "label": "CLM C-C4 - LLMs can automate checks of reporting completeness without fine-tuning or retrieval.",
+    "prose": "AutoReporter can automate item-by-item screening without fine-tuning or retrieval. In practice, its flags can guide human review rather than replace it."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - English text only",
+    "label": "CVT V-V1 - The evaluations used only English text, so they do not establish performance in other languages.",
+    "quote": "\"only text motivating future evaluation of multilingual competency.\" (p. 6)",
+    "headline": "English text only",
+    "prose": "The benchmarks do not establish performance in other languages. The authors note that they used"
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Specialized fields may need different methods",
+    "label": "CVT V-V2 - Zero-shot checks rely on the model's biomedical language knowledge, so retrieval or fine-tuning may still help in specialized fields.",
+    "quote": "\"tuning or RAG may still improve performance in technical fields.\" (p. 6)",
+    "headline": "Specialized fields may need different methods",
+    "prose": "The study does not rule out gains from fine-tuning or retrieval-augmented generation (RAG) in more technical fields. The authors note that"
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - A quote does not verify a judgment",
+    "label": "CVT V-V3 - Quoting supporting text does not verify the reasoning behind each reporting judgment.",
+    "quote": "\"Although AutoReporter quotes supporting text, verifying the logical rationale behind each decision or adding self-verification through agentic workflows could increase interpretability.\" (p. 6)",
+    "headline": "A quote does not verify a judgment",
+    "prose": "A passage can be relevant without showing that the report meets every part of a checklist item."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "chenAutoReporterDevelopmentArtificial2025-src-table1-p12.png",
+    "pdf_page": 12,
+    "bbox": [
+     60.9,
+     67.4,
+     546.6,
+     687.3
+    ],
+    "caption": "Table 1. Classification and operative metrics of the zero-shot, no RAG retrieval prompt method applied to reasoning (o1, o3-mini) and general-purpose (gpt-4o, gpt-4o-mini) LLMs compared to the state-of-the-art PubMedBERT model using the CONSORT Test and SPIRIT Test dataset splits.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1350,
+     1723
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "chenAutoReporterDevelopmentArtificial2025-src-table2-p14.png",
+    "pdf_page": 14,
+    "bbox": [
+     64.0,
+     67.4,
+     536.6,
+     496.5
+    ],
+    "caption": "Table 2. Classification and operative metrics of AutoReporter, the zero-shot, no RAG retrieval prompt method applied to the reasoning o3-mini LLM, across 10 systematic reviews in the BenchReport benchmark dataset.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1314,
+     1193
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "chenAutoReporterDevelopmentArtificial2025-src-table1-p12.png",
+    "found": true
+   },
+   {
+    "embed": "chenAutoReporterDevelopmentArtificial2025-src-table2-p14.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 148.3,
+  "src_judge_wait": 165.1,
+  "src_local": 9.0,
+  "src_paper": 322.4
+ }
+}

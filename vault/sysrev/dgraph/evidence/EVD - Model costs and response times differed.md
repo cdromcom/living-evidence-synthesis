@@ -29,6 +29,33 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/woelfleBenchmarkingHumanAICollaboration2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/some-concerns"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/some-concerns"
+  - "trust/reproducibility/low-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/addressed"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/partial"
+  - "rigor/prompt-engineering/addressed"
+  - "rigor/confidence-intervals/addressed"
+  - "rigor/chance-corrected-metrics/addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/addressed"
+  - "top/study-registration/not-disclosed"
+  - "top/study-protocol/not-disclosed"
+  - "integrity/ethical-approval/not-applicable"
+  - "integrity/funding-disclosure/disclosed"
+  - "integrity/coi-disclosure/disclosed"
+  - "top/code-check/addressed"
+  - "top/repository-check/addressed"
+  - "task/risk-of-bias-and-critical-appraisal"
 page: "8"
 check_detail_check: "pass (supported, supported, supported; by another model)"
 check_decision_model_score: 0.89
@@ -36,6 +63,11 @@ check_writing_rules: "numbers not on the extraction card: 3.5"
 check_review_status: "needs JP review"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L3-M5-H3
+tripod_llm_pct: 76pct
+taskType: "Risk-of-bias and critical appraisal"
 ---
 
 ## Source
@@ -46,7 +78,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 pediatric surgery systematic reviews and 56 PragMeta trials (median API cost: $1.15 vs. $0.012 per report; response time: 2 minutes vs. about 10 seconds).
 
-> "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00." (Woelfle et al., 2024, p. 8, Results)
+> "Mixtral-8x22B was the most affordable model with a median of $1.20 per 100 papers and GPT-4 the most expensive one with a median of $115.00."<span class="cite" data-cite="Woelfle et al., 2024, p. 8, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 8
 > **Caption:** The quote from Woelfle et al., 2024, p. 8, Results, highlighted on the page.
@@ -120,3 +152,41 @@ GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - GPT-4 cost more than Mixtral-8x22B and took longer than GPT 3.5 to appraise 112 pediatric surgery systematic reviews and 56 PragMeta trials (median API cost: $1.15 vs. $0.012 per report; response time: 2 minutes vs. about 10 seconds). |
+| `evd_tier` | secondary |
+| `evd_tier_reason` | Quantifies API costs and response times across the five LLMs to contextualize practical efficiency. |
+| `answers_QUE` |  |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - Models trailed humans on reporting checks/EVD E-F1 · Models trailed humans on reporting checks]]; [[sysrev/dgraph/evidence/EVD - Models trailed humans on review methods/EVD E-F2 · Models trailed humans on review methods]]; [[sysrev/dgraph/evidence/EVD - Models struggled most with trial pragmatism/EVD E-F3 · Models struggled most with trial pragmatism]]; [[sysrev/dgraph/evidence/EVD - Stricter model agreement improved reporting ratings/EVD E-F5 · Stricter model agreement improved reporting ratings]]; [[sysrev/dgraph/evidence/EVD - Stricter agreement sent most methods items back/EVD E-F6 · Stricter agreement sent most methods items back]]; [[sysrev/dgraph/evidence/EVD - Unanimity left few pragmatism ratings to use/EVD E-F7 · Unanimity left few pragmatism ratings to use]]; [[sysrev/dgraph/evidence/EVD - Human and model agreement filtered reporting items/EVD E-F8 · Human and model agreement filtered reporting items]]; [[sysrev/dgraph/evidence/EVD - Two methods pairings illustrate the trade-off/EVD E-F9 · Two methods pairings illustrate the trade-off]]; [[sysrev/dgraph/evidence/EVD - Most trial pragmatism ratings still needed review/EVD E-F10 · Most trial pragmatism ratings still needed review]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a224db-5f76-79d5-9aa7-8ddfe857e9fb |
+| `draftID` | E-F16 |
+| `title` | Model costs and response times differed |
+| `summary` | Model costs and response times differed. Median API cost per report was $1.15 for GPT-4 versus $0.012 for Mixtral-8x22B (Table 1, p. 3). GPT-4 took about 2 minutes per report, versus about 10 seconds for GPT-3.5 (Table 1, p. 3). |
+| `source` | [[sysrev/dgraph/source/woelfleBenchmarkingHumanAICollaboration2024/Woelfle et al. 2024]] |
+| `citekey` | woelfleBenchmarkingHumanAICollaboration2024 |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/woelfleBenchmarkingHumanAICollaboration2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/some-concerns; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/some-concerns; trust/reproducibility/low-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/addressed; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/partial; rigor/prompt-engineering/addressed; rigor/confidence-intervals/addressed; rigor/chance-corrected-metrics/addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/addressed; top/study-registration/not-disclosed; top/study-protocol/not-disclosed; integrity/ethical-approval/not-applicable; integrity/funding-disclosure/disclosed; integrity/coi-disclosure/disclosed; top/code-check/addressed; top/repository-check/addressed; task/risk-of-bias-and-critical-appraisal |
+| `page` | 8 |
+| `check_detail_check` | pass (supported, supported, supported; by another model) |
+| `check_decision_model_score` | 0.89 |
+| `check_writing_rules` | numbers not on the extraction card: 3.5 |
+| `check_review_status` | needs JP review |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L3-M5-H3 |
+| `tripod_llm_pct` | 76pct |
+| `taskType` | Risk-of-bias and critical appraisal |
+
+</details>

@@ -13,7 +13,7 @@ title: "How accurately can LLMs assess or understand medical research papers com
 ### Key Papers Asking Question
 
 > [!info] Papers
-> [[source/@akyonEvaluatingCapabilitiesGenerative2024]]
+> [[pipeline/misc/skill-backups/2026-11-24-pre-parents/source/@akyonEvaluatingCapabilitiesGenerative2024]]
 >
 > [[source/@alharbiAutomatedAssessmentReporting2024]]
 >

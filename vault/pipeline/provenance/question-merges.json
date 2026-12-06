@@ -1,14 +1,46 @@
 {
- "model": "EmbeddingGemma 2",
+ "model": "EmbeddingGemma 2 (candidates), Claude Sonnet 5.5 (judgement)",
  "thresholds": {
   "near": 0.95,
   "related": 0.9
  },
  "papers": [
-  "2026-11-27_batch02:Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
-  "2026-11-27_batch02:Sarol-et-al-2024-Assessing-citation-integrity",
   "2026-11-27_batch02:Bougie-et-al-2024-Generative-Adversarial-Reviews",
-  "2026-11-27_batch04:Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua"
+  "2026-11-27_batch02:Sarol-et-al-2024-Assessing-citation-integrity",
+  "2026-11-27_batch02:Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+  "2026-11-27_batch04:Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+  "2026-12-05_e1-novelty:Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "2026-12-05_e1-novelty:Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "2026-12-05_e1-novelty:Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "2026-12-05_o1a-e3:Brian-et-al-2026-Large-language-models-detect-me",
+  "2026-12-05_o1a-e3:Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+  "2026-12-05_o1a-e3:Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "2026-12-05_o1b-m3:Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "2026-12-05_o1b-m3:Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "2026-12-05_o2-e4a:Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "2026-12-05_o2-e4a:Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "2026-12-05_o2-e4a:Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "2026-12-05_o2-e4a:Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "2026-12-05_o2-e4a:Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "2026-12-05_o3-e4b-h1a:Chen-et-al-2025-AutoReporter-Development-and-val",
+  "2026-12-05_o3-e4b-h1a:Cummins-et-al-2026-Automating-clinical-trial-out",
+  "2026-12-05_o3-e4b-h1a:Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "2026-12-05_o3-e4b-h1a:Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "2026-12-05_o3-e4b-h1a:Wadden-et-al-2022-SciFact-Open-Towards-open-doma",
+  "2026-12-05_o4-h1b:Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "2026-12-05_o4-h1b:Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "2026-12-05_o4-h1b:Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "2026-12-05_o4-h1b:Kataoka-et-al-2025-Large-language-models-for-aut",
+  "2026-12-05_o4-h1b:Spiero-et-al-2026-Using-large-language-models-fo",
+  "2026-12-05_o6-h2b:Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "2026-12-05_o6-h2b:Okeke-et-al-2026-Comparative-performance-of-larg",
+  "2026-12-05_o6-h2b:Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "2026-12-05_o6-h2b:Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+  "2026-12-05_o6-h2b:Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "2026-12-06_o5b-h2a:Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "2026-12-06_o5b-h2a:Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "2026-12-06_o5b-h2a:Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "2026-12-06_o5b-h2a:Lettner-et-al-2026-A-new-peer-reviewer-Comparing"
  ],
  "groups": [
   {
@@ -62,10 +94,1069 @@
     "id": "Q-Q3"
    },
    "canonical_title": "How do LLM-generated peer reviews compare to human-generated peer reviews in quality?",
-   "similarity_min": 1.005
+   "similarity_min": 1.005,
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-03",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All three use identical wording and ask about the same capability, judging novelty of research reports.",
+   "members": [
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q3",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports across fine-grained dimensions with faithful evidence grounding?"
+    },
+    {
+     "paper": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+     "id": "Q-Q3",
+     "title": "How well can LLMs evaluate the novelty of research reports across task, problem, and method dimensions?"
+    }
+   ],
+   "canonical": {
+    "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How well can LLMs evaluate the novelty of research reports?",
+   "approved_by": "JP",
+   "jp_note": "JP 2026-12-05: Zhang Q-Q1 and Q-Q3 added by hand; the more granular wording is merged into the broader question and EVDs carry the distinctions"
+  },
+  {
+   "id": "QM-04",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; The two questions have identical wording, so they ask about the same capability, the same measurement and the same kind of subject.",
+   "members": [
+    {
+     "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+     "id": "Q-Q2",
+     "title": "How accurately can a four-dimensional automatic evaluation framework assess the quality of LLM-generated novelty evaluations compared to human judgment?"
+    },
+    {
+     "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+     "id": "Q-Q3",
+     "title": "How accurately can a four-dimensional automatic evaluation framework assess the quality of LLM-generated novelty evaluations compared to human judgment?"
+    }
+   ],
+   "canonical": {
+    "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+    "id": "Q-Q2"
+   },
+   "canonical_title": "How well can a framework help assess the quality of LLM-generated novelty evaluations?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-05",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask the same general question of how accurately LLMs check reports against reporting guidelines, with no added condition.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-06",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All three ask the same question about LLMs judging the novelty of research reports.",
+   "members": [
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q3",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How well can LLMs evaluate the novelty of research reports?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-07",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Both questions use identical wording and ask about the same task, the same kind of documents and the same outcomes, so nothing in the text separates them.",
+   "members": [
+    {
+     "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+     "id": "Q-Q1",
+     "title": "How reliably and comprehensively can clinical trial protocols and results publications be annotated for SPIRIT and CONSORT reporting guideline items?"
+    },
+    {
+     "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+     "id": "Q-Q3",
+     "title": "How reliably and comprehensively can clinical trial protocols and results publications be annotated for SPIRIT and CONSORT reporting guideline items?"
+    }
+   ],
+   "canonical": {
+    "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How accurately can language models evaluate research reports' alignment with reporting guidelines?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-08",
+   "status": "rejected",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask the same thing: how accurately models judge whether research reports follow reporting guidelines.",
+   "members": [
+    {
+     "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+     "id": "Q-Q2",
+     "title": "How accurately can language models evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ],
+   "canonical": {
+    "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "id": "Q-Q2"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+   "approved_by": "JP",
+   "rejected_by": "JP"
+  },
+  {
+   "id": "QM-09",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask how accurately LLMs judge methodological rigor of research reports, with critical appraisal tools in most.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+    },
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' methodological rigor?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-10",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask how accurately LLMs judge whether research reports follow reporting guidelines.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-11",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask how well LLMs find errors in research reports.",
+   "members": [
+    {
+     "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+     "id": "Q-Q4",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+     "id": "Q-Q1",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+     "id": "Q-Q2",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+     "id": "Q-Q1",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+     "id": "Q-Q1",
+     "title": "How well can LLMs identify errors in research reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4"
+   },
+   "canonical_title": "How well can LLMs identify errors in research reports?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-12",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask how well LLMs judge novelty of research reports.",
+   "members": [
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q3",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How well can LLMs evaluate the novelty of research reports?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-13",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Both ask how well detection tools tell human-written from machine-generated scientific papers, and the wording differs only in 'automated classifiers' versus 'different detectors'.",
+   "members": [
+    {
+     "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+     "id": "Q-Q1",
+     "title": "How accurately can automated classifiers distinguish human-written from machine-generated scientific papers?"
+    },
+    {
+     "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+     "id": "Q-Q3",
+     "title": "How accurately can different detectors distinguish human-written from machine-generated scientific papers?"
+    }
+   ],
+   "canonical": {
+    "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How accurately can different detectors distinguish human-written from machine-generated research reports?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-14",
+   "status": "superseded",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask the same thing: how accurately LLMs judge whether research reports follow reporting guidelines.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+   "superseded_note": "same members as approved QM-05 (JP approved 2026-12-06; created when concurrent runs overwrote the registry)"
+  },
+  {
+   "id": "QM-15",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask the same thing: how accurately LLMs assess the methodological rigor of research reports with appraisal tools.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+    },
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' methodological rigor?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-16",
+   "status": "dropped",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Both ask how removing trials that LLMs flagged as high risk changes the pooled meta-analysis results, and the 'robustness' wording in Q001 describes the same effect.",
+   "members": [
+    {
+     "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+     "id": "Q-Q2",
+     "title": "How does excluding LLM-flagged high-risk trials affect the robustness of pooled meta-analysis findings?"
+    },
+    {
+     "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+     "id": "Q-Q4",
+     "title": "How does excluding high-risk trials identified by LLMs impact pooled meta-analysis results?"
+    }
+   ],
+   "canonical": {
+    "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+    "id": "Q-Q2"
+   },
+   "canonical_title": "How does excluding high-risk trials identified by LLMs impact pooled meta-analysis results?",
+   "dropped_by": "JP",
+   "drop_note": "Cheng Q-Q2 and Q-Q4: not relevant to the overarching research question (JP, 2026-12-06)"
+  },
+  {
+   "id": "QM-17",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask the same general question of LLM accuracy in checking reports against reporting guidelines.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Chen-et-al-2025-AutoReporter-Development-and-val",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Chen-et-al-2025-AutoReporter-Development-and-val",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    },
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q6",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q3"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-18",
+   "status": "superseded",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask about LLM accuracy in appraising methodological rigor with critical appraisal tools.",
+   "members": [
+    {
+     "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor?"
+    },
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    }
+   ],
+   "canonical": {
+    "paper": "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "id": "Q-Q4"
+   },
+   "canonical_title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?",
+   "superseded_note": "duplicate of QM-15 (JP approved 2026-12-06)"
+  },
+  {
+   "id": "QM-19",
+   "status": "superseded",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask about LLM ability to find errors in research reports.",
+   "members": [
+    {
+     "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+     "id": "Q-Q4",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+     "id": "Q-Q1",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+     "id": "Q-Q2",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+     "id": "Q-Q1",
+     "title": "How well can LLMs identify errors in research reports?"
+    },
+    {
+     "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+     "id": "Q-Q1",
+     "title": "How well can LLMs identify errors in research reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
+    "id": "Q-Q4"
+   },
+   "canonical_title": "How well can LLMs identify errors in research reports?",
+   "superseded_note": "same members as approved QM-11 (JP approved 2026-12-06; created when concurrent runs overwrote the registry)"
+  },
+  {
+   "id": "QM-20",
+   "status": "superseded",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; All ask the same novelty evaluation question.",
+   "members": [
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+     "id": "Q-Q3",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    },
+    {
+     "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+     "id": "Q-Q1",
+     "title": "How well can LLMs evaluate the novelty of research reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+    "id": "Q-Q1"
+   },
+   "canonical_title": "How well can LLMs evaluate the novelty of research reports?",
+   "superseded_note": "same members as approved QM-06 and QM-12 (JP approved 2026-12-06; created when concurrent runs overwrote the registry)"
+  },
+  {
+   "id": "QM-21",
+   "status": "dropped",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Same extraction task.",
+   "members": [
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q2",
+     "title": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?"
+    },
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q7",
+     "title": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+    "id": "Q-Q2"
+   },
+   "canonical_title": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?",
+   "dropped_by": "JP",
+   "drop_note": "Cummins Q-Q2 and Q-Q7: not relevant to the overarching research question (JP, 2026-12-06)"
+  },
+  {
+   "id": "QM-22",
+   "status": "dropped",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Same classification task.",
+   "members": [
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q3",
+     "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?"
+    },
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q8",
+     "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?"
+    }
+   ],
+   "canonical": {
+    "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+    "id": "Q-Q3"
+   },
+   "canonical_title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?",
+   "approved_by": "JP",
+   "dropped_by": "JP",
+   "drop_note": "Cummins Q-Q3 and Q-Q8: irrelevant to the overarching research question (JP note on old QM-14, 2026-12-06)"
+  },
+  {
+   "id": "QM-23",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Same detection task.",
+   "members": [
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q4",
+     "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?"
+    },
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q9",
+     "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?"
+    }
+   ],
+   "canonical": {
+    "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+    "id": "Q-Q4"
+   },
+   "canonical_title": "How accurately can LLMs detect misreporting or deviations in research reports?",
+   "approved_by": "JP"
+  },
+  {
+   "id": "QM-24",
+   "status": "approved",
+   "basis": "LLM (Claude Sonnet 5.5): duplicate; Both questions have identical wording and ask for the same cost per paper of the same LLM-based clinical trial outcome checking workflow.",
+   "members": [
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q5",
+     "title": "How much does it cost per paper to run an LLM-based workflow for clinical trial outcome checking?"
+    },
+    {
+     "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+     "id": "Q-Q10",
+     "title": "How much does it cost per paper to run an LLM-based workflow for clinical trial outcome checking?"
+    }
+   ],
+   "canonical": {
+    "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+    "id": "Q-Q5"
+   },
+   "canonical_title": "How much does it cost per paper to run an LLM-based workflow that checks for misreporting or deviations in research reports?",
+   "approved_by": "JP"
   }
  ],
- "related_not_merged": [],
+ "related_not_merged": [
+  {
+   "llm_reason": "Both concern the effect of checklist input format on guideline-checking accuracy, but Q014 asks about accuracy across formats and Q016 asks about the effect of format.",
+   "members": [
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines across different checklist input formats?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q3",
+     "title": "How does checklist input format affect how accurately LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both ask how reliably LLMs find causal conclusions, but Q001 also adds the conditions of different disciplines and prompting strategies, so it is broader and not the same question.",
+   "members": [
+    {
+     "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+     "id": "Q-Q1",
+     "title": "How reliably can frontier LLMs identify causal conclusions in scientific abstracts across disciplines and prompting strategies?"
+    },
+    {
+     "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+     "id": "Q-Q2",
+     "title": "How reliably can state-of-the-art LLMs identify causal conclusions in scientific literature?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "These add consistency (agreement with experts and self-agreement) to accuracy of rigor appraisal.",
+   "members": [
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q1",
+     "title": "How accurately and consistently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q3",
+     "title": "How consistently do LLMs agree with human experts and with themselves when evaluating research reports' methodological rigor using critical appraisal tools?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both require pointing to where the errors are in the text, not just detecting them; Q025 adds ranking passages.",
+   "members": [
+    {
+     "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+     "id": "Q-Q2",
+     "title": "How well can LLMs identify and rank erroneous text passages in research reports?"
+    },
+    {
+     "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+     "id": "Q-Q3",
+     "title": "How well can LLMs identify and localize errors in research reports?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both ask how well machine-paraphrased plagiarism can be detected, but Q002 names specific method families (traditional machine learning, autoencoding transformers, autoregressive LLMs) and one named tool, while Q001 is a broader question about automated models and commercial software, so the comparison scope differs.",
+   "members": [
+    {
+     "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+     "id": "Q-Q2",
+     "title": "How accurately can automated detection models and commercial plagiarism detection software detect machine-paraphrased plagiarism?"
+    },
+    {
+     "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+     "id": "Q-Q7",
+     "title": "How accurately do PlagScan, traditional machine learning, autoencoding transformers, and autoregressive LLMs detect machine-paraphrased plagiarism?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both ask how well humans detect machine-paraphrased text and rate its quality, but Q003 also compares results across different paraphrasing methods, which Q001 does not.",
+   "members": [
+    {
+     "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+     "id": "Q-Q3",
+     "title": "How accurately can humans detect machine-paraphrased text and how do they rate its quality?"
+    },
+    {
+     "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+     "id": "Q-Q6",
+     "title": "How well can humans distinguish machine-paraphrased texts from originals and assess paraphrase quality across paraphrasing methods?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both add consistency (agreement with experts and with themselves) to accuracy for methodological rigor appraisal.",
+   "members": [
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q1",
+     "title": "How accurately and consistently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q3",
+     "title": "How consistently do LLMs agree with human experts and with themselves when evaluating research reports' methodological rigor using critical appraisal tools?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "These ask about accuracy plus consistency, speed, or standardization of rigor appraisal compared with humans.",
+   "members": [
+    {
+     "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+     "id": "Q-Q1",
+     "title": "How accurately, consistently, and efficiently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+     "id": "Q-Q3",
+     "title": "How accurately, consistently, and quickly can LLMs evaluate research reports' methodological rigor using critical appraisal tools compared with human experts?"
+    },
+    {
+     "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+     "id": "Q-Q5",
+     "title": "Can LLMs evaluate research reports' methodological rigor with accuracy comparable to human evaluators while reducing processing time and improving standardization?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both concern checklist input format effects on guideline adherence checking.",
+   "members": [
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q1",
+     "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines across different checklist input formats?"
+    },
+    {
+     "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+     "id": "Q-Q3",
+     "title": "How does checklist input format affect how accurately LLMs evaluate research reports' alignment with reporting guidelines?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Add consistency (and efficiency) to accuracy of appraisal.",
+   "members": [
+    {
+     "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+     "id": "Q-Q1",
+     "title": "How accurately and consistently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    },
+    {
+     "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+     "id": "Q-Q1",
+     "title": "How accurately, consistently, and efficiently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Both concern locating or ranking erroneous passages.",
+   "members": [
+    {
+     "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+     "id": "Q-Q2",
+     "title": "How well can LLMs identify and rank erroneous text passages in research reports?"
+    },
+    {
+     "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+     "id": "Q-Q3",
+     "title": "How well can LLMs identify and localize errors in research reports?"
+    }
+   ]
+  },
+  {
+   "llm_reason": "Q002 specifies expert-written claims while Q001 does not, so they may differ in claim source and are kept as one related group rather than confirmed duplicates.",
+   "members": [
+    {
+     "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+     "id": "Q-Q2",
+     "title": "How well can the scientific claim verification system verify COVID-19 claims against the CORD-19 literature corpus?"
+    },
+    {
+     "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+     "id": "Q-Q5",
+     "title": "How well can the claim verification model verify expert-written COVID-19 claims against the CORD-19 literature corpus?"
+    }
+   ]
+  }
+ ],
  "human_separate": [
   [
    [
@@ -246,6 +1337,156 @@
     "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
     "Q-Q8"
    ]
+  ],
+  [
+   [
+    "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "Q-Q2"
+   ],
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "Q-Q2"
+   ],
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q4"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "Q-Q2"
+   ],
+   [
+    "Kataoka-et-al-2025-Large-language-models-for-aut",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "Q-Q2"
+   ],
+   [
+    "Spiero-et-al-2026-Using-large-language-models-fo",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+    "Q-Q2"
+   ],
+   [
+    "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "Q-Q3"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q2"
+   ],
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q4"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q2"
+   ],
+   [
+    "Kataoka-et-al-2025-Large-language-models-for-aut",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q2"
+   ],
+   [
+    "Spiero-et-al-2026-Using-large-language-models-fo",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q2"
+   ],
+   [
+    "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "Q-Q3"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q4"
+   ],
+   [
+    "Kataoka-et-al-2025-Large-language-models-for-aut",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q4"
+   ],
+   [
+    "Spiero-et-al-2026-Using-large-language-models-fo",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+    "Q-Q4"
+   ],
+   [
+    "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "Q-Q3"
+   ]
+  ],
+  [
+   [
+    "Kataoka-et-al-2025-Large-language-models-for-aut",
+    "Q-Q2"
+   ],
+   [
+    "Spiero-et-al-2026-Using-large-language-models-fo",
+    "Q-Q2"
+   ]
+  ],
+  [
+   [
+    "Kataoka-et-al-2025-Large-language-models-for-aut",
+    "Q-Q2"
+   ],
+   [
+    "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "Q-Q3"
+   ]
+  ],
+  [
+   [
+    "Spiero-et-al-2026-Using-large-language-models-fo",
+    "Q-Q2"
+   ],
+   [
+    "Woelfle-et-al-2024-Benchmarking-Human-AI-collabo",
+    "Q-Q3"
+   ]
   ]
  ],
  "human_separate_note": "JP, 2026-11-28: the related pairs listed in the report look different to him; never proposed again",
@@ -359,6 +1600,651 @@
    "paper": "Tyser-et-al-2024-AI-Driven-Review-Systems-Evalua",
    "id": "Q-Q7",
    "title": "How do users rate LLM-generated peer reviews?"
+  },
+  {
+   "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+   "id": "Q-Q1",
+   "title": "How well can LLMs evaluate the novelty of research reports?"
+  },
+  {
+   "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+   "id": "Q-Q2",
+   "title": "How well can LLMs detect conceptual plagiarism in research reports?"
+  },
+  {
+   "paper": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+   "id": "Q-Q3",
+   "title": "How well can LLMs evaluate the novelty of research reports?"
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "Q-Q1",
+   "title": "How well can LLMs evaluate the novelty of research reports?"
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "Q-Q2",
+   "title": "How accurately can a four-dimensional automatic evaluation framework assess the quality of LLM-generated novelty evaluations compared to human judgment?"
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "Q-Q3",
+   "title": "How accurately can a four-dimensional automatic evaluation framework assess the quality of LLM-generated novelty evaluations compared to human judgment?"
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "Q-Q4",
+   "title": "How well can general and peer-review-specialized LLMs evaluate the novelty of research reports compared to human judgments?"
+  },
+  {
+   "paper": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+   "id": "Q-Q5",
+   "title": "What factors and behavioral patterns affect the quality of LLM-generated novelty evaluations?"
+  },
+  {
+   "paper": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+   "id": "Q-Q1",
+   "title": "How well can LLMs evaluate the novelty of research reports across fine-grained dimensions with faithful evidence grounding?"
+  },
+  {
+   "paper": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+   "id": "Q-Q2",
+   "title": "How well can LLMs identify which novelty dimension overlaps between a submission and a flagged prior work and support that judgment with faithful evidence?"
+  },
+  {
+   "paper": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+   "id": "Q-Q3",
+   "title": "How well can LLMs evaluate the novelty of research reports across task, problem, and method dimensions?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q1",
+   "title": "How accurately can text classification models evaluate randomized controlled trial reports' alignment with CONSORT reporting guidelines?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q2",
+   "title": "How well do data augmentation methods (EDA, UMLS-EDA, and GPT-4 generation and rephrasing) improve fine-tuned model accuracy on CONSORT reporting guideline classification?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q3",
+   "title": "How accurately do section-specific fine-tuned models recognize CONSORT reporting guideline items compared to a single full-article model?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q4",
+   "title": "How accurately can NLP models recognize all fine-grained CONSORT reporting guideline items in randomized controlled trial publications?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q5",
+   "title": "How do input representations and features (context size, section headers, and sentence position) affect model accuracy in recognizing CONSORT checklist items?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q6",
+   "title": "How accurately does fine-tuned BioGPT recognize CONSORT checklist items compared to fine-tuned BERT-based models?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q7",
+   "title": "How accurately can LLMs evaluate randomized controlled trial publications' alignment with CONSORT reporting guidelines using GPT-4 in-context learning?"
+  },
+  {
+   "paper": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+   "id": "Q-Q8",
+   "title": "How well does GPT-4 synthetic training data improve CONSORT reporting guideline classification compared to EDA and UMLS-EDA?"
+  },
+  {
+   "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+   "id": "Q-Q1",
+   "title": "How reliably and comprehensively can clinical trial protocols and results publications be annotated for SPIRIT and CONSORT reporting guideline items?"
+  },
+  {
+   "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+   "id": "Q-Q2",
+   "title": "How accurately can language models evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+   "id": "Q-Q3",
+   "title": "How reliably and comprehensively can clinical trial protocols and results publications be annotated for SPIRIT and CONSORT reporting guideline items?"
+  },
+  {
+   "paper": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+   "id": "Q-Q4",
+   "title": "How accurately can language models evaluate research reports' alignment with reporting guidelines at the article, sentence, and term levels?"
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "Q-Q1",
+   "title": "How completely are randomized controlled trial protocols and results publications reported at the element level?"
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "Q-Q3",
+   "title": "How completely are randomized controlled trial publications reported at the element level?"
+  },
+  {
+   "paper": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+   "id": "Q-Q4",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines across different checklist input formats?"
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "Q-Q3",
+   "title": "How does checklist input format affect how accurately LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "Q-Q4",
+   "title": "How accurately do different LLMs evaluate research reports' alignment with reporting guidelines across clinical domains?"
+  },
+  {
+   "paper": "Kataoka-et-al-2025-Large-language-models-for-aut",
+   "id": "Q-Q5",
+   "title": "How does LLM accuracy in evaluating reporting-guideline adherence vary across individual PRISMA checklist items?"
+  },
+  {
+   "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+   "id": "Q-Q1",
+   "title": "How accurately and efficiently can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Spiero-et-al-2026-Using-large-language-models-fo",
+   "id": "Q-Q3",
+   "title": "How well do LLMs score reporting guideline items, retrieve supporting text quotes, and manage time and financial costs?"
+  },
+  {
+   "paper": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs verify scientific claims in a zero-shot or in-context learning setting using citation texts as distant supervision?"
+  },
+  {
+   "paper": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+   "id": "Q-Q2",
+   "title": "Are manually curated expert-written claims necessary for scientific claim verification with LLMs?"
+  },
+  {
+   "paper": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs verify scientific claims in zero-shot or few-shot settings without supervision labels or model finetuning?"
+  },
+  {
+   "paper": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+   "id": "Q-Q4",
+   "title": "Can citation sentences and citing relationships from scientific papers be used directly as noisy labeled examples for scientific claim verification without converting them into atomic claims?"
+  },
+  {
+   "paper": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+   "id": "Q-Q1",
+   "title": "How well can LLMs extract claims, extract evidence, and validate claim-evidence links in scientific papers?"
+  },
+  {
+   "paper": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+   "id": "Q-Q2",
+   "title": "To what extent can LLMs comprehend and reason about scientific papers beyond surface-level pattern recognition?"
+  },
+  {
+   "paper": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs verify whether the evidence presented in a full scientific paper supports its claims?"
+  },
+  {
+   "paper": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+   "id": "Q-Q4",
+   "title": "How effectively can LLMs connect claims with supporting evidence dispersed across full-length scientific papers?"
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "Q-Q1",
+   "title": "How reliably can frontier LLMs identify causal conclusions in scientific abstracts across disciplines and prompting strategies?"
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "Q-Q2",
+   "title": "How reliably can state-of-the-art LLMs identify causal conclusions in scientific literature?"
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "Q-Q3",
+   "title": "How do proprietary and open-weight LLMs perform under different prompting strategies on causal conclusion identification?"
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "Q-Q4",
+   "title": "Where do errors arise when LLM causal conclusion identification is decomposed into conclusion extraction and causality classification?"
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "Q-Q5",
+   "title": "How does LLM performance compare with non-LLM baselines on conclusion extraction and causality classification?"
+  },
+  {
+   "paper": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+   "id": "Q-Q6",
+   "title": "How does LLM causal conclusion identification performance vary across scientific disciplines?"
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs classify oncology randomized controlled trials as positive or negative based on primary endpoint achievement using different sections of the abstract?"
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "Q-Q2",
+   "title": "How effectively can LLMs identify potential spin in the conclusions of oncology randomized controlled trials?"
+  },
+  {
+   "paper": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+   "id": "Q-Q3",
+   "title": "How well do discrepancies between LLM classifications of trial conclusions versus full abstracts identify potential spin in oncology randomized controlled trials?"
+  },
+  {
+   "paper": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+   "id": "Q-Q1",
+   "title": "How accurately can vision-language models verify scientific claims against information-rich figures and captions?"
+  },
+  {
+   "paper": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+   "id": "Q-Q2",
+   "title": "What specific multimodal reasoning and visual comprehension weaknesses cause vision-language models to fail at scientific claim verification?"
+  },
+  {
+   "paper": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+   "id": "Q-Q3",
+   "title": "How accurately can vision-language models verify scientific claims over figures from physics, chemistry, and biology articles?"
+  },
+  {
+   "paper": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+   "id": "Q-Q4",
+   "title": "How well do vision-language models perform on basic visual understanding, evidence localization, cross-modal aggregation, and epistemic sensitivity for scientific figures?"
+  },
+  {
+   "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+   "id": "Q-Q1",
+   "title": "How accurately and consistently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+   "id": "Q-Q3",
+   "title": "How consistently do LLMs agree with human experts and with themselves when evaluating research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+   "id": "Q-Q4",
+   "title": "How feasible is it to incorporate LLMs into systematic review workflows for evaluating methodological rigor?"
+  },
+  {
+   "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Okeke-et-al-2026-Comparative-performance-of-larg",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+   "id": "Q-Q3",
+   "title": "How can a systematic prompting process be developed for LLMs to conduct quality appraisal of qualitative research using the CASP and JBI checklists?"
+  },
+  {
+   "paper": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+   "id": "Q-Q4",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor compared with human experts, and what error patterns occur?"
+  },
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "Q-Q1",
+   "title": "How well can LLMs identify errors in research reports?"
+  },
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "Q-Q2",
+   "title": "How well can LLMs identify errors in research reports?"
+  },
+  {
+   "paper": "Brian-et-al-2026-Large-language-models-detect-me",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs distinguish inserted methodological errors from unmodified research reports?"
+  },
+  {
+   "paper": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+   "id": "Q-Q1",
+   "title": "How well can LLMs identify errors in research reports?"
+  },
+  {
+   "paper": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+   "id": "Q-Q2",
+   "title": "How does explicit error detection affect the quality and human alignment of LLM-generated peer reviews?"
+  },
+  {
+   "paper": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+   "id": "Q-Q3",
+   "title": "How well can LLMs audit scientific papers and critically assess them in automated peer review?"
+  },
+  {
+   "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+   "id": "Q-Q1",
+   "title": "How well can LLMs identify errors in research reports?"
+  },
+  {
+   "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+   "id": "Q-Q2",
+   "title": "How well can LLMs identify and rank erroneous text passages in research reports?"
+  },
+  {
+   "paper": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+   "id": "Q-Q3",
+   "title": "How well can LLMs identify and localize errors in research reports?"
+  },
+  {
+   "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+   "id": "Q-Q1",
+   "title": "How accurately can automated classifiers distinguish human-written from machine-generated scientific papers?"
+  },
+  {
+   "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+   "id": "Q-Q2",
+   "title": "How well do authorship detectors generalize across domains and what explainability insights reveal their strengths and weaknesses?"
+  },
+  {
+   "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+   "id": "Q-Q3",
+   "title": "How accurately can different detectors distinguish human-written from machine-generated scientific papers?"
+  },
+  {
+   "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+   "id": "Q-Q4",
+   "title": "How accurately can authorship detectors generalize to unseen generators, differently parsed human papers, and human–machine co-created papers?"
+  },
+  {
+   "paper": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+   "id": "Q-Q5",
+   "title": "What word-level, token-level, and abstract features distinguish human-written from machine-generated scientific papers?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q1",
+   "title": "How effectively can T5 and GPT-3 generate machine-paraphrased text from scientific articles, student theses, and Wikipedia?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q2",
+   "title": "How accurately can automated detection models and commercial plagiarism detection software detect machine-paraphrased plagiarism?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q3",
+   "title": "How accurately can humans detect machine-paraphrased text and how do they rate its quality?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q4",
+   "title": "How do model size, training schemes, and candidate selection criteria affect machine-paraphrase generation quality?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q5",
+   "title": "How does human detection and quality assessment of machine-paraphrased text compare with existing automated detection methods?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q6",
+   "title": "How well can humans distinguish machine-paraphrased texts from originals and assess paraphrase quality across paraphrasing methods?"
+  },
+  {
+   "paper": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+   "id": "Q-Q7",
+   "title": "How accurately do PlagScan, traditional machine learning, autoencoding transformers, and autoregressive LLMs detect machine-paraphrased plagiarism?"
+  },
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q1",
+   "title": "How accurately, consistently, and efficiently can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q2",
+   "title": "How does excluding LLM-flagged high-risk trials affect the robustness of pooled meta-analysis findings?"
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q3",
+   "title": "How accurately, consistently, and quickly can LLMs evaluate research reports' methodological rigor using critical appraisal tools compared with human experts?"
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q4",
+   "title": "How does excluding high-risk trials identified by LLMs impact pooled meta-analysis results?"
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q5",
+   "title": "Can LLMs evaluate research reports' methodological rigor with accuracy comparable to human evaluators while reducing processing time and improving standardization?"
+  },
+  {
+   "paper": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs evaluate research reports' methodological rigor using critical appraisal tools?"
+  },
+  {
+   "paper": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+   "id": "Q-Q4",
+   "title": "In which critical appraisal domains do LLMs agree with or diverge from expert human reviewers when assessing risk of bias in randomized controlled trials?"
+  },
+  {
+   "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+   "id": "Q-Q1",
+   "title": "How accurately can baseline models verify scientific claims on SciFact, and how does domain adaptation compare with training on out-of-domain corpora?"
+  },
+  {
+   "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+   "id": "Q-Q2",
+   "title": "How well can the scientific claim verification system verify COVID-19 claims against the CORD-19 literature corpus?"
+  },
+  {
+   "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+   "id": "Q-Q3",
+   "title": "How accurately can a BERT-based pipeline baseline verify scientific claims and identify rationales on SciFact?"
+  },
+  {
+   "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+   "id": "Q-Q4",
+   "title": "Does training on out-of-domain claim verification datasets from Wikipedia and politics improve scientific claim verification performance?"
+  },
+  {
+   "paper": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+   "id": "Q-Q5",
+   "title": "How well can the claim verification model verify expert-written COVID-19 claims against the CORD-19 literature corpus?"
+  },
+  {
+   "paper": "Wadden-et-al-2022-SciFact-Open-Towards-open-doma",
+   "id": "Q-Q1",
+   "title": "How accurately can scientific claim verification systems identify and label supporting or refuting evidence across a large open-domain corpus of research abstracts?"
+  },
+  {
+   "paper": "Wadden-et-al-2022-SciFact-Open-Towards-open-doma",
+   "id": "Q-Q2",
+   "title": "How well do scientific claim verification systems scale and generalize from small document collections to realistic open-domain corpora of hundreds of thousands of research abstracts?"
+  },
+  {
+   "paper": "Chen-et-al-2025-AutoReporter-Development-and-val",
+   "id": "Q-Q1",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Chen-et-al-2025-AutoReporter-Development-and-val",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q1",
+   "title": "How accurately and cost-effectively can LLMs identify clinical trial outcomes and detect outcome misreporting?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q2",
+   "title": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q4",
+   "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q5",
+   "title": "How much does it cost per paper to run an LLM-based workflow for clinical trial outcome checking?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q6",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q7",
+   "title": "How accurately can LLMs extract clinical trial outcomes from trial registrations, protocols, and published reports?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q8",
+   "title": "How accurately can LLMs classify clinical trial outcomes as primary, secondary, or non-prespecified?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q9",
+   "title": "How accurately can LLMs detect outcome misreporting in clinical trial reports?"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q10",
+   "title": "How much does it cost per paper to run an LLM-based workflow for clinical trial outcome checking?"
+  },
+  {
+   "paper": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+   "id": "Q-Q1",
+   "title": "How accurately and usefully can LLMs evaluate research reports' alignment with reporting guidelines and submission standards?"
+  },
+  {
+   "paper": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+   "id": "Q-Q2",
+   "title": "How vulnerable are LLMs evaluating research reports' alignment with reporting guidelines to adversarial gaming?"
+  },
+  {
+   "paper": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+   "id": "Q-Q3",
+   "title": "How accurately can LLMs evaluate research reports' alignment with reporting guidelines when used as an author-only tool?"
+  },
+  {
+   "paper": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+   "id": "Q-Q4",
+   "title": "How well can LLMs help authors improve research quality and adherence to reporting guidelines?"
+  },
+  {
+   "paper": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+   "id": "Q-Q5",
+   "title": "How vulnerable are LLMs evaluating research reports' alignment with reporting guidelines to AI-assisted adversarial manipulation?"
   }
  ],
  "deleted_by_jp": [
@@ -373,6 +2259,50 @@
    "id": "Q-Q5",
    "date": "2026-11-29",
    "why": "the quote is a method sentence, not a question"
+  }
+ ],
+ "dropped_questions": [
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q2",
+   "date": "2026-12-06",
+   "by": "JP",
+   "why": "Cheng Q-Q2 and Q-Q4: not relevant to the overarching research question (JP, 2026-12-06)"
+  },
+  {
+   "paper": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+   "id": "Q-Q4",
+   "date": "2026-12-06",
+   "by": "JP",
+   "why": "Cheng Q-Q2 and Q-Q4: not relevant to the overarching research question (JP, 2026-12-06)"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q2",
+   "date": "2026-12-06",
+   "by": "JP",
+   "why": "Cummins Q-Q2 and Q-Q7: not relevant to the overarching research question (JP, 2026-12-06)"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q7",
+   "date": "2026-12-06",
+   "by": "JP",
+   "why": "Cummins Q-Q2 and Q-Q7: not relevant to the overarching research question (JP, 2026-12-06)"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q3",
+   "date": "2026-12-06",
+   "by": "JP",
+   "why": "Cummins Q-Q3 and Q-Q8: irrelevant to the overarching research question (JP note on old QM-14, 2026-12-06)"
+  },
+  {
+   "paper": "Cummins-et-al-2026-Automating-clinical-trial-out",
+   "id": "Q-Q8",
+   "date": "2026-12-06",
+   "by": "JP",
+   "why": "Cummins Q-Q3 and Q-Q8: irrelevant to the overarching research question (JP note on old QM-14, 2026-12-06)"
   }
  ]
 }

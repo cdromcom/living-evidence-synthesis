@@ -22,6 +22,25 @@ run_id: 2026-11-27_batch02
 tags:
   - "dg/evd"
   - "paper/bougieGenerativeAdversarialReviews2024a"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/high-risk"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/partial"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/unresolved"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/partial"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
+  - "task/review-generation-and-recommendation"
 page: "16"
 check_detail_check: "pass (supported, supported; by another model)"
 check_decision_model_score: 0.80
@@ -29,6 +48,11 @@ check_writing_rules: "pass"
 check_review_status: "questions linked through its parent evidence"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M5-H5
+tripod_llm_pct: 47pct
+taskType: "Review generation and recommendation"
 ---
 
 ## Source
@@ -39,7 +63,7 @@ checked_by: "scripts and decision models only; no human has read this page"
 
 OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios: -0.63, -0.85, -0.79).
 
-> "Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79)." (Bougie and Watanabe, 2024, p. 16, Results)
+> "Implications of the Research (0.82) and moderate focus on Add ablations experiments (0.26), while underrepresenting Theoretical Soundness (-0.38) and Novelty (-0.79)."<span class="cite" data-cite="Bougie and Watanabe, 2024, p. 16, Results">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 16
 > **Caption:** The quote from Bougie and Watanabe, 2024, p. 16, Results, highlighted on the page.
@@ -117,3 +141,41 @@ OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human review
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch02 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | EVD - OpenReviewer, ReviewerGPT and AI-Review mentioned novelty less than human reviewers in annotated peer reviews, though AI-Review's ablation and soundness results differed in sign between text and plot (novelty log ratios: -0.63, -0.85, -0.79). |
+| `evd_tier` | secondary |
+| `evd_tier_reason` | Provides baseline LLM feedback aspect deviations against human reviewers to contextualize GAR's aspect alignment in F15. |
+| `answers_QUE` | [[sysrev/dgraph/questions/QUE - How do LLM-generated peer reviews compare to human-generated peer reviews in quality/QUE Q-Q3 - How do LLM-generated peer reviews compare to human-generated peer reviews in quality]] |
+| `supports_EVD` | [[sysrev/dgraph/evidence/EVD - GAR discussed novelty less than humans did/EVD E-F15 · GAR discussed novelty less than humans did]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-29 |
+| `nodeID` | 01a22515-263f-76ce-a566-522294138661 |
+| `draftID` | E-F16 |
+| `title` | Other automated reviewers also underplayed novelty |
+| `summary` | Other automated reviewers also underplayed novelty. Relative to human reviews, novelty log frequency ratios were −0.63 for OpenReviewer, −0.85 for ReviewerGPT, and −0.79 for AI-Review (Section 5.10, p. 16). The prose and plot appear to disagree on AI-Review’s ablation comments (Section 5.10, p. 16; Figure 5, p. 16). |
+| `source` | [[sysrev/dgraph/source/bougieGenerativeAdversarialReviews2024a/Bougie and Watanabe 2024]] |
+| `citekey` | bougieGenerativeAdversarialReviews2024a |
+| `run_id` | 2026-11-27_batch02 |
+| `tags` | dg/evd; paper/bougieGenerativeAdversarialReviews2024a; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/high-risk; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/partial; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/unresolved; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/partial; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed; task/review-generation-and-recommendation |
+| `page` | 16 |
+| `check_detail_check` | pass (supported, supported; by another model) |
+| `check_decision_model_score` | 0.8 |
+| `check_writing_rules` | pass |
+| `check_review_status` | questions linked through its parent evidence |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M5-H5 |
+| `tripod_llm_pct` | 47pct |
+| `taskType` | Review generation and recommendation |
+
+</details>

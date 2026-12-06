@@ -1,0 +1,2498 @@
+{
+ "status": "test, not validated",
+ "citekey": "pitreChatGPTAssessingRisk2023",
+ "citekey_resolution": {
+  "citekey": "pitreChatGPTAssessingRisk2023",
+  "how": "generated",
+  "doi": "10.1101/2023.11.19.23298727",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.1101/2023.11.19.23298727",
+   "arxiv_id": null,
+   "first_author": "pitre",
+   "title": "ChatGPT for assessing risk of bias of randomized trials using the RoB 2.0 tool: A methods study",
+   "year": "2023"
+  }
+ },
+ "run_id": "2026-12-05_o6-h2b",
+ "paper_folder": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/H2-risk-of-bias-and-appraisal/Pitre et al. - 2023 - ChatGPT for assessing risk of bias of randomized trials using the RoB 2.0 tool A methods study.pdf",
+  "sha256": "43b0bdb3ff900fda930dd6eb9be28e0d2a0c22434ed99486d0ef67e13e627811"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 21,
+   "partly": 2
+  }
+ },
+ "cost": {
+  "tokens_in": 64753,
+  "tokens_out": 4102,
+  "usd_batch_price": 0.0853,
+  "judge_usd_batch_price": 0.0796,
+  "tools_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:21:05+00:00",
+ "summary": {
+  "flags_for_human_examination": 35,
+  "numbers": {
+   "found_in_paper": 91
+  },
+  "quotes": {
+   "not_located": 6,
+   "located": 4
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 34,
+    "status": "checked",
+    "matched": 11,
+    "cells": 11
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 4,
+   "not_on_cited_page": 2,
+   "ok": 21
+  },
+  "copied_tables": 1,
+  "summary_words": 105,
+  "writing_rules_pass": true,
+  "embeds": {
+   "resolved": 2
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C2",
+   "C-C3",
+   "C-C4",
+   "C-C6",
+   "C-C7",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F20",
+   "E-F21",
+   "E-F22",
+   "E-F24",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "V-V1",
+   "V-V10",
+   "V-V11",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8"
+  ],
+  "left_out": [
+   "C-C5",
+   "E-F23",
+   "E-F25",
+   "E-F26",
+   "E-F27",
+   "E-F28",
+   "E-F29",
+   "V-V9"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": null,
+ "flags_for_human_examination": [
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2.0'] has no table, figure or page citation",
+   "context": "**Tools.** RoB 2.0, Cochrane’s revised risk-of-bias tool for randomized trials, grades each domain as low risk, some concerns, or high risk (Background, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['372', '336,'] not printed in ['Figure 2, p. 18']",
+   "context": "**Sample.** The authors screened 372 Cochrane reviews, excluded 336, and did not extract data from 2 eligible reviews after reaching their target (Figure 2, p. 18)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['157', '34'] has no table, figure or page citation",
+   "context": "**Sample.** The final sample included 157 trials from 34 reviews (Systematic review and trial characteristics, p. 8)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['42', '32'] not printed in ['Table 2, p. 15']",
+   "context": "ChatGPT chose “some concerns” for 42 trials Cochrane reviewers rated low risk and 32 they rated high risk (Table 2, p. 15)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['15'] has no table, figure or page citation",
+   "context": "The authors estimated no more than 15 minutes per trial with ChatGPT, below published averages for a human assessment and consensus meeting (Strengths and limitation, p. "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['45', '75', '37'] has no table, figure or page citation",
+   "context": "Reviewers rated 45 trials as low risk, 75 as having some concerns, and 37 as high risk (Systematic review and trial characteristics, p. 8)."
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "Previous studies suggest that agreement between reviewers in assessing risk of bias may be very poor"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "the results of our study may lack generalizability beyond English language parallel randomized trials"
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "differences between risk of bias judgments between ChatGPT and Cochrane systematic reviewers may also represent errors on part of reviewers."
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "Even with identical prompts, ChatGPT might provide slightly different answers due to the inherent stochasticity in its response generation."
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "It is possible that reviewers may be able to produce more reliable risk of bias assessments using alternative prompts."
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "Further, there is limited details on how ChatGPT works internally, including model architecture and the training data."
+  },
+  {
+   "kind": "tools",
+   "what": "the Tools list of Methods was left ungrouped: the model answer was not a valid grouping of every line"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F22: judged partly",
+   "reason": "The bullet describes the subgroups as \"Expected easier cases\", which is not stated in the node, finding statement, or spans that refer only to \"stratified analyses\" and \"subgroups\".",
+   "bullet": "- [[E-F22]] **Expected easier cases showed no clear gain.** Secondary result. Agreement with Cochrane reviewers stayed slight to fair in subsets such as drug tr"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F24: judged partly",
+   "reason": "The bullet says the model \"sometimes missed details the report stated\" whereas the material calls the fourth error type \"random errors\", and the bullet omits that this review covered only the \"optimized prompt\".",
+   "bullet": "- [[E-F24]] **Model explanations revealed concrete judgment errors.** Secondary result from disagreements with Cochrane reviewers. The model confused low- and h"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 1: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "quote",
+   "what": "S-10 (human-baseline): quality-signal quote not located in the PDF text",
+   "quote": "We define consensus-based as two reviewers agreeing on ... second reviewer confirming the first reviewers’ judgments."
+  },
+  {
+   "kind": "quote",
+   "what": "S-13 (chance-corrected-metrics): quality-signal quote not located in the PDF text",
+   "quote": "Unlike percentage agreement, the weighted kappa accounts for ... some concerns, high risk of bias) (27)."
+  },
+  {
+   "kind": "quote",
+   "what": "S-14 (spin): quality-signal quote not located in the PDF text",
+   "quote": "ChatGPT is currently unable to reliably assess risk of ... avoid using ChatGPT to perform risk of bias assessments."
+  },
+  {
+   "kind": "quote",
+   "what": "S-23 (tripod-5a): quality-signal quote not located in the PDF text",
+   "quote": "Instead, we used the Cochrane Database of Systematic ... updated Cochrane systematic reviews to identify eligible review"
+  },
+  {
+   "kind": "quote",
+   "what": "S-24 (tripod-5b): quality-signal quote not located in the PDF text",
+   "quote": "Our primary analysis included data from 157 trials. ... and 37 (24.6%) at high risk of bias."
+  },
+  {
+   "kind": "quote",
+   "what": "S-28 (tripod-6a): quality-signal quote not located in the PDF text",
+   "quote": "Subsequently, for each eligible trial, we used the ... using each of the three ChatGPT prompts."
+  },
+  {
+   "kind": "quote",
+   "what": "S-29 (tripod-6b): quality-signal quote not located in the PDF text",
+   "quote": "Subsequently, for each eligible trial, we used the ... only available with a paid subscription to OpenAI."
+  },
+  {
+   "kind": "quote",
+   "what": "S-31 (tripod-6d): quality-signal quote not located in the PDF text",
+   "quote": "All prompts asked ChatGPT to judge risk of ... high risk of bias—consistent with RoB 2.0 guidance (5)."
+  },
+  {
+   "kind": "quote",
+   "what": "S-31 (tripod-6d): quality-signal quote not located in the PDF text",
+   "quote": "All prompts asked ChatGPT to judge risk of bias ... or high risk of bias—consistent with RoB 2.0 guidance (5)."
+  },
+  {
+   "kind": "quote",
+   "what": "S-32 (tripod-6e): quality-signal quote not located in the PDF text",
+   "quote": "All prompts asked ChatGPT to judge risk of ... high risk of bias—consistent with RoB 2.0 guidance (5)."
+  },
+  {
+   "kind": "quote",
+   "what": "S-34 (tripod-7b): quality-signal quote not located in the PDF text",
+   "quote": "We aimed to calculate the number of required ... using ChatGPT for risk of bias assessments."
+  },
+  {
+   "kind": "quote",
+   "what": "S-35 (tripod-7c): quality-signal quote not located in the PDF text",
+   "quote": "We define consensus-based as two reviewers agreeing on ... second reviewer confirming the first reviewers’ judgments."
+  },
+  {
+   "kind": "quote",
+   "what": "S-36 (tripod-7d): quality-signal quote not located in the PDF text",
+   "quote": "While we performed a general review of justifications ... a formal qualitative analysis of the justifications."
+  },
+  {
+   "kind": "quote",
+   "what": "S-39 (tripod-8b): quality-signal quote not located in the PDF text",
+   "quote": "We define consensus-based as two reviewers agreeing on ... agreeing on the final risk of bias judgments."
+  },
+  {
+   "kind": "quote",
+   "what": "S-44 (tripod-11): quality-signal quote not located in the PDF text",
+   "quote": "Subsequently, for each eligible trial, we used the ... only available with a paid subscription to OpenAI."
+  },
+  {
+   "kind": "quote",
+   "what": "S-52 (tripod-14f): quality-signal quote not located in the PDF text",
+   "quote": "Supplement 1 presents these three prompts. ... Supplement 1 presents these three prompts."
+  },
+  {
+   "kind": "quote",
+   "what": "S-61 (chance-corrected-metrics): quality-signal quote not located in the PDF text",
+   "quote": "Unlike percentage agreement, the weighted kappa accounts for ... some concerns, high risk of bias) (27)."
+  },
+  {
+   "kind": "quote",
+   "what": "S-65 (spin): quality-signal quote not located in the PDF text",
+   "quote": "ChatGPT is currently unable to reliably assess risk of ... avoid using ChatGPT to perform risk of bias assessments."
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [],
+   "pass": true
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C2",
+    "C-C3",
+    "C-C4",
+    "C-C6",
+    "C-C7",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F15",
+    "E-F16",
+    "E-F17",
+    "E-F18",
+    "E-F19",
+    "E-F2",
+    "E-F20",
+    "E-F21",
+    "E-F22",
+    "E-F24",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F6",
+    "E-F7",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "V-V1",
+    "V-V10",
+    "V-V11",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "context": "- **Tools.** ChatGPT-4, a large language model, ran in the paid chatbot interface (Data collection, p. 6)."
+   },
+   {
+    "number": "2.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     18,
+     20,
+     21
+    ],
+    "context": "- **Tools.** RoB 2.0, Cochrane’s revised risk-of-bias tool for randomized trials, grades each domain as low risk, some concerns, or high risk (Background, p. 3)."
+   },
+   {
+    "number": "372",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     21
+    ],
+    "context": "- **Sample.** The authors screened 372 Cochrane reviews, excluded 336, and did not extract data from 2 eligible reviews after reaching their target (Figure 2, p. 18)."
+   },
+   {
+    "number": "336,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- **Sample.** The authors screened 372 Cochrane reviews, excluded 336, and did not extract data from 2 eligible reviews after reaching their target (Figure 2, p. 18)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     18,
+     20,
+     21
+    ],
+    "context": "- **Sample.** The authors screened 372 Cochrane reviews, excluded 336, and did not extract data from 2 eligible reviews after reaching their target (Figure 2, p. 18)."
+   },
+   {
+    "number": "157",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     8
+    ],
+    "context": "- **Sample.** The final sample included 157 trials from 34 reviews (Systematic review and trial characteristics, p. 8)."
+   },
+   {
+    "number": "34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     9,
+     21
+    ],
+    "context": "- **Sample.** The final sample included 157 trials from 34 reviews (Systematic review and trial characteristics, p. 8)."
+   },
+   {
+    "number": "0.17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F1]] **Optimized prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F1]] **Optimized prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was"
+   },
+   {
+    "number": "0.02",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F1]] **Optimized prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was"
+   },
+   {
+    "number": "0.32",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F1]] **Optimized prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was"
+   },
+   {
+    "number": "0.11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     9,
+     16
+    ],
+    "context": "- [[E-F2]] **Minimal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F2]] **Minimal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "0.04",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     10,
+     16
+    ],
+    "context": "- [[E-F2]] **Minimal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "0.27",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F2]] **Minimal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "0.16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     16
+    ],
+    "context": "- [[E-F3]] **Maximal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F3]] **Maximal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "0.01",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     16
+    ],
+    "context": "- [[E-F3]] **Maximal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "0.30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     16
+    ],
+    "context": "- [[E-F3]] **Maximal prompt: slight agreement on overall bias.** Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0"
+   },
+   {
+    "number": "0.24",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Optimized prompt: fair agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI "
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F4]] **Optimized prompt: fair agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI "
+   },
+   {
+    "number": "0.02",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F4]] **Optimized prompt: fair agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI "
+   },
+   {
+    "number": "0.47",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Optimized prompt: fair agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI "
+   },
+   {
+    "number": "0.09",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F5]] **Minimal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F5]] **Minimal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "0.16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     16
+    ],
+    "context": "- [[E-F5]] **Minimal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F5]] **Minimal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "0.09",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F6]] **Maximal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F6]] **Maximal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "0.15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F6]] **Maximal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "0.34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F6]] **Maximal prompt: slight agreement on randomization.** Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI "
+   },
+   {
+    "number": "0.11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     9,
+     16
+    ],
+    "context": "- [[E-F7]] **Optimized prompt: weakest agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviati"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F7]] **Optimized prompt: weakest agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviati"
+   },
+   {
+    "number": "0.11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     9,
+     16
+    ],
+    "context": "- [[E-F7]] **Optimized prompt: weakest agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviati"
+   },
+   {
+    "number": "0.33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F7]] **Optimized prompt: weakest agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviati"
+   },
+   {
+    "number": "0.12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F8]] **Minimal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F8]] **Minimal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "0.12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F8]] **Minimal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "0.37",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F8]] **Minimal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "0.12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F9]] **Maximal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F9]] **Maximal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "0.13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F9]] **Maximal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "0.36",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F9]] **Maximal prompt: slight agreement on intervention deviations.** Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations"
+   },
+   {
+    "number": "0.29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F10]] **Optimized prompt: best agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, wi"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F10]] **Optimized prompt: best agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, wi"
+   },
+   {
+    "number": "0.14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F10]] **Optimized prompt: best agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, wi"
+   },
+   {
+    "number": "0.44",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F10]] **Optimized prompt: best agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, wi"
+   },
+   {
+    "number": "0.23",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F11]] **Minimal prompt: fair agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F11]] **Minimal prompt: fair agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with"
+   },
+   {
+    "number": "0.02",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F11]] **Minimal prompt: fair agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with"
+   },
+   {
+    "number": "0.45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     10,
+     16
+    ],
+    "context": "- [[E-F11]] **Minimal prompt: fair agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with"
+   },
+   {
+    "number": "0.16",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     16
+    ],
+    "context": "- [[E-F12]] **Maximal prompt: slight agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, wi"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F12]] **Maximal prompt: slight agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, wi"
+   },
+   {
+    "number": "0.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F12]] **Maximal prompt: slight agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, wi"
+   },
+   {
+    "number": "0.36",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F12]] **Maximal prompt: slight agreement on missing data.** Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, wi"
+   },
+   {
+    "number": "0.14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F13]] **Optimized prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14,"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F13]] **Optimized prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14,"
+   },
+   {
+    "number": "0.13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F13]] **Optimized prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14,"
+   },
+   {
+    "number": "0.41",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F13]] **Optimized prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14,"
+   },
+   {
+    "number": "0.04",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     10,
+     16
+    ],
+    "context": "- [[E-F14]] **Minimal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, w"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F14]] **Minimal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, w"
+   },
+   {
+    "number": "0.18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F14]] **Minimal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, w"
+   },
+   {
+    "number": "0.25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F14]] **Minimal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, w"
+   },
+   {
+    "number": "0.05",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F15]] **Maximal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, w"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F15]] **Maximal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, w"
+   },
+   {
+    "number": "0.18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F15]] **Maximal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, w"
+   },
+   {
+    "number": "0.28",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F15]] **Maximal prompt: slight agreement on outcome measurement.** Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, w"
+   },
+   {
+    "number": "0.17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     16
+    ],
+    "context": "- [[E-F16]] **Optimized prompt: slight agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17,"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F16]] **Optimized prompt: slight agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17,"
+   },
+   {
+    "number": "0.03",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F16]] **Optimized prompt: slight agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17,"
+   },
+   {
+    "number": "0.37",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F16]] **Optimized prompt: slight agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17,"
+   },
+   {
+    "number": "0.29",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     16
+    ],
+    "context": "- [[E-F17]] **Minimal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, wit"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F17]] **Minimal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, wit"
+   },
+   {
+    "number": "0.08",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F17]] **Minimal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, wit"
+   },
+   {
+    "number": "0.49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F17]] **Minimal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, wit"
+   },
+   {
+    "number": "0.21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F18]] **Maximal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, wit"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- [[E-F18]] **Maximal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, wit"
+   },
+   {
+    "number": "0.04",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     10,
+     16
+    ],
+    "context": "- [[E-F18]] **Maximal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, wit"
+   },
+   {
+    "number": "0.37",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F18]] **Maximal prompt: fair agreement on selective reporting.** Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, wit"
+   },
+   {
+    "number": "41",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     11,
+     15,
+     22
+    ],
+    "context": "- [[E-F19]] **Optimized prompt pulled ratings toward the middle.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 41 trials Cochrane reviewe"
+   },
+   {
+    "number": "33",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     9,
+     15,
+     20,
+     21
+    ],
+    "context": "- [[E-F19]] **Optimized prompt pulled ratings toward the middle.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 41 trials Cochrane reviewe"
+   },
+   {
+    "number": "42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     11,
+     15,
+     22
+    ],
+    "context": "- [[E-F20]] **Minimal prompt also favored the middle.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 42 trials Cochrane reviewers rated lo"
+   },
+   {
+    "number": "32",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     9,
+     10,
+     15,
+     21
+    ],
+    "context": "- [[E-F20]] **Minimal prompt also favored the middle.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 42 trials Cochrane reviewers rated lo"
+   },
+   {
+    "number": "44",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     13,
+     15,
+     20,
+     22
+    ],
+    "context": "- [[E-F21]] **Maximal prompt showed the same rating shift.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 44 trials Cochrane reviewers rat"
+   },
+   {
+    "number": "31",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     8,
+     15,
+     21
+    ],
+    "context": "- [[E-F21]] **Maximal prompt showed the same rating shift.** Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 44 trials Cochrane reviewers rat"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     5,
+     12,
+     15,
+     20
+    ],
+    "context": "- **Assessment time was estimated, not measured.** Secondary result. The authors estimated no more than 15 minutes per trial with ChatGPT, below published averages for a "
+   },
+   {
+    "number": "45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     13,
+     20,
+     21,
+     22
+    ],
+    "context": "- **Cochrane reviewers used all overall rating categories.** Secondary result. Reviewers rated 45 trials as low risk, 75 as having some concerns, and 37 as high risk (Sys"
+   },
+   {
+    "number": "75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     8
+    ],
+    "context": "- **Cochrane reviewers used all overall rating categories.** Secondary result. Reviewers rated 45 trials as low risk, 75 as having some concerns, and 37 as high risk (Sys"
+   },
+   {
+    "number": "37",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8,
+     10,
+     20,
+     21
+    ],
+    "context": "- **Cochrane reviewers used all overall rating categories.** Secondary result. Reviewers rated 45 trials as low risk, 75 as having some concerns, and 37 as high risk (Sys"
+   },
+   {
+    "number": "179",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     14
+    ],
+    "context": "- **Yes-or-no outcomes outnumbered outcomes measured on scales.** Tertiary sample description. The collected assessments covered 179 dichotomous outcomes and 95 continuou"
+   },
+   {
+    "number": "95",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     8,
+     9,
+     14,
+     16
+    ],
+    "context": "- **Yes-or-no outcomes outnumbered outcomes measured on scales.** Tertiary sample description. The collected assessments covered 179 dichotomous outcomes and 95 continuou"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "Previous studies suggest that agreement between reviewers in assessing risk of bias may be very poor",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "11",
+    "page_ok": null
+   },
+   {
+    "quote": "Our results may also be explained by ChatGPT’s limited memory",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "we did not consider the impact of these discrepancies.",
+    "found": true,
+    "pdf_pages": [
+     11
+    ],
+    "printed_pages": [
+     "11"
+    ],
+    "cited_printed": "11",
+    "page_ok": true
+   },
+   {
+    "quote": "the results of our study may lack generalizability beyond English language parallel randomized trials",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "11",
+    "page_ok": null
+   },
+   {
+    "quote": "differences between risk of bias judgments between ChatGPT and Cochrane systematic reviewers may also represent errors on part of reviewers.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "11",
+    "page_ok": null
+   },
+   {
+    "quote": "Even with identical prompts, ChatGPT might provide slightly different answers due to the inherent stochasticity in its response generation.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "11",
+    "page_ok": null
+   },
+   {
+    "quote": "It is possible that reviewers may be able to produce more reliable risk of bias assessments using alternative prompts.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "11",
+    "page_ok": null
+   },
+   {
+    "quote": "we did not perform a formal qualitative analysis of the justifications.",
+    "found": true,
+    "pdf_pages": [
+     12
+    ],
+    "printed_pages": [
+     "12"
+    ],
+    "cited_printed": "12",
+    "page_ok": true
+   },
+   {
+    "quote": "Further, there is limited details on how ChatGPT works internally, including model architecture and the training data.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "13",
+    "page_ok": null
+   },
+   {
+    "quote": "we found there to be too few trials within each systematic review to assume normality, precluding our approach to perform meta-analyses.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 105,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 34,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 14,
+    "printed_page": "14",
+    "cells": 11,
+    "matched": 11,
+    "by_result": {
+     "exact": 11
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "2.0"
+    ],
+    "sentence": "**Tools.** RoB 2.0, Cochrane’s revised risk-of-bias tool for randomized trials, grades each domain as low risk, some concerns, or high risk (Background, p. 3)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "372",
+     "336,",
+     "2"
+    ],
+    "missing": [
+     "372",
+     "336,"
+    ],
+    "cited": [
+     "Figure 2, p. 18"
+    ],
+    "sentence": "**Sample.** The authors screened 372 Cochrane reviews, excluded 336, and did not extract data from 2 eligible reviews after reaching their target (Figure 2, p. 18)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "157",
+     "34"
+    ],
+    "sentence": "**Sample.** The final sample included 157 trials from 34 reviews (Systematic review and trial characteristics, p. 8)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.17",
+     "95",
+     "0.02",
+     "0.32"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.17, with a 95% CI of 0.02 to 0.32 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.11",
+     "95",
+     "0.04",
+     "0.27"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.11, with a 95% CI of −0.04 to 0.27 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.16",
+     "95",
+     "0.01",
+     "0.30"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.16, with a 95% CI of 0.01 to 0.30 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.24",
+     "95",
+     "0.02",
+     "0.47"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI of 0.02 to 0.47 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.09",
+     "95",
+     "0.16",
+     "0.33"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI of −0.16 to 0.33 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.09",
+     "95",
+     "0.15",
+     "0.34"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI of −0.15 to 0.34 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.11",
+     "95",
+     "0.11",
+     "0.33"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.11, with a 95% CI of −0.11 to 0.33 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.12",
+     "95",
+     "0.12",
+     "0.37"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.12, with a 95% CI of −0.12 to 0.37 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.12",
+     "95",
+     "0.13",
+     "0.36"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.12, with a 95% CI of −0.13 to 0.36 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.29",
+     "95",
+     "0.14",
+     "0.44"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, with a 95% CI of 0.14 to 0.44 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.23",
+     "95",
+     "0.02",
+     "0.45"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with a 95% CI of 0.02 to 0.45 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.16",
+     "95",
+     "0.05",
+     "0.36"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, with a 95% CI of −0.05 to 0.36 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.14",
+     "95",
+     "0.13",
+     "0.41"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14, with a 95% CI of −0.13 to 0.41 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.04",
+     "95",
+     "0.18",
+     "0.25"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, with a 95% CI of −0.18 to 0.25 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.05",
+     "95",
+     "0.18",
+     "0.28"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, with a 95% CI of −0.18 to 0.28 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.17",
+     "95",
+     "0.03",
+     "0.37"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17, with a 95% CI of −0.03 to 0.37 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.29",
+     "95",
+     "0.08",
+     "0.49"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, with a 95% CI of 0.08 to 0.49 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.21",
+     "95",
+     "0.04",
+     "0.37"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 3, p. 16"
+    ],
+    "sentence": "Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, with a 95% CI of 0.04 to 0.37 (Table 3, p. 16)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "41",
+     "33"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 15"
+    ],
+    "sentence": "ChatGPT chose “some concerns” for 41 trials Cochrane reviewers rated low risk and 33 they rated high risk (Table 2, p. 15)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "42",
+     "32"
+    ],
+    "missing": [
+     "42",
+     "32"
+    ],
+    "cited": [
+     "Table 2, p. 15"
+    ],
+    "sentence": "ChatGPT chose “some concerns” for 42 trials Cochrane reviewers rated low risk and 32 they rated high risk (Table 2, p. 15)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "44",
+     "31"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 2, p. 15"
+    ],
+    "sentence": "ChatGPT chose “some concerns” for 44 trials Cochrane reviewers rated low risk and 31 they rated high risk (Table 2, p. 15)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "15"
+    ],
+    "sentence": "The authors estimated no more than 15 minutes per trial with ChatGPT, below published averages for a human assessment and consensus meeting (Strengths and limitation, p. "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "45",
+     "75",
+     "37"
+    ],
+    "sentence": "Reviewers rated 45 trials as low risk, 75 as having some concerns, and 37 as high risk (Systematic review and trial characteristics, p. 8)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "179",
+     "95"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 1, p. 14"
+    ],
+    "sentence": "The collected assessments covered 179 dichotomous outcomes and 95 continuous outcomes (Table 1, p. 14)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "The prompt, agreement level, comparator, weighted kappa (0.17), 95% CI (0.02 to 0.32), and Table 3 p. 16 citation all match the node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "The prompt, agreement level, comparator, weighted kappa (0.11), 95% CI (-0.04 to 0.27), and Table 3 p. 16 citation all match the node, numbers list, and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The prompt, agreement level, comparator, weighted kappa (0.16), 95% CI (0.01 to 0.30), and Table 3 p. 16 citation all match the node, numbers list, and spans."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "supported",
+     "reason": "The prompt, domain, fair agreement label, comparator, weighted kappa (0.24), 95% CI (0.02 to 0.47), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.09), 95% CI (-0.16 to 0.33), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.09), 95% CI (-0.15 to 0.34), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F7": {
+     "id": "E-F7",
+     "verdict": "supported",
+     "reason": "The prompt, domain, weakest agreement characterization, comparator, weighted kappa (0.11), 95% CI (-0.11 to 0.33), and Table 3 p. 16 citation all match the node, numbers list, and spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.12), 95% CI (-0.12 to 0.37), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.12), 95% CI (-0.13 to 0.36), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "The prompt, domain, best agreement characterization, comparator, weighted kappa (0.29), 95% CI (0.14 to 0.44), and Table 3 p. 16 citation all match the node, numbers list, and spans."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "The prompt, domain, fair agreement label, comparator, weighted kappa (0.23), 95% CI (0.02 to 0.45), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.16), 95% CI (-0.05 to 0.36), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.14), 95% CI (-0.13 to 0.41), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.04), 95% CI (-0.18 to 0.25), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.05), 95% CI (-0.18 to 0.28), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "The prompt, domain, slight agreement label, comparator, weighted kappa (0.17), 95% CI (-0.03 to 0.37), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F17": {
+     "id": "E-F17",
+     "verdict": "supported",
+     "reason": "The prompt, domain, fair agreement label, comparator, weighted kappa (0.29), 95% CI (0.08 to 0.49), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F18": {
+     "id": "E-F18",
+     "verdict": "supported",
+     "reason": "The prompt, domain, fair agreement label, comparator, weighted kappa (0.21), 95% CI (0.04 to 0.37), and Table 3 p. 16 citation all match the material."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The optimized prompt counts of 41 Cochrane low-risk and 33 high-risk trials rated as some concerns, the secondary tier, and the Table 2 p. 15 citation match the node and numbers list."
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "verdict": "supported",
+     "reason": "The minimal prompt counts of 42 Cochrane low-risk and 32 high-risk trials rated as some concerns, the secondary tier, and the Table 2 p. 15 citation match the node and numbers list."
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "verdict": "supported",
+     "reason": "The maximal prompt counts of 44 Cochrane low-risk and 31 high-risk trials rated as some concerns, the secondary tier, and the Table 2 p. 15 citation match the node and numbers list."
+    },
+    "E-F22": {
+     "id": "E-F22",
+     "verdict": "partly",
+     "reason": "The bullet describes the subgroups as \"Expected easier cases\", which is not stated in the node, finding statement, or spans that refer only to \"stratified analyses\" and \"subgroups\"."
+    },
+    "E-F24": {
+     "id": "E-F24",
+     "verdict": "partly",
+     "reason": "The bullet says the model \"sometimes missed details the report stated\" whereas the material calls the fourth error type \"random errors\", and the bullet omits that this review covered only the \"optimized prompt\"."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How well can LLMs judge the risk of bias in randomized trials",
+    "prose": "How closely do ChatGPT’s trial risk-of-bias judgments match those of systematic reviewers?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q2 - How well can LLMs judge the risk of bias in randomized trials",
+    "prose": "How well does ChatGPT apply the Cochrane tool to judge overall risk of bias and specific sources of bias?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on overall bias",
+    "label": "EVD E-F1 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized prompt, showing slight agreement with Cochrane reviewers on overall risk of bias (weighted kappa = 0.17; 95% CI 0.02 to 0.32).",
+    "headline": "Optimized prompt: slight agreement on overall bias",
+    "level": null,
+    "result": "Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.17, with a 95% CI of 0.02 to 0.32 (Table 3, p. 16)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on overall bias",
+    "label": "EVD E-F2 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a minimal prompt, showing slight agreement with Cochrane reviewers on overall risk of bias (weighted kappa = 0.11; 95% CI -0.04 to 0.27).",
+    "headline": "Minimal prompt: slight agreement on overall bias",
+    "level": null,
+    "result": "Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.11, with a 95% CI of −0.04 to 0.27 (Table 3, p. 16)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on overall bias",
+    "label": "EVD E-F3 - ChatGPT-4 appraised 157 health intervention trials with RoB 2.0 and a maximal prompt, showing slight agreement with Cochrane reviewers on overall risk of bias (weighted kappa = 0.16; 95% CI 0.01 to 0.30).",
+    "headline": "Maximal prompt: slight agreement on overall bias",
+    "level": null,
+    "result": "Primary result. Compared with Cochrane reviewers, ChatGPT’s weighted kappa for overall risk of bias was 0.16, with a 95% CI of 0.01 to 0.30 (Table 3, p. 16)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt fair agreement on randomization",
+    "label": "EVD E-F4 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized prompt, showing fair agreement with Cochrane reviewers on bias due to randomization (weighted kappa = 0.24; 95% CI 0.02 to 0.47).",
+    "headline": "Optimized prompt: fair agreement on randomization",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.24, with a 95% CI of 0.02 to 0.47 (Table 3, p. 16)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on randomization",
+    "label": "EVD E-F5 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a minimal prompt, showing slight agreement with Cochrane reviewers on bias due to randomization (weighted kappa = 0.09; 95% CI -0.16 to 0.33).",
+    "headline": "Minimal prompt: slight agreement on randomization",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI of −0.16 to 0.33 (Table 3, p. 16)."
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on randomization",
+    "label": "EVD E-F6 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a maximal prompt, showing slight agreement with Cochrane reviewers on bias due to randomization (weighted kappa = 0.09; 95% CI -0.15 to 0.34).",
+    "headline": "Maximal prompt: slight agreement on randomization",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for randomization bias was 0.09, with a 95% CI of −0.15 to 0.34 (Table 3, p. 16)."
+   },
+   "E-F7": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt weakest agreement on intervention deviations",
+    "label": "EVD E-F7 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized prompt, agreeing least with Cochrane reviewers on bias from deviations from intended treatment (weighted kappa = 0.11; 95% CI -0.11 to 0.33).",
+    "headline": "Optimized prompt: weakest agreement on intervention deviations",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.11, with a 95% CI of −0.11 to 0.33 (Table 3, p. 16)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on intervention deviations",
+    "label": "EVD E-F8 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a minimal prompt, agreeing slightly with Cochrane reviewers on bias from deviations from intended treatment (weighted kappa = 0.12; 95% CI -0.12 to 0.37).",
+    "headline": "Minimal prompt: slight agreement on intervention deviations",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.12, with a 95% CI of −0.12 to 0.37 (Table 3, p. 16)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on intervention deviations",
+    "label": "EVD E-F9 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a maximal prompt, agreeing slightly with Cochrane reviewers on bias from deviations from intended treatment (weighted kappa = 0.12; 95% CI -0.13 to 0.36).",
+    "headline": "Maximal prompt: slight agreement on intervention deviations",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for bias from intervention deviations was 0.12, with a 95% CI of −0.13 to 0.36 (Table 3, p. 16)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt best agreement on missing data",
+    "label": "EVD E-F10 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized prompt, showing its highest agreement with Cochrane reviewers on bias from missing outcome data (weighted kappa = 0.29; 95% CI 0.14 to 0.44).",
+    "headline": "Optimized prompt: best agreement on missing data",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.29, with a 95% CI of 0.14 to 0.44 (Table 3, p. 16)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt fair agreement on missing data",
+    "label": "EVD E-F11 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a minimal prompt, showing fair agreement with Cochrane reviewers on bias from missing outcome data (weighted kappa = 0.23; 95% CI 0.02 to 0.45).",
+    "headline": "Minimal prompt: fair agreement on missing data",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.23, with a 95% CI of 0.02 to 0.45 (Table 3, p. 16)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on missing data",
+    "label": "EVD E-F12 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a maximal prompt, showing slight agreement with Cochrane reviewers on bias from missing outcome data (weighted kappa = 0.16; 95% CI -0.05 to 0.36).",
+    "headline": "Maximal prompt: slight agreement on missing data",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for bias from missing outcome data was 0.16, with a 95% CI of −0.05 to 0.36 (Table 3, p. 16)."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on outcome measurement",
+    "label": "EVD E-F13 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized prompt, showing slight agreement with Cochrane reviewers on bias from outcome measurement (weighted kappa = 0.14; 95% CI -0.13 to 0.41).",
+    "headline": "Optimized prompt: slight agreement on outcome measurement",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.14, with a 95% CI of −0.13 to 0.41 (Table 3, p. 16)."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt slight agreement on outcome measurement",
+    "label": "EVD E-F14 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a minimal prompt, showing slight agreement with Cochrane reviewers on bias from outcome measurement (weighted kappa = 0.04; 95% CI -0.18 to 0.25).",
+    "headline": "Minimal prompt: slight agreement on outcome measurement",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.04, with a 95% CI of −0.18 to 0.25 (Table 3, p. 16)."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt slight agreement on outcome measurement",
+    "label": "EVD E-F15 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a maximal prompt, showing slight agreement with Cochrane reviewers on bias from outcome measurement (weighted kappa = 0.05; 95% CI -0.18 to 0.28).",
+    "headline": "Maximal prompt: slight agreement on outcome measurement",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for outcome measurement bias was 0.05, with a 95% CI of −0.18 to 0.28 (Table 3, p. 16)."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt slight agreement on selective reporting",
+    "label": "EVD E-F16 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and an optimized prompt, showing slight agreement with Cochrane reviewers on bias from selective reporting (weighted kappa = 0.17; 95% CI -0.03 to 0.37).",
+    "headline": "Optimized prompt: slight agreement on selective reporting",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.17, with a 95% CI of −0.03 to 0.37 (Table 3, p. 16)."
+   },
+   "E-F17": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt fair agreement on selective reporting",
+    "label": "EVD E-F17 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a minimal prompt, showing fair agreement with Cochrane reviewers on bias from selective reporting (weighted kappa = 0.29; 95% CI 0.08 to 0.49).",
+    "headline": "Minimal prompt: fair agreement on selective reporting",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.29, with a 95% CI of 0.08 to 0.49 (Table 3, p. 16)."
+   },
+   "E-F18": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt fair agreement on selective reporting",
+    "label": "EVD E-F18 - ChatGPT-4 appraised health intervention trials with RoB 2.0 and a maximal prompt, showing fair agreement with Cochrane reviewers on bias from selective reporting (weighted kappa = 0.21; 95% CI 0.04 to 0.37).",
+    "headline": "Maximal prompt: fair agreement on selective reporting",
+    "level": null,
+    "result": "Primary result. Against Cochrane ratings, weighted kappa for selective reporting bias was 0.21, with a 95% CI of 0.04 to 0.37 (Table 3, p. 16)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Optimized prompt pulled ratings toward the middle",
+    "label": "EVD E-F19 - ChatGPT-4 with the optimized prompt rated many Cochrane health trials as having some concerns overall on RoB 2.0 when reviewers rated them low or high risk (41 low and 33 high; exact matches 4 low, 71 some concerns, 4 high).",
+    "headline": "Optimized prompt pulled ratings toward the middle",
+    "level": null,
+    "result": "Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 41 trials Cochrane reviewers rated low risk and 33 they rated high risk (Table 2, p. 15)."
+   },
+   "E-F20": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Minimal prompt also favored the middle",
+    "label": "EVD E-F20 - ChatGPT-4 with the minimal prompt rated many Cochrane health trials as having some concerns overall on RoB 2.0 when reviewers rated them low or high risk (42 low and 32 high; exact matches 3 low, 66 some concerns, 4 high).",
+    "headline": "Minimal prompt also favored the middle",
+    "level": null,
+    "result": "Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 42 trials Cochrane reviewers rated low risk and 32 they rated high risk (Table 2, p. 15)."
+   },
+   "E-F21": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Maximal prompt showed the same rating shift",
+    "label": "EVD E-F21 - ChatGPT-4 with the maximal prompt rated many Cochrane health trials as having some concerns overall on RoB 2.0 when reviewers rated them low or high risk (44 low and 31 high; exact matches 1 low, 72 some concerns, 6 high).",
+    "headline": "Maximal prompt showed the same rating shift",
+    "level": null,
+    "result": "Secondary result for overall risk of bias. ChatGPT chose “some concerns” for 44 trials Cochrane reviewers rated low risk and 31 they rated high risk (Table 2, p. 15)."
+   },
+   "E-F22": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Expected easier cases showed no clear gain",
+    "label": "EVD E-F22 - ChatGPT-4 assessing bias in Cochrane health trials with RoB 2.0 still showed slight to fair agreement with reviewers in subgroups such as drug trials and trials with objective or dichotomous outcomes.",
+    "headline": "Expected easier cases showed no clear gain",
+    "level": null,
+    "result": "Secondary result. Agreement with Cochrane reviewers stayed slight to fair in subsets such as drug trials, assessments of assignment effects, and objective or yes-or-no outcomes."
+   },
+   "E-F24": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Model explanations revealed concrete judgment errors",
+    "label": "EVD E-F24 - ChatGPT-4 using the optimized prompt on Cochrane health trials gave four kinds of flawed reasons when its RoB 2.0 ratings differed from reviewers' (confused low- and high-risk features, poor assumptions, misapplied rules, and random errors).",
+    "headline": "Model explanations revealed concrete judgment errors",
+    "level": null,
+    "result": "Secondary result from disagreements with Cochrane reviewers. The model confused low- and high-risk trial features, drew poor inferences, misapplied domain rules, and sometimes missed details the report stated."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - General-purpose LLMs do not yet agree well enough with reviewers to assist with trial bias assessment",
+    "label": "CLM C-C1 - General-purpose LLMs do not yet agree well enough with reviewers to assist with trial bias assessment.",
+    "prose": "The ChatGPT setup tested here agreed too weakly with Cochrane reviewers to provide dependable risk-of-bias judgments."
+   },
+   "C-C2": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM trial bias ratings agree similarly poorly with reviewers across levels of prompt detail",
+    "label": "CLM C-C2 - LLM trial bias ratings agree similarly poorly with reviewers across levels of prompt detail.",
+    "prose": "Overall agreement stayed slight across the tested prompts. More detailed instructions did not clearly improve it."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs agree no better with reviewers in trial and outcome subgroups expected to be easier to assess",
+    "label": "CLM C-C3 - LLMs agree no better with reviewers in trial and outcome subgroups expected to be easier to assess.",
+    "prose": "The authors found no clear improvement in the trial and outcome subgroups they expected the model to assess more easily."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs may judge trial bias more reliably if trained to distinguish low- from high-risk trial features",
+    "label": "CLM C-C4 - LLMs may judge trial bias more reliably if trained to distinguish low- from high-risk trial features.",
+    "prose": "The authors suggest training the model to distinguish low- from high-risk trial features. They did not test whether that training improves agreement."
+   },
+   "C-C6": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - General-purpose LLMs should not replace human reviewers when assessing trial risk of bias",
+    "label": "CLM C-C6 - General-purpose LLMs should not replace human reviewers when assessing trial risk of bias.",
+    "prose": "The authors caution against using ChatGPT to replace human reviewers for trial risk-of-bias assessment."
+   },
+   "C-C7": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Specialized machine learning tools may be more promising than general-purpose LLMs for trial bias assessment",
+    "label": "CLM C-C7 - Specialized machine learning tools may be more promising than general-purpose LLMs for trial bias assessment.",
+    "prose": "The authors suggest adapting RobotReviewer, a tool built specifically for trial appraisal. They did not test it head-to-head against ChatGPT."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Agreement is not accuracy",
+    "label": "CVT V-V1 - Even experienced human reviewers can disagree when applying RoB 2.0, so agreement with the reference is not a pure measure of model accuracy.",
+    "quote": "\"Previous studies suggest that agreement between reviewers in assessing risk of bias may be very poor\" (p. 11)",
+    "headline": "Agreement is not accuracy",
+    "prose": "Even trained reviewers can disagree, so matching their consensus is not the same as getting the rating right."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The guidance may have exceeded the model’s memory",
+    "label": "CVT V-V2 - The model's limited memory may have prevented it from processing the full RoB 2.0 guidance.",
+    "quote": "\"Our results may also be explained by ChatGPT’s limited memory\" (p. 10)",
+    "headline": "The guidance may have exceeded the model’s memory",
+    "prose": "The authors raised this as a possible explanation, not a tested cause."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Downstream effects remain unknown",
+    "label": "CVT V-V3 - The study did not test whether rating disagreements would change systematic review conclusions or judgments about the certainty of evidence.",
+    "quote": "\"we did not consider the impact of these discrepancies.\" (p. 11)",
+    "headline": "Downstream effects remain unknown",
+    "prose": "The study did not test whether different ratings would change review conclusions or certainty judgments."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The sample covered one trial design and language",
+    "label": "CVT V-V4 - The study included only English-language parallel randomized trials, so its results may not generalize to other languages or trial designs.",
+    "quote": "\"the results of our study may lack generalizability beyond English language parallel randomized trials\" (p. 11)",
+    "headline": "The sample covered one trial design and language",
+    "prose": "The findings may not transfer to other designs or languages."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The reference ratings can be wrong",
+    "label": "CVT V-V5 - Cochrane reviewers can misapply RoB 2.0 guidance, so a disagreement does not necessarily mean the model was wrong.",
+    "quote": "\"differences between risk of bias judgments between ChatGPT and Cochrane systematic reviewers may also represent errors on part of reviewers.\" (p. 11)",
+    "headline": "The reference ratings can be wrong",
+    "prose": "A mismatch may reflect a reviewer’s mistake rather than a model error."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Model updates and repeated runs may change results",
+    "label": "CVT V-V6 - Model updates and variation between responses may make the observed performance hard to reproduce.",
+    "quote": "\"Even with identical prompts, ChatGPT might provide slightly different answers due to the inherent stochasticity in its response generation.\" (p. 11)",
+    "headline": "Model updates and repeated runs may change results",
+    "prose": "The study did not measure how often identical prompts yield the same ratings."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Other prompts may behave differently",
+    "label": "CVT V-V7 - The study tested only the minimal, maximal, and optimized prompts, so other ways of prompting may produce different agreement.",
+    "quote": "\"It is possible that reviewers may be able to produce more reliable risk of bias assessments using alternative prompts.\" (p. 11)",
+    "headline": "Other prompts may behave differently",
+    "prose": "These results do not establish what a prompt built around the tool’s signaling questions would achieve."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The error review was informal",
+    "label": "CVT V-V8 - The authors identified error types through an informal review of explanations for disagreements, not a formal qualitative analysis.",
+    "quote": "\"we did not perform a formal qualitative analysis of the justifications.\" (p. 12)",
+    "headline": "The error review was informal",
+    "prose": "The examples show what went wrong but do not establish how often each error occurred."
+   },
+   "V-V10": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Little is known about the model’s internals",
+    "label": "CVT V-V10 - Limited information about the model's architecture and training data makes its appraisal performance harder to interpret.",
+    "quote": "\"Further, there is limited details on how ChatGPT works internally, including model architecture and the training data.\" (p. 13)",
+    "headline": "Little is known about the model’s internals",
+    "prose": "Limited disclosure makes it harder to explain the model’s performance."
+   },
+   "V-V11": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The authors changed the clustering analysis",
+    "label": "CVT V-V11 - Too few trials per review prevented the planned meta-analysis of agreement, so the authors instead adjusted the variance for clustering.",
+    "quote": "\"we found there to be too few trials within each systematic review to assume normality, precluding our approach to perform meta-analyses.\" (p. 8)",
+    "headline": "The authors changed the clustering analysis",
+    "prose": "Small samples within reviews prevented the planned pooling of review-level agreement estimates, so the authors adjusted the variance instead."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 2",
+    "file": "pitreChatGPTAssessingRisk2023-src-table2-p15.png",
+    "pdf_page": 15,
+    "bbox": [
+     60.6,
+     68.3,
+     512.0,
+     173.3
+    ],
+    "caption": "Table 2: Degree of Agreement Consensus based risk of bias judgments reported in systematic reviews Low risk of bias Some concerns High risk of bias Optimized ChatGPT prompt",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1255,
+     293
+    ]
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "figure 2",
+    "file": "pitreChatGPTAssessingRisk2023-src-figure2-p18.png",
+    "pdf_page": 18,
+    "bbox": [
+     31.4,
+     67.9,
+     493.4,
+     398.3
+    ],
+    "caption": "Figure 2: Screening process 507",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1284,
+     919
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 2",
+   "figure 2"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-10",
+     "signal": "human-baseline",
+     "quote": "We define consensus-based as two reviewers agreeing on ... second reviewer confirming the first reviewers’ judgments."
+    },
+    {
+     "key": "S-13",
+     "signal": "chance-corrected-metrics",
+     "quote": "Unlike percentage agreement, the weighted kappa accounts for ... some concerns, high risk of bias) (27)."
+    },
+    {
+     "key": "S-14",
+     "signal": "spin",
+     "quote": "ChatGPT is currently unable to reliably assess risk of ... avoid using ChatGPT to perform risk of bias assessments."
+    },
+    {
+     "key": "S-23",
+     "signal": "tripod-5a",
+     "quote": "Instead, we used the Cochrane Database of Systematic ... updated Cochrane systematic reviews to identify eligible review"
+    },
+    {
+     "key": "S-24",
+     "signal": "tripod-5b",
+     "quote": "Our primary analysis included data from 157 trials. ... and 37 (24.6%) at high risk of bias."
+    },
+    {
+     "key": "S-28",
+     "signal": "tripod-6a",
+     "quote": "Subsequently, for each eligible trial, we used the ... using each of the three ChatGPT prompts."
+    },
+    {
+     "key": "S-29",
+     "signal": "tripod-6b",
+     "quote": "Subsequently, for each eligible trial, we used the ... only available with a paid subscription to OpenAI."
+    },
+    {
+     "key": "S-31",
+     "signal": "tripod-6d",
+     "quote": "All prompts asked ChatGPT to judge risk of ... high risk of bias—consistent with RoB 2.0 guidance (5)."
+    },
+    {
+     "key": "S-31",
+     "signal": "tripod-6d",
+     "quote": "All prompts asked ChatGPT to judge risk of bias ... or high risk of bias—consistent with RoB 2.0 guidance (5)."
+    },
+    {
+     "key": "S-32",
+     "signal": "tripod-6e",
+     "quote": "All prompts asked ChatGPT to judge risk of ... high risk of bias—consistent with RoB 2.0 guidance (5)."
+    },
+    {
+     "key": "S-34",
+     "signal": "tripod-7b",
+     "quote": "We aimed to calculate the number of required ... using ChatGPT for risk of bias assessments."
+    },
+    {
+     "key": "S-35",
+     "signal": "tripod-7c",
+     "quote": "We define consensus-based as two reviewers agreeing on ... second reviewer confirming the first reviewers’ judgments."
+    },
+    {
+     "key": "S-36",
+     "signal": "tripod-7d",
+     "quote": "While we performed a general review of justifications ... a formal qualitative analysis of the justifications."
+    },
+    {
+     "key": "S-39",
+     "signal": "tripod-8b",
+     "quote": "We define consensus-based as two reviewers agreeing on ... agreeing on the final risk of bias judgments."
+    },
+    {
+     "key": "S-44",
+     "signal": "tripod-11",
+     "quote": "Subsequently, for each eligible trial, we used the ... only available with a paid subscription to OpenAI."
+    },
+    {
+     "key": "S-52",
+     "signal": "tripod-14f",
+     "quote": "Supplement 1 presents these three prompts. ... Supplement 1 presents these three prompts."
+    },
+    {
+     "key": "S-61",
+     "signal": "chance-corrected-metrics",
+     "quote": "Unlike percentage agreement, the weighted kappa accounts for ... some concerns, high risk of bias) (27)."
+    },
+    {
+     "key": "S-65",
+     "signal": "spin",
+     "quote": "ChatGPT is currently unable to reliably assess risk of ... avoid using ChatGPT to perform risk of bias assessments."
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "pitreChatGPTAssessingRisk2023-src-table2-p15.png",
+    "found": true
+   },
+   {
+    "embed": "pitreChatGPTAssessingRisk2023-src-figure2-p18.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 203.9,
+  "src_local": 3.3,
+  "src_paper": 207.2
+ }
+}

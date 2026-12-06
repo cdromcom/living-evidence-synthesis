@@ -17,6 +17,59 @@ Everything below is open. Items with a sheet link need your decisions there; I r
 2. **Decide first:** is the seed set 25 papers (the folder has 25 main PDFs) or 27? Which two are missing?
 3. **Then run locally** (on your go): install metacheck in R, run GROBID in Docker so manuscripts stay on this Mac, try 3 papers first (one GitHub repo, one OSF, one with no repository), then the five non-duplicate modules on the rest. Results stay in ~/.cache/lives-bench/metacheck/seed25/ and optionally one Google Sheet tab; nothing goes into LIVES or the vault. Estimate: $0 API cost, 1 to 3 hours wall time (not measured).
 
+## 0-B. Ying 2026 (H1 reporting guidelines): find an updated version, then run it alone (added 2026-12-06)
+- The PDF in `open-data/H1-reporting-guidelines-and-misreporting/` is an article in press with a watermark (JP, 2026-12-06). Find the final published version, put the article-in-press copy in `Archive - superseded versions`, and run the final version.
+- Why it was left out: in run `2026-12-05_o5-h1c-h2a`, 21 of 44 quotes were not found in the PDF text (48%; the limit is 25%), so the run stopped. The first examples are chart labels on PDF page 38 ("Overall (Incomplete: 87.2%)", "Specific Metric (Not Defined: 15.1%)"). I think they are text inside images; not verified.
+- Decision (JP, 2026-12-06): leave the 25% rule as it is. Run Ying alone, after the updated version is found. Adam, Cheng, Forero and Lettner were re-run without it as `2026-12-06_o5b-h2a`.
+- The stopped run `2026-12-05_o5-h1c-h2a` cost $2.95 and has no usable output. Mark it superseded when you review the batches.
+
+## 0-C. Question merging notes from the 2026-12-06 overnight runs (added 2026-12-06)
+- ~~QM-08: kept separate; reword the Jiang "language models" question to "NLP models"~~ Done (JP, 2026-12-06: "I think I completed the rewording in the last turn"). Not checked by Claude: the registry holds only your note for QM-08, so look at the Jiang question at the node-names stop. The other questions of QM-08 are merged through QM-05 and QM-10.
+- Cummins Q-Q3 and Q-Q8 (merged as QM-22) are not relevant to the overarching question (JP's note): set them to not primary at the question-tiers stop.
+- Concurrent runs overwrote each other's proposals in `pipeline/provenance/question-merges.json`. Start later batches' merge proposals one run after another, not at the same time. Backups of the file from 2026-12-06 sit next to it (`.pre-decisions-2026-12-06`, `.pre-supersede-2026-12-06`).
+
+## 0-D. Phone call when a batch set is ready (added 2026-12-06)
+- Set up a real phone call to your phone when all runs of a set reach a review stop. The alarm today is a laptop siren, iMessage and ntfy push (tested, works).
+- Option 1: ntfy `Call` header (paid plan, number verification; not checked by Claude whether current terms allow it). Option 2: Twilio voice call (account, number, a few cents per call). The Mac cannot call your own number.
+- You create the account; then Claude adds the call to `~/.config/run-alerts/alarm.sh`, stores the credentials in the keys .env file, and tests with one call. Check that Do Not Disturb allows the call.
+
+## 0-E. Test the general-QUE fixes on the Stage III batch (added 2026-12-06; Stage III batch is about a week out)
+- The QUE title rules were rewritten in the extraction, drafting and question-merge prompts (backups end in `.pre-quegeneral`). They have not been run on any paper yet (only the selftest, 240 passed).
+- On the first Stage III paper or batch, compare the proposed QUE titles with the canonical phrasings and check `que_title_check.txt` (made at the merge stop) for flagged titles; show JP before and after examples. Also check the unified wording of merge groups (no method or sample detail; no mix of "LLMs" with "NLP models").
+- Question merging and Question tiers tabs: confirm the quote and screenshot lines show. Screenshot links need the Drive upload of `quote_crops/*_q.png` (not automated yet; without it the tab shows a Copy path button).
+
+## 0-H. Pangram for 27 of the 29 overnight papers (added 2026-12-06; do it in the week of 2026-12-07)
+- On 2026-12-06 the AI-writing check (Pangram) ran for only 2 of the 29 papers (Wahle 2022 and Chen 2025, both 0% AI, 100% human, References excluded). The other 27 stopped with `[402] Insufficient credits` (examples: Abdalla 2023, Brian 2026). JP decided to deal with it next week.
+- To do: add Pangram credits, back up `pipeline/provenance/provenance-quality-signals.json`, then run `python3 pipeline/scripts/qs_export.py RUN --checks-only` for each of the seven runs (the 2 finished papers reuse their stored result by PDF hash), rebuild the combined workbook and the Quality signals tabs, and check the credit use against `config/pangram_priority.csv`.
+
+## 0-G. Row-by-row content check with volunteers (added 2026-12-06; do it in the week of 2026-12-07)
+- On 2026-12-06 you spot-checked the content verification stop and approved all 708 nodes of the seven overnight runs (o1a 70, o1b 27, o2 131, o3 86, o4 125, o5b 107, o6 162). Claude recorded every row as "yes" with the note "JP spot-checked and approved 2026-12-06"; the approved files are `pipeline/runs/RUN/content_verification.jp-approved.tsv`.
+- Next week: have a team of volunteers check each row against the paper (statement, numbers, quote, page, links) using each run's `content_verification.html` crops. This needs a Google Sheet (none exists yet; the TSV is local) and the 708 screenshots uploaded to Drive. Corrections go back through `content_verify.py apply RUN FILE`, then the quality signals and SRC pages of any changed node need a rerun.
+
+## 0-I. Checks not done on the per-run quality-signal workbooks (added 2026-12-06; do it in the week of 2026-12-07)
+- Context: on 2026-12-06 the 2,655 quality-signal JPG screenshots were uploaded to Drive (folder 1cZqtvlytlgJPJYI1-6wYu11_LjgqGLmu) and the seven per-run workbooks were rebuilt with those links and uploaded to the Appraisals folder (1x45EN3CQp8LSe1vAbZKFgUOuE2EBrEX1). Of the 2,655 recorded ids, 65 were compared with Drive (title, folder, size, not trashed) and all matched. JP spot-checked rows and found the o1a e3 sheet (Batch 03) good.
+- [ ] Look up the other 2,590 recorded ids on Drive (title, folder, size). One-character id slips happened during the shard uploads, and a slip that stays at 33 characters is accepted by the record script.
+- [ ] Open the images or compare hashes: many files are byte-identical pairs under different names (a quote cited for two signals, or a screenshot-generation fault), and some are under 6 KB (Lettner `tripod-14b__neon.jpg` 4,273 bytes; Koechli `tripod-14a__opus.jpg` 5,389 bytes). Find out whether any are blank captures.
+- [ ] Find out what rewrote some screenshots at 13:41 on 2026-12-06 (for example Nyrhi `tripod-13__opus.jpg`, Spiero `tripod-4__opus.jpg`); hashes matched the shard plan when checked. If the files were regenerated, the Drive copies may differ from local.
+- [ ] Read back the tabs of the other five per-run workbooks (Batches 04, 05, 06, 07 and 2026-12-06 Batch 01); only Batch 03 and Batch 09 were read back, and JP spot-checked Batch 03 rows.
+- [ ] Fix the upload tooling: first call of a parallel create_file batch often fails with "changed after it was checked"; `record` aborts the whole call when one id is rejected; `merge` reports a one-character-different history id as two ids (Javaji `human-baseline__neon.jpg`, correct id ends `...69ej0Sihb3gORFu29Lor`).
+- [ ] Mark `2026-12-05_o5-h1c-h2a` (old stopped run, $2.95) as superseded and end the batch set `overnight-2026-12-06` (`batch_set.py end`) when you say so.
+
+## 0-J. Pangram for the other 19 papers by hand, and plagiarism checks (added 2026-12-06; do it in the week of 2026-12-07)
+- On 2026-12-06 the Pangram API balance ($26.12) paid for 8 of the 27 overnight papers in `config/pangram_priority.csv` order (Alvarez 2024, Adam 2026, Cheng 2026, Lettner 2026, Okeke 2026, Shereefdeen 2025, Abdalla 2023, Brian 2026). The other 19 have no result: Tu 2026, Xi 2025, Koechli 2026, Lal 2025, Wadden 2020, Wadden 2022, Cummins 2026, Goldberg 2024, Jiang 2024, Jiang 2025, Jiang 2026, Kataoka 2025, Pitre 2023, Zhang 2025, Javaji 2025, Ko 2026, Spiero 2026, Forero 2025, Nyrhi 2026. They total about 152,500 words (References excluded), which is under the 300,000 words a month that search results list for the $20 Individual plan (not confirmed on Pangram's own pages).
+- To do, by hand in the Pangram web app (Individual plan): paste or upload each paper's text without its References section, record the percentage AI, AI-assisted and human, the model version the dashboard shows (the pipeline pins `pangram-4`; the dashboard may differ, so keep a model-version column), and the flagged passages. Write the results to the 'Pangram results' tab of each per-run sheet and check whether PDF upload works on the plan.
+- Also run the plagiarism check (listed with the Individual plan) on all 27 papers and add the result to the 'Pangram results' tab, or a new 'Plagiarism' column, with the same model-version note. Decide whether it becomes a Quality Signals row.
+- Rerun Tu 2026 (o1a): its 2026-12-06 Pangram result (63% AI) was computed with the reference list included, because the References heading sat at 29% of the text before a long appendix and the old rule missed it (rule fixed the same day; it now removes 15,239 of 134,455 characters). To rerun: delete the stored 'ai-writing' item of `tuPaperAuditBenchBenchmarkingError2026` in `provenance-quality-signals.json` (backup first), run `pangram_plan.py`, then `qs_export.py 2026-12-05_o1a-e3 --checks-only`; bulk cost about $7.76 at the reported rate.
+- Bulk rate confirmed on 2026-12-06: Tu took the balance from $10.52 to $2.76 ($7.76, as predicted at $0.04 per 100 words).
+- Options to look at: apply for Pangram's research allowance (search results say 200,000 credits, about 20 million words, free for academic labs; not checked on Pangram's site); the bulk API at a reported 20% lower price (the pipeline uses the standard route); once credits exist, `pangram_plan.py --balance USD --runs RUN... --write` followed by `qs_export.py RUN --checks-only` covers any remaining papers.
+- The 'Quality signals' tabs of the eight papers checked on 2026-12-06 still show the old AI-writing row in the uploaded sheets unless refreshed; only the Pangram tabs were updated.
+
+## 0-F. Deeper review of the overnight nodes (added 2026-12-06; do it in the week of 2026-12-07)
+- On 2026-12-06 you spot-checked the Node names tab and approved all 1,157 names of the seven overnight runs (29 papers: 118 QUEs, 192 CLMs, 636 EVDs, 211 CVTs). Claude marked every row approved from your word, so the spot check is the only review so far.
+- Next week: read a larger sample against the paper, flagged names first (456 had a check reason), using the quote and screenshot links on each card. Look especially at EVD numbers, QUE titles that still carry sample detail, and the 65 flagged rows with no screenshot.
+- Two Shereefdeen crops (F17, F7) are only 2,623 bytes each; check whether they are blank.
+- If you find a wrong name, say which run and node; Claude revises it in `drafts.json` (backup `drafts.before-human-review.json` exists).
+
 ## 0. Tuesday 2026-12-01 and Wednesday 2026-12-02 (reminder at 16:45 on 12-02) and the next days
 1. **Label the screening sheet** (within 24 hours): tab "Candidates 2026-11-30 2pm" in the workbook "LIVES - Screening - 2026-11-30 ..." in Drive folder 01 Screening. Fill the yellow column "JP: relevant? (yes/no)": the green rows from the top, a sample of gray rows, and all 7 red rows. Add known irrelevant papers to the tab Negatives.
 2. **Small classifier on the three similarity scores**: it runs only when you tell Claude to start it (the 16:45 reminder does not start anything; labeling comes first). Plan and good practice: (a) inputs are the three similarities to the nearest seed, the mean of the top 3 seeds for each model, and the margin; (b) logistic regression first (few inputs, readable, calibrated); gradient boosting only if it clearly helps; (c) your yes/no labels are the outcome; the 28 seeds count as yes, but they are not used to set the threshold; (d) 5-fold cross-validation repeated, stratified by yes/no; report recall, specificity, precision, F1 with 95% confidence intervals (Wilson); (e) choose the threshold on held-out data so that recall is at least 0.99, then report how many papers you would still have to read; (f) check calibration; (g) never tune on the rows you evaluate on; (h) rows labeled "no" that were green are the most useful training rows; (i) re-fit and re-check after every new batch of labels, and keep the 3-model vote as the fallback.
@@ -217,3 +270,15 @@ Semantic Scholar, DBLP (titles only), IEEE Xplore and SSRN are wired in `preprin
 - [ ] 171 files under `pipeline/runs` and `sysrev/dgraph/source/pdfs` could not be read (cloud-evicted, read failed); list them and fetch again.
 - [ ] Site checkout `~/Documents/living-synthesis-site`: repaired on 2026-12-05 (broken packs moved to `.git/objects/pack-broken-2026-12-05/`, objects refetched, local `main` fast-forwarded). The local branch `cleanup-read-through` was removed because GitHub no longer serves its commit (closed PR #2). Delete `pack-broken-2026-12-05` once nothing is missing.
 - [ ] Artifact tab 'Zenodo and preprint servers', section 2: the note still says the working-paper decision is pending; JP decided to keep both.
+
+## Next week (set 2026-12-05): inferred claims vs. EVDs linking to QUEs directly
+Decide how EVDs reach QUEs. Option A: every EVD must sit under a CLM (infer a claim when the paper states none). Option B: allow an EVD to link to a QUE directly. Current model (JP, 2026-12-05): QUE central, CLM supports or refutes QUE, EVD supports or refutes CLM, same-type nodes never link. Until decided, no code changes.
+Places that depend on the answer:
+- `que_scope.py` lines 52-60 and 68-79 keep EVDs through `answers_QUE` and `supports_EVD` (E1: 12 Mostafa EVDs would show with no CLM; 29 across the three papers have no CLM).
+- `que_tier.py` lines 38 and 85 count evidence per question through EVD `answers_QUE`.
+- `lives_stages.py` line 238 requires `links_to_question` on primary EVDs.
+- `link_orphans.py` repairs EVDs through `answers_QUE`.
+- `write_nodes.py` lines 133, 168, 173 write `answers_QUE` and `supports_EVD` on EVD pages.
+- `content_verify.py` lines 53-56 and `que_map_to_gsheet.py` lines 57-78 list links by those fields.
+- `draft-nodes-v6.md` output format and the extraction prompts (`picost`, `pird-ot`) still emit EVD-to-QUE answers.
+- Open: where caveats (CVT) attach; merged QUEs (claims must point to the canonical QUE); 18 E1 EVDs that no claim covers (dataset descriptions, runtime cost, judge checks).

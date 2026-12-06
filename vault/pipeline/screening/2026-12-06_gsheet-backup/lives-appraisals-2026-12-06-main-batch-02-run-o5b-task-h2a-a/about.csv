@@ -1,0 +1,8 @@
+Key,What it says
+What this is,"The three tables that an SRC page carries (Quality appraisal, TRIPOD-LLM, Quality signals) for one LIVES-DP batch. Nothing here is in the vault or the LIVES app yet."
+"Quality appraisal, TRIPOD-LLM and rated signal rows",Each row was rated by two models (Gemini 4 Neon and Claude Opus 5.5) with a quote and its PDF page. Differences were decided by a third model. The rating columns show what each rater said and whether they agree. S-keys such as [S-07] match across the tabs of one paper.
+"Checker scores (Sol, Perplexity, Liquid, Baseten)","Four other models each scored how well the quote supports the rating, from 0 (does not support) to 1 (clearly supports). A score under 0.5 is shaded red: that checker doubts the quote. A blank means that checker did not score the row (script rows have no quote). These scores are clues for you, not verdicts."
+Screenshots,"The two screenshot columns link to the page crop each rater quoted, in the Drive folder ""Screenshots - Quality signals"" next to this sheet. A file name instead of a link means the screenshot was not uploaded yet."
+Scripted rows,"Live-link, FAIR, howfairis, statistics and Pangram rows come from scripts, not models. Pangram (pangram-4) runs only for open-data papers; a flag is a clue for a person, not proof."
+Your columns,"The two yellow columns (JP agrees, JP note) are yours; the script never overwrites them."
+Source,pipeline/scripts/signals_table_to_gsheet.py --run (built automatically after the quality signals export); table code src_sections.py

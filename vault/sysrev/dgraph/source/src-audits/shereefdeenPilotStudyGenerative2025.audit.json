@@ -1,0 +1,3828 @@
+{
+ "status": "test, not validated",
+ "citekey": "shereefdeenPilotStudyGenerative2025",
+ "citekey_resolution": {
+  "citekey": "shereefdeenPilotStudyGenerative2025",
+  "how": "generated",
+  "doi": "10.1177/00469580251399374",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.1177/00469580251399374",
+   "arxiv_id": null,
+   "first_author": "shereefdeen",
+   "title": "A Pilot Study on Generative Artificial Intelligence’s Reliability in Qualitative Research Quality Appraisal Using CASP and JBI Checklists",
+   "year": "2025"
+  }
+ },
+ "run_id": "2026-12-05_o6-h2b",
+ "paper_folder": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+ "source_pdf": {
+  "file": "pipeline/runs/2026-12-05_o6-h2b/Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati/combined.pdf",
+  "sha256": "0355fedd8c028086e50a02d3bb239351e561164e791de60feb1d8f11af4a81a3"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 20,
+   "partly": 5
+  }
+ },
+ "cost": {
+  "tokens_in": 132743,
+  "tokens_out": 4468,
+  "usd_batch_price": 0.1551,
+  "judge_usd_batch_price": 0.0912,
+  "tools_usd_batch_price": 0.0,
+  "seconds_submit_to_answer": null
+ },
+ "date_utc": "2026-12-06T21:21:07+00:00",
+ "summary": {
+  "flags_for_human_examination": 48,
+  "numbers": {
+   "found_in_paper": 72,
+   "not_found": 2
+  },
+  "quotes": {
+   "located": 5
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 34,
+    "status": "checked",
+    "matched": 36,
+    "cells": 36
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 5,
+   "not_on_cited_page": 34
+  },
+  "copied_tables": 1,
+  "summary_words": 113,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 4
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C2a",
+   "C-C2b",
+   "C-C3",
+   "C-C4",
+   "E-F1",
+   "E-F12",
+   "E-F13",
+   "E-F15",
+   "E-F16",
+   "E-F19",
+   "E-F2",
+   "E-F20",
+   "E-F21",
+   "E-F24",
+   "E-F26",
+   "E-F29",
+   "E-F3",
+   "E-F30",
+   "E-F33",
+   "E-F34",
+   "E-F37",
+   "E-F40",
+   "E-F41",
+   "E-F42",
+   "E-F43",
+   "E-F44",
+   "E-F5",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q4",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5"
+  ],
+  "left_out": [
+   "C-C5",
+   "E-F10",
+   "E-F11",
+   "E-F14",
+   "E-F17",
+   "E-F18",
+   "E-F22",
+   "E-F23",
+   "E-F25",
+   "E-F27",
+   "E-F28",
+   "E-F31",
+   "E-F32",
+   "E-F35",
+   "E-F36",
+   "E-F38",
+   "E-F39",
+   "E-F4",
+   "E-F45",
+   "E-F46",
+   "E-F47",
+   "E-F6",
+   "E-F7",
+   "Q-Q3",
+   "V-V6"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": null,
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word CASP"
+  },
+  {
+   "kind": "number",
+   "what": "114 not found in the paper text or tables",
+   "context": "- **Some archived outputs use the wrong checklist.** Some outputs in the JBI supplement answer CASP questions instead (Supplement, pp. 102–106 and 114–118). The main Meth"
+  },
+  {
+   "kind": "number",
+   "what": "118 not found in the paper text or tables",
+   "context": "- **Some archived outputs use the wrong checklist.** Some outputs in the JBI supplement answer CASP questions instead (Supplement, pp. 102–106 and 114–118). The main Meth"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['4'] has no table, figure or page citation",
+   "context": "**ChatGPT 4o.** The model used to refine the appraisal prompts (Methods, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['21', '19', '2'] has no table, figure or page citation",
+   "context": "**Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restric"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['21', '3'] has no table, figure or page citation",
+   "context": "The pilot appraised all 21 (Methods, pp. 2–3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3'] has no table, figure or page citation",
+   "context": "Refine the prompts using a pretest in which a human reviewer and ChatGPT appraised 3 reports (Methods, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2'] has no table, figure or page citation",
+   "context": "Have 2 reviewers independently appraise each report with both checklists (Methods, p. 3)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.00', '0.46', '23.8', '100'] not printed in ['Table 4, p. 5']",
+   "context": "Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude agreement ranged from 23.8% to 100% (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.00', '0.83', '4.8', '95.2'] not printed in ['Table 4, p. 5']",
+   "context": "Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreement ranged from 4.8% to 95.2% (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.2', '.00'] not printed in ['Table 4, p. 5']",
+   "context": "On CASP study aims, ChatGPT matched human consensus on 95.2% of reports, but kappa was .00 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['23.8', '.03'] not printed in ['Table 4, p. 5']",
+   "context": "On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, with kappa .03 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['28.6', '.06'] not printed in ['Table 4, p. 5']",
+   "context": "On the CASP researcher–participant relationship item, ChatGPT matched human consensus on 28.6% of reports, with kappa .06 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['81.0', '.43'] not printed in ['Table 4, p. 5']",
+   "context": "On CASP ethics, ChatGPT matched human consensus on 81.0% of reports, with kappa .43 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['100'] not printed in ['Table 4, p. 5']",
+   "context": "On CASP research value, crude agreement with human consensus was 100%, and kappa was undefined because neither set of ratings varied (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['4.8', '.00'] not printed in ['Table 4, p. 5']",
+   "context": "On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of reports, the lowest crude agreement on JBI, with kappa .00 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.2', '.83'] not printed in ['Table 4, p. 5']",
+   "context": "On JBI design and data collection fit, crude agreement with human consensus was 95.2%, and kappa was .83, the highest across both checklists (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['61.9', '.24'] not printed in ['Table 4, p. 5']",
+   "context": "On JBI design and analysis fit, ChatGPT matched human consensus on 61.9% of reports, with kappa .24 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['28.6', '.10'] not printed in ['Table 4, p. 5']",
+   "context": "On the JBI researcher influence item, ChatGPT matched human consensus on 28.6% of reports, with kappa .10 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.2', '.81'] not printed in ['Table 4, p. 5']",
+   "context": "On JBI representation of participant voices, ChatGPT matched human consensus on 95.2% of reports, with kappa .81 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['85.7', '.20'] not printed in ['Table 4, p. 5']",
+   "context": "On JBI ethical approval, ChatGPT matched human consensus on 85.7% of reports, but kappa was only .20 (Table 4, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['21', '20'] not printed in ['Table 2, p. 5']",
+   "context": "On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['1'] not printed in ['Table 2, p. 5']",
+   "context": "Reviewers gave 1 “No” compared with none from ChatGPT (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['17', '1'] not printed in ['Table 2, p. 5']",
+   "context": "On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human reviewers (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['19', '4'] not printed in ['Table 2, p. 5']",
+   "context": "Reviewers used “Unclear” 19 times compared with 4 for ChatGPT (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['5', '18'] not printed in ['Table 2, p. 5']",
+   "context": "On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings compared with 18 from human reviewers (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['15', '1'] not printed in ['Table 2, p. 5']",
+   "context": "The model gave 15 “Unclear” ratings compared with 1 from reviewers (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['17'] not printed in ['Table 2, p. 5']",
+   "context": "On CASP ethics, ChatGPT and human reviewers each gave 17 “Yes” ratings (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['3'] not printed in ['Table 2, p. 5']",
+   "context": "Reviewers gave 3 “No” ratings while ChatGPT gave none (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['21'] not printed in ['Table 2, p. 5']",
+   "context": "On CASP research value, both ChatGPT and human reviewers gave 21 “Yes” ratings (Table 2, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['21', '1'] not printed in ['Table 3, p. 5']",
+   "context": "On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1 from ChatGPT (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['9', '11'] not printed in ['Table 3, p. 5']",
+   "context": "The model gave 9 “Yes” and 11 “Unclear” ratings, while reviewers used neither category (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['19', '11'] not printed in ['Table 3, p. 5']",
+   "context": "On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from human reviewers (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['5'] not printed in ['Table 3, p. 5']",
+   "context": "Reviewers gave 5 “No” ratings, while ChatGPT gave none (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['11'] not printed in ['Table 3, p. 5']",
+   "context": "On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers gave none (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['18', '4'] not printed in ['Table 3, p. 5']",
+   "context": "Reviewers gave 18 “No” ratings compared with 4 from ChatGPT (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['18'] not printed in ['Table 3, p. 5']",
+   "context": "On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['2', '3'] not printed in ['Table 3, p. 5']",
+   "context": "ChatGPT gave 2 “No” ratings compared with 3 from reviewers (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['20', '18'] not printed in ['Table 3, p. 5']",
+   "context": "On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human reviewers (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['1', '2'] not printed in ['Table 3, p. 5']",
+   "context": "The model gave 1 “No” compared with 2 from reviewers (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['20', '21'] not printed in ['Table 3, p. 5']",
+   "context": "On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings compared with 21 from human reviewers (Table 3, p. 5)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['95.2', '0'] not printed in ['Table 4, p. 5']",
+   "context": "Crude agreement with human consensus was 95.2%, but kappa was 0 (Table 4, p. 5)."
+  },
+  {
+   "kind": "tools",
+   "what": "the Tools list of Methods was left ungrouped: the model answer was not a valid grouping of every line"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "The CASP design numbers (23.8% crude agreement, kappa .03) match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'.",
+   "bullet": "- [[E-F5]] **Research design had the lowest CASP match.** Primary result. On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, w"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F12: judged partly",
+   "reason": "The 100% crude agreement and undefined kappa for CASP research value match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'.",
+   "bullet": "- [[E-F12]] **Both sides agreed on research value.** Primary result. On CASP research value, crude agreement with human consensus was 100%, and kappa was undefi"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F13: judged partly",
+   "reason": "The 4.8% crude agreement, lowest JBI rank, and .00 kappa match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'.",
+   "bullet": "- [[E-F13]] **Worldview and methodology fit rarely matched.** Primary result. On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of repor"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F15: judged partly",
+   "reason": "The 95.2% crude agreement and highest kappa of .83 on JBI design and data collection fit match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'.",
+   "bullet": "- [[E-F15]] **Design and data collection fit matched closely.** Primary result. On JBI design and data collection fit, crude agreement with human consensus was "
+  },
+  {
+   "kind": "judge",
+   "what": "E-F43: judged partly",
+   "reason": "The Table 3 counts (20 vs. 21 Yes) match the material, but the bullet adds 'Crude agreement with human consensus was 95.2%, but kappa was 0 (Table 4, p. 5)', which is not stated in this finding's EVD node, numbers list, or span ('Q10: Relationship of conclusion to analysis 21 (100) 0 (0) 0 (0) 20 (95.2) 0 (0) 1 (4.8)').",
+   "bullet": "- [[E-F43]] **Conclusion ratings nearly matched without adjusted agreement.** Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Ye"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "CASP"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C2a",
+    "C-C2b",
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F12",
+    "E-F13",
+    "E-F15",
+    "E-F16",
+    "E-F19",
+    "E-F2",
+    "E-F20",
+    "E-F21",
+    "E-F24",
+    "E-F26",
+    "E-F29",
+    "E-F3",
+    "E-F30",
+    "E-F33",
+    "E-F34",
+    "E-F37",
+    "E-F40",
+    "E-F41",
+    "E-F42",
+    "E-F43",
+    "E-F44",
+    "E-F5",
+    "E-F8",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q2",
+    "Q-Q4",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     15,
+     17,
+     19,
+     21,
+     23,
+     24,
+     26,
+     28,
+     31,
+     32,
+     33,
+     35,
+     37,
+     40,
+     43,
+     45,
+     48,
+     49,
+     51,
+     56,
+     61,
+     63,
+     64,
+     66,
+     68,
+     70,
+     71,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     87,
+     88,
+     90,
+     92,
+     95,
+     98,
+     102,
+     104,
+     106,
+     111,
+     114,
+     115,
+     116,
+     119,
+     120,
+     124,
+     126,
+     127,
+     128,
+     129,
+     132,
+     135,
+     136,
+     137,
+     139,
+     144
+    ],
+    "context": "- **ChatGPT 4o.** The model used to refine the appraisal prompts (Methods, p. 3)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     17,
+     19,
+     20,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     40,
+     43,
+     48,
+     49,
+     52,
+     57,
+     62,
+     64,
+     66,
+     68,
+     69,
+     70,
+     72,
+     74,
+     76,
+     78,
+     79,
+     80,
+     82,
+     84,
+     87,
+     89,
+     91,
+     93,
+     95,
+     98,
+     99,
+     102,
+     104,
+     105,
+     106,
+     112,
+     114,
+     116,
+     120,
+     124,
+     127,
+     130,
+     132,
+     136,
+     137,
+     144
+    ],
+    "context": "- **ChatGPT (GPT-5).** The model used for the main comparison (Methods, p. 3)."
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     9,
+     49,
+     84,
+     144
+    ],
+    "context": "- **Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restr"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     8,
+     37,
+     80,
+     109,
+     138
+    ],
+    "context": "- **Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restr"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     49,
+     51,
+     52,
+     56,
+     61,
+     64,
+     66,
+     68,
+     70,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     89,
+     90,
+     92,
+     95,
+     98,
+     100,
+     102,
+     104,
+     105,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     141,
+     142,
+     144
+    ],
+    "context": "- **Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restr"
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     9,
+     49,
+     84,
+     144
+    ],
+    "context": "- **Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restr"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     28,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     51,
+     56,
+     61,
+     63,
+     64,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     87,
+     88,
+     90,
+     92,
+     95,
+     98,
+     102,
+     104,
+     105,
+     110,
+     111,
+     114,
+     116,
+     119,
+     120,
+     121,
+     122,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     136,
+     138,
+     139,
+     144,
+     145
+    ],
+    "context": "1. Refine the prompts using a pretest in which a human reviewer and ChatGPT appraised 3 reports (Methods, p. 3)."
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     49,
+     51,
+     52,
+     56,
+     61,
+     64,
+     66,
+     68,
+     70,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     89,
+     90,
+     92,
+     95,
+     98,
+     100,
+     102,
+     104,
+     105,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     141,
+     142,
+     144
+    ],
+    "context": "2. Have 2 reviewers independently appraise each report with both checklists (Methods, p. 3)."
+   },
+   {
+    "number": "0.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F1]] **CASP agreement varied widely across items.** Primary result. Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude ag"
+   },
+   {
+    "number": "0.46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F1]] **CASP agreement varied widely across items.** Primary result. Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude ag"
+   },
+   {
+    "number": "23.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F1]] **CASP agreement varied widely across items.** Primary result. Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude ag"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F1]] **CASP agreement varied widely across items.** Primary result. Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude ag"
+   },
+   {
+    "number": "0.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F2]] **JBI agreement also varied across items.** Primary result. Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreem"
+   },
+   {
+    "number": "0.83",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F2]] **JBI agreement also varied across items.** Primary result. Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreem"
+   },
+   {
+    "number": "4.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F2]] **JBI agreement also varied across items.** Primary result. Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreem"
+   },
+   {
+    "number": "95.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F2]] **JBI agreement also varied across items.** Primary result. Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreem"
+   },
+   {
+    "number": "95.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F3]] **High agreement on aims reflected uniform ratings.** Primary result. On CASP study aims, ChatGPT matched human consensus on 95.2% of reports, but kappa was .0"
+   },
+   {
+    "number": ".00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F3]] **High agreement on aims reflected uniform ratings.** Primary result. On CASP study aims, ChatGPT matched human consensus on 95.2% of reports, but kappa was .0"
+   },
+   {
+    "number": "23.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F5]] **Research design had the lowest CASP match.** Primary result. On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, with kappa "
+   },
+   {
+    "number": ".03",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F5]] **Research design had the lowest CASP match.** Primary result. On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, with kappa "
+   },
+   {
+    "number": "28.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- [[E-F8]] **Researcher and participant relationships showed low agreement.** Primary result. On the CASP researcher–participant relationship item, ChatGPT matched human "
+   },
+   {
+    "number": ".06",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F8]] **Researcher and participant relationships showed low agreement.** Primary result. On the CASP researcher–participant relationship item, ChatGPT matched human "
+   },
+   {
+    "number": "81.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8
+    ],
+    "context": "- [[E-F9]] **CASP ethics ratings showed moderate adjusted agreement.** Primary result. On CASP ethics, ChatGPT matched human consensus on 81.0% of reports, with kappa .43"
+   },
+   {
+    "number": ".43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F9]] **CASP ethics ratings showed moderate adjusted agreement.** Primary result. On CASP ethics, ChatGPT matched human consensus on 81.0% of reports, with kappa .43"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F12]] **Both sides agreed on research value.** Primary result. On CASP research value, crude agreement with human consensus was 100%, and kappa was undefined becaus"
+   },
+   {
+    "number": "4.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F13]] **Worldview and methodology fit rarely matched.** Primary result. On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of reports, the lo"
+   },
+   {
+    "number": ".00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F13]] **Worldview and methodology fit rarely matched.** Primary result. On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of reports, the lo"
+   },
+   {
+    "number": "95.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F15]] **Design and data collection fit matched closely.** Primary result. On JBI design and data collection fit, crude agreement with human consensus was 95.2%, and"
+   },
+   {
+    "number": ".83",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F15]] **Design and data collection fit matched closely.** Primary result. On JBI design and data collection fit, crude agreement with human consensus was 95.2%, and"
+   },
+   {
+    "number": "61.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- [[E-F16]] **Design and analysis fit showed limited agreement.** Primary result. On JBI design and analysis fit, ChatGPT matched human consensus on 61.9% of reports, wit"
+   },
+   {
+    "number": ".24",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F16]] **Design and analysis fit showed limited agreement.** Primary result. On JBI design and analysis fit, ChatGPT matched human consensus on 61.9% of reports, wit"
+   },
+   {
+    "number": "28.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5
+    ],
+    "context": "- [[E-F19]] **Judgments about researcher influence rarely matched.** Primary result. On the JBI researcher influence item, ChatGPT matched human consensus on 28.6% of rep"
+   },
+   {
+    "number": ".10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F19]] **Judgments about researcher influence rarely matched.** Primary result. On the JBI researcher influence item, ChatGPT matched human consensus on 28.6% of rep"
+   },
+   {
+    "number": "95.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F20]] **Participant voice ratings showed close agreement.** Primary result. On JBI representation of participant voices, ChatGPT matched human consensus on 95.2% of"
+   },
+   {
+    "number": ".81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F20]] **Participant voice ratings showed close agreement.** Primary result. On JBI representation of participant voices, ChatGPT matched human consensus on 95.2% of"
+   },
+   {
+    "number": "85.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F21]] **Ethical approval matched more often than kappa suggests.** Primary result. On JBI ethical approval, ChatGPT matched human consensus on 85.7% of reports, but"
+   },
+   {
+    "number": ".20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- [[E-F21]] **Ethical approval matched more often than kappa suggests.** Primary result. On JBI ethical approval, ChatGPT matched human consensus on 85.7% of reports, but"
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     9,
+     49,
+     84,
+     144
+    ],
+    "context": "- [[E-F24]] **ChatGPT marked every study aim clear.** Secondary result. On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     39,
+     40,
+     74,
+     82,
+     90,
+     131,
+     141
+    ],
+    "context": "- [[E-F24]] **ChatGPT marked every study aim clear.** Secondary result. On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     27,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     44,
+     45,
+     48,
+     49,
+     51,
+     53,
+     56,
+     58,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     70,
+     71,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     90,
+     92,
+     94,
+     95,
+     98,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     128,
+     129,
+     132,
+     135,
+     139,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F24]] **ChatGPT marked every study aim clear.** Secondary result. On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2"
+   },
+   {
+    "number": "17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     76,
+     132
+    ],
+    "context": "- [[E-F26]] **ChatGPT more often endorsed the study design.** Secondary result. On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human r"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     27,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     44,
+     45,
+     48,
+     49,
+     51,
+     53,
+     56,
+     58,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     70,
+     71,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     90,
+     92,
+     94,
+     95,
+     98,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     128,
+     129,
+     132,
+     135,
+     139,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F26]] **ChatGPT more often endorsed the study design.** Secondary result. On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human r"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     8,
+     37,
+     80,
+     109,
+     138
+    ],
+    "context": "- [[E-F26]] **ChatGPT more often endorsed the study design.** Secondary result. On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human r"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     15,
+     17,
+     19,
+     21,
+     23,
+     24,
+     26,
+     28,
+     31,
+     32,
+     33,
+     35,
+     37,
+     40,
+     43,
+     45,
+     48,
+     49,
+     51,
+     56,
+     61,
+     63,
+     64,
+     66,
+     68,
+     70,
+     71,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     87,
+     88,
+     90,
+     92,
+     95,
+     98,
+     102,
+     104,
+     106,
+     111,
+     114,
+     115,
+     116,
+     119,
+     120,
+     124,
+     126,
+     127,
+     128,
+     129,
+     132,
+     135,
+     136,
+     137,
+     139,
+     144
+    ],
+    "context": "- [[E-F26]] **ChatGPT more often endorsed the study design.** Secondary result. On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human r"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     17,
+     19,
+     20,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     40,
+     43,
+     48,
+     49,
+     52,
+     57,
+     62,
+     64,
+     66,
+     68,
+     69,
+     70,
+     72,
+     74,
+     76,
+     78,
+     79,
+     80,
+     82,
+     84,
+     87,
+     89,
+     91,
+     93,
+     95,
+     98,
+     99,
+     102,
+     104,
+     105,
+     106,
+     112,
+     114,
+     116,
+     120,
+     124,
+     127,
+     130,
+     132,
+     136,
+     137,
+     144
+    ],
+    "context": "- [[E-F29]] **Relationship ratings differed in how they expressed doubt.** Secondary result. On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings com"
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     13,
+     17,
+     41,
+     78,
+     91,
+     135
+    ],
+    "context": "- [[E-F29]] **Relationship ratings differed in how they expressed doubt.** Secondary result. On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings com"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     5,
+     8,
+     9,
+     21,
+     72,
+     126
+    ],
+    "context": "- [[E-F29]] **Relationship ratings differed in how they expressed doubt.** Secondary result. On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings com"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     27,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     44,
+     45,
+     48,
+     49,
+     51,
+     53,
+     56,
+     58,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     70,
+     71,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     90,
+     92,
+     94,
+     95,
+     98,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     128,
+     129,
+     132,
+     135,
+     139,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F29]] **Relationship ratings differed in how they expressed doubt.** Secondary result. On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings com"
+   },
+   {
+    "number": "17",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     76,
+     132
+    ],
+    "context": "- [[E-F30]] **Equal ethics totals hid differences in ratings.** Secondary result. On CASP ethics, ChatGPT and human reviewers each gave 17 “Yes” ratings (Table 2, p. 5). "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     28,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     51,
+     56,
+     61,
+     63,
+     64,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     87,
+     88,
+     90,
+     92,
+     95,
+     98,
+     102,
+     104,
+     105,
+     110,
+     111,
+     114,
+     116,
+     119,
+     120,
+     121,
+     122,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     136,
+     138,
+     139,
+     144,
+     145
+    ],
+    "context": "- [[E-F30]] **Equal ethics totals hid differences in ratings.** Secondary result. On CASP ethics, ChatGPT and human reviewers each gave 17 “Yes” ratings (Table 2, p. 5). "
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     9,
+     49,
+     84,
+     144
+    ],
+    "context": "- [[E-F33]] **Both sides marked every report valuable.** Secondary result. On CASP research value, both ChatGPT and human reviewers gave 21 “Yes” ratings (Table 2, p. 5)."
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     9,
+     49,
+     84,
+     144
+    ],
+    "context": "- [[E-F34]] **Reviewers and ChatGPT used different worldview ratings.** Secondary result. On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     27,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     44,
+     45,
+     48,
+     49,
+     51,
+     53,
+     56,
+     58,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     70,
+     71,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     90,
+     92,
+     94,
+     95,
+     98,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     128,
+     129,
+     132,
+     135,
+     139,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F34]] **Reviewers and ChatGPT used different worldview ratings.** Secondary result. On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1"
+   },
+   {
+    "number": "9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11,
+     15,
+     17,
+     20,
+     23,
+     25,
+     27,
+     31,
+     32,
+     33,
+     36,
+     38,
+     42,
+     44,
+     48,
+     49,
+     52,
+     58,
+     59,
+     63,
+     65,
+     67,
+     69,
+     70,
+     71,
+     73,
+     75,
+     77,
+     79,
+     81,
+     83,
+     85,
+     88,
+     89,
+     91,
+     94,
+     96,
+     100,
+     103,
+     105,
+     106,
+     107,
+     112,
+     115,
+     117,
+     121,
+     125,
+     128,
+     131,
+     133,
+     136,
+     137,
+     145
+    ],
+    "context": "- [[E-F34]] **Reviewers and ChatGPT used different worldview ratings.** Secondary result. On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1"
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     8,
+     9,
+     20,
+     27,
+     64,
+     70,
+     71,
+     79,
+     114
+    ],
+    "context": "- [[E-F34]] **Reviewers and ChatGPT used different worldview ratings.** Secondary result. On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     4,
+     5,
+     8,
+     37,
+     80,
+     109,
+     138
+    ],
+    "context": "- [[E-F37]] **ChatGPT more often endorsed design and analysis fit.** Secondary result. On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from"
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     8,
+     9,
+     20,
+     27,
+     64,
+     70,
+     71,
+     79,
+     114
+    ],
+    "context": "- [[E-F37]] **ChatGPT more often endorsed design and analysis fit.** Secondary result. On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     15,
+     17,
+     19,
+     20,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     40,
+     43,
+     48,
+     49,
+     52,
+     57,
+     62,
+     64,
+     66,
+     68,
+     69,
+     70,
+     72,
+     74,
+     76,
+     78,
+     79,
+     80,
+     82,
+     84,
+     87,
+     89,
+     91,
+     93,
+     95,
+     98,
+     99,
+     102,
+     104,
+     105,
+     106,
+     112,
+     114,
+     116,
+     120,
+     124,
+     127,
+     130,
+     132,
+     136,
+     137,
+     144
+    ],
+    "context": "- [[E-F37]] **ChatGPT more often endorsed design and analysis fit.** Secondary result. On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from"
+   },
+   {
+    "number": "11",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     5,
+     8,
+     9,
+     20,
+     27,
+     64,
+     70,
+     71,
+     79,
+     114
+    ],
+    "context": "- [[E-F40]] **ChatGPT more often marked researcher influence unclear.** Secondary result. On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers "
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     13,
+     17,
+     41,
+     78,
+     91,
+     135
+    ],
+    "context": "- [[E-F40]] **ChatGPT more often marked researcher influence unclear.** Secondary result. On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers "
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12,
+     15,
+     17,
+     19,
+     21,
+     23,
+     24,
+     26,
+     28,
+     31,
+     32,
+     33,
+     35,
+     37,
+     40,
+     43,
+     45,
+     48,
+     49,
+     51,
+     56,
+     61,
+     63,
+     64,
+     66,
+     68,
+     70,
+     71,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     87,
+     88,
+     90,
+     92,
+     95,
+     98,
+     102,
+     104,
+     106,
+     111,
+     114,
+     115,
+     116,
+     119,
+     120,
+     124,
+     126,
+     127,
+     128,
+     129,
+     132,
+     135,
+     136,
+     137,
+     139,
+     144
+    ],
+    "context": "- [[E-F40]] **ChatGPT more often marked researcher influence unclear.** Secondary result. On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers "
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     13,
+     17,
+     41,
+     78,
+     91,
+     135
+    ],
+    "context": "- [[E-F41]] **Participant voice ratings had equal positive totals.** Secondary result. On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings ("
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     49,
+     51,
+     52,
+     56,
+     61,
+     64,
+     66,
+     68,
+     70,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     89,
+     90,
+     92,
+     95,
+     98,
+     100,
+     102,
+     104,
+     105,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F41]] **Participant voice ratings had equal positive totals.** Secondary result. On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings ("
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     5,
+     7,
+     8,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     28,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     51,
+     56,
+     61,
+     63,
+     64,
+     66,
+     68,
+     69,
+     70,
+     72,
+     73,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     87,
+     88,
+     90,
+     92,
+     95,
+     98,
+     102,
+     104,
+     105,
+     110,
+     111,
+     114,
+     116,
+     119,
+     120,
+     121,
+     122,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     136,
+     138,
+     139,
+     144,
+     145
+    ],
+    "context": "- [[E-F41]] **Participant voice ratings had equal positive totals.** Secondary result. On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings ("
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     39,
+     40,
+     74,
+     82,
+     90,
+     131,
+     141
+    ],
+    "context": "- [[E-F42]] **ChatGPT more often marked ethical approval present.** Secondary result. On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human r"
+   },
+   {
+    "number": "18",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     13,
+     17,
+     41,
+     78,
+     91,
+     135
+    ],
+    "context": "- [[E-F42]] **ChatGPT more often marked ethical approval present.** Secondary result. On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human r"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15,
+     17,
+     19,
+     23,
+     24,
+     26,
+     27,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     44,
+     45,
+     48,
+     49,
+     51,
+     53,
+     56,
+     58,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     70,
+     71,
+     72,
+     73,
+     74,
+     76,
+     77,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     90,
+     92,
+     94,
+     95,
+     98,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     128,
+     129,
+     132,
+     135,
+     139,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F42]] **ChatGPT more often marked ethical approval present.** Secondary result. On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human r"
+   },
+   {
+    "number": "2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     15,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24,
+     26,
+     31,
+     32,
+     33,
+     35,
+     37,
+     39,
+     43,
+     48,
+     49,
+     51,
+     52,
+     56,
+     61,
+     64,
+     66,
+     68,
+     70,
+     72,
+     74,
+     76,
+     78,
+     80,
+     82,
+     84,
+     86,
+     88,
+     89,
+     90,
+     92,
+     95,
+     98,
+     100,
+     102,
+     104,
+     105,
+     107,
+     111,
+     114,
+     116,
+     119,
+     123,
+     126,
+     129,
+     131,
+     132,
+     135,
+     141,
+     142,
+     144
+    ],
+    "context": "- [[E-F42]] **ChatGPT more often marked ethical approval present.** Secondary result. On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human r"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     8,
+     9,
+     39,
+     40,
+     74,
+     82,
+     90,
+     131,
+     141
+    ],
+    "context": "- [[E-F43]] **Conclusion ratings nearly matched without adjusted agreement.** Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings"
+   },
+   {
+    "number": "21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     5,
+     8,
+     9,
+     49,
+     84,
+     144
+    ],
+    "context": "- [[E-F43]] **Conclusion ratings nearly matched without adjusted agreement.** Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings"
+   },
+   {
+    "number": "95.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5
+    ],
+    "context": "- [[E-F43]] **Conclusion ratings nearly matched without adjusted agreement.** Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings"
+   },
+   {
+    "number": "0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8
+    ],
+    "context": "- [[E-F43]] **Conclusion ratings nearly matched without adjusted agreement.** Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings"
+   },
+   {
+    "number": "114",
+    "status": "not_found",
+    "pdf_pages": [],
+    "context": "- **Some archived outputs use the wrong checklist.** Some outputs in the JBI supplement answer CASP questions instead (Supplement, pp. 102–106 and 114–118). The main Meth"
+   },
+   {
+    "number": "118",
+    "status": "not_found",
+    "pdf_pages": [],
+    "context": "- **Some archived outputs use the wrong checklist.** Some outputs in the JBI supplement answer CASP questions instead (Supplement, pp. 102–106 and 114–118). The main Meth"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "but does not account for agreement due to chance.",
+    "found": true,
+    "pdf_pages": [
+     3
+    ],
+    "printed_pages": [
+     "3"
+    ],
+    "cited_printed": "3",
+    "page_ok": true
+   },
+   {
+    "quote": "Future research should compare ChatGPT with other large language models to assess performance patterns.",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "We did not analyze the AI-generated justifications, which may provide further insights into model reasoning and limitations in nuanced judgm",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "Additional testing and evaluation are needed to examine how such tools perform across a wider variety of review topics and contexts.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "Current quality appraisal frameworks were not designed to accommodate the application of genAI.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 113,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 34,
+    "status": "checked",
+    "table": "1",
+    "pdf_page": 4,
+    "printed_page": "4",
+    "cells": 36,
+    "matched": 36,
+    "by_result": {
+     "exact": 35,
+     "match_in_merged_cell": 1
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "4"
+    ],
+    "sentence": "**ChatGPT 4o.** The model used to refine the appraisal prompts (Methods, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "21",
+     "19",
+     "2"
+    ],
+    "sentence": "**Sample.** The source review identified 21 peer-reviewed reports on stakeholder views about artificial intelligence in healthcare, including 19 open-access and 2 restric"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "21",
+     "3"
+    ],
+    "sentence": "The pilot appraised all 21 (Methods, pp. 2–3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3"
+    ],
+    "sentence": "Refine the prompts using a pretest in which a human reviewer and ChatGPT appraised 3 reports (Methods, p. 3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2"
+    ],
+    "sentence": "Have 2 reviewers independently appraise each report with both checklists (Methods, p. 3)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.00",
+     "0.46",
+     "23.8",
+     "100"
+    ],
+    "missing": [
+     "0.00",
+     "0.46",
+     "23.8",
+     "100"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude agreement ranged from 23.8% to 100% (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.00",
+     "0.83",
+     "4.8",
+     "95.2"
+    ],
+    "missing": [
+     "0.00",
+     "0.83",
+     "4.8",
+     "95.2"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreement ranged from 4.8% to 95.2% (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.2",
+     ".00"
+    ],
+    "missing": [
+     "95.2",
+     ".00"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On CASP study aims, ChatGPT matched human consensus on 95.2% of reports, but kappa was .00 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "23.8",
+     ".03"
+    ],
+    "missing": [
+     "23.8",
+     ".03"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, with kappa .03 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "28.6",
+     ".06"
+    ],
+    "missing": [
+     "28.6",
+     ".06"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On the CASP researcher–participant relationship item, ChatGPT matched human consensus on 28.6% of reports, with kappa .06 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "81.0",
+     ".43"
+    ],
+    "missing": [
+     "81.0",
+     ".43"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On CASP ethics, ChatGPT matched human consensus on 81.0% of reports, with kappa .43 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "100"
+    ],
+    "missing": [
+     "100"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On CASP research value, crude agreement with human consensus was 100%, and kappa was undefined because neither set of ratings varied (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "4.8",
+     ".00"
+    ],
+    "missing": [
+     "4.8",
+     ".00"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of reports, the lowest crude agreement on JBI, with kappa .00 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.2",
+     ".83"
+    ],
+    "missing": [
+     "95.2",
+     ".83"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On JBI design and data collection fit, crude agreement with human consensus was 95.2%, and kappa was .83, the highest across both checklists (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "61.9",
+     ".24"
+    ],
+    "missing": [
+     "61.9",
+     ".24"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On JBI design and analysis fit, ChatGPT matched human consensus on 61.9% of reports, with kappa .24 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "28.6",
+     ".10"
+    ],
+    "missing": [
+     "28.6",
+     ".10"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On the JBI researcher influence item, ChatGPT matched human consensus on 28.6% of reports, with kappa .10 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.2",
+     ".81"
+    ],
+    "missing": [
+     "95.2",
+     ".81"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On JBI representation of participant voices, ChatGPT matched human consensus on 95.2% of reports, with kappa .81 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "85.7",
+     ".20"
+    ],
+    "missing": [
+     "85.7",
+     ".20"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "On JBI ethical approval, ChatGPT matched human consensus on 85.7% of reports, but kappa was only .20 (Table 4, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "21",
+     "20"
+    ],
+    "missing": [
+     "21",
+     "20"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1"
+    ],
+    "missing": [
+     "1"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Reviewers gave 1 “No” compared with none from ChatGPT (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "17",
+     "1"
+    ],
+    "missing": [
+     "17",
+     "1"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human reviewers (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "19",
+     "4"
+    ],
+    "missing": [
+     "19",
+     "4"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Reviewers used “Unclear” 19 times compared with 4 for ChatGPT (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "5",
+     "18"
+    ],
+    "missing": [
+     "5",
+     "18"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings compared with 18 from human reviewers (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "15",
+     "1"
+    ],
+    "missing": [
+     "15",
+     "1"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "The model gave 15 “Unclear” ratings compared with 1 from reviewers (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "17"
+    ],
+    "missing": [
+     "17"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On CASP ethics, ChatGPT and human reviewers each gave 17 “Yes” ratings (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3"
+    ],
+    "missing": [
+     "3"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "Reviewers gave 3 “No” ratings while ChatGPT gave none (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "21"
+    ],
+    "missing": [
+     "21"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "On CASP research value, both ChatGPT and human reviewers gave 21 “Yes” ratings (Table 2, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "21",
+     "1"
+    ],
+    "missing": [
+     "21",
+     "1"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1 from ChatGPT (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "9",
+     "11"
+    ],
+    "missing": [
+     "9",
+     "11"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "The model gave 9 “Yes” and 11 “Unclear” ratings, while reviewers used neither category (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "19",
+     "11"
+    ],
+    "missing": [
+     "19",
+     "11"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from human reviewers (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "5"
+    ],
+    "missing": [
+     "5"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "Reviewers gave 5 “No” ratings, while ChatGPT gave none (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "11"
+    ],
+    "missing": [
+     "11"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers gave none (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "18",
+     "4"
+    ],
+    "missing": [
+     "18",
+     "4"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "Reviewers gave 18 “No” ratings compared with 4 from ChatGPT (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "18"
+    ],
+    "missing": [
+     "18"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "2",
+     "3"
+    ],
+    "missing": [
+     "2",
+     "3"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "ChatGPT gave 2 “No” ratings compared with 3 from reviewers (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "20",
+     "18"
+    ],
+    "missing": [
+     "20",
+     "18"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human reviewers (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1",
+     "2"
+    ],
+    "missing": [
+     "1",
+     "2"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "The model gave 1 “No” compared with 2 from reviewers (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "20",
+     "21"
+    ],
+    "missing": [
+     "20",
+     "21"
+    ],
+    "cited": [
+     "Table 3, p. 5"
+    ],
+    "sentence": "On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings compared with 21 from human reviewers (Table 3, p. 5)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "95.2",
+     "0"
+    ],
+    "missing": [
+     "95.2",
+     "0"
+    ],
+    "cited": [
+     "Table 4, p. 5"
+    ],
+    "sentence": "Crude agreement with human consensus was 95.2%, but kappa was 0 (Table 4, p. 5)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "The CASP kappa range (<0.00 to 0.46), crude agreement range (23.8% to 100%), comparator, and model match the EVD node, numbers list, and spans."
+    },
+    "E-F2": {
+     "id": "E-F2",
+     "verdict": "supported",
+     "reason": "The JBI kappa range (<0.00 to 0.83), crude agreement range (4.8% to 95.2%), comparator, and model match the EVD node, numbers list, and spans."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "The 95.2% crude agreement, .00 kappa, and uniform Yes ratings by ChatGPT on CASP study aims match the numbers list, span, and finding note."
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "The CASP design numbers (23.8% crude agreement, kappa .03) match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "The 28.6% crude agreement, .06 kappa, and low agreement qualifier for CASP researcher-participant relationships match the EVD node, numbers list, and span."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "The 81.0% crude agreement, .43 kappa, and moderate adjusted agreement on CASP ethics match the EVD node, numbers list, and span."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "partly",
+     "reason": "The 100% crude agreement and undefined kappa for CASP research value match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'."
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "partly",
+     "reason": "The 4.8% crude agreement, lowest JBI rank, and .00 kappa match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'."
+    },
+    "E-F15": {
+     "id": "E-F15",
+     "verdict": "partly",
+     "reason": "The 95.2% crude agreement and highest kappa of .83 on JBI design and data collection fit match the material, but the bullet states 'This finding is not yet confirmed by a human' while the EVD node lists review status as 'content verified by JP'."
+    },
+    "E-F16": {
+     "id": "E-F16",
+     "verdict": "supported",
+     "reason": "The 61.9% crude agreement, .24 kappa, and limited agreement qualifier on JBI design and analysis fit match the EVD node, numbers list, and span."
+    },
+    "E-F19": {
+     "id": "E-F19",
+     "verdict": "supported",
+     "reason": "The 28.6% crude agreement and .10 kappa on JBI researcher influence match the EVD node, numbers list, and span."
+    },
+    "E-F20": {
+     "id": "E-F20",
+     "verdict": "supported",
+     "reason": "The 95.2% crude agreement and .81 kappa on JBI representation of participant voices match the EVD node, numbers list, and span."
+    },
+    "E-F21": {
+     "id": "E-F21",
+     "verdict": "supported",
+     "reason": "The 85.7% crude agreement and .20 kappa on JBI ethical approval match the EVD node, numbers list, and span."
+    },
+    "E-F24": {
+     "id": "E-F24",
+     "verdict": "supported",
+     "reason": "The CASP study aims counts (21 vs. 20 Yes, 0 vs. 1 No for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F26": {
+     "id": "E-F26",
+     "verdict": "supported",
+     "reason": "The CASP design appropriateness counts (17 vs. 1 Yes, 4 vs. 19 Unclear for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F29": {
+     "id": "E-F29",
+     "verdict": "supported",
+     "reason": "The CASP researcher-participant relationship counts (5 vs. 18 No, 15 vs. 1 Unclear for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F30": {
+     "id": "E-F30",
+     "verdict": "supported",
+     "reason": "The CASP ethics counts (17 Yes each, 0 vs. 3 No for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F33": {
+     "id": "E-F33",
+     "verdict": "supported",
+     "reason": "The CASP research value counts (21 Yes from both ChatGPT and human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F34": {
+     "id": "E-F34",
+     "verdict": "supported",
+     "reason": "The JBI worldview-methodology fit counts (1 vs. 21 No, 9 vs. 0 Yes, 11 vs. 0 Unclear for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F37": {
+     "id": "E-F37",
+     "verdict": "supported",
+     "reason": "The JBI design and analysis fit counts (19 vs. 11 Yes, 0 vs. 5 No for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F40": {
+     "id": "E-F40",
+     "verdict": "supported",
+     "reason": "The JBI researcher influence counts (11 vs. 0 Unclear, 4 vs. 18 No for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F41": {
+     "id": "E-F41",
+     "verdict": "supported",
+     "reason": "The JBI participant voices counts (18 Yes each, 2 vs. 3 No for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F42": {
+     "id": "E-F42",
+     "verdict": "supported",
+     "reason": "The JBI ethical approval counts (20 vs. 18 Yes, 1 vs. 2 No for ChatGPT vs. human reviewers) match the EVD node, numbers list, and span."
+    },
+    "E-F43": {
+     "id": "E-F43",
+     "verdict": "partly",
+     "reason": "The Table 3 counts (20 vs. 21 Yes) match the material, but the bullet adds 'Crude agreement with human consensus was 95.2%, but kappa was 0 (Table 4, p. 5)', which is not stated in this finding's EVD node, numbers list, or span ('Q10: Relationship of conclusion to analysis 21 (100) 0 (0) 0 (0) 20 (95.2) 0 (0) 1 (4.8)')."
+    },
+    "E-F44": {
+     "id": "E-F44",
+     "verdict": "supported",
+     "reason": "The qualitative observation that ChatGPT remained inconsistent with human reviewers with only minor changes after receiving full explanatory notes, without quantified metrics, matches the EVD node, span, and note."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q1 - How accurately can LLMs appraise the quality of qualitative research reports",
+    "prose": "How well can a large language model (LLM) judge the quality of qualitative research reports?"
+   },
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q2 - Which aspects of qualitative research quality can LLMs appraise reliably",
+    "prose": "Which parts of qualitative research appraisal can the model handle reliably?"
+   },
+   "Q-Q4": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can LLMs evaluate research reports' methodological rigor",
+    "label": "QUE Q-Q4 - How closely do LLM and human assessments of qualitative research quality agree",
+    "prose": "How closely do the model’s ratings match the human reviewers’ ratings?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - CASP agreement varied widely across items",
+    "label": "EVD E-F1 - ChatGPT (GPT-5) appraised 21 qualitative research reports on healthcare AI from Fazakarley et al. with CASP and varied in its agreement with human consensus across items (Cohen's kappa = 0.00-0.46; crude agreement = 23.8-100%).",
+    "headline": "CASP agreement varied widely across items",
+    "level": null,
+    "result": "Primary result. Against human consensus, ChatGPT’s CASP item kappas ranged from below 0.00 to 0.46, and crude agreement ranged from 23.8% to 100% (Table 4, p. 5)."
+   },
+   "E-F2": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - JBI agreement also varied across items",
+    "label": "EVD E-F2 - ChatGPT (GPT-5) appraised 21 qualitative research reports on healthcare AI from Fazakarley et al. with JBI and varied in its agreement with human consensus across items (Cohen's kappa = 0.00-0.83; crude agreement = 4.8-95.2%).",
+    "headline": "JBI agreement also varied across items",
+    "level": null,
+    "result": "Primary result. Against human consensus, ChatGPT’s JBI item kappas ranged from below 0.00 to 0.83, and crude agreement ranged from 4.8% to 95.2% (Table 4, p. 5)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - High agreement on aims reflected uniform ratings",
+    "label": "EVD E-F3 - ChatGPT (GPT-5) appraised how 21 healthcare AI research reports from Fazakarley et al. stated their aims with CASP; agreement with human consensus was near-perfect before chance correction (Cohen's kappa = 0.00; crude agreement = 95.2%).",
+    "headline": "High agreement on aims reflected uniform ratings",
+    "level": null,
+    "result": "Primary result. On CASP study aims, ChatGPT matched human consensus on 95.2% of reports, but kappa was .00 (Table 4, p. 5). The model marked every report “Yes” (Table 2, p. 5)."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Research design had the lowest CASP match",
+    "label": "EVD E-F5 - ChatGPT (GPT-5) appraised research design in 21 healthcare AI research reports from Fazakarley et al. with CASP and had its lowest crude agreement with human consensus on this item (Cohen's kappa = 0.03; crude agreement = 23.8%).",
+    "headline": "Research design had the lowest CASP match",
+    "level": null,
+    "result": "Primary result. On CASP design appropriateness, ChatGPT matched human consensus on 23.8% of reports, with kappa .03 (Table 4, p. 5). This finding is not yet confirmed by a human."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Researcher and participant relationships showed low agreement",
+    "label": "EVD E-F8 - ChatGPT (GPT-5) appraised researcher-participant relationships in 21 healthcare AI research reports from Fazakarley et al. with CASP and rarely matched human consensus (Cohen's kappa = 0.06; crude agreement = 28.6%).",
+    "headline": "Researcher and participant relationships showed low agreement",
+    "level": null,
+    "result": "Primary result. On the CASP researcher–participant relationship item, ChatGPT matched human consensus on 28.6% of reports, with kappa .06 (Table 4, p. 5)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - CASP ethics ratings showed moderate adjusted agreement",
+    "label": "EVD E-F9 - ChatGPT (GPT-5) appraised ethics in 21 healthcare AI research reports from Fazakarley et al. with CASP and showed moderate chance-corrected agreement with human consensus (Cohen's kappa = 0.43; crude agreement = 81.0%).",
+    "headline": "CASP ethics ratings showed moderate adjusted agreement",
+    "level": null,
+    "result": "Primary result. On CASP ethics, ChatGPT matched human consensus on 81.0% of reports, with kappa .43 (Table 4, p. 5)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Both sides agreed on research value",
+    "label": "EVD E-F12 - ChatGPT (GPT-5) appraised research value in 21 healthcare AI research reports from Fazakarley et al. with CASP and matched human consensus on every report (Cohen's kappa undefined because ratings did not vary; crude agreement = 100%).",
+    "headline": "Both sides agreed on research value",
+    "level": null,
+    "result": "Primary result. On CASP research value, crude agreement with human consensus was 100%, and kappa was undefined because neither set of ratings varied (Table 4, p. 5). This finding is not yet confirmed by a human."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Worldview and methodology fit rarely matched",
+    "label": "EVD E-F13 - ChatGPT (GPT-5) checked whether worldview and methodology fit in 21 healthcare AI research reports from Fazakarley et al. with JBI and had its lowest crude agreement with human consensus (Cohen's kappa = 0.00; crude agreement = 4.8%).",
+    "headline": "Worldview and methodology fit rarely matched",
+    "level": null,
+    "result": "Primary result. On JBI worldview–methodology fit, ChatGPT matched human consensus on 4.8% of reports, the lowest crude agreement on JBI, with kappa .00 (Table 4, p. 5). This finding is not yet confirmed by a human."
+   },
+   "E-F15": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Design and data collection fit matched closely",
+    "label": "EVD E-F15 - ChatGPT (GPT-5) checked whether design and data collection fit in 21 healthcare AI research reports from Fazakarley et al. with JBI and reached its highest kappa against human consensus (Cohen's kappa = 0.83; crude agreement = 95.2%).",
+    "headline": "Design and data collection fit matched closely",
+    "level": null,
+    "result": "Primary result. On JBI design and data collection fit, crude agreement with human consensus was 95.2%, and kappa was .83, the highest across both checklists (Table 4, p. 5). This finding is not yet confirmed by a human."
+   },
+   "E-F16": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Design and analysis fit showed limited agreement",
+    "label": "EVD E-F16 - ChatGPT (GPT-5) checked whether design and analysis fit in 21 healthcare AI research reports from Fazakarley et al. with JBI and showed limited agreement with human consensus (Cohen's kappa = 0.24; crude agreement = 61.9%).",
+    "headline": "Design and analysis fit showed limited agreement",
+    "level": null,
+    "result": "Primary result. On JBI design and analysis fit, ChatGPT matched human consensus on 61.9% of reports, with kappa .24 (Table 4, p. 5)."
+   },
+   "E-F19": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Judgments about researcher influence rarely matched",
+    "label": "EVD E-F19 - ChatGPT (GPT-5) appraised the researcher's influence on the study in 21 healthcare AI research reports from Fazakarley et al. with JBI and rarely matched human consensus (Cohen's kappa = 0.10; crude agreement = 28.6%).",
+    "headline": "Judgments about researcher influence rarely matched",
+    "level": null,
+    "result": "Primary result. On the JBI researcher influence item, ChatGPT matched human consensus on 28.6% of reports, with kappa .10 (Table 4, p. 5)."
+   },
+   "E-F20": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Participant voice ratings showed close agreement",
+    "label": "EVD E-F20 - ChatGPT (GPT-5) checked whether participant voices were represented in 21 healthcare AI research reports from Fazakarley et al. with JBI and usually matched human consensus (Cohen's kappa = 0.81; crude agreement = 95.2%).",
+    "headline": "Participant voice ratings showed close agreement",
+    "level": null,
+    "result": "Primary result. On JBI representation of participant voices, ChatGPT matched human consensus on 95.2% of reports, with kappa .81 (Table 4, p. 5)."
+   },
+   "E-F21": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Ethical approval matched more often than kappa suggests",
+    "label": "EVD E-F21 - ChatGPT (GPT-5) appraised ethical approval in 21 healthcare AI research reports from Fazakarley et al. with JBI and showed limited agreement with human consensus after chance correction (Cohen's kappa = 0.20; crude agreement = 85.7%).",
+    "headline": "Ethical approval matched more often than kappa suggests",
+    "level": null,
+    "result": "Primary result. On JBI ethical approval, ChatGPT matched human consensus on 85.7% of reports, but kappa was only .20 (Table 4, p. 5)."
+   },
+   "E-F24": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT marked every study aim clear",
+    "label": "EVD E-F24 - ChatGPT (GPT-5) appraised the statement of aims with CASP in 21 qualitative reports on AI in healthcare from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human 21 vs. 20 yes; 0 vs. 1 no; 0 vs. 0 unclear).",
+    "headline": "ChatGPT marked every study aim clear",
+    "level": null,
+    "result": "Secondary result. On CASP study aims, the model gave 21 “Yes” ratings compared with 20 from human reviewers (Table 2, p. 5). Reviewers gave 1 “No” compared with none from ChatGPT (Table 2, p. 5)."
+   },
+   "E-F26": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT more often endorsed the study design",
+    "label": "EVD E-F26 - ChatGPT (GPT-5) appraised research design with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human 17 vs. 1 yes; 0 vs. 1 no; 4 vs. 19 unclear).",
+    "headline": "ChatGPT more often endorsed the study design",
+    "level": null,
+    "result": "Secondary result. On CASP design appropriateness, ChatGPT gave 17 “Yes” ratings compared with 1 from human reviewers (Table 2, p. 5). Reviewers used “Unclear” 19 times compared with 4 for ChatGPT (Table 2, p. 5)."
+   },
+   "E-F29": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Relationship ratings differed in how they expressed doubt",
+    "label": "EVD E-F29 - ChatGPT (GPT-5) appraised researcher-participant ties with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer no ratings than human reviewers (model vs. human 1 vs. 2 yes; 5 vs. 18 no; 15 vs. 1 unclear).",
+    "headline": "Relationship ratings differed in how they expressed doubt",
+    "level": null,
+    "result": "Secondary result. On CASP researcher–participant relationships, ChatGPT gave 5 “No” ratings compared with 18 from human reviewers (Table 2, p. 5). The model gave 15 “Unclear” ratings compared with 1 from reviewers (Table 2, p. 5)."
+   },
+   "E-F30": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Equal ethics totals hid differences in ratings",
+    "label": "EVD E-F30 - ChatGPT (GPT-5) appraised ethics with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave as many yes ratings as human reviewers but no no ratings (model vs. human 17 vs. 17 yes; 0 vs. 3 no; 4 vs. 1 unclear).",
+    "headline": "Equal ethics totals hid differences in ratings",
+    "level": null,
+    "result": "Secondary result. On CASP ethics, ChatGPT and human reviewers each gave 17 “Yes” ratings (Table 2, p. 5). Reviewers gave 3 “No” ratings while ChatGPT gave none (Table 2, p. 5)."
+   },
+   "E-F33": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Both sides marked every report valuable",
+    "label": "EVD E-F33 - ChatGPT (GPT-5) appraised research value with CASP in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and matched human reviewers on every report (both 21 yes; 0 no; 0 unclear).",
+    "headline": "Both sides marked every report valuable",
+    "level": null,
+    "result": "Secondary result. On CASP research value, both ChatGPT and human reviewers gave 21 “Yes” ratings (Table 2, p. 5)."
+   },
+   "E-F34": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Reviewers and ChatGPT used different worldview ratings",
+    "label": "EVD E-F34 - ChatGPT (GPT-5) appraised worldview-method fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer no ratings than human reviewers (model vs. human 9 vs. 0 yes; 1 vs. 21 no; 11 vs. 0 unclear).",
+    "headline": "Reviewers and ChatGPT used different worldview ratings",
+    "level": null,
+    "result": "Secondary result. On JBI worldview–methodology fit, reviewers gave 21 “No” ratings compared with 1 from ChatGPT (Table 3, p. 5). The model gave 9 “Yes” and 11 “Unclear” ratings, while reviewers used neither category (Table 3, p. 5)."
+   },
+   "E-F37": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT more often endorsed design and analysis fit",
+    "label": "EVD E-F37 - ChatGPT (GPT-5) appraised design-analysis fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human 19 vs. 11 yes; 0 vs. 5 no; 2 vs. 5 unclear).",
+    "headline": "ChatGPT more often endorsed design and analysis fit",
+    "level": null,
+    "result": "Secondary result. On JBI design and analysis fit, ChatGPT gave 19 “Yes” ratings compared with 11 from human reviewers (Table 3, p. 5). Reviewers gave 5 “No” ratings, while ChatGPT gave none (Table 3, p. 5)."
+   },
+   "E-F40": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT more often marked researcher influence unclear",
+    "label": "EVD E-F40 - ChatGPT (GPT-5) appraised researcher influence with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer no ratings than human reviewers (model vs. human 6 vs. 3 yes; 4 vs. 18 no; 11 vs. 0 unclear).",
+    "headline": "ChatGPT more often marked researcher influence unclear",
+    "level": null,
+    "result": "Secondary result. On JBI researcher influence, ChatGPT gave 11 “Unclear” ratings, while reviewers gave none (Table 3, p. 5). Reviewers gave 18 “No” ratings compared with 4 from ChatGPT (Table 3, p. 5)."
+   },
+   "E-F41": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Participant voice ratings had equal positive totals",
+    "label": "EVD E-F41 - ChatGPT (GPT-5) appraised participant voices with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave as many yes ratings as human reviewers (model vs. human 18 vs. 18 yes; 2 vs. 3 no; 1 vs. 0 unclear).",
+    "headline": "Participant voice ratings had equal positive totals",
+    "level": null,
+    "result": "Secondary result. On JBI participant voices, ChatGPT and human reviewers each gave 18 “Yes” ratings (Table 3, p. 5). ChatGPT gave 2 “No” ratings compared with 3 from reviewers (Table 3, p. 5)."
+   },
+   "E-F42": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - ChatGPT more often marked ethical approval present",
+    "label": "EVD E-F42 - ChatGPT (GPT-5) appraised ethics approval with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave more yes ratings than human reviewers (model vs. human 20 vs. 18 yes; 1 vs. 2 no; 0 vs. 1 unclear).",
+    "headline": "ChatGPT more often marked ethical approval present",
+    "level": null,
+    "result": "Secondary result. On JBI ethical approval, ChatGPT gave 20 “Yes” ratings compared with 18 from human reviewers (Table 3, p. 5). The model gave 1 “No” compared with 2 from reviewers (Table 3, p. 5)."
+   },
+   "E-F43": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Conclusion ratings nearly matched without adjusted agreement",
+    "label": "EVD E-F43 - ChatGPT (GPT-5) appraised conclusion-analysis fit with JBI in 21 qualitative AI-in-healthcare reports from Fazakarley et al. and gave fewer yes ratings than human reviewers (model vs. human 20 vs. 21 yes; 0 vs. 0 no; 1 vs. 0 unclear).",
+    "headline": "Conclusion ratings nearly matched without adjusted agreement",
+    "level": null,
+    "result": "Secondary result. On JBI fit between conclusions and analysis, ChatGPT gave 20 “Yes” ratings compared with 21 from human reviewers (Table 3, p. 5). Crude agreement with human consensus was 95.2%, but kappa was 0 (Table 4, p. 5)."
+   },
+   "E-F44": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Full checklist notes changed ratings little",
+    "label": "EVD E-F44 - ChatGPT (GPT-5) appraised qualitative AI-in-healthcare reports from Fazakarley et al. with full CASP and JBI notes, still rated items inconsistently with human reviewers, and changed few ratings from the baseline prompt.",
+    "headline": "Full checklist notes changed ratings little",
+    "level": null,
+    "result": "Secondary observation. The authors report that ChatGPT still disagreed with reviewers after it received the full explanatory notes. They did not quantify the change (Discussion, p. 6)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can align closely with human reviewers on simpler reporting items in qualitative appraisal",
+    "label": "CLM C-C1 - LLMs can align closely with human reviewers on simpler reporting items in qualitative appraisal.",
+    "prose": "ChatGPT often matched human reviewers on clearly reported features. Participant voices showed close agreement even after chance adjustment, while study aims showed high crude agreement but no agreement beyond chance."
+   },
+   "C-C2a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs can diverge sharply from human reviewers on qualitative appraisal items that require interpretation",
+    "label": "CLM C-C2a - LLMs can diverge sharply from human reviewers on qualitative appraisal items that require interpretation.",
+    "prose": "ChatGPT diverged sharply from human reviewers on some judgments that require interpretation, especially design appropriateness, worldview–methodology fit and researcher influence."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - A more detailed checklist prompt does not necessarily resolve LLM appraisal disagreements with humans",
+    "label": "CLM C-C2b - A more detailed checklist prompt does not necessarily resolve LLM appraisal disagreements with humans.",
+    "prose": "The authors observed little change after adding full checklist notes. That observation does not establish whether other prompts would improve agreement."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - What a qualitative appraisal checklist emphasizes may shape how closely LLMs agree with human reviewers",
+    "label": "CLM C-C3 - What a qualitative appraisal checklist emphasizes may shape how closely LLMs agree with human reviewers.",
+    "prose": "Agreement varied by checklist item. The authors suggest that what each checklist emphasizes may help explain the pattern, but the pilot did not isolate that effect."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs are not yet reliable enough to replace human reviewers in qualitative quality appraisal",
+    "label": "CLM C-C4 - LLMs are not yet reliable enough to replace human reviewers in qualitative quality appraisal.",
+    "prose": "The pilot does not support replacing human reviewers with ChatGPT for qualitative appraisal. In practice, use it to locate evidence for a reviewer to verify, not to make the final judgment."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Agreement is not accuracy",
+    "label": "CVT V-V1 - Crude percent agreement does not distinguish observed agreement from agreement expected by chance.",
+    "quote": "\"but does not account for agreement due to chance.\" (p. 3)",
+    "headline": "Agreement is not accuracy",
+    "prose": "Crude agreement can be high when raters mostly use the same category. Human consensus gives a comparison point, but it does not establish the correct rating."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Only one model in the main benchmark",
+    "label": "CVT V-V2 - The main benchmark evaluated only ChatGPT (GPT-5), so its agreement results may not generalize to other LLMs.",
+    "quote": "\"Future research should compare ChatGPT with other large language models to assess performance patterns.\" (p. 6)",
+    "headline": "Only one model in the main benchmark",
+    "prose": "The agreement results may not transfer to other models or establish whether the same model would give the same ratings on another run."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Reasons were not checked",
+    "label": "CVT V-V3 - The authors did not evaluate the quality of the model’s written reasons for its ratings.",
+    "quote": "\"We did not analyze the AI-generated justifications, which may provide further insights into model reasoning and limitations in nuanced judgment.\" (p. 6)",
+    "headline": "Reasons were not checked",
+    "prose": "Matching a reviewer’s rating does not show that the model cited the right passage or interpreted it correctly."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The sample came from one review topic",
+    "label": "CVT V-V4 - The pilot drew its small sample from one review of AI in healthcare, limiting generalization to other topics.",
+    "quote": "\"Additional testing and evaluation are needed to examine how such tools perform across a wider variety of review topics and contexts.\" (p. 7)",
+    "headline": "The sample came from one review topic",
+    "prose": "The research reports varied in methods and setting, but all addressed artificial intelligence in healthcare."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Fixed response options can hide nuance",
+    "label": "CVT V-V5 - The fixed response options on qualitative appraisal checklists may limit how models express context-dependent judgments.",
+    "quote": "\"Current quality appraisal frameworks were not designed to accommodate the application of genAI.\" (p. 7)",
+    "headline": "Fixed response options can hide nuance",
+    "prose": "A disagreement between “No” and “Unclear” can reflect different thresholds for treating missing detail as evidence that a criterion was not met."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 1",
+    "file": "shereefdeenPilotStudyGenerative2025-src-table1-p4.png",
+    "pdf_page": 4,
+    "bbox": [
+     42.0,
+     63.5,
+     296.6,
+     438.3
+    ],
+    "caption": "Table 1. Summary of Qualitative Studies From the Previously Published Review.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     708,
+     1042
+    ]
+   },
+   {
+    "cited": "table 2",
+    "file": "shereefdeenPilotStudyGenerative2025-src-table2-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     57.0,
+     63.5,
+     568.8,
+     267.0
+    ],
+    "caption": "Table 2. Comparing the Responses Using the CASP Checklist Between Human and ChatGPT (GPT-5) Assessments of 21 Qualitative Studies.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1423,
+     566
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "shereefdeenPilotStudyGenerative2025-src-table3-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     57.0,
+     285.7,
+     565.9,
+     499.7
+    ],
+    "caption": "Table 3. Comparing the Responses Using the JBI Checklist Between Human and ChatGPT (GPT-5) Assessments of 21 Qualitative Studies.",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1414,
+     596
+    ]
+   },
+   {
+    "cited": "table 4",
+    "file": "shereefdeenPilotStudyGenerative2025-src-table4-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     56.9,
+     510.5,
+     568.1,
+     720.5
+    ],
+    "caption": "Table 4. Level of Agreement Between Human and Generative AI Assessments, Demonstrated Through Cohen’s Kappa Coefficients and Crude Percent Agreement (%).",
+    "method": "text blocks after the caption (no table box found), plus footnote lines",
+    "pixels": [
+     1421,
+     584
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "table 1",
+   "table 2",
+   "table 3",
+   "table 4"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "shereefdeenPilotStudyGenerative2025-src-table1-p4.png",
+    "found": true
+   },
+   {
+    "embed": "shereefdeenPilotStudyGenerative2025-src-table4-p5.png",
+    "found": true
+   },
+   {
+    "embed": "shereefdeenPilotStudyGenerative2025-src-table2-p5.png",
+    "found": true
+   },
+   {
+    "embed": "shereefdeenPilotStudyGenerative2025-src-table3-p5.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 0.0,
+  "src_judge_wait": 203.9,
+  "src_local": 11.1,
+  "src_paper": 215.0
+ }
+}

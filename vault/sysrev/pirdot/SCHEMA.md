@@ -16,13 +16,14 @@ Fields that are not in the slot table are the same as in PICOST 1.0 (the `number
 | `citekey` | string | Citekey of the source paper. Unchanged. |
 | `source_id` | string | Vault SRC node id of that paper. Unchanged. |
 | `finding` | string | The EVD statement. Unchanged. |
-| `P` | string | Population: the research outputs the AI was run on in this finding (manuscripts, proposals, reviews), with size, field and year when stated. At most 30 words. |
+| `P` | string | Population: the research outputs the AI was run on in this finding (manuscripts, peer reviews, citations; proposals, ethics-review materials and student coursework are not eligible), with size, field and year when stated. At most 30 words. |
 | `I` | string | Index test: the AI system, prompt and decision rule under test, with model names and versions as the paper gives them. At most 30 words. |
 | `R` | string | Reference test: what the AI output is compared with (inserted errors, expert adjudication, human reviewer scores, editorial decisions, another model). At most 30 words. |
 | `D` | string | Diagnosis of interest: the manuscript defect, review attribute or judgement the AI is meant to detect or make (the quality judgement). At most 30 words. |
+| `O` | array | Outcome: the effect sizes for accuracy, consistency, time and cost. Stored in the field `metrics` (one object per reported metric, described under `metrics[]` below); the extraction prompt calls this slot O and the field `metrics`. Empty when the finding reports no metric. |
 | `T` | string | Timeframe: study period, data collection dates, and the model or version dates evaluated. `Not reported` when the paper is silent. |
 | `context` | string | Setting details that qualify the finding (subset, prompt condition, rater group, language). Empty string if none. |
-| `metrics` | array | One object per reported metric (below). This is the Outcome slot (O). Empty when the finding reports no metric. |
+| `metrics` | array | The storage field of the Outcome slot (O): one object per reported metric (below). Empty when the finding reports no metric. |
 | `task_type` | string | Once per paper, one of the 10 labels in `pirdot-v1.md` rule 10 (or `Other`). |
 | `numbers` | array | Individual numeric values, one object each. Unchanged from PICOST 1.0. Every metric value also appears here. |
 | `locators_status` | string | Unchanged: `legacy-not-recorded`, `partial` or `complete`. |
@@ -31,7 +32,7 @@ Fields that are not in the slot table are the same as in PICOST 1.0 (the `number
 | `verified_by` | string or null | Person who checked every number against the PDF. Unchanged. |
 | `verified_on` | string or null | Date of that check (`YYYY-MM-DD`). Unchanged. |
 
-Removed from PICOST 1.0: `C` (Comparator, replaced by `R`), `O` as a free-text string (replaced by `metrics`), `S` (Study design; the paper-level `task_type` and the finding's `context` carry what is still wanted).
+Removed from PICOST 1.0: `C` (Comparator, replaced by `R`), `O` as a free-text string (the Outcome slot O is now the structured `metrics` array), `S` (Study design; the paper-level `task_type` and the finding's `context` carry what is still wanted).
 
 ### `metrics[]` items
 

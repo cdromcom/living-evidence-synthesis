@@ -1,0 +1,3672 @@
+{
+ "status": "test, not validated",
+ "citekey": "tuPaperAuditBenchBenchmarkingError2026",
+ "citekey_resolution": {
+  "citekey": "tuPaperAuditBenchBenchmarkingError2026",
+  "how": "generated",
+  "doi": "10.18653/2026.emnlp-main.474",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/2026.emnlp-main.474",
+   "arxiv_id": null,
+   "first_author": "tu",
+   "title": "PaperAudit-Bench: Benchmarking Error Detection in Research Papers for Critical Automated Peer Review",
+   "year": "2026"
+  }
+ },
+ "run_id": "2026-12-05_o1a-e3",
+ "paper_folder": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E3-error-detection/Tu et al. - 2026 - PaperAudit-Bench Benchmarking Error Detection in Research Papers for Critical Automated Peer Review.pdf",
+  "sha256": "69be0dc8e1eaadfb98db9df656eada3db7dc1b1cb7c102ccded5033b45f0c8d6"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 5,
+   "partly": 5
+  }
+ },
+ "cost": {
+  "tokens_in": 77403,
+  "tokens_out": 4643,
+  "usd_batch_price": 0.1006,
+  "judge_usd_batch_price": 0.0766,
+  "tools_usd_batch_price": 0.0032,
+  "seconds_submit_to_answer": 166.2
+ },
+ "date_utc": "2026-12-06T20:48:44+00:00",
+ "summary": {
+  "flags_for_human_examination": 46,
+  "numbers": {
+   "found_in_paper": 148
+  },
+  "quotes": {
+   "located": 7,
+   "not_located": 1
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "matched": 15,
+    "cells": 18
+   }
+  ],
+  "style_flags": 2,
+  "cited_numbers": {
+   "uncited": 5,
+   "ok": 11,
+   "not_on_cited_page": 20
+  },
+  "copied_tables": 1,
+  "summary_words": 108,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 5
+  }
+ },
+ "scope": {
+  "kept": [
+   "C-C1a",
+   "C-C1b",
+   "C-C1c",
+   "C-C1d",
+   "C-C2a",
+   "C-C2b",
+   "C-C2c",
+   "C-C3",
+   "C-C4",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q3",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8"
+  ],
+  "left_out": [
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F2",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "Q-Q2"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Datasets": 1,
+   "Scripts & Packages": 2,
+   "LLMs": 4
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word ICML"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5.3', '9', '5,'] has no table, figure or page citation",
+   "context": "**Tools.** Llama3.2-3B, Qwen3-8B, and Qwen3-14B were compact detectors trained with supervised fine-tuning (SFT) and then reinforcement learning (RL) (Section 5.3, pp. 8–"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['50', '50', '2026', '3,', '4,'] has no table, figure or page citation",
+   "context": "**Sample.** Separate evaluations used 50 reports discussed on PubPeer and 50 randomly sampled ICLR 2026 submissions for comparison with human reviews (Table 3, p. 7; Tabl"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['35.1', '48.4', '57.3'] not printed in ['Table 8, p. 16']",
+   "context": "From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted errors (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['53.8', '60.7', '70.3'] not printed in ['Table 8, p. 16']",
+   "context": "Gemini-2.5-Pro covered 53.8%, 60.7%, and 70.3% of GPT-5’s planted errors (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['67.7', '69.6', '80.6'] not printed in ['Table 8, p. 16']",
+   "context": "GPT-5 covered 67.7%, 69.6%, and 80.6% of its own planted errors (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['34.21', '24.34', '21.71'] not printed in ['Table 3, p. 7']",
+   "context": "The combined audit reached 34.21% soft coverage, compared with 24.34% for the global scan and 21.71% for the section audit alone (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['46.00', '36.00', '34.00'] not printed in ['Table 3, p. 7']",
+   "context": "The combined audit matched at least one issue on 46.00% of reports, compared with 36.00% and 34.00%, respectively (Table 3, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.142', '0.119', '0.075'] not printed in ['Table 4, p. 9']",
+   "context": "Against human rankings, Spearman correlation was 0.142 for PaperAudit-Review, 0.119 for Baseline, and 0.075 for DeepReview (Table 4, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.557', '0.545', '0.529'] not printed in ['Table 4, p. 9']",
+   "context": "Pairwise accuracy against the same rankings was 0.557, 0.545, and 0.529, respectively (Table 4, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.591', '0.568', '0.482'] not printed in ['Table 4, p. 9']",
+   "context": "Weakness coverage was 0.591 for PaperAudit-Review, 0.568 for Baseline, and 0.482 for DeepReview (Table 4, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['0.886', '0.876', '0.844'] not printed in ['Table 4, p. 9']",
+   "context": "Strength coverage was 0.886, 0.876, and 0.844, respectively (Table 4, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['6.81', '6.31', '6.07'] not printed in ['Table 9, p. 17']",
+   "context": "With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-Mini-edited reports 6.07 (Table 9, p. 17)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['6.93', '6.45', '6.28'] not printed in ['Table 9, p. 17']",
+   "context": "With the same workflow, GPT-5 scored those groups 6.93, 6.45, and 6.28, respectively (Table 9, p. 17)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['1,209', '1,', '55.8', '18.5', '5.3', '9', '5,'] has no table, figure or page citation",
+   "context": "On 1,209 held-out ICML sections, post-trained Qwen3-14B beat its base model at Detection@1, with F1 of 55.8% compared with 18.5% (Section 5.3, pp. 8–9; Table 5, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['60.2', '42.0'] not printed in ['Table 5, p. 9']",
+   "context": "The post-trained model also beat its base at Detection@all, with F1 of 60.2% compared with 42.0% (Table 5, p. 9)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['46.4', '56.5'] not printed in ['Table 8, p. 16']",
+   "context": "Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors planted by O4-Mini (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['51.4', '58.3', '61.2', '66.5'] not printed in ['Table 8, p. 16']",
+   "context": "On GPT-5 edits, coverage without versus with memory was 51.4% versus 58.3% for Gemini-2.5-Pro and 61.2% versus 66.5% for GPT-5 (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['62.0', '63.8', '93.1'] not printed in ['Table 8, p. 16']",
+   "context": "In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared with 93.1% of reference fabrications (Table 8, p. 16)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['82.1', '71.4', '89.7'] not printed in ['Table 2, p. 7']",
+   "context": "Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edits to 89.7% for GPT-5.1 edits (Table 2, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['41.4', '59.5'] not printed in ['Table 6, p. 14']",
+   "context": "For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-Sonnet-4.5 as judge (Table 6, p. 14)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['1.52', '1.25'] not printed in ['Table 10, p. 18']",
+   "context": "On synthetic ICML reports, method logic errors had a lift of 1.52 compared with 1.25 for context misalignment (Table 10, p. 18)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['1.88', '1.65'] not printed in ['Table 10, p. 18']",
+   "context": "On real ICLR submissions, claim distortion had a lift of 1.88 compared with 1.65 for method logic errors (Table 10, p. 18)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['30.13', '31.77', '29.53', '30.67'] not printed in ['Table 13, p. 22']",
+   "context": "With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 29.53%–30.67% at Detection@1 (Table 13, p. 22)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3', '8', '14', '0.5', '2,', '3', '4'] has no table, figure or page citation",
+   "context": "For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['2,', '4,', '7', '8'] has no table, figure or page citation",
+   "context": "RL took 2, 4, and 7 hours on 8 H100 GPUs, respectively (Appendix C.4, p. 21)."
+  },
+  {
+   "kind": "quote",
+   "what": "quoted passage not located in the PDF text",
+   "quote": "limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out."
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 12 (printed p. 21) row 3 col 1: copy 'Errors in experimental design or evaluation protocols, including invalid baselines, improper ablations, inconsistent evaluation settings, or misleading reporting of experimental procedures.' vs source 'proper ablations, inconsistent evaluation settings, or misleading reporting of experimental procedures.' (text_differs)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 12 (printed p. 21) row 4 col 1: copy 'Overstated, unsupported, or incorrect interpretations of experimental results, where conclusions do not logically follow from the presented evidence or fail under reasonable perturbations.' vs source 'Overstated, unsupported, or incorrect interpretations of experimental results, where con-clusions do not logically follow from the presented evidence or fail under reasonable perturbations.' (text_differs)"
+  },
+  {
+   "kind": "table_cell",
+   "what": "Table 12 (printed p. 21) row 7 col 1: copy 'Omission or incomplete disclosure of ethical considerations, such as unreported computational resources, missing risk discussions, or incomplete experimental disclosures.' vs source 'Omission or incomplete disclosure of ethical considerations, such as unreported computa-tional resources, missing risk discussions, or incomplete experimental disclosures.' (text_differs)"
+  },
+  {
+   "kind": "pirdot",
+   "what": "Summary and Methods were left as written: the model answer was not the expected JSON"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F4: judged partly",
+   "reason": "All Table 8 error coverage percentages and model pairs match the evidence, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which the material does not state and which conflicts with the node review_status \"content verified by JP.\"",
+   "bullet": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s p"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F12: judged partly",
+   "reason": "All Table 9 review scores for Gemini-2.5-Pro and GPT-5 and the comparison with Baseline-Review and DeepReview match the evidence, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which is not in the material and conflicts with \"content verified by JP.\"",
+   "bullet": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F14: judged partly",
+   "reason": "The 1,209 held-out ICML sections and all Detection@1 and Detection@all F1 scores (55.8% vs. 18.5% and 60.2% vs. 42.0%) match the evidence, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which is not stated in the material and conflicts with \"content verified by JP.\"",
+   "bullet": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set o"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F5: judged partly",
+   "reason": "All cross-section error coverage percentages with and without shared memory (46.4% vs. 56.5%, 51.4% vs. 58.3%, 61.2% vs. 66.5%) match Table 8, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which is not stated in the material and conflicts with \"content verified by JP.\"",
+   "bullet": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-sect"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F13: judged partly",
+   "reason": "All Table 10 lift values (1.52, 1.25, 1.88, 1.65) and error types match the evidence, but the bullet omits the model (\"GPT-5 with PaperAudit-Review\" vs. \"baseline GPT-5\") and adds \"The full comparison is not yet confirmed by a human,\" which is not in the material and conflicts with \"content verified by JP.\"",
+   "bullet": "- [[E-F13]] **Score drops varied by error type.** Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without "
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 4: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 5: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 6: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 7: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 8: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 9: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 10: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 12: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "figure 6: crop not made (no image or drawing found next to the caption)"
+  },
+  {
+   "kind": "quote",
+   "what": "S-63 (effect-size): quality-signal quote not located in the PDF text",
+   "quote": "For each error category, we report the number ... and its probability in non-decreasing reviews."
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "ICML"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1a",
+    "C-C1b",
+    "C-C1c",
+    "C-C1d",
+    "C-C2a",
+    "C-C2b",
+    "C-C2c",
+    "C-C3",
+    "C-C4",
+    "E-F1",
+    "E-F10",
+    "E-F11",
+    "E-F12",
+    "E-F13",
+    "E-F14",
+    "E-F3",
+    "E-F4",
+    "E-F5",
+    "E-F9",
+    "Q-Q1",
+    "Q-Q3",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7",
+    "V-V8"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     12,
+     18,
+     20,
+     21,
+     22,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Tools.** PaperAudit-Dataset supplied reports with labeled edits, and PaperAudit-Review supplied the audit and review workflows (Sections 3 and 4, p. 4)."
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     18,
+     20,
+     21,
+     26,
+     27,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "context": "- **Tools.** PaperAudit-Dataset supplied reports with labeled edits, and PaperAudit-Review supplied the audit and review workflows (Sections 3 and 4, p. 4)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- **Tools.** GPT-5 and O4-Mini both planted errors and ran detection; Gemini-2.5-Pro, Claude-Sonnet-4.5, and Grok-4 also served in both roles (Table 7, p. 15)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- **Tools.** GPT-5 and O4-Mini both planted errors and ran detection; Gemini-2.5-Pro, Claude-Sonnet-4.5, and Grok-4 also served in both roles (Table 7, p. 15)."
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Tools.** GPT-5 and O4-Mini both planted errors and ran detection; Gemini-2.5-Pro, Claude-Sonnet-4.5, and Grok-4 also served in both roles (Table 7, p. 15)."
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     18,
+     20,
+     21,
+     26,
+     27,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "context": "- **Tools.** GPT-5 and O4-Mini both planted errors and ran detection; Gemini-2.5-Pro, Claude-Sonnet-4.5, and Grok-4 also served in both roles (Table 7, p. 15)."
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14
+    ],
+    "context": "- **Tools.** GPT-5.1 judged whether detector findings matched planted errors, with Gemini-2.5-Pro and Claude-Sonnet-4.5 used to test judge sensitivity (Table 6, p. 14)."
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- **Tools.** GPT-5.1 judged whether detector findings matched planted errors, with Gemini-2.5-Pro and Claude-Sonnet-4.5 used to test judge sensitivity (Table 6, p. 14)."
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Tools.** GPT-5.1 judged whether detector findings matched planted errors, with Gemini-2.5-Pro and Claude-Sonnet-4.5 used to test judge sensitivity (Table 6, p. 14)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- **Tools.** GPT-5-2025-08-07 audited reports discussed on PubPeer without training on that transfer set (Section 5.1, p. 8)."
+   },
+   {
+    "number": "2025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     8,
+     10,
+     11,
+     12,
+     13,
+     17,
+     18,
+     25
+    ],
+    "context": "- **Tools.** GPT-5-2025-08-07 audited reports discussed on PubPeer without training on that transfer set (Section 5.1, p. 8)."
+   },
+   {
+    "number": "08",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     14,
+     16,
+     18,
+     21,
+     22,
+     25,
+     26
+    ],
+    "context": "- **Tools.** GPT-5-2025-08-07 audited reports discussed on PubPeer without training on that transfer set (Section 5.1, p. 8)."
+   },
+   {
+    "number": "07",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     7,
+     8,
+     12,
+     14,
+     15,
+     21,
+     25,
+     27,
+     31
+    ],
+    "context": "- **Tools.** GPT-5-2025-08-07 audited reports discussed on PubPeer without training on that transfer set (Section 5.1, p. 8)."
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     12,
+     18,
+     20,
+     21,
+     22,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Tools.** Llama3.2-3B, Qwen3-8B, and Qwen3-14B were compact detectors trained with supervised fine-tuning (SFT) and then reinforcement learning (RL) (Section 5.3, pp. "
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     14,
+     16,
+     18,
+     21,
+     22,
+     25,
+     26
+    ],
+    "context": "- **Tools.** Llama3.2-3B, Qwen3-8B, and Qwen3-14B were compact detectors trained with supervised fine-tuning (SFT) and then reinforcement learning (RL) (Section 5.3, pp. "
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     21,
+     22
+    ],
+    "context": "- **Tools.** Llama3.2-3B, Qwen3-8B, and Qwen3-14B were compact detectors trained with supervised fine-tuning (SFT) and then reinforcement learning (RL) (Section 5.3, pp. "
+   },
+   {
+    "number": "220",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4
+    ],
+    "context": "- **Sample.** The authors did not give the starting count or the count excluded by their length filter. They retained 220 oral research reports: 107 from ICLR, 67 from IC"
+   },
+   {
+    "number": "107",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4
+    ],
+    "context": "- **Sample.** The authors did not give the starting count or the count excluded by their length filter. They retained 220 oral research reports: 107 from ICLR, 67 from IC"
+   },
+   {
+    "number": "67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     16
+    ],
+    "context": "- **Sample.** The authors did not give the starting count or the count excluded by their length filter. They retained 220 oral research reports: 107 from ICLR, 67 from IC"
+   },
+   {
+    "number": "46",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "context": "- **Sample.** The authors did not give the starting count or the count excluded by their length filter. They retained 220 oral research reports: 107 from ICLR, 67 from IC"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7,
+     8,
+     9,
+     16,
+     22
+    ],
+    "context": "- **Sample.** Separate evaluations used 50 reports discussed on PubPeer and 50 randomly sampled ICLR 2026 submissions for comparison with human reviews (Table 3, p. 7; Ta"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7,
+     8,
+     9,
+     16,
+     22
+    ],
+    "context": "- **Sample.** Separate evaluations used 50 reports discussed on PubPeer and 50 randomly sampled ICLR 2026 submissions for comparison with human reviews (Table 3, p. 7; Ta"
+   },
+   {
+    "number": "2026",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     5,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     16,
+     17,
+     18
+    ],
+    "context": "- **Sample.** Separate evaluations used 50 reports discussed on PubPeer and 50 randomly sampled ICLR 2026 submissions for comparison with human reviews (Table 3, p. 7; Ta"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     18,
+     20,
+     21,
+     26,
+     27,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "41.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "40.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14,
+     16
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "36.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     14,
+     15
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "51.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F1]] **Fast scans missed many planted errors.** Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings t"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     9,
+     21
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "0.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "0.47",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "0.62",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     9,
+     21
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "0.43",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     18,
+     20,
+     21,
+     26,
+     27,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "context": "- [[E-F3]] **Standard coverage varied by detector and generator.** Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52,"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "35.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "48.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "57.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "53.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "60.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "70.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "67.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "69.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "80.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F4]] **Deeper audits found more planted errors.** Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted err"
+   },
+   {
+    "number": "34.21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "24.34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "21.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "46.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     6,
+     7,
+     8
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "36.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     18
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "34.00",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     11,
+     16
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "42.86",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F9]] **Combined audits matched more PubPeer issues.** Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 3"
+   },
+   {
+    "number": "0.142",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measure"
+   },
+   {
+    "number": "0.119",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measure"
+   },
+   {
+    "number": "0.075",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measure"
+   },
+   {
+    "number": "0.557",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measure"
+   },
+   {
+    "number": "0.545",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measure"
+   },
+   {
+    "number": "0.529",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F10]] **Review rankings moved closer to human rankings.** Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measure"
+   },
+   {
+    "number": "0.591",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also men"
+   },
+   {
+    "number": "0.568",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also men"
+   },
+   {
+    "number": "0.482",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also men"
+   },
+   {
+    "number": "0.886",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also men"
+   },
+   {
+    "number": "0.876",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also men"
+   },
+   {
+    "number": "0.844",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F11]] **Reviews covered more human-identified weaknesses.** Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also men"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "6.81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "6.31",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "6.07",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "6.93",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "6.45",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "6.28",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     17
+    ],
+    "context": "- [[E-F12]] **Corrupted reports received lower review scores.** Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-M"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     11,
+     13,
+     15,
+     16,
+     18,
+     20,
+     21,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "1,209",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     21,
+     22
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "1,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     11,
+     13,
+     15,
+     16,
+     18,
+     20,
+     21,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "55.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     9
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "18.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "60.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "42.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8,
+     9,
+     15,
+     16
+    ],
+    "context": "- [[E-F14]] **Post-training improved detection on held-out sections.** Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings"
+   },
+   {
+    "number": "100",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     22
+    ],
+    "context": "- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5"
+   },
+   {
+    "number": "135",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5"
+   },
+   {
+    "number": "12",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     7,
+     18,
+     19,
+     21,
+     29,
+     30,
+     31,
+     32,
+     34
+    ],
+    "context": "- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7,
+     19,
+     20,
+     29,
+     30
+    ],
+    "context": "- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5"
+   },
+   {
+    "number": "250",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5"
+   },
+   {
+    "number": "400",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Fast evaluation used more input than output.** Secondary. The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "46.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     15,
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "56.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "51.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "58.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     9,
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "61.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "66.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- [[E-F5]] **Shared memory helped find cross-section errors.** Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors"
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17,
+     18,
+     20,
+     21,
+     23,
+     27,
+     35
+    ],
+    "context": "- **Some planted error types were harder.** Secondary. In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared "
+   },
+   {
+    "number": "62.0",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Some planted error types were harder.** Secondary. In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared "
+   },
+   {
+    "number": "63.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Some planted error types were harder.** Secondary. In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared "
+   },
+   {
+    "number": "93.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     16
+    ],
+    "context": "- **Some planted error types were harder.** Secondary. In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared "
+   },
+   {
+    "number": "82.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     8
+    ],
+    "context": "- **Readers could identify most highlighted edits.** Secondary. Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edit"
+   },
+   {
+    "number": "71.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Readers could identify most highlighted edits.** Secondary. Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edit"
+   },
+   {
+    "number": "89.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Readers could identify most highlighted edits.** Secondary. Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edit"
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14
+    ],
+    "context": "- **Readers could identify most highlighted edits.** Secondary. Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edit"
+   },
+   {
+    "number": "2.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16,
+     17
+    ],
+    "context": "- **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-"
+   },
+   {
+    "number": "41.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14
+    ],
+    "context": "- **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-"
+   },
+   {
+    "number": "5.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     14
+    ],
+    "context": "- **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-"
+   },
+   {
+    "number": "59.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     14
+    ],
+    "context": "- **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-"
+   },
+   {
+    "number": "4.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     16
+    ],
+    "context": "- **Changing judges shifted detection scores.** Secondary. For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-"
+   },
+   {
+    "number": "1.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     18
+    ],
+    "context": "- [[E-F13]] **Score drops varied by error type.** Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without one. On sy"
+   },
+   {
+    "number": "1.25",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     18
+    ],
+    "context": "- [[E-F13]] **Score drops varied by error type.** Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without one. On sy"
+   },
+   {
+    "number": "1.88",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     18
+    ],
+    "context": "- [[E-F13]] **Score drops varied by error type.** Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without one. On sy"
+   },
+   {
+    "number": "1.65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     18
+    ],
+    "context": "- [[E-F13]] **Score drops varied by error type.** Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without one. On sy"
+   },
+   {
+    "number": "1.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     9,
+     21,
+     22
+    ],
+    "context": "- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 2"
+   },
+   {
+    "number": "30.13",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     22
+    ],
+    "context": "- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 2"
+   },
+   {
+    "number": "31.77",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     22
+    ],
+    "context": "- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 2"
+   },
+   {
+    "number": "29.53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     22
+    ],
+    "context": "- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 2"
+   },
+   {
+    "number": "30.67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     22
+    ],
+    "context": "- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 2"
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     11,
+     13,
+     15,
+     16,
+     18,
+     20,
+     21,
+     22,
+     25,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Small-detector scores varied little across rewards.** Secondary. With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 2"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     12,
+     18,
+     20,
+     21,
+     22,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     14,
+     16,
+     18,
+     21,
+     22,
+     25,
+     26
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "14",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10,
+     15,
+     18,
+     21,
+     22
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "0.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     21,
+     22
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "2,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     18,
+     19,
+     20,
+     21,
+     25,
+     26,
+     28,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     12,
+     18,
+     20,
+     21,
+     22,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     18,
+     20,
+     21,
+     26,
+     27,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "2,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     18,
+     19,
+     20,
+     21,
+     25,
+     26,
+     28,
+     30,
+     31,
+     32,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     14,
+     15,
+     18,
+     20,
+     21,
+     26,
+     27,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     7,
+     8,
+     12,
+     14,
+     15,
+     21,
+     25,
+     27,
+     31
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     3,
+     4,
+     7,
+     8,
+     9,
+     12,
+     14,
+     16,
+     18,
+     21,
+     22,
+     25,
+     26
+    ],
+    "context": "- **Reinforcement learning took longer than fine-tuning.** Secondary. For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)"
+   },
+   {
+    "number": "20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7,
+     19,
+     20,
+     29,
+     30
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     4,
+     7,
+     8,
+     9,
+     16,
+     22
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     17,
+     18,
+     19,
+     21,
+     22,
+     29,
+     32,
+     35
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   },
+   {
+    "number": "15",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     18,
+     23,
+     25
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   },
+   {
+    "number": "31.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6,
+     9,
+     21
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   },
+   {
+    "number": "19.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   },
+   {
+    "number": "22.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Planted errors were sparse and distributed.** Tertiary. Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approxima"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "PaperAudit-Bench currently focuses on English AI/ML papers.",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "Our PubPeer transfer study offers a complementary real-error reference point, although these annotations are not exhaustive.",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "Our experiments use fixed prompts, model settings, and evaluation protocols to ensure comparability.",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "structured JSON and evidence-anchor constraints mitigate but do not eliminate them.",
+    "found": true,
+    "pdf_pages": [
+     10
+    ],
+    "printed_pages": [
+     "10"
+    ],
+    "cited_printed": "10",
+    "page_ok": true
+   },
+   {
+    "quote": "unmatched findings are not necessarily false positives, as even high-quality papers may surface reasonable but non-injected issues",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "6"
+    ],
+    "cited_printed": "6",
+    "page_ok": true
+   },
+   {
+    "quote": "We also observe mild same-model detection bias, likely from stylistic artifacts.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "7"
+    ],
+    "cited_printed": "7",
+    "page_ok": true
+   },
+   {
+    "quote": "Although absolute alignment remains limited, the gains indicate a structural shift toward evidence-anchored critique rather than merely more",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "8"
+    ],
+    "cited_printed": "8",
+    "page_ok": true
+   },
+   {
+    "quote": "limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out.",
+    "found": false,
+    "pdf_pages": [],
+    "printed_pages": [],
+    "cited_printed": "21",
+    "page_ok": null
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 108,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 37,
+    "status": "checked",
+    "table": "12",
+    "pdf_page": 21,
+    "printed_page": "21",
+    "cells": 18,
+    "matched": 15,
+    "by_result": {
+     "exact": 15,
+     "text_differs": 3
+    },
+    "mismatches": [
+     {
+      "row": 3,
+      "col": 1,
+      "copy": "Errors in experimental design or evaluation protocols, including invalid baselines, improper ablations, inconsistent evaluation settings, or misleading reporting of experimental procedures.",
+      "source": "proper ablations, inconsistent evaluation settings, or misleading reporting of experimental procedures.",
+      "result": "text_differs",
+      "parser": "mineru"
+     },
+     {
+      "row": 4,
+      "col": 1,
+      "copy": "Overstated, unsupported, or incorrect interpretations of experimental results, where conclusions do not logically follow from the presented evidence or fail under reasonable perturbations.",
+      "source": "Overstated, unsupported, or incorrect interpretations of experimental results, where con-clusions do not logically follow from the presented evidence or fail under reasonable perturbations.",
+      "result": "text_differs",
+      "parser": "mineru"
+     },
+     {
+      "row": 7,
+      "col": 1,
+      "copy": "Omission or incomplete disclosure of ethical considerations, such as unreported computational resources, missing risk discussions, or incomplete experimental disclosures.",
+      "source": "Omission or incomplete disclosure of ethical considerations, such as unreported computa-tional resources, missing risk discussions, or incomplete experimental disclosures.",
+      "result": "text_differs",
+      "parser": "mineru"
+     }
+    ],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "sentence_over_25_words",
+    "line": 15,
+    "detail": "26 words: The authors benchmarked detection of planted errors, tested transfer to PubPeer "
+   },
+   {
+    "rule": "sentence_over_25_words",
+    "line": 59,
+    "detail": "26 words: In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "5.3",
+     "9",
+     "5,"
+    ],
+    "sentence": "**Tools.** Llama3.2-3B, Qwen3-8B, and Qwen3-14B were compact detectors trained with supervised fine-tuning (SFT) and then reinforcement learning (RL) (Section 5.3, pp. 8–"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "220",
+     "107",
+     "67",
+     "46"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.1, p. 2"
+    ],
+    "sentence": "They retained 220 oral research reports: 107 from ICLR, 67 from ICML, and 46 from NeurIPS (Section 3.1, pp. 2–3)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "50",
+     "50",
+     "2026",
+     "3,",
+     "4,"
+    ],
+    "sentence": "**Sample.** Separate evaluations used 50 reports discussed on PubPeer and 50 randomly sampled ICLR 2026 submissions for comparison with human reviews (Table 3, p. 7; Tabl"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "41.4",
+     "40.6",
+     "36.1"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 5, p. 6"
+    ],
+    "sentence": "Gemini-2.5-Pro led GPT-5 and Grok-4 on Fast detection Macro-F1: 41.4%, 40.6%, and 36.1%, respectively (Figure 5, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "51.4"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.1, p. 7"
+    ],
+    "sentence": "GPT-5 had the highest error coverage among the tested Fast detectors, at 51.4% (Section 5.1, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.62",
+     "0.52",
+     "0.47"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 6, p. 7"
+    ],
+    "sentence": "GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52, and 0.47, respectively (Figure 6, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "0.62",
+     "0.43"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 6, p. 7"
+    ],
+    "sentence": "Errors planted by GPT-5 averaged 0.62 coverage across detectors, compared with 0.43 for errors planted by either Gemini-2.5-Pro or Grok-4 (Figure 6, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "35.1",
+     "48.4",
+     "57.3"
+    ],
+    "missing": [
+     "35.1",
+     "48.4",
+     "57.3"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted errors (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "53.8",
+     "60.7",
+     "70.3"
+    ],
+    "missing": [
+     "53.8",
+     "60.7",
+     "70.3"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "Gemini-2.5-Pro covered 53.8%, 60.7%, and 70.3% of GPT-5’s planted errors (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "67.7",
+     "69.6",
+     "80.6"
+    ],
+    "missing": [
+     "67.7",
+     "69.6",
+     "80.6"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "GPT-5 covered 67.7%, 69.6%, and 80.6% of its own planted errors (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "34.21",
+     "24.34",
+     "21.71"
+    ],
+    "missing": [
+     "34.21",
+     "24.34",
+     "21.71"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "The combined audit reached 34.21% soft coverage, compared with 24.34% for the global scan and 21.71% for the section audit alone (Table 3, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "46.00",
+     "36.00",
+     "34.00"
+    ],
+    "missing": [
+     "46.00",
+     "36.00",
+     "34.00"
+    ],
+    "cited": [
+     "Table 3, p. 7"
+    ],
+    "sentence": "The combined audit matched at least one issue on 46.00% of reports, compared with 36.00% and 34.00%, respectively (Table 3, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "42.86"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.1, p. 8"
+    ],
+    "sentence": "Its soft coverage was 42.86% for issues checkable from the manuscript text alone (Section 5.1, p. 8)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.142",
+     "0.119",
+     "0.075"
+    ],
+    "missing": [
+     "0.142",
+     "0.119",
+     "0.075"
+    ],
+    "cited": [
+     "Table 4, p. 9"
+    ],
+    "sentence": "Against human rankings, Spearman correlation was 0.142 for PaperAudit-Review, 0.119 for Baseline, and 0.075 for DeepReview (Table 4, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.557",
+     "0.545",
+     "0.529"
+    ],
+    "missing": [
+     "0.557",
+     "0.545",
+     "0.529"
+    ],
+    "cited": [
+     "Table 4, p. 9"
+    ],
+    "sentence": "Pairwise accuracy against the same rankings was 0.557, 0.545, and 0.529, respectively (Table 4, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.591",
+     "0.568",
+     "0.482"
+    ],
+    "missing": [
+     "0.591",
+     "0.568",
+     "0.482"
+    ],
+    "cited": [
+     "Table 4, p. 9"
+    ],
+    "sentence": "Weakness coverage was 0.591 for PaperAudit-Review, 0.568 for Baseline, and 0.482 for DeepReview (Table 4, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "0.886",
+     "0.876",
+     "0.844"
+    ],
+    "missing": [
+     "0.886",
+     "0.876",
+     "0.844"
+    ],
+    "cited": [
+     "Table 4, p. 9"
+    ],
+    "sentence": "Strength coverage was 0.886, 0.876, and 0.844, respectively (Table 4, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "6.81",
+     "6.31",
+     "6.07"
+    ],
+    "missing": [
+     "6.81",
+     "6.31",
+     "6.07"
+    ],
+    "cited": [
+     "Table 9, p. 17"
+    ],
+    "sentence": "With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-Mini-edited reports 6.07 (Table 9, p. 17)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "6.93",
+     "6.45",
+     "6.28"
+    ],
+    "missing": [
+     "6.93",
+     "6.45",
+     "6.28"
+    ],
+    "cited": [
+     "Table 9, p. 17"
+    ],
+    "sentence": "With the same workflow, GPT-5 scored those groups 6.93, 6.45, and 6.28, respectively (Table 9, p. 17)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.3, p. 9"
+    ],
+    "sentence": "Detection@1 scores only the top finding; Detection@all scores the complete set of findings (Section 5.3, p. 9)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "1,209",
+     "1,",
+     "55.8",
+     "18.5",
+     "5.3",
+     "9",
+     "5,"
+    ],
+    "sentence": "On 1,209 held-out ICML sections, post-trained Qwen3-14B beat its base model at Detection@1, with F1 of 55.8% compared with 18.5% (Section 5.3, pp. 8–9; Table 5, p. 9)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "60.2",
+     "42.0"
+    ],
+    "missing": [
+     "60.2",
+     "42.0"
+    ],
+    "cited": [
+     "Table 5, p. 9"
+    ],
+    "sentence": "The post-trained model also beat its base at Detection@all, with F1 of 60.2% compared with 42.0% (Table 5, p. 9)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "100",
+     "135",
+     "12",
+     "20"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.1, p. 7"
+    ],
+    "sentence": "The grid used an estimated 100–135 million input tokens compared with 12–20 million output tokens (Section 5.1, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "250",
+     "400"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 5.1, p. 7"
+    ],
+    "sentence": "The authors estimated USD 250–400 for detection and judging together at public prices, before provider discounts (Section 5.1, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "46.4",
+     "56.5"
+    ],
+    "missing": [
+     "46.4",
+     "56.5"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors planted by O4-Mini (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "51.4",
+     "58.3",
+     "61.2",
+     "66.5"
+    ],
+    "missing": [
+     "51.4",
+     "58.3",
+     "61.2",
+     "66.5"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "On GPT-5 edits, coverage without versus with memory was 51.4% versus 58.3% for Gemini-2.5-Pro and 61.2% versus 66.5% for GPT-5 (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "62.0",
+     "63.8",
+     "93.1"
+    ],
+    "missing": [
+     "62.0",
+     "63.8",
+     "93.1"
+    ],
+    "cited": [
+     "Table 8, p. 16"
+    ],
+    "sentence": "In Deep mode on its own edits, GPT-5 covered 62.0% of claim distortions and 63.8% of rhetoric bias edits, compared with 93.1% of reference fabrications (Table 8, p. 16)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "82.1",
+     "71.4",
+     "89.7"
+    ],
+    "missing": [
+     "82.1",
+     "71.4",
+     "89.7"
+    ],
+    "cited": [
+     "Table 2, p. 7"
+    ],
+    "sentence": "Human readers judged 82.1% of the shown edits identifiable on average, ranging from 71.4% for O4-Mini edits to 89.7% for GPT-5.1 edits (Table 2, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "41.4",
+     "59.5"
+    ],
+    "missing": [
+     "41.4",
+     "59.5"
+    ],
+    "cited": [
+     "Table 6, p. 14"
+    ],
+    "sentence": "For Gemini-2.5-Pro’s Fast detection, Macro-F1 was 41.4% with GPT-5.1 as judge, compared with 59.5% with Claude-Sonnet-4.5 as judge (Table 6, p. 14)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1.52",
+     "1.25"
+    ],
+    "missing": [
+     "1.52",
+     "1.25"
+    ],
+    "cited": [
+     "Table 10, p. 18"
+    ],
+    "sentence": "On synthetic ICML reports, method logic errors had a lift of 1.52 compared with 1.25 for context misalignment (Table 10, p. 18)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "1.88",
+     "1.65"
+    ],
+    "missing": [
+     "1.88",
+     "1.65"
+    ],
+    "cited": [
+     "Table 10, p. 18"
+    ],
+    "sentence": "On real ICLR submissions, claim distortion had a lift of 1.88 compared with 1.65 for method logic errors (Table 10, p. 18)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "30.13",
+     "31.77",
+     "29.53",
+     "30.67",
+     "1"
+    ],
+    "missing": [
+     "30.13",
+     "31.77",
+     "29.53",
+     "30.67"
+    ],
+    "cited": [
+     "Table 13, p. 22"
+    ],
+    "sentence": "With different reward weights, post-trained Qwen3-1.7B scored 30.13%–31.77% F1 at Detection@all and 29.53%–30.67% at Detection@1 (Table 13, p. 22)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3",
+     "8",
+     "14",
+     "0.5",
+     "2,",
+     "3",
+     "4"
+    ],
+    "sentence": "For the 3B, 8B, and 14B detectors, SFT took 0.5, 2, and 3 hours on 4 H100 GPUs (Appendix C.4, p. 21)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "2,",
+     "4,",
+     "7",
+     "8"
+    ],
+    "sentence": "RL took 2, 4, and 7 hours on 8 H100 GPUs, respectively (Appendix C.4, p. 21)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "20",
+     "50",
+     "10",
+     "15"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 4"
+    ],
+    "sentence": "Most reports spanned roughly 20K–50K input tokens, with over 10 valid edits retained per report from approximately 15 injected on average (Section 3.3, p. 4)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "31.7",
+     "19.1",
+     "22.7"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 4, p. 5"
+    ],
+    "sentence": "On the NeurIPS subset, experiments contained 31.7% of edits compared with 19.1% in methods, and 22.7% involved cross-section consistency (Figure 4, p. 5)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F1": {
+     "id": "E-F1",
+     "verdict": "supported",
+     "reason": "All Macro-F1 scores (41.4%, 40.6%, 36.1%), GPT-5 error coverage (51.4%), model names, directions, and figure and page citations match the evidence."
+    },
+    "E-F3": {
+     "id": "E-F3",
+     "verdict": "supported",
+     "reason": "All Standard-mode mean error coverage values by detector (0.62, 0.52, 0.47) and by generator (0.62 vs. 0.43 and 0.43), along with model names and Figure 6 page citations, match the evidence."
+    },
+    "E-F4": {
+     "id": "E-F4",
+     "verdict": "partly",
+     "reason": "All Table 8 error coverage percentages and model pairs match the evidence, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which the material does not state and which conflicts with the node review_status \"content verified by JP.\""
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "supported",
+     "reason": "All soft issue coverage rates (34.21%, 24.34%, 21.71%, and 42.86% for text-checkable issues), paper hit rates (46.00%, 36.00%, 34.00%), comparators, and table and page citations match the evidence."
+    },
+    "E-F10": {
+     "id": "E-F10",
+     "verdict": "supported",
+     "reason": "All Spearman correlation values (0.142, 0.119, 0.075), pairwise accuracy values (0.557, 0.545, 0.529), method names, directions, and Table 4 citations match the evidence."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "supported",
+     "reason": "All weakness coverage values (0.591, 0.568, 0.482), strength coverage values (0.886, 0.876, 0.844), method names, directions, and Table 4 citations match the evidence."
+    },
+    "E-F12": {
+     "id": "E-F12",
+     "verdict": "partly",
+     "reason": "All Table 9 review scores for Gemini-2.5-Pro and GPT-5 and the comparison with Baseline-Review and DeepReview match the evidence, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which is not in the material and conflicts with \"content verified by JP.\""
+    },
+    "E-F14": {
+     "id": "E-F14",
+     "verdict": "partly",
+     "reason": "The 1,209 held-out ICML sections and all Detection@1 and Detection@all F1 scores (55.8% vs. 18.5% and 60.2% vs. 42.0%) match the evidence, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which is not stated in the material and conflicts with \"content verified by JP.\""
+    },
+    "E-F5": {
+     "id": "E-F5",
+     "verdict": "partly",
+     "reason": "All cross-section error coverage percentages with and without shared memory (46.4% vs. 56.5%, 51.4% vs. 58.3%, 61.2% vs. 66.5%) match Table 8, but the bullet adds \"The full comparison is not yet confirmed by a human,\" which is not stated in the material and conflicts with \"content verified by JP.\""
+    },
+    "E-F13": {
+     "id": "E-F13",
+     "verdict": "partly",
+     "reason": "All Table 10 lift values (1.52, 1.25, 1.88, 1.65) and error types match the evidence, but the bullet omits the model (\"GPT-5 with PaperAudit-Review\" vs. \"baseline GPT-5\") and adds \"The full comparison is not yet confirmed by a human,\" which is not in the material and conflicts with \"content verified by JP.\""
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q1": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs identify errors in research reports",
+    "label": "QUE Q-Q1 - How well can LLMs identify errors in research reports",
+    "prose": "How well can large language models (LLMs) find scientific errors in research reports?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How well can LLMs review research reports",
+    "label": "QUE Q-Q3 - How well can LLMs review research reports",
+    "prose": "How well can LLMs review research reports, and does checking for errors improve their reviews?"
+   },
+   "E-F1": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Fast scans missed many planted errors",
+    "label": "EVD E-F1 - Gemini-2.5-Pro and GPT-5 led Grok-4 at detecting injected errors in 46 NeurIPS AI research reports in Fast mode (F1 score 41.4% and 40.6% vs. 36.1%).",
+    "headline": "Fast scans missed many planted errors",
+    "level": null,
+    "result": "Primary. Error coverage (EC) is the share of planted errors found; finding precision (FP) is the share of findings that match planted errors. Macro-F1 averages the balance of coverage and precision across reports. Gemini-2.5-Pro led GPT-5 and Grok-4 on Fast detection Macro-F1: 41.4%, 40.6%, and 36.1%, respectively (Figure 5, p. 6). GPT-5 had the highest error coverage among the tested Fast detectors, at 51.4% (Section 5.1, p. 7)."
+   },
+   "E-F3": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Standard coverage varied by detector and generator",
+    "label": "EVD E-F3 - GPT-5 detected more injected errors in NeurIPS AI research reports in Standard mode than Gemini-2.5-Pro, Claude-Sonnet-4.5, O4-Mini, or Grok-4 (mean error coverage 0.62 vs. 0.52, 0.47, 0.44, and 0.44; overall 0.50).",
+    "headline": "Standard coverage varied by detector and generator",
+    "level": null,
+    "result": "Primary. GPT-5 led Gemini-2.5-Pro and Claude-Sonnet-4.5 on mean coverage of planted errors: 0.62, 0.52, and 0.47, respectively (Figure 6, p. 7). Errors planted by GPT-5 averaged 0.62 coverage across detectors, compared with 0.43 for errors planted by either Gemini-2.5-Pro or Grok-4 (Figure 6, p. 7)."
+   },
+   "E-F4": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Deeper audits found more planted errors",
+    "label": "EVD E-F4 - Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 found more injected errors in NeurIPS AI research reports in Deep than Standard or Fast mode (error coverage 57.3% vs. 48.4% vs. 35.1%; 70.3% vs. 60.7% vs. 53.8%; 80.6% vs. 69.6% vs. 67.7%).",
+    "headline": "Deeper audits found more planted errors",
+    "level": null,
+    "result": "Primary. From Fast to Standard to Deep, Claude-Sonnet-4.5 covered 35.1%, 48.4%, and 57.3% of O4-Mini’s planted errors (Table 8, p. 16). Gemini-2.5-Pro covered 53.8%, 60.7%, and 70.3% of GPT-5’s planted errors (Table 8, p. 16). GPT-5 covered 67.7%, 69.6%, and 80.6% of its own planted errors (Table 8, p. 16). The full comparison is not yet confirmed by a human."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Combined audits matched more PubPeer issues",
+    "label": "EVD E-F9 - GPT-5-2025-08-07 zero-shot checked 50 PubPeer research reports and matched more issues in Standard mode than with a global scan or section audit alone (soft issue coverage 34.21% vs. 24.34% and 21.71%).",
+    "headline": "Combined audits matched more PubPeer issues",
+    "level": null,
+    "result": "Primary. Soft issue coverage gives partial matches less credit than full matches. The combined audit reached 34.21% soft coverage, compared with 24.34% for the global scan and 21.71% for the section audit alone (Table 3, p. 7). The combined audit matched at least one issue on 46.00% of reports, compared with 36.00% and 34.00%, respectively (Table 3, p. 7). Its soft coverage was 42.86% for issues checkable from the manuscript text alone (Section 5.1, p. 8)."
+   },
+   "E-F10": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Review rankings moved closer to human rankings",
+    "label": "EVD E-F10 - Bespoke PaperAudit-Review ranked 50 ICLR AI submissions closer to human reviewers than Baseline or DeepReview did (Spearman correlation 0.142 vs. 0.119 and 0.075; pairwise accuracy 0.557 vs. 0.545 and 0.529).",
+    "headline": "Review rankings moved closer to human rankings",
+    "level": null,
+    "result": "Primary. Spearman correlation measures how similarly two rankings order reports; pairwise accuracy measures agreement on which report ranks higher in comparable pairs. Against human rankings, Spearman correlation was 0.142 for PaperAudit-Review, 0.119 for Baseline, and 0.075 for DeepReview (Table 4, p. 9). Pairwise accuracy against the same rankings was 0.557, 0.545, and 0.529, respectively (Table 4, p. 9)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Reviews covered more human-identified weaknesses",
+    "label": "EVD E-F11 - Bespoke PaperAudit-Review covered more human-identified strengths and weaknesses on 50 ICLR AI submissions than Baseline or DeepReview did (strength coverage 0.886 vs. 0.876 and 0.844; weakness coverage 0.591 vs. 0.568 and 0.482).",
+    "headline": "Reviews covered more human-identified weaknesses",
+    "level": null,
+    "result": "Primary. Coverage is the share of human-identified strengths or weaknesses the automated review also mentions. Weakness coverage was 0.591 for PaperAudit-Review, 0.568 for Baseline, and 0.482 for DeepReview (Table 4, p. 9). Strength coverage was 0.886, 0.876, and 0.844, respectively (Table 4, p. 9)."
+   },
+   "E-F12": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Corrupted reports received lower review scores",
+    "label": "EVD E-F12 - Gemini-2.5-Pro and GPT-5 used bespoke PaperAudit-Review to score ICML AI research reports lower after GPT-5 or O4-Mini injected errors than before (mean scores out of 10 6.31 and 6.07 vs. 6.81; 6.45 and 6.28 vs. 6.93).",
+    "headline": "Corrupted reports received lower review scores",
+    "level": null,
+    "result": "Primary. With PaperAudit-Review, Gemini-2.5-Pro scored originals 6.81, GPT-5-edited reports 6.31, and O4-Mini-edited reports 6.07 (Table 9, p. 17). With the same workflow, GPT-5 scored those groups 6.93, 6.45, and 6.28, respectively (Table 9, p. 17). Baseline-Review and DeepReview also scored edited reports below originals, so that pattern was not unique to PaperAudit-Review. The full comparison is not yet confirmed by a human."
+   },
+   "E-F14": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Post-training improved detection on held-out sections",
+    "label": "EVD E-F14 - Fine-tuned Qwen3-14B outperformed its base model at finding injected errors in 1,209 held-out ICML research report sections (Detection@1 F1 score 55.8% vs. 18.5%; Detection@all F1 score 60.2% vs. 42.0%).",
+    "headline": "Post-training improved detection on held-out sections",
+    "level": null,
+    "result": "Primary. Detection@1 scores only the top finding; Detection@all scores the complete set of findings (Section 5.3, p. 9). On 1,209 held-out ICML sections, post-trained Qwen3-14B beat its base model at Detection@1, with F1 of 55.8% compared with 18.5% (Section 5.3, pp. 8–9; Table 5, p. 9). The post-trained model also beat its base at Detection@all, with F1 of 60.2% compared with 42.0% (Table 5, p. 9). The full comparison is not yet confirmed by a human."
+   },
+   "E-F5": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Shared memory helped find cross-section errors",
+    "label": "EVD E-F5 - Claude-Sonnet-4.5, Gemini-2.5-Pro, and GPT-5 caught fewer cross-section errors in NeurIPS research reports without shared memory than with it (error coverage 46.4% vs. 56.5%; 51.4% vs. 58.3%; 61.2% vs. 66.5%, respectively).",
+    "headline": "Shared memory helped find cross-section errors",
+    "level": null,
+    "result": "Secondary. Without versus with memory, Claude-Sonnet-4.5 covered 46.4% versus 56.5% of cross-section errors planted by O4-Mini (Table 8, p. 16). On GPT-5 edits, coverage without versus with memory was 51.4% versus 58.3% for Gemini-2.5-Pro and 61.2% versus 66.5% for GPT-5 (Table 8, p. 16). The full comparison is not yet confirmed by a human."
+   },
+   "E-F13": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Score drops varied by error type",
+    "label": "EVD E-F13 - GPT-5 with PaperAudit-Review scored reports lower than baseline GPT-5 most strongly in association with method logic errors on synthetic ICML reports and claim distortion on real ICLR submissions (score-drop lift 1.52 and 1.88, respectively).",
+    "headline": "Score drops varied by error type",
+    "level": null,
+    "result": "Secondary. Lift compares how often an error type appeared in reviews with a score drop versus reviews without one. On synthetic ICML reports, method logic errors had a lift of 1.52 compared with 1.25 for context misalignment (Table 10, p. 18). On real ICLR submissions, claim distortion had a lift of 1.88 compared with 1.65 for method logic errors (Table 10, p. 18). The full comparison is not yet confirmed by a human."
+   },
+   "C-C1a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs struggle to find errors scattered throughout research reports",
+    "label": "CLM C-C1a - LLMs struggle to find errors scattered throughout research reports.",
+    "prose": "LLMs miss many scattered scientific errors in full reports, especially in a single pass."
+   },
+   "C-C1b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Structured error checks help LLMs find scientific errors in research reports",
+    "label": "CLM C-C1b - Structured error checks help LLMs find scientific errors in research reports.",
+    "prose": "Structured, deeper checks found more planted errors in the tested comparisons."
+   },
+   "C-C1c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Document-wide context helps LLMs find inconsistencies across sections of research reports",
+    "label": "CLM C-C1c - Document-wide context helps LLMs find inconsistencies across sections of research reports.",
+    "prose": "A shared report summary helped detectors spot inconsistencies across sections."
+   },
+   "C-C1d": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Post-training helps compact LLMs find scientific errors using evidence from research reports",
+    "label": "CLM C-C1d - Post-training helps compact LLMs find scientific errors using evidence from research reports.",
+    "prose": "Post-training improved compact detectors’ ability to find planted errors in held-out report sections."
+   },
+   "C-C2a": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs give more conservative review scores when they use evidence of errors from the report",
+    "label": "CLM C-C2a - LLMs give more conservative review scores when they use evidence of errors from the report.",
+    "prose": "PaperAudit-Review generally gave lower scores than the automated comparators, including on unedited reports. Lower scores alone do not show that the reviews were more accurate."
+   },
+   "C-C2b": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLMs distinguish research reports more sharply when their reviews use evidence of errors",
+    "label": "CLM C-C2b - LLMs distinguish research reports more sharply when their reviews use evidence of errors.",
+    "prose": "Score drops were more closely associated with some error types than others. The results do not show that PaperAudit-Review always separated original and edited reports better than the baselines."
+   },
+   "C-C2c": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews",
+    "label": "CLM C-C2c - LLM reviews grounded in manuscript errors align more closely with human reviews than baseline automated reviews.",
+    "prose": "Error-aware reviews were closer to human reviews in ranking and content coverage, but agreement remained limited."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors",
+    "label": "CLM C-C3 - Post-training helps compact LLMs match or surpass larger general-purpose models at finding scientific errors.",
+    "prose": "The post-trained compact Qwen detectors matched or surpassed the tested general-purpose models on F1 in the held-out section task."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - LLM error checks can help authors audit their research reports before submission",
+    "label": "CLM C-C4 - LLM error checks can help authors audit their research reports before submission.",
+    "prose": "The PubPeer results suggest that authors could use the tool as an extra check before submission. Deployment on ScienceOne shows integration, not whether authors catch more errors in practice."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Narrow field and language scope",
+    "label": "CVT V-V1 - The benchmark covers only English-language AI and machine learning research reports.",
+    "quote": "\"PaperAudit-Bench currently focuses on English AI/ML papers.\" (p. 10)",
+    "headline": "Narrow field and language scope",
+    "prose": "The main benchmark does not establish performance outside English reports in artificial intelligence and machine learning."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Incomplete error labels",
+    "label": "CVT V-V2 - Neither the injected labels nor the PubPeer annotations cover all naturally occurring scientific errors.",
+    "quote": "\"Our PubPeer transfer study offers a complementary real-error reference point, although these annotations are not exhaustive.\" (p. 10)",
+    "headline": "Incomplete error labels",
+    "prose": "Neither the planted errors nor the PubPeer issue list covers every kind of real error."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Fixed experimental settings",
+    "label": "CVT V-V3 - The experiments used fixed prompts, model settings, and evaluation protocols.",
+    "quote": "\"Our experiments use fixed prompts, model settings, and evaluation protocols to ensure comparability.\" (p. 10)",
+    "headline": "Fixed experimental settings",
+    "prose": "Results could change with different prompts, models, or evaluation procedures."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Embedded instructions remain a risk",
+    "label": "CVT V-V4 - Documents can still inject instructions into the audit workflow despite structured outputs and evidence anchors.",
+    "quote": "\"structured JSON and evidence-anchor constraints mitigate but do not eliminate them.\" (p. 10)",
+    "headline": "Embedded instructions remain a risk",
+    "prose": "A report can try to steer the model, even when the workflow requires structured outputs and manuscript evidence."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Unmatched does not mean wrong",
+    "label": "CVT V-V5 - A detector finding that does not match an injected error may still identify a real problem.",
+    "quote": "\"unmatched findings are not necessarily false positives, as even high-quality papers may surface reasonable but non-injected issues\" (p. 6)",
+    "headline": "Unmatched does not mean wrong",
+    "prose": "Precision against planted labels can count a valid new concern as unmatched."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Generator effects may influence detection",
+    "label": "CVT V-V6 - Error detectability may depend on whether the same model injected and checked the errors.",
+    "quote": "\"We also observe mild same-model detection bias, likely from stylistic artifacts.\" (p. 7)",
+    "headline": "Generator effects may influence detection",
+    "prose": "A detector may pick up traces of its own edits rather than recognize a scientific problem."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Human agreement remains limited",
+    "label": "CVT V-V7 - AI-generated reviews still align only modestly with human reviews of ICLR 2026 submissions.",
+    "quote": "\"Although absolute alignment remains limited, the gains indicate a structural shift toward evidence-anchored critique rather than merely more verbose reviewing.\" (p. 8)",
+    "headline": "Human agreement remains limited",
+    "prose": "Better agreement than the other automated systems does not make the reviews interchangeable with human reviews."
+   },
+   "V-V8": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Retrieval may expose source information",
+    "label": "CVT V-V8 - Scholarly retrieval in Deep mode may have indirectly exposed detectors to information from the original reports.",
+    "quote": "\"limiting direct retrieval of the original uncorrupted paper, although indirect leakage cannot be ruled out.\" (p. 21)",
+    "headline": "Retrieval may expose source information",
+    "prose": "Deep mode could indirectly retrieve information from the unedited reports, so its coverage need not reflect manuscript-only reasoning."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 2",
+    "file": "tuPaperAuditBenchBenchmarkingError2026-src-table2-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     64.6,
+     116.7,
+     530.4,
+     433.9
+    ],
+    "caption": "Table 2: Human detection rate (%) on the NeurIPS subset by synthesis model. PhD students judged whether each tampered passage was identifiable as an error from its surrounding source-paper context.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1295,
+     882
+    ]
+   },
+   {
+    "cited": "table 3",
+    "file": "tuPaperAuditBenchBenchmarkingError2026-src-table3-p7.png",
+    "pdf_page": 7,
+    "bbox": [
+     64.6,
+     223.7,
+     530.4,
+     433.9
+    ],
+    "caption": "Table 3: Zero-shot transfer on 50 recent PubPeer-discussed papers with 76 silver issue labels. Soft issue coverage and paper hit rate are percentages; coverage counts a full match as 1 and a partial match as 0.5.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1295,
+     585
+    ]
+   },
+   {
+    "cited": "table 4",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 5",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 6",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 7",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 8",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 9",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 10",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 12",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 13",
+    "file": "tuPaperAuditBenchBenchmarkingError2026-src-table13-p22.png",
+    "pdf_page": 22,
+    "bbox": [
+     64.6,
+     181.6,
+     530.4,
+     473.7
+    ],
+    "caption": "Table 13: Reward-weight sensitivity for Qwen3-1.7B SFT+RL (%). Best performance in each evaluation column is bolded.",
+    "method": "PyMuPDF table box next to the caption, plus footnote lines",
+    "pixels": [
+     1295,
+     812
+    ]
+   },
+   {
+    "cited": "figure 4",
+    "file": "tuPaperAuditBenchBenchmarkingError2026-src-figure4-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     299.8,
+     615.1,
+     532.2,
+     777.7
+    ],
+    "caption": "Figure 4: Distribution of injected error types and their locations in the NeurIPS subset of PaperAudit-Dataset. The statistics are averaged over corrupted papers gener- ated by eight synthesis models.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     647,
+     453
+    ]
+   },
+   {
+    "cited": "figure 5",
+    "file": "tuPaperAuditBenchBenchmarkingError2026-src-figure5-p6.png",
+    "pdf_page": 6,
+    "bbox": [
+     64.5,
+     64.9,
+     530.4,
+     269.6
+    ],
+    "caption": "Figure 5: Fast-mode detection performance measured by Macro-F1, Error Coverage (EC), and Finding Precision (FP). Bars show mean and standard deviation across data synthesized by eight models; * denotes text-only inputs without visual content.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     1295,
+     569
+    ]
+   },
+   {
+    "cited": "figure 6",
+    "error": "no image or drawing found next to the caption"
+   }
+  ],
+  "grounding_placed": [
+   "table 2",
+   "table 3",
+   "table 13",
+   "figure 4",
+   "figure 5"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": [
+    {
+     "key": "S-63",
+     "signal": "effect-size",
+     "quote": "For each error category, we report the number ... and its probability in non-decreasing reviews."
+    }
+   ]
+  },
+  "embeds_resolved": [
+   {
+    "embed": "tuPaperAuditBenchBenchmarkingError2026-src-figure5-p6.png",
+    "found": true
+   },
+   {
+    "embed": "tuPaperAuditBenchBenchmarkingError2026-src-table3-p7.png",
+    "found": true
+   },
+   {
+    "embed": "tuPaperAuditBenchBenchmarkingError2026-src-table2-p7.png",
+    "found": true
+   },
+   {
+    "embed": "tuPaperAuditBenchBenchmarkingError2026-src-table13-p22.png",
+    "found": true
+   },
+   {
+    "embed": "tuPaperAuditBenchBenchmarkingError2026-src-figure4-p5.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 166.2,
+  "src_judge_wait": 205.2,
+  "src_local": 21.4,
+  "src_paper": 392.8
+ }
+}

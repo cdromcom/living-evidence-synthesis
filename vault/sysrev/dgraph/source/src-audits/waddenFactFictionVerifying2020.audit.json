@@ -1,0 +1,2061 @@
+{
+ "status": "test, not validated",
+ "citekey": "waddenFactFictionVerifying2020",
+ "citekey_resolution": {
+  "citekey": "waddenFactFictionVerifying2020",
+  "how": "generated",
+  "doi": "10.18653/v1/2020.emnlp-main.609",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/v1/2020.emnlp-main.609",
+   "arxiv_id": null,
+   "first_author": "wadden",
+   "title": "Fact or Fiction: Verifying Scientific Claims",
+   "year": "2020"
+  }
+ },
+ "run_id": "2026-12-05_o3-e4b-h1a",
+ "paper_folder": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/E4-claim-verification/Wadden et al. - 2020 - Fact or Fiction Verifying Scientific Claims.pdf",
+  "sha256": "98306d0f9564be43d5828907e4d4ae13c6b96054b8ef4ec638363214fcb7bf24"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {
+   "supported": 2,
+   "partly": 1,
+   "unsupported": 1
+  }
+ },
+ "cost": {
+  "tokens_in": 58113,
+  "tokens_out": 4629,
+  "usd_batch_price": 0.0813,
+  "judge_usd_batch_price": 0.0427,
+  "tools_usd_batch_price": 0.0024,
+  "seconds_submit_to_answer": 148.3
+ },
+ "date_utc": "2026-12-06T20:48:42+00:00",
+ "summary": {
+  "flags_for_human_examination": 33,
+  "numbers": {
+   "found_in_paper": 92
+  },
+  "quotes": {
+   "located": 7
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 43,
+    "status": "checked",
+    "matched": 25,
+    "cells": 25
+   }
+  ],
+  "style_flags": 1,
+  "cited_numbers": {
+   "uncited": 5,
+   "ok": 5,
+   "not_on_cited_page": 20
+  },
+  "copied_tables": 1,
+  "summary_words": 108,
+  "writing_rules_pass": false,
+  "embeds": {}
+ },
+ "scope": {
+  "kept": [
+   "C-C1",
+   "C-C3",
+   "C-C4",
+   "E-F11",
+   "E-F6",
+   "E-F8",
+   "E-F9",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q5",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7"
+  ],
+  "left_out": [
+   "C-C2a",
+   "C-C2b",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F3",
+   "E-F4",
+   "E-F5",
+   "E-F7",
+   "Q-Q1",
+   "Q-Q4"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "Scripts & Packages": 3,
+   "PLMs": 5,
+   "Datasets": 5
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word CORD"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word FEVER"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['10', '3.1', '3.2', '4'] has no table, figure or page citation",
+   "context": "**Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding ("
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.1', '69.7'] not printed in ['Table 3, p. 6']",
+   "context": "With gold abstracts on the development set, RoBERTa-large scored 72.1 F1 on SciFact alone versus 69.7 after FEVER pretraining (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['50.5', '48.4'] not printed in ['Table 3, p. 6']",
+   "context": "Training on UKP Snopes alone scored 50.5, and FEVER alone scored 48.4 on the same task (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['81.9', '75.7'] not printed in ['Table 3, p. 6']",
+   "context": "**FEVER pretraining improved labels given evidence.** *Primary.* With gold evidence sentences where available, RoBERTa-large reached 81.9% accuracy at matching the refere"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.3', '67.6'] not printed in ['Table 3, p. 6']",
+   "context": "UKP Snopes alone reached 71.3%, and FEVER alone reached 67.6% on the same label task (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['74.4', '72.5', '72.1', '70.8'] not printed in ['Table 3, p. 6']",
+   "context": "**SciBERT led the standalone evidence selection comparison.** *Primary.* On the development set, SciBERT reached 74.4 F1 for sentence selection, ahead of BioMedRoBERTa at"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['75.7'] not printed in ['Table 3, p. 6']",
+   "context": "**RoBERTa-large led the standalone label prediction comparison.** *Primary.* Trained only on SciFact and given gold rationales where available, RoBERTa-large reached 75.7"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['71.7', '69.2', '62.9'] not printed in ['Table 3, p. 6']",
+   "context": "BioMedRoBERTa reached 71.7%, SciBERT reached 69.2%, and RoBERTa-base reached 62.9% on that task (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['74.7', '66.3', '83.3'] not printed in ['Table 4, p. 7']",
+   "context": "**Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact training"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.7', '51.8', '83.3'] not printed in ['Table 4, p. 7']",
+   "context": "Requiring a correct label and a complete gold rationale yielded 72.7, 51.8, and 83.3 F1, respectively (Table 4, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['69.4', '43.8', '89.2'] not printed in ['Table 4, p. 7']",
+   "context": "[[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without SciFa"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['60.6', '37.2', '79.9'] not printed in ['Table 4, p. 7']",
+   "context": "Requiring the correct label as well yielded 60.6, 37.2, and 79.9 F1, respectively (Table 4, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['46.5', '36.4', '67.2'] not printed in ['Table 4, p. 7']",
+   "context": "**With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without Sc"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['47.4', '48.2', '67.2'] not printed in ['Table 4, p. 7']",
+   "context": "Without the rationale requirement, VeriSci scored 47.4, slightly below FEVER’s 48.2; the gold-rationale comparison scored 67.2 (Table 4, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['46.1', '32.5', '72.2'] not printed in ['Table 4, p. 7']",
+   "context": "[[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact train"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['39.5', '26.9', '63.2'] not printed in ['Table 4, p. 7']",
+   "context": "Requiring the correct label as well yielded 39.5, 26.9, and 63.2 F1, respectively (Table 4, p. 7)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['44.5', '53.3', '75.7'] not printed in ['Table 3, p. 6']",
+   "context": "[[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstract"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['60.5', '72.1'] not printed in ['Table 3, p. 6']",
+   "context": "For sentence selection, abstracts alone yielded 60.5 F1, versus 72.1 with the claim also supplied (Table 3, p. 6)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['79.9', '79.6', '6.1', '6,'] has no table, figure or page citation",
+   "context": "**FEVER sentence selection matched a published benchmark.** *Secondary.* On the FEVER test set, the FEVER-trained selector reached 79.9 F1 for evidence sentences, compare"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['60.6', '39.5'] not printed in ['Table 6, p. 13']",
+   "context": "**Resampling preserved the gap under open search.** *Secondary.* On resampled test claims, VeriSci’s mean F1 went from 60.6 to 39.5 for sentence selection with labeling, "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['72.6', '46.4'] not printed in ['Table 6, p. 13']",
+   "context": "Under the same comparison, mean F1 for abstract labels with rationales went from 72.6 to 46.4 (Table 6, p. 13)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.5', '0.025', '0.75'] has no table, figure or page citation",
+   "context": "**Evidence selection thresholds varied by training dataset.** *Secondary.* A cutoff of 0.5 worked well for SciFact-trained sentence selection; tuned cutoffs were 0.025 fo"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['700', '150', '120'] has no table, figure or page citation",
+   "context": "**Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Sect"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['640,', '130,', '160'] has no table, figure or page citation",
+   "context": "Label prediction took about 640, 130, and 160 minutes, respectively, under the same hardware setup (Section A.4, p. 12)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['556', '516', '337'] not printed in ['Table 2, p. 5']",
+   "context": "**Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2, p"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F9: judged partly",
+   "reason": "The 23 of 36 plausible responses match the material, which states 'For 23 / 36 claims, the response of VERISCI was deemed plausible by our annotator', but the material does not state 'The rule required a nonempty evidence set and reasonable rationales and labels for at least half the returned abstracts (Section 6.3, p. 8)'.",
+   "bullet": "- [[E-F9]] **Most COVID-19 responses met the plausibility rule.** *Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claim"
+  },
+  {
+   "kind": "judge",
+   "what": "E-F11: judged unsupported",
+   "reason": "The bullet reports '75.7% using both inputs' and '72.1 with the claim also supplied' to support 'Both inputs helped the model match labels', whereas the EVD node, numbers list, and spans only include 'Claim-only - - - 44.5' and 'Abstract-only 60.1 60.9 60.5 53.3'.",
+   "bullet": "- [[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% f"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 2: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 4: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 6: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "CORD",
+    "FEVER"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [
+    "C-C1",
+    "C-C3",
+    "C-C4",
+    "E-F11",
+    "E-F6",
+    "E-F8",
+    "E-F9",
+    "Q-Q2",
+    "Q-Q3",
+    "Q-Q5",
+    "V-V1",
+    "V-V2",
+    "V-V3",
+    "V-V4",
+    "V-V5",
+    "V-V6",
+    "V-V7"
+   ],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "> The paper asks whether a model can find research abstracts that support or refute a scientific claim and explain its judgment. It also asks whether the approach works f"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "> Training on SciFact improved results when the model had to justify its labels. In a separate COVID-19 test, a medical student judged most responses plausible."
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "> The model checks what individual abstracts say, not whether a claim is true overall. The COVID-19 test was exploratory, and the prototype is not for medical decisions."
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[Q-Q5]] How often does VeriSci return plausible evidence and judgments for COVID-19 claims checked against CORD-19?"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[Q-Q5]] How often does VeriSci return plausible evidence and judgments for COVID-19 claims checked against CORD-19?"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- **Design.** A benchmark against human-labeled abstracts, with a separate exploratory evaluation on COVID-19 claims."
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- **Tools. CORD-19:** The COVID-19 Open Research Dataset, which supplied abstracts for the separate case study."
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- **Tools. CORD-19:** The COVID-19 Open Research Dataset, which supplied abstracts for the separate case study."
+   },
+   {
+    "number": "10",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     12,
+     14,
+     15
+    ],
+    "context": "- **Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding"
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     14
+    ],
+    "context": "- **Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding"
+   },
+   {
+    "number": "3.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     7,
+     15
+    ],
+    "context": "- **Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding"
+   },
+   {
+    "number": "1,409",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     3,
+     5
+    ],
+    "context": "- **Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding"
+   },
+   {
+    "number": "5,183",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "8. Have the medical student who wrote the COVID-19 claims judge the plausibility of the returned evidence and labels."
+   },
+   {
+    "number": "72.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **In-domain training improved evidence sentence selection.** *Primary.* F1 balances precision, the share of predictions that are correct, and recall, the share of refer"
+   },
+   {
+    "number": "69.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **In-domain training improved evidence sentence selection.** *Primary.* F1 balances precision, the share of predictions that are correct, and recall, the share of refer"
+   },
+   {
+    "number": "50.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **In-domain training improved evidence sentence selection.** *Primary.* F1 balances precision, the share of predictions that are correct, and recall, the share of refer"
+   },
+   {
+    "number": "48.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **In-domain training improved evidence sentence selection.** *Primary.* F1 balances precision, the share of predictions that are correct, and recall, the share of refer"
+   },
+   {
+    "number": "81.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     13
+    ],
+    "context": "- **FEVER pretraining improved labels given evidence.** *Primary.* With gold evidence sentences where available, RoBERTa-large reached 81.9% accuracy at matching the refe"
+   },
+   {
+    "number": "75.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **FEVER pretraining improved labels given evidence.** *Primary.* With gold evidence sentences where available, RoBERTa-large reached 81.9% accuracy at matching the refe"
+   },
+   {
+    "number": "71.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **FEVER pretraining improved labels given evidence.** *Primary.* With gold evidence sentences where available, RoBERTa-large reached 81.9% accuracy at matching the refe"
+   },
+   {
+    "number": "67.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **FEVER pretraining improved labels given evidence.** *Primary.* With gold evidence sentences where available, RoBERTa-large reached 81.9% accuracy at matching the refe"
+   },
+   {
+    "number": "74.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **SciBERT led the standalone evidence selection comparison.** *Primary.* On the development set, SciBERT reached 74.4 F1 for sentence selection, ahead of BioMedRoBERTa "
+   },
+   {
+    "number": "72.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     13
+    ],
+    "context": "- **SciBERT led the standalone evidence selection comparison.** *Primary.* On the development set, SciBERT reached 74.4 F1 for sentence selection, ahead of BioMedRoBERTa "
+   },
+   {
+    "number": "72.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **SciBERT led the standalone evidence selection comparison.** *Primary.* On the development set, SciBERT reached 74.4 F1 for sentence selection, ahead of BioMedRoBERTa "
+   },
+   {
+    "number": "70.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **SciBERT led the standalone evidence selection comparison.** *Primary.* On the development set, SciBERT reached 74.4 F1 for sentence selection, ahead of BioMedRoBERTa "
+   },
+   {
+    "number": "75.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **RoBERTa-large led the standalone label prediction comparison.** *Primary.* Trained only on SciFact and given gold rationales where available, RoBERTa-large reached 75"
+   },
+   {
+    "number": "71.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **RoBERTa-large led the standalone label prediction comparison.** *Primary.* Trained only on SciFact and given gold rationales where available, RoBERTa-large reached 75"
+   },
+   {
+    "number": "69.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     13
+    ],
+    "context": "- **RoBERTa-large led the standalone label prediction comparison.** *Primary.* Trained only on SciFact and given gold rationales where available, RoBERTa-large reached 75"
+   },
+   {
+    "number": "62.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **RoBERTa-large led the standalone label prediction comparison.** *Primary.* Trained only on SciFact and given gold rationales where available, RoBERTa-large reached 75"
+   },
+   {
+    "number": "74.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact traini"
+   },
+   {
+    "number": "66.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact traini"
+   },
+   {
+    "number": "83.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact traini"
+   },
+   {
+    "number": "72.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact traini"
+   },
+   {
+    "number": "51.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact traini"
+   },
+   {
+    "number": "83.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact traini"
+   },
+   {
+    "number": "69.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without Sci"
+   },
+   {
+    "number": "43.8",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without Sci"
+   },
+   {
+    "number": "89.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without Sci"
+   },
+   {
+    "number": "60.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without Sci"
+   },
+   {
+    "number": "37.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without Sci"
+   },
+   {
+    "number": "79.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     13
+    ],
+    "context": "- [[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without Sci"
+   },
+   {
+    "number": "46.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without "
+   },
+   {
+    "number": "36.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without "
+   },
+   {
+    "number": "67.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     13
+    ],
+    "context": "- **With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without "
+   },
+   {
+    "number": "47.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without "
+   },
+   {
+    "number": "48.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without "
+   },
+   {
+    "number": "67.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     13
+    ],
+    "context": "- **With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without "
+   },
+   {
+    "number": "46.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact tra"
+   },
+   {
+    "number": "32.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact tra"
+   },
+   {
+    "number": "72.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact tra"
+   },
+   {
+    "number": "39.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact tra"
+   },
+   {
+    "number": "26.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact tra"
+   },
+   {
+    "number": "63.2",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- [[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact tra"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[E-F9]] **Most COVID-19 responses met the plausibility rule.** *Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claims (Section"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[E-F9]] **Most COVID-19 responses met the plausibility rule.** *Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claims (Section"
+   },
+   {
+    "number": "23",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     8
+    ],
+    "context": "- [[E-F9]] **Most COVID-19 responses met the plausibility rule.** *Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claims (Section"
+   },
+   {
+    "number": "36",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     8,
+     14
+    ],
+    "context": "- [[E-F9]] **Most COVID-19 responses met the plausibility rule.** *Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claims (Section"
+   },
+   {
+    "number": "232",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Annotators agreed more on labels than sentences.** *Secondary.* Cohen’s kappa measures agreement beyond chance. On 232 independently re-annotated claim and abstract p"
+   },
+   {
+    "number": "0.75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     12
+    ],
+    "context": "- **Annotators agreed more on labels than sentences.** *Secondary.* Cohen’s kappa measures agreement beyond chance. On 232 independently re-annotated claim and abstract p"
+   },
+   {
+    "number": "0.71",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Annotators agreed more on labels than sentences.** *Secondary.* Cohen’s kappa measures agreement beyond chance. On 232 independently re-annotated claim and abstract p"
+   },
+   {
+    "number": "44.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstra"
+   },
+   {
+    "number": "53.3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstra"
+   },
+   {
+    "number": "75.7",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstra"
+   },
+   {
+    "number": "60.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstra"
+   },
+   {
+    "number": "72.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- [[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstra"
+   },
+   {
+    "number": "36",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     2,
+     7,
+     8,
+     14
+    ],
+    "context": "- **Pretraining helped recover evidence missed by classification.** *Secondary.* The SciFact-only model predicted no information in 36 of 44 cases where the FEVER-pretrai"
+   },
+   {
+    "number": "44",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     7,
+     13,
+     14
+    ],
+    "context": "- **Pretraining helped recover evidence missed by classification.** *Secondary.* The SciFact-only model predicted no information in 36 of 44 cases where the FEVER-pretrai"
+   },
+   {
+    "number": "79.9",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     13
+    ],
+    "context": "- **FEVER sentence selection matched a published benchmark.** *Secondary.* On the FEVER test set, the FEVER-trained selector reached 79.9 F1 for evidence sentences, compa"
+   },
+   {
+    "number": "79.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **FEVER sentence selection matched a published benchmark.** *Secondary.* On the FEVER test set, the FEVER-trained selector reached 79.9 F1 for evidence sentences, compa"
+   },
+   {
+    "number": "6,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3,
+     6,
+     7,
+     8,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "context": "- **FEVER sentence selection matched a published benchmark.** *Secondary.* On the FEVER test set, the FEVER-trained selector reached 79.9 F1 for evidence sentences, compa"
+   },
+   {
+    "number": "60.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Resampling preserved the gap under open search.** *Secondary.* On resampled test claims, VeriSci’s mean F1 went from 60.6 to 39.5 for sentence selection with labeling"
+   },
+   {
+    "number": "39.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Resampling preserved the gap under open search.** *Secondary.* On resampled test claims, VeriSci’s mean F1 went from 60.6 to 39.5 for sentence selection with labeling"
+   },
+   {
+    "number": "72.6",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     13
+    ],
+    "context": "- **Resampling preserved the gap under open search.** *Secondary.* On resampled test claims, VeriSci’s mean F1 went from 60.6 to 39.5 for sentence selection with labeling"
+   },
+   {
+    "number": "46.4",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7,
+     13
+    ],
+    "context": "- **Resampling preserved the gap under open search.** *Secondary.* On resampled test claims, VeriSci’s mean F1 went from 60.6 to 39.5 for sentence selection with labeling"
+   },
+   {
+    "number": "0.5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Evidence selection thresholds varied by training dataset.** *Secondary.* A cutoff of 0.5 worked well for SciFact-trained sentence selection; tuned cutoffs were 0.025 "
+   },
+   {
+    "number": "0.025",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Evidence selection thresholds varied by training dataset.** *Secondary.* A cutoff of 0.5 worked well for SciFact-trained sentence selection; tuned cutoffs were 0.025 "
+   },
+   {
+    "number": "0.75",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     12
+    ],
+    "context": "- **Evidence selection thresholds varied by training dataset.** *Secondary.* A cutoff of 0.5 worked well for SciFact-trained sentence selection; tuned cutoffs were 0.025 "
+   },
+   {
+    "number": "700",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Se"
+   },
+   {
+    "number": "150",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Se"
+   },
+   {
+    "number": "120",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12,
+     14
+    ],
+    "context": "- **Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Se"
+   },
+   {
+    "number": "640,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Se"
+   },
+   {
+    "number": "130,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Se"
+   },
+   {
+    "number": "160",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     12
+    ],
+    "context": "- **Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Se"
+   },
+   {
+    "number": "556",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2,"
+   },
+   {
+    "number": "516",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2,"
+   },
+   {
+    "number": "337",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5
+    ],
+    "context": "- **Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2,"
+   },
+   {
+    "number": "63",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2,"
+   },
+   {
+    "number": "28",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     8
+    ],
+    "context": "- **Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2,"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[C-C1]] VeriSci found and classified plausible evidence for most claims in the small COVID-19 demonstration. That supports its use as a way to surface evidence for rev"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[V-V1]] **Not for medical decisions.** The COVID-19 evaluation measured plausibility, not clinical usefulness. \"We emphasize that our model is a research prototype and"
+   },
+   {
+    "number": "19",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     9,
+     11,
+     14
+    ],
+    "context": "- [[V-V4]] **The benchmark lacks conflicting evidence.** No SciFact claim had both a supporting abstract and a refuting abstract, though the COVID-19 demonstration surfac"
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "We emphasize that our model is a research prototype and should not be used to make any medical decisions whatsoever.",
+    "found": true,
+    "pdf_pages": [
+     2
+    ],
+    "printed_pages": [
+     "2"
+    ],
+    "cited_printed": "2",
+    "page_ok": true
+   },
+   {
+    "quote": "requires a systematic review by a team of experts.",
+    "found": true,
+    "pdf_pages": [
+     3
+    ],
+    "printed_pages": [
+     "3"
+    ],
+    "cited_printed": "3",
+    "page_ok": true
+   },
+   {
+    "quote": "an NLP expert wrote negations of existing claims, taking precautions not to bias the negations",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "4"
+    ],
+    "cited_printed": "4",
+    "page_ok": true
+   },
+   {
+    "quote": "our task deﬁnition allows for a single claim to be both supported and refuted",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "4"
+    ],
+    "cited_printed": "4",
+    "page_ok": true
+   },
+   {
+    "quote": "are veriﬁed against abstracts rather than full articles",
+    "found": true,
+    "pdf_pages": [
+     4
+    ],
+    "printed_pages": [
+     "4"
+    ],
+    "cited_printed": "4",
+    "page_ok": true
+   },
+   {
+    "quote": "abstracts containing evidence relevant to a given claim, but not mentioned in the claim’s source citance.",
+    "found": true,
+    "pdf_pages": [
+     14
+    ],
+    "printed_pages": [
+     "14"
+    ],
+    "cited_printed": "14",
+    "page_ok": true
+   },
+   {
+    "quote": "incorporating background information, reasoning about scientiﬁc processes, and assessing the strength and provenance of various evidence sou",
+    "found": true,
+    "pdf_pages": [
+     9
+    ],
+    "printed_pages": [
+     "9"
+    ],
+    "cited_printed": "9",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 108,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 43,
+    "status": "checked",
+    "table": "2",
+    "pdf_page": 5,
+    "printed_page": "5",
+    "cells": 25,
+    "matched": 25,
+    "by_result": {
+     "exact": 25
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [
+   {
+    "rule": "sentence_over_25_words",
+    "line": 62,
+    "detail": "26 words: The SciFact-only model predicted no information in 36 of 44 cases where the FEVE"
+   }
+  ],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "10",
+     "3.1",
+     "3.2",
+     "4"
+    ],
+    "sentence": "**Sample.** The authors sampled papers from selected journals, required at least 10 citations for seed papers, and skipped citation sentences without a specific finding ("
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1,409",
+     "5,183"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3, p. 3"
+    ],
+    "sentence": "The final benchmark contained 1,409 claims and a reported corpus of 5,183 abstracts (Section 3, p. 3)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.1",
+     "69.7"
+    ],
+    "missing": [
+     "72.1",
+     "69.7"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "With gold abstracts on the development set, RoBERTa-large scored 72.1 F1 on SciFact alone versus 69.7 after FEVER pretraining (Table 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "50.5",
+     "48.4"
+    ],
+    "missing": [
+     "50.5",
+     "48.4"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "Training on UKP Snopes alone scored 50.5, and FEVER alone scored 48.4 on the same task (Table 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "81.9",
+     "75.7"
+    ],
+    "missing": [
+     "81.9",
+     "75.7"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "**FEVER pretraining improved labels given evidence.** *Primary.* With gold evidence sentences where available, RoBERTa-large reached 81.9% accuracy at matching the refere"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.3",
+     "67.6"
+    ],
+    "missing": [
+     "71.3",
+     "67.6"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "UKP Snopes alone reached 71.3%, and FEVER alone reached 67.6% on the same label task (Table 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "74.4",
+     "72.5",
+     "72.1",
+     "70.8"
+    ],
+    "missing": [
+     "74.4",
+     "72.5",
+     "72.1",
+     "70.8"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "**SciBERT led the standalone evidence selection comparison.** *Primary.* On the development set, SciBERT reached 74.4 F1 for sentence selection, ahead of BioMedRoBERTa at"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "75.7"
+    ],
+    "missing": [
+     "75.7"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "**RoBERTa-large led the standalone label prediction comparison.** *Primary.* Trained only on SciFact and given gold rationales where available, RoBERTa-large reached 75.7"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "71.7",
+     "69.2",
+     "62.9"
+    ],
+    "missing": [
+     "71.7",
+     "69.2",
+     "62.9"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "BioMedRoBERTa reached 71.7%, SciBERT reached 69.2%, and RoBERTa-base reached 62.9% on that task (Table 3, p. 6)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "74.7",
+     "66.3",
+     "83.3"
+    ],
+    "missing": [
+     "74.7",
+     "66.3",
+     "83.3"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "**Given gold abstracts, VeriSci labeled evidence better.** *Primary.* For abstract labeling alone, VeriSci reached 74.7 F1, versus 66.3 for FEVER without SciFact training"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.7",
+     "51.8",
+     "83.3"
+    ],
+    "missing": [
+     "72.7",
+     "51.8",
+     "83.3"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "Requiring a correct label and a complete gold rationale yielded 72.7, 51.8, and 83.3 F1, respectively (Table 4, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "69.4",
+     "43.8",
+     "89.2"
+    ],
+    "missing": [
+     "69.4",
+     "43.8",
+     "89.2"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "[[E-F6]] **Given gold abstracts, VeriSci selected evidence better.** *Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without SciFa"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "60.6",
+     "37.2",
+     "79.9"
+    ],
+    "missing": [
+     "60.6",
+     "37.2",
+     "79.9"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "Requiring the correct label as well yielded 60.6, 37.2, and 79.9 F1, respectively (Table 4, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "46.5",
+     "36.4",
+     "67.2"
+    ],
+    "missing": [
+     "46.5",
+     "36.4",
+     "67.2"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "**With open search, gains depended on justification.** *Primary.* For abstract labels with a complete rationale, VeriSci reached 46.5 F1, versus 36.4 for FEVER without Sc"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "47.4",
+     "48.2",
+     "67.2"
+    ],
+    "missing": [
+     "47.4",
+     "48.2",
+     "67.2"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "Without the rationale requirement, VeriSci scored 47.4, slightly below FEVER’s 48.2; the gold-rationale comparison scored 67.2 (Table 4, p. 7)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "46.1",
+     "32.5",
+     "72.2"
+    ],
+    "missing": [
+     "46.1",
+     "32.5",
+     "72.2"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "[[E-F8]] **With open search, sentence scores remained low.** *Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact train"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "39.5",
+     "26.9",
+     "63.2"
+    ],
+    "missing": [
+     "39.5",
+     "26.9",
+     "63.2"
+    ],
+    "cited": [
+     "Table 4, p. 7"
+    ],
+    "sentence": "Requiring the correct label as well yielded 39.5, 26.9, and 63.2 F1, respectively (Table 4, p. 7)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "23",
+     "36"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 6.3, p. 8"
+    ],
+    "sentence": "[[E-F9]] **Most COVID-19 responses met the plausibility rule.** *Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claims (Section 6"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "232",
+     "0.75",
+     "0.71"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 4"
+    ],
+    "sentence": "On 232 independently re-annotated claim and abstract pairs, kappa was 0.75 for support, refutation, or no-information labels and 0.71 for sentence-level rationale members"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "44.5",
+     "53.3",
+     "75.7"
+    ],
+    "missing": [
+     "44.5",
+     "53.3",
+     "75.7"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "[[E-F11]] **Both inputs helped the model match labels.** *Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstract"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "60.5",
+     "72.1"
+    ],
+    "missing": [
+     "60.5",
+     "72.1"
+    ],
+    "cited": [
+     "Table 3, p. 6"
+    ],
+    "sentence": "For sentence selection, abstracts alone yielded 60.5 F1, versus 72.1 with the claim also supplied (Table 3, p. 6)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "36",
+     "44"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 6.1, p. 7"
+    ],
+    "sentence": "**Pretraining helped recover evidence missed by classification.** *Secondary.* The SciFact-only model predicted no information in 36 of 44 cases where the FEVER-pretraine"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "79.9",
+     "79.6",
+     "6.1",
+     "6,"
+    ],
+    "sentence": "**FEVER sentence selection matched a published benchmark.** *Secondary.* On the FEVER test set, the FEVER-trained selector reached 79.9 F1 for evidence sentences, compare"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "60.6",
+     "39.5"
+    ],
+    "missing": [
+     "60.6",
+     "39.5"
+    ],
+    "cited": [
+     "Table 6, p. 13"
+    ],
+    "sentence": "**Resampling preserved the gap under open search.** *Secondary.* On resampled test claims, VeriSci’s mean F1 went from 60.6 to 39.5 for sentence selection with labeling, "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "72.6",
+     "46.4"
+    ],
+    "missing": [
+     "72.6",
+     "46.4"
+    ],
+    "cited": [
+     "Table 6, p. 13"
+    ],
+    "sentence": "Under the same comparison, mean F1 for abstract labels with rationales went from 72.6 to 46.4 (Table 6, p. 13)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.5",
+     "0.025",
+     "0.75"
+    ],
+    "sentence": "**Evidence selection thresholds varied by training dataset.** *Secondary.* A cutoff of 0.5 worked well for SciFact-trained sentence selection; tuned cutoffs were 0.025 fo"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "700",
+     "150",
+     "120"
+    ],
+    "sentence": "**Training on FEVER took the most time.** *Secondary.* On one Nvidia P100, sentence selection took about 700 minutes on FEVER, 150 on SciFact, and 120 on UKP Snopes (Sect"
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "640,",
+     "130,",
+     "160"
+    ],
+    "sentence": "Label prediction took about 640, 130, and 160 minutes, respectively, under the same hardware setup (Section A.4, p. 12)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "556",
+     "516",
+     "337"
+    ],
+    "missing": [
+     "556",
+     "516",
+     "337"
+    ],
+    "cited": [
+     "Table 2, p. 5"
+    ],
+    "sentence": "**Support was the most common benchmark label.** *Tertiary.* SciFact had 556 support claims, compared with 516 no-information claims and 337 refutation claims (Table 2, p"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "63",
+     "28"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.3, p. 4"
+    ],
+    "sentence": "Annotators found evidence in 63% of cited abstracts, and 28 rationales used sentences that were not next to each other (Section 3.3, p. 4)."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": {
+    "E-F6": {
+     "id": "E-F6",
+     "verdict": "supported",
+     "reason": "All six F1 scores, the Table 4 page 7 citations, the comparators, and the gold-abstract setting match the EVD node, numbers list, and spans."
+    },
+    "E-F8": {
+     "id": "E-F8",
+     "verdict": "supported",
+     "reason": "All six open-retrieval F1 scores, the Table 4 page 7 citations, and the comparators match the EVD node, numbers list, and spans."
+    },
+    "E-F9": {
+     "id": "E-F9",
+     "verdict": "partly",
+     "reason": "The 23 of 36 plausible responses match the material, which states 'For 23 / 36 claims, the response of VERISCI was deemed plausible by our annotator', but the material does not state 'The rule required a nonempty evidence set and reasonable rationales and labels for at least half the returned abstracts (Section 6.3, p. 8)'."
+    },
+    "E-F11": {
+     "id": "E-F11",
+     "verdict": "unsupported",
+     "reason": "The bullet reports '75.7% using both inputs' and '72.1 with the claim also supplied' to support 'Both inputs helped the model match labels', whereas the EVD node, numbers list, and spans only include 'Claim-only - - - 44.5' and 'Abstract-only 60.1 60.9 60.5 53.3'."
+    }
+   },
+   "run": true
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {
+   "Q-Q2": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can models verify scientific claims against research reports",
+    "label": "QUE Q-Q2 - How accurately can models verify scientific claims against research reports",
+    "prose": "Can a model find and explain evidence for scientific claims in a research collection it was not trained on?"
+   },
+   "Q-Q3": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can models verify scientific claims against research reports",
+    "label": "QUE Q-Q3 - How accurately can models verify scientific claims against research reports",
+    "prose": "How accurately can models find evidence in SciFact abstracts and judge whether it supports or refutes a claim?"
+   },
+   "Q-Q5": {
+    "type": "QUE",
+    "target": "sysrev/dgraph/questions/QUE - How accurately can models verify COVID-19 scientific claims against research reports",
+    "label": "QUE Q-Q5 - How accurately can models verify COVID-19 scientific claims against research reports",
+    "prose": "How often does VeriSci return plausible evidence and judgments for COVID-19 claims checked against CORD-19?"
+   },
+   "E-F6": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Given gold abstracts, VeriSci selected evidence better",
+    "label": "EVD E-F6 - Bespoke VERISCI selected evidence sentences for 300 SciFact biomedical claims given gold abstracts, beating zero-shot FEVER but trailing oracle rationales (F1 score, selection only 69.4 vs. 43.8 vs. 89.2; with labels 60.6 vs. 37.2 vs. 79.9).",
+    "headline": "Given gold abstracts, VeriSci selected evidence better",
+    "level": null,
+    "result": "*Primary.* For sentence selection alone, VeriSci reached 69.4 F1, versus 43.8 for FEVER without SciFact training and 89.2 with gold evidence sentences supplied (Table 4, p. 7). Requiring the correct label as well yielded 60.6, 37.2, and 79.9 F1, respectively (Table 4, p. 7)."
+   },
+   "E-F8": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - With open search, sentence scores remained low",
+    "label": "EVD E-F8 - Bespoke VERISCI selected evidence sentences for 300 SciFact biomedical claims with open retrieval, beating zero-shot FEVER but trailing oracle rationales (F1 score, selection only 46.1 vs. 32.5 vs. 72.2; with labels 39.5 vs. 26.9 vs. 63.2).",
+    "headline": "With open search, sentence scores remained low",
+    "level": null,
+    "result": "*Primary.* For sentence selection alone, VeriSci reached 46.1 F1, versus 32.5 for FEVER without SciFact training and 72.2 with gold rationales for correctly retrieved abstracts (Table 4, p. 7). Requiring the correct label as well yielded 39.5, 26.9, and 63.2 F1, respectively (Table 4, p. 7)."
+   },
+   "E-F9": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Most COVID-19 responses met the plausibility rule",
+    "label": "EVD E-F9 - Bespoke VERISCI checked 36 COVID-19 claims against CORD-19 and returned responses that a medical student judged plausible for most claims (23 of 36).",
+    "headline": "Most COVID-19 responses met the plausibility rule",
+    "level": null,
+    "result": "*Primary.* The medical student judged VeriSci’s CORD-19 responses plausible for 23 of 36 claims (Section 6.3, p. 8). The rule required a nonempty evidence set and reasonable rationales and labels for at least half the returned abstracts (Section 6.3, p. 8)."
+   },
+   "E-F11": {
+    "type": "EVD",
+    "target": "sysrev/dgraph/evidence/EVD - Both inputs helped the model match labels",
+    "label": "EVD E-F11 - On 300 SciFact biomedical claims, RoBERTa-large predicted reference verdicts better with abstracts alone than with claims alone and also selected evidence sentences (accuracy 53.3% vs. 44.5%; abstract-only F1 score 60.5%).",
+    "headline": "Both inputs helped the model match labels",
+    "level": null,
+    "result": "*Secondary.* RoBERTa-large matched reference labels with 44.5% accuracy from claims alone and 53.3% from abstracts alone, versus 75.7% using both inputs (Table 3, p. 6). For sentence selection, abstracts alone yielded 60.5 F1, versus 72.1 with the claim also supplied (Table 3, p. 6)."
+   },
+   "C-C1": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Scientific fact-checking models can verify real-world COVID-19 claims with some success",
+    "label": "CLM C-C1 - Scientific fact-checking models can verify real-world COVID-19 claims with some success.",
+    "prose": "VeriSci found and classified plausible evidence for most claims in the small COVID-19 demonstration. That supports its use as a way to surface evidence for review, not as a way to settle a claim."
+   },
+   "C-C3": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Retrieving abstracts, selecting evidence, and predicting verdicts contribute similarly to verification errors",
+    "label": "CLM C-C3 - Retrieving abstracts, selecting evidence, and predicting verdicts contribute similarly to verification errors.",
+    "prose": "Retrieval, evidence selection, and label prediction each contributed to errors. Supplying gold rationales and then gold abstracts improved scores, but this comparison does not show that the stages contribute equally in other settings."
+   },
+   "C-C4": {
+    "type": "CLM",
+    "target": "sysrev/dgraph/claims/CLM - Poor verification from claims alone suggests that writing negated claims creates no obvious shortcuts",
+    "label": "CLM C-C4 - Poor verification from claims alone suggests that writing negated claims creates no obvious shortcuts.",
+    "prose": "Poor label prediction from claims alone offers some reassurance that the written negations did not create obvious shortcuts. It does not rule out subtler patterns that a different model might exploit."
+   },
+   "V-V1": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Not for medical decisions",
+    "label": "CVT V-V1 - VeriSci is a research prototype and should not be used to make medical decisions.",
+    "quote": "\"We emphasize that our model is a research prototype and should not be used to make any medical decisions whatsoever.\" (p. 2)",
+    "headline": "Not for medical decisions",
+    "prose": "The COVID-19 evaluation measured plausibility, not clinical usefulness."
+   },
+   "V-V2": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Support from an abstract is not overall truth",
+    "label": "CVT V-V2 - The benchmark checks whether individual abstracts support claims, not whether the claims hold across the research literature.",
+    "quote": "\"requires a systematic review by a team of experts.\" (p. 3)",
+    "headline": "Support from an abstract is not overall truth",
+    "prose": "A correct label describes what one abstract says about the claim, not what the full body of research establishes."
+   },
+   "V-V3": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The benchmark uses written negations",
+    "label": "CVT V-V3 - SciFact uses expert-written negations to create refuted claims instead of drawing them from naturally occurring refutations.",
+    "quote": "\"an NLP expert wrote negations of existing claims, taking precautions not to bias the negations\" (p. 4)",
+    "headline": "The benchmark uses written negations",
+    "prose": "Performance on deliberately negated claims may not carry over to naturally occurring refutations."
+   },
+   "V-V4": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - The benchmark lacks conflicting evidence",
+    "label": "CVT V-V4 - SciFact contains no claims that one abstract supports and another refutes.",
+    "quote": "\"our task deﬁnition allows for a single claim to be both supported and refuted\" (p. 4)",
+    "headline": "The benchmark lacks conflicting evidence",
+    "prose": "No SciFact claim had both a supporting abstract and a refuting abstract, though the COVID-19 demonstration surfaced examples of both for the same claim."
+   },
+   "V-V5": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Abstracts can omit useful evidence",
+    "label": "CVT V-V5 - SciFact checks claims against abstracts, which can omit evidence available in full research reports.",
+    "quote": "\"are veriﬁed against abstracts rather than full articles\" (p. 4)",
+    "headline": "Abstracts can omit useful evidence",
+    "prose": "The evaluation does not show whether the model could find evidence available only in the full research report."
+   },
+   "V-V6": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Open search used a restricted corpus",
+    "label": "CVT V-V6 - SciFact tests open retrieval on a sampled set of abstracts rather than the full S2ORC research corpus.",
+    "quote": "\"abstracts containing evidence relevant to a given claim, but not mentioned in the claim’s source citance.\" (p. 14)",
+    "headline": "Open search used a restricted corpus",
+    "prose": "The benchmark does not measure retrieval across all of S2ORC, where relevant evidence may exist outside the cited sources."
+   },
+   "V-V7": {
+    "type": "CVT",
+    "target": "sysrev/dgraph/caveats/CVT - Finding evidence is not the same as interpreting it",
+    "label": "CVT V-V7 - The verification model does not reliably apply the scientific background knowledge needed to interpret evidence.",
+    "quote": "\"incorporating background information, reasoning about scientiﬁc processes, and assessing the strength and provenance of various evidence sources.\" (p. 9)",
+    "headline": "Finding evidence is not the same as interpreting it",
+    "prose": "The error analysis showed that VeriSci could retrieve the right abstract and still miss the scientific reasoning needed to judge the claim."
+   }
+  },
+  "grounding": [
+   {
+    "cited": "table 2",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 4",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 6",
+    "error": "no table box found next to the caption"
+   }
+  ],
+  "grounding_placed": [],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": []
+ },
+ "timing_seconds": {
+  "src_write_wait": 148.3,
+  "src_judge_wait": 165.1,
+  "src_local": 18.8,
+  "src_paper": 332.2
+ }
+}

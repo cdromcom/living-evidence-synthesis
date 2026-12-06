@@ -136,5 +136,958 @@
     "supports_QUE": "supports Q-Q1"
    }
   }
+ },
+ "mostafaNoveltyReviewerLargeScale2026": {
+  "run": "2026-12-05_e1-novelty",
+  "paper_folder": "Mostafa-et-al-2026-Novelty-Reviewer-A-Large-Scal",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs (I) judge the novelty of research reports (P), which is an accuracy outcome (O) in an evaluation of AI performance. An answer fills the P, I and O cells of the overarching question directly. The benchmark setting (S) is implied. No evidence items answer it yet, but the tier depends on what the question asks.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLMs (I) detect conceptual plagiarism in research reports (P), an accuracy outcome (O). Plagiarism detection is a form of evaluating scholarly work, so an answer fills the P, I and O cells directly. It is about AI performance, not the setting or how people accept the output. No evidence items answer it yet.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q3": {
+    "reason": "Its wording is identical to Q-Q1: how well LLMs (I) evaluate the novelty of research reports (P), an accuracy outcome (O). It fills the same P, I and O cells, so it is primary. It is likely a duplicate of Q-Q1 and should be flagged for the human reviewer to merge. No evidence items answer it yet.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   }
+  }
+ },
+ "wuNovBenchEvaluatingLarge2026": {
+  "run": "2026-12-05_e1-novelty",
+  "paper_folder": "Wu-et-al-2026-NovBench-Evaluating-Large-Language",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs evaluate novelty of research reports, i.e. AI performance on scholarly work. It fills P (research reports), I (LLMs) and O (accuracy) of the overarching question. The benchmark setting (S) is implied but not explicit in the wording.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures agreement between benchmark scores of LLM-written novelty evaluations and expert judgments. It fills I (LLM evaluations), O (accuracy as agreement with experts) and S (benchmark), with experts as the comparison (C). It is about the AI's performance itself, not the setting.",
+    "tier": "secondary",
+    "answers_RQ": "I, C, O, S",
+    "jp_previous_tier": "primary"
+   },
+   "Q-Q3": {
+    "reason": "Same wording as Q-Q2: it measures how closely benchmark scores for LLM novelty evaluations match expert judgments. It fills I, C, O and S, and is about the AI's accuracy against a human benchmark.",
+    "tier": "secondary",
+    "answers_RQ": "I, C, O, S",
+    "jp_previous_tier": "primary"
+   },
+   "Q-Q4": {
+    "reason": "Compares novelty evaluations by general-purpose and peer-review LLMs with human judgments. It fills I (two kinds of LLM systems), C (human raters) and O (accuracy). It is a direct performance comparison, not a contextual factor.",
+    "tier": "primary",
+    "answers_RQ": "I, C, O"
+   },
+   "Q-Q5": {
+    "reason": "Asks what affects the quality of LLM-written novelty evaluations. It looks at explanatory factors, not a performance level, so it fills no PICOST cell directly. An answer changes how the performance results in Q-Q1 should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1"
+   }
+  }
+ },
+ "zhangNovGaugeFineGrainedBenchmark2026": {
+  "run": "2026-12-05_e1-novelty",
+  "paper_folder": "Zhang-et-al-2026-NovGauge-A-Fine-Grained-Benchma",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs ground their novelty judgments in evidence from the research reports, which is an accuracy-type outcome (O) for an AI system (I) evaluating research reports (P) in a benchmark (S). An answer fills in a cell of the overarching question directly and is not about the human baseline or an explanatory factor.",
+    "tier": "secondary",
+    "answers_RQ": "P, I, O, S",
+    "jp_note": "Secondary QUE (JP, 2026-12-05, sure)",
+    "jp_previous_tier": "primary"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLMs identify overlap between a submission and a flagged prior report, which is the AI's performance (O) on scholarly reports (P) as evaluated by an LLM (I) in a benchmark (S). An answer fills in the performance cells directly, so it is not just context for reading another answer.",
+    "tier": "secondary",
+    "answers_RQ": "P, I, O, S",
+    "jp_previous_tier": "primary",
+    "jp_note": "I'm not sure what this Q-Q2 wording even means."
+   },
+   "Q-Q3": {
+    "reason": "Measures how well LLMs judge what is new about a report's task, problem, or method, which is the AI's accuracy (O) at evaluating research reports (P) with an LLM (I) in a benchmark (S). An answer fills in a cell of the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O, S",
+    "jp_note": "Could be merged with \"How well can LLMs evaluate the novelty of research reports?\""
+   }
+  }
+ },
+ "alvarezZeroShotScientificClaim2024": {
+  "run": "2026-12-05_o2-e4a",
+  "paper_folder": "Alvarez-et-al-2024-Zero-shot-Scientific-Claim-Ve",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures LLM accuracy at verifying scientific claims against published evidence. Verifying claims is a correctness judgement (D) on research outputs (P), measured as accuracy (O) against a labelled reference set (R). An answer fills the cells of the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Asks whether expert-written claims are needed as input. This concerns the input data and setup, not the AI's accuracy, speed or cost, so no cell of the overarching question is filled. It could explain how a result should be read, but Q-Q1 and Q-Q3 do not test claim source as a factor. It is a data or setup question outside what the overarching question needs.",
+    "tier": "tertiary"
+   },
+   "Q-Q3": {
+    "reason": "Measures LLM accuracy at judging whether an abstract supports or contradicts a claim. This is a claim-verification (correctness) judgement (D) on abstracts (P) by LLMs (I), scored as accuracy (O) against labels (R). An answer fills the cells directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can LLMs judge whether text in a research report supports or contradicts a claim?"
+   },
+   "Q-Q4": {
+    "reason": "Asks whether citation sentences can serve as examples or data for claim checking. This is about the data source or resource, not the AI's performance. No PICOST cell is filled, and it does not change how a primary accuracy answer should be read. It is a data or tool question.",
+    "tier": "tertiary"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "javajiCanAIValidate2025": {
+  "run": "2026-12-05_o2-e4a",
+  "paper_folder": "Javaji-et-al-2025-Can-AI-Validate-Science-Benchm",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs trace claims to supporting evidence in research reports. This is an AI judgement of claim validity in scholarly outputs (P: research outputs, I: LLMs, D: verifying claims), and accuracy against a reference would fill the O cell. It concerns the AI's own performance, not the setting, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Asks how well LLMs follow reasoning in research reports beyond lexical matching. It probes the AI's capability on research reports (P, I) and is closely tied to the validity judgement (D). It is framed as an understanding ability rather than a clear accuracy outcome against a reference. It does not describe the human baseline, an explanatory factor, or acceptance, so it is not secondary. It still concerns the AI's own performance on scholarly material and fills the I and P cells, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D"
+   },
+   "Q-Q3": {
+    "reason": "Measures the accuracy of LLM judgements on whether evidence in a research report supports a claim. This is claim verification (D) on research outputs (P) by an LLM (I), with accuracy (O) against a reference standard (R). It directly fills the overarching cells, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O"
+   },
+   "Q-Q4": {
+    "reason": "Measures LLM performance at finding support for claims when evidence is scattered across a report. This is claim verification (D) on research reports (P) by LLMs (I), a harder condition of the same task. Answers would give accuracy (O) under a specific setting. It concerns the AI's own performance rather than a human baseline or acceptance, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "koCanLLMsReliably2026": {
+  "run": "2026-12-05_o2-e4a",
+  "paper_folder": "Ko-et-al-2026-Can-LLMs-Reliably-Identify-Causal-",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures LLM accuracy at labelling whether an abstract's main conclusion is causal. This fills I (LLMs), P (abstracts) and O (accuracy against labelled reference). The causal-claim label is close to a validity-type judgement, though it borders on content coding, which D excludes; the human reviewer should check this.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures how reliably LLMs identify causal conclusions, meaning consistency and agreement. This fills O (consistency) for I on research outputs. It carries the same D caveat as Q1.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O",
+    "jp_note": "How reliably can LLMs identify causal conclusions in research reports?"
+   },
+   "Q-Q3": {
+    "reason": "Compares proprietary and open-weight LLMs on the same task. This fills I (which model types) and O (accuracy by model) directly, so an answer is a performance result for the AI systems.",
+    "tier": "primary",
+    "answers_RQ": "I, O",
+    "jp_note": "How do proprietary and open-weight LLMs compare at identifying causal conclusions?"
+   },
+   "Q-Q4": {
+    "reason": "Analyses the kind of error LLMs make, either choosing the wrong conclusion or misjudging the right one. It fills no PICOST cell itself but explains how the accuracy in Q1 should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1",
+    "jp_note": "Not sure what this means; Claude reworded the title on 2026-12-06 (see drafts.json)"
+   },
+   "Q-Q5": {
+    "reason": "Compares LLM accuracy with simpler methods on identifying causal conclusions. This is an accuracy outcome (O) for the AI system against another reference or comparator, so it fills I and O.",
+    "tier": "primary",
+    "answers_RQ": "I, O"
+   },
+   "Q-Q6": {
+    "reason": "Looks at how accuracy varies across scientific fields. This is a factor that explains differences in the accuracy result and fills no cell itself, but it changes how the Q1 accuracy should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "koechliLargeLanguageModels2025": {
+  "run": "2026-12-05_o2-e4a",
+  "paper_folder": "Koechli-et-al-2026-Large-Language-Models-for-Sup",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures LLM accuracy in judging whether a cancer trial met its primary endpoint from abstract parts. This is a correctness judgement on abstracts (P), by an LLM (I), scored as accuracy (O) against a labelled reference. It fills a cell of the overarching question directly, so it is primary. Zero evidence items answer it, but that does not change the tier.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can LLMs judge from different parts of an research report whether a trial met its primary endpoint?"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLMs flag spin in cancer trial conclusions. Spin detection is a validity/quality judgement on research outputs (P, D) made by an LLM (I) and compared with labelled reference, so it gives accuracy (O). It fills cells of the overarching question directly, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How well can LLMs flag spin in research conclusions?"
+   },
+   "Q-Q3": {
+    "reason": "Measures LLM detection of spin where a negative result is framed as positive. This is a narrower subset of spin detection, still a validity judgement on trial reports by an LLM scored against a reference. It fills P, I, D and O directly. It is a performance question, not about the setting or human baseline, so it is primary rather than secondary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How well can LLMs flag spin in research conclusions?"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "lalMuSciClaimsMultimodalScientific2025": {
+  "run": "2026-12-05_o2-e4a",
+  "paper_folder": "Lal-et-al-2025-MuSciClaims-Multimodal-Scientific",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures the accuracy of vision-language models (AI systems, I) at checking whether figures and captions support a claim, which is a correctness/validity judgement (D) about research outputs (P). It fills the accuracy outcome (O) in a benchmark setting (S). It is a direct performance question, so it fills cells of the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O, S",
+    "jp_note": "How accurately can LLMs check whether figures and captions support claims in research reports?"
+   },
+   "Q-Q2": {
+    "reason": "Measures the types and causes of errors VLMs make when checking claims against figures. It does not give an accuracy, speed or cost value itself, but explains the performance result and changes how the accuracy answer (Q-Q1) should be read. It is about the evaluation setting and explanatory factors, so it supports Q-Q1.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1"
+   },
+   "Q-Q3": {
+    "reason": "Measures VLM accuracy at claim-against-figure checking in physics, chemistry and biology reports. It fills the same accuracy outcome (O) for AI systems (I) on research outputs (P) in a benchmark (S), restricted to particular fields. It is a direct performance answer, though a subgroup of Q-Q1, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O, S",
+    "jp_note": "How accurately can LLMs check claims against figures in research reports?"
+   },
+   "Q-Q4": {
+    "reason": "Asks how well VLMs interpret scientific figures as evidence for a claim. This is essentially the same judgement of claim validity as Q-Q1 (the AI's quality/validity judgement, D, on research outputs, P) and its answer fills the accuracy outcome (O) in a benchmark setting (S). It is a direct performance question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O, S"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "brianLargeLanguageModels2026": {
+  "run": "2026-12-05_o1a-e3",
+  "paper_folder": "Brian-et-al-2026-Large-language-models-detect-me",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs detect errors in research reports. This fills the I cell (LLMs), the P cell (research reports), and the D and O cells (error-finding accuracy against a reference). An answer directly addresses the overarching question's core performance claim.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures LLM accuracy at identifying methodological errors in research reports. It fills I (LLMs), P (research reports), D (finding errors or flaws) and O (accuracy). It is a narrower error type but still the AI's own performance on a quality or validity judgement.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q3": {
+    "reason": "Measures LLM accuracy at flagging inserted methodological errors while checking for false flags on the same error types in unmodified reports. Inserted errors are a named reference standard (R), so it fills I, P, R, D and O, including a specificity aspect of accuracy. It is a direct benchmark of AI performance.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O",
+    "jp_note": "How well can LLMs identify methodological errors in research reports?"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "tuPaperAuditBenchBenchmarkingError2026": {
+  "run": "2026-12-05_o1a-e3",
+  "paper_folder": "Tu-et-al-2026-PaperAudit-Bench-Benchmarking-Erro",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs find errors in research reports. This fills the P (research outputs), I (LLMs), and O (accuracy against a reference such as labelled or inserted errors) cells, and error finding is an eligible diagnosis (D). It is a direct performance question about the AI itself.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O, D"
+   },
+   "Q-Q2": {
+    "reason": "Measures whether an error-identification step first makes LLM reviews agree more closely with human reviews. It tests a design factor (the prompting order) that explains or moderates review performance, rather than reporting a plain performance level. An answer changes how the review-quality result in Q-Q3 should be read, so it supports that question.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q3"
+   },
+   "Q-Q3": {
+    "reason": "Measures how well LLMs review research reports, presumably agreement with human reviews. This fills P (research outputs), I (LLMs), D (writing a peer review), and O (accuracy or agreement with a human reference) directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O, D"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "xiFLAWSBenchmarkError2026": {
+  "run": "2026-12-05_o1a-e3",
+  "paper_folder": "Xi-et-al-2025-FLAWS-A-Benchmark-for-Error-Identi",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately LLMs detect errors that undermine key claims in research reports. This fills P (research reports), I (LLMs), D (error detection) and O (detection accuracy) of the overarching question, so an answer directly fills cells of it.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O",
+    "jp_note": "How well can LLMs identify errors in research reports?"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLMs rank passages by likelihood of containing a major error. This is a quality/validity judgement on research outputs by an AI, with ranking accuracy as the outcome, so it fills P, I, D and O. It has no evidence items, but tier is decided by what the question would fill, not by the evidence count.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O",
+    "jp_note": "How well can LLMs identify errors in research reports?"
+   },
+   "Q-Q3": {
+    "reason": "Measures how well LLMs localize where errors occur in research reports. This is error-finding by an AI on research outputs, with localization accuracy as the outcome, so it fills P, I, D and O of the overarching question.",
+    "tier": "secondary",
+    "answers_RQ": "P, I, O",
+    "proposed_tier": "primary"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "jiangTextClassificationModels2024": {
+  "run": "2026-12-05_o4-h1b",
+  "paper_folder": "Jiang-et-al-2024-CONSORT-TM-Text-classification-",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately language models judge whether trial reports contain items required by reporting guidelines. This is guideline adherence checking (D) on manuscripts (P) by language models (I), with accuracy (O). It fills a core cell of the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures how much extra training examples change recognition accuracy. This is a training-data factor that explains differences in model performance, not a direct accuracy measure of the AI. It changes how the primary accuracy answers (Q-Q1, Q-Q4) should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1"
+   },
+   "Q-Q3": {
+    "reason": "Compares section-specific models with a single whole-report model on checklist item recognition accuracy. It is a comparison of AI system configurations (I) with accuracy (O) on guideline adherence checking (D), so it fills I and O directly.",
+    "tier": "secondary",
+    "answers_RQ": "I, D, O",
+    "proposed_tier": "primary"
+   },
+   "Q-Q4": {
+    "reason": "Measures accuracy of language models at recognizing individual checklist items in trial reports. This is guideline adherence checking (D) on trial reports (P), with accuracy (O). It directly fills the overarching question cells.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can language models evaluate research reports' alignment with reporting guidelines?"
+   },
+   "Q-Q5": {
+    "reason": "Examines how surrounding text, section headings, and sentence position affect recognition. This is a factor explaining model performance rather than a performance measure itself. It changes how the primary accuracy answers should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q4"
+   },
+   "Q-Q6": {
+    "reason": "Compares accuracy of fine-tuned generative models with fine-tuned text classifiers at recognizing checklist items. This compares AI systems (I) on accuracy (O) for guideline adherence checking (D), filling the index test and outcome cells.",
+    "tier": "primary",
+    "answers_RQ": "I, D, O"
+   },
+   "Q-Q7": {
+    "reason": "Measures accuracy of prompted LLMs at recognizing checklist items in trial reports. This is guideline adherence checking (D) by LLMs (I) with accuracy (O) on manuscripts (P). It directly fills the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can language models evaluate research reports' alignment with reporting guidelines?"
+   },
+   "Q-Q8": {
+    "reason": "Measures how much LLM-generated training examples improve recognition over rule-based examples. This concerns the training-data source, a factor explaining model performance rather than the accuracy of the AI judgment itself. It changes how the primary accuracy answers should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q4"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "jiangSPIRITCONSORTTMCorpusAssessing2025": {
+  "run": "2026-12-05_o4-h1b",
+  "paper_folder": "Jiang-et-al-2025-SPIRIT-CONSORT-TM-a-corpus-for-",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well human experts annotate clinical trial reports for checklist items, which is the human annotation baseline and not the AI's performance. It fills no P/I/O cell on its own, but the answer changes how the reference standard and any AI accuracy against it should be read. It supports Q-Q2, the primary question on model accuracy.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q2"
+   },
+   "Q-Q2": {
+    "reason": "Measures how accurately language models detect which reporting checklist items a clinical trial report includes. This fills P (published trial reports), I (language models), and O (accuracy against expert annotation). Checking reporting-guideline adherence is an eligible D.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can language models evaluate research reports' alignment with reporting guidelines?"
+   },
+   "Q-Q3": {
+    "reason": "Asks how much detail expert annotations can capture about what trial reports include. This concerns the annotation scheme or dataset itself, not AI performance, and it fills no cell of the overarching question. It is about the data and does not change how a primary accuracy answer should be read.",
+    "tier": "tertiary"
+   },
+   "Q-Q4": {
+    "reason": "Measures model accuracy in identifying checklist items at different levels of granularity. This fills P, I, and O for the reporting-guideline adherence judgement, and the granularity levels are part of how the accuracy is reported.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "jiangSPIRITCONSORTELMElementLevelAnnotated2026": {
+  "run": "2026-12-05_o4-h1b",
+  "paper_folder": "Jiang-et-al-2026-SPIRIT-CONSORT-ELM-Element-Leve",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how completely trial protocols and results reports describe required reporting items. This is a property of the documents (a data question), not of any AI system's judgement, so it fills no cell of I, O or S. It also covers protocols, which are not eligible as P. No primary question in this paper depends on it, so it is tertiary.",
+    "tier": "tertiary"
+   },
+   "Q-Q2": {
+    "reason": "Measures how accurately LLMs (I) assess whether research reports (P) align with reporting guidelines (D), with accuracy against a reference standard (O). This fills the P, I, D and O cells of the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O"
+   },
+   "Q-Q3": {
+    "reason": "Measures how completely randomized trial reports describe each required reporting detail. This describes the documents themselves, not an AI's performance, so it fills no PICOST cell. No primary question depends on it, so it is tertiary.",
+    "tier": "tertiary"
+   },
+   "Q-Q4": {
+    "reason": "Measures how accurately LLMs (I) judge whether randomized trial reports (P) contain the details guidelines require (D), with accuracy as the outcome (O). This fills the P, I, D and O cells directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "kataokaLargeLanguageModels2025": {
+  "run": "2026-12-05_o4-h1b",
+  "paper_folder": "Kataoka-et-al-2025-Large-language-models-for-aut",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures LLM accuracy in checking reporting-guideline adherence of research reports under different checklist formats. This fills P (research reports), I (LLMs), D (guideline adherence checking) and O (accuracy), and the checklist format is part of the prompt/index test specification. It is a direct accuracy question for the overarching RQ.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures overall LLM accuracy in evaluating research reports' alignment with reporting guidelines. This fills P (research reports), I (LLMs), D (reporting-guideline adherence) and O (accuracy against a reference standard). It is the core accuracy question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q3": {
+    "reason": "Measures how checklist format changes LLM accuracy in adherence checking. It does not fill a new PICOST cell on its own. It is a factor that explains differences in accuracy and changes how the primary accuracy results (Q-Q1, Q-Q2) should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1"
+   },
+   "Q-Q4": {
+    "reason": "Measures how LLM reporting-check accuracy varies by model and clinical field. It is an explanatory factor (model and field) that modifies how the overall accuracy answer in Q-Q2 should be interpreted, rather than a separate accuracy cell.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q2"
+   },
+   "Q-Q5": {
+    "reason": "Measures LLM accuracy on individual checklist items for reporting-guideline adherence. It fills I (LLMs), P (research reports), D (adherence checking) and O (accuracy), at item level against the reference standard. It is a direct accuracy question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "spieroUsingLargeLanguage2026": {
+  "run": "2026-12-05_o4-h1b",
+  "paper_folder": "Spiero-et-al-2026-Using-large-language-models-fo",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures time and cost of LLMs checking research reports against reporting guidelines. Fills the O cell (time, cost) for I (LLMs) judging P (research reports) on guideline adherence, which is an eligible D. It is the AI's own performance, not the setting, so it directly answers the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures accuracy of LLMs in judging whether research reports follow reporting guidelines. Fills O (accuracy) for I on P, with D being guideline adherence checking, compared against a reference standard. This is the core cell of the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q3": {
+    "reason": "Measures how well LLMs find supporting quotes for their guideline judgments. This is about the evidence the tool offers for its judgments, not accuracy, consistency, time or cost of the judgment itself, so it fills no PICOST cell directly. It could help readers trust or interpret the accuracy answer in Q-Q2, as quote support shows whether the judgments are grounded, so it supports that primary question.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q2"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "abdallaBenchmarkDatasetDistinguish2023": {
+  "run": "2026-12-05_o1b-m3",
+  "paper_folder": "Abdalla-et-al-2023-A-Benchmark-Dataset-to-Distin",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately detectors separate human-written from machine-generated research reports. The task is authorship detection, not a judgement of quality, validity or correctness (D). It fills no cell of the overarching question, because the AI is not assessing research quality. It is outside scope as another use of AI, and no primary question exists for it to support.",
+    "tier": "primary",
+    "proposed_tier": "tertiary"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well authorship detectors generalise to reports unlike their training data. This is still authorship detection, not quality or correctness judgement, so it fills no D or O cell for scholarly quality assessment. It is out of scope, and no primary question exists for it to support.",
+    "tier": "tertiary"
+   },
+   "Q-Q3": {
+    "reason": "Compares detectors on identifying machine-generated research reports. The task is detecting AI authorship, not judging quality, validity or correctness, so no PICOST cell is filled. Out of scope, and with no primary question in this set it cannot be secondary.",
+    "tier": "tertiary"
+   },
+   "Q-Q4": {
+    "reason": "Measures detector accuracy on reports that differ from training examples, which is a generalisation question about authorship detection. It does not fill the D cell (a quality or validity judgement), so it is outside the overarching question. No primary question exists for it to support.",
+    "tier": "tertiary"
+   },
+   "Q-Q5": {
+    "reason": "Asks which features help detectors separate human-written from machine-generated reports. This concerns the detection tool itself, not AI judgement of research quality. It fills no cell and does not change how a primary answer is read, since this paper has no primary questions.",
+    "tier": "tertiary"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "wahleHowLargeLanguage2022": {
+  "run": "2026-12-05_o1b-m3",
+  "paper_folder": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well language models paraphrase text from reports, theses and Wikipedia. This is text generation, not a quality, validity or correctness judgement of a research output, so it fills no cell of D or O. An answer does not change how a primary answer should be read, and no primary question in this paper exists. It is outside the overarching question's scope.",
+    "tier": "tertiary",
+    "jp_note": "How well can language models paraphrase text?"
+   },
+   "Q-Q2": {
+    "reason": "Measures how accurately automated tools detect machine paraphrases against original text. It is a detection task, not a judgement of research quality, validity or correctness (D), and the targets are paraphrased passages, not research outputs as defined in P. Accuracy here is about paraphrase detection, so it does not fill the O cell for the overarching question. It is out of scope.",
+    "tier": "tertiary"
+   },
+   "Q-Q3": {
+    "reason": "Measures how human raters judge the quality of machine-paraphrased text. It concerns the quality of generated paraphrases, not an AI judging research outputs. It does not fill any PICOST cell, and there is no primary question in this paper for it to support. It is out of scope.",
+    "tier": "tertiary"
+   },
+   "Q-Q4": {
+    "reason": "Measures how model size affects the quality of generated paraphrases. It is about the paraphrasing tool itself, not about AI evaluation of scholarly work. No cell of the overarching question is filled, and no primary question exists for it to explain.",
+    "tier": "tertiary"
+   },
+   "Q-Q5": {
+    "reason": "Compares human and automated-tool accuracy at detecting machine paraphrases. Although it has a human baseline, the task is paraphrase detection, not judging research quality, validity or correctness. There is no primary question in this paper for it to support, so it cannot be secondary. It is out of scope.",
+    "tier": "tertiary"
+   },
+   "Q-Q6": {
+    "reason": "Measures human accuracy at distinguishing machine paraphrases from original text across paraphrasing methods. This is a human detection task on paraphrased text, not an AI judging scholarly work. It fills no PICOST cell and supports no primary question.",
+    "tier": "tertiary"
+   },
+   "Q-Q7": {
+    "reason": "Compares commercial plagiarism tools, language models and classifiers at detecting machine paraphrases. Detection of paraphrase is not a quality, validity or correctness judgement of research outputs (D), and the material is not defined as research outputs in P. It fills no cell and is out of scope.",
+    "tier": "tertiary"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "adamLargeLanguageModel2026": {
+  "run": "2026-12-06_o5b-h2a",
+  "paper_folder": "Adam-et-al-2026-Large-Language-Model-Risk-of-Bia",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately LLMs (I) assess risk of bias (D) in environmental health research reports (P), which is an accuracy outcome (O) against a reference standard. It fills the P, I, and O cells of the overarching question directly. Whether a benchmark setting is involved is not stated, but the question is about the AI's own performance on a scholarly-quality judgement.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLMs (I) reproduce expert risk-of-bias judgments, so the expert judgments serve as the reference (R), on environmental health research reports (P). It is an accuracy/agreement outcome (O) for the AI itself, not about the human baseline or an explaining factor. It fills P, I, R, D and O cells, so it is primary even though it overlaps with Q-Q1.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "chengHeadToHeadEvaluationLarge2026": {
+  "run": "2026-12-06_o5b-h2a",
+  "paper_folder": "Cheng-et-al-2026-Head-to-head-evaluation-of-larg",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures the accuracy of LLMs judging risk of bias in clinical trial reports. This fills P (trial reports as research outputs), I (LLMs), D (risk-of-bias assessment) and O (accuracy), so it answers the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "Q-Q2": {
+    "reason": "Dropped by JP at question merging: Cheng Q-Q2 and Q-Q4: not relevant to the overarching research question (JP, 2026-12-06)",
+    "tier": "tertiary",
+    "dropped": true
+   },
+   "Q-Q3": {
+    "reason": "Measures how fast LLMs judge risk of bias in trial reports, compared with human reviewers. This fills the time part of O for I judging P on D, so it answers the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How quickly can LLMs evaluate research reports' risk of bias?"
+   },
+   "Q-Q4": {
+    "reason": "Dropped by JP at question merging: Cheng Q-Q2 and Q-Q4: not relevant to the overarching research question (JP, 2026-12-06)",
+    "tier": "tertiary",
+    "dropped": true,
+    "jp_note": "Drop"
+   },
+   "Q-Q5": {
+    "reason": "Measures agreement between LLM and human reviewer risk-of-bias judgments. This fills R (human reference) and O (agreement/consistency or accuracy) for I judging P on D, so it answers the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "foreroAutomatedAnalysesRisk2025": {
+  "run": "2026-12-06_o5b-h2a",
+  "paper_folder": "Forero-et-al-2025-Automated-analyses-of-risk-of-",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures LLM accuracy in judging the methodological rigor of systematic reviews. Systematic reviews are published journal articles (P), the judging AI is an LLM (I), and the outcome is accuracy (O). Rigor assessment is an eligible judgement (D). An answer fills in a cell of the overarching question directly. 17 evidence items answer it. The wording is identical to Q-Q2, so the two are duplicates, but each id still gets its own tier.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures LLM accuracy in judging the methodological rigor of systematic reviews. Systematic reviews are published journal articles (P), the judging AI is an LLM (I), and the outcome is accuracy (O). Rigor assessment is an eligible judgement (D). An answer fills in a cell of the overarching question directly. It duplicates Q-Q1 word for word, which should be flagged for the human reviewer, but it stands as primary on its own.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "lettnerNewPeerReviewer2026": {
+  "run": "2026-12-06_o5b-h2a",
+  "paper_folder": "Lettner-et-al-2026-A-new-peer-reviewer-Comparing",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures LLM accuracy in assessing methodological rigor of randomized trial reports. This fills P (published trial reports), I (LLMs), D (rigor assessment) and O (accuracy) of the overarching question, with human experts as the reference. It is a direct answer to the overarching question, not an explanation of a setting.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLM risk-of-bias judgments match expert reviewers on randomized trials. It fills P (trial reports), I (LLMs), R (expert reviewers), D (risk-of-bias assessment) and O (agreement/accuracy against the reference). This is a direct performance question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O"
+   },
+   "Q-Q3": {
+    "reason": "Same wording as Q-Q1: LLM accuracy in assessing methodological rigor of randomized trial reports. It fills P, I, D and O of the overarching question, so it is primary. It duplicates Q-Q1, which a human may wish to merge.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q4": {
+    "reason": "Measures which specific risk-of-bias criteria LLMs agree or disagree with experts on. It is a breakdown of the AI's accuracy by criterion, so it fills D and O (accuracy against the expert reference) for LLMs on trial reports. It is about the AI's performance itself, not the human baseline or an acceptance factor, so it counts as a primary answer.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O",
+    "jp_note": "subquestion of: How accurately can LLMs evaluate research reports' methodological rigor?"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "waddenFactFictionVerifying2020": {
+  "run": "2026-12-05_o3-e4b-h1a",
+  "paper_folder": "Wadden-et-al-2020-Fact-or-Fiction-Verifying-Scie",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures claim-verification accuracy on SciFact, with the training data (scientific vs general claims) as a comparison. The claim-verification task fits D, the models are I, accuracy is O, and the benchmark is S. The P fit is partial, since the abstracts serve as evidence for the claims. The model-era (2023+) limit is not stated for this question.",
+    "tier": "secondary",
+    "answers_RQ": "I, D, O, S",
+    "proposed_tier": "primary",
+    "jp_note": "How accurately do models verify claims after training on scientific versus general claims?"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well models check COVID-19 claims against the CORD-19 literature. This is claim verification (D) by models (I), scored for accuracy (O) on a benchmark corpus (S). The research literature acts as both the evidence and the material being judged (P).",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O, S",
+    "jp_note": "How accurately can models verify scientific claims against research reports?"
+   },
+   "Q-Q3": {
+    "reason": "Measures how accurately models verify scientific claims against abstracts in SciFact. This directly fills I (models), D (claim verification), O (accuracy) and S (benchmark), with abstracts as the P material.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O, S",
+    "jp_note": "How accurately can models verify scientific claims against research reports?"
+   },
+   "Q-Q4": {
+    "reason": "Asks whether training on Wikipedia or political claims improves scientific claim verification. It is a training-data factor that explains the accuracy results rather than a performance figure itself. The answer changes how the SciFact accuracy in Q-Q3 should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q3"
+   },
+   "Q-Q5": {
+    "reason": "Measures how well models verify expert-written COVID-19 claims against CORD-19. This is claim verification (D) by models (I), scored for accuracy (O) on a benchmark (S), with literature as P. The expert-written claims also give a human-authored reference standard (R).",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O, S",
+    "jp_note": "How accurately can models verify COVID-19 scientific claims against research reports?"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "waddenSciFactOpenTowardsOpenDomain2022": {
+  "run": "2026-12-05_o3-e4b-h1a",
+  "paper_folder": "Wadden-et-al-2022-SciFact-Open-Towards-open-doma",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately scientific claim verifiers judge whether abstracts support or refute a claim. That is claim verification, which the overarching question counts as a correctness judgement (D), and the accuracy is measured in a benchmark (S). An answer fills I (the AI verifier), O (accuracy) and D. Part of the task is retrieving abstracts, which is not eligible on its own, but the support/refute judgement is eligible. The wording does not say whether the verifiers are 2023-onward models, so the human reviewer should check I.",
+    "tier": "primary",
+    "answers_RQ": "I, O, D, S",
+    "jp_note": "How accurately can models verify scientific claims against research reports?"
+   },
+   "Q-Q2": {
+    "reason": "Measures how the same verifiers perform when the abstract collection is much larger. This is a change in the evaluation setting (scale), not a new cell of the overarching question. The answer shows how far the accuracy from Q-Q1 holds up at scale, so it changes how that primary answer should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1",
+    "jp_note": "How well do scientific claim verifiers perform when they search much larger collections of literature?"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "chenAutoReporterDevelopmentArtificial2025": {
+  "run": "2026-12-05_o3-e4b-h1a",
+  "paper_folder": "Chen-et-al-2025-AutoReporter-Development-and-val",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately LLMs judge whether research reports follow reporting guidelines. This fills the population cell (research reports, i.e. manuscripts and articles), the index test (LLMs), and the outcome (accuracy), with a reference standard such as guideline checklists. Reporting-guideline adherence is named as an eligible diagnosis of interest, so an answer directly fills cells of the overarching question. Zero evidence items answer it, but the tier depends on the question's content, not on the evidence count.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "The wording is identical to Q-Q1. It measures LLM accuracy in assessing reporting-guideline adherence of research reports, so it fills the same cells: population, index test, and accuracy outcome. It is a primary question, though it duplicates Q-Q1 and the human reviewer may want to merge the two. No evidence items answer it.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "cumminsAutomatingClinicalTrial2026": {
+  "run": "2026-12-05_o3-e4b-h1a",
+  "paper_folder": "Cummins-et-al-2026-Automating-clinical-trial-out",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Asks broadly how practical LLMs are for checking outcome reporting in clinical trial reports. That covers accuracy, cost and feasibility of an AI judging reporting quality in research outputs, so an answer fills P, I, D and O of the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Dropped by JP at question merging: Cummins Q-Q2 and Q-Q7: not relevant to the overarching research question (JP, 2026-12-06)",
+    "tier": "tertiary",
+    "dropped": true
+   },
+   "Q-Q3": {
+    "reason": "Dropped by JP at question merging: Cummins Q-Q3 and Q-Q8: irrelevant to the overarching research question (JP note on old QM-14, 2026-12-06)",
+    "tier": "tertiary",
+    "dropped": true
+   },
+   "Q-Q4": {
+    "reason": "Measures how accurately LLMs detect outcome misreporting in trial reports. That is error detection against a reference standard, so it fills the research-output population (P), the AI as index test (I), the correctness judgement (D) and accuracy (O).",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q5": {
+    "reason": "Measures the cost per report of checking trial outcomes with LLMs. This is the cost part of the outcome (O) for an AI judging reporting correctness in research outputs, so it fills a cell directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q6": {
+    "reason": "Measures how accurately LLMs judge whether outcome reporting follows reporting guidelines. Checking reporting-guideline adherence is an eligible judgement (D), made on research reports (P) by an AI (I) and measured as accuracy (O).",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q7": {
+    "reason": "Dropped by JP at question merging: Cummins Q-Q2 and Q-Q7: not relevant to the overarching research question (JP, 2026-12-06)",
+    "tier": "tertiary",
+    "dropped": true
+   },
+   "Q-Q8": {
+    "reason": "Dropped by JP at question merging: Cummins Q-Q3 and Q-Q8: irrelevant to the overarching research question (JP note on old QM-14, 2026-12-06)",
+    "tier": "tertiary",
+    "dropped": true
+   },
+   "Q-Q9": {
+    "reason": "Duplicate of Q-Q4. It measures LLM accuracy in detecting outcome misreporting, which is error detection against a reference standard. It fills P, I, D and O.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q10": {
+    "reason": "Duplicate of Q-Q5. It measures the cost per report of LLM outcome checking, which is the cost part of the outcome (O) for an AI judging research reports.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "goldbergUsefulnessLLMsAuthor2024": {
+  "run": "2026-12-05_o3-e4b-h1a",
+  "paper_folder": "Goldberg-et-al-2024-Usefulness-of-LLMs-as-an-Aut",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how useful LLM feedback on reporting-guideline alignment is. This is perceived usefulness and acceptance of the output, not accuracy, speed or cost against a reference. It fills no PICOST cell directly, but it changes how the accuracy answer (Q-Q3) should be read, since feedback can be useful even when accuracy is imperfect.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q3"
+   },
+   "Q-Q2": {
+    "reason": "Measures how easily fabricated justifications fool LLM compliance checks. This is a robustness or adversarial factor that explains and qualifies the accuracy result. It is not itself accuracy against a reference, but it changes how the Q-Q3 answer should be read.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q3"
+   },
+   "Q-Q3": {
+    "reason": "Measures how accurately LLMs judge whether research reports align with reporting guidelines. This fills I (LLMs), P (research reports), D (reporting-guideline adherence) and O (accuracy against a reference standard).",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q4": {
+    "reason": "Measures whether LLM feedback helps authors improve guideline adherence. This is about downstream author use and effect of the tool, not the AI's judging accuracy, speed or cost. It fills no cell and is outside the overarching question's scope, so it is tertiary. Its closest link, Q-Q1, is itself secondary, so it cannot support a primary question directly.",
+    "tier": "tertiary"
+   },
+   "Q-Q5": {
+    "reason": "Measures how easily rewritten justifications make LLM reporting checks more lenient. This is a robustness or manipulation factor that qualifies how far the accuracy result (Q-Q3) can be trusted. It fills no outcome cell itself.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q3"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "nyrhiLargeLanguageModels2026": {
+  "run": "2026-12-05_o6-h2b",
+  "paper_folder": "Nyrhi-et-al-2026-Large-language-models-for-risk-",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Asks how well LLMs 'screen' randomized trials for risk of bias. It measures AI performance on a risk-of-bias judgement of published trials, which fills P (published articles), I (LLMs), D (risk of bias) and O (accuracy). 'Screen' is ambiguous: it could mean literature screening, which is out of scope, but the wording ties it to risk of bias, so it is read as a quality judgement. It overlaps with Q2 but still answers the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "Q-Q2": {
+    "reason": "Measures the accuracy of LLM risk-of-bias judgements on published trial reports. It fills P (published journal articles), I (LLMs), D (risk-of-bias assessment) and O (accuracy against a reference standard). An answer is a direct cell of the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q3": {
+    "reason": "Measures consistency of LLM risk-of-bias ratings across runs and agreement with expert ratings. It fills I, D and the consistency part of O, with experts as the reference (R). It is the AI's own performance, not a setting factor, so it is primary.",
+    "tier": "secondary",
+    "answers_RQ": "P, I, R, O",
+    "proposed_tier": "primary"
+   },
+   "Q-Q4": {
+    "reason": "Asks about the feasibility of using LLMs for risk of bias in systematic reviews. This is a vague question about practical adoption in a workflow, not a measured accuracy, consistency, speed or cost outcome, so it fills no PICOST cell. It is not a human baseline, an explanatory factor or an acceptance measure tied to a specific primary answer, so it is not secondary. It is outside what the overarching question needs, so it is tertiary.",
+    "tier": "primary",
+    "proposed_tier": "tertiary",
+    "jp_note": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "okekeComparativePerformanceLarge2026": {
+  "run": "2026-12-05_o6-h2b",
+  "paper_folder": "Okeke-et-al-2026-Comparative-performance-of-larg",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how accurately LLMs judge risk of bias in research reports. Risk-of-bias assessment is a named quality/validity judgement (D), done by an AI system (I) on research outputs (P), with accuracy as the outcome (O). An answer fills cells of the overarching question directly, so it is primary. The evidence count of 0 does not change the tier.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Same wording as Q-Q1. It measures LLM accuracy in assessing risk of bias in research reports, which fills the P, I, D and O cells of the overarching question. It is a duplicate of Q-Q1 but still primary on its own merits. The evidence count of 0 does not change the tier.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "pitreChatGPTAssessingRisk2023": {
+  "run": "2026-12-05_o6-h2b",
+  "paper_folder": "Pitre-et-al-2023-ChatGPT-for-assessing-risk-of-b",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures how well LLMs judge risk of bias in randomized trials. Risk-of-bias assessment is an eligible quality/validity judgement (D), done by an AI system (I) on research outputs (P, trial reports), with accuracy against a reference standard (O). An answer fills in cells of the overarching question directly. Zero evidence items are linked, but that does not change the tier. Its wording is identical to Q-Q2, so it may be a duplicate to merge when the human confirms.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   },
+   "Q-Q2": {
+    "reason": "Measures how well LLMs judge risk of bias in randomized trials, which is the same wording as Q-Q1. It fills the same cells (P, I, D, O) as an AI performance question. Nothing makes it a setting or explanatory question, so it is primary. It is probably a duplicate of Q-Q1 and should be merged at confirmation.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "shereefdeenPilotStudyGenerative2025": {
+  "run": "2026-12-05_o6-h2b",
+  "paper_folder": "Shereefdeen-et-al-2025-A-Pilot-Study-on-Generati",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures the accuracy of LLMs when appraising the quality of qualitative research reports. Reports are research outputs (P), the LLM is the index test (I), and accuracy is the outcome (O). This fills the core cell of the overarching question directly.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q2": {
+    "reason": "Asks which quality aspects LLMs can appraise reliably. This breaks the AI's quality-judgement performance down by dimension, so it fills the judgement (D) and outcome (O) cells for research outputs (P) and AI (I). It is about the AI's performance, not the evaluation setting, so it is not secondary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, O"
+   },
+   "Q-Q3": {
+    "reason": "Asks how to set up a repeatable workflow for LLM appraisal. This concerns the method or tool itself, not measured accuracy, consistency, speed or cost against a reference, so no PICOST cell is filled. It also does not change how a primary answer should be read, so it is tertiary.",
+    "tier": "tertiary"
+   },
+   "Q-Q4": {
+    "reason": "Measures agreement between LLM and human assessments of qualitative research quality. The human assessment is the reference standard (R), and agreement is an accuracy and consistency outcome (O) for the AI (I) on research outputs (P). This directly fills the overarching question.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, O"
+   }
+  },
+  "confirmed_on": "2026-12-06"
+ },
+ "zhangLargeLanguageModels2026": {
+  "run": "2026-12-05_o6-h2b",
+  "paper_folder": "Zhang-et-al-2025-Large-Language-Models-for-Full-",
+  "confirmed_by": "JP",
+  "proposed_by": "claude-sonnet-5-5, que-tier-v2",
+  "questions": {
+   "Q-Q1": {
+    "reason": "Measures the accuracy of LLMs (I) in appraising mediation methods in full-text research reports (P), compared with expert reviewers (R). The outcome is accuracy (O) on a methods-appraisal judgement (D). An answer fills in the cells of the overarching question directly, so it is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, R, D, O",
+    "jp_note": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "Q-Q2": {
+    "reason": "Measures how accurately LLMs (I) judge the rigor of methods (D) in full-text research reports (P). The outcome is accuracy (O). Rigor assessment is a named judgement type in the overarching question, so an answer fills those cells directly and the question is primary.",
+    "tier": "primary",
+    "answers_RQ": "P, I, D, O",
+    "jp_note": "How accurately can LLMs evaluate research reports' methodological rigor?"
+   },
+   "Q-Q3": {
+    "reason": "Compares the kinds of errors LLMs make in appraising research methods with the errors expert reviewers make. It does not give a new accuracy, consistency, speed or cost figure itself. It concerns the human baseline and explains where the LLM errors arise, so it changes how the accuracy answers in Q-Q1 and Q-Q2 should be read. It therefore supports those primary questions.",
+    "tier": "secondary",
+    "supports_QUE": "Q-Q1, Q-Q2"
+   }
+  },
+  "confirmed_on": "2026-12-06"
  }
 }

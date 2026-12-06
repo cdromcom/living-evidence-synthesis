@@ -291,8 +291,15 @@ def fetch_batch(job):
     if pv == 'tinker': return {k: Res(**v) for k, v in job['results'].items()}
     if pv == 'anthropic':
         import anthropic
-        for r in anthropic.Anthropic().messages.batches.results(job['id']):
-            k = back[r.custom_id]; out[k] = _anthropic_res(k, r.result.message) if r.result.type == 'succeeded' else Res(k, False, err=f'{r.result.type}: {str(getattr(r.result, "error", ""))[:200]}')
+        for attempt in range(5):   # JP, 2026-12-06: the results stream failed with ReadError 'Bad file descriptor' (o2); retry with a fresh client
+            try:
+                out = {}
+                for r in anthropic.Anthropic().messages.batches.results(job['id']):
+                    k = back[r.custom_id]; out[k] = _anthropic_res(k, r.result.message) if r.result.type == 'succeeded' else Res(k, False, err=f'{r.result.type}: {str(getattr(r.result, "error", ""))[:200]}')
+                break
+            except Exception as e:
+                if attempt == 4: raise
+                import time; print(f'fetch_batch: {type(e).__name__}, retry {attempt + 1}'); time.sleep(5 * (attempt + 1))
     elif pv == 'openai':
         from openai import OpenAI
         c = OpenAI(); b = c.batches.retrieve(job['id'])

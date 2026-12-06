@@ -137,7 +137,7 @@ def _dispatch(M, key, reqs, mode, cap_frac=1.0):
     f = M.dir / f'stage_{key}.json'; st = M.m['stage_log'].setdefault(key, {})
     if f.exists(): return {k: L.Res(**v) for k, v in json.loads(f.read_text()).items()}
     if not reqs: return {}
-    if key in STANDARD_STAGES: mode = 'standard'
+    if key in STANDARD_STAGES and not (M.m.get('batch_standard_stages') and key in M.m['batch_standard_stages']): mode = 'standard'   # JP, 2026-12-06: a run may list stages in manifest batch_standard_stages to send them as a batch (half price) when the standard-mode worst case would pass the cap
     batch = mode == 'batch'; worst = sum(L.cost(r.model, est_tokens(r), r.max_tokens, batch) for r in reqs)
     if 'jobs' not in st:
         if (M.dir / 'STOP').exists(): raise Halt('STOP file present')
@@ -147,7 +147,17 @@ def _dispatch(M, key, reqs, mode, cap_frac=1.0):
         st.update(requests=len(reqs), est_worst_usd=round(worst, 3), mode=mode, started=now()); M.event(f"stage {key}: {len(reqs)} request(s), {mode}; worst case ${worst:.2f}; spent so far ${M.m['spent_usd']:.2f} of ${M.m['cap_usd']:.2f}")
         if batch:
             jobs = {}
-            for model in sorted({r.model for r in reqs}): jobs[model] = L.submit_batch([r for r in reqs if r.model == model])
+            for model in sorted({r.model for r in reqs}):
+                mine = [r for r in reqs if r.model == model]; chunks = [mine]
+                if L.provider_of(model) == 'google':   # JP, 2026-12-06: an inline Gemini batch may not pass 19 MB; split into several batches of at most 17 MB (the File API route is still not built)
+                    chunks = []; cur = []; size = 0
+                    for r in mine:
+                        n = len(json.dumps(L._gemini_body(r)))
+                        if cur and size + n > 17_000_000: chunks.append(cur); cur = []; size = 0
+                        cur.append(r); size += n
+                    if cur: chunks.append(cur)
+                for k, ch in enumerate(chunks): jobs[model if k == 0 else f'{model}#{k + 1}'] = L.submit_batch(ch)
+                if len(chunks) > 1: M.event(f'stage {key}: {model} split into {len(chunks)} batches (size limit)')
             st['jobs'] = jobs; M.save()
         else:
             res = L.run_standard(reqs, workers=6); st['jobs'] = {'standard': True}; f.write_text(json.dumps({k: vars(v) for k, v in res.items()}), encoding='utf-8')
@@ -235,7 +245,7 @@ def writing_rules(node, card_nums, need_reasons=None):
         out['length_ok'] = 10 <= len(txt) <= 200; out['no_statistics'] = not re.search(r'\d+(\.\d+)?\s?%|\b0\.\d+|\bF1\b|\bkappa\b|\bp\s?[<=]|\bn\s?=|\b\d{2,}\b', txt, re.I)
         out['single_focus'] = not re.search(r'\ball (two|three|four|five)\b|\bboth\b|;|,\s+(and|but)\b|\bbut not\b|\band (also )?(predict|detect|identify|reduce|lower|raise|improve)', txt, re.I)
     if t in ('CLM', 'CVT', 'EVD'): out['has_quote'] = bool((node.get('quote') or '').strip())
-    if t == 'EVD' and node.get('tier') == 'primary': out['links_to_question'] = bool(node.get('answers_QUE'))
+    # links_to_question removed (JP link model, 2026-12-05): an EVD links to a claim, not to a question
     if (REQUIRE_LINK_REASONS if need_reasons is None else need_reasons) and links_of(node): out['link_reasons_ok'] = link_reasons_check(node)['ok']
     out['no_emdash'] = '\u2014' not in ' '.join(str(v) for v in node.values() if isinstance(v, str))   # JP's writing rule: no em dashes in written text
     out['pass'] = all([out['no_emdash'], out.get('length_ok', True), not out.get('numbers_not_on_card'), out.get('parentheses_ok', True), out.get('caps_ok', True), out.get('question_ok', True), out.get('has_quote', True), out.get('links_to_question', True), out.get('link_reasons_ok', True), out.get('no_statistics', True), out.get('single_focus', True)]); return out

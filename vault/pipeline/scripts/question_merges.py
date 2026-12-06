@@ -9,10 +9,11 @@ QUE pages, the SRC links and the claims under each question follow the merged qu
   3 human        proposals are written to <run>/question_merge_proposals.tsv and printed; JP decides each: merge (with his own wording if he wants) or keep separate
                  `question_merges.py --decide QM-04 merge [--wording "..."]` or `--decide QM-04 separate`; a pair kept separate is never proposed again
   python3 question_merges.py propose RUN:PAPER [RUN:PAPER ...] [--from-drafts] [--dry]    --from-drafts uses the drafted QUE titles instead of the extraction's wording
-  python3 question_merges.py --decide QM-04 merge|separate [--wording "..."]
+  python3 question_merges.py --decide QM-04 merge|separate|drop [--wording "..."] [--note "why"]   drop (JP, 2026-12-06): every question of the group is left out (not relevant); stored in dropped_questions
   python3 question_merges.py --status                                                     prints the groups still waiting for a decision (exit code 1 if any)
 node_names.node_stem() and write_nodes.py read the approved groups: the members share one page (the canonical question), every wording is kept as an alias and as a quote on that page."""
 import argparse, json, re, sys, csv
+from datetime import datetime
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import consolidate_questions as CQ, node_names as N, call_logger as cl, config as C
@@ -47,7 +48,8 @@ def questions_of(pairs, from_drafts=False):
     return out
 
 
-RULES = CQ.RULES
+RULES = ("Rules: use only the questions given, never invent one. Write the unified question for a reader who is not a specialist: everyday words, as general as the members allow, so that many studies can answer it. "
+         "Use LLMs and research reports; leave out method, tool, dataset, sample, field and comparison detail. Subtle differences mean do not merge. No em dashes. Short plain sentences.")
 
 
 def ask(run_id, prompt, max_tokens):
@@ -74,7 +76,7 @@ def judge(cluster, run_id, cap_left):
               'Decide whether they are true duplicates (same capability, same thing measured, same kind of subject) or only related. '
               'If any differ in a subtle way (different task, population, comparison, outcome), split them into separate subgroups instead of merging.\n'
               'Reply with exactly one JSON object and nothing else: {"subgroups":[{"members":["Q001","Q002"],"unified_question":"...","relation":"duplicate"|"related","reason":"one sentence"}]}. '
-              'Every key above must appear in exactly one subgroup. A subgroup of one member keeps its own wording as unified_question. For duplicates, unified_question must be one of the listed wordings, copied exactly (the clearest one); do not paraphrase and keep technical terms such as NLP models and LLMs.')
+              'Every key above must appear in exactly one subgroup. A subgroup of one member keeps its own wording as unified_question. For duplicates, unified_question is the most general wording that still fits every member: copy a listed wording only when it already has no method, sample or tool detail; otherwise rewrite it in the form of the canonical phrasings (for example: How accurately can LLMs evaluate research reports alignment with reporting guidelines?). Never merge questions about LLMs with questions about NLP models or language models; keep those in separate subgroups.')
     worst = cl.cost_usd(MODEL, len(prompt) // 3 + 200, 1500) or 0
     if worst > cap_left: sys.exit(f'stopping: worst case ${worst:.3f} would pass the cap')
     for attempt in (1, 2):   # one retry if the reply is not a JSON object
@@ -85,10 +87,26 @@ def judge(cluster, run_id, cap_left):
     
 
 
-def propose(pairs, from_drafts=False, dry=False, cap_usd=0.10, run_id=None, tsv_dir=None):
+import fcntl, contextlib
+@contextlib.contextmanager
+def _lock():
+    """JP, 2026-12-06: seven runs wrote the shared registry at the same time and overwrote each other's proposals. One writer at a time: the others wait for the lock."""
+    N.MERGES_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with open(str(N.MERGES_FILE) + '.lock', 'w') as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try: yield
+        finally: fcntl.flock(f, fcntl.LOCK_UN)
+
+
+def propose(*a, **k):
+    with _lock(): return _propose(*a, **k)
+
+
+def _propose(pairs, from_drafts=False, dry=False, cap_usd=0.10, run_id=None, tsv_dir=None):
     d = load_file(); new = questions_of(pairs, from_drafts); known = {(q['paper'], q['id']) for q in d.get('questions', [])}
     registry = {(q['paper'], q['id']): q for q in d.get('questions', [])}
     for q in new: registry[(q['paper'], q['id'])] = q   # the newest wording wins
+    for x in d.get('dropped_questions', []): registry.pop((x['paper'], x['id']), None)   # a question JP dropped is never proposed again
     allq = list(registry.values()); keys = {(q['paper'], q['id']) for q in new}
     S = CQ.embed([q['title'] for q in allq]); decided = {frozenset(map(tuple, p)) for p in d.get('human_separate', [])}
     grouped = {(m['paper'], m['id']) for g in d['groups'] for m in g['members'] if g['status'] in ('approved', 'proposed')}
@@ -137,14 +155,22 @@ def write_tsv(d, tsv_dir=None):
     for g in rows: print(f"| {g['id']} | " + '<br>'.join(f"{m['paper'].split('-')[0]} {m['id']}: {m['title']}" for m in g['members']) + f" | {g['canonical_title']} |")
 
 
-def decide(gid, verdict, wording=None):
+def decide(*a, **k):
+    with _lock(): return _decide(*a, **k)
+
+
+def _decide(gid, verdict, wording=None, note=None):
     d = load_file(); g = next((x for x in d['groups'] if x['id'] == gid), None)
     if not g: sys.exit(f'no group {gid}')
     if verdict == 'merge': g['status'] = 'approved'; g['approved_by'] = 'JP'; g['canonical_title'] = wording or g['canonical_title']
     elif verdict == 'separate':
         g['status'] = 'rejected'; g['rejected_by'] = 'JP'; ms = [(m['paper'], m['id']) for m in g['members']]
         d.setdefault('human_separate', []).extend([[list(a), list(b)] for i, a in enumerate(ms) for b in ms[i + 1:]])   # never proposed again
-    else: sys.exit('merge or separate')
+    elif verdict == 'drop':   # JP, 2026-12-06: the questions are not relevant to the overarching question; que_tier.py sets them to tertiary (left out) and propose() leaves them out of later clusters
+        g['status'] = 'dropped'; g['dropped_by'] = 'JP'; g['drop_note'] = note or ''
+        known = {(x['paper'], x['id']) for x in d.setdefault('dropped_questions', [])}
+        d['dropped_questions'].extend({'paper': m['paper'], 'id': m['id'], 'date': datetime.now().strftime('%Y-%m-%d'), 'by': 'JP', 'why': note or 'dropped at question merging'} for m in g['members'] if (m['paper'], m['id']) not in known)
+    else: sys.exit('merge, separate or drop')
     save_file(d); print(gid, '->', g['status'])
 
 
@@ -159,9 +185,9 @@ def propose_for_run(M):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0]); ap.add_argument('cmd', nargs='?', default='', help='propose'); ap.add_argument('pairs', nargs='*')
-    ap.add_argument('--from-drafts', action='store_true'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--decide', nargs=2, metavar=('GROUP', 'merge|separate')); ap.add_argument('--wording'); ap.add_argument('--status', action='store_true'); a = ap.parse_args()
+    ap.add_argument('--from-drafts', action='store_true'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--decide', nargs=2, metavar=('GROUP', 'merge|separate|drop')); ap.add_argument('--wording'); ap.add_argument('--note'); ap.add_argument('--status', action='store_true'); a = ap.parse_args()
     cl.load_env()
-    if a.decide: return decide(a.decide[0], a.decide[1], a.wording)
+    if a.decide: return decide(a.decide[0], a.decide[1], a.wording, a.note)
     if a.status:
         p = pending(); print('waiting for a decision:', ', '.join(p) if p else 'none'); sys.exit(1 if p else 0)
     if a.cmd == 'propose': propose(a.pairs, a.from_drafts, a.dry)

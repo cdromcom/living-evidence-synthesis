@@ -1,0 +1,1454 @@
+{
+ "status": "test, not validated",
+ "citekey": "wahleHowLargeLanguage2022",
+ "citekey_resolution": {
+  "citekey": "wahleHowLargeLanguage2022",
+  "how": "generated",
+  "doi": "10.18653/v1/2022.emnlp-main.62",
+  "evidence": "new to the vault; made from openalex metadata",
+  "meta": {
+   "doi": "10.18653/v1/2022.emnlp-main.62",
+   "arxiv_id": null,
+   "first_author": "wahle",
+   "title": "How Large Language Models are Transforming Machine-Paraphrase Plagiarism",
+   "year": "2022"
+  }
+ },
+ "run_id": "2026-12-05_o1b-m3",
+ "paper_folder": "Wahle-et-al-2022-How-Large-Language-Models-are-T",
+ "source_pdf": {
+  "file": "sysrev/dgraph/source/pdfs/off-shoot-papers/open-data/M3-plagiarism-and-ai-text-detection/Wahle et al. - 2022 - How Large Language Models are Transforming Machine-Paraphrase Plagiarism.pdf",
+  "sha256": "5151ee97e3d0036431dcb36bf71241df9080eb279f266b18ebe2c844db63034a"
+ },
+ "model": {
+  "id": "gpt-6.2-sol",
+  "display": "GPT-6.2 Sol",
+  "effort": "medium",
+  "mode": "batch"
+ },
+ "prompt": {
+  "id": "src-write-v3",
+  "file": "pipeline/prompts/src-write-v3.md",
+  "sha256": "63b9657bfc7fbe3f6df003edb87aadcffa79640035bc8ebf71533f41a76f3662",
+  "saved_answer": false
+ },
+ "judge": {
+  "id": "gemini-4-neon",
+  "display": "Gemini 4 Neon",
+  "effort": "medium",
+  "mode": "batch",
+  "prompt": "src-judge-v1",
+  "verdicts": {}
+ },
+ "cost": {
+  "tokens_in": 54381,
+  "tokens_out": 2799,
+  "usd_batch_price": 0.0684,
+  "judge_usd_batch_price": 0.0,
+  "tools_usd_batch_price": 0.0039,
+  "seconds_submit_to_answer": 124.7
+ },
+ "date_utc": "2026-12-06T20:35:52+00:00",
+ "summary": {
+  "flags_for_human_examination": 23,
+  "numbers": {
+   "found_in_paper": 61
+  },
+  "quotes": {
+   "located": 4
+  },
+  "quote_page_mismatch": 0,
+  "unknown_node_ids": [],
+  "nodes_not_linked": [],
+  "tables": [
+   {
+    "line": 39,
+    "status": "checked",
+    "matched": 28,
+    "cells": 28
+   }
+  ],
+  "style_flags": 0,
+  "cited_numbers": {
+   "uncited": 6,
+   "ok": 6,
+   "not_on_cited_page": 10
+  },
+  "copied_tables": 1,
+  "summary_words": 112,
+  "writing_rules_pass": false,
+  "embeds": {
+   "resolved": 1
+  }
+ },
+ "scope": {
+  "kept": [],
+  "left_out": [
+   "C-C1",
+   "C-C2",
+   "C-C3",
+   "C-C4",
+   "C-C5",
+   "E-F1",
+   "E-F10",
+   "E-F11",
+   "E-F12",
+   "E-F13",
+   "E-F14",
+   "E-F15",
+   "E-F16",
+   "E-F17",
+   "E-F18",
+   "E-F19",
+   "E-F2",
+   "E-F20",
+   "E-F21",
+   "E-F22",
+   "E-F23",
+   "E-F24",
+   "E-F25",
+   "E-F26",
+   "E-F27",
+   "E-F28",
+   "E-F29",
+   "E-F3",
+   "E-F30",
+   "E-F31",
+   "E-F32",
+   "E-F33",
+   "E-F34",
+   "E-F35",
+   "E-F36",
+   "E-F37",
+   "E-F38",
+   "E-F39",
+   "E-F4",
+   "E-F40",
+   "E-F41",
+   "E-F42",
+   "E-F43",
+   "E-F5",
+   "E-F6",
+   "E-F7",
+   "E-F8",
+   "E-F9",
+   "Q-Q1",
+   "Q-Q2",
+   "Q-Q3",
+   "Q-Q4",
+   "Q-Q5",
+   "Q-Q6",
+   "Q-Q7",
+   "V-V1",
+   "V-V2",
+   "V-V3",
+   "V-V4",
+   "V-V5",
+   "V-V6",
+   "V-V7",
+   "V-V8"
+  ],
+  "rule": "QUE primary; CLM supports or refutes a primary QUE; EVD supports or refutes a kept CLM; CVT applies to a kept EVD (JP link model, 2026-12-05)"
+ },
+ "tools_grouping": {
+  "model": "claude-sonnet-5-5",
+  "prompt": "src-tools-v1",
+  "groups": {
+   "LLMs": 1,
+   "PLMs": 2,
+   "Scripts & Packages": 2,
+   "Platforms & Apps": 3
+  }
+ },
+ "flags_for_human_examination": [
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word BLEU"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word PPDB"
+  },
+  {
+   "kind": "writing_rules",
+   "what": "all-caps word ROUGE"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.1', '4,', '957', '958'] has no table, figure or page citation",
+   "context": "**Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 an"
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['200,000', '105', '3,', '3.2'] has no table, figure or page citation",
+   "context": "**Sample.** The authors report a benchmark of 200,000 examples and a human study with 105 participants (Section 3, p. 954; Section 3.2, p. 955)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['3.1', '4,', '957'] has no table, figure or page citation",
+   "context": "Prompt the generators with human rewrite examples from P4P, a collection of plagiarism cases, and PPDB, the Paraphrase Database (Sections 3.1 and 4, pp. 955, 957)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['67', '65'] not printed in ['Table 4, p. 958']",
+   "context": "**Primary: Readers spotted simpler rewrites more often.** Mean accuracy in distinguishing rewrites from originals was 82% for SpinnerChief, 67% for BERT, and 65% for RoBE"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['56'] not printed in ['Table 4, p. 958']",
+   "context": "**Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrite "
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['49', '55', '50', '4,', '4,'] has no table, figure or page citation",
+   "context": "The GPT-3 confidence interval of 49%–55% includes the paper’s 50% chance benchmark (Table 4, p. 958; Section 4, p. 957)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['3.98', '4.21', '3.81'] not printed in ['Table 5, p. 958']",
+   "context": "**Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coherence"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['3.92', '3.60', '3.72'] not printed in ['Table 5, p. 958']",
+   "context": "GPT-3 rewrites averaged 3.92, 3.60, and 3.72, respectively (Table 5, p. 958)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['3.73', '3.72'] not printed in ['Table 5, p. 958']",
+   "context": "BERT rewrites slightly exceeded GPT-3 rewrites on coherence, 3.73 versus 3.72, despite trailing on clarity and fluency (Table 5, p. 958)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['83.20', '87.21'] not printed in ['Table 6, p. 959']",
+   "context": "The GPT-3 detector reached 83.20% on SpinnerChief rewrites and 87.21% on BERT rewrites from arXiv (Table 6, p. 959)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['48.90', '50.30'] not printed in ['Table 6, p. 959']",
+   "context": "**Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for random "
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['54.70', '78.34'] not printed in ['Table 6, p. 959']",
+   "context": "On arXiv, Longformer scored 54.70% macro-F1 on GPT-3 rewrites, compared with 78.34% on SpinnerChief rewrites (Table 6, p. 959)."
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['66.52', '64.38', '65.79'] not printed in ['Table 6, p. 959']",
+   "context": "**Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. 95"
+  },
+  {
+   "kind": "citation",
+   "what": "number(s) ['59.80', '61.42', '62.72'] not printed in ['Table 6, p. 959']",
+   "context": "T5 scored 59.80%, 61.42%, and 62.72% on the same task, respectively (Table 6, p. 959)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['0.66', '0.79', '0.41'] has no table, figure or page citation",
+   "context": "For rewrite quality ratings, kappa was 0.66 within the expert group and 0.79 within the Mechanical Turk group, compared with 0.41 between groups (Appendix A.2, p. 962)."
+  },
+  {
+   "kind": "citation",
+   "what": "sentence with number(s) ['5,'] has no table, figure or page citation",
+   "context": "**The abstract and quality table differ.** The abstract’s rounded quality ratings match the original passages in the table rather than the GPT-3 row (Section Abstract, p."
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 3: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 4: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 5: crop not made (no table box found next to the caption)"
+  },
+  {
+   "kind": "screenshot",
+   "what": "table 6: crop not made (no table box found next to the caption)"
+  }
+ ],
+ "validation": {
+  "writing_rules": {
+   "no_emdash": true,
+   "all_caps_words": [
+    "BLEU",
+    "PPDB",
+    "ROUGE"
+   ],
+   "pass": false
+  },
+  "links": {
+   "used": [],
+   "unknown_ids": [],
+   "not_linked": [],
+   "removed_outside_node_lists": []
+  },
+  "numbers": [
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 "
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 "
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "- **Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 "
+   },
+   {
+    "number": "957",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 "
+   },
+   {
+    "number": "958",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 "
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     11
+    ],
+    "context": "- **Tools.** PlagScan checked for matching text. The authors treated a text match greater than 50% as a positive result (Section 4, p. 958)."
+   },
+   {
+    "number": "1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     12
+    ],
+    "context": "- **Tools.** Amazon Mechanical Turk recruited readers. The quality survey used a 1-to-5 scale for clarity, fluency, and coherence (Table 5, p. 958)."
+   },
+   {
+    "number": "5",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     6,
+     7,
+     8
+    ],
+    "context": "- **Tools.** Amazon Mechanical Turk recruited readers. The quality survey used a 1-to-5 scale for clarity, fluency, and coherence (Table 5, p. 958)."
+   },
+   {
+    "number": "200,000",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "- **Sample.** The authors report a benchmark of 200,000 examples and a human study with 105 participants (Section 3, p. 954; Section 3.2, p. 955)."
+   },
+   {
+    "number": "105",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     4,
+     11
+    ],
+    "context": "- **Sample.** The authors report a benchmark of 200,000 examples and a human study with 105 participants (Section 3, p. 954; Section 3.2, p. 955)."
+   },
+   {
+    "number": "138",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4
+    ],
+    "context": "- **Sample.** The authors excluded 138 assessments for quality concerns but did not give a clear final count for each human experiment (Section 3.2, p. 955)."
+   },
+   {
+    "number": "3.1",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     3
+    ],
+    "context": "1. Prompt the generators with human rewrite examples from P4P, a collection of plagiarism cases, and PPDB, the Paraphrase Database (Sections 3.1 and 4, pp. 955, 957)."
+   },
+   {
+    "number": "4,",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     4,
+     5,
+     7,
+     8,
+     9
+    ],
+    "context": "1. Prompt the generators with human rewrite examples from P4P, a collection of plagiarism cases, and PPDB, the Paraphrase Database (Sections 3.1 and 4, pp. 955, 957)."
+   },
+   {
+    "number": "957",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "1. Prompt the generators with human rewrite examples from P4P, a collection of plagiarism cases, and PPDB, the Paraphrase Database (Sections 3.1 and 4, pp. 955, 957)."
+   },
+   {
+    "number": "500",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- **Primary: Larger models preserved more meaning.** Across 500 random PPDB examples, larger versions of each model scored higher on semantic similarity to the original t"
+   },
+   {
+    "number": "500",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     6
+    ],
+    "context": "- **Primary: Human and machine rewrites scored closest.** Across 500 PPDB pairs, mean BERTScore was 81% between human and machine rewrites (Section 4, p. 957). Machine re"
+   },
+   {
+    "number": "81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6
+    ],
+    "context": "- **Primary: Human and machine rewrites scored closest.** Across 500 PPDB pairs, mean BERTScore was 81% between human and machine rewrites (Section 4, p. 957). Machine re"
+   },
+   {
+    "number": "79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- **Primary: Human and machine rewrites scored closest.** Across 500 PPDB pairs, mean BERTScore was 81% between human and machine rewrites (Section 4, p. 957). Machine re"
+   },
+   {
+    "number": "76",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- **Primary: Human and machine rewrites scored closest.** Across 500 PPDB pairs, mean BERTScore was 81% between human and machine rewrites (Section 4, p. 957). Machine re"
+   },
+   {
+    "number": "82",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- **Primary: Readers spotted simpler rewrites more often.** Mean accuracy in distinguishing rewrites from originals was 82% for SpinnerChief, 67% for BERT, and 65% for Ro"
+   },
+   {
+    "number": "67",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: Readers spotted simpler rewrites more often.** Mean accuracy in distinguishing rewrites from originals was 82% for SpinnerChief, 67% for BERT, and 65% for Ro"
+   },
+   {
+    "number": "65",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: Readers spotted simpler rewrites more often.** Mean accuracy in distinguishing rewrites from originals was 82% for SpinnerChief, 67% for BERT, and 65% for Ro"
+   },
+   {
+    "number": "56",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7,
+     9,
+     10
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "53",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     6,
+     7,
+     10
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "49",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "55",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     6,
+     7
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "50",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     4,
+     6,
+     7,
+     8,
+     11
+    ],
+    "context": "- **Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrit"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3.98",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "4.21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3.81",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3.92",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3.60",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coheren"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: Quality rankings depended on the dimension.** SpinnerChief rewrites had the lowest mean ratings for clarity, fluency, and coherence (Table 5, p. 958). BERT r"
+   },
+   {
+    "number": "3.73",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: Quality rankings depended on the dimension.** SpinnerChief rewrites had the lowest mean ratings for clarity, fluency, and coherence (Table 5, p. 958). BERT r"
+   },
+   {
+    "number": "3.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     7
+    ],
+    "context": "- **Primary: Quality rankings depended on the dimension.** SpinnerChief rewrites had the lowest mean ratings for clarity, fluency, and coherence (Table 5, p. 958). BERT r"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: Automated detection depended on the generator.** Macro-F1 gives equal weight to each class and balances precision and recall. The GPT-3 detector reached 83.2"
+   },
+   {
+    "number": "83.20",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: Automated detection depended on the generator.** Macro-F1 gives equal weight to each class and balances precision and recall. The GPT-3 detector reached 83.2"
+   },
+   {
+    "number": "87.21",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: Automated detection depended on the generator.** Macro-F1 gives equal weight to each class and balances precision and recall. The GPT-3 detector reached 83.2"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for rando"
+   },
+   {
+    "number": "48.90",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for rando"
+   },
+   {
+    "number": "50.30",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for rando"
+   },
+   {
+    "number": "54.70",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for rando"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for rando"
+   },
+   {
+    "number": "78.34",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for rando"
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "66.52",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "64.38",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "65.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "59.80",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "61.42",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "62.72",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     8
+    ],
+    "context": "- **Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. "
+   },
+   {
+    "number": "0.66",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- **Secondary: Experts and other readers rated differently.** Kappa measures agreement beyond chance. For rewrite quality ratings, kappa was 0.66 within the expert group "
+   },
+   {
+    "number": "0.79",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     5,
+     11,
+     12
+    ],
+    "context": "- **Secondary: Experts and other readers rated differently.** Kappa measures agreement beyond chance. For rewrite quality ratings, kappa was 0.66 within the expert group "
+   },
+   {
+    "number": "0.41",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     11
+    ],
+    "context": "- **Secondary: Experts and other readers rated differently.** Kappa measures agreement beyond chance. For rewrite quality ratings, kappa was 0.66 within the expert group "
+   },
+   {
+    "number": "3",
+    "status": "found_in_paper",
+    "pdf_pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "context": "- **The abstract and quality table differ.** The abstract’s rounded quality ratings match the original passages in the table rather than the GPT-3 row (Section Abstract, "
+   }
+  ],
+  "quotes": [
+   {
+    "quote": "the classification from our language models currently does not provide references or sources for their results",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "959"
+    ],
+    "cited_printed": "959",
+    "page_ok": true
+   },
+   {
+    "quote": "Table 6 shows the average F1-macro except for the human baseline, which shows accuracy.",
+    "found": true,
+    "pdf_pages": [
+     7
+    ],
+    "printed_pages": [
+     "958"
+    ],
+    "cited_printed": "958",
+    "page_ok": true
+   },
+   {
+    "quote": "While original contents achieve the highest rating for all three dimensions, the largest version of GPT-3 achieves similar ratings.",
+    "found": true,
+    "pdf_pages": [
+     6
+    ],
+    "printed_pages": [
+     "957"
+    ],
+    "cited_printed": "957",
+    "page_ok": true
+   },
+   {
+    "quote": "we did not detail the similarities and differences between human- and machine-generated paraphrases.",
+    "found": true,
+    "pdf_pages": [
+     8
+    ],
+    "printed_pages": [
+     "959"
+    ],
+    "cited_printed": "959",
+    "page_ok": true
+   }
+  ],
+  "embeds": [],
+  "summary": {
+   "present": true,
+   "words": 112,
+   "in_range": true,
+   "citations": 0,
+   "ok": true
+  },
+  "tables": [
+   {
+    "line": 39,
+    "status": "checked",
+    "table": "3",
+    "pdf_page": 5,
+    "printed_page": "956",
+    "cells": 28,
+    "matched": 28,
+    "by_result": {
+     "exact": 28
+    },
+    "mismatches": [],
+    "parser_used": "mineru",
+    "error": null
+   }
+  ],
+  "style": [],
+  "cited_numbers": [
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.1",
+     "4,",
+     "957",
+     "958"
+    ],
+    "sentence": "**Tools.** T5 and GPT-3 generated rewrites and classified passages using a few examples in the prompt rather than task-specific fine-tuning for detection (Sections 3.1 an"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "50"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4, p. 958"
+    ],
+    "sentence": "The authors treated a text match greater than 50% as a positive result (Section 4, p. 958)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "1"
+    ],
+    "missing": [],
+    "cited": [
+     "Table 5, p. 958"
+    ],
+    "sentence": "The quality survey used a 1-to-5 scale for clarity, fluency, and coherence (Table 5, p. 958)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "200,000",
+     "105",
+     "3,",
+     "3.2"
+    ],
+    "sentence": "**Sample.** The authors report a benchmark of 200,000 examples and a human study with 105 participants (Section 3, p. 954; Section 3.2, p. 955)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "138"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 3.2, p. 955"
+    ],
+    "sentence": "**Sample.** The authors excluded 138 assessments for quality concerns but did not give a clear final count for each human experiment (Section 3.2, p. 955)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "3.1",
+     "4,",
+     "957"
+    ],
+    "sentence": "Prompt the generators with human rewrite examples from P4P, a collection of plagiarism cases, and PPDB, the Paraphrase Database (Sections 3.1 and 4, pp. 955, 957)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "500"
+    ],
+    "missing": [],
+    "cited": [
+     "Figure 1, p. 956"
+    ],
+    "sentence": "**Primary: Larger models preserved more meaning.** Across 500 random PPDB examples, larger versions of each model scored higher on semantic similarity to the original tha"
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "500",
+     "81"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4, p. 957"
+    ],
+    "sentence": "**Primary: Human and machine rewrites scored closest.** Across 500 PPDB pairs, mean BERTScore was 81% between human and machine rewrites (Section 4, p. 957)."
+   },
+   {
+    "status": "ok",
+    "numbers": [
+     "79",
+     "76"
+    ],
+    "missing": [],
+    "cited": [
+     "Section 4, p. 957"
+    ],
+    "sentence": "Machine rewrites scored 79% against originals, compared with 76% for human rewrites against originals (Section 4, p. 957)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "82",
+     "67",
+     "65"
+    ],
+    "missing": [
+     "67",
+     "65"
+    ],
+    "cited": [
+     "Table 4, p. 958"
+    ],
+    "sentence": "**Primary: Readers spotted simpler rewrites more often.** Mean accuracy in distinguishing rewrites from originals was 82% for SpinnerChief, 67% for BERT, and 65% for RoBE"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "56",
+     "53"
+    ],
+    "missing": [
+     "56"
+    ],
+    "cited": [
+     "Table 4, p. 958"
+    ],
+    "sentence": "**Primary: Readers struggled with large-model rewrites.** Excluding “I don’t know” answers, mean accuracy was 56% for T5 and 53% for GPT-3 on the original-versus-rewrite "
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "49",
+     "55",
+     "50",
+     "4,",
+     "4,"
+    ],
+    "sentence": "The GPT-3 confidence interval of 49%–55% includes the paper’s 50% chance benchmark (Table 4, p. 958; Section 4, p. 957)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3.98",
+     "4.21",
+     "3.81"
+    ],
+    "missing": [
+     "3.98",
+     "4.21",
+     "3.81"
+    ],
+    "cited": [
+     "Table 5, p. 958"
+    ],
+    "sentence": "**Primary: GPT-3 rewrites rated lower on fluency.** On the quality survey, original Wikipedia passages averaged 3.98 for clarity, 4.21 for fluency, and 3.81 for coherence"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3.92",
+     "3.60",
+     "3.72"
+    ],
+    "missing": [
+     "3.92",
+     "3.60",
+     "3.72"
+    ],
+    "cited": [
+     "Table 5, p. 958"
+    ],
+    "sentence": "GPT-3 rewrites averaged 3.92, 3.60, and 3.72, respectively (Table 5, p. 958)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "3.73",
+     "3.72"
+    ],
+    "missing": [
+     "3.73",
+     "3.72"
+    ],
+    "cited": [
+     "Table 5, p. 958"
+    ],
+    "sentence": "BERT rewrites slightly exceeded GPT-3 rewrites on coherence, 3.73 versus 3.72, despite trailing on clarity and fluency (Table 5, p. 958)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "83.20",
+     "87.21"
+    ],
+    "missing": [
+     "83.20",
+     "87.21"
+    ],
+    "cited": [
+     "Table 6, p. 959"
+    ],
+    "sentence": "The GPT-3 detector reached 83.20% on SpinnerChief rewrites and 87.21% on BERT rewrites from arXiv (Table 6, p. 959)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "48.90",
+     "50.30"
+    ],
+    "missing": [
+     "48.90",
+     "50.30"
+    ],
+    "cited": [
+     "Table 6, p. 959"
+    ],
+    "sentence": "**Primary: Conventional detectors hovered near random guessing.** On GPT-3 rewrites from student theses, PlagScan scored 48.90% macro-F1, compared with 50.30% for random "
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "54.70",
+     "78.34"
+    ],
+    "missing": [
+     "54.70",
+     "78.34"
+    ],
+    "cited": [
+     "Table 6, p. 959"
+    ],
+    "sentence": "On arXiv, Longformer scored 54.70% macro-F1 on GPT-3 rewrites, compared with 78.34% on SpinnerChief rewrites (Table 6, p. 959)."
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "66.52",
+     "64.38",
+     "65.79"
+    ],
+    "missing": [
+     "66.52",
+     "64.38",
+     "65.79"
+    ],
+    "cited": [
+     "Table 6, p. 959"
+    ],
+    "sentence": "**Primary: The generator best detected its rewrites.** On GPT-3 rewrites, GPT-3 scored 66.52% macro-F1 on arXiv, 64.38% on theses, and 65.79% on Wikipedia (Table 6, p. 95"
+   },
+   {
+    "status": "not_on_cited_page",
+    "numbers": [
+     "59.80",
+     "61.42",
+     "62.72"
+    ],
+    "missing": [
+     "59.80",
+     "61.42",
+     "62.72"
+    ],
+    "cited": [
+     "Table 6, p. 959"
+    ],
+    "sentence": "T5 scored 59.80%, 61.42%, and 62.72% on the same task, respectively (Table 6, p. 959)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "0.66",
+     "0.79",
+     "0.41"
+    ],
+    "sentence": "For rewrite quality ratings, kappa was 0.66 within the expert group and 0.79 within the Mechanical Turk group, compared with 0.41 between groups (Appendix A.2, p. 962)."
+   },
+   {
+    "status": "uncited",
+    "numbers": [
+     "5,"
+    ],
+    "sentence": "**The abstract and quality table differ.** The abstract’s rounded quality ratings match the original passages in the table rather than the GPT-3 row (Section Abstract, p."
+   }
+  ],
+  "table_count": {
+   "tables": 1,
+   "ok": true
+  },
+  "judge": {
+   "model": "gemini-4-neon",
+   "prompt": "src-judge-v1",
+   "verdicts": null,
+   "run": false
+  }
+ },
+ "page_parts": {
+  "quality_export": true,
+  "node_notes": {},
+  "grounding": [
+   {
+    "cited": "table 3",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 4",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 5",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "table 6",
+    "error": "no table box found next to the caption"
+   },
+   {
+    "cited": "figure 1",
+    "file": "wahleHowLargeLanguage2022-src-figure1-p5.png",
+    "pdf_page": 5,
+    "bbox": [
+     300.1,
+     254.0,
+     530.4,
+     465.2
+    ],
+    "caption": "Figure 1: Paraphrasing similarity scores for a sample of the dataset with different model sizes of GPT-3 and T5.",
+    "method": "images and drawings next to the caption",
+    "pixels": [
+     641,
+     588
+    ]
+   }
+  ],
+  "grounding_placed": [
+   "figure 1"
+  ],
+  "quality": {
+   "rows": 65,
+   "keys": [
+    "S-01",
+    "S-02",
+    "S-03",
+    "S-04",
+    "S-05",
+    "S-06",
+    "S-07",
+    "S-08",
+    "S-09",
+    "S-10",
+    "S-11",
+    "S-12",
+    "S-13",
+    "S-14",
+    "S-15",
+    "S-16",
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22",
+    "S-23",
+    "S-24",
+    "S-25",
+    "S-26",
+    "S-27",
+    "S-28",
+    "S-29",
+    "S-30",
+    "S-31",
+    "S-32",
+    "S-33",
+    "S-34",
+    "S-35",
+    "S-36",
+    "S-37",
+    "S-38",
+    "S-39",
+    "S-40",
+    "S-41",
+    "S-42",
+    "S-43",
+    "S-44",
+    "S-45",
+    "S-46",
+    "S-47",
+    "S-48",
+    "S-49",
+    "S-50",
+    "S-51",
+    "S-52",
+    "S-53",
+    "S-54",
+    "S-55",
+    "S-56",
+    "S-57",
+    "S-58",
+    "S-59",
+    "S-60",
+    "S-61",
+    "S-62",
+    "S-63",
+    "S-64",
+    "S-65"
+   ],
+   "quotes_not_located": []
+  },
+  "embeds_resolved": [
+   {
+    "embed": "wahleHowLargeLanguage2022-src-figure1-p5.png",
+    "found": true
+   }
+  ]
+ },
+ "timing_seconds": {
+  "src_write_wait": 124.7,
+  "src_judge_wait": 0.0,
+  "src_local": 11.1,
+  "src_paper": 135.8
+ }
+}

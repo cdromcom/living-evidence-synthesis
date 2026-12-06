@@ -59,6 +59,7 @@ Tabs described in `docs/LOG-Screening.md`: "Candidates by source: <source>" (Eli
 | Costs | cost per model and per paper |
 
 ## 4. Rules for all review sheets
+- **Header notes are mandatory and automatic (JP, 2026-12-05).** Every column header carries a cell comment with a plain-language description of the variable and its values (units, allowed values, what a blank means, who fills it). `sheet_style.polish` adds them from `pipeline/config/column_notes.json` (or `polish(..., notes={header: text})`), prints `NO HEADER NOTE: <sheet> / <header>` to stderr and records the header in `sheet_style.MISSING_NOTES` when a description is missing; `selftest.py` fails then. Add the entry to `column_notes.json` whenever a sheet or column is added.
 - Data comes from the run folder (`pipeline/runs/<run>/`), never typed by hand; the sheet is rebuilt, not edited, except in JP's columns.
 - Local file paths stay out of the public repository. Abstracts and labels may be in the repository; PDFs never (JP's standing rule, 2026-12-04; for example the whole-library screening table `pipeline/screening/2026-11-25_Zotero-all-libraries/data/papers_categories-and-model-votes.tsv` is in the repository with its abstracts). Sheets are private Google Sheets.
 - Every row has a stable id (paper, node, finding, rater) so JP's labels can be merged into a rebuilt sheet.

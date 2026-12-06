@@ -28,9 +28,11 @@ def _save(d):
     QS.FILE.write_text(json.dumps(d, indent=1, ensure_ascii=False), encoding='utf-8')
 
 
-def propose_run(M, cap=0.5):
+def propose_run(M, cap=1.0):   # JP, 2026-12-06: $1.00 (was $0.50), as the other helpers
     """One Sonnet batch for the papers of the run that have no entry yet; an entry that exists (proposed or confirmed) is left alone. Returns the list of papers proposed."""
     run = M.m['run_id']; todo = {}; reqs = {}; dirs = {}
+    mf = C.VAULT / 'pipeline' / 'provenance' / 'question-merges.json'
+    DROPPED = {(x['paper'], x['id']): x.get('why', '') for x in json.loads(mf.read_text(encoding='utf-8')).get('dropped_questions', [])} if mf.exists() else {}
     rq = json.loads((C.VAULT / 'pipeline' / 'provenance' / 'overarching-rq.json').read_text(encoding='utf-8'))
     for k in _papers(M):
         if QS.entry_for_run(run, k)[0]: continue
@@ -38,7 +40,7 @@ def propose_run(M, cap=0.5):
         ques = [{'id': i, 'wording': n.get('title') or n.get('original_wording'), 'evidence_answering_it': sum(1 for e in nodes.values() if e['type'] == 'EVD' and i in (e.get('answers_QUE') or []))} for i, n in nodes.items() if n['type'] == 'QUE']
         if not ques: continue
         todo[k] = (inp, ques); dirs[k] = inp['paper_dir']
-        text = 'OVERARCHING_RQ\n' + json.dumps({'long': rq['long'], 'picost': rq['picost']}, ensure_ascii=False) + '\n\nQUESTIONS\n' + json.dumps(ques, ensure_ascii=False)
+        text = 'OVERARCHING_RQ\n' + json.dumps({'long': rq['long'], 'pirdot': rq['pirdot']}, ensure_ascii=False) + '\n\nQUESTIONS\n' + json.dumps(ques, ensure_ascii=False)
         reqs[k] = L.Req(f'{k}__{STAGE}', MODEL, text, system=WS.system_prompt(PROMPT_FILE), effort=EFFORT, max_tokens=MAX_TOKENS)
     if not reqs: print('question tiers: every paper of this run has an entry already'); return []
     t0 = datetime.now(timezone.utc); res, _, secs = WS.run_stage(run, STAGE, MODEL, EFFORT, PROMPT_FILE, reqs, dirs, MAX_TOKENS, cap); d = QS.load(); done = []
@@ -49,6 +51,8 @@ def propose_run(M, cap=0.5):
         if miss: print(f'question tiers: the model gave no tier for {miss} in {k}; nothing stored for this paper'); continue
         r = CR.resolve(inp['picost']['paper'], k); ck = r['citekey'] or k
         d[ck] = {'run': run, 'paper_folder': k, 'confirmed_by': None, 'proposed_by': f'{MODEL}, que-tier-v2', 'questions': {q['id']: ans[q['id']] for q in ques}}; done.append(k)
+        for q, v in d[ck]['questions'].items():   # a question JP dropped at question merging is proposed as tertiary (left out), with his reason
+            if (k, q) in DROPPED: v.update({'tier': 'tertiary', 'dropped': True, 'reason': 'Dropped by JP at question merging: ' + DROPPED[(k, q)]})
     _save(d)
     M.m.setdefault('stage_log', {})[STAGE] = {'status': 'done', 'mode': 'batch', 'started': t0.isoformat(timespec='seconds'), 'ended': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'job': {'n': len(reqs)},
                                               'note': 'proposed by que_tier.py; a person confirms the tiers at the review stop question_tiers'}; M.save()
@@ -106,7 +110,7 @@ def main(a):
     if a[:1] == ['confirm']:
         d = QS.load(); d[a[1]]['confirmed_by'] = a[2]; _save(d); print('confirmed', a[1]); return
     M = LR.Manifest(a[1]); cl.load_env()
-    if a[0] == 'propose': propose_run(M, float(a[a.index('--cap-usd') + 1]) if '--cap-usd' in a else 0.5)
+    if a[0] == 'propose': propose_run(M, float(a[a.index('--cap-usd') + 1]) if '--cap-usd' in a else 1.0)
     elif a[0] == 'review':
         if review(M, a[a.index('--by') + 1] if '--by' in a else None): print(f'every paper of {M.m["run_id"]} is confirmed; resume the run with: python3 lives_run.py --resume {M.m["run_id"]} --approve question_tiers')
     elif a[0] == 'status':

@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import call_logger as cl, que_scope as QS, lives_stages as LS
 
 HEAD = ['run', 'paper', 'from', 'from type', 'from text', 'link', 'to', 'to text', 'reason (model)', 'doubt (model)', 'JP: link decision (keep / remove / change)', 'JP: new target id', 'JP: corrected reason', 'JP: note']
-KIND = {'answers_QUE': 'answers question', 'supports_EVD': 'supports evidence', 'supports': 'rests on evidence', 'applies_to': 'applies to evidence'}
+KIND = {'answers_QUE': 'claim to question', 'supports': 'evidence to claim'}   # JP, 2026-12-05: only two kinds of link exist: a CLM supports or refutes a QUE, an EVD supports or refutes a CLM. Other links stored in drafts.json are not reviewed.
 FIELD = {'EVD': 'statement', 'CLM': 'statement', 'QUE': 'title', 'CVT': 'limitation'}
 OK = ('keep', 'remove', 'change')
 
@@ -40,7 +40,7 @@ def rows(M):
         d = json.loads(f.read_text(encoding='utf-8')); nodes = {i: v['node'] for i, v in d['finals'].items()}; kept = _kept(M, ck, nodes)
         for i, n in nodes.items():
             if i not in kept: continue
-            for k in LS.LINK_KEYS:
+            for k in (LS.LINK_KEYS if False else ('answers_QUE', 'supports') if n['type'] == 'CLM' else ()):
                 for to in n.get(k) or []:
                     t = nodes.get(to) or {}; dec = (n.get('jp_link_review') or {}).get(to) or {}
                     out.append({'run': M.m['run_id'], 'paper': ck, 'from': i, 'from type': n['type'], 'from text': _text(n), 'link': KIND[k], 'to': to, 'to text': _text(t), 'reason': (n.get('link_reasons') or {}).get(to, ''), 'doubt': (n.get('link_doubts') or {}).get(to, ''), 'dec': dec})

@@ -21,12 +21,34 @@ run_id: 2026-11-27_batch04
 tags:
   - "dg/cvt"
   - "paper/tyserAIDrivenReviewSystems2024"
+  - "appraisal/construct-validity/some-concerns"
+  - "appraisal/internal-validity/high-risk"
+  - "appraisal/external-validity/some-concerns"
+  - "appraisal/statistical-rigor/high-risk"
+  - "trust/reproducibility/some-concerns"
+  - "rigor/baseline-adequacy/addressed"
+  - "rigor/human-baseline/partial"
+  - "rigor/train-dev-test/not-addressed"
+  - "rigor/ablation-experiments/addressed"
+  - "rigor/confidence-intervals/partial"
+  - "rigor/chance-corrected-metrics/not-addressed"
+  - "rigor/multiple-comparisons/not-addressed"
+  - "rigor/data-leakage/not-addressed"
+  - "rigor/statistical-power/not-justified"
+  - "rigor/study-type/exploratory"
+  - "transparency/effect-size/addressed"
+  - "transparency/exact-p-values/not-addressed"
+  - "integrity/spin/not-addressed"
 page: "7"
 check_detail_check: "pass (supported; by another model)"
 check_writing_rules: "pass"
 check_review_status: "pass"
 drafted_by: "sol"
 checked_by: "scripts and decision models only; no human has read this page"
+cssclasses:
+  - dg-node
+appraisal_overall: L1-M4-H6
+tripod_llm_pct: 49pct
 ---
 
 ## Source
@@ -41,7 +63,7 @@ Predictions of which review people will prefer may not generalize because differ
 
 > [!info] Quotes
 >
-> "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews." (Tyser et al., 2024, p. 7, Section 5)
+> "A problem with applying the prediction of human preferences to reviews is that different people may prefer different reviews."<span class="cite" data-cite="Tyser et al., 2024, p. 7, Section 5">1</span>
 
 > [!grounding]- Grounding screenshot: quote, p. 7
 > **Caption:** The quote from Tyser et al., 2024, p. 7, Section 5, highlighted on the page.
@@ -76,3 +98,36 @@ Predictions of which review people will prefer may not generalize because differ
 >
 > **Role:** extracted and drafted this node from the PDF · **Sections:** all · **Checked by:** not yet human-checked
 > Run 2026-11-27_batch04 (`pipeline/runs/<run>/`: `calls.jsonl`, `responses/`) · [[pipeline/provenance/AI-disclosure|full AI disclosure (GAMER)]]
+
+<!-- properties-table -->
+<details class="provenance-quiet">
+<summary>Properties (every value in the Properties panel above)</summary>
+
+| Property | Value |
+| --- | --- |
+| `NodeFormality` | draft |
+| `human_reviewed` | False |
+| `status` | test, not validated |
+| `aliases` | CVT - Predictions of which review people will prefer may not generalize because different people can prefer different reviews. |
+| `appliesTo` | [[sysrev/dgraph/evidence/EVD - Experts ranked GPT-4 Turbo first overall/EVD E-F1 · Experts ranked GPT-4 Turbo first overall]]; [[sysrev/dgraph/evidence/EVD - Experts preferred human reviews head-to-head/EVD E-F2 · Experts preferred human reviews head-to-head]]; [[sysrev/dgraph/evidence/EVD - The model judge matched the top ranks/EVD E-F3 · The model judge matched the top ranks]]; [[sysrev/dgraph/evidence/EVD - The model judge also preferred human reviews head-to-head/EVD E-F4 · The model judge also preferred human reviews head-to-head]] |
+| `created` | 2026-11-29 |
+| `updated` | 2026-11-30 |
+| `nodeID` | 01a22516-67af-76be-9c25-70359be87133 |
+| `draftID` | V-V2 |
+| `title` | Preferences depend on the judge |
+| `summary` | Preferences depend on the judge. A prediction trained on one set of preferences may not transfer to another readership. "different people may prefer different reviews" appears in the authors' statement: |
+| `source` | [[sysrev/dgraph/source/tyserAIDrivenReviewSystems2024/Tyser et al. 2024]] |
+| `citekey` | tyserAIDrivenReviewSystems2024 |
+| `run_id` | 2026-11-27_batch04 |
+| `tags` | dg/cvt; paper/tyserAIDrivenReviewSystems2024; appraisal/construct-validity/some-concerns; appraisal/internal-validity/high-risk; appraisal/external-validity/some-concerns; appraisal/statistical-rigor/high-risk; trust/reproducibility/some-concerns; rigor/baseline-adequacy/addressed; rigor/human-baseline/partial; rigor/train-dev-test/not-addressed; rigor/ablation-experiments/addressed; rigor/confidence-intervals/partial; rigor/chance-corrected-metrics/not-addressed; rigor/multiple-comparisons/not-addressed; rigor/data-leakage/not-addressed; rigor/statistical-power/not-justified; rigor/study-type/exploratory; transparency/effect-size/addressed; transparency/exact-p-values/not-addressed; integrity/spin/not-addressed |
+| `page` | 7 |
+| `check_detail_check` | pass (supported; by another model) |
+| `check_writing_rules` | pass |
+| `check_review_status` | pass |
+| `drafted_by` | sol |
+| `checked_by` | scripts and decision models only; no human has read this page |
+| `cssclasses` | dg-node |
+| `appraisal_overall` | L1-M4-H6 |
+| `tripod_llm_pct` | 49pct |
+
+</details>
