@@ -17,11 +17,15 @@ def patch(path, tags):
     if i is None: return 0
     j = i + 1
     while j < len(fm) and fm[j].startswith('  - '): j += 1
-    have = {re.sub(r'^  - "?|"?$', '', l).rsplit('/', 1)[0] for l in fm[i + 1:j]}
+    REPLACE = ('integrity/ai-writing-check',)   # first version of this script wrote values the site does not read
+    body = [l for l in fm[i + 1:j] if not any(l.startswith(f'  - "{r}/') for r in REPLACE)]
+    body = [l.replace('rigor/statistical-power/not-justified', 'rigor/statistical-power/inadequate').replace('rigor/statistical-power/justified', 'rigor/statistical-power/adequate') for l in body]
+    have = {re.sub(r'^  - "?|"?$', '', l).rsplit('/', 1)[0] for l in body}
     add = [x for x in tags if x.rsplit('/', 1)[0] not in have]
-    if not add: return 0
-    fm[j:j] = [f'  - "{x}"' for x in add]
-    path.write_text(m.group(1) + '\n'.join(fm) + m.group(3) + t[m.end():], encoding='utf-8'); return len(add)
+    if not add and body == fm[i + 1:j]: return 0
+    changed = len(add) + (0 if body == fm[i + 1:j] else 1)
+    fm[i + 1:j] = body + [f'  - "{x}"' for x in add]
+    path.write_text(m.group(1) + '\n'.join(fm) + m.group(3) + t[m.end():], encoding='utf-8'); return changed
 
 
 def main():
@@ -39,7 +43,7 @@ def main():
         for p in targets:
             if a.dry:
                 continue
-            n = patch(p, tags)
+            n = patch(p, tags)   # returns the number of tags added or changed
             if n: tagsn += n; (pages if p == src else None); nodes += (p != src); pages += (p == src)
     print(f'{"dry run: " if a.dry else ""}tags added: {tagsn}; source pages changed: {pages}; node pages changed: {nodes}')
 
