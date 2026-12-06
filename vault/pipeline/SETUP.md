@@ -59,6 +59,8 @@ The supplementary-file download opens publisher pages in a browser and clicks do
 
 Run `python3 pipeline/scripts/find_supp_mat.py start` and answer its questions; it prints the next step after every command.
 
+Before a long run (several papers or a batch set), read `pipeline/docs/run-memory-and-stability.md` and start `pipeline/scripts/ram_watch.py`; a frozen Mac stopped the 2026-12-06 overnight runs.
+
 ## 6. Weekly update (macOS launch agents)
 
 `pipeline/config/edu.lives.candidate-update.plist` runs the weekly candidate update. Copy it to `~/Library/LaunchAgents/` and edit the paths. Skip it if you run the update by hand.
